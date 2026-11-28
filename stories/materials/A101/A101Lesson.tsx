@@ -73,11 +73,16 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
       exposureMission={{
         title: 'Use YouTube in English',
         instruction:
-          'Change the YouTube app language to English. Find a short video where someone says hello.',
-        support: {
-          text: 'Perfil → Configurações → Idiomas → Idioma do app → English',
+          'Set YouTube to English and watch a short greeting video.',
+        steps: {
           lang: 'pt-BR',
+          items: [
+            'Abra o perfil e toque em Configurações.',
+            'Em Idiomas, abra Idioma do app e selecione English.',
+            'Veja um vídeo curto em que alguém diga hello.',
+          ],
         },
+        mediaFrame: 'youtube',
         illustration: {
           src: preparedImage('scene-youtube-greeting'),
           alt: 'Ana watches Kim wave hello in a video on her phone',

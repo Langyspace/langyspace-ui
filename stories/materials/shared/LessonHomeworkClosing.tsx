@@ -1,7 +1,13 @@
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import { Stack } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
+import {
+  Number,
+  Prompt,
+  PromptQuestion,
+} from '../../../src/components/Exercise/PromptList.styles'
 import { LessonHomeworkGallery } from './LessonHomeworkGallery'
-import { ExposureIllustration } from './LessonHomeworkClosing.styles'
+import * as S from './LessonHomeworkClosing.styles'
 import type { LessonExposureMission } from './LessonHomeworkClosing.types'
 
 export function LessonHomeworkClosing({
@@ -19,6 +25,7 @@ export function LessonHomeworkClosing({
         layout="split"
         columns={2}
         lang="en"
+        eyebrow="After class"
         title={exposureMission.title}
         instruction={
           <Stack>
@@ -28,10 +35,34 @@ export function LessonHomeworkClosing({
                 {exposureMission.support.text}
               </span>
             ) : null}
+            {exposureMission.steps?.items.length ? (
+              <S.ExposureSteps role="list" lang={exposureMission.steps.lang}>
+                {exposureMission.steps.items.map((step, index) => (
+                  <Prompt key={step} $compact>
+                    <PromptQuestion>
+                      <Number aria-hidden="true">{index + 1}</Number>
+                      <p>{step}</p>
+                    </PromptQuestion>
+                  </Prompt>
+                ))}
+              </S.ExposureSteps>
+            ) : null}
           </Stack>
         }
       >
-        <ExposureIllustration {...exposureMission.illustration} />
+        {exposureMission.mediaFrame === 'youtube' ? (
+          <S.VideoFrame>
+            <S.VideoMasthead>
+              <S.YouTubeMark aria-hidden="true">
+                <SimulationIcon name="play" />
+              </S.YouTubeMark>
+              YouTube
+            </S.VideoMasthead>
+            <S.ExposureIllustration {...exposureMission.illustration} />
+          </S.VideoFrame>
+        ) : (
+          <S.ExposureIllustration {...exposureMission.illustration} />
+        )}
       </SlidePage>
     )
 
