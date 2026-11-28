@@ -7,3 +7,8 @@ declare module '*.svg?no-inline' {
   const source: string
   export default source
 }
+
+declare module '*.webp?no-inline' {
+  const source: string
+  export default source
+}

@@ -223,7 +223,11 @@ export function DevStudyReference({ kind }: DevStudyReferenceProps) {
   if (kind === 'problem')
     return (
       <Common.Columns>
-        <ExercisePanel title="Before refresh" variant="monitor">
+        <ExercisePanel
+          title="Before refresh"
+          variant="monitor"
+          screenAspectRatio={4 / 3}
+        >
           <TaskBoard
             aria-label="Tasks before refreshing"
             columns={[
@@ -238,7 +242,11 @@ export function DevStudyReference({ kind }: DevStudyReferenceProps) {
             ]}
           />
         </ExercisePanel>
-        <ExercisePanel title="After refresh" variant="monitor">
+        <ExercisePanel
+          title="After refresh"
+          variant="monitor"
+          screenAspectRatio={4 / 3}
+        >
           <TaskBoard
             aria-label="No tasks remain after refreshing"
             columns={[{ id: 'after', title: 'My tasks · empty', cards: [] }]}

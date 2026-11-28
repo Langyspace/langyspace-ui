@@ -33,12 +33,11 @@ a stretched conversation column, outside the bubbles. Compose it with
 `SlidePage columnAlignment="stretch"` or the equivalent voice-message layout.
 Omitting the slot preserves existing message layouts.
 
-`variant="workstation"` owns the monitor frame, colored window bar, fixed taskbar,
-chin and stand. `workstationMeta` accepts `appLabel`, `clock` and `date` supplied
-by the exercise; these are illustrative metadata, not an operating-system clock.
-The body grows with the native form fields; chrome never flex-shrinks over them.
-Its silver frame and blue title bar use the workstation tokens in `theme.exercises`.
-The contextual image remains a separate media slot at a comparable scale.
+The monitor and workstation variants share an illustrated silver laptop with a
+camera, keyboard and trackpad. The window bar, optional taskbar, text and controls
+are native elements. The display grows to fit the exercise. Its hardware scales
+with the available width. Supply `appLabel`, `clock` and `date` through
+`workstationMeta`. The workstation keeps its contextual image in a separate slot.
 
 `variant="monitor"` can show its existing `media` slot inside the screen, above the
 native content, as a bounded contained illustration. `screenAspectRatio` optionally
@@ -103,7 +102,7 @@ See `ReviewedVocabulary` and `Materials/B2.01` for the new twelve-page lesson co
 
 `imageFit="contain"` preserves a whole scene inside its existing card. Omit it to retain the previous framing.
 
-## Progressive guidance and reusable monitor
+## Progressive guidance and reusable laptop
 
 `RevealCard.guidance` is opt-in controlled support with levels `cue`, `hint` and `full`. One button cycles Hint → Answer → Hide beneath the prompt. The consumer supplies the hint, answer, labels and state; `answerMinLines` keeps space for both support states without clipping longer text. Changing the selected record should reset guidance to `cue`. Existing card and click-to-reveal prompt behavior remains unchanged.
 
