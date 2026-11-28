@@ -17,8 +17,9 @@ const approvedObjects: Record<string, string[]> = {
   'a2-11': ['a raincoat'],
 }
 
-const loaders = import.meta.glob<{ default: PreparedCourseData }>(
+const lessons = import.meta.glob<{ default: PreparedCourseData }>(
   '../../stories/materials/Course/lessons/*.module.ts',
+  { eager: true },
 )
 function hasTransparencyChannel(bytes: Buffer) {
   if (bytes.toString('ascii', 1, 4) === 'PNG') {
@@ -58,10 +59,9 @@ function cutoutHash(url: string) {
   return cutoutCache.get(url)
 }
 
-it('keeps contextual vocabulary on opaque backgrounds and limits cutouts to reviewed objects', async () => {
+it('keeps contextual vocabulary on opaque backgrounds and limits cutouts to reviewed objects', () => {
   const unexpected: string[] = []
-  for (const load of Object.values(loaders)) {
-    const { default: lesson } = await load()
+  for (const { default: lesson } of Object.values(lessons)) {
     for (const page of lesson.data.pages) {
       if (page.kind !== 'vocabulary') continue
       for (const item of page.items) {
@@ -82,17 +82,17 @@ it('keeps contextual vocabulary on opaque backgrounds and limits cutouts to revi
 
 const practices = import.meta.glob<{ default: PreparedPractice }>(
   '../../stories/materials/Practice/lessons/*.module.ts',
+  { eager: true },
 )
 const published = new Set(catalog.map((entry) => entry.key))
 const reviewed: Readonly<Record<string, readonly string[]>> =
   reviewedFlashcardCutouts
 
-it('keeps background removal out of homework scenes, including copies stored under other media keys', async () => {
+it('keeps background removal out of homework scenes, including copies stored under other media keys', () => {
   const unexpected: string[] = []
-  for (const load of Object.values(practices)) {
-    const {
-      default: { data, images },
-    } = await load()
+  for (const {
+    default: { data, images },
+  } of Object.values(practices)) {
     if (!published.has(data.key) || data.first.kind !== 'flashcards') continue
     for (const card of data.first.cards) {
       const url = card.imageSrc && images[card.imageSrc]

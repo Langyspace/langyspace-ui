@@ -83,6 +83,7 @@ it('places three interpretation questions beside the B1 reading and binds the wh
     view.container.querySelector('[data-slide-id="s_source0"]') as HTMLElement,
   )
   const article = slide.getByRole('article', { name: 'A busy week at home' })
+  expect(article.tagName).toBe('ARTICLE')
   expect(article.querySelectorAll('p')).toHaveLength(3)
   expect(slide.queryByText('From')).toBeNull()
   expect(slide.queryByText('Subject')).toBeNull()
