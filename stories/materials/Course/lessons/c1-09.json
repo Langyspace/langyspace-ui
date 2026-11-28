@@ -447,8 +447,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Revise the recommendation and the trigger",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Does the extra service cover the whole day?",
+      "instruction": "Use the two illustrative views and the message to qualify the claim, identify a gap and set a review trigger",
       "minutes": 2,
       "eyebrow": "Your turn"
     },
@@ -522,19 +522,25 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [100]
+            "values": [
+              100
+            ]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [120]
+            "values": [
+              120
+            ]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [140]
+            "values": [
+              140
+            ]
           }
         ]
       },
@@ -559,44 +565,84 @@
       "referenceLabel": "Observed daily trips · fictional example"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "A limitation in the capacity assumption",
-      "facts": [
+      "type": "comparison",
+      "title": "Illustrative terminal views, not measured crowd data",
+      "image": "c1-09-scene162",
+      "pictureGrid": {
+        "columns": 1,
+        "rows": 2,
+        "sourceAspectRatio": 0.6666666666666666
+      },
+      "options": [
         {
-          "id": "0",
-          "label": "Confirmed",
-          "value": "Extra service starts next month"
+          "id": "morning",
+          "title": "Morning peak",
+          "facts": [
+            {
+              "id": "service",
+              "label": "Extra service",
+              "value": "Confirmed for next month"
+            },
+            {
+              "id": "coverage",
+              "label": "Coverage",
+              "value": "Morning peak only"
+            }
+          ],
+          "pictures": [
+            {
+              "id": "morning-view",
+              "index": 0,
+              "label": "Morning peak: a bus at the terminal and passengers waiting"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Coverage",
-          "value": "Morning peak only"
-        },
-        {
-          "id": "2",
-          "label": "Need to check",
-          "value": "Afternoon demand and capacity"
+          "id": "afternoon",
+          "title": "Afternoon",
+          "facts": [
+            {
+              "id": "demand",
+              "label": "Trips",
+              "value": "Afternoon demand also matters"
+            },
+            {
+              "id": "check",
+              "label": "Unverified",
+              "value": "Demand versus available capacity"
+            }
+          ],
+          "pictures": [
+            {
+              "id": "afternoon-view",
+              "index": 1,
+              "label": "Afternoon: passengers waiting at the same terminal, with no bus at the bay in this illustrative moment"
+            }
+          ]
         }
       ],
       "questions": [
         {
-          "id": "task",
-          "prompt": "How would you revise the ‘problem solved’ claim?",
-          "hint": "The extra service covers …, but … remains unverified"
+          "id": "coverage",
+          "prompt": "What does the confirmed service cover?",
+          "hint": "It covers …, but … remains unverified",
+          "answer": "It covers the morning peak; afternoon demand and capacity still need checking"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What afternoon information would you request?",
-          "hint": "We need to compare … with …"
+          "id": "evidence",
+          "prompt": "What afternoon evidence would affect your recommendation?",
+          "hint": "Compare actual … with …",
+          "answer": "I’d compare afternoon passenger demand with available capacity before recommending another service"
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What conditional recommendation would you make?",
-          "hint": "I’d recommend … pending …, with a review if …"
+          "id": "review",
+          "prompt": "What would trigger another decision?",
+          "hint": "If …, I’d review … with …",
+          "answer": "If unmet afternoon trips persisted against an agreed threshold, I’d review the provision with the transport team"
         }
       ],
       "questionPurpose": "response",
-      "referenceLabel": "A limitation in the capacity assumption"
+      "referenceLabel": "Illustrative moments; the images do not measure demand or predict failure"
     },
     "s_personal": {
       "type": "chart",
@@ -607,19 +653,25 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [100]
+            "values": [
+              100
+            ]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [120]
+            "values": [
+              120
+            ]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [140]
+            "values": [
+              140
+            ]
           }
         ]
       },

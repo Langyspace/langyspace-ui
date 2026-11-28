@@ -19,6 +19,12 @@ import hotelScene161 from '../../materials/Course/assets/a1-08-scene161.png'
 import hotelData161 from '../../materials/Course/lessons/a1-08.json'
 import quietScene161 from '../../materials/Course/assets/b2-10-scene161.png'
 import quietData161 from '../../materials/Course/lessons/b2-10.json'
+import cafeScene162 from '../../materials/Course/assets/a1-10-scene162.png'
+import cafeData162 from '../../materials/Course/lessons/a1-10.json'
+import moveScene162 from '../../materials/Course/assets/a2-05-scene162.png'
+import moveData162 from '../../materials/Course/lessons/a2-05.json'
+import terminalScene162 from '../../materials/Course/assets/c1-09-scene162.png'
+import terminalData162 from '../../materials/Course/lessons/c1-09.json'
 import { CourseActivity } from '../../materials/Course/CourseActivity'
 import airportVocabulary81 from '../../materials/Course/assets/a1-07-vocabulary81.webp'
 import { A102Lesson } from '../../materials/A102/A102Lesson'
@@ -477,6 +483,31 @@ export const HotelRoomOfferScene: Story = {
     <CourseActivity
       activity={{ ...quietData161.activities.s_reply, type: 'scene-choice' }}
       image={quietScene161}
+    />
+  ),
+}
+
+export const CafeOrderScene: Story = {
+  render: () => (
+    <CourseActivity
+      activity={{ ...cafeData162.activities.s_mission, type: 'scene-choice' }}
+      image={cafeScene162}
+    />
+  ),
+}
+export const MovingDayScene: Story = {
+  render: () => (
+    <CourseActivity
+      activity={{ ...moveData162.activities.s_mission, type: 'scene-choice' }}
+      image={moveScene162}
+    />
+  ),
+}
+export const TransportCoverageComparison: Story = {
+  render: () => (
+    <CourseActivity
+      activity={{ ...terminalData162.activities.s_reply, type: 'comparison' }}
+      image={terminalScene162}
     />
   ),
 }

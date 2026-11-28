@@ -1,0 +1,51 @@
+import { fireEvent, render, screen } from '@testing-library/react'
+import { expect, it } from 'vitest'
+import { CourseActivity } from '../../../stories/materials/Course/CourseActivity'
+import lesson from '../../../stories/materials/Course/lessons/c1-09.json'
+import routine from '../../../stories/materials/Course/lessons/a2-01.json'
+
+it('compares both time slots while keeping the observation chart and independent response support', () => {
+  expect(
+    lesson.activities.s_mission.chart.items.map((item) => item.values[0]),
+  ).toEqual([100, 120, 140])
+  render(
+    <CourseActivity
+      activity={{ ...lesson.activities.s_reply, type: 'comparison' }}
+      image="/terminal.png"
+    />,
+  )
+  expect(
+    screen
+      .getAllByRole('img', { hidden: true })
+      .map((image) => image.getAttribute('aria-label')),
+  ).toEqual(['Morning peak', 'Afternoon'])
+  expect(screen.getByText(/Morning peak only/)).toBeInTheDocument()
+  expect(
+    screen.getByText(/Demand versus available capacity/),
+  ).toBeInTheDocument()
+  const first = lesson.activities.s_reply.questions[0]!
+  const second = lesson.activities.s_reply.questions[1]!
+  expect(screen.getByText(first.answer)).toHaveAttribute('aria-hidden', 'true')
+  fireEvent.click(
+    screen.getByRole('button', { name: first.prompt, hidden: true }),
+  )
+  expect(screen.getByText(first.answer)).toHaveAttribute('aria-hidden', 'false')
+  expect(screen.getByText(first.answer)).toBeVisible()
+  expect(screen.getByText(second.answer)).toHaveAttribute('aria-hidden', 'true')
+  expect(screen.getByText(second.answer)).toHaveAttribute('inert')
+  expect(screen.queryByRole('textbox', { hidden: true })).toBeNull()
+})
+
+it('keeps existing comparison facts in their own image captions without repeating the first option', () => {
+  render(
+    <CourseActivity
+      activity={{ ...routine.activities.s_mission, type: 'comparison' }}
+      image="/routine.png"
+    />,
+  )
+  expect(screen.getAllByRole('img')).toHaveLength(2)
+  expect(screen.getByText(/Place: Gym/)).toBeVisible()
+  expect(screen.getByText(/Place: Home/)).toBeVisible()
+  expect(screen.queryByText('Gym', { exact: true })).toBeNull()
+  expect(screen.queryByText('Morning', { exact: true })).toBeNull()
+})

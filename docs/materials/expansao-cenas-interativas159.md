@@ -1,6 +1,6 @@
 # Expansão das cenas interativas — proposta159
 
-Revisão da estrutura e dos objetivos das 60 aulas A1–C1, com os sete extras/experimentais considerados para reaproveitamento. Fonte local após a revisão158; não é auditoria de render nem comprovação de publicação. As propostas abaixo orientam a expansão. Os três primeiros pilotos foram implementados localmente na revisão160, e as prioridades4–6 na revisão161; os demais continuam planejados. Inventário por aula em `outputs/scene-opportunities159/inventory.json` do chat.
+Revisão da estrutura e dos objetivos das 60 aulas A1–C1, com os sete extras/experimentais considerados para reaproveitamento. Fonte local após a revisão158; não é auditoria de render nem comprovação de publicação. As nove prioridades abaixo foram implementadas localmente nas revisões160–162. A segunda rodada continua planejada. Inventário por aula em `outputs/scene-opportunities159/inventory.json` do chat.
 
 ## Dinâmica comum
 
@@ -82,6 +82,7 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 ### 7. A1.10 — Place your order
 
+- **Status162:** implementado localmente em `s_mission`, como “Order at the café”. Quatro escolhas/preços preservados e bandeja visível de café+bolo ($7). A comparação é com o pedido que a aluna realmente falou; não há envio simulado, avaliação automática ou resposta pessoal fixa.
 - **Encaixe:** prática pessoal hoje em balões e missão com menu/fichas. Preservar a utilidade do menu; incorporar a escolha em uma cena de balcão.
 - **Cena:** café com barista, vitrine e bandeja. Tea $2, coffee $3, cake $4 e sandwich $5 correspondem ao menu atual. Não colocar preços gerados no bitmap.
 - **Subtítulo:** “Choose a drink and something to eat, place your order and check your tray”
@@ -91,6 +92,7 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 ### 8. A2.05 — Help us move in
 
+- **Status162:** implementado localmente em `s_mission`, com caixa, maçaneta da porta fechada e cadeira. A maçaneta é o alvo funcional para oferecer abrir a porta. Plano de desempacotar hoje/pintar amanhã preservado; mensagem e prática após a escuta não foram alteradas.
 - **Encaixe:** `s_mission`, “Help with the move”, hoje alterna fichas/vinhetas de caixa, porta e cadeira.
 - **Cena:** mudança com uma pessoa segurando caixa pesada, porta fechada e cadeira bloqueando o caminho. A imagem mostra relações que justificam a oferta de ajuda.
 - **Subtítulo:** “Look at what needs doing, offer to help and tell me what you will do next”
@@ -100,6 +102,7 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 ### 9. C1.09 — Does the extra service solve the problem?
 
+- **Status162:** implementado localmente em `s_reply`, após a escuta, para não antecipar a limitação do serviço extra. Duas metades da mesma arte aparecem lado a lado com fatos nativos e três perguntas; `s_mission` conserva o gráfico100/120/140, e fontes/áudio permanecem intactos.
 - **Encaixe:** `s_mission`, “Forecast without overstating”. Preservar o gráfico com os dados simulados de 100/120/140 viagens diárias.
 - **Cena:** o mesmo terminal em dois horários, com demanda e capacidade visíveis. A informação nativa distingue o serviço extra da manhã da necessidade da tarde.
 - **Subtítulo:** “Compare the two time slots, test the capacity assumption and recommend what to monitor”
@@ -132,4 +135,4 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 Começar por **B1.11, B2.04 e C1.12**: identificação/descritivo, investigação com incerteza e decisão entre interesses. São três usos distintos da imagem, em vez de reproduzir a loja em todos os níveis. Em cada piloto, validar a missão oral e as evidências disponíveis antes de ampliar a geração. Reusar áudio e imagens válidos; novos personagens de apoio não recebem biografias permanentes por conveniência da cena.
 
-Status159: proposta e guideline. Atualizações160/161: seis prioridades implementadas localmente em sete aulas, com seis imagens novas e uma reutilizada; revisão humana pendente. A1.10, A2.05, C1.09 e a segunda rodada continuam como propostas. Detalhes em [pilotos160](../epics/scene-expansion160/plan.md) e [segundo lote161](../epics/scene-expansion161/plan.md); nenhuma publicação nesta etapa.
+Status159: proposta e guideline. Atualizações160–162: nove prioridades implementadas localmente em dez aulas, totalizando13 atividades, nove arquivos novos de arte e um reutilizado. O último arquivo de C1.09 contém duas vistas usadas como recortes nativos. Revisão humana e publicação pendentes; a segunda rodada permanece como proposta. Detalhes em [pilotos160](../epics/scene-expansion160/plan.md), [segundo lote161](../epics/scene-expansion161/plan.md) e [último lote162](../epics/scene-expansion162/plan.md).
