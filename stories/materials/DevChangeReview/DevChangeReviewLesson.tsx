@@ -4,6 +4,7 @@ import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
 import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
+import { getExposureMission } from '../shared/exposureMissions'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
@@ -204,7 +205,8 @@ export function DevChangeReviewLesson({
     },
     {
       id: 'homework',
-      label: 'Class complete — your homework',
+      label:
+        getExposureMission(data.key)?.title ?? 'Class complete — your homework',
       content: (
         <LessonHomeworkClosing
           title="Class complete — your homework"

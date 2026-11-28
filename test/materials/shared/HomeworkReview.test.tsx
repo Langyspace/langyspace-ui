@@ -106,3 +106,30 @@ it('retains the actual YouTube immersion mission when reviewing the first lesson
     screen.queryByRole('button', { name: /copy homework/i }),
   ).not.toBeInTheDocument()
 })
+
+it.each([
+  [
+    'extra-dev-study',
+    'extra-dev-interviews',
+    'Try a coding tutorial in English',
+  ],
+  ['extra-dev-interviews', 'extra-dev-first-day', undefined],
+  [
+    'extra-dev-first-day',
+    'extra-dev-support',
+    'Listen to a stand-up in English',
+  ],
+  ['extra-dev-support', 'extra-dev-change-review', undefined],
+  [
+    'extra-dev-change-review',
+    'extra-dev-one-on-one',
+    'Read a real code review',
+  ],
+  ['extra-dev-one-on-one', undefined, undefined],
+])('alternates the homework formats for %s', (lesson, next, missionTitle) => {
+  expect(getExposureMission(lesson)?.title).toBe(missionTitle)
+  if (next) {
+    expect(getPreviousHomeworkLesson(next)?.key).toBe(lesson)
+    expect(withHomeworkReviewPageIds(next, ids)[1]).toBe(reviewId)
+  }
+})

@@ -13,6 +13,8 @@ Use um título de revisão e um único subtítulo que a professora possa dizer e
 
 Ao criar ou alterar um dever, confira o encerramento de uma aula e o segundo slide da seguinte como um par. Uma retomada de conteúdo na capa tem outra função. Quando a aula abre uma trilha ou é avulsa sem antecessora definida, siga da capa para a primeira atividade.
 
+**Trilha de tecnologia.** Alterne uma missão de imersão ligada à situação da aula com um dever nos celulares do portal. DEV.01, DEV.03 e DEV.05 têm missão de imersão. DEV.02, DEV.04 e DEV.06 usam os celulares do portal. A configuração do YouTube em inglês entra na primeira missão, junto com um tutorial ligado ao projeto de prática. As missões seguintes propõem outros usos do inglês no trabalho. A aula seguinte retoma a tarefa no segundo slide em ambos os formatos.
+
 ## Revisar a conversa com a tela compartilhada
 
 Antes de dar uma prática oral por pronta, imagine duas respostas diferentes à primeira fala. Leia a réplica da professora para cada uma. Esse ensaio costuma revelar problemas que a contagem de perguntas não mostra.

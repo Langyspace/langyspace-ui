@@ -9,7 +9,18 @@ const illustration = {
   alt: 'First-person view of Ana holding a smartphone',
 }
 
-export function YouTubeVideoPreview() {
+const morningRoutine = {
+  title: 'My morning routine',
+  poster: videoPoster,
+  posterAlt: 'Kim waves to the camera',
+  comment: 'I do this too!',
+}
+
+export function YouTubeVideoPreview({
+  video = morningRoutine,
+}: {
+  video?: typeof morningRoutine
+}) {
   return (
     <S.Scene>
       <S.Phone
@@ -28,10 +39,10 @@ export function YouTubeVideoPreview() {
             YouTube
           </S.AppBar>
           <S.Video>
-            <img src={videoPoster} alt="Kim waves to the camera" />
+            <img src={video.poster} alt={video.posterAlt} />
           </S.Video>
           <S.Details>
-            <S.VideoTitle>My morning routine</S.VideoTitle>
+            <S.VideoTitle>{video.title}</S.VideoTitle>
             <S.Channel>
               <img src={langyProfile} alt="" />
               <span>Langy</span>
@@ -42,7 +53,7 @@ export function YouTubeVideoPreview() {
             </S.Actions>
             <S.Comment>
               <strong>Comments</strong>
-              <span>I do this too!</span>
+              <span>{video.comment}</span>
             </S.Comment>
           </S.Details>
         </S.WatchPage>
