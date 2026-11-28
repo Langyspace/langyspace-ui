@@ -339,8 +339,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Make a plan B",
-      "instruction": "Agree on Plan A and Plan B, including what you’ll do if something changes",
+      "title": "Choose a plan for Sunday",
+      "instruction": "Agree what you’ll do if it stays dry, if it rains or if you miss the first bus",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -392,8 +392,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Confirm the weather and transport plan",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Confirm the Sunday backup plan",
+      "instruction": "Use both voice notes to confirm where you’ll go, where you’ll eat and which bus you’ll take",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -459,48 +459,58 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "choices",
-      "title": "Weekend alternatives",
+      "type": "comparison",
+      "title": "Two Sunday plans",
+      "image": "a2-11-scene163",
+      "pictureGrid": {
+        "columns": 1,
+        "rows": 2,
+        "sourceAspectRatio": 0.6666666666666666
+      },
       "options": [
         {
           "id": "hike",
-          "title": "Plan A · hike",
+          "title": "Plan A · Trail",
           "facts": [
             {
               "id": "0",
-              "label": "Start",
-              "value": "9 am · bus"
+              "label": "Bus",
+              "value": "9 am"
             },
             {
               "id": "1",
-              "label": "Place",
-              "value": "Outdoor trail"
-            },
-            {
-              "id": "2",
               "label": "Bring",
               "value": "Water and a raincoat"
+            }
+          ],
+          "pictures": [
+            {
+              "id": "hike",
+              "index": 0,
+              "label": "Plan A · Trail"
             }
           ]
         },
         {
           "id": "museum",
-          "title": "Plan B · museum",
+          "title": "Plan B · Museum",
           "facts": [
             {
               "id": "0",
-              "label": "Start",
-              "value": "9 am · same bus"
+              "label": "Bus",
+              "value": "Same 9 am bus"
             },
             {
               "id": "1",
-              "label": "Place",
-              "value": "Indoors · café inside"
-            },
+              "label": "Inside",
+              "value": "Café for lunch"
+            }
+          ],
+          "pictures": [
             {
-              "id": "2",
-              "label": "Backup bus",
-              "value": "9:30 am"
+              "id": "museum",
+              "index": 1,
+              "label": "Plan B · Museum"
             }
           ]
         }
@@ -509,60 +519,97 @@
         {
           "id": "backup",
           "prompt": "What will we do if it stays dry?",
-          "hint": "If it stays dry, we’ll …"
+          "hint": "If it stays dry, we’ll …",
+          "answer": "If it stays dry, we’ll take the nine o’clock bus and walk the trail"
         },
         {
           "id": "@s_mission.q98.2",
           "prompt": "What will we do if it rains?",
-          "hint": "If it rains, we’ll …"
+          "hint": "If it rains, we’ll …",
+          "answer": "If it rains, we’ll go to the museum and have lunch inside"
         },
         {
           "id": "@s_mission.q98.3",
           "prompt": "What can we do if we miss the first bus?",
-          "hint": "If we miss it, we can …"
+          "hint": "If we miss it, we can …",
+          "answer": "If we miss the nine o’clock bus, we can take the nine thirty one"
         }
       ],
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Sunday’s updated plan",
-      "facts": [
+      "type": "comparison",
+      "title": "The forecast and the backup",
+      "image": "a2-11-scene163",
+      "pictureGrid": {
+        "columns": 1,
+        "rows": 2,
+        "sourceAspectRatio": 0.6666666666666666
+      },
+      "options": [
         {
-          "id": "0",
-          "label": "Forecast",
-          "value": "Rain in the morning"
+          "id": "hike",
+          "title": "Outdoor plan",
+          "facts": [
+            {
+              "id": "0",
+              "label": "Forecast",
+              "value": "Rain on Sunday morning"
+            }
+          ],
+          "pictures": [
+            {
+              "id": "hike",
+              "index": 0,
+              "label": "Outdoor plan"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Destination",
-          "value": "Museum · lunch inside"
-        },
-        {
-          "id": "2",
-          "label": "Transport",
-          "value": "9 am bus · 9:30 if late"
+          "id": "museum",
+          "title": "Museum plan",
+          "facts": [
+            {
+              "id": "0",
+              "label": "Lunch",
+              "value": "Inside"
+            },
+            {
+              "id": "1",
+              "label": "Bus",
+              "value": "9 am · 9:30 if late"
+            }
+          ],
+          "pictures": [
+            {
+              "id": "museum",
+              "index": 1,
+              "label": "Museum plan"
+            }
+          ]
         }
       ],
       "questions": [
         {
           "id": "confirm",
-          "prompt": "Does the museum plan work for you?",
-          "hint": "That works because … / Could we …?"
+          "prompt": "Which plan will you confirm with Priya?",
+          "hint": "That works. We’ll …",
+          "answer": "Let’s go straight to the museum if it rains"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "Where will we have lunch?",
-          "hint": "If we go to …, we’ll eat …"
+          "prompt": "Where will you have lunch?",
+          "hint": "We’ll have lunch …",
+          "answer": "We’ll have lunch inside at the museum café"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What will we do if the nine o’clock bus is late?",
-          "hint": "If it’s late, we’ll …"
+          "prompt": "What will you do if the nine o’clock bus is late?",
+          "hint": "If it’s late, we’ll …",
+          "answer": "If it’s late, we’ll wait for the nine thirty bus"
         }
       ],
-      "questionPurpose": "response",
-      "referenceLabel": "Sunday’s updated plan"
+      "questionPurpose": "response"
     }
   }
 }

@@ -10,7 +10,11 @@ it('compares both time slots while keeping the observation chart and independent
   ).toEqual([100, 120, 140])
   render(
     <CourseActivity
-      activity={{ ...lesson.activities.s_reply, type: 'comparison' }}
+      activity={{
+        ...lesson.activities.s_reply,
+        type: 'comparison',
+        questionPurpose: 'response',
+      }}
       image="/terminal.png"
     />,
   )
@@ -39,7 +43,11 @@ it('compares both time slots while keeping the observation chart and independent
 it('keeps existing comparison facts in their own image captions without repeating the first option', () => {
   render(
     <CourseActivity
-      activity={{ ...routine.activities.s_mission, type: 'comparison' }}
+      activity={{
+        ...routine.activities.s_mission,
+        type: 'comparison',
+        questionPurpose: 'response',
+      }}
       image="/routine.png"
     />,
   )

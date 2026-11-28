@@ -339,8 +339,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "What happened first?",
-      "instruction": "Choose a picture and its place to retell Ana’s story in order",
+      "title": "Tell a story about a delay",
+      "instruction": "Use the three pictures to tell a short story. Say what was happening when things changed",
       "minutes": 2,
       "eyebrow": "Speaking task"
     },
@@ -459,41 +459,48 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "sequence",
-      "title": "Ana’s story pictures",
+      "type": "comparison",
+      "title": "Three illustrated prompts for a story about a delay",
       "image": "a2-03-vocabulary81",
-      "questions": [],
-      "pictures": [
-        {
-          "id": "missed",
-          "label": "The bus leaves",
-          "index": 1
-        },
+      "options": [
         {
           "id": "waiting",
-          "label": "At the bus stop",
-          "index": 0
+          "title": "Waiting for the bus",
+          "facts": [],
+          "pictures": [
+            {
+              "id": "waiting",
+              "label": "Waiting for the bus",
+              "index": 0
+            }
+          ]
         },
         {
           "id": "rain",
-          "label": "Rain starts",
-          "index": 4
-        }
-      ],
-      "stages": [
-        {
-          "id": "first",
-          "label": "First"
+          "title": "Rain starts",
+          "facts": [],
+          "pictures": [
+            {
+              "id": "rain",
+              "label": "Rain starts",
+              "index": 4
+            }
+          ]
         },
         {
-          "id": "then",
-          "label": "Then"
-        },
-        {
-          "id": "after",
-          "label": "After that"
+          "id": "missed",
+          "title": "The bus leaves",
+          "facts": [],
+          "pictures": [
+            {
+              "id": "missed",
+              "label": "The bus leaves",
+              "index": 1
+            }
+          ]
         }
       ],
+      "questions": [],
       "questionPurpose": "response"
     },
     "s_reply": {

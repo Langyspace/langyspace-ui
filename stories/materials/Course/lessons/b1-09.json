@@ -377,8 +377,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Give an accurate update",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Could this be the missing bike?",
+      "instruction": "Compare the photos, report what matches and ask reception what still needs checking",
       "minutes": 2,
       "eyebrow": "Your turn"
     },
@@ -480,44 +480,60 @@
       "referenceLabel": "Owner’s reference photo"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Confirmed versus pending",
-      "facts": [
+      "type": "comparison",
+      "title": "Owner’s reference and a possible match",
+      "options": [
         {
-          "id": "0",
-          "label": "Found",
-          "value": "Blue bike · black basket"
+          "id": "owner",
+          "title": "Owner’s photo",
+          "image": "b1-09-bicycle123",
+          "facts": [
+            {
+              "id": "appearance",
+              "label": "Visible",
+              "value": "Blue frame, black basket, yellow sticker"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Not confirmed",
-          "value": "Yellow sticker"
-        },
-        {
-          "id": "2",
-          "label": "Not checked",
-          "value": "Serial number"
+          "id": "possible_match",
+          "title": "Possible match",
+          "image": "b1-09-bike-detail163",
+          "facts": [
+            {
+              "id": "appearance",
+              "label": "Matches",
+              "value": "Blue frame, black basket"
+            },
+            {
+              "id": "remaining",
+              "label": "Still to check",
+              "value": "Yellow sticker and serial number"
+            }
+          ]
         }
       ],
       "questions": [
         {
           "id": "task",
-          "prompt": "What can you report as confirmed?",
-          "hint": "A bike has been found with …"
+          "prompt": "Which details match the owner’s photo?",
+          "hint": "Both bikes have …",
+          "answer": "Both bikes have a blue frame and a black basket"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "What is still uncertain?",
-          "hint": "The … hasn’t been confirmed, and …"
+          "prompt": "What still needs checking?",
+          "hint": "The sticker hasn’t …, and the serial number …",
+          "answer": "The yellow sticker hasn’t been confirmed, and the serial number hasn’t been checked"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What would you ask before saying it is your bike?",
-          "hint": "Has the … been checked yet?"
+          "prompt": "How would you ask reception to confirm the match?",
+          "hint": "Could you check … and compare …?",
+          "answer": "Could you check for the yellow sticker and compare the serial number with mine?"
         }
       ],
-      "questionPurpose": "response",
-      "referenceLabel": "Confirmed versus pending"
+      "questionPurpose": "response"
     },
     "s_personal": {
       "type": "facts",

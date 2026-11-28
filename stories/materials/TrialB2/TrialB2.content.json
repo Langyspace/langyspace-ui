@@ -8,6 +8,7 @@
     "introduce-yourself",
     "s2",
     "s3",
+    "work-boundary",
     "free-conversation",
     "next-steps"
   ],
@@ -146,6 +147,68 @@
         "hint": "They challenge the idea that …"
       }
     ]
+  },
+  "speakingTask": {
+    "id": "work-boundary",
+    "title": "Agree on after-hours coverage",
+    "instruction": "You’re Ana and your teacher is Kim. You want your evenings back. Kim needs cover for launch issues. Agree on what can wait after 6 pm, what counts as urgent and who gets the call",
+    "scene": {
+      "alt": "At the end of the day, Ana sits beside a closed laptop and a phone. Kim is holding a pen over a shared planner",
+      "aspectRatio": 1.5,
+      "hotspots": [
+        {
+          "id": "signing-off",
+          "label": "Ana’s laptop and phone",
+          "summary": "Routine messages",
+          "example": "Checking messages from home makes it hard for Ana to switch off",
+          "prompt": "",
+          "xPercent": 19.75,
+          "yPercent": 88,
+          "targetBounds": {
+            "xPercent": 1.5,
+            "yPercent": 82,
+            "widthPercent": 36.5,
+            "heightPercent": 12
+          },
+          "hint": "I can … during work hours. Once I’ve signed off, could we …?",
+          "answer": "I can hand over before six. After that, could we leave routine replies until the next working day?"
+        },
+        {
+          "id": "launch-cover",
+          "label": "Kim’s launch",
+          "summary": "Urgent issues",
+          "example": "A launch issue may need someone to act before morning",
+          "prompt": "",
+          "xPercent": 82,
+          "yPercent": 65.5,
+          "targetBounds": {
+            "xPercent": 65.5,
+            "yPercent": 49.5,
+            "widthPercent": 33,
+            "heightPercent": 32
+          },
+          "hint": "What would make it urgent enough to …?",
+          "answer": "Could we reserve calls for issues that block the launch and need action before morning?"
+        },
+        {
+          "id": "handover",
+          "label": "Team planner",
+          "summary": "One person on call",
+          "example": "The team can take turns covering the launch",
+          "prompt": "",
+          "xPercent": 59.25,
+          "yPercent": 89.5,
+          "targetBounds": {
+            "xPercent": 42,
+            "yPercent": 82.5,
+            "widthPercent": 34.5,
+            "heightPercent": 14
+          },
+          "hint": "I’d be open to … provided we …",
+          "answer": "Let’s rotate the duty and name one person before we sign off. Can we review how it went after the launch?"
+        }
+      ]
+    }
   },
   "freeConversationInstruction": "Discuss work-life boundaries with your teacher. Explore trade-offs and challenge each other’s assumptions",
   "introduction": {

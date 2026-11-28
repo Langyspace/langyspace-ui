@@ -315,8 +315,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Plan it within the rules",
-      "instruction": "Ask about the rules and plan an activity",
+      "title": "Plan a visit with your friends",
+      "instruction": "Choose where to go, then tell your guests what they have to book and what the rules are",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -361,7 +361,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Tell your guests what changed",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "instruction": "Use the message to tell your guests when to swim, then confirm what stays the same",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -427,131 +427,130 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "choices",
-      "title": "Building reference",
-      "options": [
-        {
-          "id": "grill",
-          "title": "Grill",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Booking",
-              "value": "Required · reception"
+      "type": "scene-choice",
+      "title": "Shared spaces and house rules",
+      "image": "a2-07-scene163",
+      "questions": [],
+      "scene": {
+        "alt": "Shared apartment courtyard with a grill and outdoor seating on the left, a pool in the centre and a covered bicycle rack on the right",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "grill",
+            "label": "Grill",
+            "summary": "Free",
+            "example": "Book at reception · six chairs available",
+            "prompt": "",
+            "xPercent": 17.0,
+            "yPercent": 55.5,
+            "targetBounds": {
+              "xPercent": 3,
+              "yPercent": 33,
+              "widthPercent": 28,
+              "heightPercent": 45
             },
-            {
-              "id": "1",
-              "label": "Chairs",
-              "value": "Six provided"
+            "hint": "We have to book … / We don’t have to bring …",
+            "answer": "We have to book the grill at reception. We don’t have to bring chairs"
+          },
+          {
+            "id": "pool",
+            "label": "Pool",
+            "summary": "10 am–8 pm",
+            "example": "No booking · no entry after closing",
+            "prompt": "",
+            "xPercent": 55.0,
+            "yPercent": 57.0,
+            "targetBounds": {
+              "xPercent": 34,
+              "yPercent": 44,
+              "widthPercent": 42,
+              "heightPercent": 26
             },
-            {
-              "id": "2",
-              "label": "Cost",
-              "value": "Free"
-            }
-          ]
-        },
-        {
-          "id": "pool",
-          "title": "Pool",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Hours",
-              "value": "10 am–8 pm"
+            "hint": "You can … / You mustn’t …",
+            "answer": "You can use the pool without booking. You mustn’t go in after eight"
+          },
+          {
+            "id": "garage",
+            "label": "Bike storage",
+            "summary": "Residents and guests",
+            "example": "Keep bikes here · no bikes in the lift",
+            "prompt": "",
+            "xPercent": 86.0,
+            "yPercent": 45.5,
+            "targetBounds": {
+              "xPercent": 74,
+              "yPercent": 34,
+              "widthPercent": 24,
+              "heightPercent": 23
             },
-            {
-              "id": "1",
-              "label": "After closing",
-              "value": "No entry"
-            },
-            {
-              "id": "2",
-              "label": "Booking",
-              "value": "Not required"
-            }
-          ]
-        },
-        {
-          "id": "garage",
-          "title": "Garage",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Bikes",
-              "value": "Keep them here"
-            },
-            {
-              "id": "1",
-              "label": "Lift",
-              "value": "No bikes"
-            },
-            {
-              "id": "2",
-              "label": "Access",
-              "value": "Residents and guests"
-            }
-          ]
-        }
-      ],
-      "questions": [
-        {
-          "id": "rules",
-          "prompt": "What do we have to book for our guests?",
-          "hint": "We have to book … at …"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "What do we need to bring for the barbecue?",
-          "hint": "We don’t have to bring … because …"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "What must our guests know about the pool or bikes?",
-          "hint": "They mustn’t … They have to …"
-        }
-      ],
-      "questionPurpose": "response"
+            "hint": "You have to leave … / You can’t take …",
+            "answer": "You have to leave your bikes here. You can’t take them in the lift"
+          }
+        ]
+      }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "This weekend only",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Pool",
-          "value": "Closes at 6 pm"
-        },
-        {
-          "id": "1",
-          "label": "Grill",
-          "value": "Booking and chairs unchanged"
-        },
-        {
-          "id": "2",
-          "label": "Normal hours return",
-          "value": "Monday"
-        }
-      ],
-      "questions": [
-        {
-          "id": "guests",
-          "prompt": "What time should our guests stop swimming this weekend?",
-          "hint": "They have to stop before …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Does the pool change affect our grill booking?",
-          "hint": "The booking is … We can still …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "When can we use the usual hours again?",
-          "hint": "The usual hours return on …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "This weekend only"
+      "type": "scene-choice",
+      "title": "This weekend’s rules",
+      "image": "a2-07-scene163",
+      "questions": [],
+      "scene": {
+        "alt": "Shared apartment courtyard with a grill and outdoor seating on the left, a pool in the centre and a covered bicycle rack on the right",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "grill",
+            "label": "Grill",
+            "summary": "Booking stays",
+            "example": "Six chairs still available",
+            "prompt": "",
+            "xPercent": 17.0,
+            "yPercent": 55.5,
+            "targetBounds": {
+              "xPercent": 3,
+              "yPercent": 33,
+              "widthPercent": 28,
+              "heightPercent": 45
+            },
+            "hint": "We can still …",
+            "answer": "We can still use the grill and the chairs"
+          },
+          {
+            "id": "pool",
+            "label": "Pool",
+            "summary": "This weekend",
+            "example": "Closes at 6 pm · normal hours return Monday",
+            "prompt": "",
+            "xPercent": 55.0,
+            "yPercent": 57.0,
+            "targetBounds": {
+              "xPercent": 34,
+              "yPercent": 44,
+              "widthPercent": 42,
+              "heightPercent": 26
+            },
+            "hint": "Come before … if …",
+            "answer": "Come before six if you want to swim. The usual hours come back on Monday"
+          },
+          {
+            "id": "garage",
+            "label": "Bike storage",
+            "summary": "Usual rules",
+            "example": "Keep bikes here · no bikes in the lift",
+            "prompt": "",
+            "xPercent": 86.0,
+            "yPercent": 45.5,
+            "targetBounds": {
+              "xPercent": 74,
+              "yPercent": 34,
+              "widthPercent": 24,
+              "heightPercent": 23
+            },
+            "hint": "If you come by bike, …",
+            "answer": "If you come by bike, leave it here instead of taking it in the lift"
+          }
+        ]
+      }
     },
     "s_personal": {
       "type": "choices",

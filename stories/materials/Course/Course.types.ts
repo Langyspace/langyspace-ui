@@ -6,6 +6,8 @@ import type { RouteMapProps } from '../../../src/components/InteractiveMaterial/
 import type { SceneHotspot } from '../../../src/components/InteractiveMaterial/SceneExplorer.types'
 export interface CourseOption {
   pictures?: readonly { id: string; label: string; index: number }[]
+  /** Standalone image key for a comparison option with no shared atlas. */
+  image?: string
   map?: CourseActivity['map']
   id: string
   title: string

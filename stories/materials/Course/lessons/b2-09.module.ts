@@ -22,6 +22,7 @@ import a17 from '../assets/audio/B209-D81.12.mp3'
 import a18 from '../assets/audio/B209-L81.1.mp3'
 import i0 from '../assets/b2-09-vocabulary81.webp'
 import w141clip0 from '../assets/audio/B209-W141.1.mp3'
+import scene163 from '../assets/b2-09-scene163.png'
 const prepared: PreparedCourseData = {
   data: data as CourseLessonData,
   recordings: [
@@ -126,6 +127,6 @@ const prepared: PreparedCourseData = {
       src: a18,
     },
   ],
-  images: { 'b2-09-vocabulary81': i0 },
+  images: { 'b2-09-scene163': scene163, 'b2-09-vocabulary81': i0 },
 }
 export default prepared

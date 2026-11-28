@@ -1,6 +1,6 @@
 # Expansão das cenas interativas — proposta159
 
-Revisão da estrutura e dos objetivos das 60 aulas A1–C1, com os sete extras/experimentais considerados para reaproveitamento. Fonte local após a revisão158; não é auditoria de render nem comprovação de publicação. As nove prioridades abaixo foram implementadas localmente nas revisões160–162. A segunda rodada continua planejada. Inventário por aula em `outputs/scene-opportunities159/inventory.json` do chat.
+Revisão da estrutura e dos objetivos das 60 aulas A1–C1, com os sete extras/experimentais considerados para reaproveitamento. Fonte local após a revisão 158. As nove prioridades foram implementadas localmente nas revisões 160–162. As oito propostas da segunda rodada também estão disponíveis na [prévia local](../epics/scene-expansion163/handoff.md). Inventário por aula em `outputs/scene-opportunities159/inventory.json` do chat.
 
 ## Dinâmica comum
 
@@ -135,4 +135,4 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 Começar por **B1.11, B2.04 e C1.12**: identificação/descritivo, investigação com incerteza e decisão entre interesses. São três usos distintos da imagem, em vez de reproduzir a loja em todos os níveis. Em cada piloto, validar a missão oral e as evidências disponíveis antes de ampliar a geração. Reusar áudio e imagens válidos; novos personagens de apoio não recebem biografias permanentes por conveniência da cena.
 
-Status159: proposta e guideline. Atualizações160–162: nove prioridades implementadas localmente em dez aulas, totalizando13 atividades, nove arquivos novos de arte e um reutilizado. O último arquivo de C1.09 contém duas vistas usadas como recortes nativos. Revisão humana e publicação pendentes; a segunda rodada permanece como proposta. Detalhes em [pilotos160](../epics/scene-expansion160/plan.md), [segundo lote161](../epics/scene-expansion161/plan.md) e [último lote162](../epics/scene-expansion162/plan.md).
+As duas rodadas aguardam revisão para publicação. Detalhes das prioridades nos [pilotos 160](../epics/scene-expansion160/plan.md), [lote 161](../epics/scene-expansion161/plan.md) e [lote 162](../epics/scene-expansion162/plan.md). A [segunda rodada](../epics/scene-expansion163/handoff.md) reúne as prévias das nove aulas.

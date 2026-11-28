@@ -29,7 +29,12 @@ it.each([
   (_, activity) => {
     render(
       <CourseActivity
-        activity={{ ...activity, type: 'scene-choice' }}
+        activity={{
+          type: 'scene-choice',
+          title: activity.title,
+          scene: activity.scene,
+          questions: [],
+        }}
         image="/scene.png"
       />,
     )
