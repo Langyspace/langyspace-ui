@@ -5,7 +5,7 @@ Fonte central de regras de conteúdo e apresentação. Ler antes de criar ou rep
 ## Missões de exposição ao inglês — 28/11/2026
 
 - Nas aulas escolhidas da trilha principal, a missão substitui o último slide de dever na apresentação. A conversa livre vem imediatamente antes. Exercícios já cadastrados continuam disponíveis no portal do aluno, e as demais aulas usam o encerramento habitual.
-- Usar a grade de duas colunas. À esquerda ficam o cabeçalho padrão com estrela, título e subtítulo. Quando a missão pede uma sequência, apresentar os passos numa lista numerada com a aparência dos cards do material. À direita fica uma ilustração com o celular integrado à situação. Quando o serviço faz parte da missão, o frame estático pode ajudar a identificá-lo. Em telas estreitas, a instrução vem primeiro.
+- Usar a grade de duas colunas. À esquerda ficam o cabeçalho padrão com estrela, título e subtítulo. Quando a missão pede uma sequência, apresentar os passos numa lista numerada com a aparência dos cards do material. À direita fica uma ilustração com o celular integrado à situação. Quando o serviço faz parte da missão, identificá-lo dentro da tela do aparelho ilustrado. Em telas estreitas, a instrução vem primeiro.
 - Propor uma ação prática para depois da aula, adequada ao nível e ligada ao tema. O slide é estático e a professora pode retomar a experiência na aula seguinte.
 
 ## Cenas como base da conversa, do A1 ao C1 — revisão159

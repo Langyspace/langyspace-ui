@@ -9,5 +9,4 @@ export interface LessonExposureMission {
     width: number
     height: number
   }
-  mediaFrame?: 'youtube'
 }

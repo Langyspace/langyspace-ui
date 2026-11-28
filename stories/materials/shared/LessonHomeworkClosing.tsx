@@ -1,6 +1,5 @@
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import { Stack } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
 import {
   Number,
   Prompt,
@@ -50,19 +49,7 @@ export function LessonHomeworkClosing({
           </Stack>
         }
       >
-        {exposureMission.mediaFrame === 'youtube' ? (
-          <S.VideoFrame>
-            <S.VideoMasthead>
-              <S.YouTubeMark aria-hidden="true">
-                <SimulationIcon name="play" />
-              </S.YouTubeMark>
-              YouTube
-            </S.VideoMasthead>
-            <S.ExposureIllustration {...exposureMission.illustration} />
-          </S.VideoFrame>
-        ) : (
-          <S.ExposureIllustration {...exposureMission.illustration} />
-        )}
+        <S.ExposureIllustration {...exposureMission.illustration} />
       </SlidePage>
     )
 

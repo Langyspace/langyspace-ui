@@ -82,10 +82,9 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
             'Veja um vídeo curto em que alguém diga hello.',
           ],
         },
-        mediaFrame: 'youtube',
         illustration: {
           src: preparedImage('scene-youtube-greeting'),
-          alt: 'Ana watches Kim wave hello in a video on her phone',
+          alt: 'Ana watches Kim wave hello in a YouTube video on her phone',
           width: 1152,
           height: 864,
         },
