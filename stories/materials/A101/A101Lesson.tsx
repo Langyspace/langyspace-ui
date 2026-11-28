@@ -83,7 +83,7 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
           ],
         },
         illustration: {
-          src: preparedImage('scene-youtube-greeting'),
+          src: preparedImage('scene-youtube-greeting-mobile'),
           alt: 'Ana watches Kim wave hello in a YouTube video on her phone',
           width: 1152,
           height: 864,
