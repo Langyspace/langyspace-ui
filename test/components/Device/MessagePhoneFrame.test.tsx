@@ -63,7 +63,6 @@ it('preserves the native conversation ref and consumer-provided composer action'
         ref,
         role: 'region',
         'aria-label': 'Conversation with Ana',
-        tabIndex: 0,
       }}
       composerAction={<button onClick={onReply}>Reply</button>}
     >
@@ -74,6 +73,7 @@ it('preserves the native conversation ref and consumer-provided composer action'
     screen.getByRole('region', { name: 'Conversation with Ana' }),
   )
   expect(ref.current).toHaveAttribute('tabindex', '0')
+  expect(ref.current).toHaveAttribute('data-slide-native-scroll', 'true')
   fireEvent.click(screen.getByRole('button', { name: 'Reply' }))
   expect(onReply).toHaveBeenCalledOnce()
 })

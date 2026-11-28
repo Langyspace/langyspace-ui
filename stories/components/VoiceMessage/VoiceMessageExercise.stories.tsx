@@ -108,8 +108,36 @@ export const MissingRecording: Story = {
   tags: ['visual-review'],
 }
 export const ErrorAndRetry: Story = {
-  args: { audio: { ...initial.audio, src: '/missing-voice-message.mp3' } },
-  tags: ['visual-review'],
+  args: {
+    audio: {
+      ...initial.audio,
+      src: '/missing-voice-message.mp3',
+      transcript: initial.audio.transcript.repeat(6),
+    },
+  },
+  decorators: [
+    (Story) => (
+      <div data-slide-fit>
+        <Story />
+      </div>
+    ),
+  ],
+  tags: ['visual-review', 'layout-boundary'],
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement)
+    const history = canvas.getByRole('region', { name: /Conversa:/ })
+    const phone = history.closest('[data-device-frame]')!
+    const initialHeight = phone.getBoundingClientRect().height
+    await userEvent.click(canvas.getByRole('button', { name: 'Ouvir áudio' }))
+    await canvas.findByRole('button', { name: 'Tentar novamente' })
+    await userEvent.click(
+      canvas.getByRole('button', { name: 'Mostrar transcrição' }),
+    )
+    await expect(phone.getBoundingClientRect().height).toBe(initialHeight)
+    await expect(history.scrollHeight).toBeGreaterThan(history.clientHeight)
+    history.scrollTop = history.scrollHeight
+    await expect(history.scrollTop).toBeGreaterThan(0)
+  },
 }
 export const AnswerFeedback: Story = {
   args: {

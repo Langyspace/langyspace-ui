@@ -44,6 +44,7 @@ it('fits the conversation rather than growing or scaling the outer device, retai
   expect(
     screen.getByText('Include one change and one question'),
   ).toBeInTheDocument()
+  expect(container.querySelector('[data-slide-native-scroll]')).toBeNull()
   const body = container.querySelector('[data-message-fit-content]')!
   expect(getComputedStyle(body).transform).toContain('scale(0.5)')
   expect(container.querySelector('[data-device-frame]')).toHaveAttribute(

@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import type { SlideDeckProps, SlideMovementTarget } from './SlideDeck.types'
 import {
+  hasNativeSlideScroll,
   isSlideMovementPending,
   SLIDE_EDITABLE_SELECTOR,
   useSlideGestures,
@@ -263,6 +264,13 @@ export function useSlideNavigation({
     if (
       event.target instanceof Element &&
       event.target.closest(SLIDE_EDITABLE_SELECTOR)
+    )
+      return
+    if (
+      hasNativeSlideScroll(event.target) &&
+      ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(
+        event.key,
+      )
     )
       return
     if (event.key === 'Home' || event.key === 'End') {
