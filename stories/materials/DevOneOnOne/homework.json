@@ -1,0 +1,242 @@
+{
+  "cards": [
+    {
+      "id": "one-on-one-1",
+      "word": "settle in",
+      "translation": "se ambientar",
+      "example": "I’m settling in and getting to know the team",
+      "exampleTranslation": "Estou me ambientando e conhecendo o time",
+      "visualLabel": "settle in",
+      "audioId": "HW.1.front",
+      "backAudioId": "HW.1.back"
+    },
+    {
+      "id": "one-on-one-2",
+      "word": "a contribution",
+      "translation": "uma contribuição",
+      "example": "My contribution was spotting a missing retry test",
+      "exampleTranslation": "Minha contribuição foi perceber que faltava um teste de nova tentativa",
+      "visualLabel": "a contribution",
+      "audioId": "HW.2.front",
+      "backAudioId": "HW.2.back"
+    },
+    {
+      "id": "one-on-one-3",
+      "word": "take ownership",
+      "translation": "assumir a responsabilidade por algo",
+      "example": "I’d like to take ownership of the next review",
+      "exampleTranslation": "Gostaria de assumir a responsabilidade pela próxima revisão",
+      "visualLabel": "take ownership",
+      "audioId": "HW.3.front",
+      "backAudioId": "HW.3.back"
+    },
+    {
+      "id": "one-on-one-4",
+      "word": "workload",
+      "translation": "carga de trabalho",
+      "example": "My workload gets heavier during support shifts",
+      "exampleTranslation": "Minha carga de trabalho aumenta durante os plantões de suporte",
+      "visualLabel": "workload",
+      "audioId": "HW.4.front",
+      "backAudioId": "HW.4.back"
+    },
+    {
+      "id": "one-on-one-5",
+      "word": "room for improvement",
+      "translation": "espaço para melhorar",
+      "example": "There’s room for improvement in how I update support",
+      "exampleTranslation": "Posso melhorar a forma como mantenho o suporte informado",
+      "visualLabel": "room for improvement",
+      "audioId": "HW.5.front",
+      "backAudioId": "HW.5.back"
+    },
+    {
+      "id": "one-on-one-6",
+      "word": "follow up",
+      "translation": "retomar o assunto",
+      "example": "Could we follow up on this after the next release?",
+      "exampleTranslation": "Podemos retomar essa conversa depois do próximo lançamento?",
+      "visualLabel": "follow up",
+      "audioId": "HW.6.front",
+      "backAudioId": "HW.6.back"
+    },
+    {
+      "id": "one-on-one-7",
+      "word": "a one-on-one",
+      "translation": "uma reunião individual",
+      "example": "I brought two things to our one-on-one",
+      "exampleTranslation": "Trouxe dois assuntos para a nossa reunião individual",
+      "visualLabel": "a one-on-one",
+      "audioId": "HW.7.front",
+      "backAudioId": "HW.7.back"
+    },
+    {
+      "id": "one-on-one-8",
+      "word": "a check-in",
+      "translation": "uma conversa de acompanhamento",
+      "example": "Let’s have a quick check-in on Friday",
+      "exampleTranslation": "Vamos ter uma conversa rápida de acompanhamento na sexta?",
+      "visualLabel": "a check-in",
+      "audioId": "HW.8.front",
+      "backAudioId": "HW.8.back"
+    },
+    {
+      "id": "one-on-one-9",
+      "word": "a strength",
+      "translation": "um ponto forte",
+      "example": "Turning a customer report into clear steps is one of my strengths",
+      "exampleTranslation": "Transformar relatos de clientes em passos claros é um dos meus pontos fortes",
+      "visualLabel": "a strength",
+      "audioId": "HW.9.front",
+      "backAudioId": "HW.9.back"
+    },
+    {
+      "id": "one-on-one-10",
+      "word": "an achievement",
+      "translation": "uma realização",
+      "example": "Leading that review was a real achievement for me",
+      "exampleTranslation": "Conduzir aquela revisão foi uma realização importante para mim",
+      "visualLabel": "an achievement",
+      "audioId": "HW.10.front",
+      "backAudioId": "HW.10.back"
+    },
+    {
+      "id": "one-on-one-11",
+      "word": "a development goal",
+      "translation": "um objetivo de desenvolvimento",
+      "example": "My development goal is to lead a review on my own",
+      "exampleTranslation": "Meu objetivo é conduzir uma revisão por conta própria",
+      "visualLabel": "a development goal",
+      "audioId": "HW.11.front",
+      "backAudioId": "HW.11.back"
+    },
+    {
+      "id": "one-on-one-12",
+      "word": "a priority",
+      "translation": "uma prioridade",
+      "example": "Which ticket should be my first priority today?",
+      "exampleTranslation": "Qual chamado devo priorizar hoje?",
+      "visualLabel": "a priority",
+      "audioId": "HW.12.front",
+      "backAudioId": "HW.12.back"
+    },
+    {
+      "id": "one-on-one-13",
+      "word": "a deadline",
+      "translation": "um prazo final",
+      "example": "Can we move the deadline if an urgent ticket comes in?",
+      "exampleTranslation": "Podemos mudar o prazo se aparecer um chamado urgente?",
+      "visualLabel": "a deadline",
+      "audioId": "HW.13.front",
+      "backAudioId": "HW.13.back"
+    },
+    {
+      "id": "one-on-one-14",
+      "word": "ask for feedback",
+      "translation": "pedir feedback",
+      "example": "I’d like to ask for feedback on my last support shift",
+      "exampleTranslation": "Gostaria de pedir feedback sobre meu último plantão",
+      "visualLabel": "ask for feedback",
+      "audioId": "HW.14.front",
+      "backAudioId": "HW.14.back"
+    },
+    {
+      "id": "one-on-one-15",
+      "word": "give an example",
+      "translation": "dar um exemplo",
+      "example": "Could you give an example of an update that came too late?",
+      "exampleTranslation": "Você pode dar um exemplo de uma atualização que chegou tarde?",
+      "visualLabel": "give an example",
+      "audioId": "HW.15.front",
+      "backAudioId": "HW.15.back"
+    },
+    {
+      "id": "one-on-one-16",
+      "word": "raise a concern",
+      "translation": "trazer uma preocupação para a conversa",
+      "example": "I’d like to raise a concern about how priorities are set",
+      "exampleTranslation": "Gostaria de trazer uma preocupação sobre como as prioridades são definidas",
+      "visualLabel": "raise a concern",
+      "audioId": "HW.16.front",
+      "backAudioId": "HW.16.back"
+    },
+    {
+      "id": "one-on-one-17",
+      "word": "ask for support",
+      "translation": "pedir apoio",
+      "example": "I want to ask for support before I lead my first review",
+      "exampleTranslation": "Quero pedir apoio antes de conduzir a minha primeira revisão",
+      "visualLabel": "ask for support",
+      "audioId": "HW.17.front",
+      "backAudioId": "HW.17.back"
+    },
+    {
+      "id": "one-on-one-18",
+      "word": "set aside time",
+      "translation": "reservar um tempo",
+      "example": "Could we set aside time to talk about my progress?",
+      "exampleTranslation": "Podemos reservar um tempo para conversar sobre o meu progresso?",
+      "visualLabel": "set aside time",
+      "audioId": "HW.18.front",
+      "backAudioId": "HW.18.back"
+    },
+    {
+      "id": "one-on-one-19",
+      "word": "agree on a next step",
+      "translation": "combinar o próximo passo",
+      "example": "Let’s agree on a next step before we finish",
+      "exampleTranslation": "Vamos combinar o próximo passo antes de terminar",
+      "visualLabel": "agree on a next step",
+      "audioId": "HW.19.front",
+      "backAudioId": "HW.19.back"
+    },
+    {
+      "id": "one-on-one-20",
+      "word": "keep someone in the loop",
+      "translation": "manter alguém a par",
+      "example": "I’ll keep support in the loop while QA checks the fix",
+      "exampleTranslation": "Vou manter o suporte a par enquanto o QA verifica a correção",
+      "visualLabel": "keep someone in the loop",
+      "audioId": "HW.20.front",
+      "backAudioId": "HW.20.back"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "SH.1",
+      "speakerId": "kim",
+      "displayText": "I’m starting to settle in.",
+      "translation": "Estou começando a me ambientar."
+    },
+    {
+      "id": "SH.2",
+      "speakerId": "owen",
+      "displayText": "One contribution I’m proud of is spotting a gap in our tests.",
+      "translation": "Uma contribuição de que me orgulho foi perceber uma lacuna nos nossos testes."
+    },
+    {
+      "id": "SH.3",
+      "speakerId": "kim",
+      "displayText": "Could you give me a specific example?",
+      "translation": "Você consegue me dar um exemplo concreto?"
+    },
+    {
+      "id": "SH.4",
+      "speakerId": "kim",
+      "displayText": "It would help if we agreed on one priority.",
+      "translation": "Ajudaria se a gente combinasse uma prioridade."
+    },
+    {
+      "id": "SH.5",
+      "speakerId": "priya",
+      "displayText": "I’d like to lead the next review.",
+      "translation": "Gostaria de conduzir a próxima revisão."
+    },
+    {
+      "id": "SH.6",
+      "speakerId": "kim",
+      "displayText": "Could we follow up on this in two weeks?",
+      "translation": "Podemos retomar essa conversa daqui a duas semanas?"
+    }
+  ]
+}

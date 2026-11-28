@@ -1,0 +1,1356 @@
+{
+  "items": [
+    {
+      "id": "V.1",
+      "text": "settle in. I’m starting to settle in.",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "1415e1f151bc2d2264a34c1901aece968e7cbb9573a0c60ed983a1bd5cf1210e",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "existing",
+          "provenance": "stories/materials/Course/audio-provenance81.json",
+          "sha256": "dbf736b6adc95b0c9bb8f34aaa1cbf47edb30aaa747b1b83d795326af42ef47e",
+          "requestId": "ZNuiTtKitv1iFmtui9K5",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "7Q5qASqkqH1hhOsd5vFZ",
+          "sha256": "40215c537b1731a4278ce1254e95ee9e86855c1543d6a0fafce40b76c669d617",
+          "text": "I’m starting to settle in."
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.1.mp3"
+    },
+    {
+      "id": "V.2",
+      "text": "a contribution. One contribution I’m proud of is spotting a gap in our tests.",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "5bc6b46ad7677c46f450e5473e873a25eebe1c78842df486e5d233fb9eb71931",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "uq3LGx1Mz7dTVJg1f93n",
+          "sha256": "baacf81ce0bd15ff201efb57a853f88301d20dac7c10adfd33ec5a3caee5ad5e",
+          "text": "a contribution"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "EhV5LSraU7EllKSHHHuV",
+          "sha256": "9c8568f9c5e167a1c52eeb0934f3b494f35bfd7943259bab2057a9cf3278ac7b",
+          "text": "One contribution I’m proud of is spotting a gap in our tests."
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.2.mp3"
+    },
+    {
+      "id": "V.3",
+      "text": "take ownership. I’d like to take ownership of the next support shift.",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "f6d20095705304662306f39677c7df3ee0a37c1c3abe5c287a57dc73132fd3e0",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "WL5KRTGcByjaBo8j3VA1",
+          "sha256": "1d0faf014ef2a2b048a9f06cd2a1572fe2e2eb5c2685f5292ac000dca47e3ab0",
+          "text": "take ownership"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "0nz5wBnwJd70ixELytRO",
+          "sha256": "986477fdbcbd54a17a07ba3c42486575a0715018a5656af195eb22957443b937",
+          "text": "I’d like to take ownership of the next support shift."
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.3.mp3"
+    },
+    {
+      "id": "V.4",
+      "text": "workload. My workload is manageable until urgent requests come in.",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "0d57ccc82de64f1d6b9cf89db62fb47e8ea705385af4f9a5587fc3c677f07410",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "5P9G8qTgpg8mGF5kWLbl",
+          "sha256": "4ce1826b54f40e4264712e60af21bf6997478f19d4b4a57400c1d46b9ed6691d",
+          "text": "workload"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "vchPyplyO7t8vKBixVvd",
+          "sha256": "9c08d11ea636d0628b89f67dc4bb5352769ee961be8db2996d81205d4c7107ad",
+          "text": "My workload is manageable until urgent requests come in."
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.4.mp3"
+    },
+    {
+      "id": "V.5",
+      "text": "room for improvement. There’s room for improvement in how I share updates.",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "1469bbbc3c4ff912b8c583808e52503253855b5097abc4e52580151dc2b71ebd",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "ECKhMfpFH5CnkbO6Dhdi",
+          "sha256": "5cf35a33d1f9823217cbd33de9940a6637f2a6a6260e8b6bea5a46f81eaaeebf",
+          "text": "room for improvement"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "e0ttfL6qbiVFVwLW9GBS",
+          "sha256": "1cde26d1364e6766839a21ae21371d757723c9dfa5789a2e6bfecbeb4d3e2d23",
+          "text": "There’s room for improvement in how I share updates."
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.5.mp3"
+    },
+    {
+      "id": "V.6",
+      "text": "follow up. Could we follow up on this in two weeks?.",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "a27529d1978f47469cbc20a1f282653808c833c5c1c4b3ed195df18f75c56edb",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "emgvFHTBgqSLwFAxgvn3",
+          "sha256": "57c69bffdac052cf242e378e86dea9f77bd2163b1b686a5ce6c0158bc56281d5",
+          "text": "follow up"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "IYDhAKsfab2OOOEFLIFN",
+          "sha256": "5e2c2b941a0076c4e3155471b87eac46be76f3a4d8ee69ed527a6f9e595e9374",
+          "text": "Could we follow up on this in two weeks?."
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.6.mp3"
+    },
+    {
+      "id": "D.1",
+      "text": "How have your first few weeks working on the portal been?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "58l0aOLSE1uyeTkgCgtf",
+      "sha256": "afa22ba2809fa7354011101e5f7f0cb0c774f9deeb084b4aea0969ca66e35ed5",
+      "file": "assets/audio/D.1.mp3"
+    },
+    {
+      "id": "D.2",
+      "text": "Pretty good. I like reviewing changes together. I’d fixed the double-click issue on the signup form",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "lwRYjsyWVhgHcwwmKwLC",
+      "sha256": "91e1004c65d951d57001be7fb87b88b6883886110d3901c5181fb3168efed5a5",
+      "file": "assets/audio/D.2.mp3"
+    },
+    {
+      "id": "D.3",
+      "text": "What did your teammate ask you to check during the review?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "wTzpo6uLKE8Dg2O4p1kR",
+      "sha256": "b11107dfc46dce8c1d67f7888774350c2b26f2253b8f2b176887e9f8a1e86bdb",
+      "file": "assets/audio/D.3.mp3"
+    },
+    {
+      "id": "D.4",
+      "text": "Whether someone could try again after an error. That’s when I noticed the button was still disabled",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "2Jwi2aYXuwFmhQBcz8sc",
+      "sha256": "74325291343d1ffeac1ee6699cbade5f091ae451a1fc097e796df602f12e350a",
+      "file": "assets/audio/D.4.mp3"
+    },
+    {
+      "id": "D.5",
+      "text": "Their question was helpful. One thing you could do earlier is test how someone gets back on track",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "OI59YjvkK009DC1YzwJX",
+      "sha256": "b1ef3447b1488c5c11b92580b0f17f68b3590f54f1a224404922a1239d2f7dca",
+      "file": "assets/audio/D.5.mp3"
+    },
+    {
+      "id": "D.6",
+      "text": "That makes sense. Next time I’ll try the form again after a failed request before I ask for a review",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "0HIDs1wjLjPjYi0EQxLn",
+      "sha256": "31e10dc2e52bc5dab06688428a943de415c5870200710b6b54b2e42f41849a0b",
+      "file": "assets/audio/D.6.mp3"
+    },
+    {
+      "id": "N.1",
+      "text": "Hey, I’ve put half an hour on the calendar for tomorrow. I’d love to hear how you’re finding the team so far. Could you bring one piece of work you’re proud of? I’d also like to hear about something I could do to make your week easier. We can choose a next step together.",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "K4VZK3II3n0rxTXUbKfX",
+      "sha256": "773e8e489c7a3298bce747d27b0dfd2e355b5d240fc072b18cbee20ef860c6e0",
+      "file": "assets/audio/N.1.mp3"
+    },
+    {
+      "id": "HW.1.front",
+      "text": "settle in",
+      "speaker": "Kim",
+      "source": "existing",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sha256": "dbf736b6adc95b0c9bb8f34aaa1cbf47edb30aaa747b1b83d795326af42ef47e",
+      "requestId": "ZNuiTtKitv1iFmtui9K5",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "file": "assets/audio/HW.1.front.mp3"
+    },
+    {
+      "id": "HW.1.back",
+      "text": "I’m settling in and getting to know the team",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "DDv1dGUy8getYdSuN73u",
+      "sha256": "cb07641bec51f614a69092d2ec495f9d271b29dc5d4b394967a86ebd013b3a45",
+      "file": "assets/audio/HW.1.back.mp3"
+    },
+    {
+      "id": "HW.2.front",
+      "text": "a contribution",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "uq3LGx1Mz7dTVJg1f93n",
+      "sha256": "baacf81ce0bd15ff201efb57a853f88301d20dac7c10adfd33ec5a3caee5ad5e",
+      "file": "assets/audio/HW.2.front.mp3"
+    },
+    {
+      "id": "HW.2.back",
+      "text": "My contribution was spotting a missing retry test",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "EnRp4F6WiX59iRBAHjPP",
+      "sha256": "05a860ff33c9b8e52edbef908409ea7adf51702a3311f9d961795d9586428ec5",
+      "file": "assets/audio/HW.2.back.mp3"
+    },
+    {
+      "id": "HW.3.front",
+      "text": "take ownership",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "WL5KRTGcByjaBo8j3VA1",
+      "sha256": "1d0faf014ef2a2b048a9f06cd2a1572fe2e2eb5c2685f5292ac000dca47e3ab0",
+      "file": "assets/audio/HW.3.front.mp3"
+    },
+    {
+      "id": "HW.3.back",
+      "text": "I’d like to take ownership of the next review",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "6t35tL8XRBNFa94aXhal",
+      "sha256": "9215438d9d161ea6b1b608beede113823f2a26c66d8e4fddcd56b6e34346955e",
+      "file": "assets/audio/HW.3.back.mp3"
+    },
+    {
+      "id": "HW.4.front",
+      "text": "workload",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "5P9G8qTgpg8mGF5kWLbl",
+      "sha256": "4ce1826b54f40e4264712e60af21bf6997478f19d4b4a57400c1d46b9ed6691d",
+      "file": "assets/audio/HW.4.front.mp3"
+    },
+    {
+      "id": "HW.4.back",
+      "text": "My workload gets heavier during support shifts",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "FB8kItDVqAWMwkQgiOnd",
+      "sha256": "95a96eb4712148e33b643f21ab5e8b1e7cc243c0cf13704bfa790529066524e7",
+      "file": "assets/audio/HW.4.back.mp3"
+    },
+    {
+      "id": "HW.5.front",
+      "text": "room for improvement",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ECKhMfpFH5CnkbO6Dhdi",
+      "sha256": "5cf35a33d1f9823217cbd33de9940a6637f2a6a6260e8b6bea5a46f81eaaeebf",
+      "file": "assets/audio/HW.5.front.mp3"
+    },
+    {
+      "id": "HW.5.back",
+      "text": "There’s room for improvement in how I update support",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "kbvE4z5Q7mJcKWIqxgF8",
+      "sha256": "6b379b641ddaad178163362dc4a86ae90ed3903beffc016e2d111d9ad03c76cd",
+      "file": "assets/audio/HW.5.back.mp3"
+    },
+    {
+      "id": "HW.6.front",
+      "text": "follow up",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "emgvFHTBgqSLwFAxgvn3",
+      "sha256": "57c69bffdac052cf242e378e86dea9f77bd2163b1b686a5ce6c0158bc56281d5",
+      "file": "assets/audio/HW.6.front.mp3"
+    },
+    {
+      "id": "HW.6.back",
+      "text": "Could we follow up on this after the next release?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "XxBV4M6nTiDJQ9k5N434",
+      "sha256": "65bc222ef25ba7876f1a99f846a38f4e26ded32233e79e6d2ba3c5a46c1d2194",
+      "file": "assets/audio/HW.6.back.mp3"
+    },
+    {
+      "id": "HW.7.front",
+      "text": "a one-on-one",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "CIWJe559nzHUTafvaMrY",
+      "sha256": "d2ae57e56a15e3fe5911493ded3ab7e681ea7e97539133cc46ef44451b917946",
+      "file": "assets/audio/HW.7.front.mp3"
+    },
+    {
+      "id": "HW.7.back",
+      "text": "I brought two things to our one-on-one",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "xeHXecF41geHgd21eXhw",
+      "sha256": "2879ab833c62549fe79af6c0b7e0a4a176883eecb2774bdd06444d20b300405a",
+      "file": "assets/audio/HW.7.back.mp3"
+    },
+    {
+      "id": "HW.8.front",
+      "text": "a check-in",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "WFq7JaqwGGnwiC9PFyjY",
+      "sha256": "22dfdb3390d3172113ef154a1f1063ef19f777d6048f0c0a6f0dc4b2530cae2f",
+      "file": "assets/audio/HW.8.front.mp3"
+    },
+    {
+      "id": "HW.8.back",
+      "text": "Let’s have a quick check-in on Friday",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "SVLazqHcXxeHJ7Jet5Fn",
+      "sha256": "9e1c20d7198efe30028c31fa01188459b6a5c5b96ebb68ac5e487af811108f05",
+      "file": "assets/audio/HW.8.back.mp3"
+    },
+    {
+      "id": "HW.9.front",
+      "text": "a strength",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "6PLrQd0fKAvnygGu2VvP",
+      "sha256": "9020a14da59598058484ce470e79df929ed96b6889c73cf0851b71a75a7bf032",
+      "file": "assets/audio/HW.9.front.mp3"
+    },
+    {
+      "id": "HW.9.back",
+      "text": "Turning a customer report into clear steps is one of my strengths",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "k5AySi8D02FLBiYdPhfD",
+      "sha256": "031a38386b423da268e60563c52ed5b0fde675e96e9c319d0b3b62d006346664",
+      "file": "assets/audio/HW.9.back.mp3"
+    },
+    {
+      "id": "HW.10.front",
+      "text": "an achievement",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "MbD1k0nk5YCO7MiT2Jes",
+      "sha256": "2dace182afcaf2fd27e0f54e5beb574e5cedc42dfdf46be40b503ac481bea6c4",
+      "file": "assets/audio/HW.10.front.mp3"
+    },
+    {
+      "id": "HW.10.back",
+      "text": "Leading that review was a real achievement for me",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "tr8NQ5vSa6GbP9l2AZIQ",
+      "sha256": "effed0ea5e8e106a5412b2e058fb78cb4de7ad5ff58e42e20e971aad431775aa",
+      "file": "assets/audio/HW.10.back.mp3"
+    },
+    {
+      "id": "HW.11.front",
+      "text": "a development goal",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "Pox87AiZxJCEUOxExU49",
+      "sha256": "8027f2eaa8a461096ebe7168fc9f0c091ed57dac9990d06e3adcbd09087ac3b7",
+      "file": "assets/audio/HW.11.front.mp3"
+    },
+    {
+      "id": "HW.11.back",
+      "text": "My development goal is to lead a review on my own",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "FumDlfR5OazSBVgRip0s",
+      "sha256": "a7f1792da1dd7e62fc58ecb7534d8adc54ae949b53cbd0e4b4c861872a2b22c1",
+      "file": "assets/audio/HW.11.back.mp3"
+    },
+    {
+      "id": "HW.12.front",
+      "text": "a priority",
+      "speaker": "Kim",
+      "source": "existing",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sha256": "6785b3c7071daf75700e2eb08911645d16b7090b87190637d74f92a146ac586b",
+      "requestId": "OhvfzRtSos1oikOYP6Ux",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "file": "assets/audio/HW.12.front.mp3"
+    },
+    {
+      "id": "HW.12.back",
+      "text": "Which ticket should be my first priority today?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "uwa5IQHY3ufndILA3wAP",
+      "sha256": "4a3d73d8b98b6afacbb94e4a7afdc6fb81876a0428f04b9c222b88554a52d1b0",
+      "file": "assets/audio/HW.12.back.mp3"
+    },
+    {
+      "id": "HW.13.front",
+      "text": "a deadline",
+      "speaker": "Kim",
+      "source": "existing",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sha256": "68e1194f57dffb53f0e9c85a6ae1c8e4e1572362a02d522e4562b7bc1e83442b",
+      "requestId": "gWlKXDrptHJSmAhbATta",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "file": "assets/audio/HW.13.front.mp3"
+    },
+    {
+      "id": "HW.13.back",
+      "text": "Can we move the deadline if an urgent ticket comes in?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "yHcXGgnEJ5K2KjJmi0NQ",
+      "sha256": "124bc5ed90b8d567201c957280c7a84fa802e4b1c535b95d630b5d78a2faa3c0",
+      "file": "assets/audio/HW.13.back.mp3"
+    },
+    {
+      "id": "HW.14.front",
+      "text": "ask for feedback",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "lQYD8GXK34yvmqW7givF",
+      "sha256": "82233b223ea3030a3d5ffff86f394bf09b4641c6eb1fa926b53373f2e3e58ead",
+      "file": "assets/audio/HW.14.front.mp3"
+    },
+    {
+      "id": "HW.14.back",
+      "text": "I’d like to ask for feedback on my last support shift",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "DXWLRj1gjHnS1anTpjki",
+      "sha256": "75d26bbd320d4d8d7ea09c5306a3732c8ce5b1c64c36f64c6db046abcb855e18",
+      "file": "assets/audio/HW.14.back.mp3"
+    },
+    {
+      "id": "HW.15.front",
+      "text": "give an example",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ZOc4QrbfyYPFSQtwXoMb",
+      "sha256": "9edf91ef62d20970adc368555483c4b55f14b9748d17958b9df7f01f97799794",
+      "file": "assets/audio/HW.15.front.mp3"
+    },
+    {
+      "id": "HW.15.back",
+      "text": "Could you give an example of an update that came too late?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ET4BzoYwkT2ioa7mAz8l",
+      "sha256": "79efe9c97e0a16fe614abec804051df30b4e8e0c3d53e00c62044c7789bb39c7",
+      "file": "assets/audio/HW.15.back.mp3"
+    },
+    {
+      "id": "HW.16.front",
+      "text": "raise a concern",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "jSs8BdoyvUywNniiRTXI",
+      "sha256": "a39731dbf276b483cbd4eead527d3261840cc12361f50aae7dbf42e204efd6fc",
+      "file": "assets/audio/HW.16.front.mp3"
+    },
+    {
+      "id": "HW.16.back",
+      "text": "I’d like to raise a concern about how priorities are set",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "h0HcLrBeIoPEtfQKNPR4",
+      "sha256": "0e31e7321a486a8be2702ebe0d7c3a7ff941a09f7605b2877bfdd360cb81193c",
+      "file": "assets/audio/HW.16.back.mp3"
+    },
+    {
+      "id": "HW.17.front",
+      "text": "ask for support",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "jzHnMjD2Zjrm0VFYkv0m",
+      "sha256": "c458291073fefd55f07ad944eb9e5161c1dcec0900a00f0ce4d93e26be5b2032",
+      "file": "assets/audio/HW.17.front.mp3"
+    },
+    {
+      "id": "HW.17.back",
+      "text": "I want to ask for support before I lead my first review",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "dTNQghWz4a3ZtFRDhDxy",
+      "sha256": "52c7e271e9636075370f975319bcc71fed6ff15f61be59089fe004036249d6b1",
+      "file": "assets/audio/HW.17.back.mp3"
+    },
+    {
+      "id": "HW.18.front",
+      "text": "set aside time",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ZnyuWhZSEqDN5lE1c839",
+      "sha256": "42ac39e3690b94def17e6ad87ce1013e98ce5dc1503ad41c70ac7f9265b053ba",
+      "file": "assets/audio/HW.18.front.mp3"
+    },
+    {
+      "id": "HW.18.back",
+      "text": "Could we set aside time to talk about my progress?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ZcGqSlzgi79l31d8ZGIj",
+      "sha256": "06406489788be86d2b803fed1c376669631337463a7e31dd76c6b6945271b9e0",
+      "file": "assets/audio/HW.18.back.mp3"
+    },
+    {
+      "id": "HW.19.front",
+      "text": "agree on a next step",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "iCQ7x6Z2JJjjJgKmySmI",
+      "sha256": "de62579af9e9e1092fdee38def9780d7e000439c7d89799c4ea37fd0bfcb5934",
+      "file": "assets/audio/HW.19.front.mp3"
+    },
+    {
+      "id": "HW.19.back",
+      "text": "Let’s agree on a next step before we finish",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "64ECNM8AbaOJzwAZUcPc",
+      "sha256": "c723971c6aa6f0a713897b90c73ec1a17c2778aabd2f4512a67b849a0607126b",
+      "file": "assets/audio/HW.19.back.mp3"
+    },
+    {
+      "id": "HW.20.front",
+      "text": "keep someone in the loop",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "YSOUq2HOoJqWSH4W8yh8",
+      "sha256": "93dacbe74cfae5368bece049d22e695d106c9df6e4893e886851160bfb2a47a9",
+      "file": "assets/audio/HW.20.front.mp3"
+    },
+    {
+      "id": "HW.20.back",
+      "text": "I’ll keep support in the loop while QA checks the fix",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "JT1KURO5gVuKMPTTw7dl",
+      "sha256": "9efbbae6f104a3cb28031708c02f7b8f8f9b80990058e0b683f51a506c146ef1",
+      "file": "assets/audio/HW.20.back.mp3"
+    },
+    {
+      "id": "SH.1",
+      "text": "I’m starting to settle in.",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "7Q5qASqkqH1hhOsd5vFZ",
+      "sha256": "40215c537b1731a4278ce1254e95ee9e86855c1543d6a0fafce40b76c669d617",
+      "file": "assets/audio/SH.1.mp3"
+    },
+    {
+      "id": "SH.2",
+      "text": "One contribution I’m proud of is spotting a gap in our tests.",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "FiNrgyfgUtSyKvy790pP",
+      "sha256": "4a8539a775baef32278f099a5f475a6a774c12f81073a77192cbb9b933cbd560",
+      "file": "assets/audio/SH.2.mp3"
+    },
+    {
+      "id": "SH.3",
+      "text": "Could you give me a specific example?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "fLU06fPPpCeITl5m92Dc",
+      "sha256": "64c31bd5506baf081b631c1ef6e5973c9414fbad5d35c98e50bbf89c4bee204c",
+      "file": "assets/audio/SH.3.mp3"
+    },
+    {
+      "id": "SH.4",
+      "text": "It would help if we agreed on one priority.",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "Mrmj9asH8dhy54Jy2rYR",
+      "sha256": "4035e1e05f01033bb5d72a97f699b69171adae178fa78ae4ef7de6c85a3d81d0",
+      "file": "assets/audio/SH.4.mp3"
+    },
+    {
+      "id": "SH.5",
+      "text": "I’d like to lead the next review.",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "qqXAYIHlelF1cKSfqA6T",
+      "sha256": "76788cda88d9007d1777d40ee73e95258c371e342dbb8b96d785171913c3afc0",
+      "file": "assets/audio/SH.5.mp3"
+    },
+    {
+      "id": "SH.6",
+      "text": "Could we follow up on this in two weeks?.",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "IYDhAKsfab2OOOEFLIFN",
+      "sha256": "5e2c2b941a0076c4e3155471b87eac46be76f3a4d8ee69ed527a6f9e595e9374",
+      "file": "assets/audio/SH.6.mp3"
+    },
+    {
+      "id": "CALL.1",
+      "text": "How are you finding the team so far?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "vGYZhWUFRIxW0cZH1dHK",
+      "sha256": "716ca120ab019458d35d174cc1bb17407e2a7a26d80b5cc434802501d5783310",
+      "file": "assets/audio/CALL.1.mp3"
+    },
+    {
+      "id": "CALL.2",
+      "text": "What happened this week that made you feel that way?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "t4sgg55dXXKo0i4qAmQQ",
+      "sha256": "d15010d207bd4316e380bd23ef17d5693e9b8c1a9e0322a5dfc931bf16a867fa",
+      "file": "assets/audio/CALL.2.mp3"
+    },
+    {
+      "id": "CALL.3",
+      "text": "Which part of the week was hardest?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "7Yk2mGtvtFBzg8Vb2x32",
+      "sha256": "6969a422cf38900e0622fb5a8f86b1de44f7cd8bfdf8773b735f00a8c93e0634",
+      "file": "assets/audio/CALL.3.mp3"
+    },
+    {
+      "id": "CALL.4",
+      "text": "What should we make sure we keep doing?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "nsYFuvE0KCjNf9yIqJud",
+      "sha256": "f525aa16afd44a97eead3a1000881db973e9c3d7e9eeec8d6de2ac0b74048809",
+      "file": "assets/audio/CALL.4.mp3"
+    },
+    {
+      "id": "CALL.5",
+      "text": "What would help on a day like that?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "p0OA6vaB0bNl4tQf1lyc",
+      "sha256": "a3c17ad964df3746feef87bb3807c681bced785aa898e39c85b346549fa615ad",
+      "file": "assets/audio/CALL.5.mp3"
+    },
+    {
+      "id": "CALL.6",
+      "text": "Imagine your first week on the portal. Which part would feel easiest or hardest for you?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "HpoUbtCI6oSi2Seqi2UW",
+      "sha256": "5c4df69320eaf4e03d043468d1e76531bd2bcabadf3529cafae5f20524e4ea9c",
+      "file": "assets/audio/CALL.6.mp3"
+    }
+  ]
+}
