@@ -115,13 +115,13 @@ export function DevSupportLesson({
       label: 'Choose and explain',
       content: oral(
         'Choose and explain',
-        'Choose your first ticket and tell Niamh what you need to find out',
+        'Read the three support tickets. Tell your teacher which one you’d handle first and why',
         <TicketQueue />,
         <DevOralReply
-          opening="Which report would you pick up first, and why?"
-          cue="Choose a ticket and ask for one missing detail"
-          hint="Who can still use the portal? What detail is missing?"
-          example="I’d start with #241 because the customer is locked out. For #242, I’d ask what happened right after she typed her email"
+          opening="Which ticket would you take first, and why?"
+          cue="I’d start with ticket … because …"
+          hint="Think about who’s locked out and who can still use the portal"
+          example="I’d start with ticket 241 because the customer is locked out. The dashboard heading can wait"
         />,
       ),
     },

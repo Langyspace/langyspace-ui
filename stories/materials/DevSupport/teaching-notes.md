@@ -6,7 +6,7 @@ Guia da professora para o plantão de 50 minutos. A aluna toma as decisões e fa
 | --- | --- | --- |
 | 1 · A day on support | 1 min | A aluna assume o plantão de um portal. Ruby cuida da recuperação de senha e Niamh faz QA. |
 | 2 · Name the pictures | 4 min | A aluna escolhe duas situações e tenta descrevê-las. Clique no cartão para conferir a expressão e ouvir o exemplo. Se travar, pergunte “What is the person trying to find out?” |
-| 3 · Choose and explain | 3 min | Como Niamh, aceite qualquer prioridade justificada. Se agrupar os dois bloqueios, pergunte “What would you ask before treating them as the same bug?” Se começar pelo título desalinhado, pergunte “What would you tell the customers who are locked out while they wait?” Encerre com “I can call the first customer now”. |
+| 3 · Choose and explain | 3 min | Peça à aluna que escolha qual dos três chamados atenderia primeiro. Aceite qualquer escolha que ela justifique com base no relato do cliente. Se ela disser só o número, pergunte “How is this affecting the customer?” |
 | 4 · Practise the conversation | 5 min | A aluna interpreta Ruby na primeira leitura. Troquem os papéis e usem as três perguntas para recuperar os fatos. O segundo chamado ainda carece de evidência. |
 | 5 · Listen and answer | 4 min | Toque a mensagem de Niamh. Dê tempo para a aluna identificar aparelho, navegador, problema e saída temporária antes da transcrição. |
 | 6 · Walk Ruby through the issue | 5 min | Toque uma fala de Ruby, deixe a aluna responder e só então avance. Se ela fechar o teclado cedo, diga “That sends the link. What should I leave open to reproduce the problem?” Se os passos forem vagos, pergunte “Should I leave the keyboard open?” |
