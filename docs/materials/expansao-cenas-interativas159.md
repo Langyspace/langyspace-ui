@@ -1,6 +1,6 @@
 # Expansão das cenas interativas — proposta159
 
-Revisão da estrutura e dos objetivos das 60 aulas A1–C1, com os sete extras/experimentais considerados para reaproveitamento. Fonte local após a revisão158; não é auditoria de render nem comprovação de publicação. As propostas abaixo orientam a expansão. Os três primeiros pilotos foram implementados localmente na revisão160; os demais continuam planejados. Inventário por aula em `outputs/scene-opportunities159/inventory.json` do chat.
+Revisão da estrutura e dos objetivos das 60 aulas A1–C1, com os sete extras/experimentais considerados para reaproveitamento. Fonte local após a revisão158; não é auditoria de render nem comprovação de publicação. As propostas abaixo orientam a expansão. Os três primeiros pilotos foram implementados localmente na revisão160, e as prioridades4–6 na revisão161; os demais continuam planejados. Inventário por aula em `outputs/scene-opportunities159/inventory.json` do chat.
 
 ## Dinâmica comum
 
@@ -52,6 +52,7 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 ### 4. B2.06 — Get your phone ready for the trip
 
+- **Status161:** implementado localmente em `s_mission` e `s_reply`, reutilizando a mesma cena e três áreas. O pedido de empréstimo e a estimativa anterior continuam incertos antes da escuta; fitted/testing, sábado5, empréstimo sexta4 e preço$80 ficam explícitos depois.
 - **Encaixe:** `s_mission`, hoje “Get the service sorted” com acordo textual.
 - **Cena:** balcão de assistência, atendente visível, telefone em reparo e telefone temporário. Peça recebida, instalação e teste precisam de estados nativos consultáveis, não de uma imagem que finja comprovar conclusão técnica.
 - **Subtítulo:** “Explain what you need before your trip, check the repair status and agree on a backup”
@@ -61,6 +62,7 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 ### 5. C1.04 — Make the shared space work for both of you
 
+- **Status161:** implementado localmente em `s_mission` e `s_reply`, com quatro áreas: concentração, chamada, cômodo menor e fones. A mensagem continua sendo a fonte dos horários e da exceção; os apoios foram compactados para preservar o título.
 - **Encaixe:** `s_mission`, hoje “Agree on a boundary” com três fatos textuais.
 - **Cena:** casa compartilhada: uma pessoa precisa se concentrar e outra conversa com a família; cômodo menor e fones são alternativas visíveis. O horário e o fuso da família vêm de informação curta, não de estereótipos visuais.
 - **Subtítulo:** “Protect quiet working time while keeping family calls possible, then agree on an exception”
@@ -70,6 +72,7 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 ### 6. A1.08 / B2.10 — Resolve the room problem
 
+- **Status161:** duas cenas adaptadas ao nível. A1.08 `s_mission` mantém as escolhas de chuveiro/luz e o pedido de toalhas, com recepcionista visível. B2.10 `s_mission`/`s_reply` mostram quarto junto ao elevador, alternativa, primeira oferta e malas; disponibilidade/manutenção continuam a confirmar no momento correto.
 - **Encaixe A1.08:** “Can you help me?” já possui imagens de problemas do quarto; ampliar esse apoio para uma situação de atendimento com a recepcionista visível. Não tratar as imagens atuais como ausentes.
 - **Encaixe B2.10:** `s_mission`, “Reach a workable solution”, hoje apoiada em fatos textuais.
 - **Cena:** quarto com o problema e recepção com atendente; poucas áreas grandes. Em B2, localização em relação ao elevador, alternativa de quarto e horário de disponibilidade são informações consultáveis. Não afirmar que uma foto comprova silêncio.
@@ -129,4 +132,4 @@ Em B2/C1, a dificuldade não vem de objetos minúsculos, texto abundante ou adiv
 
 Começar por **B1.11, B2.04 e C1.12**: identificação/descritivo, investigação com incerteza e decisão entre interesses. São três usos distintos da imagem, em vez de reproduzir a loja em todos os níveis. Em cada piloto, validar a missão oral e as evidências disponíveis antes de ampliar a geração. Reusar áudio e imagens válidos; novos personagens de apoio não recebem biografias permanentes por conveniência da cena.
 
-Status159: proposta e guideline. Atualização160: B1.11, B2.04 e C1.12 implementados na prévia local, com duas imagens novas e uma reutilizada; revisão humana pendente. Os outros seis encaixes prioritários e a segunda rodada continuam como propostas. Detalhes em [pilotos160](../epics/scene-expansion160/plan.md); nenhuma publicação nesta etapa.
+Status159: proposta e guideline. Atualizações160/161: seis prioridades implementadas localmente em sete aulas, com seis imagens novas e uma reutilizada; revisão humana pendente. A1.10, A2.05, C1.09 e a segunda rodada continuam como propostas. Detalhes em [pilotos160](../epics/scene-expansion160/plan.md) e [segundo lote161](../epics/scene-expansion161/plan.md); nenhuma publicação nesta etapa.

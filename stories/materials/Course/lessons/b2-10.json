@@ -387,8 +387,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Reach a workable solution",
-      "instruction": "Explain the problem and negotiate a solution that helps",
+      "title": "Negotiate a room away from the lift",
+      "instruction": "Explain what keeps waking you, why it matters and which alternative would solve the problem",
       "minutes": 4,
       "eyebrow": "Speaking task"
     },
@@ -432,8 +432,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Accept with a check, or propose an alternative",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Check the offer before moving rooms",
+      "instruction": "Decide whether the new offer meets your need and confirm the maintenance check before accepting",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -499,84 +499,164 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "facts",
-      "title": "Fact, impact, request",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Problem",
-          "value": "Lift noise · repeated waking"
-        },
-        {
-          "id": "1",
-          "label": "Impact",
-          "value": "Needs sleep before early presentation"
-        },
-        {
-          "id": "2",
-          "label": "Request",
-          "value": "Quiet room away from lift"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "How would you describe the problem specifically?",
-          "hint": "It’s … that keeps …"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "What is the impact on your plans?",
-          "hint": "I need … because …"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "What outcome would you request?",
-          "hint": "What I need is …, rather than …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Fact, impact, request"
+      "type": "scene-choice",
+      "title": "A proportionate room-change request",
+      "image": "b2-10-scene161",
+      "questions": [],
+      "scene": {
+        "alt": "Receptionist Ana listens to guest Kim at a hotel counter; one room door is beside the lift and another is farther along the corridor; a small envelope and suitcase are visible",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "room",
+            "label": "Room beside the lift",
+            "summary": "Noise",
+            "example": "Lift noise repeatedly wakes you",
+            "prompt": "",
+            "xPercent": 75.5,
+            "yPercent": 53.0,
+            "targetBounds": {
+              "xPercent": 70,
+              "yPercent": 26,
+              "widthPercent": 11,
+              "heightPercent": 54
+            },
+            "hint": "It was … that … / What I need is …",
+            "answer": "It was the lift that woke me. What I need is a room away from it"
+          },
+          {
+            "id": "alternative",
+            "label": "Other room",
+            "summary": "Request",
+            "example": "Availability, quiet and readiness are unconfirmed",
+            "prompt": "",
+            "xPercent": 94.0,
+            "yPercent": 52.0,
+            "targetBounds": {
+              "xPercent": 91,
+              "yPercent": 36,
+              "widthPercent": 6,
+              "heightPercent": 32
+            },
+            "hint": "Could you confirm whether … and when …?",
+            "answer": "Could you confirm when this room would be ready and whether it would solve the lift-noise problem?"
+          },
+          {
+            "id": "earplugs",
+            "label": "Earplug offer",
+            "summary": "First response",
+            "example": "Earplugs have been offered; the room-change request is unresolved",
+            "prompt": "",
+            "xPercent": 31.5,
+            "yPercent": 70.0,
+            "targetBounds": {
+              "xPercent": 27.5,
+              "yPercent": 67,
+              "widthPercent": 8,
+              "heightPercent": 6
+            },
+            "hint": "Thank you, but what I need is … because …",
+            "answer": "Thank you for offering earplugs, but what I need is a quiet room. I have an early presentation and need to sleep"
+          },
+          {
+            "id": "bags",
+            "label": "Your bags",
+            "summary": "Practical detail",
+            "example": "A move also needs a confirmed time and arrangement",
+            "prompt": "",
+            "xPercent": 52.5,
+            "yPercent": 86.0,
+            "targetBounds": {
+              "xPercent": 46.5,
+              "yPercent": 72,
+              "widthPercent": 12,
+              "heightPercent": 28
+            },
+            "hint": "Before I move, could you …?",
+            "answer": "Before I move, could you confirm the room, the timing and how we would move the bags?"
+          }
+        ]
+      }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The new offer",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Room",
-          "value": "Quiet side · away from lift · no extra charge"
-        },
-        {
-          "id": "1",
-          "label": "Ready",
-          "value": "9 pm · help moving bags"
-        },
-        {
-          "id": "2",
-          "label": "Unknown",
-          "value": "Nearby maintenance tonight"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Which part of the offer meets your need?",
-          "hint": "The … addresses …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What condition would you attach to accepting?",
-          "hint": "I’d accept provided …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How would you ask for confirmation of the move?",
-          "hint": "Could you confirm … before …?"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "The new offer"
+      "type": "scene-choice",
+      "title": "The offer and the remaining uncertainty",
+      "image": "b2-10-scene161",
+      "questions": [],
+      "scene": {
+        "alt": "Receptionist Ana listens to guest Kim at a hotel counter; one room door is beside the lift and another is farther along the corridor; a small envelope and suitcase are visible",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "room",
+            "label": "Room beside the lift",
+            "summary": "Noise",
+            "example": "Need sleep before an early presentation",
+            "prompt": "",
+            "xPercent": 75.5,
+            "yPercent": 53.0,
+            "targetBounds": {
+              "xPercent": 70,
+              "yPercent": 26,
+              "widthPercent": 11,
+              "heightPercent": 54
+            },
+            "hint": "The change addresses …, but …",
+            "answer": "The change addresses the lift noise, but could nearby maintenance still disturb my sleep?"
+          },
+          {
+            "id": "alternative",
+            "label": "Other room",
+            "summary": "9 pm",
+            "example": "Quiet side, away from lift; no extra room charge",
+            "prompt": "",
+            "xPercent": 94.0,
+            "yPercent": 52.0,
+            "targetBounds": {
+              "xPercent": 91,
+              "yPercent": 36,
+              "widthPercent": 6,
+              "heightPercent": 32
+            },
+            "hint": "I’d accept provided … / Could you confirm …?",
+            "answer": "I’d accept the room at nine, provided you confirm that maintenance won’t disturb my sleep"
+          },
+          {
+            "id": "earplugs",
+            "label": "Earplug offer",
+            "summary": "Original offer",
+            "example": "The new room offer still needs a maintenance check",
+            "prompt": "",
+            "xPercent": 31.5,
+            "yPercent": 70.0,
+            "targetBounds": {
+              "xPercent": 27.5,
+              "yPercent": 67,
+              "widthPercent": 8,
+              "heightPercent": 6
+            },
+            "hint": "What matters now is … rather than …",
+            "answer": "What matters now is confirming that the room change solves the noise problem, rather than relying on earplugs alone"
+          },
+          {
+            "id": "bags",
+            "label": "Your bags",
+            "summary": "Help offered",
+            "example": "Reception can help move the bags at the agreed time",
+            "prompt": "",
+            "xPercent": 52.5,
+            "yPercent": 86.0,
+            "targetBounds": {
+              "xPercent": 46.5,
+              "yPercent": 72,
+              "widthPercent": 12,
+              "heightPercent": 28
+            },
+            "hint": "Please confirm … before …",
+            "answer": "Please confirm the maintenance check before the move, and arrange help with the bags when the room is ready at nine"
+          }
+        ]
+      }
     },
     "s_personal": {
       "type": "facts",

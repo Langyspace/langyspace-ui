@@ -4,11 +4,22 @@ import { CourseActivity } from '../../../stories/materials/Course/CourseActivity
 import party from '../../../stories/materials/Course/lessons/b1-11.json'
 import clues from '../../../stories/materials/Course/lessons/b2-04.json'
 import checkout from '../../../stories/materials/Course/lessons/c1-12.json'
+import repair from '../../../stories/materials/Course/lessons/b2-06.json'
+import home from '../../../stories/materials/Course/lessons/c1-04.json'
+import hotel from '../../../stories/materials/Course/lessons/a1-08.json'
+import quietRoom from '../../../stories/materials/Course/lessons/b2-10.json'
 
 it.each([
   ['party', party.activities.s_mission],
   ['clues', clues.activities.s_mission],
   ['checkout', checkout.activities.s_reply],
+  ['repair before listening', repair.activities.s_mission],
+  ['repair after listening', repair.activities.s_reply],
+  ['shared home before listening', home.activities.s_mission],
+  ['shared home after listening', home.activities.s_reply],
+  ['hotel request', hotel.activities.s_mission],
+  ['room change before listening', quietRoom.activities.s_mission],
+  ['room change after listening', quietRoom.activities.s_reply],
 ] as const)(
   'keeps the evidence available while revealing optional language in the %s scene',
   (_, activity) => {

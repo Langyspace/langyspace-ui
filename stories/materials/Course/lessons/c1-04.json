@@ -402,8 +402,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Agree on a boundary",
-      "instruction": "Raise the issue and try to agree on a workable boundary",
+      "title": "Make the shared space work for both of you",
+      "instruction": "Explain the impact of the calls, protect concentration time and agree how to handle exceptions",
       "minutes": 4,
       "eyebrow": "Speaking task"
     },
@@ -447,8 +447,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Confirm the workable boundary",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Confirm the shared-room agreement",
+      "instruction": "Test whether the offer protects both needs, confirm the urgent-call exception and agree how to review it",
       "minutes": 2,
       "eyebrow": "Your turn"
     },
@@ -514,84 +514,164 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "facts",
-      "title": "Two needs in a shared space",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Person A",
-          "value": "Predictable quiet for evening home work"
-        },
-        {
-          "id": "1",
-          "label": "Person B",
-          "value": "Family calls across time zones"
-        },
-        {
-          "id": "2",
-          "label": "Possible adjustment",
-          "value": "Smaller room · headphones · an exception process"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "How would you open the discussion without assigning motives?",
-          "hint": "I’ve noticed …, which makes … difficult"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "What accommodation would you request?",
-          "hint": "I’d rather we … while still allowing …"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "What would count as an agreed exception?",
-          "hint": "If …, please … so that …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Two needs in a shared space"
+      "type": "scene-choice",
+      "title": "Two needs in one shared room",
+      "image": "c1-04-scene161",
+      "questions": [],
+      "scene": {
+        "alt": "Ana is working at a laptop in a shared room while Kim makes a phone call; an open doorway leads to a smaller room, and blue headphones lie on the foreground table",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "work",
+            "label": "Concentration",
+            "summary": "Need",
+            "example": "Predictable quiet for evening work",
+            "prompt": "",
+            "xPercent": 21.0,
+            "yPercent": 58.5,
+            "targetBounds": {
+              "xPercent": 3,
+              "yPercent": 19,
+              "widthPercent": 36,
+              "heightPercent": 79
+            },
+            "hint": "I’ve noticed …, which makes … difficult",
+            "answer": "I’d rather we agreed on quiet hours so I can plan focused work"
+          },
+          {
+            "id": "call",
+            "label": "Family calls",
+            "summary": "Need",
+            "example": "Family calls across time zones",
+            "prompt": "",
+            "xPercent": 84.5,
+            "yPercent": 60.5,
+            "targetBounds": {
+              "xPercent": 72,
+              "yPercent": 22,
+              "widthPercent": 25,
+              "heightPercent": 77
+            },
+            "hint": "I understand … / Could we … while …?",
+            "answer": "I understand the time difference. How could we protect both needs?"
+          },
+          {
+            "id": "room",
+            "label": "Smaller room",
+            "summary": "Option",
+            "example": "Sound between rooms is untested",
+            "prompt": "",
+            "xPercent": 55.5,
+            "yPercent": 54.5,
+            "targetBounds": {
+              "xPercent": 47,
+              "yPercent": 32,
+              "widthPercent": 17,
+              "heightPercent": 45
+            },
+            "hint": "I’d rather we tried … before …",
+            "answer": "I’d rather we tried this room and reviewed it if sound still carried"
+          },
+          {
+            "id": "headphones",
+            "label": "Headphones",
+            "summary": "Possible adjustment",
+            "example": "Headphones do not remove the speaker’s voice",
+            "prompt": "",
+            "xPercent": 49.5,
+            "yPercent": 89.5,
+            "targetBounds": {
+              "xPercent": 41,
+              "yPercent": 82,
+              "widthPercent": 17,
+              "heightPercent": 15
+            },
+            "hint": "Would you mind …? / If an urgent call …",
+            "answer": "Would you mind using headphones in the smaller room? If an urgent call comes in during the quiet period, could we agree how to let each other know?"
+          }
+        ]
+      }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "What is and isn’t agreed",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Regular arrangement",
-          "value": "Small room · headphones · calls before 10:30"
-        },
-        {
-          "id": "1",
-          "label": "Quiet period",
-          "value": "Shared room after 9"
-        },
-        {
-          "id": "2",
-          "label": "Condition",
-          "value": "Urgent exceptions · send a message"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Does the offer protect the concentration time you need?",
-          "hint": "It addresses …, provided …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "How would you confirm the urgent-call exception?",
-          "hint": "For an urgent call, we’d agree to …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What review would you suggest if the arrangement doesn’t work?",
-          "hint": "If sound still …, let’s review … rather than …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "What is and isn’t agreed"
+      "type": "scene-choice",
+      "title": "A proposed agreement to check",
+      "image": "c1-04-scene161",
+      "questions": [],
+      "scene": {
+        "alt": "Ana is working at a laptop in a shared room while Kim makes a phone call; an open doorway leads to a smaller room, and blue headphones lie on the foreground table",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "work",
+            "label": "Concentration",
+            "summary": "Quiet period",
+            "example": "Quiet after 9 pm; urgent exceptions",
+            "prompt": "",
+            "xPercent": 21.0,
+            "yPercent": 58.5,
+            "targetBounds": {
+              "xPercent": 3,
+              "yPercent": 19,
+              "widthPercent": 36,
+              "heightPercent": 79
+            },
+            "hint": "That addresses …, provided …",
+            "answer": "That works, provided urgent calls stay brief and you message me"
+          },
+          {
+            "id": "call",
+            "label": "Family calls",
+            "summary": "Arrangement",
+            "example": "Before 10:30 pm; smaller room and headphones",
+            "prompt": "",
+            "xPercent": 84.5,
+            "yPercent": 60.5,
+            "targetBounds": {
+              "xPercent": 72,
+              "yPercent": 22,
+              "widthPercent": 25,
+              "heightPercent": 77
+            },
+            "hint": "The arrangement allows … while …",
+            "answer": "That keeps family calls possible while protecting the shared room after nine"
+          },
+          {
+            "id": "room",
+            "label": "Smaller room",
+            "summary": "Review",
+            "example": "If sound still carries, review the room arrangement",
+            "prompt": "",
+            "xPercent": 55.5,
+            "yPercent": 54.5,
+            "targetBounds": {
+              "xPercent": 47,
+              "yPercent": 32,
+              "widthPercent": 17,
+              "heightPercent": 45
+            },
+            "hint": "If …, let’s review … rather than …",
+            "answer": "If sound still carries, let’s review the rooms rather than judge either person’s consideration"
+          },
+          {
+            "id": "headphones",
+            "label": "Headphones",
+            "summary": "Part of the offer",
+            "example": "Brief urgent-call exception; send a message",
+            "prompt": "",
+            "xPercent": 49.5,
+            "yPercent": 89.5,
+            "targetBounds": {
+              "xPercent": 41,
+              "yPercent": 82,
+              "widthPercent": 17,
+              "heightPercent": 15
+            },
+            "hint": "For an urgent call, we’d agree to …",
+            "answer": "For an urgent call, we’d agree to keep it brief and send a message. We can check later whether the arrangement is working for both of us"
+          }
+        ]
+      }
     },
     "s_personal": {
       "type": "facts",

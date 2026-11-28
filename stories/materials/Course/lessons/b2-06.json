@@ -387,8 +387,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Get the service sorted",
-      "instruction": "Ask for the repair and confirm when it will be ready",
+      "title": "Get your phone ready for the trip",
+      "instruction": "Explain the repair you need, check the collection estimate and ask for a backup",
       "minutes": 4,
       "eyebrow": "Speaking task"
     },
@@ -432,8 +432,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Confirm the repair and the temporary solution",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Confirm both phone arrangements",
+      "instruction": "Use the update to confirm collection, check the loan and agree when to return it",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -499,84 +499,130 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "facts",
-      "title": "Service agreement",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Result needed",
-          "value": "Working, tested screen"
-        },
-        {
-          "id": "1",
-          "label": "Quote",
-          "value": "$80"
-        },
-        {
-          "id": "2",
-          "label": "Original collection",
-          "value": "Friday · 5 pm · estimate"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What result do you need the shop to confirm?",
-          "hint": "I need to have … before …"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "Which part of the original agreement is only an estimate?",
-          "hint": "The … is estimated, subject to …"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "What backup would you ask them to check?",
-          "hint": "If … isn’t ready, could you …?"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Service agreement"
+      "type": "scene-choice",
+      "title": "Repair and backup",
+      "image": "b2-06-scene161",
+      "questions": [],
+      "scene": {
+        "alt": "Ana and service attendant Kim at a phone-repair counter: a black phone on a repair mat, a blank service clipboard and a blue temporary phone are separate and visible",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "repair",
+            "label": "Your phone",
+            "summary": "Result needed",
+            "example": "A working screen, fitted and tested",
+            "prompt": "",
+            "xPercent": 33.0,
+            "yPercent": 87.0,
+            "targetBounds": {
+              "xPercent": 26.5,
+              "yPercent": 79,
+              "widthPercent": 13,
+              "heightPercent": 16
+            },
+            "hint": "I need to get … / Has it been …?",
+            "answer": "I need to get the screen fixed and tested before my trip. Could you confirm both stages?"
+          },
+          {
+            "id": "agreement",
+            "label": "Service agreement",
+            "summary": "$80 quote",
+            "example": "Original collection estimate: Friday, 5 pm",
+            "prompt": "",
+            "xPercent": 58.5,
+            "yPercent": 85.0,
+            "targetBounds": {
+              "xPercent": 48.5,
+              "yPercent": 73,
+              "widthPercent": 20,
+              "heightPercent": 24
+            },
+            "hint": "Could you confirm …? / Is that … or …?",
+            "answer": "Could you confirm whether Friday at five is an estimate or a confirmed collection time? The quote is eighty dollars"
+          },
+          {
+            "id": "loan",
+            "label": "Temporary phone",
+            "summary": "Requested",
+            "example": "Availability and suitability are not confirmed",
+            "prompt": "",
+            "xPercent": 80.0,
+            "yPercent": 84.0,
+            "targetBounds": {
+              "xPercent": 74,
+              "yPercent": 72,
+              "widthPercent": 12,
+              "heightPercent": 24
+            },
+            "hint": "If mine …, could I …?",
+            "answer": "If mine isn’t ready, could I borrow a temporary phone? I’d need to check that it supports what I need"
+          }
+        ]
+      }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Two separate confirmations",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Repair",
-          "value": "Screen fitted · testing in progress · Saturday 5 pm"
-        },
-        {
-          "id": "1",
-          "label": "Temporary phone",
-          "value": "Friday 4 pm · free loan"
-        },
-        {
-          "id": "2",
-          "label": "Return",
-          "value": "When collecting repaired phone"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Would you accept the revised collection time?",
-          "hint": "I can …, provided …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What must you check about the temporary phone?",
-          "hint": "Does it support …, and can I …?"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How would you confirm the two arrangements clearly?",
-          "hint": "Please confirm … separately from …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Two separate confirmations"
+      "type": "scene-choice",
+      "title": "Repair update and temporary solution",
+      "image": "b2-06-scene161",
+      "questions": [],
+      "scene": {
+        "alt": "Ana and service attendant Kim at a phone-repair counter: a black phone on a repair mat, a blank service clipboard and a blue temporary phone are separate and visible",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "repair",
+            "label": "Your phone",
+            "summary": "Testing in progress",
+            "example": "Screen fitted; collection now expected Saturday, 5 pm",
+            "prompt": "",
+            "xPercent": 33.0,
+            "yPercent": 87.0,
+            "targetBounds": {
+              "xPercent": 26.5,
+              "yPercent": 79,
+              "widthPercent": 13,
+              "heightPercent": 16
+            },
+            "hint": "The screen has …, but … / Could you confirm …?",
+            "answer": "Thanks for fitting the screen. Could you confirm when testing will be complete and whether Saturday at five still looks realistic?"
+          },
+          {
+            "id": "agreement",
+            "label": "Service agreement",
+            "summary": "$80 unchanged",
+            "example": "Revised collection estimate: Saturday, 5 pm",
+            "prompt": "",
+            "xPercent": 58.5,
+            "yPercent": 85.0,
+            "targetBounds": {
+              "xPercent": 48.5,
+              "yPercent": 73,
+              "widthPercent": 20,
+              "heightPercent": 24
+            },
+            "hint": "Please confirm … separately from …",
+            "answer": "Please confirm the revised collection estimate separately from the loan arrangement. I understand the repair quote is still eighty dollars"
+          },
+          {
+            "id": "loan",
+            "label": "Temporary phone",
+            "summary": "Free loan",
+            "example": "Friday, 4 pm; return when collecting your phone",
+            "prompt": "",
+            "xPercent": 80.0,
+            "yPercent": 84.0,
+            "targetBounds": {
+              "xPercent": 74,
+              "yPercent": 72,
+              "widthPercent": 12,
+              "heightPercent": 24
+            },
+            "hint": "Does it support …? / Can I …?",
+            "answer": "I can collect the temporary phone on Friday at four and return it when I collect mine. Does it support the apps I need, and can I sign in to my own accounts?"
+          }
+        ]
+      }
     },
     "s_personal": {
       "type": "facts",
