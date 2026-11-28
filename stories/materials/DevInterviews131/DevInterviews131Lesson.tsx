@@ -167,7 +167,6 @@ export function DevInterviews131Lesson({
             <ExercisePanel
               variant="monitor"
               title="Customer portal · Login reference"
-              screenAspectRatio={4 / 3}
             >
               <LoginDemoScreen />
             </ExercisePanel>

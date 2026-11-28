@@ -88,7 +88,7 @@ export function PortalPhone({
 function Monitor({ title, children }: { title: string; children: ReactNode }) {
   return (
     <ThemeProvider theme={theme}>
-      <ExercisePanel variant="monitor" title={title} screenAspectRatio={4 / 3}>
+      <ExercisePanel variant="monitor" title={title}>
         {children}
       </ExercisePanel>
     </ThemeProvider>

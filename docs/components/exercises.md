@@ -35,9 +35,10 @@ Omitting the slot preserves existing message layouts.
 
 The monitor and workstation variants share an illustrated silver laptop with a
 camera, keyboard and trackpad. The window bar, optional taskbar, text and controls
-are native elements. The display grows to fit the exercise. Its hardware scales
-with the available width. Supply `appLabel`, `clock` and `date` through
-`workstationMeta`. The workstation keeps its contextual image in a separate slot.
+are native elements. The display starts at 16:10 and grows for longer content.
+The depth of the keyboard and trackpad scales with the laptop width. Supply
+`appLabel`, `clock` and `date` through `workstationMeta`. The workstation keeps
+its contextual image in a separate slot.
 
 `variant="monitor"` can show its existing `media` slot inside the screen, above the
 native content, as a bounded contained illustration. `screenAspectRatio` optionally

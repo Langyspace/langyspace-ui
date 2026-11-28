@@ -161,7 +161,7 @@ export function ReviewMonitor({
 }) {
   return (
     <ThemeProvider theme={theme}>
-      <ExercisePanel variant="monitor" title={title} screenAspectRatio={4 / 3}>
+      <ExercisePanel variant="monitor" title={title}>
         {children}
       </ExercisePanel>
     </ThemeProvider>

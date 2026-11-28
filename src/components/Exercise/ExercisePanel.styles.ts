@@ -206,9 +206,10 @@ export const ContextMedia = styled.div`
 export const Laptop = styled.div`
   --lid-top: 0.04288;
   --side-inset: 0.10088;
-  --keyboard: 0.11602;
+  /* Give the keyboard deck more depth in the front-facing view. */
+  --keyboard: 0.163;
   position: relative;
-  display: flow-root;
+  display: grid;
   min-width: 0;
   width: 100%;
   max-width: 42rem;
@@ -220,7 +221,7 @@ export const LaptopHardware = styled.div`
   pointer-events: none;
   container-type: inline-size;
 
-  /* Only the sides extend for tall content. The camera, keys and trackpad keep their proportions. */
+  /* Side rails extend with the exercise. The keyboard depth always tracks the laptop width. */
   &::before {
     content: '';
     position: absolute;
@@ -233,7 +234,12 @@ export const LaptopHardware = styled.div`
   }
 `
 export const MonitorPanel = styled.section`
+  display: flex;
+  flex-direction: column;
   min-width: 0;
+  > ${Laptop} {
+    flex: 1 0 auto;
+  }
   color: ${(p) => recipe(p).foreground};
 `
 export const Screen = styled.div<{ $aspectRatio?: number }>`
@@ -253,7 +259,7 @@ export const Screen = styled.div<{ $aspectRatio?: number }>`
     grid-area: 1 / 1;
     align-self: start;
     width: 100%;
-    aspect-ratio: ${(p) => p.$aspectRatio ?? 1266 / 740};
+    aspect-ratio: ${(p) => p.$aspectRatio ?? 16 / 10};
     pointer-events: none;
   }
 `
