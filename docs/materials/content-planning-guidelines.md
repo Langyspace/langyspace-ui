@@ -2,6 +2,12 @@
 
 Fonte central de regras de conteúdo e apresentação. Ler antes de criar ou replanejar uma aula.
 
+## Missões de exposição ao inglês — 28/11/2026
+
+- Nas aulas escolhidas da trilha principal, a missão substitui o último slide de dever na apresentação. A conversa livre vem imediatamente antes. Exercícios já cadastrados continuam disponíveis no portal do aluno, e as demais aulas usam o encerramento habitual.
+- Usar a grade de duas colunas. À esquerda ficam título e instrução, com um passo a passo breve ou exemplo só quando ajudar. À direita fica uma ilustração com o celular integrado à situação. A imagem dá contexto; os passos e a linguagem que a aluna precisa ler ficam no texto. Em telas estreitas, a instrução vem primeiro.
+- Propor uma ação prática para depois da aula, adequada ao nível e ligada ao tema. O slide é estático e a professora pode retomar a experiência na aula seguinte.
+
 ## Cenas como base da conversa, do A1 ao C1 — revisão159
 
 - Procurar nas missões em fichas de texto uma oportunidade de representar uma situação observável. A imagem precisa fornecer evidências ou escolhas para a conversa; não basta ilustrar o título. Preservar textos, gráficos, áudio e fontes quando forem indispensáveis ao raciocínio.

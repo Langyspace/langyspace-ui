@@ -70,6 +70,21 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
       initialPageId={initialPageId}
       learnerName={learnerName}
       notesStorageKey="langy-notes:a1-01"
+      exposureMission={{
+        title: 'Use YouTube in English',
+        instruction:
+          'Change the YouTube app language to English. Find a short video where someone says hello.',
+        support: {
+          text: 'Perfil → Configurações → Idiomas → Idioma do app → English',
+          lang: 'pt-BR',
+        },
+        illustration: {
+          src: preparedImage('scene-youtube-greeting'),
+          alt: 'Ana watches Kim wave hello in a video on her phone',
+          width: 1152,
+          height: 864,
+        },
+      }}
       activities={{
         s_personal111: (
           <MaterialPersonalDialogue
