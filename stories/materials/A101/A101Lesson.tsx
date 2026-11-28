@@ -1,6 +1,7 @@
 import { ReviewedLesson } from '../shared/ReviewedLesson'
 import type { ReviewedPage } from '../shared/ReviewedLesson.types'
 import { CountryFeelingRoleplay } from './CountryFeelingRoleplay'
+import { YouTubeGreetingPreview } from './YouTubeGreetingPreview'
 import { MaterialPersonalDialogue } from '../shared/MaterialPersonalDialogue'
 import type { MaterialPersonalDialogueTurn } from '../shared/MaterialPersonalDialogue.types'
 import personalConversations from './A101.personal-conversations.json'
@@ -82,12 +83,7 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
             'Veja um vídeo curto em que alguém diga hello.',
           ],
         },
-        illustration: {
-          src: preparedImage('scene-youtube-greeting-mobile'),
-          alt: 'Ana watches Kim wave hello in a YouTube video on her phone',
-          width: 1152,
-          height: 864,
-        },
+        visual: <YouTubeGreetingPreview />,
       }}
       activities={{
         s_personal111: (

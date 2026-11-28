@@ -6,6 +6,7 @@ Fonte central de regras de conteúdo e apresentação. Ler antes de criar ou rep
 
 - Nas aulas escolhidas da trilha principal, a missão substitui o último slide de dever na apresentação. A conversa livre vem imediatamente antes. Exercícios já cadastrados continuam disponíveis no portal do aluno, e as demais aulas usam o encerramento habitual.
 - Usar a grade de duas colunas. À esquerda ficam o cabeçalho padrão com estrela, título e subtítulo. Quando a missão pede uma sequência, apresentar os passos numa lista numerada com a aparência dos cards do material. À direita fica uma ilustração com o celular integrado à situação. Quando o serviço faz parte da missão, identificá-lo dentro da tela do aparelho ilustrado. Em telas estreitas, a instrução vem primeiro.
+- Quando os detalhes de um aplicativo ajudam a entender a missão, reutilizar o frame ilustrado de celular e compor a tela com texto e elementos nativos na escala do aparelho. No A1.01, a página de vídeo usa a miniatura horizontal da Kim, barra de progresso e identificação do canal dentro da mesma tela.
 - Propor uma ação prática para depois da aula, adequada ao nível e ligada ao tema. O slide é estático e a professora pode retomar a experiência na aula seguinte.
 
 ## Cenas como base da conversa, do A1 ao C1 — revisão159

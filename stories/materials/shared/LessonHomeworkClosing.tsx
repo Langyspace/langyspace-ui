@@ -49,7 +49,7 @@ export function LessonHomeworkClosing({
           </Stack>
         }
       >
-        <S.ExposureIllustration {...exposureMission.illustration} />
+        {exposureMission.visual}
       </SlidePage>
     )
 
