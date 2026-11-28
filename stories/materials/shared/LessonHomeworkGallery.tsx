@@ -28,12 +28,17 @@ const gapText = (text: string) =>
     </Fragment>
   ))
 
+type HomeworkPresentation = {
+  active: boolean
+  mode?: 'assign' | 'review'
+}
+
 function PreparedHomework({
   prepared,
   active,
-}: {
+  mode,
+}: HomeworkPresentation & {
   prepared: PreparedPractice
-  active: boolean
 }) {
   const { data, recordings, images } = prepared
   const audio = usePracticePlayback(active, recordings)
@@ -290,7 +295,11 @@ function PreparedHomework({
   return (
     <Common.Stack>
       <DeviceGallery
-        selectionLabel="Choose your homework"
+        selectionLabel={
+          mode === 'review'
+            ? 'Choose an activity to review'
+            : 'Choose your homework'
+        }
         onActiveIdChange={stop}
         items={[
           {
@@ -398,10 +407,12 @@ function PreparedHomework({
           },
         ]}
       />
-      <HomeworkCopyAction
-        message={homeworkMessage(data, origin)}
-        active={active}
-      />
+      {mode !== 'review' && (
+        <HomeworkCopyAction
+          message={homeworkMessage(data, origin)}
+          active={active}
+        />
+      )}
     </Common.Stack>
   )
 }
@@ -414,8 +425,8 @@ const views = Object.fromEntries(
     lazy(async () => {
       const { default: prepared } = await load()
       return {
-        default: ({ active }: { active: boolean }) => (
-          <PreparedHomework prepared={prepared} active={active} />
+        default: (props: HomeworkPresentation) => (
+          <PreparedHomework prepared={prepared} {...props} />
         ),
       }
     }),
@@ -425,16 +436,16 @@ export const hasLessonHomework = (key: string) => !!views[key]
 export function LessonHomeworkGallery({
   materialKey,
   active,
-}: {
+  mode,
+}: HomeworkPresentation & {
   materialKey: string
-  active: boolean
 }) {
   const View = views[materialKey]
   return View ? (
     <Suspense
       fallback={<Common.Hint role="status">Loading your practice…</Common.Hint>}
     >
-      <View active={active} />
+      <View active={active} mode={mode} />
     </Suspense>
   ) : null
 }

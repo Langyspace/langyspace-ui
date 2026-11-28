@@ -3,7 +3,7 @@ import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
-import { LessonHomeworkGallery } from '../shared/LessonHomeworkGallery'
+import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
@@ -67,21 +67,16 @@ export function DevOneOnOneLesson({
       preload={isUpcomingLessonPage(devOneOnOnePageIds, pageId, 'video')}
     />,
     <FreeConversationPage instruction={data.pages[10]!.instruction} />,
-    <SlidePage
-      eyebrow="After class"
+    <LessonHomeworkClosing
       {...data.pages[11]!}
-      columns={3}
-      density="compact"
-    >
-      <LessonHomeworkGallery
-        materialKey={materialKey}
-        active={pageId === 'homework'}
-      />
-    </SlidePage>,
+      materialKey={materialKey}
+      active={pageId === 'homework'}
+    />,
   ]
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={materialKey}
         label={'DEV.06 · ' + data.pages[0]!.title}
         pages={devOneOnOnePageIds.map((id, i) => ({
           id,

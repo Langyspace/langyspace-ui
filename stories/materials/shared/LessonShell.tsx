@@ -8,6 +8,7 @@ import { LessonNotes } from './LessonNotes'
 import type { LessonShellProps, LessonIntroProps } from './Lesson.types'
 import * as S from './Lesson.styles'
 import { withFreeConversationEnding } from './freeConversationEnding'
+import { withHomeworkReviewPages } from './homeworkReview'
 import { useMaterialThemeToggle } from './MaterialAppearanceContext'
 export function LessonIntro({
   level,
@@ -65,7 +66,11 @@ export function LessonShell({
           if (id !== pageId) speech.stop()
           setPageId(id)
         }}
-        pages={withFreeConversationEnding(pages(speech, pageId))}
+        pages={withHomeworkReviewPages(
+          materialKey,
+          withFreeConversationEnding(pages(speech, pageId)),
+          pageId,
+        )}
         overlay={
           <LessonNotes
             storageKey={'langy-notes:' + materialKey}

@@ -8,7 +8,7 @@ import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
-import { LessonHomeworkGallery } from '../shared/LessonHomeworkGallery'
+import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
@@ -279,24 +279,19 @@ export function DevFirstDayLesson({
       id: 'homework',
       label: 'Class complete — your homework',
       content: (
-        <SlidePage
-          columns={3}
-          density="compact"
-          eyebrow="After class"
+        <LessonHomeworkClosing
           title="Class complete — your homework"
           instruction="Review twenty work and tech terms, practise six phrases, then record a short update about a screen you are building"
-        >
-          <LessonHomeworkGallery
-            materialKey={source.materialKey}
-            active={pageId === 'homework'}
-          />
-        </SlidePage>
+          materialKey={source.materialKey}
+          active={pageId === 'homework'}
+        />
       ),
     },
   ]
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={source.materialKey}
         label="B1 · Developer English · First day"
         pageId={pageId}
         onPageChange={setPageId}

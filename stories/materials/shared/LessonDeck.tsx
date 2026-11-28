@@ -65,6 +65,7 @@ export function LessonDeck({
   return (
     <Styled.Stage>
       <MaterialSlideDeck
+        materialKey={materialKey}
         label={`${lesson.code} · ${lesson.title}${learnerName ? ` · ${learnerName}` : ''}`}
         pages={pages}
         pageId={pageId}

@@ -3,7 +3,7 @@ import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
-import { LessonHomeworkGallery } from '../shared/LessonHomeworkGallery'
+import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
@@ -206,24 +206,19 @@ export function DevChangeReviewLesson({
       id: 'homework',
       label: 'Class complete — your homework',
       content: (
-        <SlidePage
-          eyebrow="After class"
+        <LessonHomeworkClosing
           title="Class complete — your homework"
           instruction="Practise your review phrases, then send your teacher a short reply as the author"
-          columns={3}
-          density="compact"
-        >
-          <LessonHomeworkGallery
-            materialKey={data.key}
-            active={pageId === 'homework'}
-          />
-        </SlidePage>
+          materialKey={data.key}
+          active={pageId === 'homework'}
+        />
       ),
     },
   ]
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={data.key}
         label="B2 · Developer English · Reviewing changes together"
         pageId={pageId}
         onPageChange={setPageId}

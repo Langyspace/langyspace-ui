@@ -19,14 +19,15 @@ O percurso abaixo organiza a experiência; não determina o mesmo número de pá
 | Ordem | Exercício | O que aparece | Interação principal |
 | --- | --- | --- | --- |
 | 1 | Capa ou capa + revisão | Título e subtítulo acima de uma capa própria; revisão apenas de conteúdo já trabalhado | Retomar brevemente uma troca anterior, sem antecipar a atividade seguinte |
-| 2 | Vocabulário visual | Pelo menos seis itens úteis, em cena, vinhetas ou objetos isolados conforme o significado | Tentar falar primeiro; clicar para conferir e ouvir palavra/expressão e exemplo |
-| 3 | Conversa guiada | Retratos e nomes canônicos, pelo menos seis falas que avançam a troca, com profundidade adequada ao nível; partes curtas e compreensão na coluna ao lado | Ouvir, acompanhar a fala destacada e responder em balões; todas as respostas factuais vêm da conversa |
-| 4 | Sua vez de conversar | Balões da professora e intenções de resposta da aluna; vida pessoal ou situação de exemplo, sem texto completo para recitar | Formular a própria fala, acrescentar um detalhe e devolver uma pergunta; dicas opcionais em ordem |
-| 5 | Gramática no meio | Sentido, forma e exemplos do que a aluna já acabou de usar | Comparar o efeito de exemplos; não colocar quiz ou nova tarefa no rodapé |
-| 6 | Missão visual | Mapa, agenda, fotos, cardápio, anúncio, recibo, fontes ou situação específica daquela aula | Fazer algo com a informação: combinar, escolher, orientar, explicar, negociar ou reformular |
-| 7 | Escuta com consequência | Celular canônico com foto, mensagem de contexto e áudio; balões de compreensão ao lado | Usar uma informação nova para confirmar, corrigir, responder ou atualizar a missão |
-| 8 | Conversa livre — penúltima | MeetingFrame com imagem principal e outra menor; título e subtítulo temáticos | Conversar livremente sobre o tema e usar o que foi praticado, com perguntas e reações naturais |
-| 9 | Prática — última | Frame de celular com um plano breve de prática | Uma produção pessoal e uma recuperação do conteúdo; links somente para atividades existentes |
+| 2 | Revisão do dever anterior, quando houver | Mesma galeria do portal ou mesma missão de imersão que encerrou a aula anterior | A aluna conta o que tentou e como foi |
+| 3 | Vocabulário visual | Pelo menos seis itens úteis, em cena, vinhetas ou objetos isolados conforme o significado | Tentar falar primeiro; clicar para conferir e ouvir palavra/expressão e exemplo |
+| 4 | Conversa guiada | Retratos e nomes canônicos, pelo menos seis falas que avançam a troca, com profundidade adequada ao nível; partes curtas e compreensão na coluna ao lado | Ouvir, acompanhar a fala destacada e responder em balões; todas as respostas factuais vêm da conversa |
+| 5 | Sua vez de conversar | Balões da professora e intenções de resposta da aluna; vida pessoal ou situação de exemplo, sem texto completo para recitar | Formular a própria fala, acrescentar um detalhe e devolver uma pergunta; dicas opcionais em ordem |
+| 6 | Gramática no meio | Sentido, forma e exemplos do que a aluna já acabou de usar | Comparar o efeito de exemplos; não colocar quiz ou nova tarefa no rodapé |
+| 7 | Missão visual | Mapa, agenda, fotos, cardápio, anúncio, recibo, fontes ou situação específica daquela aula | Fazer algo com a informação: combinar, escolher, orientar, explicar, negociar ou reformular |
+| 8 | Escuta com consequência | Celular canônico com foto, mensagem de contexto e áudio; balões de compreensão ao lado | Usar uma informação nova para confirmar, corrigir, responder ou atualizar a missão |
+| 9 | Conversa livre — penúltima | MeetingFrame com imagem principal e outra menor; título e subtítulo temáticos | Conversar livremente sobre o tema e usar o que foi praticado, com perguntas e reações naturais |
+| 10 | Prática — última | Prévia das atividades do portal ou missão de imersão | Combinar a prática que será retomada no segundo slide da próxima aula |
 
 **Variedade está na tarefa, não em inventar uma interface diferente.** O mapa de cidade, a compra na feira, a agenda de encontro e a análise de fontes usam dados e objetivos distintos, mas reaproveitam os componentes já revisados. Um jogo de revisão válido, como o Right or wrong? do B1 revisado, pode continuar como recuperação breve ou alternativa de prática: não precisa existir em toda aula e não deve ser somado a tudo o que já está no roteiro.
 

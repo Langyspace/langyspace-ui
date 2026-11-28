@@ -34,7 +34,7 @@ Cada bloco de perguntas tem no mínimo três perguntas pertinentes. Na compreens
 
 Revisões pessoais e réplicas orais também usam Teacher/You com ajuda progressiva no primeiro clique. Listas ficam para compreender ou analisar uma fonte. Planejar o avanço de cada conversa para não repetir apenas nome, país e sentimentos. Preservar exercícios visuais e lacunas úteis quando mudar o renderer; manter seletores junto à ficha que alteram.
 
-A sequência acompanha a progressão da prática: capa ou revisão anterior → vocabulário contextual → modelo/guiada → prática apoiada → aplicação mais livre → conversa livre sobre o tema → dever de casa. Não impor a mesma quantidade de páginas ou cada tipo de exercício a todas as aulas. Gramática e prática avaliada ficam em páginas diferentes; tabelas entram depois de haver contexto.
+Quando a aula anterior atribuiu um dever, reserve o segundo slide para a [revisão desse dever](content-planning-guidelines.md#revisão-do-dever-na-aula-seguinte), logo após a capa. Em seguida entram o vocabulário contextual, a conversa guiada, a prática apoiada e a aplicação mais livre. Encerre com a conversa livre sobre o tema e o dever de casa. Não impor a mesma quantidade de páginas ou cada tipo de exercício a todas as aulas. Gramática e prática avaliada ficam em páginas diferentes; tabelas entram depois de haver contexto.
 
 ## 3. Escolher o componente existente
 
@@ -52,7 +52,7 @@ A UI Library revisada tem prioridade sobre cópias antigas e protótipos do Clau
 | Board                                            | `TaskBoard` dentro do monitor; apenas colunas de status, títulos de tarefas e avatar circular do responsável                                                                         |
 | Chamada guiada                                   | `InterviewSimulation` / `MeetingFrame` + `AudioSequenceControls`; legenda do participante e intenção silenciosa da aluna dentro do frame                                             |
 | Apresentação de uma tela                         | `MeetingFrame.sharedContent` e `sharedContentLabel`; apresentador identificado, aplicação legível e retratos na coluna lateral                                                       |
-| Encerramento com dever                           | `LessonHomeworkGallery`; sessões canônicas do Student, duas práticas reais e orientação de áudio para a professora                                                                   |
+| Dever e revisão na aula seguinte                 | `LessonHomeworkClosing` apresenta a galeria do portal ou a missão de imersão. A revisão usa a chave da aula anterior e `mode="review"`. |
 
 As props acima foram conferidas na fonte atual. Antes da adoção em outro produto, confirmar que a versão consumida contém o contrato e seguir o fluxo do repositório. A existência de uma prop nesta branch não comprova publicação de pacote ou Hosting.
 
@@ -84,7 +84,7 @@ Usar o [prompt canônico de imagem](prompts/langy-illustration-v1.8.txt) integra
 
 ## 6. Preparar os deveres junto com a aula
 
-Cada aula regular/extra termina com duas práticas ligadas ao conteúdo e uma orientação de áudio à professora. Usar a galeria de três celulares e os mesmos renderizadores do Student e da simulação. O título informa que a aula acabou; uma instrução explica os próximos passos. Experimentais mantêm seu encerramento de matrícula.
+Para o dever de imersão, mostre a missão que a aluna vai experimentar durante a semana. Para o dever do portal, use a galeria de três celulares com duas práticas ligadas ao conteúdo e uma orientação de áudio à professora. A galeria usa os mesmos componentes do Student e da simulação. O título informa que a aula acabou e o subtítulo orienta a prática. Experimentais mantêm seu encerramento de matrícula.
 
 - **Flashcards:** pelo menos 20 palavras ou expressões distintas e úteis; tradução, exemplo natural e mídia correspondente. Quando houver áudio de frente/verso, a frente toca a palavra e o verso o exemplo, não o mesmo arquivo de palavra nos dois lados. Não aumentar a quantidade com plurais, flexões ou exemplos quase iguais. A introdução de vocabulário da aula mantém seu mínimo próprio de 6 itens.
 - **Reuso:** procurar primeiro conjuntos temáticos de TI, países, frutas, roupas e outros já existentes. Reutilizar apenas quando significado, nível, imagem e áudio corresponderem. Não vincular um deck B2 como substituto de uma prática B1 removendo a trava de nível.
@@ -92,7 +92,7 @@ Cada aula regular/extra termina com duas práticas ligadas ao conteúdo e uma or
 - **Quiz, quando pertinente:** praticar a gramática ensinada, variar lacunas/julgamentos/escolhas e narrar os enunciados relevantes. Explicação em português claro. Não oferecer a resposta pronta no enunciado nem fazer todas as questões com a mesma mecânica.
 - **Áudio à professora:** pedir uma produção útil sobre o tema; orientar duração e começos de fala. A tela de WhatsApp é uma orientação, não um envio ou uma terceira atividade salva no portal.
 
-Planejar os IDs e os destinos antes da entrega. Escrever `homeworkCopy` com três tarefas curtas em português; o encerramento usa uma única ação Copy homework, com dois links resolvidos desses IDs e a orientação de áudio para a teacher. Uma prévia funcionando localmente não significa atividade cadastrada. O [plano de ampliação dos conjuntos antigos](../epics/dev-first-day95/homework/expansion-plan20.md) registra separadamente o que ainda falta cumprir no mínimo de 20.
+Para deveres do portal, planejar os IDs e os destinos antes da entrega. Escrever `homeworkCopy` com três tarefas curtas em português; o encerramento usa uma única ação Copy homework, com dois links resolvidos desses IDs e a orientação de áudio para a teacher. Uma prévia funcionando localmente não significa atividade cadastrada. O [plano de ampliação dos conjuntos antigos](../epics/dev-first-day95/homework/expansion-plan20.md) registra separadamente o que ainda falta cumprir no mínimo de 20.
 
 ## 7. Reutilizar e conferir a mídia certa
 

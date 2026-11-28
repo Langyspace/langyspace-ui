@@ -6,7 +6,7 @@ import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
 import { voiceMessageTranscriptLabels } from '../shared/voiceMessageLabels'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
-import { LessonHomeworkGallery } from '../shared/LessonHomeworkGallery'
+import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
@@ -284,24 +284,19 @@ export function DevSupportLesson({
       id: 'homework',
       label: 'Class complete — your homework',
       content: (
-        <SlidePage
-          eyebrow="After class"
+        <LessonHomeworkClosing
           title="Class complete — your homework"
           instruction="Review the flashcards, repeat the support phrases and send your teacher a voice note"
-          columns={3}
-          density="compact"
-        >
-          <LessonHomeworkGallery
-            materialKey={key}
-            active={pageId === 'homework'}
-          />
-        </SlidePage>
+          materialKey={key}
+          active={pageId === 'homework'}
+        />
       ),
     },
   ]
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={key}
         label="DEV.04 · A day on support"
         pageId={pageId}
         onPageChange={(next) => {
