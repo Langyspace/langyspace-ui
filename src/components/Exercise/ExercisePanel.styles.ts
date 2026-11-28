@@ -221,15 +221,15 @@ export const LaptopHardware = styled.div`
   pointer-events: none;
   container-type: inline-size;
 
-  /* Side rails extend with the exercise. The keyboard depth always tracks the laptop width. */
+  /* Three full-width strips let the display grow while keeping the keyboard in one piece. */
   &::before {
     content: '';
     position: absolute;
     inset: 0;
     border-image-source: url(${laptopArtwork});
-    border-image-slice: 68 160 184 fill;
-    border-image-width: calc(100cqw * var(--lid-top))
-      calc(100cqw * var(--side-inset)) calc(100cqw * var(--keyboard));
+    border-image-slice: 68 0 184 fill;
+    border-image-width: calc(100cqw * var(--lid-top)) 0
+      calc(100cqw * var(--keyboard));
     border-image-repeat: stretch;
   }
 `
