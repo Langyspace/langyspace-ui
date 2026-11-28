@@ -1,7 +1,7 @@
 import { ReviewedLesson } from '../shared/ReviewedLesson'
 import type { ReviewedPage } from '../shared/ReviewedLesson.types'
 import { CountryFeelingRoleplay } from './CountryFeelingRoleplay'
-import { YouTubeGreetingPreview } from './YouTubeGreetingPreview'
+import { YouTubeVideoPreview } from './YouTubeVideoPreview'
 import { MaterialPersonalDialogue } from '../shared/MaterialPersonalDialogue'
 import type { MaterialPersonalDialogueTurn } from '../shared/MaterialPersonalDialogue.types'
 import personalConversations from './A101.personal-conversations.json'
@@ -74,16 +74,16 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
       exposureMission={{
         title: 'Use YouTube in English',
         instruction:
-          'Set YouTube to English and watch a short greeting video.',
+          'Set YouTube to English and find a creator who makes videos you like.',
         steps: {
           lang: 'pt-BR',
           items: [
             'Abra o perfil e toque em Configurações.',
             'Em Idiomas, abra Idioma do app e selecione English.',
-            'Veja um vídeo curto em que alguém diga hello.',
+            'Procure um criador que faça em inglês o tipo de vídeo que você já gosta de ver.',
           ],
         },
-        visual: <YouTubeGreetingPreview />,
+        visual: <YouTubeVideoPreview />,
       }}
       activities={{
         s_personal111: (

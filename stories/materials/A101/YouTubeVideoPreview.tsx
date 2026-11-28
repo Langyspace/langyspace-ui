@@ -1,15 +1,15 @@
 import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
 import langyProfile from '../../../src/assets/brand/profile.png'
-import kimGreeting from '../DevFirstDay/assets/cover95.png'
+import videoPoster from '../DevFirstDay/assets/cover95.png'
 import { handheldPhone } from './handheldPhone'
-import * as S from './YouTubeGreetingPreview.styles'
+import * as S from './YouTubeVideoPreview.styles'
 
 const illustration = {
   ...handheldPhone,
   alt: 'First-person view of Ana holding a smartphone',
 }
 
-export function YouTubeGreetingPreview() {
+export function YouTubeVideoPreview() {
   return (
     <S.Scene>
       <S.Phone
@@ -28,10 +28,10 @@ export function YouTubeGreetingPreview() {
             YouTube
           </S.AppBar>
           <S.Video>
-            <img src={kimGreeting} alt="Kim waves hello" />
+            <img src={videoPoster} alt="Kim waves to the camera" />
           </S.Video>
           <S.Details>
-            <S.VideoTitle>Say hello in English</S.VideoTitle>
+            <S.VideoTitle>My morning routine</S.VideoTitle>
             <S.Channel>
               <img src={langyProfile} alt="" />
               <span>Langy</span>
@@ -42,7 +42,7 @@ export function YouTubeGreetingPreview() {
             </S.Actions>
             <S.Comment>
               <strong>Comments</strong>
-              <span>Hi, Kim!</span>
+              <span>I do this too!</span>
             </S.Comment>
           </S.Details>
         </S.WatchPage>
