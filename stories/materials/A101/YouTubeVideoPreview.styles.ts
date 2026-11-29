@@ -168,49 +168,69 @@ export const Comment = styled.div`
   line-height: 1.5;
 `
 
-export const CreatorHeading = styled.h3`
-  margin: 1cqw 6cqw 0;
-  font-size: 7cqw;
+export const SavedHeading = styled.h3`
+  margin: 0;
+  padding: 6cqw 6cqw 4cqw;
+  font-size: 9cqw;
   font-weight: ${theme.typography.fontWeight.bold};
   line-height: 1.15;
 `
 
-export const CreatorFeed = styled.ul`
+export const SavedVideos = styled.ul`
   display: grid;
-  gap: 5cqw;
+  gap: 6cqw;
   margin: 0;
-  padding: 5cqw 6cqw;
+  padding: 0 6cqw 8cqw;
   list-style: none;
 `
 
-export const CreatorRow = styled.li`
+export const SavedVideo = styled.li`
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
-  gap: 4cqw;
-  align-items: center;
-
-  > img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    border-radius: 3cqw;
-  }
-`
-
-export const CreatorInfo = styled.div`
-  display: grid;
-  justify-items: start;
-  gap: 3cqw;
-  min-width: 0;
-  font-size: 6.3cqw;
+  gap: 2cqw;
+  font-size: 7cqw;
   line-height: 1.2;
 `
 
-export const Subscribe = styled.span`
-  padding: 1.8cqw 3cqw;
-  border-radius: ${theme.radius.pill};
+export const ClipPoster = styled.div`
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 4cqw;
+
+  > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+`
+
+export const ClipPlay = styled.span`
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 15cqw;
+  aspect-ratio: 1;
+  border-radius: ${theme.radius.circle};
   background: ${palette.extended.ink};
   color: ${palette.white};
-  font-size: 5.2cqw;
+
+  > svg {
+    width: 9cqw;
+    height: 9cqw;
+  }
+`
+
+export const Duration = styled.span`
+  position: absolute;
+  bottom: 2cqw;
+  right: 2cqw;
+  padding: 1cqw 2cqw;
+  border-radius: 1.5cqw;
+  background: ${palette.extended.ink};
+  color: ${palette.white};
+  font-size: 5.5cqw;
   font-weight: ${theme.typography.fontWeight.semibold};
 `

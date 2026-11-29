@@ -12,15 +12,15 @@ const missions: Partial<Record<string, ExposureMission>> = {
   'a1-01': {
     title: 'Use YouTube in English',
     instruction:
-      'Set YouTube to English and find a creator who makes videos you like.',
+      'Set YouTube to English and subscribe to three channels about things you like',
     reviewInstruction:
-      'Did you try YouTube in English? Talk about a video you found or one you’d like to watch',
+      'Which channels did you find? Tell me about one you subscribed to or would like to follow',
     steps: {
       lang: 'pt-BR',
       items: [
         'Abra o perfil e toque em Configurações.',
         'Em Idiomas, abra Idioma do app e selecione English.',
-        'Procure um criador que faça em inglês o tipo de vídeo que você já gosta de ver.',
+        'Inscreva-se em três canais com vídeos em inglês sobre assuntos de que você gosta.',
       ],
     },
     Visual: lazy(async () => ({
@@ -29,22 +29,22 @@ const missions: Partial<Record<string, ExposureMission>> = {
     })),
   },
   'a1-04': {
-    title: 'Follow three English-speaking creators',
+    title: 'Find two short viral videos',
     instruction:
-      'Find three channels in English about things you like. Watch one short video a day this week',
+      'Pick videos in English about things you like. Bring both links to your next class',
     reviewInstruction:
-      'What kind of videos did you find? Tell your teacher about one you watched or would like to watch',
+      'Show me the two videos you found. Which one did you like more? Why?',
     steps: {
       lang: 'pt-BR',
       items: [
-        'Pesquise em inglês um assunto que você já gosta de acompanhar. Exemplo: morning routine.',
-        'Inscreva-se em três canais que publicam vídeos em inglês.',
-        'Nesta semana, assista a um vídeo curto por dia de um desses canais.',
+        'Busque vídeos curtos sobre algo que você gosta de ver.',
+        'Escolha dois vídeos com muitas visualizações e falas em inglês.',
+        'Use Compartilhar para copiar os links. Leve os dois para a próxima aula.',
       ],
     },
     Visual: lazy(async () => ({
-      default: (await import('../A104/CreatorMissionVisual'))
-        .CreatorMissionVisual,
+      default: (await import('../A104/ViralVideoMissionVisual'))
+        .ViralVideoMissionVisual,
     })),
   },
   'extra-dev-study': {

@@ -17,7 +17,7 @@ const morningRoutine = {
   comment: 'I do this too!',
 }
 
-function YouTubePhonePreview({
+function IllustratedVideoPhone({
   children,
   label,
   backdrop,
@@ -35,12 +35,6 @@ function YouTubePhonePreview({
             <span>9:41</span>
             <S.Battery />
           </S.Status>
-          <S.AppBar>
-            <S.AppMark>
-              <SimulationIcon name="play" />
-            </S.AppMark>
-            YouTube
-          </S.AppBar>
           {children}
         </S.WatchPage>
       </S.Phone>
@@ -54,7 +48,13 @@ export function YouTubeVideoPreview({
   video?: typeof morningRoutine
 }) {
   return (
-    <YouTubePhonePreview label="Illustrated YouTube video page">
+    <IllustratedVideoPhone label="Illustrated YouTube video page">
+      <S.AppBar>
+        <S.AppMark>
+          <SimulationIcon name="play" />
+        </S.AppMark>
+        YouTube
+      </S.AppBar>
       <S.Video>
         <img src={video.poster} alt={video.posterAlt} />
       </S.Video>
@@ -73,34 +73,37 @@ export function YouTubeVideoPreview({
           <span>{video.comment}</span>
         </S.Comment>
       </S.Details>
-    </YouTubePhonePreview>
+    </IllustratedVideoPhone>
   )
 }
 
-export function YouTubeCreatorPreview({
+export function SavedShortVideosPreview({
   backdrop,
-  channels,
+  videos,
 }: {
   backdrop: string
-  channels: readonly { title: string; poster: string }[]
+  videos: readonly { title: string; poster: string; duration: string }[]
 }) {
   return (
-    <YouTubePhonePreview
-      label="Illustrated YouTube channel suggestions"
+    <IllustratedVideoPhone
+      label="Illustrated phone showing two saved short videos"
       backdrop={backdrop}
     >
-      <S.CreatorHeading>Channels</S.CreatorHeading>
-      <S.CreatorFeed role="list">
-        {channels.map(({ title, poster }) => (
-          <S.CreatorRow key={title}>
-            <img src={poster} alt="" />
-            <S.CreatorInfo>
-              <strong>{title}</strong>
-              <S.Subscribe>Subscribe</S.Subscribe>
-            </S.CreatorInfo>
-          </S.CreatorRow>
+      <S.SavedHeading>Saved videos</S.SavedHeading>
+      <S.SavedVideos role="list">
+        {videos.map(({ title, poster, duration }) => (
+          <S.SavedVideo key={title}>
+            <S.ClipPoster>
+              <img src={poster} alt="" />
+              <S.ClipPlay>
+                <SimulationIcon name="play" />
+              </S.ClipPlay>
+              <S.Duration>{duration}</S.Duration>
+            </S.ClipPoster>
+            <strong>{title}</strong>
+          </S.SavedVideo>
         ))}
-      </S.CreatorFeed>
-    </YouTubePhonePreview>
+      </S.SavedVideos>
+    </IllustratedVideoPhone>
   )
 }

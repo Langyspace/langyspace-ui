@@ -89,9 +89,9 @@ it('shows the previous portal assignment with its original voice-note prompt', a
 
 it.each([
   ['a1-01', 'a1-02', 'Illustrated YouTube video page'],
-  ['a1-04', 'a1-05', 'Illustrated YouTube channel suggestions'],
+  ['a1-04', 'a1-05', 'Illustrated phone showing two saved short videos'],
 ])(
-  'retains the YouTube immersion mission from %s in the next lesson',
+  'retains the immersion mission from %s in the next lesson',
   async (key, next, visualLabel) => {
     const previous = catalog.find((lesson) => lesson.key === key)!
     const mission = getExposureMission(previous.key)!
