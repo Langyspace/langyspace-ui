@@ -34,6 +34,9 @@ assert.equal(
   'Frozen request changed',
 )
 const frozen = JSON.parse(frozenBytes)
+const voiceNotes = await read(
+  'stories/materials/DevInterviews131/whatsapp-audio-provenance141.json',
+)
 const request = await read(
   'docs/epics/material-review131/dev-interviews/homework-request.json',
 )
@@ -54,7 +57,7 @@ assert(source.technicalCall.every((item) => item.speaker === 'Priya'))
 assert.equal(source.notes.length, 2)
 assert(
   source.notes.every(
-    (item) => item.speaker === 'Kim' && !/^hi\b/i.test(item.text),
+    (item) => item.speaker === 'Priya' && !/^hi\b/i.test(item.text),
   ),
 )
 assert(practice.noteQuestions.every((group) => group.length === 3))
@@ -90,15 +93,16 @@ const expected = [
 ]
 assert.equal(expected.length, 66)
 assert.equal(new Set(expected.map((item) => item.id)).size, 66)
+const activeRecordings = [...frozen.items, ...voiceNotes.items]
 for (const item of expected) {
-  const recording = frozen.items.find((entry) => entry.id === item.id)
+  const recording = activeRecordings.find((entry) => entry.id === item.id)
   assert(recording, item.id)
-  assert.equal(recording.displayText, item.text, item.id)
+  assert.equal(recording.displayText ?? recording.text, item.text, item.id)
   assert.equal(recording.speaker, item.speaker, item.id)
 }
-assert.equal(video.video.videoId, 'NRiaznQevTA')
-assert.equal(video.video.startSeconds, 36)
-assert.equal(video.video.endSeconds, 93)
+assert.equal(video.video.videoId, 'VtsQXHXRmGM')
+assert.equal(video.video.startSeconds, 348)
+assert.equal(video.video.endSeconds, 492)
 assert.equal(video.items.length, 4)
 const lesson = await readFile(
   resolve(directory, 'DevInterviews131Lesson.tsx'),
@@ -147,7 +151,10 @@ const modulePath = resolve(
   'stories/materials/Practice/lessons/extra-dev-interviews.module.ts',
 )
 const moduleText = await readFile(modulePath, 'utf8')
-assert.deepEqual(source.homework.publishedEnvironments, ['staging', 'production'])
+assert.deepEqual(source.homework.publishedEnvironments, [
+  'staging',
+  'production',
+])
 assert.match(moduleText, /publishedEnvironments:\s*\['staging', 'production'\]/)
 assert.match(
   moduleText,
@@ -180,11 +187,11 @@ console.log(
     {
       pages: pageIds.length,
       minutes: 50,
-      frozenAudioIds: expected.length,
+      activeAudioIds: expected.length,
       vocabulary: 6,
       homeworkCards: 20,
       shadowing: 6,
-      videoSeconds: 57,
+      videoSeconds: video.video.endSeconds - video.video.startSeconds,
       sourceComposition: 'passed',
       limits:
         'No typecheck, audio playback, browser geometry, publication or environment availability claimed',
