@@ -450,7 +450,10 @@ export const RepairShopUpdateScene: Story = {
 export const SharedHomeScene: Story = {
   render: () => (
     <CourseActivity
-      activity={{ ...homeData161.activities.s_mission, type: 'scene-choice' }}
+      activity={{
+        ...homeData161.activities.s_mission_speaking,
+        type: 'scene-choice',
+      }}
       image={homeScene161}
     />
   ),
@@ -458,7 +461,10 @@ export const SharedHomeScene: Story = {
 export const SharedHomeAgreementScene: Story = {
   render: () => (
     <CourseActivity
-      activity={{ ...homeData161.activities.s_reply, type: 'scene-choice' }}
+      activity={{
+        ...homeData161.activities.s_reply_speaking,
+        type: 'scene-choice',
+      }}
       image={homeScene161}
     />
   ),
@@ -507,7 +513,7 @@ export const MovingDayScene: Story = {
 export const TransportCoverageComparison: Story = {
   render: () => (
     <CourseActivity
-      activity={terminalData162.data.activities.s_reply!}
+      activity={terminalData162.data.activities.s_reply_speaking!}
       image={terminalData162.images['c1-09-scene162']}
     />
   ),
