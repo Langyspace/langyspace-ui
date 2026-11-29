@@ -488,6 +488,7 @@ Regra atual de compreensão substitui expressamente os trechos anteriores de pá
 
 - Apresentação pessoal, prática e conversa aberta da experimental seguem a referência “Do you like the park?”: LearningDialogue density="compact", apresentação dialogue e largura content. Não forçar paired ou fill só por serem perguntas/respostas ou começos curtos.
 - Na ajuda sequencial, somente o texto visível dimensiona o balão. Dicas e modelos ocultos continuam montados/inertes para preservar o estado, mas fora do layout; não deixam largura vazia à direita nem altura extra. O próprio texto pode redimensionar naturalmente o balão quando revelado. Não alterar a reserva de geometria de outros modos sem pedido.
+- Nos diálogos gravados, falas de uma ou várias linhas têm o mesmo respiro vertical. O botão de áudio fica ao lado da fala, com sua área clicável, e a tradução aparece em uma linha própria.
 
 ## Largura pertence à composição — feedback54
 

@@ -6,6 +6,7 @@ import { letters as alphabetLetters } from '../../materials/A102/A102.data'
 import { useLessonSpeech as useAlphabetSpeech } from '../../materials/A102/useLessonSpeech'
 import { useState } from 'react'
 import type { Meta, StoryObj } from '@storybook/react-vite'
+import { expect } from 'storybook/test'
 import { ThemeProvider } from 'styled-components'
 import { createTheme } from '../../../src/foundations/theme/createTheme'
 import { GrammarTable } from '../../../src/components/InteractiveMaterial/GrammarTable'
@@ -415,6 +416,65 @@ function InlineDialoguePreview() {
 }
 export const InlineDialogueAnswers: Story = {
   render: () => <InlineDialoguePreview />,
+}
+
+const briefQuestion = 'What time?'
+const wrappedReply =
+  'Around seven. I get out of bed, open the curtains and make my bed'
+
+export const RecordedDialogueSpacing: Story = {
+  tags: ['layout-boundary', 'visual-review'],
+  render: () => (
+    <Styled.Preview>
+      <Styled.Narrow>
+        <LearningDialogue
+          density="compact"
+          onPlay={() => undefined}
+          onTranslate={() => undefined}
+          lines={[
+            {
+              id: 'question',
+              speaker: 'Kim',
+              side: 'start',
+              content: briefQuestion,
+              translation: 'Que horas?',
+              audioLabel: 'Listen to Kim',
+            },
+            {
+              id: 'reply',
+              speaker: 'Ana',
+              side: 'end',
+              content: wrappedReply,
+              translation:
+                'Por volta das sete. Eu levanto, abro as cortinas e arrumo a cama',
+              audioLabel: 'Listen to Ana',
+            },
+          ]}
+        />
+      </Styled.Narrow>
+    </Styled.Preview>
+  ),
+  play: async ({ canvas }) => {
+    const measure = (text: string, speaker: string) => {
+      const message = canvas
+        .getByRole('button', { name: text })
+        .getBoundingClientRect()
+      const audio = canvas.getByRole('button', { name: `Listen to ${speaker}` })
+      const bubble = audio.parentElement!.getBoundingClientRect()
+      return {
+        top: message.top - bubble.top,
+        bottom: bubble.bottom - message.bottom,
+        textHeight: message.height,
+        audioHeight: audio.getBoundingClientRect().height,
+      }
+    }
+    const question = measure(briefQuestion, 'Kim')
+    const reply = measure(wrappedReply, 'Ana')
+    await expect(reply.textHeight).toBeGreaterThan(question.textHeight)
+    await expect(Math.abs(question.top - question.bottom)).toBeLessThan(1)
+    await expect(Math.abs(question.bottom - reply.bottom)).toBeLessThan(1)
+    await expect(question.audioHeight).toBeGreaterThanOrEqual(32)
+  },
 }
 
 function NativeSymbolsPreview() {
