@@ -11,7 +11,7 @@ import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
 import { useLessonPage } from '../shared/useLessonPage'
-import { PromptExercise } from '../shared/LessonExercises'
+import { ChoiceExercise, PromptExercise } from '../shared/LessonExercises'
 import { RoutineHomework } from './RoutineHomework'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'
@@ -19,29 +19,39 @@ import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
 import { characterPortrait } from '../shared/characterPortraits'
 import { lessonVoiceMessageTheme } from '../shared/deviceTheme'
 import { RoutineDialogue } from './RoutineDialogue'
-import { RoutineScene } from './RoutineScene'
+import { RoutineScene, routineScenes } from './RoutineScene'
 import { RoutinePersonal } from './RoutinePersonal'
+import { routineWarmups } from './routineWarmups'
 import { routineRecordings } from './InfluencerRoutine.recordings'
 import source from './InfluencerRoutine.content.json'
 import video from './InfluencerRoutine.video.json'
 import cover from './assets/catalog-cover40.webp'
 import type { InfluencerRoutineLessonProps } from './InfluencerRoutine.types'
 
+const routineSections = source.blocks.map((block, index) => ({
+  block,
+  sceneId: block.key + '-scene',
+  dialogueId: block.key + '-dialogue',
+  personalId: block.key + '-personal',
+  warmups: routineWarmups(block, index),
+}))
+const sectionPageIds = ({
+  sceneId,
+  dialogueId,
+  personalId,
+  warmups,
+}: (typeof routineSections)[number]) => [
+  sceneId,
+  ...warmups.map((round) => round.id),
+  dialogueId,
+  personalId,
+]
+
 export const routinePageIds = [
   'cover',
-  'morning-scene',
-  'morning-dialogue',
-  'morning-personal',
-  'ready-scene',
-  'ready-dialogue',
-  'ready-personal',
+  ...routineSections.slice(0, 2).flatMap(sectionPageIds),
   'grammar',
-  'gym-scene',
-  'gym-dialogue',
-  'gym-personal',
-  'night-scene',
-  'night-dialogue',
-  'night-personal',
+  ...routineSections.slice(2).flatMap(sectionPageIds),
   'bedtime-message',
   'reply',
   's_video131',
@@ -61,50 +71,72 @@ export function InfluencerRoutineLesson({
   const message = routineRecordings.find(
     (clip) => clip.id === 'L.1' && clip.text === source.listening.text,
   )!
-  const activityPages = source.blocks.flatMap((block) => [
-    {
-      id: block.key + '-scene',
-      label: block.sceneTitle,
-      content: (
-        <SlidePage
-          eyebrow="Vocabulary"
-          title={block.sceneTitle}
-          instruction={block.sceneSubtitle}
-          width={{ mediaAspectRatio: 16 / 9 }}
-        >
-          <RoutineScene
-            block={block}
-            active={pageId === block.key + '-scene'}
-          />
-        </SlidePage>
-      ),
-    },
-    {
-      id: block.key + '-dialogue',
-      label: block.dialogueTitle,
-      content: (
-        <RoutineDialogue
-          block={block}
-          active={pageId === block.key + '-dialogue'}
-        />
-      ),
-    },
-    {
-      id: block.key + '-personal',
-      label: block.personal.title,
-      content: (
-        <SlidePage
-          columns={1}
-          density="compact"
-          eyebrow="Your routine"
-          title={block.personal.title}
-          instruction={block.personal.instruction}
-        >
-          <RoutinePersonal prompts={block.personal.prompts} />
-        </SlidePage>
-      ),
-    },
-  ])
+  const activityPages = routineSections.map(
+    ({ block, sceneId, dialogueId, personalId, warmups }) => [
+      {
+        id: sceneId,
+        label: block.sceneTitle,
+        content: (
+          <SlidePage
+            eyebrow="Vocabulary"
+            title={block.sceneTitle}
+            instruction={block.sceneSubtitle}
+            width={{ mediaAspectRatio: 16 / 9 }}
+          >
+            <RoutineScene block={block} active={pageId === sceneId} />
+          </SlidePage>
+        ),
+      },
+      ...warmups.map((round) => ({
+        id: round.id,
+        label: round.question,
+        content: (
+          <SlidePage
+            columns={1}
+            width="focused"
+            eyebrow="Warm-up"
+            title={round.question}
+            instruction="Look at the highlighted clue. Say your answer, then choose it"
+          >
+            <ChoiceExercise
+              presentation="warmup"
+              counter={round.counter}
+              question={round.question}
+              options={round.options}
+              correctIndex={round.correctIndex}
+              image={{
+                src: routineScenes[block.key as keyof typeof routineScenes],
+                alt: round.cue,
+                focus: round.focus,
+              }}
+            />
+          </SlidePage>
+        ),
+      })),
+      {
+        id: dialogueId,
+        label: block.dialogueTitle,
+        content: (
+          <RoutineDialogue block={block} active={pageId === dialogueId} />
+        ),
+      },
+      {
+        id: personalId,
+        label: block.personal.title,
+        content: (
+          <SlidePage
+            columns={1}
+            density="compact"
+            eyebrow="Your routine"
+            title={block.personal.title}
+            instruction={block.personal.instruction}
+          >
+            <RoutinePersonal prompts={block.personal.prompts} />
+          </SlidePage>
+        ),
+      },
+    ],
+  )
   const pages = [
     {
       id: 'cover',
@@ -120,7 +152,7 @@ export function InfluencerRoutineLesson({
         />
       ),
     },
-    ...activityPages.slice(0, 6),
+    ...activityPages.slice(0, 2).flat(),
     {
       id: 'grammar',
       label: source.grammar.title,
@@ -148,7 +180,7 @@ export function InfluencerRoutineLesson({
         </SlidePage>
       ),
     },
-    ...activityPages.slice(6),
+    ...activityPages.slice(2).flat(),
     {
       id: 'bedtime-message',
       label: source.listening.title,
