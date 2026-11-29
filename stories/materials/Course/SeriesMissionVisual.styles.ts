@@ -15,6 +15,34 @@ export const PhoneScene = styled.figure`
   }
 `
 
+// Screen bounds from the uncropped landscape phone illustration.
+export const Screen = styled.div`
+  position: absolute;
+  inset: 22.15% 15.6% 29.25% 8.65%;
+  overflow: hidden;
+  border-radius: 3.2cqw;
+
+  > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+`
+
+export const SeriesTitle = styled.span`
+  position: absolute;
+  inset-block-start: 2cqw;
+  inset-inline-start: 2cqw;
+  padding: 0.55cqw 1.3cqw;
+  border-radius: ${theme.radius.sm};
+  color: ${theme.colors.palette.white};
+  background: ${theme.colors.palette.extended.ink};
+  font-size: clamp(0.5625rem, 2.6cqw, ${theme.typography.fontSize.sm});
+  font-weight: ${theme.typography.fontWeight.semibold};
+  line-height: 1.2;
+`
+
 export const Subtitle = styled.figcaption`
   position: absolute;
   /* Align to the lower edge and midpoint of the screen in the supplied art. */
