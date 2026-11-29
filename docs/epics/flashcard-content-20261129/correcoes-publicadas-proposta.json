@@ -1,0 +1,6421 @@
+{
+  "environment": "local proposal; NOT applied",
+  "source": "read-only school activity snapshot 2026-11-29",
+  "forbiddenChanges": [
+    "assignments",
+    "levels",
+    "status",
+    "history",
+    "scheduler"
+  ],
+  "updates": [
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "course-a1-03-mother",
+      "word": "mother",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My dad's wife. She is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "course-a1-03-father",
+      "word": "father",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My mum's husband. He is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "course-a1-03-parents",
+      "word": "parents",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My mum and dad are my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "course-a1-03-brother",
+      "word": "brother",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have the same parents. He is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "course-a1-03-sister",
+      "word": "sister",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have the same parents. She is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "course-a1-03-friend",
+      "word": "friend",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We aren't family, but we like spending time together. Kim is my ___."
+        },
+        "translation": {
+          "before": "amigo",
+          "after": "amigo(a)"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-husband",
+      "word": "husband",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I am married to him. He is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-wife",
+      "word": "wife",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I am married to her. She is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-son",
+      "word": "son",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "He is my child. I am his mum. He is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-daughter",
+      "word": "daughter",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She is my child. I am her dad. She is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-grandmother",
+      "word": "grandmother",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My mum's mum is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-grandfather",
+      "word": "grandfather",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My dad's dad is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-aunt",
+      "word": "aunt",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My mum's sister is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-uncle",
+      "word": "uncle",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My dad's brother is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-cousin",
+      "word": "cousin",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My aunt's child is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-partner",
+      "word": "partner",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We live together as a couple. This is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "id": "flashcard124-neighbor",
+      "word": "neighbor",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She lives in the house next to mine. She is my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "course-a1-04-work",
+      "word": "work",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I go to the office every day. I ___ there."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "course-a1-04-study",
+      "word": "study",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I have an English test tomorrow. I need to ___ tonight."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "course-a1-04-morning",
+      "word": "morning",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's 8 a.m. Good ___!"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "course-a1-04-afternoon",
+      "word": "afternoon",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's 3 p.m. Good ___!"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "course-a1-04-evening",
+      "word": "evening",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's 7 p.m. Good ___!"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "deck-a1-verbs-read",
+      "word": "read",
+      "edits": {
+        "exampleTranslation": {
+          "before": "Eu li um livro.",
+          "after": "Eu leio um livro."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "deck-a1-verbs-make",
+      "word": "make",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I mix eggs, flour and sugar. I ___ a cake."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "id": "deck-a1-verbs-call",
+      "word": "call",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I use my phone to ___ my mum."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "course-a1-06-on",
+      "word": "on",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The book is resting ___ the table, not below it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "course-a1-06-in",
+      "word": "in",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The cat is ___ the box. Only its head is outside."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "course-a1-06-under",
+      "word": "under",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The cat is ___ the bed. Look down to see it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "course-a1-06-next-to",
+      "word": "next to",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My chair is right ___ yours, side by side."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "deck-a2-travel-behind",
+      "word": "behind",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The dog is ___ the door. Open it to see him."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "deck-a2-travel-in-front-of",
+      "word": "in front of",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The taxi is ___ the hotel, by the main entrance."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "deck-a2-travel-between",
+      "word": "between",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "One shop is on the left and one on the right. The café is ___ them."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "flashcard124-a-chair",
+      "word": "a chair",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need something to sit on. I need ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "flashcard124-a-door",
+      "word": "a door",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "You open this to enter a room. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "flashcard124-a-window",
+      "word": "a window",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "You can look through this to see outside. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-06-flashcards",
+      "id": "flashcard124-a-desk",
+      "word": "a desk",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I sit at this small table to work on my laptop. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "course-a1-07-passport",
+      "word": "passport",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/ba4b102f2462e545c3a5e2d70bb9e3e8ca43107afd31e87eb4264ebce0a560d8/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/b43e930a4f5acf925e42004d106f23546c6961ae9e1d2e3435da9aafe880261b/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "course-a1-07-suitcase",
+      "word": "suitcase",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/ba4b102f2462e545c3a5e2d70bb9e3e8ca43107afd31e87eb4264ebce0a560d8/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/22afdcfe1c6431ecafb8af564d9f996b2e3a0cdef8d1d5dc17084ae5cfcd2edd/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "course-a1-07-plane",
+      "word": "plane",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/ba4b102f2462e545c3a5e2d70bb9e3e8ca43107afd31e87eb4264ebce0a560d8/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/6994b7c845a1a8e26feaeed5c9caed8029604407bbd2e22b6f134499ee81f1d0/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "course-a1-07-taxi",
+      "word": "taxi",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/ba4b102f2462e545c3a5e2d70bb9e3e8ca43107afd31e87eb4264ebce0a560d8/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/a7bc6394b91cb95fbe3617b4514ccbe7f2b3e1afd218145fcb844d91637db8e9/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "course-a1-07-bus",
+      "word": "bus",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/ba4b102f2462e545c3a5e2d70bb9e3e8ca43107afd31e87eb4264ebce0a560d8/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/5818b4304eb0af682a1b5fd14868866939e5882e3c3e76da3783d21dbd522e6f/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "course-a1-07-gate",
+      "word": "gate",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Our plane leaves from this part of the airport. Which ___ do we need?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "deck-a2-travel-boarding-pass",
+      "word": "boarding pass",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I have checked in. I show my ___ before I get on the plane."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "deck-a2-travel-ticket",
+      "word": "ticket",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I pay for my trip and buy a ___."
+        },
+        "exampleTranslation": {
+          "before": "Comprei um ingresso on-line.",
+          "after": "Comprei uma passagem on-line."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "deck-a2-travel-departure",
+      "word": "departure",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The plane leaves at nine. The ___ is at nine."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "deck-a2-travel-arrival",
+      "word": "arrival",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The plane gets here at ten. The ___ is at ten."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "deck-a2-travel-flight",
+      "word": "flight",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The journey by plane takes two hours. It's a short ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "deck-a2-travel-security-check",
+      "word": "security check",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before boarding, they check my bags. I go through a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-07-flashcards",
+      "id": "deck-a2-travel-customs",
+      "word": "customs",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "They ask what goods I am bringing into the country. I go through ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "course-a1-08-reception",
+      "word": "reception",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need help with my hotel room. I'll call ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-reservation",
+      "word": "reservation",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I want a room for Friday. Can I make a ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-check-in",
+      "word": "check in",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've just arrived at the hotel. I'd like to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-check-out",
+      "word": "check out",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm leaving the hotel now. I'd like to ___ and return my key."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-breakfast-included",
+      "word": "breakfast included",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Do I pay extra for food in the morning, or is ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-floor",
+      "word": "floor",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My room is upstairs, on the second ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-wifi-password",
+      "word": "wifi password",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I want to use the hotel's internet. What's the ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-clean-room",
+      "word": "clean room",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There is no dust and the sheets are fresh. It's a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-08-flashcards",
+      "id": "deck-a2-travel-cheap-hotel",
+      "word": "cheap hotel",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The rooms cost very little. It's a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "course-a1-10-coffee",
+      "word": "coffee",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/6743ae700ffe0ccd739e19e24d7a081c1586ebbed8bed441a7c7cf7cbefc15f4/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/e327e0b7f4a7fd0a23bc9caf8c94dabe9bfcb5fce894b08cf50be5a53758cfe2/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "course-a1-10-tea",
+      "word": "tea",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/6743ae700ffe0ccd739e19e24d7a081c1586ebbed8bed441a7c7cf7cbefc15f4/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/5389ea0f80766d72d4273c3cc4c4d77a6d6af7dba69e01360d8df9a5d5b8a303/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "course-a1-10-water",
+      "word": "water",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/6743ae700ffe0ccd739e19e24d7a081c1586ebbed8bed441a7c7cf7cbefc15f4/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/cb0c7866040be8971860eb474a96520276d57372a05c6a65d774ffc2a29164d5/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "course-a1-10-juice",
+      "word": "juice",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/6743ae700ffe0ccd739e19e24d7a081c1586ebbed8bed441a7c7cf7cbefc15f4/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/81f1fde2dd1eae0eee6d5d1b06a514528f5928cad019b9f320a7d34f7ca12b87/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "course-a1-10-sandwich",
+      "word": "sandwich",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/6743ae700ffe0ccd739e19e24d7a081c1586ebbed8bed441a7c7cf7cbefc15f4/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/2bc3b03452c7f2b2b7bcf29f1f14be65efa5d4595cae7d1c95bf55aeae40b0b9/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "course-a1-10-cake",
+      "word": "cake",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/6743ae700ffe0ccd739e19e24d7a081c1586ebbed8bed441a7c7cf7cbefc15f4/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/8be7176548c3ca35919709057bc4fd03b3f0d56bfdc949eb9d0e6e8dda82e9a4/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "deck-a1-food-combinations-fruit-bowl",
+      "word": "fruit bowl",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Whole fruit is on the table in a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-10-flashcards",
+      "id": "deck-a1-food-combinations-fruit-salad",
+      "word": "fruit salad",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Different fruits are cut up and mixed together. I'd like some ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "course-a1-11-t-shirt",
+      "word": "T-shirt",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/3c7e28d1e5dc0dd308a715c23ba9da10694c83330cfed758a8c61b135762a7d0/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "course-a1-11-shoes",
+      "word": "shoes",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/344a6c6912212c241123aeec72bc075f29bf23a31e8a01197a4bb9b12271d5f0/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "course-a1-11-jacket",
+      "word": "jacket",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/eec9a9c8b2b554873d00cd803aaa3ebe3f7ddf6748f9061a850f6be956567348/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "course-a1-11-bag",
+      "word": "bag",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/5b65fce3b9bb32535c5816608abfe1b82b29cdfe5009bd73396450ec3483982b/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "course-a1-11-glasses",
+      "word": "glasses",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/4ab89d2f3d4cb85b69786e5b21793166de3c99d7c9a5a01995f817eb6ad39bb1/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "course-a1-11-dress",
+      "word": "dress",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/7f56df47e3f257036c86c824fbdbf275b7a6f616672895919ce90728ab3e8fb9/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "deck-a2-clothing-essentials-jeans",
+      "word": "jeans",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "These long trousers are made of denim. I wear ___ with a T-shirt."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "deck-a2-clothing-essentials-size",
+      "word": "size",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This shirt is too small. Do you have it in a bigger ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "deck-a2-clothing-essentials-fitting-room",
+      "word": "fitting room",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Can I try these clothes on? Where is the ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "id": "deck-a2-clothing-essentials-try-on",
+      "word": "try on",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Can I ___ this jacket before I buy it?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "course-a2-02-visited-a-museum",
+      "word": "visited a museum",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/01faec4807a65385bc18d25a97a19bfd785559d4aa92827da3d5d424211a1a1d/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/e6fbbbbfb6550382821b733164d2615423b9d3d831654cfc92a592c01c7bcd62/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "course-a2-02-went-to-a-market",
+      "word": "went to a market",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/01faec4807a65385bc18d25a97a19bfd785559d4aa92827da3d5d424211a1a1d/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/67d308a4e29a00a02e4a27215870de88b9aac5c2ce3f2fa215fc0bd960d060f5/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "course-a2-02-had-coffee",
+      "word": "had coffee",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/01faec4807a65385bc18d25a97a19bfd785559d4aa92827da3d5d424211a1a1d/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/834012bed10ddc1f0804a63b0856d1f582d911e1d541826db032311763bfed5b/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "course-a2-02-took-photos",
+      "word": "took photos",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/01faec4807a65385bc18d25a97a19bfd785559d4aa92827da3d5d424211a1a1d/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/3c8fbf97dbc6fca502935ab95beac523cece83fd20c1766bdd182721b9ebb47e/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "course-a2-02-walked-on-the-beach",
+      "word": "walked on the beach",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/01faec4807a65385bc18d25a97a19bfd785559d4aa92827da3d5d424211a1a1d/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/d4782addd166211a4415a8cb707d0be0974e91cc5c11bd662e4708131b466903/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "course-a2-02-stayed-at-home",
+      "word": "stayed at home",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/01faec4807a65385bc18d25a97a19bfd785559d4aa92827da3d5d424211a1a1d/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/f606d81f580727e2b252c41277a5b25a664aeca11c981b8344d0eeabad7a41b1/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-went-out",
+      "word": "I went out.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I didn't stay at home last night. ___ with my friends."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-had-a-great-time",
+      "word": "I had a great time.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Did you enjoy the party last night? B: Yes! ___."
+        },
+        "exampleTranslation": {
+          "before": "R: Como foi seu fim de semana? B: Eu me diverti muito.",
+          "after": "A: Como foi seu fim de semana? B: Eu me diverti muito."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-broke-my-phone",
+      "word": "I broke my phone.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My phone fell on the floor yesterday. The screen cracked. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-couldnt-sleep",
+      "word": "I couldn't sleep.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I was awake all night. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-didnt-like-it",
+      "word": "I didn't like it.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Did you enjoy the film? B: No, ___."
+        },
+        "exampleTranslation": {
+          "before": "R: Como estava a comida? B: Eu não gostei.",
+          "after": "A: Como estava a comida? B: Eu não gostei."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-got-home-late",
+      "word": "I got home late.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I arrived after midnight yesterday. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-had-lunch",
+      "word": "I had lunch.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "At one yesterday, I ate a sandwich. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-had-a-busy-day",
+      "word": "I had a busy day.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Yesterday I had work, classes and shopping. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-went-to-work",
+      "word": "I went to work.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I took the bus to the office yesterday. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-woke-up-early",
+      "word": "I woke up early.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Yesterday I opened my eyes at five in the morning. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-went-to-bed-late",
+      "word": "I went to bed late.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Last night I didn't get into bed until two. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-really-enjoyed-it",
+      "word": "I really enjoyed it.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Did you like the film? B: Yes, ___. I'd watch it again."
+        },
+        "exampleTranslation": {
+          "before": "R: Como foi o filme? B: Eu gostei muito.",
+          "after": "A: Como foi o filme? B: Eu gostei muito."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-was-surprised",
+      "word": "I was surprised.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I didn't expect a gift! ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-02-flashcards",
+      "id": "deck-b1-conversation-starters-i-learned-a-lot",
+      "word": "I learned a lot.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The course taught me many new things. ___."
+        },
+        "exampleTranslation": {
+          "before": "R: Como foi o curso? B: Aprendi muito.",
+          "after": "A: Como foi o curso? B: Aprendi muito."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "deck-a1-verbs-help",
+      "word": "help",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This box is too heavy. Can you ___ me?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "deck-a1-verbs-bring",
+      "word": "bring",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm at home. Can you ___ my bag here when you come?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "deck-a1-verbs-put",
+      "word": "put",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Please ___ the bag on the table."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "deck-a1-verbs-give",
+      "word": "give",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need that pen. Could you ___ it to me?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "deck-a1-verbs-fix",
+      "word": "fix",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My bike is broken. Can you ___ it?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "deck-a1-verbs-clean",
+      "word": "clean",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The kitchen is dirty. Let's ___ it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "deck-a1-verbs-choose",
+      "word": "choose",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have two options. Which one will you ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "flashcard124-a-desk",
+      "word": "a desk",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I sit at this small table to work on my laptop. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-05-flashcards",
+      "id": "flashcard124-a-window",
+      "word": "a window",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "You can look through this to see outside. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "course-a2-06-fever",
+      "word": "a fever",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I feel very hot and my temperature is 39°C. I have ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "course-a2-06-cough",
+      "word": "a cough",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I keep making a sudden sound from my throat. I have ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-an-earache",
+      "word": "an earache",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My ear hurts. I have ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-a-toothache",
+      "word": "a toothache",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My tooth hurts. I have ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-a-cold",
+      "word": "a cold",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm sneezing and my nose is running. I think I have ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-dizzy",
+      "word": "dizzy",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "When I stand up, the room seems to spin. I feel ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-sick",
+      "word": "sick",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I don't feel well today. I feel ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "course-a1-01-tired",
+      "word": "tired",
+      "edits": {
+        "backAudioSrc": {
+          "before": "/flashcards/course-practice/a1-01/course-a1-01-tired/back-audio.mp3",
+          "after": "/flashcards/course-practice/a1-01/course-a1-01-tired/audio.mp3"
+        },
+        "frontPrompt": {
+          "before": null,
+          "after": "I need to sleep. I'm very ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-a-runny-nose",
+      "word": "a runny nose",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I keep needing tissues because I have ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-temperature",
+      "word": "temperature",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I feel hot. Can you check my ___ with the thermometer?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-medicine",
+      "word": "medicine",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This tablet may help when someone is ill. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-rest",
+      "word": "rest",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "You look tired. Sit down and get some ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-an-appointment",
+      "word": "an appointment",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I want to see the doctor at three. Can I make ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "id": "flashcard124-a-pharmacy",
+      "word": "a pharmacy",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where can I buy medicine? At ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "course-a2-08-take-a-tram",
+      "word": "take a tram",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/1f9f6d41f00437f3b9bf4bca61dd688704ab9a048af11539cf25631db4814af5/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/213532505b466b0aabef512d7a673bb0d2cc8cea9aaf816e5110599fd7865257/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "course-a2-08-visit-a-castle",
+      "word": "visit a castle",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/1f9f6d41f00437f3b9bf4bca61dd688704ab9a048af11539cf25631db4814af5/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/1bb3653973bf73a2968d4fd1677e2815fcc5afb42e47c75faad97757e04ce5b2/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "course-a2-08-try-a-pastel-de-nata",
+      "word": "try a pastel de nata",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/1f9f6d41f00437f3b9bf4bca61dd688704ab9a048af11539cf25631db4814af5/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/d14ee7dc6ac5fa253a30e9d002e626a00136510b8d7eac533d04a440f547b6a6/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "course-a2-08-see-the-tiles",
+      "word": "see the tiles",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/1f9f6d41f00437f3b9bf4bca61dd688704ab9a048af11539cf25631db4814af5/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/553502d30900eb3ed0017688835e07903f59ba17180285e2bd625a12a38d6260/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "course-a2-08-watch-the-sunset",
+      "word": "watch the sunset",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/1f9f6d41f00437f3b9bf4bca61dd688704ab9a048af11539cf25631db4814af5/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/0612bc94257614a1540b8e6baf43b7f555359fdba982d5796bc0004b2401bfe1/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "course-a2-08-visit-the-aquarium",
+      "word": "visit the aquarium",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/1f9f6d41f00437f3b9bf4bca61dd688704ab9a048af11539cf25631db4814af5/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/7389b97541fff63e1f737ca1c705d6c4fcebe75ba4882634033e0fd8d3efa338/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-ive-been-there",
+      "word": "I've been there.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Do you know Lisbon? B: Yes! ___ I visited last year."
+        },
+        "exampleTranslation": {
+          "before": "R: Você já esteve em Londres? B: Eu estive lá.",
+          "after": "A: Você já esteve em Londres? B: Eu estive lá."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-ive-never-tried-it",
+      "word": "I've never tried it.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Do you like sushi? B: I don't know. ___."
+        },
+        "exampleTranslation": {
+          "before": "R: Você gosta de sushi? B: Nunca experimentei.",
+          "after": "A: Você gosta de sushi? B: Nunca experimentei."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-how-was-it",
+      "word": "How was it?",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: I went to a concert yesterday. B: ___?"
+        },
+        "exampleTranslation": {
+          "before": "R: Tive uma entrevista de emprego. B: Como foi?",
+          "after": "A: Tive uma entrevista de emprego. B: Como foi?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-it-was-fun",
+      "word": "It was fun.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Did you enjoy the party? B: Yes! ___ We laughed all evening."
+        },
+        "exampleTranslation": {
+          "before": "R: Como foi a festa? B: Foi divertido.",
+          "after": "A: Como foi a festa? B: Foi divertido."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-it-was-too-crowded",
+      "word": "It was too crowded.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Did you enjoy the market? B: No. ___ We could hardly move."
+        },
+        "exampleTranslation": {
+          "before": "R: Como foi o shopping? B: Estava muito lotado.",
+          "after": "A: Como foi o shopping? B: Estava muito lotado."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-it-was-worth-it",
+      "word": "It was worth it.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The tickets were expensive, but the concert was amazing. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-i-really-enjoyed-it",
+      "word": "I really enjoyed it.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Did you like the film? B: Yes, ___. I'd watch it again."
+        },
+        "exampleTranslation": {
+          "before": "R: Como foi o filme? B: Eu gostei muito.",
+          "after": "A: Como foi o filme? B: Eu gostei muito."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-i-tried-something-new",
+      "word": "I tried something new.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I usually order pizza, but yesterday I had sushi for the first time. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-that-sounds-nice",
+      "word": "That sounds nice.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: We're having a picnic by the sea. B: ___! Have a good time."
+        },
+        "exampleTranslation": {
+          "before": "R: Fui à praia. B: Isso parece legal.",
+          "after": "A: Fui à praia. B: Isso parece legal."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-tell-me-more",
+      "word": "Tell me more.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: I've started a new job. B: ___! What's it like?"
+        },
+        "exampleTranslation": {
+          "before": "R: Comecei um novo curso. B: Conte-me mais.",
+          "after": "A: Comecei um novo curso. B: Conte-me mais."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-how-come",
+      "word": "How come?",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: I'm leaving the party already. B: ___? It's only nine!"
+        },
+        "exampleTranslation": {
+          "before": "R: Vou sair mais cedo hoje. B: Como assim?",
+          "after": "A: Vou sair mais cedo hoje. B: Como assim?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-what-about-you",
+      "word": "What about you?",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I like tea. ___? Do you prefer tea or coffee?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-a2-travel-how-do-i-get-there",
+      "word": "How do I get there?",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: The hotel is near the park. B: ___ from the station?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-08-flashcards",
+      "id": "deck-b1-conversation-starters-of-course",
+      "word": "Of course.",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A: Could you help me? B: ___! What do you need?"
+        },
+        "exampleTranslation": {
+          "before": "R: Você pode me ajudar? B: Claro.",
+          "after": "A: Você pode me ajudar? B: Claro."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "course-a2-11-hike",
+      "word": "a hike",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/80081312d320aa4209466a8619a3303a5c709133048f04f5ad85447687c8edd9/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/b5833e6452b4d26b0dcf19d7e031abb94fe366c61af76bb375018e250106bb45/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "course-a2-11-trail",
+      "word": "a trail",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/80081312d320aa4209466a8619a3303a5c709133048f04f5ad85447687c8edd9/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/ebeb1dae27e6450609adab5cdf32ca0b3eb3dbe4c168bd6496018d5dffb0ada9/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "course-a2-11-museum",
+      "word": "a museum",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We can see old objects and art here. Let's visit ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "course-a2-11-forecast",
+      "word": "a forecast",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Will it rain tomorrow? Let's check ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "course-a2-11-backup-plan",
+      "word": "a backup plan",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "If the hike is cancelled, we'll visit a museum. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-a-storm",
+      "word": "a storm",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There is heavy rain, thunder and strong wind. There's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-sunny",
+      "word": "sunny",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There are no clouds and the sun is shining. It's ___ today."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-cloudy",
+      "word": "cloudy",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The sky is full of clouds. It's ___ today."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-windy",
+      "word": "windy",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Hold on to your hat! It's very ___ today."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-an-umbrella",
+      "word": "an umbrella",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's raining. I'll take ___ to keep the rain off me."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-a-shelter",
+      "word": "a shelter",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We need a covered place to wait out the rain. Let's find ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-cancel",
+      "word": "cancel",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The storm is too strong. We can't go. We need to ___ the trip."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-postpone",
+      "word": "postpone",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Let's move the picnic from Saturday to Sunday. We'll ___ it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-indoors",
+      "word": "indoors",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's raining. Let's stay ___, inside the house."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "flashcard124-dry",
+      "word": "dry",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It hasn't rained. The path isn't wet; it's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "course124-a204-v81-5",
+      "word": "a picnic",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards/course-practice/expanded124/d7c400091e24223c011f9fc051bb9b06ac3a6f477b8ebfdafe856c2a71ceeb8a.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/97196f6c844341d68eedd0c76dd926cfea7e5e90bb39654c0919283a3db3589b/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "course-a1-07-bus",
+      "word": "bus",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/ba4b102f2462e545c3a5e2d70bb9e3e8ca43107afd31e87eb4264ebce0a560d8/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/5818b4304eb0af682a1b5fd14868866939e5882e3c3e76da3783d21dbd522e6f/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "id": "deck-a2-travel-ticket",
+      "word": "ticket",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I pay for my trip and buy a ___."
+        },
+        "exampleTranslation": {
+          "before": "Comprei um ingresso on-line.",
+          "after": "Comprei uma passagem on-line."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "course-b1-02-cinema",
+      "word": "a cinema",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/984053a6feeeb1832944531386155d2b722956036536905e837f14487b67d8f6/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/e76e34c4fada3f4b20c98bdb7f0ec78703199581e866fde1a3a2d26d9c25a8e3/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "0",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "course-b1-02-playground",
+      "word": "a playground",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/984053a6feeeb1832944531386155d2b722956036536905e837f14487b67d8f6/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/8187881cac6b1ed229b2098f0c11bf04cdddef4c5324cec5e9156ee9745cfb0e/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "course-b1-02-corner-shop",
+      "word": "a corner shop",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I just need milk. I'll get it at ___ near my house."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "course-b1-02-square",
+      "word": "a square",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "People meet in this open public space between buildings. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "course-b1-02-factory",
+      "word": "a factory",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/984053a6feeeb1832944531386155d2b722956036536905e837f14487b67d8f6/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/87572a3a11793d172ead8af615850e545c33f0767ae60c20b5cc2d3839a9adb9/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "course-b1-02-apartment-block",
+      "word": "an apartment block",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/984053a6feeeb1832944531386155d2b722956036536905e837f14487b67d8f6/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/5c0c008400213f984e29f1fe911dc24344a6643ca52ecd974aa071b6dc55237a/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-neighborhood",
+      "word": "a neighborhood",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This is the part of town where I live. It's a friendly ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-library",
+      "word": "a library",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can borrow books here for free. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-post-office",
+      "word": "a post office",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where can I buy stamps and send a parcel? At ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-town-hall",
+      "word": "a town hall",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The local council works in this building. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-pavement",
+      "word": "a pavement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Walk beside the road, away from the cars. Use ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-traffic-lights",
+      "word": "traffic lights",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Drivers stop at red and go at green. They watch the ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-crossroads",
+      "word": "a crossroads",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Two roads meet here. We have reached ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-park",
+      "word": "a park",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A public green place to walk, sit on the grass and relax. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-swimming-pool",
+      "word": "a swimming pool",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "People can swim in this large artificial area of water. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-shopping-center",
+      "word": "a shopping center",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There are many different shops inside one complex. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-supermarket",
+      "word": "a supermarket",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can buy food and household products in this large shop. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-a-warehouse",
+      "word": "a warehouse",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Goods are stored here before going to shops. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-02-flashcards",
+      "id": "flashcard124-green-space",
+      "word": "green space",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This part of the city has grass and trees rather than buildings. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "course-b1-06-job-offer",
+      "word": "a job offer",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The company wants to hire me. They've sent me ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "course-b1-06-salary",
+      "word": "a salary",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The job pays €3,000 a month. That's ___ of €36,000 a year."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "course-b1-06-commute",
+      "word": "a commute",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "An hour from home to work every day? That's ___ I'd like to avoid."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "course-b1-06-working-hours",
+      "word": "working hours",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I start at nine and finish at five. Those are my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "course-b1-06-relocate",
+      "word": "relocate",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The job is in another city, so I'd have to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "course-b1-06-career-opportunity",
+      "word": "a career opportunity",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This role could help me grow professionally. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-contract",
+      "word": "contract",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The written agreement sets out my pay and hours. I'll read the ___ before signing."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-benefits",
+      "word": "benefits",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The pay is good, and the job includes health insurance. What other ___ are there?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-annual-leave",
+      "word": "annual leave",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I have twenty paid days off for holidays. That's my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-remote-work",
+      "word": "remote work",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I do my job from home instead of the office. I prefer ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-hybrid-work",
+      "word": "hybrid work",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I work at home three days and in the office two. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-academy-workload",
+      "word": "workload",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I have too many tasks this week. My ___ is too heavy."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-promotion",
+      "word": "promotion",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm moving to a more senior role at the same company. I've got a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-training",
+      "word": "training",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm learning how to use the new system. The company provides ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-time-off",
+      "word": "time off",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need a few days away from work. Can I take some ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-academy-schedule",
+      "word": "schedule",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What time is each meeting? Let me check my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-budget",
+      "word": "budget",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We can spend €500, no more. That's our ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-responsibility",
+      "word": "responsibility",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's my job to keep this information safe. That's my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-team-member",
+      "word": "team member",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Ana works with us on the same project. She's a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-06-flashcards",
+      "id": "deck-b2-business-role",
+      "word": "role",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What do you do in the company? What's your ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "course-b1-08-settle-in",
+      "word": "settle in",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've just moved here. It'll take a few weeks to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "course-b1-08-commute",
+      "word": "commute",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "How long is your daily ___ to work?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "course-b1-08-dress-in-layers",
+      "word": "dress in layers",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/9b9aceb3d484aa083558642a9dc7b6fb29a52572ff574c9d37551ea735ef4fa6/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/793600a3258e27b1c0822ae32b8d9ffcce6e0d915612b1078ea0a0a04f0b3f74/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "course-b1-08-feel-homesick",
+      "word": "feel homesick",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I miss my family and my old town. I sometimes ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "course-b1-08-make-friends",
+      "word": "make friends",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'd like to meet people and ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "course-b1-08-adjust-your-routine",
+      "word": "adjust your routine",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Your new job starts earlier. You'll need to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-get-used-to",
+      "word": "get used to",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The weather feels strange now, but you'll ___ it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-a-new-environment",
+      "word": "a new environment",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "New city, new people, new routines: I'm adapting to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-a-time-difference",
+      "word": "a time difference",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's noon here but 8 a.m. at home. There's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-culture-shock",
+      "word": "culture shock",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Everything feels unfamiliar in this country. I'm experiencing ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-local-customs",
+      "word": "local customs",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "People greet each other differently here. I'm learning the ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-a-support-network",
+      "word": "a support network",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Friends and family help me when things are difficult. I have ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-keep-in-touch",
+      "word": "keep in touch",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Let's message each other after I move. I'd love to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-belong",
+      "word": "belong",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "People include me and I feel accepted here. I feel I ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-fit-in",
+      "word": "fit in",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "At first I felt different from everyone. Now I feel I ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-independence",
+      "word": "independence",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Living on my own has taught me to make my own decisions. I value my ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-practical-skills",
+      "word": "practical skills",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can cook, manage money and fix a bike. These are useful ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-a-language-barrier",
+      "word": "a language barrier",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We couldn't understand each other because we spoke different languages. There was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-a-social-circle",
+      "word": "a social circle",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've met a group of people I spend time with. I'm building ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-08-flashcards",
+      "id": "flashcard124-feel-at-home",
+      "word": "feel at home",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Everyone is so welcoming here. They make me ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "course-b1-09-serial-number",
+      "word": "a serial number",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Every bike has its own identifying code on the frame. Look for ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "course-b1-09-report",
+      "word": "a report",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Please write down what happened and send the details to the police in ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "course-b1-09-lost-property",
+      "word": "lost property",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I left my bag on the train. Where's the ___ office?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "deck-b2-legal-english-theft",
+      "word": "theft",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Someone took my locked bike without permission. I reported the ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "deck-b2-legal-english-crime",
+      "word": "crime",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Stealing a bike is a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "deck-b2-legal-english-witness",
+      "word": "witness",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She saw the bike being stolen. She's a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "deck-b2-academy-evidence",
+      "word": "evidence",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The camera footage could help prove what happened. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "deck-b2-legal-english-document",
+      "word": "document",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Please bring a passport or another official ___ to prove who you are."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "deck-b2-legal-english-property",
+      "word": "property",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The house belongs to Ana. It's her ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "deck-b2-legal-english-ownership",
+      "word": "ownership",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "How can I prove the bike belongs to me? I need proof of ___."
+        },
+        "translation": {
+          "before": "propriedade",
+          "after": "posse / direito de propriedade"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "flashcard124-a-wheel",
+      "word": "a wheel",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This round part turns and helps the bike move. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "flashcard124-a-handlebar",
+      "word": "a handlebar",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I hold this part of the bike to steer it. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "flashcard124-a-frame",
+      "word": "a frame",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The wheels and handlebars are attached to this main structure of the bike. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "flashcard124-a-security-camera",
+      "word": "a security camera",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The device above the door records what happens. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "flashcard124-a-police-station",
+      "word": "a police station",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need to report my stolen bike in person. I'll go to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "flashcard124-a-description",
+      "word": "a description",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Tell me its colour, size and shape. Give me ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-09-flashcards",
+      "id": "flashcard124-an-incident-number",
+      "word": "an incident number",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The police gave me a code to refer to my case. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-b1-11-guest",
+      "word": "a guest",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I don't live here; I've been invited to the party. I'm ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-b1-11-host",
+      "word": "a host",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's my party. I welcome the people I've invited. I'm ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-b1-11-couple",
+      "word": "a couple",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "They are in a relationship. They are ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-b1-11-speech",
+      "word": "a speech",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The host stands up and says a few words to everyone. He gives ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-b1-11-dance-floor",
+      "word": "a dance floor",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This area is where people stand up and move to the music. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-b1-11-celebration",
+      "word": "a celebration",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We're having a party because they've got married. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-a1-11-dress",
+      "word": "dress",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/7f56df47e3f257036c86c824fbdbf275b7a6f616672895919ce90728ab3e8fb9/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-a1-11-glasses",
+      "word": "glasses",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/4ab89d2f3d4cb85b69786e5b21793166de3c99d7c9a5a01995f817eb6ad39bb1/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "1",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-a1-11-jacket",
+      "word": "jacket",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/eec9a9c8b2b554873d00cd803aaa3ebe3f7ddf6748f9061a850f6be956567348/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "2",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b1-11-flashcards",
+      "id": "course-a1-11-shoes",
+      "word": "shoes",
+      "edits": {
+        "imageSrc": {
+          "before": "/flashcards-transparent/course-images/cc8b090ec2a7d9c3fd5d6ed68d3f2a9e899e96a93b2a7e558d6ac40504bf2716/image.webp",
+          "after": "/flashcards-transparent/content-review20261129/native/344a6c6912212c241123aeec72bc075f29bf23a31e8a01197a4bb9b12271d5f0/image.webp"
+        },
+        "imageRegion": {
+          "before": {
+            "columns": "3",
+            "rows": "2",
+            "column": "1",
+            "row": "0",
+            "sourceAspectRatio": 1.5
+          },
+          "after": null
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course-b2-01-run-out-of-battery",
+      "word": "run out of battery",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My phone is at 1%. It's about to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course-b2-01-get-lost",
+      "word": "get lost",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I don't recognise this street. I always ___ without a map."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course-b2-01-borrow",
+      "word": "borrow",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Can I ___ your charger? I'll give it back in an hour."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course-b2-01-lend",
+      "word": "lend",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Could you ___ me your charger? I'll return it tonight."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course-b2-01-address",
+      "word": "an address",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where do you live? Can you give me ___ with the street and house number?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course-b2-01-by-then",
+      "word": "by then",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The flight leaves at six. I'll have charged my phone ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course-b2-01-eventually",
+      "word": "eventually",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We tried three shops. ___, we found a charger in the fourth."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "deck-a2-travel-delay",
+      "word": "delay",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The train should have left at six. It's seven now. There's a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "course124-b206-v81-5",
+      "word": "a collection date",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "When can I pick up my bag? Have you agreed ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "deck-a2-travel-flight",
+      "word": "flight",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The journey by plane takes two hours. It's a short ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-01-flashcards",
+      "id": "deck-a2-travel-boarding-pass",
+      "word": "boarding pass",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I have checked in. I show my ___ before I get on the plane."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-03-turning-point",
+      "word": "a turning point",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "After that decision, everything changed. It was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-03-take-a-chance",
+      "word": "take a chance",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It might fail, but let's try anyway. Let's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-03-miss-an-opportunity",
+      "word": "miss an opportunity",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Apply before the deadline. Don't ___ you'll regret later."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-03-consequence",
+      "word": "a consequence",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I missed the last bus, so I had to walk. That was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-03-setback",
+      "word": "a setback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The project was going well, but we've hit a problem. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-03-fresh-start",
+      "word": "a fresh start",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've moved to a new city. It's a chance for ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course124-c106-v81-0",
+      "word": "a trade-off",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The cheaper flat is farther from work. It's ___ between cost and convenience."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "deck-b2-business-priority",
+      "word": "priority",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have many tasks, but safety comes first. It's our top ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course124-c106-v81-4",
+      "word": "a deal-breaker",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I like the job, but I won't accept unpaid overtime. That's ___ for me."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course124-c106-v81-5",
+      "word": "reconsider a decision",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have new information. Maybe we should ___ before we commit."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "deck-b2-software-development-vocabulary-assumption",
+      "word": "assumption",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I thought she was the manager, but nobody had told me. That was just an ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course124-c102-v81-5",
+      "word": "a lesson learned",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Next time, we'll check the dates first. That's ___ from this mistake."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course124-c102-v81-2",
+      "word": "a contingency plan",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What will we do if the supplier pulls out? We need ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-c1-07-outcome",
+      "word": "an outcome",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We negotiated for weeks. What was the final ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-11-benefit",
+      "word": "a benefit",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The job includes free language classes. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-11-drawback",
+      "word": "a drawback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The flat is lovely, but it's noisy at night. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-11-alternative",
+      "word": "an alternative",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This option won't work. Can you suggest ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "course-b2-11-compromise",
+      "word": "a compromise",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I wanted Friday; you wanted Monday. We agreed on Saturday as ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "deck-b2-business-decision",
+      "word": "decision",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have considered the options. Now we need to make a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-03-flashcards",
+      "id": "deck-b2-business-risk",
+      "word": "risk",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The plan might fail and cost us money. Are you willing to take that ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course-b2-07-insist-on",
+      "word": "insist on",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She wouldn't let me pay. She continued to ___ paying herself."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course-b2-07-refuse-to",
+      "word": "refuse to",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "He said no and wouldn't change his mind. He continued to ___ help."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course-b2-07-admit-that",
+      "word": "admit that",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "At first she denied the mistake. Later she was ready to ___ she was wrong."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course-b2-07-deny-doing",
+      "word": "deny doing",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "He says he didn't take the money. He continues to ___ anything wrong."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course-b2-07-suggest-doing",
+      "word": "suggest doing",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Rather than give an order, you could ___ something together."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course-b2-07-promise-to",
+      "word": "promise to",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I give you my word: I will call. I ___ call tomorrow."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c103-v81-0",
+      "word": "reportedly",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The newspaper says the train was cancelled. ___, it won't run tonight."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c103-v81-1",
+      "word": "an allegation",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Someone has accused him, but it hasn't been proved. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c103-v81-2",
+      "word": "a reliable source",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She checked the records herself and knows the facts. She is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c103-v81-3",
+      "word": "an unconfirmed report",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "One person says the office is closing, but nobody has checked. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c103-v81-4",
+      "word": "an official statement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The organisation has published its response. They've issued ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c103-v81-5",
+      "word": "verify a claim",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before we share that story, we should check the evidence and ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course-b1-09-report",
+      "word": "a report",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Please write down what happened and send the details to the police in ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "deck-b2-business-confirm",
+      "word": "confirm",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Is the meeting definitely at three? Could you ___ the time?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "deck-b2-academy-clarify",
+      "word": "clarify",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm not sure what you mean. Could you ___ that point?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "deck-b2-business-request",
+      "word": "request",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I asked my manager for a day off. I sent a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c110-v81-2",
+      "word": "a tone",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It isn't just the words: the email has ___ that sounds unfriendly."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c110-v81-3",
+      "word": "an acknowledgement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I haven't answered the question yet. I've just sent ___ to say I received it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c110-v81-1",
+      "word": "a recipient",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Who will read this email? We need to choose ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-07-flashcards",
+      "id": "course124-c110-v81-5",
+      "word": "a follow-up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "They haven't answered my email. I'll send ___ tomorrow."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-b2-11-proposal",
+      "word": "a proposal",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Here's my suggestion for how we could work together. I've written ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-b2-11-benefit",
+      "word": "a benefit",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The job includes free language classes. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-b2-11-drawback",
+      "word": "a drawback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The flat is lovely, but it's noisy at night. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-b2-11-concern",
+      "word": "a concern",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm worried that we won't meet the deadline. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-b2-11-alternative",
+      "word": "an alternative",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This option won't work. Can you suggest ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-b2-11-compromise",
+      "word": "a compromise",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I wanted Friday; you wanted Monday. We agreed on Saturday as ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c106-v81-0",
+      "word": "a trade-off",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The cheaper flat is farther from work. It's ___ between cost and convenience."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "deck-b2-business-priority",
+      "word": "priority",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have many tasks, but safety comes first. It's our top ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c106-v81-4",
+      "word": "a deal-breaker",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I like the job, but I won't accept unpaid overtime. That's ___ for me."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c106-v81-5",
+      "word": "reconsider a decision",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have new information. Maybe we should ___ before we commit."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-c1-07-constraint",
+      "word": "a constraint",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We only have two weeks and no extra money. Time is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-c1-07-outcome",
+      "word": "an outcome",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We negotiated for weeks. What was the final ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-c1-07-action-point",
+      "word": "an action point",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before we finish, what does each person need to do? Let's record ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-c1-07-supporting-detail",
+      "word": "a supporting detail",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The main point is clear. Add ___ to explain why."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course-c1-07-executive-summary",
+      "word": "an executive summary",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The director needs the main findings on one page. Write ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c108-v81-2",
+      "word": "a counterproposal",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't accept those terms. Here's a different offer: ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c108-v81-3",
+      "word": "a feasible option",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Can we actually do this with our time and money? We need ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c108-v81-4",
+      "word": "a shared interest",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We both want the project to succeed. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c108-v81-5",
+      "word": "a sticking point",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We've agreed on everything except the price. That's still ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-b2-11-flashcards",
+      "id": "course124-c112-v81-4",
+      "word": "a fallback option",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "If our preferred venue is unavailable, we need ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-01-come-across-as",
+      "word": "come across as",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Your email is very short. It may ___ rude, even if you don't mean it that way."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-01-take-it-on-board",
+      "word": "take it on board",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Thanks for that suggestion. I'll ___ and change my approach."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-01-constructive",
+      "word": "constructive",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She explains what to improve and how. Her feedback is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-01-harsh",
+      "word": "harsh",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "He attacked the person instead of the idea. His criticism was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-01-learning-curve",
+      "word": "a learning curve",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There's a lot to learn in the new role. I'm still on ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-01-to-be-fair",
+      "word": "To be fair",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The presentation ran over time. ___, she had very little time to prepare."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course124-c110-v81-2",
+      "word": "a tone",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It isn't just the words: the email has ___ that sounds unfriendly."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course124-c110-v81-3",
+      "word": "an acknowledgement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I haven't answered the question yet. I've just sent ___ to say I received it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course124-c110-v81-5",
+      "word": "a follow-up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "They haven't answered my email. I'll send ___ tomorrow."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course124-c110-v81-1",
+      "word": "a recipient",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Who will read this email? We need to choose ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "deck-b2-software-development-vocabulary-assumption",
+      "word": "assumption",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I thought she was the manager, but nobody had told me. That was just an ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course124-c102-v81-3",
+      "word": "an oversight",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I forgot to attach the file. It was ___, not a deliberate choice."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course124-c102-v81-5",
+      "word": "a lesson learned",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Next time, we'll check the dates first. That's ___ from this mistake."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-04-bring-something-up",
+      "word": "bring something up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There's a problem we haven't discussed. I'd like to ___ at our next meeting."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-04-expectation",
+      "word": "an expectation",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "When should I reply? Let's make that ___ clear."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-04-recurring-issue",
+      "word": "a recurring issue",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This is the fourth late delivery this month. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-11-common-ground",
+      "word": "common ground",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We disagree about the method, but we both value safety. That's our ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-11-misunderstanding",
+      "word": "a misunderstanding",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I thought you meant today; you meant next week. There was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "course-c1-11-clarification",
+      "word": "a clarification",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Does “soon” mean today or this week? Could you give me ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-01-flashcards",
+      "id": "deck-b2-academy-feedback",
+      "word": "feedback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-04-set-a-boundary",
+      "word": "set a boundary",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't take work calls at midnight. I need to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-04-bring-something-up",
+      "word": "bring something up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There's a problem we haven't discussed. I'd like to ___ at our next meeting."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-04-shared-space",
+      "word": "a shared space",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We both use this kitchen. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-04-expectation",
+      "word": "an expectation",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "When should I reply? Let's make that ___ clear."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-04-compromise",
+      "word": "a compromise",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I wanted Friday; you wanted Monday. We agreed on Saturday as ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-04-recurring-issue",
+      "word": "a recurring issue",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This is the fourth late delivery this month. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-c112-v81-1",
+      "word": "privacy",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Please knock before coming into my room. I need some ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-b212-v81-5",
+      "word": "a shared responsibility",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We both use the kitchen, so keeping it clean is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-b212-v81-4",
+      "word": "a restriction",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Only residents can use this entrance. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-b212-v81-1",
+      "word": "an exception",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We normally close at six, but we'll stay open late just this once. We can make ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-b212-v81-0",
+      "word": "a distraction",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't concentrate when my phone keeps buzzing. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-b212-v81-2",
+      "word": "accessibility",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Can everyone use this service, including people with disabilities? We need to consider ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-c108-v81-0",
+      "word": "a non-negotiable",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can be flexible about the date, but not safety. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-c108-v81-1",
+      "word": "a concession",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I agreed to reduce the price as part of the negotiation. That was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-c108-v81-2",
+      "word": "a counterproposal",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't accept those terms. Here's a different offer: ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-c108-v81-3",
+      "word": "a feasible option",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Can we actually do this with our time and money? We need ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-c108-v81-4",
+      "word": "a shared interest",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We both want the project to succeed. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course124-c108-v81-5",
+      "word": "a sticking point",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We've agreed on everything except the price. That's still ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-11-common-ground",
+      "word": "common ground",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We disagree about the method, but we both value safety. That's our ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-04-flashcards",
+      "id": "course-c1-11-clarification",
+      "word": "a clarification",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Does “soon” mean today or this week? Could you give me ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-c1-05-at-first",
+      "word": "at first",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "___, I thought I'd lost my scarf. Later, the café called: they'd found it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-c1-05-to-my-surprise",
+      "word": "to my surprise",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I was certain I'd failed. ___, I got the highest mark in the class."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-c1-05-as-it-turned-out",
+      "word": "as it turned out",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We thought the bag was stolen. ___, we'd left it at the café."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-c1-05-turning-point",
+      "word": "a turning point",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "After that decision, everything changed. It was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-c1-05-looking-back",
+      "word": "looking back",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "At the time I was upset. ___ now, I can see it helped me grow."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-c1-05-last-thing-i-expected",
+      "word": "the last thing I expected",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I thought everyone had forgotten my birthday. A surprise party was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-b2-03-take-a-chance",
+      "word": "take a chance",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It might fail, but let's try anyway. Let's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-b2-03-miss-an-opportunity",
+      "word": "miss an opportunity",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Apply before the deadline. Don't ___ you'll regret later."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-b2-03-consequence",
+      "word": "a consequence",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I missed the last bus, so I had to walk. That was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-b2-03-setback",
+      "word": "a setback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The project was going well, but we've hit a problem. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course-b2-03-fresh-start",
+      "word": "a fresh start",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've moved to a new city. It's a chance for ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "deck-b2-software-development-vocabulary-assumption",
+      "word": "assumption",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I thought she was the manager, but nobody had told me. That was just an ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-c102-v81-1",
+      "word": "a warning sign",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The engine started making a strange noise. That was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-c102-v81-3",
+      "word": "an oversight",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I forgot to attach the file. It was ___, not a deliberate choice."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-b204-v81-0",
+      "word": "a clue",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The wet footprints might help us work out what happened. They give us ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-b204-v81-5",
+      "word": "an explanation",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Why did the train stop? Nobody has given us ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-c103-v81-3",
+      "word": "an unconfirmed report",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "One person says the office is closing, but nobody has checked. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-c109-v81-5",
+      "word": "a contributing factor",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The heavy rain wasn't the only cause of the delay, but it was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-c109-v81-4",
+      "word": "an early sign",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It was only a small change, but it was ___ that something was wrong."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-05-flashcards",
+      "id": "course124-c109-v81-3",
+      "word": "a worst-case scenario",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What if everything goes wrong at once? Let's plan for ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course-c1-07-key-takeaway",
+      "word": "a key takeaway",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "If you remember just one thing from this meeting, it's this. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course-c1-07-constraint",
+      "word": "a constraint",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We only have two weeks and no extra money. Time is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course-c1-07-outcome",
+      "word": "an outcome",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We negotiated for weeks. What was the final ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course-c1-07-action-point",
+      "word": "an action point",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before we finish, what does each person need to do? Let's record ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course-c1-07-supporting-detail",
+      "word": "a supporting detail",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The main point is clear. Add ___ to explain why."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course-c1-07-executive-summary",
+      "word": "an executive summary",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The director needs the main findings on one page. Write ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "deck-b2-business-update",
+      "word": "update",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Has anything changed since yesterday? Could you give me an ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c110-v81-1",
+      "word": "a recipient",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Who will read this email? We need to choose ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c110-v81-2",
+      "word": "a tone",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It isn't just the words: the email has ___ that sounds unfriendly."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c110-v81-3",
+      "word": "an acknowledgement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I haven't answered the question yet. I've just sent ___ to say I received it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c110-v81-4",
+      "word": "a call to action",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The message ends by asking readers to book a place. That sentence is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c110-v81-5",
+      "word": "a follow-up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "They haven't answered my email. I'll send ___ tomorrow."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c103-v81-2",
+      "word": "a reliable source",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She checked the records herself and knows the facts. She is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c103-v81-4",
+      "word": "an official statement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The organisation has published its response. They've issued ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c103-v81-5",
+      "word": "verify a claim",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before we share that story, we should check the evidence and ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c106-v81-0",
+      "word": "a trade-off",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The cheaper flat is farther from work. It's ___ between cost and convenience."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "deck-b2-business-priority",
+      "word": "priority",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We have many tasks, but safety comes first. It's our top ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "deck-b2-software-development-vocabulary-assumption",
+      "word": "assumption",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I thought she was the manager, but nobody had told me. That was just an ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-c102-v81-4",
+      "word": "a root cause",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We've fixed the symptoms. What actually started the problem? We need to find ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-07-flashcards",
+      "id": "course124-b202-v81-5",
+      "word": "a handover",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm leaving the role on Friday. Let's arrange ___ so you have all the information."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-11-in-other-words",
+      "word": "in other words",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The deadline is flexible. ___, we can agree a different date."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-11-what-i-mean-is",
+      "word": "what I mean is",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm not asking for an instant reply. ___ a short message by the end of the day."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-11-to-put-it-another-way",
+      "word": "to put it another way",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Think of it as a receipt, not a full reply. ___, just let me know you got it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-11-misunderstanding",
+      "word": "a misunderstanding",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I thought you meant today; you meant next week. There was ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-11-clarification",
+      "word": "a clarification",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Does “soon” mean today or this week? Could you give me ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-11-common-ground",
+      "word": "common ground",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We disagree about the method, but we both value safety. That's our ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c110-v81-2",
+      "word": "a tone",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It isn't just the words: the email has ___ that sounds unfriendly."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c110-v81-1",
+      "word": "a recipient",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Who will read this email? We need to choose ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c110-v81-3",
+      "word": "an acknowledgement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I haven't answered the question yet. I've just sent ___ to say I received it."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c103-v81-2",
+      "word": "a reliable source",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She checked the records herself and knows the facts. She is ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c103-v81-4",
+      "word": "an official statement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The organisation has published its response. They've issued ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c103-v81-5",
+      "word": "verify a claim",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before we share that story, we should check the evidence and ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-04-expectation",
+      "word": "an expectation",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "When should I reply? Let's make that ___ clear."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-04-bring-something-up",
+      "word": "bring something up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "There's a problem we haven't discussed. I'd like to ___ at our next meeting."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-04-recurring-issue",
+      "word": "a recurring issue",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This is the fourth late delivery this month. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c108-v81-4",
+      "word": "a shared interest",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We both want the project to succeed. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c108-v81-5",
+      "word": "a sticking point",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We've agreed on everything except the price. That's still ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course124-c108-v81-2",
+      "word": "a counterproposal",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't accept those terms. Here's a different offer: ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "deck-b2-academy-rephrase",
+      "word": "rephrase",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I don't think that was clear. Let me ___ my question."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-c1-11-flashcards",
+      "id": "course-c1-07-supporting-detail",
+      "word": "a supporting detail",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The main point is clear. Add ___ to explain why."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v1",
+      "word": "wake up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My alarm rings at seven. I ___ and open my eyes."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v2",
+      "word": "get out of bed",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm awake, but still lying down. It's time to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v3",
+      "word": "open the curtains",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's dark in my bedroom. I ___ to let the daylight in."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v4",
+      "word": "make the bed",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I straighten the sheets and put the pillows in place. I ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v5",
+      "word": "make coffee",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I put water and ground beans in the machine. I ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v6",
+      "word": "have breakfast",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's my first meal of the day. I ___ at eight."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v7",
+      "word": "choose an outfit",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "A dress or jeans today? I need to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v8",
+      "word": "get dressed",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm in my pajamas. I ___ before I go out."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v9",
+      "word": "put on sneakers",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm going to the gym. I ___, not sandals."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v10",
+      "word": "tie your hair up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Your hair is in your face. You can ___ with a hairband."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v11",
+      "word": "put on makeup",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I use foundation and lipstick. I ___ before going out."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v12",
+      "word": "pack your gym bag",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Put your towel, trainers and water bottle together. Time to ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v13",
+      "word": "warm up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before exercising hard, I move gently to ___ my muscles."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v14",
+      "word": "lift weights",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I pick up dumbbells to make my muscles stronger. I ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v15",
+      "word": "use a machine",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "At the gym, I sit on the equipment and follow the instructions. I ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v16",
+      "word": "take a break",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "You've been exercising for an hour. Stop for a moment and ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v17",
+      "word": "drink water",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm thirsty after exercising. I ___ from my bottle."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v18",
+      "word": "stretch",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "After exercising, I slowly lengthen my muscles. I ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v19",
+      "word": "remove your makeup",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's bedtime. You still have lipstick and foundation on. First, ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v20",
+      "word": "wash your face",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Use water and a gentle cleanser on your cheeks and forehead. ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v21",
+      "word": "put on moisturizer",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My skin feels dry after washing. I ___ to keep it soft."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v22",
+      "word": "put on pajamas",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I take off my day clothes and ___ before bed."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v23",
+      "word": "set an alarm",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need to get up at seven tomorrow. I ___ on my phone."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-extra-influencer-routine-flashcards",
+      "id": "course-extra-influencer-routine-v24",
+      "word": "go to bed",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's late and I'm sleepy. I ___ at ten."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "V.0",
+      "word": "task",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What work do I need to do next? Which ___ should I start?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "V.1",
+      "word": "access",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't open the project. Could you give me ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "V.2",
+      "word": "blocker",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't continue until this problem is solved. It's a ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "V.3",
+      "word": "deadline",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The work must be finished by Friday. That's the ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "V.4",
+      "word": "update",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Has anything changed since yesterday? Could you give me an ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "V.5",
+      "word": "feedback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.6",
+      "word": "a repository",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where do we store the project's code and change history? In ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.7",
+      "word": "frontend",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I work on the part of the app users see and interact with: the ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.8",
+      "word": "backend",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This part processes requests and talks to the database. It's the ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.9",
+      "word": "a login screen",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before entering the app, I type my email and password on ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.11",
+      "word": "a password",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I use a secret word to sign in. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.12",
+      "word": "an email address",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where can I send you a message online? Can you give me ___?"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.14",
+      "word": "an error message",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The app tells me something went wrong. It displays ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.15",
+      "word": "a password reset",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've forgotten my sign-in secret. I need ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.16",
+      "word": "a test account",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need to try the app without using a real customer's profile. I'll use ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.17",
+      "word": "a layout",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where should the buttons, images and text go? We need ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.18",
+      "word": "an API",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Our app needs to request data from another system. It communicates through ___."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "id": "HW.19",
+      "word": "a demo",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Let me show you how the feature works. I'll give you ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "V.0",
+      "word": "task",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What work do I need to do next? Which ___ should I start?"
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "V.1",
+      "word": "access",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't open the project. Could you give me ___?"
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "V.2",
+      "word": "blocker",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't continue until this problem is solved. It's a ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "V.3",
+      "word": "deadline",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The work must be finished by Friday. That's the ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "V.4",
+      "word": "update",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Has anything changed since yesterday? Could you give me an ___?"
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "V.5",
+      "word": "feedback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.6",
+      "word": "a repository",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where do we store the project's code and change history? In ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.7",
+      "word": "frontend",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I work on the part of the app users see and interact with: the ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.8",
+      "word": "backend",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This part processes requests and talks to the database. It's the ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.9",
+      "word": "a login screen",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before entering the app, I type my email and password on ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.10",
+      "word": "a form",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Fill in the boxes and submit your details. You need to complete ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.11",
+      "word": "a password",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I use a secret word to sign in. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.12",
+      "word": "an email address",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where can I send you a message online? Can you give me ___?"
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.13",
+      "word": "a button",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Click this control to submit your details. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.14",
+      "word": "an error message",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The app tells me something went wrong. It displays ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.15",
+      "word": "a password reset",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've forgotten my sign-in secret. I need ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.16",
+      "word": "a test account",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I need to try the app without using a real customer's profile. I'll use ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.17",
+      "word": "a layout",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Where should the buttons, images and text go? We need ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.18",
+      "word": "an API",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Our app needs to request data from another system. It communicates through ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-first-day-flashcards",
+      "id": "HW.19",
+      "word": "a demo",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Let me show you how the feature works. I'll give you ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-01",
+      "word": "recruiter",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "She finds candidates for the company and arranges interviews. She's the ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-02",
+      "word": "a job description",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before applying, I read the document explaining the role. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-03",
+      "word": "experience",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've worked on web apps for three years. That's relevant ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-04",
+      "word": "skills",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can write tests and explain technical problems clearly. Those are my ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-05",
+      "word": "a coding task",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The interviewer asked me to build a small feature. They gave me ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-06",
+      "word": "feedback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-07",
+      "word": "a contribution",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What did you personally add to this project? Tell me about ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-08",
+      "word": "a challenge",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What was difficult about the project? Describe ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-09",
+      "word": "an approach",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "How would you solve the problem? Explain ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-10",
+      "word": "a requirement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The app must work without a network connection. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-11",
+      "word": "a test case",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Choose specific inputs and an expected result to check the behaviour. Write ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-12",
+      "word": "an assumption",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I haven't checked this yet; I'm treating it as true. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-13",
+      "word": "to clarify",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I want to make my meaning clearer. I'd like ___ what I meant."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-14",
+      "word": "to walk someone through",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I want to explain the process step by step. I'd like ___ it."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-15",
+      "word": "to troubleshoot",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Something is going wrong. We need ___ the problem systematically."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-16",
+      "word": "a trade-off",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The cheaper flat is farther from work. It's ___ between cost and convenience."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-17",
+      "word": "an edge case",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What happens if someone enters only spaces? That's ___ we should test."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-18",
+      "word": "a follow-up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "They haven't answered my email. I'll send ___ tomorrow."
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-19",
+      "word": "availability",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "When are you free for an interview? Could you share your ___?"
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "id": "dev-interviews-word-20",
+      "word": "onboarding",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've just joined the company. I'm learning the tools, people and routines during ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-1",
+      "word": "triage a ticket",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "First, work out how urgent the support request is and who should handle it. ___ before investigating."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-2",
+      "word": "be locked out",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "You can't sign in even though it's your account. You may ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-3",
+      "word": "reset a password",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The user has forgotten their sign-in secret. They need to ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-4",
+      "word": "send a reset link",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Email the user a way to choose a new sign-in secret. Please ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-5",
+      "word": "a dashboard heading",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The words at the top tell the user what this overview screen is. They form ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-6",
+      "word": "customer impact",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "How does this problem affect the people using the service? We need to assess ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-7",
+      "word": "reproduce the issue",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Can you make the same problem happen again by following the user's steps? Try to ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-8",
+      "word": "walk someone through the steps",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Explain exactly what to click, one action at a time. ___ until they can continue."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-9",
+      "word": "the email field",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Enter your address in the box labelled Email. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-10",
+      "word": "the on-screen keyboard",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Letters appear on the phone display when you tap the input. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-11",
+      "word": "scroll down",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The next part of the page is below the visible area. ___ to see it."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-12",
+      "word": "keep the keyboard open",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Don't dismiss the typing controls while testing the button. ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-13",
+      "word": "expected behaviour",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What should happen when the user presses Send? Describe the ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-14",
+      "word": "actual behaviour",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What really happened when you tried it? Describe the ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-15",
+      "word": "a temporary workaround",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "This doesn't solve the underlying bug, but it lets the user continue for now. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-16",
+      "word": "verify the fix",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The developer says it's corrected. Test the original steps again to ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-17",
+      "word": "a confirmation message",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "The app tells the user their email was sent successfully. It shows ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-18",
+      "word": "follow up with a customer",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Check with the user tomorrow to see whether the problem is resolved. ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-19",
+      "word": "leave a ticket open",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We still need the user's reply, so don't close the case. ___."
+        }
+      }
+    },
+    {
+      "activityId": "dev-support-shift-flashcards",
+      "id": "support-card-20",
+      "word": "hand over a shift",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before your work period ends, brief the colleague taking over. You need to ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-1",
+      "word": "settle in",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I've just moved here. It'll take a few weeks to ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-2",
+      "word": "a contribution",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "What did you personally add to this project? Tell me about ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-3",
+      "word": "take ownership",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'll be responsible for this from start to finish. I'll ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-4",
+      "word": "workload",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I have too many tasks this week. My ___ is too heavy."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-5",
+      "word": "room for improvement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "It's working, but it could be better. There's still ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-6",
+      "word": "follow up",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "We discussed the issue yesterday. I'll ___ next week to see how it's going."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-7",
+      "word": "a one-on-one",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "My manager and I are meeting privately to discuss my work. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-8",
+      "word": "a check-in",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Let's have a short conversation to see how you're doing. We'll arrange ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-9",
+      "word": "a strength",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Explaining complex ideas clearly is something I do well. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-10",
+      "word": "an achievement",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I completed a difficult project successfully. That's ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-11",
+      "word": "a development goal",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I want to become better at writing tests. That's ___ for the next three months."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-12",
+      "word": "a priority",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Several things need doing, but this comes first. It's ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-13",
+      "word": "a deadline",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "By what date must it be finished? We need ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-14",
+      "word": "ask for feedback",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I want to know how I could improve. I'll ___ from my manager."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-15",
+      "word": "give an example",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Don't just say you're organised. Describe a time you showed it: ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-16",
+      "word": "raise a concern",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I'm worried about the workload. I'd like to ___ at our meeting."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-17",
+      "word": "ask for support",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "I can't finish this on my own. I need to ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-18",
+      "word": "set aside time",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Our calendars are full. Let's ___ next week for this discussion."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-19",
+      "word": "agree on a next step",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Before we finish, let's decide what happens after this meeting. We should ___."
+        }
+      }
+    },
+    {
+      "activityId": "extra-dev-one-on-one-flashcards",
+      "id": "one-on-one-20",
+      "word": "keep someone in the loop",
+      "edits": {
+        "frontPrompt": {
+          "before": null,
+          "after": "Don't let your teammate miss important updates. Make sure you ___."
+        }
+      }
+    }
+  ],
+  "additions": [
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "card": {
+        "id": "course-a1-04-cook-dinner",
+        "word": "cook dinner",
+        "translation": "preparar o jantar",
+        "example": "I cook dinner.",
+        "exampleTranslation": "Eu preparo o jantar.",
+        "visualLabel": "💬",
+        "frontPrompt": "I prepare the evening meal. I ___.",
+        "audioSrc": "/flashcards/content-review20261129/cook/audio.mp3",
+        "backAudioSrc": "/flashcards/content-review20261129/cook/audio.mp3"
+      }
+    }
+  ]
+}

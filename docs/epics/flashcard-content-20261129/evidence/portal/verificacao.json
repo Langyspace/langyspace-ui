@@ -1,0 +1,385 @@
+{
+  "renderer": "Real Student FlashcardsV2; baseline from e6420e23 and working proposal. Sanitized school cards, no learner or persistence.",
+  "records": [
+    {
+      "id": "course-a1-02-zero",
+      "word": "zero",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "0-390-before-front.jpg",
+        "0-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-02-zero",
+      "word": "zero",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "0-390-after-front.jpg",
+        "0-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-03-mother",
+      "word": "mother",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "1-390-before-front.jpg",
+        "1-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-03-mother",
+      "word": "mother",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "1-390-after-front.jpg",
+        "1-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "deck-a1-verbs-read",
+      "word": "read",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "2-390-before-front.jpg",
+        "2-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "deck-a1-verbs-read",
+      "word": "read",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "2-390-after-front.jpg",
+        "2-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-04-cook-dinner",
+      "word": "cook dinner",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "3-390-after-front.jpg",
+        "3-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-07-passport",
+      "word": "passport",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "4-390-before-front.jpg",
+        "4-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-07-passport",
+      "word": "passport",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "4-390-after-front.jpg",
+        "4-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "flashcard124-sunny",
+      "word": "sunny",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "5-390-before-front.jpg",
+        "5-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "flashcard124-sunny",
+      "word": "sunny",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "5-390-after-front.jpg",
+        "5-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b1-06-salary",
+      "word": "a salary",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "6-390-before-front.jpg",
+        "6-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b1-06-salary",
+      "word": "a salary",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "6-390-after-front.jpg",
+        "6-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b2-03-turning-point",
+      "word": "a turning point",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "7-390-before-front.jpg",
+        "7-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b2-03-turning-point",
+      "word": "a turning point",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "7-390-after-front.jpg",
+        "7-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-c1-05-at-first",
+      "word": "at first",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "8-390-before-front.jpg",
+        "8-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-c1-05-at-first",
+      "word": "at first",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "8-390-after-front.jpg",
+        "8-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "dev-interviews-word-12",
+      "word": "an assumption",
+      "phase": "before",
+      "width": 390,
+      "images": [
+        "9-390-before-front.jpg",
+        "9-390-before-back.jpg"
+      ]
+    },
+    {
+      "id": "dev-interviews-word-12",
+      "word": "an assumption",
+      "phase": "after",
+      "width": 390,
+      "images": [
+        "9-390-after-front.jpg",
+        "9-390-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-02-zero",
+      "word": "zero",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "0-1440-before-front.jpg",
+        "0-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-02-zero",
+      "word": "zero",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "0-1440-after-front.jpg",
+        "0-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-03-mother",
+      "word": "mother",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "1-1440-before-front.jpg",
+        "1-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-03-mother",
+      "word": "mother",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "1-1440-after-front.jpg",
+        "1-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "deck-a1-verbs-read",
+      "word": "read",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "2-1440-before-front.jpg",
+        "2-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "deck-a1-verbs-read",
+      "word": "read",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "2-1440-after-front.jpg",
+        "2-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-04-cook-dinner",
+      "word": "cook dinner",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "3-1440-after-front.jpg",
+        "3-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-07-passport",
+      "word": "passport",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "4-1440-before-front.jpg",
+        "4-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-a1-07-passport",
+      "word": "passport",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "4-1440-after-front.jpg",
+        "4-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "flashcard124-sunny",
+      "word": "sunny",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "5-1440-before-front.jpg",
+        "5-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "flashcard124-sunny",
+      "word": "sunny",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "5-1440-after-front.jpg",
+        "5-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b1-06-salary",
+      "word": "a salary",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "6-1440-before-front.jpg",
+        "6-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b1-06-salary",
+      "word": "a salary",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "6-1440-after-front.jpg",
+        "6-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b2-03-turning-point",
+      "word": "a turning point",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "7-1440-before-front.jpg",
+        "7-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-b2-03-turning-point",
+      "word": "a turning point",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "7-1440-after-front.jpg",
+        "7-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "course-c1-05-at-first",
+      "word": "at first",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "8-1440-before-front.jpg",
+        "8-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "course-c1-05-at-first",
+      "word": "at first",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "8-1440-after-front.jpg",
+        "8-1440-after-back.jpg"
+      ]
+    },
+    {
+      "id": "dev-interviews-word-12",
+      "word": "an assumption",
+      "phase": "before",
+      "width": 1440,
+      "images": [
+        "9-1440-before-front.jpg",
+        "9-1440-before-back.jpg"
+      ]
+    },
+    {
+      "id": "dev-interviews-word-12",
+      "word": "an assumption",
+      "phase": "after",
+      "width": 1440,
+      "images": [
+        "9-1440-after-front.jpg",
+        "9-1440-after-back.jpg"
+      ]
+    }
+  ]
+}

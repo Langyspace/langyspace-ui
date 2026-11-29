@@ -43,7 +43,8 @@ export function FlashcardSession({
 }: FlashcardSessionProps) {
   const [failedImage, setFailedImage] = useState<string>()
   const imageKey = card?.image ? `${card.id}:${card.image.src}` : undefined
-  const showImage = card?.image && failedImage !== imageKey
+  const hasPrompt = card?.frontPrompt != null
+  const showImage = !hasPrompt && card?.image && failedImage !== imageKey
   return (
     <S.Root {...props} layout="session" data-ui-flashcard-session="true">
       <S.Header>
@@ -113,12 +114,22 @@ export function FlashcardSession({
                           />
                         )}
                       </FlashcardImagePanel>
-                      <FlashcardWord
-                        phonetic={card.phonetic}
-                        example={card.example}
-                      >
-                        {card.word}
-                      </FlashcardWord>
+                      {hasPrompt ? (
+                        <S.PromptZone>
+                          <S.PromptBubble timestamp="">
+                            {card.frontPrompt}
+                          </S.PromptBubble>
+                        </S.PromptZone>
+                      ) : card.hideFrontText && (showImage || card.emoji) ? (
+                        <FlashcardWord aria-hidden="true">{null}</FlashcardWord>
+                      ) : (
+                        <FlashcardWord
+                          phonetic={card.phonetic}
+                          example={card.example}
+                        >
+                          {card.word}
+                        </FlashcardWord>
+                      )}
                       <FlashcardFlipHint aria-hidden="true">
                         <FlipHintIcon />
                         {labels.flipHint}

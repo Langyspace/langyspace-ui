@@ -37,7 +37,8 @@
         "visualLabel": "work",
         "imageSrc": "/flashcards-transparent/course-images/890681291331fcb6bbf0f2480a08e862f6efacd457fcaead73de797811dca83b/image.webp",
         "audioId": "course-a1-04-work.front",
-        "backAudioId": "course-a1-04-work.back"
+        "backAudioId": "course-a1-04-work.back",
+        "frontPrompt": "I go to the office every day. I ___ there."
       },
       {
         "id": "course-a1-04-study",
@@ -48,7 +49,8 @@
         "visualLabel": "study",
         "imageSrc": "/flashcards-transparent/course-images/b5e62ae8cf526048b7bd6ce97e3ebc504ac89a7bbeed6ba197dc751f7eea7693/image.webp",
         "audioId": "course-a1-04-study.front",
-        "backAudioId": "course-a1-04-study.back"
+        "backAudioId": "course-a1-04-study.back",
+        "frontPrompt": "I have an English test tomorrow. I need to ___ tonight."
       },
       {
         "id": "course-a1-04-go-to-the-gym",
@@ -81,7 +83,8 @@
         "visualLabel": "morning",
         "imageSrc": "/flashcards-transparent/course-images/7fc0fc97de1a59bf7fbca08682b9adfa86810b01bc023a51a31fb33b54a1da58/image.webp",
         "audioId": "course-a1-04-morning.front",
-        "backAudioId": "course-a1-04-morning.back"
+        "backAudioId": "course-a1-04-morning.back",
+        "frontPrompt": "It's 8 a.m. Good ___!"
       },
       {
         "id": "course-a1-04-afternoon",
@@ -92,7 +95,8 @@
         "visualLabel": "afternoon",
         "imageSrc": "/flashcards-transparent/course-images/6b0d1ecb9497b50b510fd2b24a61212546de7e82b7da7a919a8e61f2ac8f5f15/image.webp",
         "audioId": "course-a1-04-afternoon.front",
-        "backAudioId": "course-a1-04-afternoon.back"
+        "backAudioId": "course-a1-04-afternoon.back",
+        "frontPrompt": "It's 3 p.m. Good ___!"
       },
       {
         "id": "course-a1-04-evening",
@@ -103,7 +107,8 @@
         "visualLabel": "evening",
         "imageSrc": "/flashcards-transparent/course-images/2399bfa682d8b665ba57203d4c293b2a21f6b4b82a3ef01b343fd6ca6fd12102/image.webp",
         "audioId": "course-a1-04-evening.front",
-        "backAudioId": "course-a1-04-evening.back"
+        "backAudioId": "course-a1-04-evening.back",
+        "frontPrompt": "It's 7 p.m. Good ___!"
       },
       {
         "example": "I brush my teeth.",
@@ -151,7 +156,7 @@
       },
       {
         "example": "I read a book.",
-        "exampleTranslation": "Eu li um livro.",
+        "exampleTranslation": "Eu leio um livro.",
         "id": "deck-a1-verbs-read",
         "translation": "ler",
         "visualLabel": "R",
@@ -202,7 +207,8 @@
         "word": "make",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/cec17d37772e057a9e4a088644b9e4e77c37069776e2f30c18c2eaef7586c7fa/image.webp",
         "audioId": "deck-a1-verbs-make.front",
-        "backAudioId": "deck-a1-verbs-make.front"
+        "backAudioId": "deck-a1-verbs-make.front",
+        "frontPrompt": "I mix eggs, flour and sugar. I ___ a cake."
       },
       {
         "id": "course-extra-influencer-routine-v8",
@@ -224,7 +230,19 @@
         "word": "call",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/840f67aa39aa1bf1ffbc3e87779b81b482542e79c4b992c6e2a5cd9d93e42c49/image.webp",
         "audioId": "deck-a1-verbs-call.front",
-        "backAudioId": "deck-a1-verbs-call.front"
+        "backAudioId": "deck-a1-verbs-call.front",
+        "frontPrompt": "I use my phone to ___ my mum."
+      },
+      {
+        "id": "course-a1-04-cook-dinner",
+        "word": "cook dinner",
+        "translation": "preparar o jantar",
+        "example": "I cook dinner.",
+        "exampleTranslation": "Eu preparo o jantar.",
+        "frontPrompt": "I prepare the evening meal. I ___.",
+        "visualLabel": "💬",
+        "audioId": "course-a1-04-cook-dinner.front",
+        "backAudioId": "course-a1-04-cook-dinner.front"
       }
     ]
   },
@@ -286,11 +304,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Tell me three things you usually do. Include a time and a day",
     "duration": "20–30 seconds",
-    "starters": ["I usually…", "I don’t…", "On Monday, I…"],
+    "starters": [
+      "I usually…",
+      "I don’t…",
+      "On Monday, I…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

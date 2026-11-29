@@ -1,3 +1,4 @@
+import contentReviewCook from '../assets/content-review20261129/cook.mp3'
 import scene173_homework_hw173_012 from '../assets/native-scene173/b70af4db21e193addda814cb3a0489a4d804935849fb5aff0826efc5d623ac29.webp'
 import scene173_homework_hw173_013 from '../assets/native-scene173/8f4fbd75c1912f2a55e718de6288ccd54a2f7dcd9659c268633477c9886fe20a.webp'
 import scene173_homework_hw173_014 from '../assets/native-scene173/6f75c848559103014b24c871c57e40ab5455f976b013098b794cdfba67f2e140.webp'
@@ -59,6 +60,11 @@ import expanded124Asset21 from '../assets/flashcards124/a5550baa035bdc1060861025
 const prepared: PreparedPractice = {
   data: data as PreparedPractice['data'],
   recordings: [
+    {
+      id: 'course-a1-04-cook-dinner.front',
+      text: 'cook. I cook dinner.',
+      src: contentReviewCook,
+    },
     {
       id: 'deck-a1-verbs-brush.front',
       text: 'brush. I brush my teeth.',

@@ -3,6 +3,19 @@ import { theme } from '../../foundations/theme/theme'
 import { alpha } from '../../foundations/theme/alpha'
 import { Pressable } from '../Pressable'
 import { FlashcardFrame } from './FlashcardFrame'
+import { MessageBubble } from '../Message/MessageBubble'
+import { flashcardWordLayout } from '../../internal/flashcardWordLayout'
+
+export const PromptZone = styled.div`
+  ${flashcardWordLayout}
+  text-align: left;
+`
+export const PromptBubble = styled(MessageBubble)`
+  justify-content: center;
+  > div {
+    max-width: 100%;
+  }
+`
 
 export const Root = styled(FlashcardFrame).withConfig({
   componentId: 'lsui-sc-flashcard-session',

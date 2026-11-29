@@ -81,7 +81,8 @@
         "word": "jeans",
         "imageSrc": "/flashcards/a2/clothing-essentials/jeans/image.webp",
         "audioId": "deck-a2-clothing-essentials-jeans.front",
-        "backAudioId": "deck-a2-clothing-essentials-jeans.front"
+        "backAudioId": "deck-a2-clothing-essentials-jeans.front",
+        "frontPrompt": "These long trousers are made of denim. I wear ___ with a T-shirt."
       },
       {
         "example": "This skirt has two large pockets.",
@@ -191,7 +192,8 @@
         "word": "size",
         "imageSrc": "/flashcards/a2/clothing-essentials/size/image.webp",
         "audioId": "deck-a2-clothing-essentials-size.front",
-        "backAudioId": "deck-a2-clothing-essentials-size.front"
+        "backAudioId": "deck-a2-clothing-essentials-size.front",
+        "frontPrompt": "This shirt is too small. Do you have it in a bigger ___?"
       },
       {
         "example": "Can I take these pants to the fitting room?",
@@ -202,7 +204,8 @@
         "word": "fitting room",
         "imageSrc": "/flashcards/a2/clothing-essentials/fitting-room/image.webp",
         "audioId": "deck-a2-clothing-essentials-fitting-room.front",
-        "backAudioId": "deck-a2-clothing-essentials-fitting-room.front"
+        "backAudioId": "deck-a2-clothing-essentials-fitting-room.front",
+        "frontPrompt": "Can I try these clothes on? Where is the ___?"
       },
       {
         "example": "I would like to try on this jacket.",
@@ -213,7 +216,8 @@
         "word": "try on",
         "imageSrc": "/flashcards/a2/clothing-essentials/try-on/image.webp",
         "audioId": "deck-a2-clothing-essentials-try-on.front",
-        "backAudioId": "deck-a2-clothing-essentials-try-on.front"
+        "backAudioId": "deck-a2-clothing-essentials-try-on.front",
+        "frontPrompt": "Can I ___ this jacket before I buy it?"
       },
       {
         "example": "I need a pair of black pants.",

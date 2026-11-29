@@ -114,7 +114,8 @@
         "word": "fruit bowl",
         "imageSrc": "/flashcards-transparent/a1/food-combinations/fruit-bowl/image.webp",
         "audioId": "deck-a1-food-combinations-fruit-bowl.front",
-        "backAudioId": "deck-a1-food-combinations-fruit-bowl.front"
+        "backAudioId": "deck-a1-food-combinations-fruit-bowl.front",
+        "frontPrompt": "Whole fruit is on the table in a ___."
       },
       {
         "example": "I put fruit jam on bread.",
@@ -136,7 +137,8 @@
         "word": "fruit salad",
         "imageSrc": "/flashcards-transparent/a1/food-combinations/fruit-salad/image.webp",
         "audioId": "deck-a1-food-combinations-fruit-salad.front",
-        "backAudioId": "deck-a1-food-combinations-fruit-salad.front"
+        "backAudioId": "deck-a1-food-combinations-fruit-salad.front",
+        "frontPrompt": "Different fruits are cut up and mixed together. I'd like some ___."
       },
       {
         "example": "I eat grilled vegetables with fish.",

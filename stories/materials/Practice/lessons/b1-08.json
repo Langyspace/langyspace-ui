@@ -15,7 +15,8 @@
         "visualLabel": "settle in",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/a2fcacf65e60fc6cdb45d69cea3008be2146b68aafa2d8deaa64ee1e73238432/image.webp",
         "audioId": "course-b1-08-settle-in.front",
-        "backAudioId": "course-b1-08-settle-in.back"
+        "backAudioId": "course-b1-08-settle-in.back",
+        "frontPrompt": "I've just moved here. It'll take a few weeks to ___."
       },
       {
         "id": "course-b1-08-commute",
@@ -26,7 +27,8 @@
         "visualLabel": "commute",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/33b0a62e9c4fc7e181d1bd5d704070acd776a70110f57dfaa6cc5f2227ea45bb/image.webp",
         "audioId": "course-b1-08-commute.front",
-        "backAudioId": "course-b1-08-commute.back"
+        "backAudioId": "course-b1-08-commute.back",
+        "frontPrompt": "How long is your daily ___ to work?"
       },
       {
         "id": "course-b1-08-dress-in-layers",
@@ -48,7 +50,8 @@
         "visualLabel": "feel homesick",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/0eb6ff7c807a2e0354ec51f4d142b64b66eb8182c9fe68921a4b693f0fc28834/image.webp",
         "audioId": "course-b1-08-feel-homesick.front",
-        "backAudioId": "course-b1-08-feel-homesick.back"
+        "backAudioId": "course-b1-08-feel-homesick.back",
+        "frontPrompt": "I miss my family and my old town. I sometimes ___."
       },
       {
         "id": "course-b1-08-make-friends",
@@ -59,7 +62,8 @@
         "visualLabel": "make friends",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp",
         "audioId": "course-b1-08-make-friends.front",
-        "backAudioId": "course-b1-08-make-friends.back"
+        "backAudioId": "course-b1-08-make-friends.back",
+        "frontPrompt": "I'd like to meet people and ___."
       },
       {
         "id": "course-b1-08-adjust-your-routine",
@@ -70,7 +74,8 @@
         "visualLabel": "adjust your routine",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/efa005a4ae2726d0b014824b3c7b840413b76be82ac5aa3749c818de5f2e637b/image.webp",
         "audioId": "course-b1-08-adjust-your-routine.front",
-        "backAudioId": "course-b1-08-adjust-your-routine.back"
+        "backAudioId": "course-b1-08-adjust-your-routine.back",
+        "frontPrompt": "Your new job starts earlier. You'll need to ___."
       },
       {
         "word": "get used to",
@@ -81,7 +86,8 @@
         "audioId": "flashcard124-get-used-to.front",
         "backAudioId": "flashcard124-get-used-to.back",
         "visualLabel": "get used to",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/efa005a4ae2726d0b014824b3c7b840413b76be82ac5aa3749c818de5f2e637b/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/efa005a4ae2726d0b014824b3c7b840413b76be82ac5aa3749c818de5f2e637b/image.webp",
+        "frontPrompt": "The weather feels strange now, but you'll ___ it."
       },
       {
         "word": "a new environment",
@@ -92,7 +98,8 @@
         "audioId": "flashcard124-a-new-environment.front",
         "backAudioId": "flashcard124-a-new-environment.back",
         "visualLabel": "a new environment",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/a2fcacf65e60fc6cdb45d69cea3008be2146b68aafa2d8deaa64ee1e73238432/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/a2fcacf65e60fc6cdb45d69cea3008be2146b68aafa2d8deaa64ee1e73238432/image.webp",
+        "frontPrompt": "New city, new people, new routines: I'm adapting to ___."
       },
       {
         "word": "a time difference",
@@ -110,7 +117,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "It's noon here but 8 a.m. at home. There's ___."
       },
       {
         "word": "culture shock",
@@ -128,7 +136,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Everything feels unfamiliar in this country. I'm experiencing ___."
       },
       {
         "word": "local customs",
@@ -146,7 +155,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "People greet each other differently here. I'm learning the ___."
       },
       {
         "word": "a support network",
@@ -157,7 +167,8 @@
         "audioId": "flashcard124-a-support-network.front",
         "backAudioId": "flashcard124-a-support-network.back",
         "visualLabel": "a support network",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp",
+        "frontPrompt": "Friends and family help me when things are difficult. I have ___."
       },
       {
         "word": "keep in touch",
@@ -168,7 +179,8 @@
         "audioId": "flashcard124-keep-in-touch.front",
         "backAudioId": "flashcard124-keep-in-touch.back",
         "visualLabel": "keep in touch",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/840f67aa39aa1bf1ffbc3e87779b81b482542e79c4b992c6e2a5cd9d93e42c49/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/840f67aa39aa1bf1ffbc3e87779b81b482542e79c4b992c6e2a5cd9d93e42c49/image.webp",
+        "frontPrompt": "Let's message each other after I move. I'd love to ___."
       },
       {
         "word": "belong",
@@ -179,7 +191,8 @@
         "audioId": "flashcard124-belong.front",
         "backAudioId": "flashcard124-belong.back",
         "visualLabel": "belong",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp",
+        "frontPrompt": "People include me and I feel accepted here. I feel I ___."
       },
       {
         "word": "fit in",
@@ -190,7 +203,8 @@
         "audioId": "flashcard124-fit-in.front",
         "backAudioId": "flashcard124-fit-in.back",
         "visualLabel": "fit in",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp",
+        "frontPrompt": "At first I felt different from everyone. Now I feel I ___."
       },
       {
         "word": "independence",
@@ -208,7 +222,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Living on my own has taught me to make my own decisions. I value my ___."
       },
       {
         "word": "practical skills",
@@ -226,7 +241,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I can cook, manage money and fix a bike. These are useful ___."
       },
       {
         "word": "a language barrier",
@@ -244,7 +260,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "We couldn't understand each other because we spoke different languages. There was ___."
       },
       {
         "word": "a social circle",
@@ -255,7 +272,8 @@
         "audioId": "flashcard124-a-social-circle.front",
         "backAudioId": "flashcard124-a-social-circle.back",
         "visualLabel": "a social circle",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/853e66a95b27fda84a1a51392483996bbfc921beb11ab93dbed09c8338a0eaca/image.webp",
+        "frontPrompt": "I've met a group of people I spend time with. I'm building ___."
       },
       {
         "word": "feel at home",
@@ -266,7 +284,8 @@
         "audioId": "flashcard124-feel-at-home.front",
         "backAudioId": "flashcard124-feel-at-home.back",
         "visualLabel": "feel at home",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/a2fcacf65e60fc6cdb45d69cea3008be2146b68aafa2d8deaa64ee1e73238432/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/a2fcacf65e60fc6cdb45d69cea3008be2146b68aafa2d8deaa64ee1e73238432/image.webp",
+        "frontPrompt": "Everyone is so welcoming here. They make me ___."
       }
     ]
   },
@@ -340,11 +359,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: explain what feels familiar now and what you are still adapting to",
     "duration": "60–90 seconds",
-    "starters": ["I used to…", "I’m used to…", "I’m getting used to…"],
+    "starters": [
+      "I used to…",
+      "I’m used to…",
+      "I’m getting used to…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

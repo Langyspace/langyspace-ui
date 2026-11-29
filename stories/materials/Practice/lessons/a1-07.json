@@ -70,7 +70,8 @@
         "visualLabel": "gate",
         "imageSrc": "/flashcards-transparent/course-practice/native-crop159/d4ed472d41256418aa902f06ea8565c4c87ea24ce52d3c594c95da4b84fa8eb2/image.webp",
         "audioId": "course-a1-07-gate.front",
-        "backAudioId": "course-a1-07-gate.back"
+        "backAudioId": "course-a1-07-gate.back",
+        "frontPrompt": "Our plane leaves from this part of the airport. Which ___ do we need?"
       },
       {
         "example": "I printed my boarding pass.",
@@ -81,18 +82,20 @@
         "word": "boarding pass",
         "imageSrc": "/flashcards-transparent/a2/travel/boarding-pass/image.webp",
         "audioId": "deck-a2-travel-boarding-pass.front",
-        "backAudioId": "deck-a2-travel-boarding-pass.front"
+        "backAudioId": "deck-a2-travel-boarding-pass.front",
+        "frontPrompt": "I have checked in. I show my ___ before I get on the plane."
       },
       {
         "example": "I bought a ticket online.",
-        "exampleTranslation": "Comprei um ingresso on-line.",
+        "exampleTranslation": "Comprei uma passagem on-line.",
         "id": "deck-a2-travel-ticket",
         "translation": "passagem",
         "visualLabel": "T",
         "word": "ticket",
         "imageSrc": "/flashcards-transparent/a2/travel/ticket/image.webp",
         "audioId": "deck-a2-travel-ticket.front",
-        "backAudioId": "deck-a2-travel-ticket.front"
+        "backAudioId": "deck-a2-travel-ticket.front",
+        "frontPrompt": "I pay for my trip and buy a ___."
       },
       {
         "example": "The departure was at nine.",
@@ -103,7 +106,8 @@
         "word": "departure",
         "imageSrc": "/flashcards-transparent/a2/travel/departure/image.webp",
         "audioId": "deck-a2-travel-departure.front",
-        "backAudioId": "deck-a2-travel-departure.front"
+        "backAudioId": "deck-a2-travel-departure.front",
+        "frontPrompt": "The plane leaves at nine. The ___ is at nine."
       },
       {
         "example": "The arrival was late.",
@@ -114,7 +118,8 @@
         "word": "arrival",
         "imageSrc": "/flashcards-transparent/a2/travel/arrival/image.webp",
         "audioId": "deck-a2-travel-arrival.front",
-        "backAudioId": "deck-a2-travel-arrival.front"
+        "backAudioId": "deck-a2-travel-arrival.front",
+        "frontPrompt": "The plane gets here at ten. The ___ is at ten."
       },
       {
         "example": "I went to the check-in desk.",
@@ -158,7 +163,8 @@
         "word": "flight",
         "imageSrc": "/flashcards-transparent/a2/travel/flight/image.webp",
         "audioId": "deck-a2-travel-flight.front",
-        "backAudioId": "deck-a2-travel-flight.front"
+        "backAudioId": "deck-a2-travel-flight.front",
+        "frontPrompt": "The journey by plane takes two hours. It's a short ___."
       },
       {
         "example": "I waited at baggage claim.",
@@ -213,7 +219,8 @@
         "word": "security check",
         "imageSrc": "/flashcards-transparent/a2/travel/security-check/image.webp",
         "audioId": "deck-a2-travel-security-check.front",
-        "backAudioId": "deck-a2-travel-security-check.front"
+        "backAudioId": "deck-a2-travel-security-check.front",
+        "frontPrompt": "Before boarding, they check my bags. I go through a ___."
       },
       {
         "example": "I went through customs.",
@@ -224,7 +231,8 @@
         "word": "customs",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/ddaa0ef9b2cc6923655732fbd6758890960ba9b0ebee1edbf64a926ac66f1aa0/image.webp",
         "audioId": "deck-a2-travel-customs.front",
-        "backAudioId": "deck-a2-travel-customs.front"
+        "backAudioId": "deck-a2-travel-customs.front",
+        "frontPrompt": "They ask what goods I am bringing into the country. I go through ___."
       }
     ]
   },
@@ -286,11 +294,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: use a made-up hotel and a number of days. Record two answers and one checking question",
     "duration": "20–30 seconds",
-    "starters": ["I’m staying at…", "I’m here for… days", "Can you…?"],
+    "starters": [
+      "I’m staying at…",
+      "I’m here for… days",
+      "Can you…?"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

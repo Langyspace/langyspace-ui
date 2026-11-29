@@ -70,7 +70,8 @@
         "visualLabel": "reception",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/ea6452c5a08f4e8c6f902b31ee8e5a50fc055dd264e1cd81af0c09f5e96bbd23/image.webp",
         "audioId": "course-a1-08-reception.front",
-        "backAudioId": "course-a1-08-reception.back"
+        "backAudioId": "course-a1-08-reception.back",
+        "frontPrompt": "I need help with my hotel room. I'll call ___."
       },
       {
         "example": "I made a reservation.",
@@ -81,7 +82,8 @@
         "word": "reservation",
         "imageSrc": "/flashcards-transparent/a2/travel/reservation/image.webp",
         "audioId": "deck-a2-travel-reservation.front",
-        "backAudioId": "deck-a2-travel-reservation.front"
+        "backAudioId": "deck-a2-travel-reservation.front",
+        "frontPrompt": "I want a room for Friday. Can I make a ___?"
       },
       {
         "example": "I booked a single room.",
@@ -114,7 +116,8 @@
         "word": "check in",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/995fce39d4d7c532667fb5e26a98516252483652c00c182f2a25852fbe5b011e/image.webp",
         "audioId": "deck-a2-travel-check-in.front",
-        "backAudioId": "deck-a2-travel-check-in.front"
+        "backAudioId": "deck-a2-travel-check-in.front",
+        "frontPrompt": "I've just arrived at the hotel. I'd like to ___."
       },
       {
         "example": "I checked out in the morning.",
@@ -125,7 +128,8 @@
         "word": "check out",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/9c1f8d85a900ef717c8b866add7e51f6d0add518593af28dfa5533fb564746a1/image.webp",
         "audioId": "deck-a2-travel-check-out.front",
-        "backAudioId": "deck-a2-travel-check-out.front"
+        "backAudioId": "deck-a2-travel-check-out.front",
+        "frontPrompt": "I'm leaving the hotel now. I'd like to ___ and return my key."
       },
       {
         "example": "Breakfast was included.",
@@ -136,7 +140,8 @@
         "word": "breakfast included",
         "imageSrc": "/flashcards-transparent/a2/travel/breakfast-included/image.webp",
         "audioId": "deck-a2-travel-breakfast-included.front",
-        "backAudioId": "deck-a2-travel-breakfast-included.front"
+        "backAudioId": "deck-a2-travel-breakfast-included.front",
+        "frontPrompt": "Do I pay extra for food in the morning, or is ___?"
       },
       {
         "example": "I ordered room service.",
@@ -180,7 +185,8 @@
         "word": "floor",
         "imageSrc": "/flashcards-transparent/a2/travel/floor/image.webp",
         "audioId": "deck-a2-travel-floor.front",
-        "backAudioId": "deck-a2-travel-floor.front"
+        "backAudioId": "deck-a2-travel-floor.front",
+        "frontPrompt": "My room is upstairs, on the second ___."
       },
       {
         "example": "I asked for the wifi password.",
@@ -191,7 +197,8 @@
         "word": "wifi password",
         "imageSrc": "/flashcards-transparent/a2/travel/wifi-password/image.webp",
         "audioId": "deck-a2-travel-wifi-password.front",
-        "backAudioId": "deck-a2-travel-wifi-password.front"
+        "backAudioId": "deck-a2-travel-wifi-password.front",
+        "frontPrompt": "I want to use the hotel's internet. What's the ___?"
       },
       {
         "example": "The receptionist was helpful.",
@@ -213,7 +220,8 @@
         "word": "clean room",
         "imageSrc": "/flashcards-transparent/a2/travel/clean-room/image.webp",
         "audioId": "deck-a2-travel-clean-room.front",
-        "backAudioId": "deck-a2-travel-clean-room.front"
+        "backAudioId": "deck-a2-travel-clean-room.front",
+        "frontPrompt": "There is no dust and the sheets are fresh. It's a ___."
       },
       {
         "example": "We found a cheap hotel.",
@@ -224,7 +232,8 @@
         "word": "cheap hotel",
         "imageSrc": "/flashcards-transparent/a2/travel/cheap-hotel/image.webp",
         "audioId": "deck-a2-travel-cheap-hotel.front",
-        "backAudioId": "deck-a2-travel-cheap-hotel.front"
+        "backAudioId": "deck-a2-travel-cheap-hotel.front",
+        "frontPrompt": "The rooms cost very little. It's a ___."
       }
     ]
   },
@@ -286,11 +295,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: explain a hotel problem and ask for help",
     "duration": "20–30 seconds",
-    "starters": ["The… doesn’t work", "Can I have…?", "Can you help me…?"],
+    "starters": [
+      "The… doesn’t work",
+      "Can I have…?",
+      "Can you help me…?"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {
