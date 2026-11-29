@@ -1,6 +1,8 @@
+import { isStudentMaterialView } from './materialAudience'
 import type { NotesTriggerProps } from './Lesson.types'
 import { Trigger } from './LessonNotes.styles'
 export function LessonNotesTrigger({ open, onClick, ref }: NotesTriggerProps) {
+  if (isStudentMaterialView()) return null
   return (
     <Trigger
       ref={ref}

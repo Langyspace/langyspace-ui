@@ -1,3 +1,5 @@
+import { isStudentMaterialView } from '../shared/materialAudience'
+import { studentMaterialHostTarget } from './destinations'
 import { MaterialLearnerProvider } from '../shared/MaterialLearnerContext'
 import { MaterialStudentSelectionProvider } from '../shared/MaterialStudentSelection'
 import { MaterialTeacherProvider } from '../shared/MaterialTeacherContext'
@@ -45,11 +47,14 @@ function Ready({ materialKey }: MaterialReadyProps) {
     window.parent.postMessage(
       {
         type: 'langy.material.ready',
+        audienceVersion: isStudentMaterialView() ? 1 : undefined,
         version: 1,
         materialKey,
         sourceCommit: __MATERIAL_SOURCE_COMMIT__,
       },
-      window.location.origin,
+      isStudentMaterialView()
+        ? (studentMaterialHostTarget() ?? window.location.origin)
+        : window.location.origin,
     )
     if (window.parent === window) focusMaterial()
     return () => window.removeEventListener('message', focusRequest)
