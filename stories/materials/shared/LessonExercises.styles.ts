@@ -10,3 +10,15 @@ export const Scene = styled.img`
   margin-inline: auto;
   border-radius: ${theme.radius.xl};
 `
+
+export const SceneRegion = styled.div`
+  display: grid;
+  place-items: center;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  border-radius: ${theme.radius.xl};
+
+  > [role='img'] {
+    width: min(100%, calc(100% * var(--picture-region-aspect-ratio) / 1.5));
+  }
+`
