@@ -6,6 +6,12 @@ import owen from '../Practice/assets/characters/owen-harris.webp'
 import priya from '../Practice/assets/characters/priya-nair.webp'
 import meeting from '../C101/assets/catalog-cover40.webp'
 
+const cardImages = import.meta.glob<string>('./assets/cards/*.webp', {
+  eager: true,
+  import: 'default',
+  query: '?url',
+})
+
 export const materialKey = 'extra-dev-one-on-one'
 const prepared: PreparedPractice = {
   data: {
@@ -17,9 +23,13 @@ const prepared: PreparedPractice = {
       kind: 'flashcards',
       id: materialKey + '-flashcards',
       title: 'Your one-on-one',
-      cards: homework.cards.map((card) =>
-        card.word === 'a one-on-one' ? { ...card, imageSrc: 'meeting' } : card,
-      ),
+      cards: homework.cards.map((card) => ({
+        ...card,
+        imageSrc:
+          card.id === 'one-on-one-7'
+            ? 'meeting'
+            : './assets/cards/' + card.id.replace('one-on-one-', '') + '.webp',
+      })),
     },
     shadowing: {
       id: materialKey + '-shadowing',
@@ -65,7 +75,7 @@ const prepared: PreparedPractice = {
         'Me mande um áudio de até 1 minuto em inglês. Conte uma contribuição sua e seu próximo passo. De que apoio você precisa? Quando podemos conversar de novo?',
     },
   },
-  images: { kim, owen, priya, meeting },
+  images: { ...cardImages, kim, owen, priya, meeting },
   recordings,
 }
 export default prepared
