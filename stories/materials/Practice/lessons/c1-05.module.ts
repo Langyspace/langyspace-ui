@@ -8,7 +8,6 @@ import scene173_b2_04_5 from '../assets/native-scene173/012692205bfc64f3012181c1
 import scene173_c1_02_1 from '../assets/native-scene173/20196b454b93f64b5b20a098eeb30c32b1276e9d9c0d09ac78e6da3e4c06703f.webp'
 import scene173_c1_02_3 from '../assets/native-scene173/431b71868300b7c88441915cba403659cc30040bf9f662098abb80e7e766a451.webp'
 import scene173_c1_03_3 from '../assets/native-scene173/e379282d3e5ea59627d26b991d084ac0be014e37804aca91854ef63a42cb901c.webp'
-import scene173_c1_05_0 from '../assets/native-scene173/10b700191a677be7a0d9adf9b8de668f939aa2ef8b5644ff77860805045572c2.webp'
 import scene173_c1_05_1 from '../assets/native-scene173/5457365bc8135c9cae68a5abdf2feea2573a2a60f69a9c69c2cd1a8bba45f4a6.webp'
 import scene173_c1_05_2 from '../assets/native-scene173/c6b3b5c080ba39958e585c9e6dc47f4f92e844bef3fee158596c4c0e4d981047.webp'
 import scene173_c1_05_3 from '../assets/native-scene173/7a7f796bbca39d8f1080bfbe630f5d05da83401583c59e85c0387680c627214c.webp'
@@ -32,7 +31,7 @@ import asset9 from '../assets/audio/d50118bf5847079e220afd22a1dd5bb28c7843fe6d55
 import asset10 from '../assets/audio/01302b7c11fe98161fe68541d82c0665ccc72e8137190e9c34751e91cadcafc7.mp3'
 import asset11 from '../assets/audio/079dfaf286c92d4debd8a534dcb95c46f048f6eb9f3cd9328c65572bf69608b1.mp3'
 import asset12 from '../../Course/assets/audio/C105-V81.0.mp3'
-import asset13 from '../../Course/assets/audio/C105-FE81.0.mp3'
+import atFirstExample from '../assets/homework163/at-first-example.mp3'
 import asset14 from '../../Course/assets/audio/C105-V81.1.mp3'
 import asset15 from '../../Course/assets/audio/C105-FE81.1.mp3'
 import asset16 from '../../Course/assets/audio/C105-V81.2.mp3'
@@ -214,8 +213,8 @@ const prepared: PreparedPractice = {
     { id: 'course-c1-05-at-first.front', text: 'at first', src: asset12 },
     {
       id: 'course-c1-05-at-first.back',
-      text: 'At first, I assumed it had disappeared on the train.',
-      src: asset13,
+      text: 'At first I thought I’d lost my scarf, but the café had it.',
+      src: atFirstExample,
     },
     {
       id: 'course-c1-05-to-my-surprise.front',
@@ -271,8 +270,6 @@ const prepared: PreparedPractice = {
   images: {
     '/flashcards-transparent/course-practice/native-scene173/012692205bfc64f3012181c1d5652f2f2206ae2bb918e41ab2948ff5e2ab81be/image.webp':
       scene173_b2_04_5,
-    '/flashcards-transparent/course-practice/native-scene173/10b700191a677be7a0d9adf9b8de668f939aa2ef8b5644ff77860805045572c2/image.webp':
-      scene173_c1_05_0,
     '/flashcards-transparent/course-practice/native-scene173/17a1091512bd2c990a6ee1fcd201fd5f9f35aedf3d84fb09b999db0913545ed8/image.webp':
       scene173_c1_09_5,
     '/flashcards-transparent/course-practice/native-scene173/1f9ae850e00a5bd7f4f5cfa4fed5354f2b66f3d01f896064e6549c6997b1bcce/image.webp':

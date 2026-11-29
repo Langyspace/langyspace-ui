@@ -48,6 +48,12 @@ const concept = (word: string) =>
 // Restore only their documented old media fields for the content baseline;
 // HomeworkMedia131 still checks the actual current image bindings.
 function withBaselineMedia(lesson: string, card: Record<string, unknown>) {
+  if (card.id === 'course-c1-05-at-first') {
+    // Its new spoken example uses a speech bubble in place of the historical artwork.
+    expect(card.imageSrc).toBeUndefined()
+    expect(card.visualLabel).toBe('💬')
+    return card
+  }
   const view = nativeViews.find(
     (item) => item.lesson === lesson && item.cardId === card.id,
   )
