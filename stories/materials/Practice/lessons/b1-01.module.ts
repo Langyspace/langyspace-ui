@@ -1,10 +1,10 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/721b4cd0857bcdf3117c910cf6d040534aa1600ef8c36d41f106666c92c05fc3.mp3'
 import quiz01Prompt from '../assets/quiz-audio/94ea93b315ace4d8c671ff060ff458cd99f58ff97ce8e08d6cfc86d78e04ebc5.mp3'
 import quiz04Prompt from '../assets/quiz-audio/fac1095c965ab077259ba73d1bb63668a5fba3699dd929ec14b4bee4b2960573.mp3'
 import quiz06Prompt from '../assets/quiz-audio/132c8ad0243dfab3ac790983aeb21aadbbeae9695609aa116637c45ab4cc4929.mp3'
 import quiz06Completion from '../assets/quiz-audio/61af927fd0bc30d97c1325333bdd228383637052fbce5df4405ea3127124150c.mp3'
 import quiz92_course_b1_01_q05 from '../assets/quiz-audio/fe7d9b36d0719ef7f902016e68775cc9280866a4c1045cee8e97af01299c2cbc.mp3'
 import quiz92_course_b1_01_q02 from '../assets/quiz-audio/8b13f7f0cb78ec205e4fe92f40401c89f6bcbc97d26fcd236f29f3503f3dd750.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/d554d01106779ca1dc2781164a567653d3b123e2377c5168658ebd1bb12414b4.mp3'
 import quizNarration2 from '../assets/quiz-audio/b7e317628dff6ba2ab939ffb40ffd1de032287c883f8cb5853d34dafc5bfc247.mp3'
 import quizNarration3 from '../assets/quiz-audio/15075b302c6a2fa16587f05af7476cb9bba5d3bb19f837f67db4b4d5a2c40cf0.mp3'
@@ -50,8 +50,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-01-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: I’ve send all three emails. Option two: I’ve sent all three emails.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b1-01-q03.completion',

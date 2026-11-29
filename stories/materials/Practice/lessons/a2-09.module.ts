@@ -1,12 +1,12 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/db3e5750137ed8ede42e3d70c9c37928785d5c79963172b637573fd95930d668.mp3'
+import quizEditorial20261129_03 from '../assets/quiz-audio/ac171a9b7b64cde440afa20f157dadc6faab233b4167f046d8c0a4a75285f36b.mp3'
 import quiz01Prompt from '../assets/quiz-audio/4b72b999562b5de1e84cc7a7b78b064b3acc6e9517ffe96fc2474b8f7d3b7da1.mp3'
 import quiz04Prompt from '../assets/quiz-audio/ea2740007c23e068ea2f23e7e0cff3f4973ae720ea8b5e494e2cf782e9e09876.mp3'
-import quiz06Prompt from '../assets/quiz-audio/f0e21a5719c79af0151d8cff46342bcc48a84edd5b6c4bb38ed671ef75285b1e.mp3'
 import quiz06Completion from '../assets/quiz-audio/bde528033f48c18b68aac5432003e8f1cda2c3df355c321ba12e87c84863e056.mp3'
 import quiz92_course_a2_09_q05 from '../assets/quiz-audio/f0a42f85384199bd813a73d1514312cfcf87d6974f0871cf027aee8f2f4990bd.mp3'
 import quiz92_course_a2_09_q02 from '../assets/quiz-audio/db8b320e87dac6d1d3f11f0fe66ef16dbb37760bd939c038778cb4b186ba1ca3.mp3'
 import quizNarration1 from '../assets/quiz-audio/cfdc76cfb242e29d22d7645dba8f4541df979c4b82c22654e698f1f7f4fda9fb.mp3'
 import quizNarration2 from '../assets/quiz-audio/fa4437cd1bfebb3063c11944756dec987d8634f318957cfe2e17dedebc8e55cc.mp3'
-import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
 import quizNarration4 from '../assets/quiz-audio/13466172f953ac2ecd9ef769067d0ae268a7e023adf4e6c4801db7461efdbe1e.mp3'
 import quizNarration5 from '../assets/quiz-audio/e5b60b0498a694601d73d9d4fd143adb6e6a4e7cd35be8a4c87dd32471e3a3fa.mp3'
 import quizNarration6 from '../assets/quiz-audio/b51076069e367b5e107e65627dd247fc9690ddfcbfbb167d0d8c0d2a50b36857.mp3'
@@ -47,8 +47,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-09-q03.prompt',
-      text: 'Choose the correct question',
-      src: quizNarration3,
+      text: 'Choose the correct question. Option one: How long you have lived here. Option two: How long have you lived here.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-a2-09-q03.completion',
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-09-q06.prompt',
-      text: 'You moved next door to Kim in May and you still live there. How do you describe how long you’ve been neighbours?',
-      src: quiz06Prompt,
+      text: 'How do you describe how long you’ve been neighbours. You moved next door to Kim in May and you still live there. Option one: We’ve been neighbours since May. Option two: We’ve been neighbours for May.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a2-09-q06.completion',

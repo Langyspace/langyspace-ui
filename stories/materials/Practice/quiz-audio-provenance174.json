@@ -181,28 +181,32 @@
       ]
     },
     {
-      "text": "Your friend asks about the weather for your day trip. Rain is falling outside. How do you describe the weather?",
-      "questionId": "course-a1-12-q06",
       "activityId": "course-practice-a1-12-quiz",
+      "questionId": "course-a1-12-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a1-12-quiz/course-a1-12-q06-3b6b83963a8cba8a/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a1-12-quiz/course-a1-12-q06/prompt.mp3",
-      "sha256": "3b6b83963a8cba8a47df2ea9454925b312f78e9390dfa04ca6dac877f8d83dbc",
-      "bytes": 130446,
-      "duration": 8.080544217687075,
+      "prompt": "How do you describe the weather?",
+      "context": "Your friend asks about the weather for your day trip. Rain is falling outside.",
+      "spokenText": "How do you describe the weather. Your friend asks about the weather for your day trip. Rain is falling outside. Option one: It’s rainy today. Option two: It’s rain today.",
+      "storagePath": "quiz-audio/course-practice-a1-12-quiz/course-a1-12-q06-7dd02bf568db474d/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a1-12-quiz/course-a1-12-q06-7dd02bf568db474d/prompt.mp3",
+      "sha256": "7dd02bf568db474dc896622d6a485674e04da0c6bb38c0a43c16e47ff4bb8b64",
+      "bytes": 218635,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 356352,
+      "duration": 13.606893424036281,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Your friend asks about the weather for your day trip. Rain is falling outside. How do you describe the weather?",
-          "cacheId": "d4a9f6d498a2b9ff3174f264063a7250fe7b5719cbe65f110e737aed38439992",
-          "requestId": "jXLqwCeHH4f1BbiWfZNY",
-          "sha256": "3b6b83963a8cba8a47df2ea9454925b312f78e9390dfa04ca6dac877f8d83dbc",
+          "text": "How do you describe the weather. Your friend asks about the weather for your day trip. Rain is falling outside. Option one: It’s rainy today. Option two: It’s rain today.",
+          "cacheId": "8787a547f4521545e5fbbbb604f1cbb9f34da8d698132334179df0a19c510611",
+          "requestId": "o9uiUMsivdGq83TnHeoe",
+          "sha256": "7dd02bf568db474dc896622d6a485674e04da0c6bb38c0a43c16e47ff4bb8b64",
           "startFrame": 0,
-          "frames": 356352
+          "frames": 600064
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 600064,
+      "status": "ready",
+      "text": "How do you describe the weather. Your friend asks about the weather for your day trip. Rain is falling outside. Option one: It’s rainy today. Option two: It’s rain today."
     },
     {
       "text": "Complete the sentence. ___ making coffee",
@@ -535,28 +539,32 @@
       ]
     },
     {
-      "text": "Kim invites you to a concert. You want to go, but you have to work that evening. How do you turn down the invitation politely?",
-      "questionId": "course-a2-04-q06",
       "activityId": "course-practice-a2-04-quiz",
+      "questionId": "course-a2-04-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a2-04-quiz/course-a2-04-q06-6db3f5889e87a163/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a2-04-quiz/course-a2-04-q06/prompt.mp3",
-      "sha256": "6db3f5889e87a1636edc40d266f85d8741516c0c3fc54770661bba648ea80c60",
-      "bytes": 142985,
-      "duration": 8.870022675736962,
+      "prompt": "How do you turn down the invitation politely?",
+      "context": "Kim invites you to a concert. You want to go, but you have to work that evening.",
+      "spokenText": "How do you turn down the invitation politely. Kim invites you to a concert. You want to go, but you have to work that evening. Option one: I’d love to come, but I’m busy. Option two: I’d love to coming, but I’m busy.",
+      "storagePath": "quiz-audio/course-practice-a2-04-quiz/course-a2-04-q06-c353626a78c7f3d1/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-04-quiz/course-a2-04-q06-c353626a78c7f3d1/prompt.mp3",
+      "sha256": "c353626a78c7f3d1539cb5c646984e9e67f254b7f96d6d7c8fe1695c55c7bab9",
+      "bytes": 283419,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 391168,
+      "duration": 17.647165532879818,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Kim invites you to a concert. You want to go, but you have to work that evening. How do you turn down the invitation politely?",
-          "cacheId": "0fcec82ca636a1dbf938f280df0960d1921b2bdeedef6d3d38d126b1ebc33559",
-          "requestId": "ro62fzWSgQBoBl66BsOR",
-          "sha256": "6db3f5889e87a1636edc40d266f85d8741516c0c3fc54770661bba648ea80c60",
+          "text": "How do you turn down the invitation politely. Kim invites you to a concert. You want to go, but you have to work that evening. Option one: I’d love to come, but I’m busy. Option two: I’d love to coming, but I’m busy.",
+          "cacheId": "f9fc67377867374ef842819ada3c28c9d97486d6e043efabef13ba44dd0ec7c2",
+          "requestId": "zGmiVn1dS7wwipdxhLZ6",
+          "sha256": "c353626a78c7f3d1539cb5c646984e9e67f254b7f96d6d7c8fe1695c55c7bab9",
           "startFrame": 0,
-          "frames": 391168
+          "frames": 778240
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 778240,
+      "status": "ready",
+      "text": "How do you turn down the invitation politely. Kim invites you to a concert. You want to go, but you have to work that evening. Option one: I’d love to come, but I’m busy. Option two: I’d love to coming, but I’m busy."
     },
     {
       "text": "Complete the sentence. She ___ to book the grill",
@@ -739,28 +747,32 @@
       ]
     },
     {
-      "text": "You moved next door to Kim in May and you still live there. How do you describe how long you’ve been neighbours?",
-      "questionId": "course-a2-09-q06",
       "activityId": "course-practice-a2-09-quiz",
+      "questionId": "course-a2-09-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a2-09-quiz/course-a2-09-q06-f0e21a5719c79af0/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a2-09-quiz/course-a2-09-q06/prompt.mp3",
-      "sha256": "f0e21a5719c79af0151d8cff46342bcc48a84edd5b6c4bb38ed671ef75285b1e",
-      "bytes": 131282,
-      "duration": 8.126984126984127,
+      "prompt": "How do you describe how long you’ve been neighbours?",
+      "context": "You moved next door to Kim in May and you still live there.",
+      "spokenText": "How do you describe how long you’ve been neighbours. You moved next door to Kim in May and you still live there. Option one: We’ve been neighbours since May. Option two: We’ve been neighbours for May.",
+      "storagePath": "quiz-audio/course-practice-a2-09-quiz/course-a2-09-q06-db3e5750137ed8ed/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-09-quiz/course-a2-09-q06-db3e5750137ed8ed/prompt.mp3",
+      "sha256": "db3e5750137ed8ede42e3d70c9c37928785d5c79963172b637573fd95930d668",
+      "bytes": 229084,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 358400,
+      "duration": 14.257052154195012,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You moved next door to Kim in May and you still live there. How do you describe how long you’ve been neighbours?",
-          "cacheId": "c594b417bd35c5df514fb13cc339c0ed92152392bdc990d28d7c50e4aa66b270",
-          "requestId": "2G8gVnYsRwDCrfsrSNZA",
-          "sha256": "f0e21a5719c79af0151d8cff46342bcc48a84edd5b6c4bb38ed671ef75285b1e",
+          "text": "How do you describe how long you’ve been neighbours. You moved next door to Kim in May and you still live there. Option one: We’ve been neighbours since May. Option two: We’ve been neighbours for May.",
+          "cacheId": "4af59e94773c462621f03cdd0316b36896f4f6d655a373dd4ab14c3b0036aefd",
+          "requestId": "Vwksnj70KnYFbOxYcN4l",
+          "sha256": "db3e5750137ed8ede42e3d70c9c37928785d5c79963172b637573fd95930d668",
           "startFrame": 0,
-          "frames": 358400
+          "frames": 628736
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 628736,
+      "status": "ready",
+      "text": "How do you describe how long you’ve been neighbours. You moved next door to Kim in May and you still live there. Option one: We’ve been neighbours since May. Option two: We’ve been neighbours for May."
     },
     {
       "text": "We’ve been neighbours since May.",
@@ -856,28 +868,32 @@
       ]
     },
     {
-      "text": "You are standing in the room next door. Your own room fits three beds. This one only fits one. How do you compare the other room with yours?",
-      "questionId": "course-a2-10-q06",
       "activityId": "course-practice-a2-10-quiz",
+      "questionId": "course-a2-10-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a2-10-quiz/course-a2-10-q06-edff66bdd4d6dabd/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a2-10-quiz/course-a2-10-q06/prompt.mp3",
-      "sha256": "edff66bdd4d6dabdcff684673c9e459d7e165b50011a20c831b16d9dd46c546e",
-      "bytes": 188124,
-      "duration": 11.702857142857143,
+      "prompt": "How do you compare the other room with yours?",
+      "context": "You are standing in the room next door. Your own room fits three beds. This one only fits one.",
+      "spokenText": "How do you compare the other room with yours. You are standing in the room next door. Your own room fits three beds. This one only fits one. Option one: This room is more smaller than ours. Option two: This room is smaller than ours.",
+      "storagePath": "quiz-audio/course-practice-a2-10-quiz/course-a2-10-q06-05834b204bc3f8ca/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-10-quiz/course-a2-10-q06-05834b204bc3f8ca/prompt.mp3",
+      "sha256": "05834b204bc3f8ca09eaab66e5d877b44bfc61966aa911445faa6ec889e370d3",
+      "bytes": 310168,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 516096,
+      "duration": 19.319002267573698,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You are standing in the room next door. Your own room fits three beds. This one only fits one. How do you compare the other room with yours?",
-          "cacheId": "f2279c87203a20ecc560412fc8d47035c9e9de702c8f17161626dc347f65da64",
-          "requestId": "3mfbWhQKXlMkTiuCfWDh",
-          "sha256": "edff66bdd4d6dabdcff684673c9e459d7e165b50011a20c831b16d9dd46c546e",
+          "text": "How do you compare the other room with yours. You are standing in the room next door. Your own room fits three beds. This one only fits one. Option one: This room is more smaller than ours. Option two: This room is smaller than ours.",
+          "cacheId": "0c178f93c35f44399b93a08d3b330e7264541fac29cd0b351481cc828ebd69d2",
+          "requestId": "Kuf3IbuMB2QHEE7aoNs7",
+          "sha256": "05834b204bc3f8ca09eaab66e5d877b44bfc61966aa911445faa6ec889e370d3",
           "startFrame": 0,
-          "frames": 516096
+          "frames": 851968
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 851968,
+      "status": "ready",
+      "text": "How do you compare the other room with yours. You are standing in the room next door. Your own room fits three beds. This one only fits one. Option one: This room is more smaller than ours. Option two: This room is smaller than ours."
     },
     {
       "text": "Complete the sentence. How about ___ on Friday?",
@@ -1318,28 +1334,32 @@
       ]
     },
     {
-      "text": "You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned. How do you suggest a possibility without claiming strong evidence?",
-      "questionId": "course-b1-04-q06",
       "activityId": "course-practice-b1-04-quiz",
+      "questionId": "course-b1-04-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-04-quiz/course-b1-04-q06-37b58d9ba75144e8/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b1-04-quiz/course-b1-04-q06/prompt.mp3",
-      "sha256": "37b58d9ba75144e8ba9f2f4084b13541c830123a8e33e304dfe370e3a28e6931",
-      "bytes": 208186,
-      "duration": 12.956734693877552,
+      "prompt": "How do you suggest a possibility without claiming strong evidence?",
+      "context": "You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned.",
+      "spokenText": "How do you suggest a possibility without claiming strong evidence. You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned. Option one: The owner might be travelling. Option two: The owner must be travelling.",
+      "storagePath": "quiz-audio/course-practice-b1-04-quiz/course-b1-04-q06-6a59e84aec3c5b96/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-04-quiz/course-b1-04-q06-6a59e84aec3c5b96/prompt.mp3",
+      "sha256": "6a59e84aec3c5b96f8a8ad65e57fb7ada39d292a331f8c631d47a00d4907b73f",
+      "bytes": 345695,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 571392,
+      "duration": 21.5481179138322,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned. How do you suggest a possibility without claiming strong evidence?",
-          "cacheId": "6213542aaaf54505f3d8f4f20c5e09fdaafed7ab3933df7071dc04286a58538f",
-          "requestId": "CVLpc2EPiFfugOq5ITIJ",
-          "sha256": "37b58d9ba75144e8ba9f2f4084b13541c830123a8e33e304dfe370e3a28e6931",
+          "text": "How do you suggest a possibility without claiming strong evidence. You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned. Option one: The owner might be travelling. Option two: The owner must be travelling.",
+          "cacheId": "adcab5d9161448d88d18b91354fcfe5b4e9de6dac8920db897550143f7e69185",
+          "requestId": "14EBAkXdvirJnS9ciYjM",
+          "sha256": "6a59e84aec3c5b96f8a8ad65e57fb7ada39d292a331f8c631d47a00d4907b73f",
           "startFrame": 0,
-          "frames": 571392
+          "frames": 950272
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 950272,
+      "status": "ready",
+      "text": "How do you suggest a possibility without claiming strong evidence. You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned. Option one: The owner might be travelling. Option two: The owner must be travelling."
     },
     {
       "text": "Complete the sentence. He ___ me the time",
@@ -1420,28 +1440,32 @@
       ]
     },
     {
-      "text": "Ana didn’t know whether the key was ready. Kim gave her the good news. How do you report the news?",
-      "questionId": "course-b1-05-q06",
       "activityId": "course-practice-b1-05-quiz",
+      "questionId": "course-b1-05-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-05-quiz/course-b1-05-q06-3aed6f285d3d692a/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b1-05-quiz/course-b1-05-q06/prompt.mp3",
-      "sha256": "3aed6f285d3d692a290971865282450ce19a3b6d3e6b1d61aa5829f510195fcb",
-      "bytes": 119997,
-      "duration": 7.430385487528345,
+      "prompt": "How do you report the news?",
+      "context": "Ana didn’t know whether the key was ready. Kim gave her the good news.",
+      "spokenText": "How do you report the news. Ana didn’t know whether the key was ready. Kim gave her the good news. Option one: Kim told Ana that the key was ready. Option two: Kim said Ana that the key was ready.",
+      "storagePath": "quiz-audio/course-practice-b1-05-quiz/course-b1-05-q06-aed989491c01075b/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-05-quiz/course-b1-05-q06-aed989491c01075b/prompt.mp3",
+      "sha256": "aed989491c01075be728cd88e6d85548a8efa936e37039c309b3e2b55c5cad76",
+      "bytes": 254580,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 327680,
+      "duration": 15.836009070294784,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Ana didn’t know whether the key was ready. Kim gave her the good news. How do you report the news?",
-          "cacheId": "bc9b2af92f02fb3c9a26bd821d4c27691c008f17523aaaf7f91b0bb0f7c0750e",
-          "requestId": "Vk9xvo9AZWjnkkFwRItu",
-          "sha256": "3aed6f285d3d692a290971865282450ce19a3b6d3e6b1d61aa5829f510195fcb",
+          "text": "How do you report the news. Ana didn’t know whether the key was ready. Kim gave her the good news. Option one: Kim told Ana that the key was ready. Option two: Kim said Ana that the key was ready.",
+          "cacheId": "6ac8a3b0c04c6c597a42b6f84ef67e0413fbff86e9385fff1376d8017489e46d",
+          "requestId": "OYe9QkSZky4hQy2zOyzJ",
+          "sha256": "aed989491c01075be728cd88e6d85548a8efa936e37039c309b3e2b55c5cad76",
           "startFrame": 0,
-          "frames": 327680
+          "frames": 698368
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 698368,
+      "status": "ready",
+      "text": "How do you report the news. Ana didn’t know whether the key was ready. Kim gave her the good news. Option one: Kim told Ana that the key was ready. Option two: Kim said Ana that the key was ready."
     },
     {
       "text": "Kim told Ana that the key was ready.",
@@ -1654,28 +1678,32 @@
       ]
     },
     {
-      "text": "You’re at the ticket desk and you don’t know whether any tickets are left. How do you ask politely about availability?",
-      "questionId": "course-b1-10-q06",
       "activityId": "course-practice-b1-10-quiz",
+      "questionId": "course-b1-10-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-10-quiz/course-b1-10-q06-005657d27406b269/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b1-10-quiz/course-b1-10-q06/prompt.mp3",
-      "sha256": "005657d27406b2690cf7e0b2cb2ca3011c4e049fe36b315056b8b4cce5ea9cac",
-      "bytes": 132536,
-      "duration": 8.219863945578231,
+      "prompt": "How do you ask politely about availability?",
+      "context": "You’re at the ticket desk and you don’t know whether any tickets are left.",
+      "spokenText": "How do you ask politely about availability. You’re at the ticket desk and you don’t know whether any tickets are left. Option one: Do you know if are tickets available. Option two: Do you know if tickets are available.",
+      "storagePath": "quiz-audio/course-practice-b1-10-quiz/course-b1-10-q06-1494dbc2ab060263/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-10-quiz/course-b1-10-q06-1494dbc2ab060263/prompt.mp3",
+      "sha256": "1494dbc2ab06026314fa5972a900ee98294d13a6fe7de1083c908964fb444c26",
+      "bytes": 252908,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 362496,
+      "duration": 15.74312925170068,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You’re at the ticket desk and you don’t know whether any tickets are left. How do you ask politely about availability?",
-          "cacheId": "d326fab490e5dad2934355b148873ba1156b91d73c23e158257627365c7097b3",
-          "requestId": "PHCYal64LnLwp3jkftLT",
-          "sha256": "005657d27406b2690cf7e0b2cb2ca3011c4e049fe36b315056b8b4cce5ea9cac",
+          "text": "How do you ask politely about availability. You’re at the ticket desk and you don’t know whether any tickets are left. Option one: Do you know if are tickets available. Option two: Do you know if tickets are available.",
+          "cacheId": "e0b09b9e2c8a9cf125e40ede10502778b602a715283f0275a507f4f6210c1324",
+          "requestId": "60cupEUk68vYvqgLg4PO",
+          "sha256": "1494dbc2ab06026314fa5972a900ee98294d13a6fe7de1083c908964fb444c26",
           "startFrame": 0,
-          "frames": 362496
+          "frames": 694272
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 694272,
+      "status": "ready",
+      "text": "How do you ask politely about availability. You’re at the ticket desk and you don’t know whether any tickets are left. Option one: Do you know if are tickets available. Option two: Do you know if tickets are available."
     },
     {
       "text": "Complete the sentence. I stay home ___ it’s quiet",
@@ -2227,28 +2255,32 @@
       ]
     },
     {
-      "text": "Your phone is at a repair shop. A technician is doing the work for you right now. How do you describe the arrangement?",
-      "questionId": "course-b2-06-q06",
       "activityId": "course-practice-b2-06-quiz",
+      "questionId": "course-b2-06-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-06-quiz/course-b2-06-q06-d9e1d831673e6275/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-06-quiz/course-b2-06-q06/prompt.mp3",
-      "sha256": "d9e1d831673e62757f6fae2fb3af25452f0d560dd152cbb009493af25ece60e3",
-      "bytes": 129610,
-      "duration": 8.034104308390022,
+      "prompt": "How do you describe the arrangement?",
+      "context": "Your phone is at a repair shop. A technician is doing the work for you right now.",
+      "spokenText": "How do you describe the arrangement. Your phone is at a repair shop. A technician is doing the work for you right now. Option one: I’m repairing my phone myself. Option two: I’m getting my phone repaired.",
+      "storagePath": "quiz-audio/course-practice-b2-06-quiz/course-b2-06-q06-27f68a733c1f98df/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-06-quiz/course-b2-06-q06-27f68a733c1f98df/prompt.mp3",
+      "sha256": "27f68a733c1f98dfb2a2dd17f35e68bf855568c3b6a6a81517a9f4948439329a",
+      "bytes": 249146,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 354304,
+      "duration": 15.51092970521542,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Your phone is at a repair shop. A technician is doing the work for you right now. How do you describe the arrangement?",
-          "cacheId": "a4ab710443e02b525ae3b2275d210d580cf255ace06cc6eb1c5d615a8f0f2715",
-          "requestId": "Kcl8u5SZcWubwpwwF64L",
-          "sha256": "d9e1d831673e62757f6fae2fb3af25452f0d560dd152cbb009493af25ece60e3",
+          "text": "How do you describe the arrangement. Your phone is at a repair shop. A technician is doing the work for you right now. Option one: I’m repairing my phone myself. Option two: I’m getting my phone repaired.",
+          "cacheId": "34e07e497fd56f00777894fcc4100728bf657aabbf776926386973f24be6a6a5",
+          "requestId": "JgEo6pnT6RsvVssSTkiS",
+          "sha256": "27f68a733c1f98dfb2a2dd17f35e68bf855568c3b6a6a81517a9f4948439329a",
           "startFrame": 0,
-          "frames": 354304
+          "frames": 684032
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 684032,
+      "status": "ready",
+      "text": "How do you describe the arrangement. Your phone is at a repair shop. A technician is doing the work for you right now. Option one: I’m repairing my phone myself. Option two: I’m getting my phone repaired."
     },
     {
       "text": "Complete the sentence. The person ___ lives here works from home",
@@ -3482,6 +3514,874 @@
           "frames": 204800
         }
       ]
+    },
+    {
+      "activityId": "course-practice-a1-09-quiz",
+      "questionId": "course-a1-09-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct question",
+      "context": "",
+      "spokenText": "Choose the correct question.  Option one: Does there be a pharmacy near here. Option two: Is there a pharmacy near here.",
+      "storagePath": "quiz-audio/course-practice-a1-09-quiz/course-a1-09-q03-bf52ac8398396e6e/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a1-09-quiz/course-a1-09-q03-bf52ac8398396e6e/prompt.mp3",
+      "sha256": "bf52ac8398396e6ec52c4c61a449c270de316173b18cddcdcecc8731929e6f31",
+      "bytes": 159285,
+      "sampleRate": 44100,
+      "duration": 9.891700680272109,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct question.  Option one: Does there be a pharmacy near here. Option two: Is there a pharmacy near here.",
+          "cacheId": "8c3be6415835e79421c01df6c9b648c43910009f22acae0d2231f85dc5b9d55d",
+          "requestId": "l0MFt6n1B8LY6UCKWmr9",
+          "sha256": "bf52ac8398396e6ec52c4c61a449c270de316173b18cddcdcecc8731929e6f31",
+          "startFrame": 0,
+          "frames": 436224
+        }
+      ],
+      "verifiedDecodedFrames": 436224,
+      "status": "ready",
+      "text": "Choose the correct question. Option one: Does there be a pharmacy near here. Option two: Is there a pharmacy near here."
+    },
+    {
+      "activityId": "course-practice-a1-12-quiz",
+      "questionId": "course-a1-12-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: Let’s meet at ten. Option two: Let’s to meet at ten.",
+      "storagePath": "quiz-audio/course-practice-a1-12-quiz/course-a1-12-q03-2f10e8d6c55779f4/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a1-12-quiz/course-a1-12-q03-2f10e8d6c55779f4/prompt.mp3",
+      "sha256": "2f10e8d6c55779f443ca6f9d4ea54d0271db88db500b89c0a7cb810d80efd5ea",
+      "bytes": 138387,
+      "sampleRate": 44100,
+      "duration": 8.591383219954649,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: Let’s meet at ten. Option two: Let’s to meet at ten.",
+          "cacheId": "6b04261f8c4b6d06f2d83447cc24d58a10a87a3e9e6a950cc4fb8d00a523595e",
+          "requestId": "bsaOBM21Sdfw3uKr61DC",
+          "sha256": "2f10e8d6c55779f443ca6f9d4ea54d0271db88db500b89c0a7cb810d80efd5ea",
+          "startFrame": 0,
+          "frames": 378880
+        }
+      ],
+      "verifiedDecodedFrames": 378880,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: Let’s meet at ten. Option two: Let’s to meet at ten."
+    },
+    {
+      "activityId": "course-practice-a2-01-quiz",
+      "questionId": "course-a2-01-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct question",
+      "context": "",
+      "spokenText": "Choose the correct question.  Option one: What are you usually cook. Option two: What do you usually cook.",
+      "storagePath": "quiz-audio/course-practice-a2-01-quiz/course-a2-01-q03-09e70d5e766c05f1/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-01-quiz/course-a2-01-q03-09e70d5e766c05f1/prompt.mp3",
+      "sha256": "09e70d5e766c05f16605c28e05a4586cf0a6de49b46fb103d185b42b4bb00730",
+      "bytes": 146746,
+      "sampleRate": 44100,
+      "duration": 9.102222222222222,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct question.  Option one: What are you usually cook. Option two: What do you usually cook.",
+          "cacheId": "a06a4e9da0b9f875f5a582be7b1223cf430f6da7b01b7cb23f8a89e2c48ee42e",
+          "requestId": "U30jfSYTQAEk3Ds7hTgQ",
+          "sha256": "09e70d5e766c05f16605c28e05a4586cf0a6de49b46fb103d185b42b4bb00730",
+          "startFrame": 0,
+          "frames": 401408
+        }
+      ],
+      "verifiedDecodedFrames": 401408,
+      "status": "ready",
+      "text": "Choose the correct question. Option one: What are you usually cook. Option two: What do you usually cook."
+    },
+    {
+      "activityId": "course-practice-a2-03-quiz",
+      "questionId": "course-a2-03-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct question",
+      "context": "",
+      "spokenText": "Choose the correct question.  Option one: What were you doing. Option two: What did you doing.",
+      "storagePath": "quiz-audio/course-practice-a2-03-quiz/course-a2-03-q03-6461170b5319d2d2/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-03-quiz/course-a2-03-q03-6461170b5319d2d2/prompt.mp3",
+      "sha256": "6461170b5319d2d29117da9774dcaaf507ea00d99f924033b0cd256d37268f54",
+      "bytes": 142985,
+      "sampleRate": 44100,
+      "duration": 8.870022675736962,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct question.  Option one: What were you doing. Option two: What did you doing.",
+          "cacheId": "0aa9ecb04c14f44e4d9410cf338e5e7e32a6a674a14c75fe3e94867e550f54c9",
+          "requestId": "5hYOgEEhOUwzKPt1qjka",
+          "sha256": "6461170b5319d2d29117da9774dcaaf507ea00d99f924033b0cd256d37268f54",
+          "startFrame": 0,
+          "frames": 391168
+        }
+      ],
+      "verifiedDecodedFrames": 391168,
+      "status": "ready",
+      "text": "Choose the correct question. Option one: What were you doing. Option two: What did you doing."
+    },
+    {
+      "activityId": "course-practice-a2-04-quiz",
+      "questionId": "course-a2-04-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct question",
+      "context": "",
+      "spokenText": "Choose the correct question.  Option one: Do you going to the concert. Option two: Are you going to the concert.",
+      "storagePath": "quiz-audio/course-practice-a2-04-quiz/course-a2-04-q03-0092978ecd8ec6e0/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-04-quiz/course-a2-04-q03-0092978ecd8ec6e0/prompt.mp3",
+      "sha256": "0092978ecd8ec6e0b39be385e1049d6c4e6f06ceef2a07b906af8888f2b233e2",
+      "bytes": 145074,
+      "sampleRate": 44100,
+      "duration": 9.009342403628118,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct question.  Option one: Do you going to the concert. Option two: Are you going to the concert.",
+          "cacheId": "552aaf0e65c42f3fe674b681e299fda37d8154f63dc2798250bfc508ee87274e",
+          "requestId": "emjEhvrYboIqWo2yKto2",
+          "sha256": "0092978ecd8ec6e0b39be385e1049d6c4e6f06ceef2a07b906af8888f2b233e2",
+          "startFrame": 0,
+          "frames": 397312
+        }
+      ],
+      "verifiedDecodedFrames": 397312,
+      "status": "ready",
+      "text": "Choose the correct question. Option one: Do you going to the concert. Option two: Are you going to the concert."
+    },
+    {
+      "activityId": "course-practice-a2-07-quiz",
+      "questionId": "course-a2-07-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: You mustn’t use the pool at night. Option two: You mustn’t to use the pool at night.",
+      "storagePath": "quiz-audio/course-practice-a2-07-quiz/course-a2-07-q03-1ca16ddb0d93966a/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-07-quiz/course-a2-07-q03-1ca16ddb0d93966a/prompt.mp3",
+      "sha256": "1ca16ddb0d93966a0cc9cd4e36e678161ec9420efad6dad106195379eddab1f3",
+      "bytes": 171824,
+      "sampleRate": 44100,
+      "duration": 10.681179138321996,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: You mustn’t use the pool at night. Option two: You mustn’t to use the pool at night.",
+          "cacheId": "7ea8f200fc746035845864d3a6f273586b2ad1a341cc2ae894e2b83da472251d",
+          "requestId": "cIF1gyFhAJ1Yr1UOPtXn",
+          "sha256": "1ca16ddb0d93966a0cc9cd4e36e678161ec9420efad6dad106195379eddab1f3",
+          "startFrame": 0,
+          "frames": 471040
+        }
+      ],
+      "verifiedDecodedFrames": 471040,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: You mustn’t use the pool at night. Option two: You mustn’t to use the pool at night."
+    },
+    {
+      "activityId": "course-practice-a2-09-quiz",
+      "questionId": "course-a2-09-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct question",
+      "context": "",
+      "spokenText": "Choose the correct question.  Option one: How long you have lived here. Option two: How long have you lived here.",
+      "storagePath": "quiz-audio/course-practice-a2-09-quiz/course-a2-09-q03-ac171a9b7b64cde4/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-09-quiz/course-a2-09-q03-ac171a9b7b64cde4/prompt.mp3",
+      "sha256": "ac171a9b7b64cde440afa20f157dadc6faab233b4167f046d8c0a4a75285f36b",
+      "bytes": 149672,
+      "sampleRate": 44100,
+      "duration": 9.287981859410431,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct question.  Option one: How long you have lived here. Option two: How long have you lived here.",
+          "cacheId": "0baf22d87de14f82b57715d101dd3f4b3b90b7c9112d1eab4e69a5669187f89a",
+          "requestId": "m8Tz1wD8ppfpxwwgsNfS",
+          "sha256": "ac171a9b7b64cde440afa20f157dadc6faab233b4167f046d8c0a4a75285f36b",
+          "startFrame": 0,
+          "frames": 409600
+        }
+      ],
+      "verifiedDecodedFrames": 409600,
+      "status": "ready",
+      "text": "Choose the correct question. Option one: How long you have lived here. Option two: How long have you lived here."
+    },
+    {
+      "activityId": "course-practice-a2-10-quiz",
+      "questionId": "course-a2-10-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: The hotel is too far away. Option two: The hotel is too much far away.",
+      "storagePath": "quiz-audio/course-practice-a2-10-quiz/course-a2-10-q03-85a124eb9f373513/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-10-quiz/course-a2-10-q03-85a124eb9f373513/prompt.mp3",
+      "sha256": "85a124eb9f3735137f790925157ed465fe74934e99b58926ce7cdd1ec00fb50c",
+      "bytes": 182273,
+      "sampleRate": 44100,
+      "duration": 11.331337868480725,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: The hotel is too far away. Option two: The hotel is too much far away.",
+          "cacheId": "79dd1fa40fab8f942349bd02d6bde59388e5f018464a8ddae0923472fca2a1b3",
+          "requestId": "r7Vydz7Pj1hnDWh2Gp5X",
+          "sha256": "85a124eb9f3735137f790925157ed465fe74934e99b58926ce7cdd1ec00fb50c",
+          "startFrame": 0,
+          "frames": 499712
+        }
+      ],
+      "verifiedDecodedFrames": 499712,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: The hotel is too far away. Option two: The hotel is too much far away."
+    },
+    {
+      "activityId": "course-practice-a2-12-quiz",
+      "questionId": "course-a2-12-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: Let’s to check the time first. Option two: Let’s check the time first.",
+      "storagePath": "quiz-audio/course-practice-a2-12-quiz/course-a2-12-q03-22ea59f642a43a73/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-12-quiz/course-a2-12-q03-22ea59f642a43a73/prompt.mp3",
+      "sha256": "22ea59f642a43a73fa300dbefb2c57e31fe98c37d55dc9fa8b3d4a4533068411",
+      "bytes": 158031,
+      "sampleRate": 44100,
+      "duration": 9.798820861678005,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: Let’s to check the time first. Option two: Let’s check the time first.",
+          "cacheId": "d624751ea971bb4ebfb1b065790c920b0ef15d0b0ad956f01ff47df952e4bfa1",
+          "requestId": "jadQRi93DC6JIaV8bwjQ",
+          "sha256": "22ea59f642a43a73fa300dbefb2c57e31fe98c37d55dc9fa8b3d4a4533068411",
+          "startFrame": 0,
+          "frames": 432128
+        }
+      ],
+      "verifiedDecodedFrames": 432128,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: Let’s to check the time first. Option two: Let’s check the time first."
+    },
+    {
+      "activityId": "course-practice-b1-01-quiz",
+      "questionId": "course-b1-01-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: I’ve send all three emails. Option two: I’ve sent all three emails.",
+      "storagePath": "quiz-audio/course-practice-b1-01-quiz/course-b1-01-q03-721b4cd0857bcdf3/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-01-quiz/course-b1-01-q03-721b4cd0857bcdf3/prompt.mp3",
+      "sha256": "721b4cd0857bcdf3117c910cf6d040534aa1600ef8c36d41f106666c92c05fc3",
+      "bytes": 166808,
+      "sampleRate": 44100,
+      "duration": 10.356099773242631,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: I’ve send all three emails. Option two: I’ve sent all three emails.",
+          "cacheId": "d94cb9f699028edc5a3794098854183ea27dac43ba8ff0475d65bc57d89d94f8",
+          "requestId": "4qjx9J7UkJbBJtHKPdbq",
+          "sha256": "721b4cd0857bcdf3117c910cf6d040534aa1600ef8c36d41f106666c92c05fc3",
+          "startFrame": 0,
+          "frames": 456704
+        }
+      ],
+      "verifiedDecodedFrames": 456704,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: I’ve send all three emails. Option two: I’ve sent all three emails."
+    },
+    {
+      "activityId": "course-practice-b1-03-quiz",
+      "questionId": "course-b1-03-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: They hadn’t checked the time. Option two: They didn’t had checked the time.",
+      "storagePath": "quiz-audio/course-practice-b1-03-quiz/course-b1-03-q03-2c8ab1c1895a91d2/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-03-quiz/course-b1-03-q03-2c8ab1c1895a91d2/prompt.mp3",
+      "sha256": "2c8ab1c1895a91d2fa67628d870130e67ca06bb3661a01fb45a4cc0b82bf7edd",
+      "bytes": 163883,
+      "sampleRate": 44100,
+      "duration": 10.170340136054422,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: They hadn’t checked the time. Option two: They didn’t had checked the time.",
+          "cacheId": "8746856e539d75bc9d29cfa9215bb7ec6a493e14206f93c0164ab7e8e9931305",
+          "requestId": "NuKG6gmcLlCxX96HxR4t",
+          "sha256": "2c8ab1c1895a91d2fa67628d870130e67ca06bb3661a01fb45a4cc0b82bf7edd",
+          "startFrame": 0,
+          "frames": 448512
+        }
+      ],
+      "verifiedDecodedFrames": 448512,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: They hadn’t checked the time. Option two: They didn’t had checked the time."
+    },
+    {
+      "activityId": "course-practice-b1-04-quiz",
+      "questionId": "course-b1-04-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: It can’t be the bag she described. Option two: It can’t is the bag she described.",
+      "storagePath": "quiz-audio/course-practice-b1-04-quiz/course-b1-04-q03-4b1da5426113ac6c/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-04-quiz/course-b1-04-q03-4b1da5426113ac6c/prompt.mp3",
+      "sha256": "4b1da5426113ac6cdc9949d282190ddece231436c06722013775269cbe4538c0",
+      "bytes": 187706,
+      "sampleRate": 44100,
+      "duration": 11.656417233560092,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: It can’t be the bag she described. Option two: It can’t is the bag she described.",
+          "cacheId": "ec440be65e2c7c6d9691f2e4e01af934ccc0dc6b6c80c4c53f8925f394e89df6",
+          "requestId": "S9o1IpdzFRdUGcfvJsYq",
+          "sha256": "4b1da5426113ac6cdc9949d282190ddece231436c06722013775269cbe4538c0",
+          "startFrame": 0,
+          "frames": 514048
+        }
+      ],
+      "verifiedDecodedFrames": 514048,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: It can’t be the bag she described. Option two: It can’t is the bag she described."
+    },
+    {
+      "activityId": "course-practice-b1-05-quiz",
+      "questionId": "course-b1-05-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: He asked us leave a key. Option two: He asked us to leave a key.",
+      "storagePath": "quiz-audio/course-practice-b1-05-quiz/course-b1-05-q03-ac90f4bc9ff5cad7/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-05-quiz/course-b1-05-q03-ac90f4bc9ff5cad7/prompt.mp3",
+      "sha256": "ac90f4bc9ff5cad7555ffc2d6295b3e0836d92967ae9aca812a725e185de0b45",
+      "bytes": 167644,
+      "sampleRate": 44100,
+      "duration": 10.402539682539683,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: He asked us leave a key. Option two: He asked us to leave a key.",
+          "cacheId": "f46805257b365a9bf468b3bae08cb3dd641cb8a14923a15ceeacf1292182c5ca",
+          "requestId": "Rn2odbMDb4zPp2IAUuqI",
+          "sha256": "ac90f4bc9ff5cad7555ffc2d6295b3e0836d92967ae9aca812a725e185de0b45",
+          "startFrame": 0,
+          "frames": 458752
+        }
+      ],
+      "verifiedDecodedFrames": 458752,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: He asked us leave a key. Option two: He asked us to leave a key."
+    },
+    {
+      "activityId": "course-practice-b1-07-quiz",
+      "questionId": "course-b1-07-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: She should have took the direct flight. Option two: She should have taken the direct flight.",
+      "storagePath": "quiz-audio/course-practice-b1-07-quiz/course-b1-07-q03-23af2fc013a286c7/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-07-quiz/course-b1-07-q03-23af2fc013a286c7/prompt.mp3",
+      "sha256": "23af2fc013a286c74417ebdc6a437246e5cc0b53318f3097ce58376fa56fee29",
+      "bytes": 171824,
+      "sampleRate": 44100,
+      "duration": 10.681179138321996,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: She should have took the direct flight. Option two: She should have taken the direct flight.",
+          "cacheId": "e387b7bc147454cba269bb11f4b72da84f44f189575cbd6fcb8afc1b8038c46e",
+          "requestId": "5Uq4Ca6jiSIJjVfZc3ae",
+          "sha256": "23af2fc013a286c74417ebdc6a437246e5cc0b53318f3097ce58376fa56fee29",
+          "startFrame": 0,
+          "frames": 471040
+        }
+      ],
+      "verifiedDecodedFrames": 471040,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: She should have took the direct flight. Option two: She should have taken the direct flight."
+    },
+    {
+      "activityId": "course-practice-b1-10-quiz",
+      "questionId": "course-b1-10-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct question",
+      "context": "",
+      "spokenText": "Choose the correct question.  Option one: Do you know when the museum closes. Option two: Do you know when does the museum close.",
+      "storagePath": "quiz-audio/course-practice-b1-10-quiz/course-b1-10-q03-ab3a46df3e475c47/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-10-quiz/course-b1-10-q03-ab3a46df3e475c47/prompt.mp3",
+      "sha256": "ab3a46df3e475c47c14673f570bf911827fc30458472efcc6c342633b95d920f",
+      "bytes": 167644,
+      "sampleRate": 44100,
+      "duration": 10.402539682539683,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct question.  Option one: Do you know when the museum closes. Option two: Do you know when does the museum close.",
+          "cacheId": "f6618fa27db7efd793f2e9b7a8be02dec168d226aa6d04a82a994fc9b38134a1",
+          "requestId": "3uhcwIOsgpLSoQiB0Y7e",
+          "sha256": "ab3a46df3e475c47c14673f570bf911827fc30458472efcc6c342633b95d920f",
+          "startFrame": 0,
+          "frames": 458752
+        }
+      ],
+      "verifiedDecodedFrames": 458752,
+      "status": "ready",
+      "text": "Choose the correct question. Option one: Do you know when the museum closes. Option two: Do you know when does the museum close."
+    },
+    {
+      "activityId": "course-practice-b1-12-quiz",
+      "questionId": "course-b1-12-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: Although I prefer home, I value team contact. Option two: Although of I prefer home, I value team contact.",
+      "storagePath": "quiz-audio/course-practice-b1-12-quiz/course-b1-12-q03-9943f50c24b537ef/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-12-quiz/course-b1-12-q03-9943f50c24b537ef/prompt.mp3",
+      "sha256": "9943f50c24b537ef50601b0cf4d6a7d31f237e6a4e08179982a34deb19872354",
+      "bytes": 226994,
+      "sampleRate": 44100,
+      "duration": 14.117732426303855,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: Although I prefer home, I value team contact. Option two: Although of I prefer home, I value team contact.",
+          "cacheId": "af4278f52ada9b825ffa53a454dfe1f15db1b89d4974f58a143604c88b77966e",
+          "requestId": "52ExN3U6lMrUfE2EmxDO",
+          "sha256": "9943f50c24b537ef50601b0cf4d6a7d31f237e6a4e08179982a34deb19872354",
+          "startFrame": 0,
+          "frames": 622592
+        }
+      ],
+      "verifiedDecodedFrames": 622592,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: Although I prefer home, I value team contact. Option two: Although of I prefer home, I value team contact."
+    },
+    {
+      "activityId": "course-practice-b2-02-quiz",
+      "questionId": "course-b2-02-q06",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: We’ll be ready as long as the client approves it. Option two: We’ll be ready as long as the client approve it.",
+      "storagePath": "quiz-audio/course-practice-b2-02-quiz/course-b2-02-q06-600ff33d3e04fbae/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-02-quiz/course-b2-02-q06-600ff33d3e04fbae/prompt.mp3",
+      "sha256": "600ff33d3e04fbae09adfd84c5e01cf4dd01fab287c912e6285b298a2266046c",
+      "bytes": 192722,
+      "sampleRate": 44100,
+      "duration": 11.981496598639456,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: We’ll be ready as long as the client approves it. Option two: We’ll be ready as long as the client approve it.",
+          "cacheId": "91927c00949b037aec9b71f26dc0f95436441ba4f82fe94a64c68ad673b44dce",
+          "requestId": "pwkoSTzY8Ep4L58ISGTk",
+          "sha256": "600ff33d3e04fbae09adfd84c5e01cf4dd01fab287c912e6285b298a2266046c",
+          "startFrame": 0,
+          "frames": 528384
+        }
+      ],
+      "verifiedDecodedFrames": 528384,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: We’ll be ready as long as the client approves it. Option two: We’ll be ready as long as the client approve it."
+    },
+    {
+      "activityId": "course-practice-b2-04-quiz",
+      "questionId": "course-b2-04-q06",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: The door must have been open. Option two: The door must have be open.",
+      "storagePath": "quiz-audio/course-practice-b2-04-quiz/course-b2-04-q06-8cf88edd10a0f411/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-04-quiz/course-b2-04-q06-8cf88edd10a0f411/prompt.mp3",
+      "sha256": "8cf88edd10a0f411ed261f5ecc877dec7f3c7d33873f8b726ce8e894ab9ed06f",
+      "bytes": 158031,
+      "sampleRate": 44100,
+      "duration": 9.798820861678005,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: The door must have been open. Option two: The door must have be open.",
+          "cacheId": "c3acc34943faa761978c7f029149799e4e5853145ba5e9e6afb6d528e7ac75b9",
+          "requestId": "mZZvNwIheNLxA4BiAefQ",
+          "sha256": "8cf88edd10a0f411ed261f5ecc877dec7f3c7d33873f8b726ce8e894ab9ed06f",
+          "startFrame": 0,
+          "frames": 432128
+        }
+      ],
+      "verifiedDecodedFrames": 432128,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: The door must have been open. Option two: The door must have be open."
+    },
+    {
+      "activityId": "course-practice-b2-05-quiz",
+      "questionId": "course-b2-05-q06",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: She didn’t needed to pay twice. Option two: She didn’t need to pay twice.",
+      "storagePath": "quiz-audio/course-practice-b2-05-quiz/course-b2-05-q06-a7d373033ab8c0a8/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-05-quiz/course-b2-05-q06-a7d373033ab8c0a8/prompt.mp3",
+      "sha256": "a7d373033ab8c0a84e479a2988a9d77378d64ed686c943f6222de56c0193055d",
+      "bytes": 167644,
+      "sampleRate": 44100,
+      "duration": 10.402539682539683,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: She didn’t needed to pay twice. Option two: She didn’t need to pay twice.",
+          "cacheId": "bcf28d574a5ccab5ab4580e5e246378d7fbd28846550b9e349be19c6f3cbe7d5",
+          "requestId": "YzB1IUD1leYsrGCleQ3V",
+          "sha256": "a7d373033ab8c0a84e479a2988a9d77378d64ed686c943f6222de56c0193055d",
+          "startFrame": 0,
+          "frames": 458752
+        }
+      ],
+      "verifiedDecodedFrames": 458752,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: She didn’t needed to pay twice. Option two: She didn’t need to pay twice."
+    },
+    {
+      "activityId": "course-practice-b2-06-quiz",
+      "questionId": "course-b2-06-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: The phone is been tested. Option two: The phone is being tested.",
+      "storagePath": "quiz-audio/course-practice-b2-06-quiz/course-b2-06-q03-b346619ddad8eefd/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-06-quiz/course-b2-06-q03-b346619ddad8eefd/prompt.mp3",
+      "sha256": "b346619ddad8eefd07776b7bcc9169c48ed8eadccc37c82c72767e1587c0a7fc",
+      "bytes": 160121,
+      "sampleRate": 44100,
+      "duration": 9.93814058956916,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: The phone is been tested. Option two: The phone is being tested.",
+          "cacheId": "535f6e85e8636cb166f8a175f8abdcbdc121e4a85cd8f75bcae762382bf4b9c0",
+          "requestId": "OPiqBTJ74y9F1CfTLzes",
+          "sha256": "b346619ddad8eefd07776b7bcc9169c48ed8eadccc37c82c72767e1587c0a7fc",
+          "startFrame": 0,
+          "frames": 438272
+        }
+      ],
+      "verifiedDecodedFrames": 438272,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: The phone is been tested. Option two: The phone is being tested."
+    },
+    {
+      "activityId": "course-practice-b2-08-quiz",
+      "questionId": "course-b2-08-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: Flat C, which has a balcony, is available. Option two: Flat C, that has a balcony, is available.",
+      "storagePath": "quiz-audio/course-practice-b2-08-quiz/course-b2-08-q03-c0e60fb8f8959643/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-08-quiz/course-b2-08-q03-c0e60fb8f8959643/prompt.mp3",
+      "sha256": "c0e60fb8f8959643479d7a8c4a2acb6c5d28e4eb32a60ae9dc7707589c7314e2",
+      "bytes": 205261,
+      "sampleRate": 44100,
+      "duration": 12.770975056689343,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: Flat C, which has a balcony, is available. Option two: Flat C, that has a balcony, is available.",
+          "cacheId": "ee764bca17b2d0c8ae663f97d967c740a182f6e2ce900ee05bb08513ad80477c",
+          "requestId": "6Mq6fX7CnVU5vSTTsrsX",
+          "sha256": "c0e60fb8f8959643479d7a8c4a2acb6c5d28e4eb32a60ae9dc7707589c7314e2",
+          "startFrame": 0,
+          "frames": 563200
+        }
+      ],
+      "verifiedDecodedFrames": 563200,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: Flat C, which has a balcony, is available. Option two: Flat C, that has a balcony, is available."
+    },
+    {
+      "activityId": "course-practice-b2-09-quiz",
+      "questionId": "course-b2-09-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: I forgot to closing the window. Option two: I forgot to close the window.",
+      "storagePath": "quiz-audio/course-practice-b2-09-quiz/course-b2-09-q03-2ad1e8725cd11685/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-09-quiz/course-b2-09-q03-2ad1e8725cd11685/prompt.mp3",
+      "sha256": "2ad1e8725cd1168584a9e73213d5420b0d9b93fae16fc177697cdc9b2582c5e9",
+      "bytes": 165972,
+      "sampleRate": 44100,
+      "duration": 10.309659863945578,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: I forgot to closing the window. Option two: I forgot to close the window.",
+          "cacheId": "a72077beeef9a7505b511b3f71df4b830efecb99bc0a717689fa01e1e95e191c",
+          "requestId": "Xpnxienlwf5FCu5LUMoM",
+          "sha256": "2ad1e8725cd1168584a9e73213d5420b0d9b93fae16fc177697cdc9b2582c5e9",
+          "startFrame": 0,
+          "frames": 454656
+        }
+      ],
+      "verifiedDecodedFrames": 454656,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: I forgot to closing the window. Option two: I forgot to close the window."
+    },
+    {
+      "activityId": "course-practice-b2-10-quiz",
+      "questionId": "course-b2-10-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: I did asked for a change. Option two: I did ask for a change.",
+      "storagePath": "quiz-audio/course-practice-b2-10-quiz/course-b2-10-q03-661c308f721dc3f9/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-10-quiz/course-b2-10-q03-661c308f721dc3f9/prompt.mp3",
+      "sha256": "661c308f721dc3f96f914ea63e8c86e572273eff23921e6651d3e89fa51c5e8d",
+      "bytes": 154687,
+      "sampleRate": 44100,
+      "duration": 9.613061224489796,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: I did asked for a change. Option two: I did ask for a change.",
+          "cacheId": "9911af75535610cc10d9ade47684bf3da95cd97f578c543a90239bbda7978e9c",
+          "requestId": "uEYYuht6VMuiS6TCqwEX",
+          "sha256": "661c308f721dc3f96f914ea63e8c86e572273eff23921e6651d3e89fa51c5e8d",
+          "startFrame": 0,
+          "frames": 423936
+        }
+      ],
+      "verifiedDecodedFrames": 423936,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: I did asked for a change. Option two: I did ask for a change."
+    },
+    {
+      "activityId": "course-practice-b2-12-quiz",
+      "questionId": "course-b2-12-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: Despite using headphones, she heard the alerts. Option two: Despite use headphones, she heard the alerts.",
+      "storagePath": "quiz-audio/course-practice-b2-12-quiz/course-b2-12-q03-404d0d6a7a3364be/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-12-quiz/course-b2-12-q03-404d0d6a7a3364be/prompt.mp3",
+      "sha256": "404d0d6a7a3364be19d8c0c378a677eca5e1996e2b9216c11eaa0f00f358ee12",
+      "bytes": 216545,
+      "sampleRate": 44100,
+      "duration": 13.467573696145125,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: Despite using headphones, she heard the alerts. Option two: Despite use headphones, she heard the alerts.",
+          "cacheId": "65563ad8a39ba11c3c25b4706f560a705428f257625a2699df7e14b35c474cb9",
+          "requestId": "OgpeXChpwX7eoPmcdKT9",
+          "sha256": "404d0d6a7a3364be19d8c0c378a677eca5e1996e2b9216c11eaa0f00f358ee12",
+          "startFrame": 0,
+          "frames": 593920
+        }
+      ],
+      "verifiedDecodedFrames": 593920,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: Despite using headphones, she heard the alerts. Option two: Despite use headphones, she heard the alerts."
+    },
+    {
+      "activityId": "course-practice-c1-02-quiz",
+      "questionId": "course-c1-02-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: If we had known, we could have waited. Option two: If we had knew, we could have waited.",
+      "storagePath": "quiz-audio/course-practice-c1-02-quiz/course-c1-02-q03-85a2cdd411d9353c/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-02-quiz/course-c1-02-q03-85a2cdd411d9353c/prompt.mp3",
+      "sha256": "85a2cdd411d9353ceb7f3b8e68bcd6958558e1dade877159653ba07f5ded1cea",
+      "bytes": 184781,
+      "sampleRate": 44100,
+      "duration": 11.470657596371883,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: If we had known, we could have waited. Option two: If we had knew, we could have waited.",
+          "cacheId": "d867710fd4864935c29c4a2b1a7edc59b9ae8106e8f73d0e6b2776d2bfb56796",
+          "requestId": "7jRovoRnnftwf6A0whft",
+          "sha256": "85a2cdd411d9353ceb7f3b8e68bcd6958558e1dade877159653ba07f5ded1cea",
+          "startFrame": 0,
+          "frames": 505856
+        }
+      ],
+      "verifiedDecodedFrames": 505856,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: If we had known, we could have waited. Option two: If we had knew, we could have waited."
+    },
+    {
+      "activityId": "course-practice-c1-03-quiz",
+      "questionId": "course-c1-03-q06",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: The figures are thought to be incomplete. Option two: The figures is thought to be incomplete.",
+      "storagePath": "quiz-audio/course-practice-c1-03-quiz/course-c1-03-q06-51c725b8beccaf8e/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-03-quiz/course-c1-03-q06-51c725b8beccaf8e/prompt.mp3",
+      "sha256": "51c725b8beccaf8e1429f5bfafb6ac58401174249d652d388a11e3626c506bc7",
+      "bytes": 198155,
+      "sampleRate": 44100,
+      "duration": 12.30657596371882,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: The figures are thought to be incomplete. Option two: The figures is thought to be incomplete.",
+          "cacheId": "73ce6c753f95de542d78fa86a8352987f79b832a4c762758db19f75c65c27de1",
+          "requestId": "6tItBnKWPkPSiLtrDHXf",
+          "sha256": "51c725b8beccaf8e1429f5bfafb6ac58401174249d652d388a11e3626c506bc7",
+          "startFrame": 0,
+          "frames": 542720
+        }
+      ],
+      "verifiedDecodedFrames": 542720,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: The figures are thought to be incomplete. Option two: The figures is thought to be incomplete."
+    },
+    {
+      "activityId": "course-practice-c1-06-quiz",
+      "questionId": "course-c1-06-q06",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: I’d reconsider if the session would conflicted with work. Option two: I’d reconsider if the session conflicted with work.",
+      "storagePath": "quiz-audio/course-practice-c1-06-quiz/course-c1-06-q06-e52bab86d7dd8b7f/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-06-quiz/course-c1-06-q06-e52bab86d7dd8b7f/prompt.mp3",
+      "sha256": "e52bab86d7dd8b7f4cc53b49cf8814f629b9bc6038c3c0bfcbd0fe1e42dab7ea",
+      "bytes": 214456,
+      "sampleRate": 44100,
+      "duration": 13.328253968253968,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: I’d reconsider if the session would conflicted with work. Option two: I’d reconsider if the session conflicted with work.",
+          "cacheId": "2a5982cbcf4977c79e19867640b88649dfdb847240972912a329feaf63f5183a",
+          "requestId": "euYSWYp5Tuk0sLtweCeV",
+          "sha256": "e52bab86d7dd8b7f4cc53b49cf8814f629b9bc6038c3c0bfcbd0fe1e42dab7ea",
+          "startFrame": 0,
+          "frames": 587776
+        }
+      ],
+      "verifiedDecodedFrames": 587776,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: I’d reconsider if the session would conflicted with work. Option two: I’d reconsider if the session conflicted with work."
+    },
+    {
+      "activityId": "course-practice-c1-08-quiz",
+      "questionId": "course-c1-08-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: Whatever plan we choose, I need notice. Option two: Whatever plan do we choose, I need notice.",
+      "storagePath": "quiz-audio/course-practice-c1-08-quiz/course-c1-08-q03-4e251668bb25af5f/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-08-quiz/course-c1-08-q03-4e251668bb25af5f/prompt.mp3",
+      "sha256": "4e251668bb25af5f7b0671bdb8992baee65f014a4d6efd1fcb2369158a5aa4a8",
+      "bytes": 209858,
+      "sampleRate": 44100,
+      "duration": 13.049614512471654,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: Whatever plan we choose, I need notice. Option two: Whatever plan do we choose, I need notice.",
+          "cacheId": "a7ab5e71ea8ccb418172a503582d8a20d8d91e23d2d8e9cc754632326febfa4d",
+          "requestId": "GV0vGpPc3NIYIHvC6URe",
+          "sha256": "4e251668bb25af5f7b0671bdb8992baee65f014a4d6efd1fcb2369158a5aa4a8",
+          "startFrame": 0,
+          "frames": 575488
+        }
+      ],
+      "verifiedDecodedFrames": 575488,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: Whatever plan we choose, I need notice. Option two: Whatever plan do we choose, I need notice."
+    },
+    {
+      "activityId": "course-practice-c1-09-quiz",
+      "questionId": "course-c1-09-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: These figures are unlikely to improve. Option two: These figures unlikely to improve.",
+      "storagePath": "quiz-audio/course-practice-c1-09-quiz/course-c1-09-q03-d0ec5044ee94c565/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-09-quiz/course-c1-09-q03-d0ec5044ee94c565/prompt.mp3",
+      "sha256": "d0ec5044ee94c565b74ec37682537db48627ad8848c36a63e61751ca2939526c",
+      "bytes": 186034,
+      "sampleRate": 44100,
+      "duration": 11.563537414965987,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: These figures are unlikely to improve. Option two: These figures unlikely to improve.",
+          "cacheId": "79026bcdd49cf2bbb15a8410a7d5aa91bc12569bdc3a655706146cd3086da899",
+          "requestId": "hO44tjmSvBGsdhdnRPy8",
+          "sha256": "d0ec5044ee94c565b74ec37682537db48627ad8848c36a63e61751ca2939526c",
+          "startFrame": 0,
+          "frames": 509952
+        }
+      ],
+      "verifiedDecodedFrames": 509952,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: These figures are unlikely to improve. Option two: These figures unlikely to improve."
+    },
+    {
+      "activityId": "course-practice-c1-10-quiz",
+      "questionId": "course-c1-10-q06",
+      "kind": "prompt",
+      "prompt": "Choose the form for a reply deadline",
+      "context": "You need one confirmation no later than Friday",
+      "spokenText": "Choose the form for a reply deadline. You need one confirmation no later than Friday Option one: Please confirm by Friday. Option two: Please confirm until Friday.",
+      "storagePath": "quiz-audio/course-practice-c1-10-quiz/course-c1-10-q06-b4a925082f089ac2/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-10-quiz/course-c1-10-q06-b4a925082f089ac2/prompt.mp3",
+      "sha256": "b4a925082f089ac2804bfaffee701110cb6b282465770d1e77d024c4952eaccc",
+      "bytes": 237443,
+      "sampleRate": 44100,
+      "duration": 14.767891156462586,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the form for a reply deadline. You need one confirmation no later than Friday Option one: Please confirm by Friday. Option two: Please confirm until Friday.",
+          "cacheId": "57c08d9759299830b531a99b21f6bb9436666c02d4a9c153636b00651e838d84",
+          "requestId": "9Z6KVvDXagvdb8dJLOKl",
+          "sha256": "b4a925082f089ac2804bfaffee701110cb6b282465770d1e77d024c4952eaccc",
+          "startFrame": 0,
+          "frames": 651264
+        }
+      ],
+      "verifiedDecodedFrames": 651264,
+      "status": "ready",
+      "text": "Choose the form for a reply deadline. You need one confirmation no later than Friday Option one: Please confirm by Friday. Option two: Please confirm until Friday."
+    },
+    {
+      "activityId": "course-practice-c1-12-quiz",
+      "questionId": "course-c1-12-q03",
+      "kind": "prompt",
+      "prompt": "Choose the correct sentence",
+      "context": "",
+      "spokenText": "Choose the correct sentence.  Option one: Although of payment is digital, a fallback is needed. Option two: Although payment is digital, a fallback is needed.",
+      "storagePath": "quiz-audio/course-practice-c1-12-quiz/course-c1-12-q03-5ec095c042059d4d/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-12-quiz/course-c1-12-q03-5ec095c042059d4d/prompt.mp3",
+      "sha256": "5ec095c042059d4d67422bc2af2da1073ea282718ac173007a6592543ceadc68",
+      "bytes": 199409,
+      "sampleRate": 44100,
+      "duration": 12.399455782312925,
+      "timeline": [
+        {
+          "kind": "speech",
+          "text": "Choose the correct sentence.  Option one: Although of payment is digital, a fallback is needed. Option two: Although payment is digital, a fallback is needed.",
+          "cacheId": "f8da4c028bd26657e8ada4c2dec6e256e0d36981aa40516d174eaf48c3089c38",
+          "requestId": "d42cDieoobGujetOSs63",
+          "sha256": "5ec095c042059d4d67422bc2af2da1073ea282718ac173007a6592543ceadc68",
+          "startFrame": 0,
+          "frames": 546816
+        }
+      ],
+      "verifiedDecodedFrames": 546816,
+      "status": "ready",
+      "text": "Choose the correct sentence. Option one: Although of payment is digital, a fallback is needed. Option two: Although payment is digital, a fallback is needed."
     }
   ]
 }

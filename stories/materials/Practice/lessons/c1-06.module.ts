@@ -1,10 +1,10 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/e52bab86d7dd8b7f4cc53b49cf8814f629b9bc6038c3c0bfcbd0fe1e42dab7ea.mp3'
 import quiz01Prompt from '../assets/quiz-audio/8efc6710303c6658dd8883a5bf25023a5a21b70e951de84b63848cfbda594607.mp3'
 import quiz03Prompt from '../assets/quiz-audio/9fc0378d715194cfeb67fec69e54358a7943941b6b36b3f52444f3204e8de4e8.mp3'
 import quiz03Completion from '../assets/quiz-audio/47f7c4cad0c151461b2add452244686fcd19899ebe37f7714a78ae0437a7a7d2.mp3'
 import quiz04Prompt from '../assets/quiz-audio/ddb9a610bc50b4aaa21ea02c145363aea0b305d3beaa5891eec67410f6cd1b55.mp3'
 import quiz92_course_c1_06_q05 from '../assets/quiz-audio/c9c870dd43d0ef3f3fadbd7630d9b7daf3743ab39d94c5b8b75bdb481cd17429.mp3'
 import quiz92_course_c1_06_q02 from '../assets/quiz-audio/9f57b51505e4f3996a4ba6aca58aa2ca2987baac3257e3d8cfd5d6cbabffdec1.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/ad4df1c8e4711b3fda0bf2f83bbb2bd675fdd922a4032f42a2cf619e31f29486.mp3'
 import quizNarration2 from '../assets/quiz-audio/05114f07ad0814932d949994b0ea0c84ca920683d065d499b0bf6ba53c85f918.mp3'
 import quizNarration4 from '../assets/quiz-audio/2079a84f86596cbc9d6ab8116f1ef569068c101d70a78722b6a66b72b0c43e53.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-06-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: I’d reconsider if the session would conflicted with work. Option two: I’d reconsider if the session conflicted with work.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-06-q06.completion',

@@ -1,3 +1,4 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/6461170b5319d2d29117da9774dcaaf507ea00d99f924033b0cd256d37268f54.mp3'
 import quiz01Prompt from '../assets/quiz-audio/e9618cca9c2e2f8061ddba78a0bc66af1866450e820049d3257f6a29ee434a46.mp3'
 import quiz04Prompt from '../assets/quiz-audio/64a580b169181946707cb093567ad406e2abd20db6d73890c1a0aab5760126d8.mp3'
 import quiz06Prompt from '../assets/quiz-audio/63df5351b5bb9d8b4efb60ef560646a0a48353c62f2ccf54bf64e6631a2e653b.mp3'
@@ -6,7 +7,6 @@ import quiz92_course_a2_03_q05 from '../assets/quiz-audio/4e24071879e96c4f53249c
 import quiz92_course_a2_03_q02 from '../assets/quiz-audio/52fc982d70328e084c60a97d3193065b923ecdb9dae54617633e42d48c014c01.mp3'
 import quizNarration1 from '../assets/quiz-audio/dfa78331c7e9fc637468ea04948e36b1f43dd2b916e60f3ef225794e2251193e.mp3'
 import quizNarration2 from '../assets/quiz-audio/0eeb00e2cf5d57ab4a43fc2d7a2695c22f905bc0fbfa09083d82f164b7522db1.mp3'
-import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
 import quizNarration4 from '../assets/quiz-audio/d0cd725b8001c828f4cbbf21caf55f95283b3852617426be93fc3a75eef932f1.mp3'
 import quizNarration5 from '../assets/quiz-audio/04694c599982f2052a400a723ae8b2c79400c0842c4d86cc9818235647e973da.mp3'
 import quizNarration6 from '../assets/quiz-audio/52d8e741a1ab3f976c565a7be84733dd7ed66f0dfdd8f03bddd11c5f09412f24.mp3'
@@ -47,8 +47,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-03-q03.prompt',
-      text: 'Choose the correct question',
-      src: quizNarration3,
+      text: 'Choose the correct question. Option one: What were you doing. Option two: What did you doing.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-a2-03-q03.completion',

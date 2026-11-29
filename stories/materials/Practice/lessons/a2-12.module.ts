@@ -1,10 +1,10 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/22ea59f642a43a73fa300dbefb2c57e31fe98c37d55dc9fa8b3d4a4533068411.mp3'
 import quiz01Prompt from '../assets/quiz-audio/4f01c4cee4f0f782f83d5a25fd3e6c8a345155361b4769d01630386b0508bfa0.mp3'
 import quiz04Prompt from '../assets/quiz-audio/6c3b77d1cd752b9bd98131e873e040e3e65ed144e9d8135fc9c59a5fff701535.mp3'
 import quiz06Prompt from '../assets/quiz-audio/421e37fc6db324c05e522a358e1b8631e4fd51ab36985158a169b05d3af08907.mp3'
 import quiz06Completion from '../assets/quiz-audio/48ee17f9194c066bfc8b28270a7599342d6a9360a0f417d7d103765c2b9a1844.mp3'
 import quiz92_course_a2_12_q05 from '../assets/quiz-audio/1efb56750f8b3b02a56930213a72cc3cf2c3287eeb8d0f4643214ab05a485601.mp3'
 import quiz92_course_a2_12_q02 from '../assets/quiz-audio/4daa59d59df76b0e6a95a95fe915f1fd70e7b1a8766c17b01644d4e8f897d18a.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/8468233f8fad27f7bfba5bb60e57341842cb9d005c40c6e7a25d044f2607baec.mp3'
 import quizNarration2 from '../assets/quiz-audio/f274021c12d8c1ce015b908c24f6d3819638017570b7ddb65404051e2ce61f77.mp3'
 import quizNarration3 from '../assets/quiz-audio/a95e43c0d3056d55d6ffcc39e87ef00ec04353ba3401ff8d67375bca5b408b78.mp3'
@@ -47,8 +47,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-12-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: Let’s to check the time first. Option two: Let’s check the time first.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-a2-12-q03.completion',

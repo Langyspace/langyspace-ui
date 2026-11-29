@@ -1,3 +1,4 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/bf52ac8398396e6ec52c4c61a449c270de316173b18cddcdcecc8731929e6f31.mp3'
 import quiz01Prompt from '../assets/quiz-audio/4d27b61d3a796d93bf538bfb7bea7d7cebbe1ae77ebf2e9479643aa0c21a1ab2.mp3'
 import quiz04Prompt from '../assets/quiz-audio/343874173088365aac941fc1961c09f5dbc4630ba451b7207593ca2226f08f8b.mp3'
 import quiz06Prompt from '../assets/quiz-audio/435acee22fc31dc1bbaabdcdb0c6911550329d5bfdf75070df9c24b83bbf8cba.mp3'
@@ -5,7 +6,6 @@ import quiz92_course_a1_09_q05 from '../assets/quiz-audio/e37bcbd5e2bdcfd5c0fb06
 import quiz92_course_a1_09_q02 from '../assets/quiz-audio/04ae51ff80014ebcc4fca2ae2e435db16ac623629517f1a6e7eb93d802758873.mp3'
 import quizNarration1 from '../assets/quiz-audio/cb0b7d2a546a2ecb9bdd12292043e62c7b6a7531a0ecc22498fdfe681f0b3af5.mp3'
 import quizNarration2 from '../assets/quiz-audio/4fcd952be42c3d51cbb8925584217b5e80f6d5eba27d2d1bb90072196a19d6ef.mp3'
-import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
 import quizNarration4 from '../assets/quiz-audio/53a4bec62821cf7b6a1f2ffe5935055278302452ddc93440aa4a640c7353bec6.mp3'
 import quizNarration5 from '../assets/quiz-audio/e08479da6481517ee7747290b69626631f9ca4655693776f210bafba0ff7b412.mp3'
 import quizNarration6 from '../assets/quiz-audio/4cdd45e3b75ba56fbcdb8705c5d91760647bef84ee54a4d5ddfd2c2a47f7f42a.mp3'
@@ -45,8 +45,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-09-q03.prompt',
-      text: 'Choose the correct question',
-      src: quizNarration3,
+      text: 'Choose the correct question. Option one: Does there be a pharmacy near here. Option two: Is there a pharmacy near here.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-a1-09-q03.completion',

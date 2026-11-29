@@ -1,10 +1,10 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/2ad1e8725cd1168584a9e73213d5420b0d9b93fae16fc177697cdc9b2582c5e9.mp3'
 import quiz01Prompt from '../assets/quiz-audio/4149e14d1d8446c39f8f59318cf56882bba23042e0b2c1988763095081b10846.mp3'
 import quiz04Prompt from '../assets/quiz-audio/17dbd7bfff38814cb83491f4f733951d53225b2f65e3ba132b5a2a7af569f8e0.mp3'
 import quiz06Prompt from '../assets/quiz-audio/cdf1b5ef47ec1abfa2cb73b278f272d3272c39b0d26d54fd158b60cbbb2f18db.mp3'
 import quiz06Completion from '../assets/quiz-audio/af645dc31572379f676dad3a0183fdde1a2402cabc3c9f9e438033afb1e11d8f.mp3'
 import quiz92_course_b2_09_q05 from '../assets/quiz-audio/e903aaacb4b8ba43ad9b934631757e6f553b23d3782097a17b23c7e5ac812595.mp3'
 import quiz92_course_b2_09_q02 from '../assets/quiz-audio/2c17618e48435bf8a5877248f1e056705f660fd2dcdb3c46b97b29a94bff9c86.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/d746c9e6e841670c5e9404807b20032d64d78974ce248e3c94fe7c44eae30fa3.mp3'
 import quizNarration2 from '../assets/quiz-audio/e2c0b0a6bce52699b78f157affea91a7c9f80afeaa352cc5c45c98494cd402e8.mp3'
 import quizNarration3 from '../assets/quiz-audio/8fb41ea0e5637ec9be8bf4f2253a7de47cf03f7dc9ea27f294c5e9d0cdafb415.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-09-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: I forgot to closing the window. Option two: I forgot to close the window.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-09-q03.completion',

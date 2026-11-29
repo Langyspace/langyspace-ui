@@ -1,10 +1,10 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/23af2fc013a286c74417ebdc6a437246e5cc0b53318f3097ce58376fa56fee29.mp3'
 import quiz01Prompt from '../assets/quiz-audio/e0b16787ecb00b5d6505d6e91d933e42b38d1d9ad9b22e550e2fd657473689a5.mp3'
 import quiz04Prompt from '../assets/quiz-audio/3c8f62e67cc030bd9e359f96bbd9043f16bd1634e5e2ee409c93a9d3f1505300.mp3'
 import quiz06Prompt from '../assets/quiz-audio/3d450872bf84ad823f4b892bd182922ae8b0b33044f798b4d9416d8c0aecc7a8.mp3'
 import quiz06Completion from '../assets/quiz-audio/1b31475e035de888f10605c08fe0a9a25e01831f360b519c7c0369cf81369c94.mp3'
 import quiz92_course_b1_07_q05 from '../assets/quiz-audio/6617535c4e8e94b8483ec46b82520be235ea400a5ba0923f88eacdf2d5a12fe4.mp3'
 import quiz92_course_b1_07_q02 from '../assets/quiz-audio/3ccfe508cb05e51a2349ebd9542d6b45aabdb6088afa79ce0f2830b97236d5e5.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/aa9102252d5605ef639fef31e46e22f7cd3ce7215b1924fff1ae462ec0356429.mp3'
 import quizNarration2 from '../assets/quiz-audio/4395f2337063711a02e9ca5d9b3af3a728d0f793dfcad498564205213edcb5cc.mp3'
 import quizNarration3 from '../assets/quiz-audio/16f94d5c5a2a53de43270c0d82d863a38f06137f55e22861fe21b77750315c17.mp3'
@@ -47,8 +47,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-07-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: She should have took the direct flight. Option two: She should have taken the direct flight.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b1-07-q03.completion',

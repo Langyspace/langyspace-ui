@@ -1,9 +1,9 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/51c725b8beccaf8e1429f5bfafb6ac58401174249d652d388a11e3626c506bc7.mp3'
 import quiz01Prompt from '../assets/quiz-audio/a1f7bf5714bd4cdcf66f3247edeca5fff4b2e6460c8159880d4fafb6c5a802ee.mp3'
 import quiz03Prompt from '../assets/quiz-audio/69686c25a6fa35618445c830f1ac62b793f198bd06aab0fb4c26cdcd20562ab7.mp3'
 import quiz04Prompt from '../assets/quiz-audio/9dd7f557a89643cc24553168bfad67e115a076f1c32cf6232bbc78270fac6b10.mp3'
 import quiz92_course_c1_03_q05 from '../assets/quiz-audio/871220b36cceca6e1bb5e23229fcabf86cb1524f41e8625325a29eff0dbbccb0.mp3'
 import quiz92_course_c1_03_q02 from '../assets/quiz-audio/6abe80960490021e94e95a06a191ae4d58dc3c1c287bd43934066a44be13268e.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/f55763e4c1f5645dfa80b9e437ddcd6cd35f6f3fd3b3bdda4f437a6b099017a0.mp3'
 import quizNarration2 from '../assets/quiz-audio/329d285f24d5c13cf3a7ab35411086e7209807df354dd56b11779c8b618a56b4.mp3'
 import quizNarration3 from '../assets/quiz-audio/2c35af5d04d94bb7a60795d79aef2c16551f8542f11d407237dfc6ef68ec2b98.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-03-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: The figures are thought to be incomplete. Option two: The figures is thought to be incomplete.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-03-q06.completion',

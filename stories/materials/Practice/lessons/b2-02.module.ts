@@ -1,10 +1,10 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/600ff33d3e04fbae09adfd84c5e01cf4dd01fab287c912e6285b298a2266046c.mp3'
 import quiz01Prompt from '../assets/quiz-audio/2a96d9046b9f77288049bc57887181a1fb8e70e434adaec4002fa2a3e289795b.mp3'
 import quiz03Prompt from '../assets/quiz-audio/0deff58d6d1674003abe97e7a9af62d0a033dba3d14516ea189de5395e014888.mp3'
 import quiz03Completion from '../assets/quiz-audio/c7f6947eaf712aee15aa712c9b4dca9733218d85259de16d5d3d475b801f8d84.mp3'
 import quiz04Prompt from '../assets/quiz-audio/58a132ddf7c27592d0c796c23c77994dd1b5131ae5b3e2e1c96d1b8fd9b63057.mp3'
 import quiz92_course_b2_02_q05 from '../assets/quiz-audio/c09622146c739998f435e9367587b02cffacba02085399d4166631297a537a50.mp3'
 import quiz92_course_b2_02_q02 from '../assets/quiz-audio/fdf9fec5e5a7a3485899906738fd5cd058aa5717fa21a4d15ccf8b5c60dc868f.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/16f5479e815f669ac33224f38c027dd25c21303687da1d3421fad6077ac9735c.mp3'
 import quizNarration2 from '../assets/quiz-audio/2774b93069c3c2a669e718efe513dfb23775e25092af938b9543ad6b96d6cf3b.mp3'
 import quizNarration5 from '../assets/quiz-audio/5928f01c6836a6deb901dc16cf8e4890acef05bf361a321a5bff0ac39c041f8c.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-02-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: We’ll be ready as long as the client approves it. Option two: We’ll be ready as long as the client approve it.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-02-q06.completion',

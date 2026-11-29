@@ -1,9 +1,9 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/27f68a733c1f98dfb2a2dd17f35e68bf855568c3b6a6a81517a9f4948439329a.mp3'
+import quizEditorial20261129_03 from '../assets/quiz-audio/b346619ddad8eefd07776b7bcc9169c48ed8eadccc37c82c72767e1587c0a7fc.mp3'
 import quiz01Prompt from '../assets/quiz-audio/4c8f53065d20d0d288eef7ab48a03a2585691b450db8f012c8e0570c37962c0d.mp3'
 import quiz04Prompt from '../assets/quiz-audio/1026b23679bb46bb7b30ae7c3682f41041c6c3af4c332fb09350a8781888ca2c.mp3'
-import quiz06Prompt from '../assets/quiz-audio/d9e1d831673e62757f6fae2fb3af25452f0d560dd152cbb009493af25ece60e3.mp3'
 import quiz92_course_b2_06_q05 from '../assets/quiz-audio/194956c7667e9c8fd639987ef02aa0458cc63ed4e0b83e66f08b38bdc12afba5.mp3'
 import quiz92_course_b2_06_q02 from '../assets/quiz-audio/bfd07f7cb49ec9028fe3a39caa659334371a09f4eb50b7ef5491a478a233e161.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/a065df792a38b7bb65b093111159379f9bf7f7b2ac3d6ca9eee9fe367fe620a6.mp3'
 import quizNarration2 from '../assets/quiz-audio/3269d4f4d0e21d0a2a56aeb6a1c94f07428d9e974bb83547292e2d2ff0a987d8.mp3'
 import quizNarration3 from '../assets/quiz-audio/3e0b47e4ad76959fdc97f1dd19cf6bdce275e9804caae3ab8203c83fe99ab5b7.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-06-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: The phone is been tested. Option two: The phone is being tested.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-06-q03.completion',
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-06-q06.prompt',
-      text: 'Your phone is at a repair shop. A technician is doing the work for you right now. How do you describe the arrangement?',
-      src: quiz06Prompt,
+      text: 'How do you describe the arrangement. Your phone is at a repair shop. A technician is doing the work for you right now. Option one: I’m repairing my phone myself. Option two: I’m getting my phone repaired.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-06-q06.completion',

@@ -1,10 +1,10 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/a7d373033ab8c0a84e479a2988a9d77378d64ed686c943f6222de56c0193055d.mp3'
 import quiz01Prompt from '../assets/quiz-audio/93dfcfaab74071b2eeb7fa2fbc92d3d55bc6220d4f34e1e58e8f8021bd5b5de7.mp3'
 import quiz03Prompt from '../assets/quiz-audio/da8f6d4b38f60b469516156a42dc3d65ecf1d2db5d2092ba16989fffaaf19988.mp3'
 import quiz03Completion from '../assets/quiz-audio/d23da48e912cff816b461089a01dc028d8cacabfb10a642e000b645438a3b812.mp3'
 import quiz04Prompt from '../assets/quiz-audio/ce9c94329fffcd16e767a2078dacc0b5e9783942a7b09e838854829de947901d.mp3'
 import quiz92_course_b2_05_q05 from '../assets/quiz-audio/90bb4ca1b5de672e00f954de6054fc625c428cc99961b1152d0e839348e1c6fa.mp3'
 import quiz92_course_b2_05_q02 from '../assets/quiz-audio/8818f64d481c030b1e8f7b5a61f3d246d5003d7b1bc9bce4b6abed88e676730f.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/bcad9ca2352548e9c4b4e0fa4c42404b4abfc16dd1ec1873dd80698e5a09e20b.mp3'
 import quizNarration2 from '../assets/quiz-audio/b6ab0d208bb97144b94b71fcac3485b7ed383423530ad49c428c753d18b8989f.mp3'
 import quizNarration5 from '../assets/quiz-audio/6fc1f545721cd4b2224543104a5dbb11d2b355733c1ec018cacd458aea402704.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-05-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: She didn’t needed to pay twice. Option two: She didn’t need to pay twice.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-05-q06.completion',

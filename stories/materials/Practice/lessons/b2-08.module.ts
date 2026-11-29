@@ -1,10 +1,10 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/c0e60fb8f8959643479d7a8c4a2acb6c5d28e4eb32a60ae9dc7707589c7314e2.mp3'
 import quiz01Prompt from '../assets/quiz-audio/7e92fb4d383f2e6ac937133e3c5c2b13f5cf02d182b50e576bcc60bca99cf623.mp3'
 import quiz04Prompt from '../assets/quiz-audio/db28a81b4ecc660d3eb1da6d86c6afbd7146de086f54b9ac9680185ef4573bb5.mp3'
 import quiz06Prompt from '../assets/quiz-audio/3f4bf715e4395f93b6c43c924564cbd7204b572190a0c529bac5df3e842b941a.mp3'
 import quiz06Completion from '../assets/quiz-audio/5693826d7d634866e2f3d2d99608e3fc6f231f567a3f796729e1c61ca0d31115.mp3'
 import quiz92_course_b2_08_q05 from '../assets/quiz-audio/2a4797e6906fc9c5f916197cc15befeae7f69bb5d58bd23d976caa47398e23d1.mp3'
 import quiz92_course_b2_08_q02 from '../assets/quiz-audio/ca075fa8bfd1021438e0931e38bd87bf4d1ebaf71af7094295c95ad4acd8d5fe.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/5ec201d208b0846d211d9bc5115abd475983945dbbca61f5978a191d76873a14.mp3'
 import quizNarration2 from '../assets/quiz-audio/4124ba54a4747c9fc2b41bcbecd15d3398345da73151714046f287e812190db8.mp3'
 import quizNarration3 from '../assets/quiz-audio/5876ef674d975197a35ea3efad28063e77370add15288c8c6787900f29e6137d.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-08-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: Flat C, which has a balcony, is available. Option two: Flat C, that has a balcony, is available.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-08-q03.completion',

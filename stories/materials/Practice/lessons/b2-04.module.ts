@@ -1,10 +1,10 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/8cf88edd10a0f411ed261f5ecc877dec7f3c7d33873f8b726ce8e894ab9ed06f.mp3'
 import quiz01Prompt from '../assets/quiz-audio/28cbe7791cf970862c7e6f3a8bf740c7966984ab2f189a26c15c6d363bcab7ce.mp3'
 import quiz03Prompt from '../assets/quiz-audio/ea72599c48e2888a5712b5726594f1140686d9a54c5a7f3685c6073e85dd16c7.mp3'
 import quiz03Completion from '../assets/quiz-audio/62451342f2346d8632832f338d01b13ebb497b952e0f973def785cc34e236b0f.mp3'
 import quiz04Prompt from '../assets/quiz-audio/d3779902f0e026bb659c3459f9875132fc4b111550bc065d6bcab64a080c2a9d.mp3'
 import quiz92_course_b2_04_q05 from '../assets/quiz-audio/0c3173cbe4a07efbc75c3f7e8c5fef91317f2ad435169b1b57f7497092aa667a.mp3'
 import quiz92_course_b2_04_q02 from '../assets/quiz-audio/3f1a5a1c062460135fe91cf06d33b247d62ca04bba83718d01a070ccb4f1f16b.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/72aff75c0192b2377c212c674d4f86e7497a755452f650aaa5fbed7d923bd7b8.mp3'
 import quizNarration2 from '../assets/quiz-audio/75149d627d955328bf34d2c8b1fc9b36bbbc784355a76e1bdbf5de05f5f81ed7.mp3'
 import quizNarration4 from '../assets/quiz-audio/f8cf51f70522c11ff75c327317e6cfe8ea4b42580a21985dd67cde952d590d63.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-04-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: The door must have been open. Option two: The door must have be open.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-04-q06.completion',

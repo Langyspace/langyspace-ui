@@ -1,9 +1,9 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/661c308f721dc3f96f914ea63e8c86e572273eff23921e6651d3e89fa51c5e8d.mp3'
 import quiz01Prompt from '../assets/quiz-audio/39e6ad5216991dcb99ba978b1987a86ca6d578b459d67a79fcbf7b0fa2ad560b.mp3'
 import quiz04Prompt from '../assets/quiz-audio/36c080fc0e0869b4d69ad02cb80ef977430f3cb7092bdc2e5c5d8f50bace6a35.mp3'
 import quiz06Prompt from '../assets/quiz-audio/76f8d629a33c8b27595ca70c028224940708dffd7792c8b84fb6080bbdbf926c.mp3'
 import quiz92_course_b2_10_q05 from '../assets/quiz-audio/6102e3cbe3e2e5aec4e703871d20280ee0c1abb43e8f1c1f491a566cc64fefaf.mp3'
 import quiz92_course_b2_10_q02 from '../assets/quiz-audio/79ee0bfe0b64a375ae0addd2893636b2ebdb543db1ff857304bd14b91922329b.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/a6d97d826a6de98211a130aa5614e689baa5f5c4c6c1b945dbc145e38a8b2bbc.mp3'
 import quizNarration2 from '../assets/quiz-audio/da4fd3a32371ab74e600ece00331ee2049ef005ffa24fe6ec553124301043b26.mp3'
 import quizNarration3 from '../assets/quiz-audio/1737bef5f44222d6afcf29fba89ff6ad90e26e2c83682f4479d11100cc9d1258.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-10-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: I did asked for a change. Option two: I did ask for a change.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-10-q03.completion',

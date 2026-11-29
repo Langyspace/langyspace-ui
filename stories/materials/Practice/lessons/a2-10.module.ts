@@ -1,9 +1,9 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/05834b204bc3f8ca09eaab66e5d877b44bfc61966aa911445faa6ec889e370d3.mp3'
+import quizEditorial20261129_03 from '../assets/quiz-audio/85a124eb9f3735137f790925157ed465fe74934e99b58926ce7cdd1ec00fb50c.mp3'
 import quiz01Prompt from '../assets/quiz-audio/0573fc3a9008b0df30314f3f8bf1136eada1b78b502af53f2ee734118948cca0.mp3'
 import quiz04Prompt from '../assets/quiz-audio/872f9b5b3a0849183db858e9d2b57f5ef73d7a5373c4c2742f81da6eb27b31b9.mp3'
-import quiz06Prompt from '../assets/quiz-audio/edff66bdd4d6dabdcff684673c9e459d7e165b50011a20c831b16d9dd46c546e.mp3'
 import quiz92_course_a2_10_q05 from '../assets/quiz-audio/00e9c70412b4e67933d409a8183c15e792e62105cb07abdb15d4f8528839570f.mp3'
 import quiz92_course_a2_10_q02 from '../assets/quiz-audio/6a3e7f04d09035151f1c7502c780c1fc42950cb46c30ed24065a2abd0aa15810.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/834c226572f0a12eb7518243ab2bda176f3143128fc3f85cf2a9ca7dc05695b0.mp3'
 import quizNarration2 from '../assets/quiz-audio/8753b8644ce1ba263447fd0bfddec427e9965a6201c84b44a80c2b1392e21ebd.mp3'
 import quizNarration3 from '../assets/quiz-audio/4fed516ad12617dee90ce1d45a3f44167306614d559da7ce77937f1d68fbbfbf.mp3'
@@ -47,8 +47,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-10-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: The hotel is too far away. Option two: The hotel is too much far away.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-a2-10-q03.completion',
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-10-q06.prompt',
-      text: 'You are standing in the room next door. Your own room fits three beds. This one only fits one. How do you compare the other room with yours?',
-      src: quiz06Prompt,
+      text: 'How do you compare the other room with yours. You are standing in the room next door. Your own room fits three beds. This one only fits one. Option one: This room is more smaller than ours. Option two: This room is smaller than ours.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a2-10-q06.completion',

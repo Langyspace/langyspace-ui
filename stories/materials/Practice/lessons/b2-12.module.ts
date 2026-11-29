@@ -1,10 +1,10 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/404d0d6a7a3364be19d8c0c378a677eca5e1996e2b9216c11eaa0f00f358ee12.mp3'
 import quiz01Prompt from '../assets/quiz-audio/3faff9d06dd17ce71afcc4bdcc23e6b0445f70abb7da6ba96bd8b752e512e986.mp3'
 import quiz04Prompt from '../assets/quiz-audio/89d06ff8fa9360f844c2c9b75d2b8177ffeed3d1d8c43892f0aeb8b07e01351c.mp3'
 import quiz06Prompt from '../assets/quiz-audio/815d23c42ac0db3fba7dff1244778401706c9a1f3a2c542910e1f8cac3a21f68.mp3'
 import quiz06Completion from '../assets/quiz-audio/ba8c8d0f0f6a1cd27cc8d64865ff0f62189cdc850f7b133d2c3ca8762347f91e.mp3'
 import quiz92_course_b2_12_q05 from '../assets/quiz-audio/d33e6d57f85851ec7c6ff57d6300a94d5bd96d6852dd8f6396da7f27ca0b6143.mp3'
 import quiz92_course_b2_12_q02 from '../assets/quiz-audio/461cac836ad73a5127c65670abea283317df3ee5986ba74fd562587c03a6cb70.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/edf3f430ef015d2e612aef34917eb767503621739f7c5f8c853f741e261f8663.mp3'
 import quizNarration2 from '../assets/quiz-audio/347f9cef43ed01fcf3aba88f935cec15965e0ade5e3a67cdf5d539fd07b52267.mp3'
 import quizNarration3 from '../assets/quiz-audio/f932294acf81f18188e9a0f820d598e7009c79520140fba8b807054a32371822.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-12-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: Despite using headphones, she heard the alerts. Option two: Despite use headphones, she heard the alerts.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-12-q03.completion',

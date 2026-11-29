@@ -1,0 +1,13 @@
+# Estado e retomada
+
+Texto e guardas estão preparados. O catálogo tem71 quizzes/586 questões: A1 112, A2 142, B1 142, B2 148 e C1 42. Produção contém ainda um quiz de roupas arquivado, excluído. A revisão reutiliza186 itens e revisa400;167 itens têm decisões adicionais de conteúdo ou formato. Não houve escrita em atividades, alunos ou progressos.
+
+Validação:19 testes das ferramentas Student;32 testes Teacher; typecheck do pacote learning; contrato real do writer contra as586 questões;372 vínculos de autoria UI verificados;632 estados de questão do catálogo local (586 no celular e 46 no desktop) sem erros de página, com contexto visível, feedback e alternativas funcionais. Evidências antes/depois adicionais cobrem os cinco níveis nas duas larguras.10 MP3 nativos concluíram reprodução. O gate de conteúdo/mídia passou para 201 questões com ambos os arquivos prontos; o gate completo permanece bloqueado.
+
+Próxima tarefa única: após disponibilidade suficiente de créditos no ElevenLabs, completar os 516 vínculos de áudio que faltam, reaproveitando o cache. Não alterar os dados de produção. O provedor retornou 401 e a assinatura tinha apenas 740 caracteres restantes; não houve upgrade nem recarga. O disco também estava perto do limite; os checkouts são parciais e preservam os originais.
+
+Retomada no diretório deste chat: work/revise.py contém decisões editoriais explícitas; work/prepare_audio.py monta o plano; work/audio/render.py gera com cache e verifica a pausa; work/assemble.py reúne somente arquivos comprovados e mantém pendentes explícitos; work/validate-assembled.mjs vincula roteiros e verifica o subconjunto pronto. Os scripts intermediários ficam em work, e outputs contém inventário, catálogo, decisões, pendências e provas. Antes de retomar o renderer, reconciliar apenas os recibos provider-error 401 sem MP3; nunca repetir uma síntese pronta. Depois, atualizar o manifesto/proveniência UI, o gate completo e as evidências afetadas.
+
+Revisões de língua: Cambridge explica usos distintos de already/yet em perguntas (https://dictionary.cambridge.org/grammar/british-grammar/already-still-yet); British Council confirma sobreposição entre perfect simple/continuous (https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous). O contexto agora especifica o foco, e try calling/to call não são tratados como um par universalmente certo/errado. A antiga proibição de bebida fria para dor de garganta foi retirada; NHS inclui alimentos frios e gelo entre opções de alívio (https://www.nhs.uk/symptoms/sore-throat/). Os conselhos restantes são atribuídos ao contexto da atividade.
+
+Visual gate review: pending human

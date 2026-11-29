@@ -1,10 +1,10 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/5ec095c042059d4d67422bc2af2da1073ea282718ac173007a6592543ceadc68.mp3'
 import quiz01Prompt from '../assets/quiz-audio/9d9e3d8613c3f6c1864135d418a6f3ed43ff5c895285196a33cb32bdf71bfa75.mp3'
 import quiz04Prompt from '../assets/quiz-audio/9ad6b92075551b42220d696f51924461c11d234994134d2fee395a95b9810496.mp3'
 import quiz06Prompt from '../assets/quiz-audio/9f19f67800ce96c1579c05f8425ffeed561e86c46f0d269fc0e703230741620a.mp3'
 import quiz06Completion from '../assets/quiz-audio/df1095b43d9337377c4373b96dfc47ff49010c3899a716dcad5e75d59fb44952.mp3'
 import quiz92_course_c1_12_q05 from '../assets/quiz-audio/8ebaef2001ddec8c5fe6566d25ca644be4270ca2d9c67a27a201f28331a0c55f.mp3'
 import quiz92_course_c1_12_q02 from '../assets/quiz-audio/591c87c393b9fa869a6cc73d8b513141a9198dcc9cde9cfa271eda64db6a0693.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/1fa7c54398c124ee12c6b013134a8c85f7414625496518f807c1ae588a424456.mp3'
 import quizNarration2 from '../assets/quiz-audio/b8367d57ff13b01d5700b0a612f3aa8d8a53108a8611030da6bba171bf1803ec.mp3'
 import quizNarration3 from '../assets/quiz-audio/211dc7bf1ce99c77c74a9830b0368d6b775563aa6ab165414faf639db3d64173.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-12-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: Although of payment is digital, a fallback is needed. Option two: Although payment is digital, a fallback is needed.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-c1-12-q03.completion',

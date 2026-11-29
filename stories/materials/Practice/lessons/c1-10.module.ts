@@ -1,3 +1,4 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/b4a925082f089ac2804bfaffee701110cb6b282465770d1e77d024c4952eaccc.mp3'
 import quiz01Prompt from '../assets/quiz-audio/ac5af7afe993d740e97444dba41196370c561c0142b85f92d4f8023b16ef8a54.mp3'
 import quiz03Prompt from '../assets/quiz-audio/a8b20adc296da4d85665b8c7ffc2eb3eddc5af5924f8cacfd5c709b180fe065a.mp3'
 import quiz04Prompt from '../assets/quiz-audio/2f635703a966af42d9ccce968c8965d745c5b03be341f5063adccb7c7969f2fa.mp3'
@@ -8,7 +9,6 @@ import quizNarration2 from '../assets/quiz-audio/10970b9ef3d160d743caab3366735ff
 import quizNarration3 from '../assets/quiz-audio/5a9b5ffdd8975d416a4ea50ec61e2b7a00bddcd7560d85f00e34a646b8ad92ca.mp3'
 import quizNarration4 from '../assets/quiz-audio/743cf5c549ccb2daa130ac3f911de3ecadafd2d04849511c18f7edb017b94836.mp3'
 import quizNarration5 from '../assets/quiz-audio/a40dd35cd40e8a293c662052a389dcc04477c5ec4dd128c259d878b45bcb7c58.mp3'
-import quizNarration6 from '../assets/quiz-audio/a38be33bb53939af1e4b2bf8f024859044b9495f276f3906ccc448650ae6acbc.mp3'
 import quizNarration7 from '../assets/quiz-audio/7bf44384b7d5b13dc37ab3c72f0ee8723321f67f6d02dd3bd0ccc45463db2d73.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './c1-10.json'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-10-q06.prompt',
-      text: 'You need one confirmation no later than Friday. Choose the form for a reply deadline',
-      src: quizNarration6,
+      text: 'Choose the form for a reply deadline. You need one confirmation no later than Friday Option one: Please confirm by Friday. Option two: Please confirm until Friday.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-10-q06.completion',
