@@ -5,6 +5,7 @@ import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.t
 import type { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
 import type { ReactNode } from 'react'
 import type { SlideColumns } from '../../../src/foundations/layout/slideColumns'
+import type { LessonExposureMission } from './LessonHomeworkClosing.types'
 
 export interface ReviewedTurn {
   id: string
@@ -183,6 +184,7 @@ export interface ReviewedLessonProps {
     >
   >
   freeConversationInstruction?: string
+  exposureMission?: LessonExposureMission
 }
 export type ReviewedSpeech = ReturnType<typeof useRecordedAudio>
 export interface ReviewedActivityContext {

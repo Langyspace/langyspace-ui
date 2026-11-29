@@ -19,6 +19,7 @@ import a14 from '../assets/audio/B109-L81.1.mp3'
 import i0 from '../assets/b1-09-vocabulary173.webp'
 import evidence123 from '../assets/b1-09-bicycle123.webp'
 import w141photo from '../assets/b1-09-cover81.webp'
+import possibleMatch from '../assets/b1-09-bike-detail163.png'
 const prepared: PreparedCourseData = {
   data: data as CourseLessonData,
   recordings: [
@@ -83,6 +84,7 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'b1-09-bike-detail163': possibleMatch,
     'b1-09-cover81': w141photo,
     'b1-09-bicycle123': evidence123,
     'b1-09-vocabulary173': i0,

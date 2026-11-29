@@ -1,15 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import { MobileFrame } from '../../../src/components/Device/MobileFrame'
 import { countryFeelingPeople } from './countryFeelingPeople'
-import frame from './assets/handheld-phone118.webp'
+import { handheldPhone } from './handheldPhone'
 import * as S from './FriendPhotoChallenge.styles'
 import type { FriendPhotoChallengeProps } from './FriendPhotoChallenge.types'
 
 const illustration = {
-  src: frame,
+  ...handheldPhone,
   alt: 'Your point of view: one hand holding a phone with your friend’s photo',
-  aspectRatio: 2 / 3,
-  screen: { x: 19.34, y: 10.03, width: 52.34, height: 63.74 },
 }
 const draw = () => Math.floor(Math.random() * countryFeelingPeople.length)
 

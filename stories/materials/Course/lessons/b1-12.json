@@ -366,7 +366,7 @@
       "id": "s_mission",
       "kind": "activity",
       "title": "Recommend a working routine",
-      "instruction": "Recommend a routine and respond to my concern",
+      "instruction": "Compare home and office, recommend where to work and respond to your teacher’s concern",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -410,8 +410,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Keep the benefit, fix the drawback. Adjust the routine to keep its benefit and address the drawback",
+      "title": "Keep hybrid work, fix the schedule",
+      "instruction": "Use the message to keep the benefits and propose an agreement that makes office days predictable",
       "minutes": 2,
       "eyebrow": "Your turn"
     },
@@ -477,69 +477,58 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "choices",
-      "title": "Three routines · same three needs",
+      "type": "comparison",
+      "title": "Home and office work",
+      "image": "b1-12-scene163",
+      "pictureGrid": {
+        "columns": 1,
+        "rows": 2,
+        "sourceAspectRatio": 0.6666666666666666
+      },
       "options": [
         {
           "id": "home",
-          "title": "Home",
+          "title": "Work from home",
           "facts": [
             {
               "id": "0",
-              "label": "Quiet",
-              "value": "Can control interruptions"
+              "label": "Benefits",
+              "value": "Quiet and flexible hours"
             },
             {
               "id": "1",
-              "label": "Team contact",
-              "value": "Needs deliberate check-ins"
-            },
+              "label": "Trade-off",
+              "value": "Plan team check-ins"
+            }
+          ],
+          "pictures": [
             {
-              "id": "2",
-              "label": "Schedule",
-              "value": "Flexible"
+              "id": "home",
+              "index": 0,
+              "label": "Work from home"
             }
           ]
         },
         {
           "id": "office",
-          "title": "Office",
+          "title": "Work in the office",
           "facts": [
             {
               "id": "0",
-              "label": "Quiet",
-              "value": "Shared space · can be busy"
+              "label": "Benefit",
+              "value": "Informal team contact"
             },
             {
               "id": "1",
-              "label": "Team contact",
-              "value": "Easy informal contact"
-            },
-            {
-              "id": "2",
-              "label": "Schedule",
-              "value": "Fixed start time"
+              "label": "Trade-off",
+              "value": "Busy space · fixed start"
             }
-          ]
-        },
-        {
-          "id": "hybrid",
-          "title": "Hybrid",
-          "facts": [
+          ],
+          "pictures": [
             {
-              "id": "0",
-              "label": "Quiet",
-              "value": "Home days available"
-            },
-            {
-              "id": "1",
-              "label": "Team contact",
-              "value": "Office days together"
-            },
-            {
-              "id": "2",
-              "label": "Schedule",
-              "value": "Team days must be agreed"
+              "id": "office",
+              "index": 1,
+              "label": "Work in the office"
             }
           ]
         }
@@ -547,57 +536,95 @@
       "questions": [
         {
           "id": "routine",
-          "prompt": "Which routine would you recommend?",
-          "hint": "I’d recommend … because …"
+          "prompt": "Which routine balances focus and team contact?",
+          "hint": "I’d work … when …",
+          "answer": "I’d work at home on focus days and come in when the team needs to meet"
         },
         {
           "id": "@s_mission.q98.2",
-          "prompt": "What disadvantage should be acknowledged?",
-          "hint": "Although …, … / However, …"
+          "prompt": "How would you respond if I needed more flexibility?",
+          "hint": "Although …, we could …",
+          "answer": "Although we’d agree on team days, we could keep the other days flexible"
         },
         {
           "id": "@s_mission.q98.3",
           "prompt": "What would the team need to agree on?",
-          "hint": "They’d need to agree … so that …"
+          "hint": "They’d need to agree … so that …",
+          "answer": "We’d need to agree on two shared office days so everyone can meet"
         }
       ],
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Routine adjustment",
-      "facts": [
+      "type": "comparison",
+      "title": "Two parts of the hybrid routine",
+      "image": "b1-12-scene163",
+      "pictureGrid": {
+        "columns": 1,
+        "rows": 2,
+        "sourceAspectRatio": 0.6666666666666666
+      },
+      "options": [
         {
-          "id": "0",
-          "label": "Benefits to keep",
-          "value": "Quiet home work · contact on team days"
+          "id": "home",
+          "title": "Home days",
+          "facts": [
+            {
+              "id": "0",
+              "label": "Keep",
+              "value": "Quiet time to concentrate"
+            }
+          ],
+          "pictures": [
+            {
+              "id": "home",
+              "index": 0,
+              "label": "Home days"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Problem",
-          "value": "Office days change at short notice"
-        },
-        {
-          "id": "2",
-          "label": "Need",
-          "value": "Predictable travel and childcare planning"
+          "id": "office",
+          "title": "Two office days",
+          "facts": [
+            {
+              "id": "0",
+              "label": "Keep",
+              "value": "Time with the team"
+            },
+            {
+              "id": "1",
+              "label": "Problem",
+              "value": "Late changes disrupt travel and childcare"
+            }
+          ],
+          "pictures": [
+            {
+              "id": "office",
+              "index": 1,
+              "label": "Two office days"
+            }
+          ]
         }
       ],
       "questions": [
         {
           "id": "task",
-          "prompt": "What part of the current routine should stay?",
-          "hint": "I’d keep … because …"
+          "prompt": "Which parts of the routine would you keep?",
+          "hint": "I’d keep … because …",
+          "answer": "I’d keep home days for focus and two office days for team contact"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "What specific scheduling change would you propose?",
-          "hint": "I’d suggest agreeing … in advance"
+          "prompt": "What agreement would make the schedule more predictable?",
+          "hint": "I’d suggest agreeing … in advance",
+          "answer": "I’d suggest agreeing on two fixed team days and giving advance notice if one needs to change"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "How would you explain the change without claiming it suits everyone?",
-          "hint": "It would help …, while … might need …"
+          "prompt": "How could the team handle exceptions?",
+          "hint": "It would help if … / If someone needs …",
+          "answer": "If someone needs to swap a day, we could agree a change together and keep the other team day fixed"
         }
       ],
       "questionPurpose": "response"

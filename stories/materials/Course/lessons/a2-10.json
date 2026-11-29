@@ -328,8 +328,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Choose where to stay",
-      "instruction": "Compare the two places and tell me which works better",
+      "title": "Choose a place for both friends",
+      "instruction": "We each want our own bed. Compare prices and walking times, then tell me where you’d stay and why",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -377,8 +377,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Reconsider before booking. Use the message to update your response and agree on the next step",
+      "title": "Keep your choice or switch?",
+      "instruction": "Use the noise update to decide where to stay. Ask the host one question before you book",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -445,7 +445,7 @@
   "activities": {
     "s_mission": {
       "type": "comparison",
-      "title": "Two friends · separate beds preferred · budget is flexible",
+      "title": "Two apartments for friends who want separate beds",
       "options": [
         {
           "id": "A",
@@ -453,8 +453,8 @@
           "facts": [
             {
               "id": "0",
-              "label": "Price",
-              "value": " $80 per night"
+              "label": "Per night",
+              "value": "$80"
             },
             {
               "id": "1",
@@ -463,8 +463,8 @@
             },
             {
               "id": "2",
-              "label": "Walk to the centre",
-              "value": "Five minutes"
+              "label": "Walk to centre",
+              "value": "5 min"
             }
           ],
           "pictures": [
@@ -481,8 +481,8 @@
           "facts": [
             {
               "id": "0",
-              "label": "Price",
-              "value": "$65 per night"
+              "label": "Per night",
+              "value": "$65"
             },
             {
               "id": "1",
@@ -491,8 +491,8 @@
             },
             {
               "id": "2",
-              "label": "Walk to the centre",
-              "value": "Twenty minutes"
+              "label": "Walk to centre",
+              "value": "20 min"
             }
           ],
           "pictures": [
@@ -507,18 +507,18 @@
       "questions": [
         {
           "id": "stay",
-          "prompt": "Which apartment would you choose?",
+          "prompt": "Which apartment would you choose for us?",
           "hint": "I’d choose … because …"
         },
         {
           "id": "@s_mission.q98.2",
-          "prompt": "Is its number of beds enough for both friends?",
-          "hint": "It has …, so …"
+          "prompt": "Is it close enough, and do we each get a bed?",
+          "hint": "It’s … minutes away and has …"
         },
         {
           "id": "@s_mission.q98.3",
-          "prompt": "How does the walk compare with the other option?",
-          "hint": "It’s closer/further than … Is that too far?"
+          "prompt": "Would you pay more to have two beds?",
+          "hint": "I’d pay more because … / I’d rather …"
         }
       ],
       "image": "a2-10-vocabulary161",
@@ -526,7 +526,7 @@
     },
     "s_reply": {
       "type": "comparison",
-      "title": "Same prices and beds · new noise information",
+      "title": "The same apartments after the noise update",
       "options": [
         {
           "id": "A",
@@ -535,16 +535,16 @@
             {
               "id": "0",
               "label": "Price and beds",
-              "value": "$80 · two beds"
+              "value": "$80/night · two beds"
             },
             {
               "id": "1",
-              "label": "Distance",
-              "value": "Five minutes"
+              "label": "Walk to centre",
+              "value": "5 min"
             },
             {
               "id": "2",
-              "label": "New detail",
+              "label": "Noise",
               "value": "Busy road · can be noisy at night"
             }
           ],
@@ -563,16 +563,16 @@
             {
               "id": "0",
               "label": "Price and beds",
-              "value": "$65 · one bed"
+              "value": "$65/night · one bed"
             },
             {
               "id": "1",
-              "label": "Distance",
-              "value": "Twenty minutes"
+              "label": "Walk to centre",
+              "value": "20 min"
             },
             {
               "id": "2",
-              "label": "New detail",
+              "label": "Noise",
               "value": "Quiet street"
             }
           ],
@@ -588,18 +588,18 @@
       "questions": [
         {
           "id": "revise",
-          "prompt": "Does the new noise information change your choice?",
-          "hint": "I’d still choose … / I’d change to …"
+          "prompt": "Would you still book the same apartment?",
+          "hint": "I’d still choose … / I’d switch to … because …"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "How do you balance separate beds and quiet?",
+          "prompt": "What matters more to you, two beds or a quiet street?",
           "hint": "… matters more to me because …"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What question could you ask A before deciding?",
-          "hint": "Is there a quieter …?"
+          "prompt": "What would you ask the host before booking?",
+          "hint": "Is there a quieter …? / Is there another …?"
         }
       ],
       "image": "a2-10-vocabulary161",

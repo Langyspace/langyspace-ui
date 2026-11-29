@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
+import { CourseActivity } from '../Course/CourseActivity'
 import { TrialPreviewLesson } from '../shared/TrialPreviewLesson'
 import type { TrialB2LessonProps } from './TrialB2.types'
+import afterHoursImage from './assets/scene-after-hours163.png'
 import content from './TrialB2.content.json'
 import recordings from './TrialB2.recordings'
 import video from './TrialB2.video.json'
@@ -80,6 +82,23 @@ export function TrialB2Lesson({ initialPageId }: TrialB2LessonProps) {
       }}
       dialogue={content.dialogue}
       recordings={recordings}
+      speakingTask={{
+        id: content.speakingTask.id,
+        title: content.speakingTask.title,
+        instruction: content.speakingTask.instruction,
+        mediaAspectRatio: content.speakingTask.scene.aspectRatio,
+        content: (
+          <CourseActivity
+            activity={{
+              type: 'scene-choice',
+              title: content.speakingTask.title,
+              questions: [],
+              scene: content.speakingTask.scene,
+            }}
+            image={afterHoursImage}
+          />
+        ),
+      }}
       video={video}
       freeConversationInstruction={content.freeConversationInstruction}
     />

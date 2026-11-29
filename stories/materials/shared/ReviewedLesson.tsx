@@ -552,6 +552,7 @@ export function ReviewedLesson({
   notesStorageKey = 'langy-material-notes-' + code,
   activities,
   freeConversationInstruction,
+  exposureMission,
 }: ReviewedLessonProps) {
   const materialKey = code.toLowerCase().replace('.', '-')
   const mergedQuestionIds = new Set<string>()
@@ -642,14 +643,19 @@ export function ReviewedLesson({
                     />
                   ),
                 }
-              if (page.kind === 'homework' && hasLessonHomework(materialKey))
+              if (
+                page.kind === 'homework' &&
+                (exposureMission || hasLessonHomework(materialKey))
+              )
                 return {
                   id: page.id,
-                  label: 'Class complete — your homework',
+                  label:
+                    exposureMission?.title ?? 'Class complete — your homework',
                   content: (
                     <LessonHomeworkClosing
                       materialKey={materialKey}
                       active={pageId === page.id}
+                      exposureMission={exposureMission}
                     />
                   ),
                 }

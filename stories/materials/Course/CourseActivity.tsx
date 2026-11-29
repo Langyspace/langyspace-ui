@@ -18,10 +18,12 @@ import type { CourseActivity as ActivitySpec } from './Course.types'
 export function CourseActivity({
   activity,
   image,
+  resolveImage,
   onPlayPlace,
 }: {
   activity: ActivitySpec
   image?: string
+  resolveImage?: (key: string) => string
   onPlayPlace?: (id: string, text: string) => void
 }) {
   const [index, setIndex] = useState(0)
@@ -50,6 +52,33 @@ export function CourseActivity({
   const [allPlaces, showAllPlaces] = useState(false)
   const [initialPlaces, showInitialPlaces] = useState(false)
   const map = selected?.map ?? activity.map
+  const comparison = activity.type === 'comparison' &&
+    (image || activity.options?.some((option) => option.image)) && (
+      <PictureStrip
+        aria-label={activity.title}
+        items={(activity.options ?? []).flatMap((option) => {
+          const src = option.image
+            ? (resolveImage?.(option.image) ?? option.image)
+            : image
+          if (!src) return []
+          return [
+            {
+              id: option.id,
+              src,
+              alt: option.title,
+              region: option.image
+                ? undefined
+                : region(option.pictures?.[0]?.index ?? 0),
+              caption: [
+                option.title,
+                ...option.facts.map((fact) => `${fact.label}: ${fact.value}`),
+              ].join('\n'),
+            },
+          ]
+        })}
+      />
+    )
+  if (comparison && !activity.questions.length) return comparison
   if (activity.type === 'scene-choice' && image && activity.scene)
     return (
       <SceneExplorer
@@ -249,20 +278,8 @@ export function CourseActivity({
             ))}
           </Common.Row>
         ) : null}
-        {activity.type === 'comparison' && image ? (
-          <PictureStrip
-            aria-label={activity.title}
-            items={(activity.options ?? []).map((option) => ({
-              id: option.id,
-              src: image,
-              alt: option.title,
-              region: region(option.pictures?.[0]?.index ?? 0),
-              caption: [
-                option.title,
-                ...option.facts.map((f) => `${f.label}: ${f.value}`),
-              ].join('\n'),
-            }))}
-          />
+        {comparison ? (
+          comparison
         ) : pictures && image ? (
           <PictureStrip
             density={activity.options?.length ? 'compact' : 'regular'}
