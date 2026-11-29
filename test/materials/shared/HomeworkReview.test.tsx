@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react'
+import { act, render, screen } from '@testing-library/react'
 import { afterAll, beforeAll, expect, it, vi } from 'vitest'
 import catalog from '../../../stories/materials/Standalone/catalog.json'
 import { getExposureMission } from '../../../stories/materials/shared/exposureMissions'
@@ -79,7 +79,9 @@ it.each([
 
 it('shows the previous portal assignment with its original voice-note prompt', async () => {
   const withReview = withHomeworkReviewPages('a1-03', pages, reviewId)
-  render(<>{withReview[1]?.content}</>)
+  await act(async () => {
+    render(<>{withReview[1]?.content}</>)
+  })
   expect(screen.getByRole('heading', { name: 'Homework review' })).toBeVisible()
   expect(
     screen.getByText(secondAssignment.code + ' · ' + secondAssignment.title),
@@ -96,7 +98,9 @@ it('retains the actual YouTube immersion mission when reviewing the first lesson
   const previous = catalog.find((lesson) => lesson.key === 'a1-01')!
   const mission = getExposureMission(previous.key)!
   const withReview = withHomeworkReviewPages('a1-02', pages, reviewId)
-  render(<>{withReview[1]?.content}</>)
+  await act(async () => {
+    render(<>{withReview[1]?.content}</>)
+  })
   expect(screen.getByRole('heading', { name: 'Homework review' })).toBeVisible()
   expect(
     screen.getByText(previous.code + ' · ' + previous.title),
