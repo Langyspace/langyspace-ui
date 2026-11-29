@@ -6,6 +6,7 @@ import { recipe } from './Exercise.shared.styles'
 import { Pressable } from '../Pressable'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import { slideColumnWidth } from '../../foundations/layout/slideColumns'
+
 export const Dialogue = styled.div.withConfig({
   componentId: 'lsui-sc-learning-dialogue',
 })<{ $paired?: boolean }>`
@@ -60,10 +61,15 @@ export const Speech = styled.div<{
   row-gap: ${theme.spacing[1]};
   max-width: 100%;
   min-width: 0;
-  padding: ${(p) => (p.$compact ? theme.spacing[1] : theme.spacing[3])}
-    ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[4])}
-    ${(p) => (p.$compact ? theme.spacing[1] : theme.spacing[3])}
-    ${(p) => (p.$compact ? theme.spacing[3] : theme.spacing[4])};
+  --dialogue-audio-height: ${(p) => resolveTheme(p).sizes?.control.sm ?? theme.sizes.control.sm};
+  --dialogue-text-padding: ${(p) => (p.$compact ? theme.spacing[1] : theme.spacing[3])};
+  /* A single line and its padding still enclose the full audio hit target. */
+  padding-block: max(
+    var(--dialogue-text-padding),
+    calc((var(--dialogue-audio-height) - 1lh) / 2)
+  );
+  padding-inline: ${(p) => (p.$compact ? theme.spacing[3] : theme.spacing[4])}
+    ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[4])};
   border: 0;
   box-shadow: inset 0 0 0 1px ${(p) => recipe(p).border};
   border-radius: ${(p) => (p.$side === 'start' ? '6px 20px 20px 20px' : '20px 6px 20px 20px')};
@@ -74,16 +80,17 @@ export const Speech = styled.div<{
   font-weight: ${theme.typography.fontWeight.medium};
   line-height: 1.4;
   @container (max-width: ${theme.breakpoints.md}) {
-    padding: ${(p) => (p.$compact ? theme.spacing[1] : theme.spacing[2])}
-      ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[3])}
-      ${(p) => (p.$compact ? theme.spacing[1] : theme.spacing[2])}
-      ${theme.spacing[3]};
+    --dialogue-text-padding: ${(p) => (p.$compact ? theme.spacing[1] : theme.spacing[2])};
+    padding-inline: ${theme.spacing[3]}
+      ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[3])};
     font-size: ${theme.typography.fontSize.md};
   }
   > button {
     grid-column: 2;
     grid-row: 1;
     align-self: center;
+    /* The audio target uses the bubble's padding without making the text row taller. */
+    margin-block: calc(var(--dialogue-audio-height) / -2);
   }
 `
 export const Message = styled.div`
@@ -91,7 +98,7 @@ export const Message = styled.div`
   grid-row: 1;
   display: flex;
   align-items: center;
-  min-height: ${theme.sizes.control.sm};
+  align-self: center;
   min-width: 0;
   overflow-wrap: anywhere;
   > * {
