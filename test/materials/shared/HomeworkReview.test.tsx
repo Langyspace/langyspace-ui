@@ -17,7 +17,12 @@ const pages = [
 const ids = pages.map((page) => page.id)
 const reviewId = 'homework-review'
 
-beforeAll(() => {
+beforeAll(async () => {
+  // Exercise the real lazy views without timing the test runner's first asset transform.
+  await Promise.all([
+    import('../../../stories/materials/A101/YouTubeVideoPreview'),
+    import('../../../stories/materials/Practice/lessons/a1-02.module'),
+  ])
   vi.stubGlobal(
     'ResizeObserver',
     class {
@@ -27,7 +32,7 @@ beforeAll(() => {
   )
   vi.spyOn(HTMLMediaElement.prototype, 'load').mockImplementation(() => {})
   vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(() => {})
-})
+}, 90000)
 
 afterAll(() => {
   vi.unstubAllGlobals()
