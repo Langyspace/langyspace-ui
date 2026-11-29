@@ -2,6 +2,19 @@
 
 Fonte central de regras de conteúdo e apresentação. Ler antes de criar ou replanejar uma aula.
 
+## Revisão do dever na aula seguinte
+
+Sempre que uma aula passar um dever de casa, a aula seguinte da mesma sequência dedica o **segundo slide, logo após a capa**, a retomar aquele dever. A professora deve reconhecer na tela exatamente o que propôs. Use a mesma fonte de conteúdo e a mesma composição do encerramento anterior:
+
+- **Portal do aluno.** Mostre os mesmos celulares com as atividades, os exemplos e a proposta de áudio que foram atribuídos.
+- **Imersão.** Mostre a mesma missão com sua referência visual. Se o dever foi configurar o YouTube em inglês, por exemplo, convide a aluna a contar o que tentou e o que percebeu.
+
+Use um título de revisão e um único subtítulo que a professora possa dizer em voz alta. *Review your homework* e *Which activity did you try? Tell me how it went* são um exemplo para o portal. A própria aluna conta o que conseguiu fazer e pode falar de uma dificuldade. A ação **Copy homework** pertence ao encerramento que atribui o dever.
+
+Ao criar ou alterar um dever, confira o encerramento de uma aula e o segundo slide da seguinte como um par. Uma retomada de conteúdo na capa tem outra função. Quando a aula abre uma trilha ou é avulsa sem antecessora definida, siga da capa para a primeira atividade.
+
+**Trilha de tecnologia.** Alterne uma missão de imersão ligada à situação da aula com um dever nos celulares do portal. DEV.01, DEV.03 e DEV.05 têm missão de imersão. DEV.02, DEV.04 e DEV.06 usam os celulares do portal. A configuração do YouTube em inglês entra na primeira missão, junto com um tutorial ligado ao projeto de prática. As missões seguintes propõem outros usos do inglês no trabalho. A aula seguinte retoma a tarefa no segundo slide em ambos os formatos.
+
 ## Revisar a conversa com a tela compartilhada
 
 Antes de dar uma prática oral por pronta, imagine duas respostas diferentes à primeira fala. Leia a réplica da professora para cada uma. Esse ensaio costuma revelar problemas que a contagem de perguntas não mostra.
@@ -149,7 +162,7 @@ Decisões atuais para lembrar:
 
 ## Flashcards — mínimo de 20 itens por conjunto
 
-**Atribuir o conjunto existente completo — revisão97.** Antes de criar um conjunto por aula, procurar uma atividade temática já publicada e compatível. Se houver, a prévia e o link devem usar o mesmo ID, título, todos os cartões e mídias dessa atividade; nunca montar uma amostra de seis como se fosse o dever completo. Conferir a disponibilidade para o nível e o ambiente por leitura. Na A1.01, o conjunto correto é `deck-a2-countries` (Countries, 48 cartões), já disponível para A1; o identificador histórico não determina sozinho a trava de nível. Preservar IDs e progressos dos conjuntos antigos e não regenerar mídias válidas para fazer esse vínculo. A prévia embutida registra a fonte verificada e deve ser atualizada no export quando a atividade mudar.
+**Atribuir o conjunto existente completo — revisão97.** Antes de criar um conjunto por aula, procurar uma atividade temática já publicada e compatível. Se houver, a prévia e o link devem usar o mesmo ID, título, todos os cartões e mídias dessa atividade; nunca montar uma amostra de seis como se fosse o dever completo. Conferir a disponibilidade para o nível e o ambiente por leitura. Para uma prática de países, o conjunto `deck-a2-countries` (Countries, 48 cartões) já está disponível para A1. O encerramento atual da A1.01 atribui a missão de YouTube em inglês, retomada na A1.02. Preservar IDs e progressos dos conjuntos antigos e não regenerar mídias válidas para fazer esse vínculo. A prévia embutida registra a fonte verificada e deve ser atualizada no export quando a atividade mudar.
 
 Regra de 25/11/2026: cada conjunto de flashcards precisa ter pelo menos 20 palavras ou expressões úteis, distintas e adequadas à aula e ao nível. Preservar itens válidos, completar o vocabulário realmente trabalhado e usar extensões pertinentes; não inflar a contagem com plurais, flexões ou frases quase iguais. Reaproveitar conjuntos temáticos de TI e outros já existentes quando fizerem sentido, mantendo exemplos, imagens e áudio correspondentes. A quantidade não substitui a curadoria.
 
@@ -248,7 +261,7 @@ A sequência vocabulário → modelo → gramática → prática → escuta → 
 4. **Evitar repetição sem nova finalidade.** Depois de reconhecer uma imagem no vocabulary, usar o conteúdo para escolher, perguntar, comparar ou realizar uma tarefa. Pronúncia precisa resolver uma dificuldade perceptível naquele uso. Letras/números podem ser consulta, sem exigir memorizar uma lista inteira.
 5. **Conteúdo e enunciados adequados ao nível.** Instruções curtas, naturais e em inglês. Pedir respostas completas e pequenas trocas com a professora, com pistas sob demanda. Não misturar ações diferentes em um enunciado extenso.
 
-**Vocabulário obrigatório no início, com no mínimo seis itens.** Toda aula, regular ou experimental, deve apresentar uma atividade inicial de vocabulário com pelo menos seis palavras ou expressões distintas, úteis ao tema e retomadas nas atividades seguintes. Posicionar depois da capa e de eventual revisão da aula anterior, antes das atividades principais. Exemplos, traduções e flexões da mesma palavra não contam como itens adicionais. Não completar a quantidade com conteúdo sem função; em cenas, cada alvo precisa ser identificável na imagem. Se a composição ficar densa, distribuir o bloco inicial em mais de uma página, preservando os seis itens e a legibilidade. Aplicar aos planos novos e às aulas replanejadas, sem disparar uma revisão ou publicação automática de todo o catálogo.
+**Vocabulário obrigatório no início, com no mínimo seis itens.** Toda aula, regular ou experimental, deve apresentar uma atividade inicial de vocabulário com pelo menos seis palavras ou expressões distintas, úteis ao tema e retomadas nas atividades seguintes. Posicionar depois da capa e, quando a aula anterior passou um dever, depois do slide de revisão desse dever. Exemplos, traduções e flexões da mesma palavra não contam como itens adicionais. Não completar a quantidade com conteúdo sem função; em cenas, cada alvo precisa ser identificável na imagem. Se a composição ficar densa, distribuir o bloco inicial em mais de uma página, preservando os seis itens e a legibilidade. Aplicar aos planos novos e às aulas replanejadas, sem disparar uma revisão ou publicação automática de todo o catálogo.
 
 **Plano escrito como prévia de tela.** Para revisão da dona do curso, descrever cada página de forma curta: título literal, subtítulo literal, o que aparece e onde, controles visíveis e clique → resultado, incluindo áudio quando houver. Mostrar o estado inicial e o conteúdo revelado junto da ação correspondente. Manter as falas e transcrições exatas na própria atividade, sem repetir a descrição da composição; deixar IDs, proveniência, parâmetros técnicos e notas longas fora da leitura principal. O plano deve permitir imaginar a tela e percorrer seus cliques sem precisar interpretar código ou ler justificativas extensas.
 
@@ -531,7 +544,7 @@ Regra atual de compreensão substitui expressamente os trechos anteriores de pá
 
 ### 24/11/2026 — Consistent homework across the course
 
-- Every regular or extra lesson closes with a clear class-complete title, one short instruction and the same three-device gallery: two topic-specific Student practices and a WhatsApp voice-note assignment for the teacher. Trial lessons keep the approved enrollment closing.
+- When a regular or extra lesson assigns Student portal homework, close with a clear class-complete title, one short instruction and the same three-device gallery: two topic-specific Student practices and a WhatsApp voice-note assignment for the teacher. An immersion assignment uses its own visual task. Trial lessons keep the approved enrollment closing.
 - Flashcards, shadowing and quiz previews compose the canonical Student session renderers from the UI Library. Student, Teacher simulation and homework supply data/actions; they must not maintain parallel exercise-screen markup. Preserve lesson images, real speaker portraits, accents, translations and recorded audio. Use the same phone/application viewport and a selector on narrow screens.
 - Activate a portal destination only after the exact activity payload and media have real readback receipts in that environment. Preview interactions never claim to save learner progress or send a message. Keep environment availability explicit; a staging receipt cannot enable a production link.
 - A six-question grammar quiz varies its mechanics: two contextual gaps, two grammatical judgments and two form choices. Each item references grammar actually taught in that lesson. Narrate the instruction and relevant English sentence, preserve a recording of the correct English form, and explain the reason in clear conversational Portuguese. A grammatical judgment can display a whole sentence because the task is to judge its form, not copy an answer from a reading prompt.
@@ -571,7 +584,7 @@ Regra atual de compreensão substitui expressamente os trechos anteriores de pá
 
 ### 26/11/2026 — Copiar o dever para WhatsApp
 
-- O encerramento com homework mantém as três prévias canônicas e oferece uma única ação **Copy homework**, abaixo delas, para copiar o dever completo. Não criar um botão Open por atividade
+- O encerramento com dever do portal mantém as três prévias canônicas e oferece uma única ação **Copy homework**, abaixo delas, para copiar o dever completo. Não criar um botão Open por atividade
 - Escrever o texto em português, curto e específico da aula, como tarefa escolar: título “Lição de casa”, item 1 para flashcards ou quiz, item 2 para ouvir e repetir e item 3 para mandar um áudio em inglês para a teacher explicando o que falar
 - Manter a copy autoral junto aos dados de prática da aula (`homeworkCopy`). Atualizá-la quando as atividades mudarem; não derivar a instrução de um slug nem usar a mesma tarefa genérica para todos os níveis
 - Os dois links vêm dos IDs reais das atividades e da origem validada do portal Student do ambiente atual. Não inventar destinos nem oferecer cópia com links ausentes ou não publicados naquele ambiente

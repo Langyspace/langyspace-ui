@@ -32,6 +32,13 @@ export const Column = styled.section`
   border: 1px solid ${(p) => resolveSlideTheme(p).border};
   border-radius: ${theme.radius.lg};
   background: ${(p) => resolveSlideTheme(p).surface};
+  @container (max-width: 16rem) {
+    [data-device-frame='laptop'] & {
+      min-height: auto;
+      gap: ${theme.spacing[1]};
+      padding: ${theme.spacing[2]};
+    }
+  }
 `
 export const Heading = styled.h3`
   margin: 0;
@@ -56,6 +63,12 @@ export const Card = styled.li`
   border: 1px solid ${(p) => resolveSlideTheme(p).border};
   border-radius: ${theme.radius.md};
   background: ${(p) => resolveSlideTheme(p).canvas};
+  @container (max-width: 16rem) {
+    [data-device-frame='laptop'] & {
+      padding: ${theme.spacing[1]};
+      gap: ${theme.spacing[1]};
+    }
+  }
 `
 export const Title = styled.h4`
   margin: 0;

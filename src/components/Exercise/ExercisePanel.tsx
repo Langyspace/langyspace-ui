@@ -5,7 +5,7 @@ import type {
   ExerciseMonitorProps,
 } from './ExercisePanel.types'
 
-function MonitorFrame({
+function LaptopFrame({
   title,
   workstationMeta,
   children,
@@ -15,7 +15,8 @@ function MonitorFrame({
   media,
 }: ExerciseMonitorProps) {
   return (
-    <Styled.Desktop>
+    <Styled.Laptop data-device-frame="laptop">
+      <Styled.LaptopHardware aria-hidden="true" />
       <Styled.Screen
         $aspectRatio={
           screenAspectRatio !== undefined &&
@@ -25,45 +26,43 @@ function MonitorFrame({
             : undefined
         }
       >
-        <Styled.WindowBar>
-          <Styled.WindowControls aria-hidden="true">
-            <i />
-            <i />
-            <i />
-          </Styled.WindowControls>
-          {title ? <Styled.ScreenHeader>{title}</Styled.ScreenHeader> : null}
-          {workstationMeta?.clock || workstationMeta?.date ? (
-            <Styled.DesktopClock>
-              {workstationMeta.clock ? (
-                <time>{workstationMeta.clock}</time>
-              ) : null}
-              {workstationMeta.date ? (
-                <span>{workstationMeta.date}</span>
-              ) : null}
-            </Styled.DesktopClock>
+        <Styled.ScreenContent>
+          <Styled.WindowBar>
+            <Styled.WindowControls aria-hidden="true">
+              <i />
+              <i />
+              <i />
+            </Styled.WindowControls>
+            {title ? <Styled.ScreenHeader>{title}</Styled.ScreenHeader> : null}
+            {workstationMeta?.clock || workstationMeta?.date ? (
+              <Styled.DesktopClock>
+                {workstationMeta.clock ? (
+                  <time>{workstationMeta.clock}</time>
+                ) : null}
+                {workstationMeta.date ? (
+                  <span>{workstationMeta.date}</span>
+                ) : null}
+              </Styled.DesktopClock>
+            ) : null}
+          </Styled.WindowBar>
+          <Styled.ScreenBody $form={form} $textAlign={screenTextAlign}>
+            {media ? <Styled.ScreenMedia>{media}</Styled.ScreenMedia> : null}
+            {children}
+          </Styled.ScreenBody>
+          {workstationMeta?.appLabel ? (
+            <Styled.Taskbar>
+              <Styled.DesktopMenu aria-hidden="true">
+                <i />
+                <i />
+                <i />
+                <i />
+              </Styled.DesktopMenu>
+              <span>{workstationMeta.appLabel}</span>
+            </Styled.Taskbar>
           ) : null}
-        </Styled.WindowBar>
-        <Styled.ScreenBody $form={form} $textAlign={screenTextAlign}>
-          {media ? <Styled.ScreenMedia>{media}</Styled.ScreenMedia> : null}
-          {children}
-        </Styled.ScreenBody>
-        {workstationMeta?.appLabel ? (
-          <Styled.Taskbar>
-            <Styled.DesktopMenu aria-hidden="true">
-              <i />
-              <i />
-              <i />
-              <i />
-            </Styled.DesktopMenu>
-            <span>{workstationMeta.appLabel}</span>
-          </Styled.Taskbar>
-        ) : null}
+        </Styled.ScreenContent>
       </Styled.Screen>
-      <Styled.MonitorChin aria-hidden="true">
-        <i />
-      </Styled.MonitorChin>
-      <Styled.Stand aria-hidden="true" />
-    </Styled.Desktop>
+    </Styled.Laptop>
   )
 }
 export function ExercisePanel({
@@ -118,7 +117,7 @@ export function ExercisePanel({
   if (variant === 'monitor')
     return (
       <Styled.MonitorPanel {...props}>
-        <MonitorFrame
+        <LaptopFrame
           title={title}
           workstationMeta={workstationMeta}
           form={monitorLayout === 'form'}
@@ -127,7 +126,7 @@ export function ExercisePanel({
           media={media}
         >
           {children}
-        </MonitorFrame>
+        </LaptopFrame>
         {controls}
       </Styled.MonitorPanel>
     )
@@ -139,7 +138,7 @@ export function ExercisePanel({
             {media}
           </Styled.ContextMedia>
         ) : null}
-        <MonitorFrame
+        <LaptopFrame
           title={title}
           workstationMeta={workstationMeta}
           screenAspectRatio={screenAspectRatio}
@@ -147,7 +146,7 @@ export function ExercisePanel({
           form
         >
           {children}
-        </MonitorFrame>
+        </LaptopFrame>
         {controls}
       </Styled.Workstation>
     )

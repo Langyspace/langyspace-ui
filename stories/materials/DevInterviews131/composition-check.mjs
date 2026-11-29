@@ -140,7 +140,7 @@ assert.deepEqual(
 assert.deepEqual(pageIds.slice(-3), ['video', 'free-conversation', 'homework'])
 assert(
   lesson.includes('<FreeConversationPage') &&
-    lesson.includes('<LessonHomeworkGallery'),
+    lesson.includes('<LessonHomeworkClosing'),
 )
 const modulePath = resolve(
   root,

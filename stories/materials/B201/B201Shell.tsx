@@ -27,6 +27,7 @@ export function B201Shell({
   return (
     <S.Stage ref={root}>
       <MaterialSlideDeck
+        materialKey={materialKey}
         label={label}
         pageId={pageId}
         onPageChange={(id) => {

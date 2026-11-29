@@ -16,6 +16,23 @@ const items = [
   },
 ]
 describe('shared exercise contracts', () => {
+  it.each(['monitor', 'workstation'] as const)(
+    'places editable %s content inside the shared laptop',
+    (variant) => {
+      render(
+        <ExercisePanel title="Registration" variant={variant}>
+          <input aria-label="First name" />
+        </ExercisePanel>,
+      )
+      const frame = screen
+        .getByRole('heading', { name: 'Registration' })
+        .closest('[data-device-frame="laptop"]')
+      const field = screen.getByRole('textbox', { name: 'First name' })
+      expect(frame).toContainElement(field)
+      fireEvent.change(field, { target: { value: 'Ana' } })
+      expect(field).toHaveValue('Ana')
+    },
+  )
   it.each(['isolated', 'scene'] as const)(
     'delegates vocabulary ids and retains controlled reveals with %s images',
     (imageVariant) => {

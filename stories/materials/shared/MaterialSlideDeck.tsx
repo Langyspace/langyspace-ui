@@ -4,9 +4,12 @@ import { useMaterialThemeToggle } from './MaterialAppearanceContext'
 import * as Styled from './LessonDeck.styles'
 import { returnToMaterialCatalog } from './materialCatalogNavigation'
 import { withFreeConversationEnding } from './freeConversationEnding'
+import { withHomeworkReviewPages } from './homeworkReview'
 import { MaterialStudentSelectionMenu } from './MaterialStudentSelection'
 
-function ThemedDeck(props: SlideDeckProps) {
+type MaterialDeckProps = SlideDeckProps & { materialKey?: string }
+
+function ThemedDeck({ materialKey, ...props }: MaterialDeckProps) {
   const themeToggle = useMaterialThemeToggle()
   return (
     <Styled.MaterialDeck
@@ -20,14 +23,18 @@ function ThemedDeck(props: SlideDeckProps) {
         </>
       }
       onBack={props.onBack ?? returnToMaterialCatalog}
-      pages={withFreeConversationEnding(props.pages)}
+      pages={withHomeworkReviewPages(
+        materialKey,
+        withFreeConversationEnding(props.pages),
+        props.pageId,
+      )}
       themeToggle={themeToggle}
       data-material-theme={themeToggle?.mode}
     />
   )
 }
 
-export function MaterialSlideDeck(props: SlideDeckProps) {
+export function MaterialSlideDeck(props: MaterialDeckProps) {
   return (
     <MaterialTheme>
       <ThemedDeck {...props} />

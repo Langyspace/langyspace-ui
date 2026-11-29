@@ -178,11 +178,7 @@ export function DevStudyReference({ kind }: DevStudyReferenceProps) {
     )
   if (kind === 'project')
     return (
-      <ExercisePanel
-        title="Task-list app · practice example"
-        variant="monitor"
-        screenAspectRatio={4 / 3}
-      >
+      <ExercisePanel title="Task-list app · practice example" variant="monitor">
         <TaskBoard
           aria-label="A small task-list project"
           columns={[

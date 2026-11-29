@@ -1,0 +1,1533 @@
+{
+  "items": [
+    {
+      "id": "V.0",
+      "text": "open a pull request. I’ll open a pull request and ask you to review it",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "3b974a2a8b9a9e9739cd938926d649700b2dfaf6b79b9598af00de5f9d4a3593",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "zfMF61sjUBOK2vpecDGy",
+          "sha256": "787b1fc152f885f43a64f804ee4864737fac9e86adcc4150da7be64bfaae8f9f",
+          "text": "open a pull request"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "GjU4mBymoP5uSlIdjJ46",
+          "sha256": "278ca96b18db1d7e5f1aefbacdd4a707c45c0c05c55187074aa869b13754b1a2",
+          "text": "I’ll open a pull request and ask you to review it"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.0.mp3"
+    },
+    {
+      "id": "V.1",
+      "text": "walk someone through a change. Could you walk me through the change?",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "17b2356d337f49fbbef04889e8c63cc15f2f5fd876da651dbc4300ede7bcd5e7",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "Snx1PjcX6SdXj3hK1Bnl",
+          "sha256": "c7658e87853215bdd2fa64c7ec1d0fdaba26a6c7488e30be4ab9e7909367460e",
+          "text": "walk someone through a change"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "djbsDR3DyCEACyZkLmHL",
+          "sha256": "c76059bb1ea15210d64fb44d092dc96f98423d5ca73dff97ec95427dd3d0f1b3",
+          "text": "Could you walk me through the change?"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.1.mp3"
+    },
+    {
+      "id": "V.2",
+      "text": "an edge case. What if someone searches for spaces only? That’s an edge case",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "fff1ecbcc635e97cb3d5c91f88a1962da3d22bfe86c46b40583598693066dca1",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "DTvcodYxfDTp1CDnCXgo",
+          "sha256": "6afcf42065c5c55ccdc448bb32242bd841689e3346d85a8be9e7cf04848ea25c",
+          "text": "an edge case"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "niKe7DjwAmchoyQ94gsi",
+          "sha256": "7a957090b75224db782ecd52b557c198bf97ef217064bc6aba279194a992bc57",
+          "text": "What if someone searches for spaces only? That’s an edge case"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.2.mp3"
+    },
+    {
+      "id": "V.3",
+      "text": "test coverage. We have test coverage for a valid email. What about a blank one?",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "72ba6c6ed8bc3e3f83f7b6da911ed2c1aa2dbb083c46b41ad3ee5679346e52a5",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "TCqkTJVHpRaqseLpDzQ8",
+          "sha256": "8fca812a7ea203254e44873c78769335b37ba05d5959bacf054c0d41ddeceec9",
+          "text": "test coverage"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "yueM8hQ5Z9SPOehRXcKw",
+          "sha256": "3b2f2c1747f524483503327675640fd2aa42b331ccda5a2de433a4d54a0deec8",
+          "text": "We have test coverage for a valid email. What about a blank one?"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.3.mp3"
+    },
+    {
+      "id": "V.4",
+      "text": "request changes. I’d request changes because this link takes people to the wrong page",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "4bc3c047e77a9ba029b6591e686297ae9742430d15a41702b2f34c3a91422bfb",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "sNNHlgwIbfZyLA8wXF6M",
+          "sha256": "755242e0998d409f8e949b60b0b5afddbec9758bc039576352997d35f7f79d4e",
+          "text": "request changes"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "TF27mHoRr0StfMbiTaDp",
+          "sha256": "46b173ce70c7db06e79473a76a46ee6b1b4fcbf7df4ccd25562f051a52d606a6",
+          "text": "I’d request changes because this link takes people to the wrong page"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.4.mp3"
+    },
+    {
+      "id": "V.5",
+      "text": "approve a change. The link opens the right page now. I’m ready to approve the change",
+      "speaker": "Kim",
+      "source": "label-and-example",
+      "sha256": "5c9923568e19dc9aaaeafc1cab6233e63e85f36f8e16fdae52fe3b24ac3a526a",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "M2tzmlo9eNnfGJ58i1Qe",
+          "sha256": "ab5f0ff2c8dc82a2ba87e3dc4536eb9c8a38b49619818761fb4d83d21bc02644",
+          "text": "approve a change"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "fckmjS94E95fNmk5duLe",
+          "sha256": "af9816651c804ca23d91bc1f649615d87a2ce98f6524290db4279d760ed93c56",
+          "text": "The link opens the right page now. I’m ready to approve the change"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.5.mp3"
+    },
+    {
+      "id": "D.1",
+      "text": "Could you walk me through what happens when I click Create account?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "2IShKt7G83rtPQ3dA8A8",
+      "sha256": "102ac2d92dea8f5a5039ce2e15eb5768620890bf8c9473679116de051d4ab543",
+      "file": "assets/audio/D.1.mp3"
+    },
+    {
+      "id": "D.2",
+      "text": "Sure. The button turns off while the form is sending, so a second click won’t send another request",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "R80vHXuPS0feljJL2jlP",
+      "sha256": "df2a1746fc01ee873512a010752700223602f56caad203942ea9a098d4a6c396",
+      "file": "assets/audio/D.2.mp3"
+    },
+    {
+      "id": "D.3",
+      "text": "How do I know the signup worked?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "FdOmjHfyORSfLUBmb7vW",
+      "sha256": "f5375d28e00b1cd5bd8504e7feec0e2161f413703dc68c916e780242872581d6",
+      "file": "assets/audio/D.3.mp3"
+    },
+    {
+      "id": "D.4",
+      "text": "You’ll see the welcome screen as soon as the server confirms the account",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "l0VPKQPzz3132yQ4t7qd",
+      "sha256": "703a6561eab0b6b070dc25aac55153be38e7735cdf8d6ccdd0fd9140024b3c13",
+      "file": "assets/audio/D.4.mp3"
+    },
+    {
+      "id": "D.5",
+      "text": "Which part did you test?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "uSpA76x2WYNfLbwrvklJ",
+      "sha256": "7e9af0c6185803917996ec8d096299eab1423d7a284f58ea1c8fc221bb1ac62f",
+      "file": "assets/audio/D.5.mp3"
+    },
+    {
+      "id": "D.6",
+      "text": "I tested a successful signup. The test checks that the welcome screen appears",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "YtKuh8slRInaSbgeQGMl",
+      "sha256": "48e3149261aa4eced1c8670c7ec1df94b77e068112c136731f8706a72b524854",
+      "file": "assets/audio/D.6.mp3"
+    },
+    {
+      "id": "N.1",
+      "text": "Hey! QA has time for one check on the test phone before lunch. Could you send me the steps and what the person should see? I’ll pass them on. I need your note by eleven thirty",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "yft2l5P7JZUbvd5HKClO",
+      "sha256": "84a10f7f50c532bf895ee870eb708abc268f9334e2d27372702609fe339a3c9c",
+      "file": "assets/audio/N.1.mp3"
+    },
+    {
+      "id": "A.1",
+      "text": "Here’s the signup issue. What would you like to know?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "Z8BZF1mdVZs4BRnVgbTF",
+      "sha256": "9e7506c75440e179044f73c101927b8b9028aad6b80b6d1b5c07dc5249a82ec2",
+      "file": "assets/audio/A.1.mp3"
+    },
+    {
+      "id": "A.2",
+      "text": "We saw two requests on a slow connection. I don’t know if the customer ended up with two accounts",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "HnMhwG2v6Gm6aAHRwWIv",
+      "sha256": "a11e7d437801b875e95a50c1cc5b0049bd772f9b768df2b27bcb7e036b82368f",
+      "file": "assets/audio/A.2.mp3"
+    },
+    {
+      "id": "C.1",
+      "text": "Can someone who gets the error actually do what the message says?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "9NTTUNwxM3hJ0aXiLyNh",
+      "sha256": "e5456e053e3f293735baf09e0b1a7752b0b512af3056577f924cb7cd89865a52",
+      "file": "assets/audio/C.1.mp3"
+    },
+    {
+      "id": "C.2",
+      "text": "The request has finished. What would you expect to be able to do now?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "EcwAJk7Tmeoi92GzJsbO",
+      "sha256": "7c56cbcf71ec976712f0e71b67252101cb47170f16a93351a6fe0c3a7e5b21d6",
+      "file": "assets/audio/C.2.mp3"
+    },
+    {
+      "id": "R.1",
+      "text": "Would you merge this version? What makes you say that?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "gseBhIaktrZyQdg3L3kE",
+      "sha256": "bf0efc9aa2252e0394f244f0b190a83582190095e7d9f49c87e96a522de09fa3",
+      "file": "assets/audio/R.1.mp3"
+    },
+    {
+      "id": "R.2",
+      "text": "What about changing the name to isSubmitting?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "YOMAA9TyQ9pKfu9svhTP",
+      "sha256": "4f159b0a0fb11984b503e18fe7efff7c7a184b6415eb294f3f0b8193b1f3b23f",
+      "file": "assets/audio/R.2.mp3"
+    },
+    {
+      "id": "R.3",
+      "text": "QA has one check before lunch. Which sequence should they run?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "t4rwotIsGSwSmeiLUKBn",
+      "sha256": "cbcf643793a1b16b9426dbdf59fd3483669391740efb007fc0e8b5f59dab4bb4",
+      "file": "assets/audio/R.3.mp3"
+    },
+    {
+      "id": "P.1",
+      "text": "We only use this once. What do we gain by moving it?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "f8OnbIWdw3DUUz75vZHj",
+      "sha256": "b6f6d25a38b0f623b6dc1e049c7ff5ac5abf49dcc2850e5e9d86153d479d1244",
+      "file": "assets/audio/P.1.mp3"
+    },
+    {
+      "id": "P.2",
+      "text": "What would the next developer understand faster?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "JvwcblZ9YrvNPQ4ToSxV",
+      "sha256": "c7538553f7b31b001596514f8a02ae1f5d0610f77a54090afb03534c14c0f5fe",
+      "file": "assets/audio/P.2.mp3"
+    },
+    {
+      "id": "P.3",
+      "text": "What should I look for in your next update?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "HtMgV8jmLFbVVU3ZlO1S",
+      "sha256": "38939f0e9cd78ade0bf9103d587b2ca4cb26f4b9fb44710c34fbd88d4a7b619e",
+      "file": "assets/audio/P.3.mp3"
+    },
+    {
+      "id": "P.2.undo",
+      "text": "When would it be worth introducing the helper?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "He4fmYXgp7FI7oSjJ0sE",
+      "sha256": "f0e10c343ee28a3c2093bd11757d21843e6c40183e01f7ccc2382bd851abf18e",
+      "file": "assets/audio/P.2.undo.mp3"
+    },
+    {
+      "id": "P.2.clarify",
+      "text": "I had to open it to see how it handles spaces. What would make that clearer?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "25PGDITIHMOppFXKQl2B",
+      "sha256": "f06f08ef79270f8a7efec971aed749b31568f5f4084d926e49b4eed8486c81af",
+      "file": "assets/audio/P.2.clarify.mp3"
+    },
+    {
+      "id": "F.1",
+      "text": "Can we merge it now? What changed your mind, or what evidence do you still need?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "EJX1FkruiZbHC3iLFRkQ",
+      "sha256": "6c84152530317e6ac4c5673670b882d75092450178944069eaf064cdf5205a59",
+      "file": "assets/audio/F.1.mp3"
+    },
+    {
+      "id": "SH.1",
+      "text": "Could you walk me through the change?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "djbsDR3DyCEACyZkLmHL",
+      "sha256": "c76059bb1ea15210d64fb44d092dc96f98423d5ca73dff97ec95427dd3d0f1b3",
+      "file": "assets/audio/SH.1.mp3"
+    },
+    {
+      "id": "SH.2",
+      "text": "What happens if the first request fails?",
+      "speaker": "Priya",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "2zRM7PkgwBPiau2jvVXc",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "bmxxGpPicDmvnmOm95kg",
+      "sha256": "2183792a48ecc8a9a05066398d526546e9aed20c8680f93ac8807d0d015b0a01",
+      "file": "assets/audio/SH.2.mp3"
+    },
+    {
+      "id": "SH.3",
+      "text": "Could we cover that case in a test?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "oRGz09WwWqoJ07ULSrQH",
+      "sha256": "5bc786bea21e9d6369131b67fe3c74e78851b42db434d8c2bc2e501a545436f0",
+      "file": "assets/audio/SH.3.mp3"
+    },
+    {
+      "id": "SH.4",
+      "text": "I’d treat the name as an optional suggestion",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "Nw7wuqZVY9OEL7znuMjb",
+      "sha256": "b47ad8dd20dec4665f4e5e2215b6baec9f90e30418ec61aaa8483fbb95e7e53e",
+      "file": "assets/audio/SH.4.mp3"
+    },
+    {
+      "id": "SH.5",
+      "text": "What would be clearer at the call site?",
+      "speaker": "Owen",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "LVJCQYahCJBiq31DMuwM",
+      "sha256": "ede231c0a73c4c400b424060df6af47b4e0063acf8c5c3a66454a1620fa052fd",
+      "file": "assets/audio/SH.5.mp3"
+    },
+    {
+      "id": "SH.6",
+      "text": "I’ll keep the check in the form for now",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "CaoxZlIcaz4Nfvvizmiv",
+      "sha256": "af6b38b3f00162afed1b83d4d50b504cd0f81e49ae3dc56f84e364a0d9c64711",
+      "file": "assets/audio/SH.6.mp3"
+    },
+    {
+      "id": "SH.7",
+      "text": "The retry works now, so I’m happy to approve",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ynbemCkh76Q0DoOlO6oE",
+      "sha256": "1123039c2cedcb3c39c713c16f2bfdd295be3f8dd90b172aee5c7a3a172446bd",
+      "file": "assets/audio/SH.7.mp3"
+    },
+    {
+      "id": "HW.0.front",
+      "text": "open a pull request",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "zfMF61sjUBOK2vpecDGy",
+      "sha256": "787b1fc152f885f43a64f804ee4864737fac9e86adcc4150da7be64bfaae8f9f",
+      "file": "assets/audio/HW.0.front.mp3"
+    },
+    {
+      "id": "HW.0.back",
+      "text": "I’ll open a pull request for the signup change",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "pLgsfmq7oTe84PnmWtmI",
+      "sha256": "751acc27be708b9b4c9b063f5b6bdcd228c7cb1f1cba60abf00bb9fdacc99595",
+      "file": "assets/audio/HW.0.back.mp3"
+    },
+    {
+      "id": "HW.1.front",
+      "text": "review a change",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "l0OyDPZG4tZsbL73noC5",
+      "sha256": "f976164a17ce7174c2314382b679dfa82f2d0729084d602fcafd076df97a4f57",
+      "file": "assets/audio/HW.1.front.mp3"
+    },
+    {
+      "id": "HW.1.back",
+      "text": "Could you review this change before lunch?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "W9GFpjEIT3BT2E31bcxP",
+      "sha256": "699588d85ff3de98aceca2efb10479cde715fd4499dc2dec5d57fb218a9bbae9",
+      "file": "assets/audio/HW.1.back.mp3"
+    },
+    {
+      "id": "HW.2.front",
+      "text": "walk someone through a change",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "Snx1PjcX6SdXj3hK1Bnl",
+      "sha256": "c7658e87853215bdd2fa64c7ec1d0fdaba26a6c7488e30be4ab9e7909367460e",
+      "file": "assets/audio/HW.2.front.mp3"
+    },
+    {
+      "id": "HW.2.back",
+      "text": "Let me walk you through what happens after you click",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "4TYWgZBtUzwooKv4N5Xr",
+      "sha256": "f4391674b85537d730086f73873e2e5aa2c2b3c8f0b60b95ae7571a58d8162a6",
+      "file": "assets/audio/HW.2.back.mp3"
+    },
+    {
+      "id": "HW.3.front",
+      "text": "the author",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "6hjkpve25CmLGhhnLgGz",
+      "sha256": "89f211aec0774656c196eb8315608a9fddfe9f7ab94497f5903700dc4a636079",
+      "file": "assets/audio/HW.3.front.mp3"
+    },
+    {
+      "id": "HW.3.back",
+      "text": "Owen is the author of this pull request",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "iBlqAvH7osOTasJ2ue73",
+      "sha256": "0f6579974c07690c4e33c795d4b27fd6315f8765b4df43b20796d41786d60c74",
+      "file": "assets/audio/HW.3.back.mp3"
+    },
+    {
+      "id": "HW.4.front",
+      "text": "the reviewer",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ef9o0p7czLNrRZ6zvL1g",
+      "sha256": "b300ad3ae789687b2f46f5e51b982f808d3f42aad5b22012e2fac96fe6a32458",
+      "file": "assets/audio/HW.4.front.mp3"
+    },
+    {
+      "id": "HW.4.back",
+      "text": "The reviewer spotted a problem after a failed request",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "3hwhhNSfLNT3zarLrT2l",
+      "sha256": "451a71f6d04544e72111719d9688ebda205713d7aa432be1ed5261dab9f37a8f",
+      "file": "assets/audio/HW.4.back.mp3"
+    },
+    {
+      "id": "HW.5.front",
+      "text": "a code diff",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "msPFxBL55yaO274AjKH1",
+      "sha256": "3538558b17ab26d4dc410a8ee48a66e0163066fceb159524428377d13c54e03f",
+      "file": "assets/audio/HW.5.front.mp3"
+    },
+    {
+      "id": "HW.5.back",
+      "text": "The diff shows where Owen moved that line",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "2q0aJG4hZ08LTrtHMRyK",
+      "sha256": "7beaf642eab7893cc47d9742a5d302ac7610090ac2d6219dbc8143c74b71e118",
+      "file": "assets/audio/HW.5.back.mp3"
+    },
+    {
+      "id": "HW.6.front",
+      "text": "an edge case",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "DTvcodYxfDTp1CDnCXgo",
+      "sha256": "6afcf42065c5c55ccdc448bb32242bd841689e3346d85a8be9e7cf04848ea25c",
+      "file": "assets/audio/HW.6.front.mp3"
+    },
+    {
+      "id": "HW.6.back",
+      "text": "An email field filled with spaces is an edge case worth testing",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "VQEIYtz5IkSL4NXkhpiI",
+      "sha256": "bb38d7a64b7f92feb757e641225b78df3300d93535afa056cf4f225e6973623c",
+      "file": "assets/audio/HW.6.back.mp3"
+    },
+    {
+      "id": "HW.7.front",
+      "text": "test coverage",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "TCqkTJVHpRaqseLpDzQ8",
+      "sha256": "8fca812a7ea203254e44873c78769335b37ba05d5959bacf054c0d41ddeceec9",
+      "file": "assets/audio/HW.7.front.mp3"
+    },
+    {
+      "id": "HW.7.back",
+      "text": "We have test coverage for signup, but what about retries?",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "LY9vurcwgliegLD9oeiy",
+      "sha256": "951ae26bb7cc8e52d0809813f5a365b8eb6020f17e27991e82e5d47b5bdba1af",
+      "file": "assets/audio/HW.7.back.mp3"
+    },
+    {
+      "id": "HW.8.front",
+      "text": "a failing test",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "e99PXy7YHellbb2SsSvB",
+      "sha256": "b05f19e0e3ccabfadb8e84aa700aaa1ae323b51a997d6899de28d05ffe0e26c5",
+      "file": "assets/audio/HW.8.front.mp3"
+    },
+    {
+      "id": "HW.8.back",
+      "text": "The failing test showed that the button stayed disabled",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "2bsccWmFRaXghNML4tVj",
+      "sha256": "51177328a7bca130a72c49c4734cc8282ecdeac7fa3e6615ddeba679d027142b",
+      "file": "assets/audio/HW.8.back.mp3"
+    },
+    {
+      "id": "HW.9.front",
+      "text": "a duplicate request",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "wG4YLBXLqiSJJl1cV79N",
+      "sha256": "7eaa04ae0f61d463fafadda693e004cad814b2d2c9fd980bd5481d40171b3355",
+      "file": "assets/audio/HW.9.front.mp3"
+    },
+    {
+      "id": "HW.9.back",
+      "text": "A second click used to send a duplicate request",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "QPGRB5QMdflHt1ro8g01",
+      "sha256": "28b95f39decb6bc1c0059a1e4a67f315d060131f8f417988cb3fdaea48279774",
+      "file": "assets/audio/HW.9.back.mp3"
+    },
+    {
+      "id": "HW.10.front",
+      "text": "retry a request",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "h3Ucz8uT0nU19cSBxltD",
+      "sha256": "430d8ab0764e9eef8566c1bd96255e05ea8ef177bd2064b632ac5516130afe65",
+      "file": "assets/audio/HW.10.front.mp3"
+    },
+    {
+      "id": "HW.10.back",
+      "text": "The customer should be able to retry the request",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "MKwCvDftgi6e3FTXGWpJ",
+      "sha256": "04ca6241f91994a134f734b1e8af8433b2d4a0d87cd2bb9b3f418602b4454a98",
+      "file": "assets/audio/HW.10.back.mp3"
+    },
+    {
+      "id": "HW.11.front",
+      "text": "a disabled button",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "iksx0cchLxZglGf1vZAV",
+      "sha256": "f86e129b181f8cc8960f3cd772e55f0ccfb6eab8e4d7e7cc2d279bcf588cc761",
+      "file": "assets/audio/HW.11.front.mp3"
+    },
+    {
+      "id": "HW.11.back",
+      "text": "A disabled button can’t be pressed",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "jFZk414fn5zXa6vShUMG",
+      "sha256": "d6557ce4ff0672fb412a552e9d90e278d163bf8691ed37aec0f433e04127ce94",
+      "file": "assets/audio/HW.11.back.mp3"
+    },
+    {
+      "id": "HW.12.front",
+      "text": "a successful response",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "I6mZ3IQxBAK9F5WVbKlz",
+      "sha256": "a4bea2b02e141294e829583277a59f6db53cf9586b7ba9b88ec088fca5238896",
+      "file": "assets/audio/HW.12.front.mp3"
+    },
+    {
+      "id": "HW.12.back",
+      "text": "The welcome screen appears after a successful response",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "ef7fmf302Owngn2NoBBD",
+      "sha256": "09de28c86e261769a0d5ab683dacd98eea8b503587f9112ac8fcaa6055fb5e66",
+      "file": "assets/audio/HW.12.back.mp3"
+    },
+    {
+      "id": "HW.13.front",
+      "text": "an error message",
+      "speaker": "Kim",
+      "source": "existing",
+      "provenance": "stories/materials/DevStudy131/audio-provenance131.json",
+      "sha256": "f6efb6732cc6f2fdf8d201a55d7616ef49986cbebb17740ad12ff945cb859412",
+      "requestId": "4mauwHuKeKRj1hdBHnIf",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "file": "assets/audio/HW.13.front.mp3"
+    },
+    {
+      "id": "HW.13.back",
+      "text": "The error message says to try again",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "OzhxoemoHaXl1ZqAfprf",
+      "sha256": "7f4f402ca96700ed502d3fd3328fbef48de4cc0bc9c4a3a3687112f3f4cb8879",
+      "file": "assets/audio/HW.13.back.mp3"
+    },
+    {
+      "id": "HW.14.front",
+      "text": "request changes",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "sNNHlgwIbfZyLA8wXF6M",
+      "sha256": "755242e0998d409f8e949b60b0b5afddbec9758bc039576352997d35f7f79d4e",
+      "file": "assets/audio/HW.14.front.mp3"
+    },
+    {
+      "id": "HW.14.back",
+      "text": "I’ll request changes so we fix the retry first",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "p4fm8KNdfRSSo6v8TYPo",
+      "sha256": "b365b9a9ccc899bf64dd74b1e1d7250a580140d384d796e2544c3106acd391e1",
+      "file": "assets/audio/HW.14.back.mp3"
+    },
+    {
+      "id": "HW.15.front",
+      "text": "an optional suggestion",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "09o2au7J0neO7GgjNo1a",
+      "sha256": "5e3c33a5c5178beb71464c4e6a44beff544dd0ab8b61c54d3702786f699f35d8",
+      "file": "assets/audio/HW.15.front.mp3"
+    },
+    {
+      "id": "HW.15.back",
+      "text": "The new variable name is an optional suggestion",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "NsqYIlYKu0JDFslFXBtL",
+      "sha256": "fc21244989e3f5e13e7875739c2df401c482555eafc42575d8a4fb05468c3ef3",
+      "file": "assets/audio/HW.15.back.mp3"
+    },
+    {
+      "id": "HW.16.front",
+      "text": "a helper function",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "XzXXSQUgx1XfuDOOLmag",
+      "sha256": "1c86415c23958508a66a27cf5ff9900b6f92c0822aac200fe71764f8265bdd6b",
+      "file": "assets/audio/HW.16.front.mp3"
+    },
+    {
+      "id": "HW.16.back",
+      "text": "The helper function checks whether the field is blank",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "gYuQhgschw3krjYIWZd9",
+      "sha256": "86428970441f1415e47c714fa887f0e50d910f736e06755c14815be5fca221a8",
+      "file": "assets/audio/HW.16.back.mp3"
+    },
+    {
+      "id": "HW.17.front",
+      "text": "a call site",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "fe29PDxuCoSdL4svy6jG",
+      "sha256": "736dde52d1419f4e7ec3a113e71e2c1502768a23b3629837241ba3dc7b6f8ef8",
+      "file": "assets/audio/HW.17.front.mp3"
+    },
+    {
+      "id": "HW.17.back",
+      "text": "At the call site, the name tells me what we’re checking",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "3EHSfe2UsxLyW1LG1vD6",
+      "sha256": "fe9bf5b7315402470216f3b16f1c3ebbf5f0a1b97c38baf1cb3cec0b8c2fe389",
+      "file": "assets/audio/HW.17.back.mp3"
+    },
+    {
+      "id": "HW.18.front",
+      "text": "address a comment",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "P1gerP9CmZEtNGSvujWp",
+      "sha256": "07f5ab51e041ca3eea41eec1d287642f2aa7c50380aa75f268e2a2e1c0ff913b",
+      "file": "assets/audio/HW.18.front.mp3"
+    },
+    {
+      "id": "HW.18.back",
+      "text": "I’ll address your comment by adding a retry test",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "VZYbhR4bOAwxUorhM3NV",
+      "sha256": "cbcc19d75428dfba07925bd2a3ed28df623d1246e7d7aeb0a74f09070ab0622d",
+      "file": "assets/audio/HW.18.back.mp3"
+    },
+    {
+      "id": "HW.19.front",
+      "text": "approve a change",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "M2tzmlo9eNnfGJ58i1Qe",
+      "sha256": "ab5f0ff2c8dc82a2ba87e3dc4536eb9c8a38b49619818761fb4d83d21bc02644",
+      "file": "assets/audio/HW.19.front.mp3"
+    },
+    {
+      "id": "HW.19.back",
+      "text": "I’ll approve the change now that both checks pass",
+      "speaker": "Kim",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "fRDrQWEoYMZvLsyTIVPO",
+      "sha256": "099f81009e76c9c8f934fc9559b2a72e6dc42f860c4c356b7004fec2c87075c9",
+      "file": "assets/audio/HW.19.back.mp3"
+    }
+  ]
+}

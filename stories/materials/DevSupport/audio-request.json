@@ -1,0 +1,312 @@
+[
+  {
+    "id": "HW.1.front",
+    "text": "triage a ticket",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.1.back",
+    "text": "Let’s triage the new tickets before we call anyone",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.2.front",
+    "text": "be locked out",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.2.back",
+    "text": "I’m locked out of the portal",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.3.front",
+    "text": "reset a password",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.3.back",
+    "text": "I need to reset my password",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.4.front",
+    "text": "send a reset link",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.4.back",
+    "text": "Tap here to send a reset link",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.5.front",
+    "text": "a dashboard heading",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.5.back",
+    "text": "The dashboard heading is off-centre",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.6.front",
+    "text": "customer impact",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.6.back",
+    "text": "What’s the customer impact if the reset button is hidden?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.7.front",
+    "text": "reproduce the issue",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.7.back",
+    "text": "I can reproduce the issue on the same phone",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.8.front",
+    "text": "walk someone through the steps",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.8.back",
+    "text": "Can you walk me through the steps on your phone?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.9.front",
+    "text": "the email field",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.9.back",
+    "text": "Type your address in the email field",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.10.front",
+    "text": "the on-screen keyboard",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.10.back",
+    "text": "The on-screen keyboard covers the button",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.11.front",
+    "text": "scroll down",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.11.back",
+    "text": "Scroll down until you can see Send link",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.12.front",
+    "text": "keep the keyboard open",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.12.back",
+    "text": "Keep the keyboard open while you test it",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.13.front",
+    "text": "expected behaviour",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.13.back",
+    "text": "The expected behaviour is that the form scrolls",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.14.front",
+    "text": "actual behaviour",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.14.back",
+    "text": "The actual behaviour is that the page stays still",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.15.front",
+    "text": "a temporary workaround",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.15.back",
+    "text": "Closing the keyboard is a temporary workaround",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.16.front",
+    "text": "verify the fix",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.16.back",
+    "text": "Can you verify the fix on the same phone?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.17.front",
+    "text": "a confirmation message",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.17.back",
+    "text": "A confirmation message appeared after I tapped the button",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.18.front",
+    "text": "follow up with a customer",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.18.back",
+    "text": "I’ll follow up with the second customer tomorrow",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.19.front",
+    "text": "leave a ticket open",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.19.back",
+    "text": "Let’s leave this ticket open until the customer replies",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.20.front",
+    "text": "hand over a shift",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "HW.20.back",
+    "text": "I’ll hand over my shift to the evening team",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "V.1",
+    "text": "triage a ticket. Let’s triage this ticket. Is anyone blocked?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "V.2",
+    "text": "reproduce the issue. I can reproduce the issue on my phone",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "V.3",
+    "text": "expected behaviour. The expected behaviour is a confirmation message",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "V.4",
+    "text": "actual behaviour. The actual behaviour is that nothing happens",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "V.5",
+    "text": "a temporary workaround. Using a laptop is a temporary workaround",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "V.6",
+    "text": "verify the fix. Let’s verify the fix on the same phone",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "D.1",
+    "text": "I look after password reset. What did the two customers tell you?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "D.2",
+    "text": "Both were using their phones. The first customer couldn’t send the link",
+    "speaker": "Niamh"
+  },
+  {
+    "id": "D.3",
+    "text": "Did the second customer get stuck at the same step?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "D.4",
+    "text": "I don’t know yet. She only said she’d entered her email",
+    "speaker": "Niamh"
+  },
+  {
+    "id": "D.5",
+    "text": "I’ll keep the reports separate for now. Can you get the steps for the first one?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "D.6",
+    "text": "Yes. I’ll call her and try it with her. I’ll send you an update afterwards",
+    "speaker": "Niamh"
+  },
+  {
+    "id": "N.1",
+    "text": "I just spoke to the first customer. She’s on an iPhone, using Safari. We both tried the same thing. As soon as we typed an email address, the keyboard covered Send link. I tried scrolling, but the page didn’t move. When she closed the keyboard, she could tap the button and send the link",
+    "speaker": "Niamh"
+  },
+  {
+    "id": "CALL.1",
+    "text": "I have the reset page open. What should I do first?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "CALL.2",
+    "text": "I can see the keyboard. I still can’t reach Send link. What should happen when I scroll?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "CALL.3",
+    "text": "What should I tell support until we fix it?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "SH.1",
+    "text": "What did you see after you typed your email?",
+    "speaker": "Niamh"
+  },
+  {
+    "id": "SH.2",
+    "text": "Can you leave the keyboard open while you scroll?",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "SH.3",
+    "text": "I can reproduce the issue in Safari on the iPhone",
+    "speaker": "Niamh"
+  },
+  {
+    "id": "SH.4",
+    "text": "Let’s try the same steps again with the fix",
+    "speaker": "Ruby"
+  },
+  {
+    "id": "SH.5",
+    "text": "I tapped Send link and saw the confirmation message",
+    "speaker": "Niamh"
+  },
+  {
+    "id": "SH.6",
+    "text": "Could you take the dashboard heading ticket?",
+    "speaker": "Ruby"
+  }
+]

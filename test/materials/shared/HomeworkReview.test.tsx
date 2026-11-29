@@ -1,0 +1,135 @@
+import { render, screen } from '@testing-library/react'
+import { afterAll, beforeAll, expect, it, vi } from 'vitest'
+import catalog from '../../../stories/materials/Standalone/catalog.json'
+import { getExposureMission } from '../../../stories/materials/shared/exposureMissions'
+import secondAssignment from '../../../stories/materials/Practice/lessons/a1-02.json'
+import {
+  withHomeworkReviewPageIds,
+  withHomeworkReviewPages,
+} from '../../../stories/materials/shared/homeworkReview'
+import { getPreviousHomeworkLesson } from '../../../stories/materials/shared/previousHomework'
+
+const pages = [
+  { id: 'opening', label: 'Lesson cover', content: <p>Cover</p> },
+  { id: 'vocabulary', label: 'Vocabulary', content: <p>Vocabulary</p> },
+  { id: 'homework', label: 'Homework', content: <p>Homework</p> },
+]
+const ids = pages.map((page) => page.id)
+const reviewId = 'homework-review'
+
+beforeAll(() => {
+  vi.stubGlobal(
+    'ResizeObserver',
+    class {
+      observe() {}
+      disconnect() {}
+    },
+  )
+  vi.spyOn(HTMLMediaElement.prototype, 'load').mockImplementation(() => {})
+  vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(() => {})
+})
+
+afterAll(() => {
+  vi.unstubAllGlobals()
+  vi.restoreAllMocks()
+})
+
+it.each([
+  ['a1-02', 'a1-01'],
+  ['a2-01', 'a1-12'],
+  ['extra-dev-interviews', 'extra-dev-study'],
+  ['extra-dev-support', 'extra-dev-first-day'],
+])(
+  'uses the preceding assignment for %s and inserts its review exactly once',
+  (key, previous) => {
+    expect(getPreviousHomeworkLesson(key)?.key).toBe(previous)
+    const withReview = withHomeworkReviewPages(key, pages, reviewId)
+    const navigation = withHomeworkReviewPageIds(key, ids)
+    expect(navigation).toEqual(['opening', reviewId, 'vocabulary', 'homework'])
+    expect(withReview.map((page) => page.id)).toEqual(navigation)
+    expect(
+      withHomeworkReviewPages(key, withReview, reviewId).map((page) => page.id),
+    ).toEqual(navigation)
+    expect(withHomeworkReviewPageIds(key, navigation)).toEqual(navigation)
+  },
+)
+
+it.each([
+  'a1-01',
+  'trial-a1-a2',
+  'trial-b1',
+  'trial-b2',
+  'extra-dev-study',
+  'extra-influencer-routine',
+])(
+  'keeps the opening activities of %s when it has no preceding assignment',
+  (key) => {
+    expect(getPreviousHomeworkLesson(key)).toBeUndefined()
+    expect(withHomeworkReviewPageIds(key, ids)).toEqual(ids)
+    expect(withHomeworkReviewPages(key, pages).map((page) => page.id)).toEqual(
+      ids,
+    )
+  },
+)
+
+it('shows the previous portal assignment with its original voice-note prompt', async () => {
+  const withReview = withHomeworkReviewPages('a1-03', pages, reviewId)
+  render(<>{withReview[1]?.content}</>)
+  expect(screen.getByRole('heading', { name: 'Homework review' })).toBeVisible()
+  expect(
+    screen.getByText(secondAssignment.code + ' · ' + secondAssignment.title),
+  ).toBeInTheDocument()
+  expect(
+    await screen.findByText(secondAssignment.voice.prompt),
+  ).toBeInTheDocument()
+  expect(
+    screen.queryByRole('button', { name: /copy homework/i }),
+  ).not.toBeInTheDocument()
+})
+
+it('retains the actual YouTube immersion mission when reviewing the first lesson', async () => {
+  const previous = catalog.find((lesson) => lesson.key === 'a1-01')!
+  const mission = getExposureMission(previous.key)!
+  const withReview = withHomeworkReviewPages('a1-02', pages, reviewId)
+  render(<>{withReview[1]?.content}</>)
+  expect(screen.getByRole('heading', { name: 'Homework review' })).toBeVisible()
+  expect(
+    screen.getByText(previous.code + ' · ' + previous.title),
+  ).toBeInTheDocument()
+  expect(screen.getByText(mission.reviewInstruction)).toBeVisible()
+  for (const step of mission.steps.items)
+    expect(screen.getByText(step)).toBeVisible()
+  expect(
+    await screen.findByLabelText('Illustrated YouTube video page'),
+  ).toBeInTheDocument()
+  expect(
+    screen.queryByRole('button', { name: /copy homework/i }),
+  ).not.toBeInTheDocument()
+})
+
+it.each([
+  [
+    'extra-dev-study',
+    'extra-dev-interviews',
+    'Try a coding tutorial in English',
+  ],
+  ['extra-dev-interviews', 'extra-dev-first-day', undefined],
+  [
+    'extra-dev-first-day',
+    'extra-dev-support',
+    'Listen to a stand-up in English',
+  ],
+  ['extra-dev-support', 'extra-dev-change-review', undefined],
+  [
+    'extra-dev-change-review',
+    'extra-dev-one-on-one',
+    'Read a real code review',
+  ],
+  ['extra-dev-one-on-one', undefined, undefined],
+])('alternates the homework formats for %s', (lesson, next, missionTitle) => {
+  expect(getExposureMission(lesson)?.title).toBe(missionTitle)
+  if (next) {
+    expect(getPreviousHomeworkLesson(next)?.key).toBe(lesson)
+    expect(withHomeworkReviewPageIds(next, ids)[1]).toBe(reviewId)
+  }
+})

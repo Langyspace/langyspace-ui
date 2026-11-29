@@ -1,4 +1,5 @@
 import { css, styled } from 'styled-components'
+import laptopArtwork from '../../assets/device/silver-laptop.webp?no-inline'
 import { theme } from '../../foundations/theme/theme'
 import { alpha } from '../../foundations/theme/alpha'
 import { recipe, Stack as SharedStack } from './Exercise.shared.styles'
@@ -201,32 +202,72 @@ export const ContextMedia = styled.div`
     border-radius: ${theme.radius.xl};
   }
 `
-export const Desktop = styled.div`
+/* Inner display of the 1586 × 992 artwork: x 160–1426, y 68–808. */
+export const Laptop = styled.div`
+  --lid-top: 0.04288;
+  --side-inset: 0.10088;
+  /* Give the keyboard deck more depth in the front-facing view. */
+  --keyboard: 0.163;
+  position: relative;
+  display: grid;
   min-width: 0;
   width: 100%;
-  max-width: 34rem;
+  max-width: 42rem;
   margin-inline: auto;
-  display: grid;
-  justify-items: center;
+`
+export const LaptopHardware = styled.div`
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  container-type: inline-size;
+
+  /* Three full-width strips let the display grow while keeping the keyboard in one piece. */
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-image-source: url(${laptopArtwork});
+    border-image-slice: 68 0 184 fill;
+    border-image-width: calc(100cqw * var(--lid-top)) 0
+      calc(100cqw * var(--keyboard));
+    border-image-repeat: stretch;
+  }
 `
 export const MonitorPanel = styled.section`
+  display: flex;
+  flex-direction: column;
   min-width: 0;
+  > ${Laptop} {
+    flex: 1 0 auto;
+  }
   color: ${(p) => recipe(p).foreground};
 `
 export const Screen = styled.div<{ $aspectRatio?: number }>`
-  width: 100%;
-  aspect-ratio: ${(p) => p.$aspectRatio};
-  box-sizing: ${(p) => (p.$aspectRatio ? 'border-box' : undefined)};
+  position: relative;
+  margin: calc(100% * var(--lid-top)) calc(100% * var(--side-inset))
+    calc(100% * var(--keyboard));
+  box-sizing: border-box;
   min-width: 0;
-  min-height: min-content;
+  display: grid;
+  border-radius: ${theme.radius.sm};
+  background: ${(p) => recipe(p).canvas};
+  overflow: hidden;
+
+  /* Reserve the display ratio as a minimum. Long boards and forms size the same grid track. */
+  &::before {
+    content: '';
+    grid-area: 1 / 1;
+    align-self: start;
+    width: 100%;
+    aspect-ratio: ${(p) => p.$aspectRatio ?? 16 / 10};
+    pointer-events: none;
+  }
+`
+export const ScreenContent = styled.div`
+  grid-area: 1 / 1;
   display: flex;
   flex-direction: column;
-  border: ${theme.spacing[2]} solid ${theme.exercises.workstation.frame};
-  border-bottom: 0;
-  border-radius: ${theme.radius.lg} ${theme.radius.lg} 0 0;
-  background: ${(p) => recipe(p).canvas};
-  box-shadow: 0 0 0 1px ${theme.exercises.workstation.edge};
-  overflow: hidden;
+  min-width: 0;
 `
 export const WindowBar = styled.div`
   display: flex;
@@ -273,7 +314,7 @@ export const ScreenBody = styled.div<{
   flex: 1 0 auto;
   min-width: 0;
   text-align: ${(p) => p.$textAlign};
-  padding: ${theme.spacing[4]};
+  padding: min(${theme.spacing[4]}, 3.8%);
   gap: ${theme.spacing[3]};
   > :last-child:nth-child(odd) {
     grid-column: 1 / -1;
@@ -334,32 +375,5 @@ export const DesktopMenu = styled.span`
     width: ${theme.spacing[1]};
     height: ${theme.spacing[1]};
     background: currentColor;
-  }
-`
-export const MonitorChin = styled.div`
-  display: grid;
-  place-items: center;
-  width: 100%;
-  height: ${theme.spacing[4]};
-  border-radius: 0 0 ${theme.radius.lg} ${theme.radius.lg};
-  background: ${theme.exercises.workstation.frame};
-  i {
-    width: ${theme.spacing[1]};
-    height: ${theme.spacing[1]};
-    border-radius: ${theme.radius.circle};
-    background: ${theme.exercises.workstation.edge};
-  }
-`
-export const Stand = styled.div`
-  width: ${theme.spacing[24]};
-  max-width: 40%;
-  height: ${theme.spacing[6]};
-  border-bottom: ${theme.spacing[2]} solid ${theme.exercises.workstation.frame};
-  position: relative;
-  &::before {
-    content: '';
-    position: absolute;
-    inset: 0 35%;
-    background: ${theme.exercises.workstation.frame};
   }
 `

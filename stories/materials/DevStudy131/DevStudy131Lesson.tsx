@@ -8,7 +8,8 @@ import { VoiceMessageExercise } from '../../../src/components/VoiceMessage/Voice
 import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
-import { LessonHomeworkGallery } from '../shared/LessonHomeworkGallery'
+import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
+import { getExposureMission } from '../shared/exposureMissions'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
@@ -239,26 +240,23 @@ export function DevStudy131Lesson({ initialPageId }: DevStudy131LessonProps) {
     },
     {
       id: 'homework',
-      label: 'Class complete — keep building',
+      label:
+        getExposureMission(source.materialKey)?.title ??
+        'Class complete — keep building',
       content: (
-        <SlidePage
-          eyebrow="After class"
+        <LessonHomeworkClosing
           title="Class complete — keep building"
           instruction="Review twenty useful terms, practice six phrases and send your teacher a short update about your project"
-          columns={3}
-          density="compact"
-        >
-          <LessonHomeworkGallery
-            materialKey={source.materialKey}
-            active={pageId === 'homework'}
-          />
-        </SlidePage>
+          materialKey={source.materialKey}
+          active={pageId === 'homework'}
+        />
       ),
     },
   ]
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={source.materialKey}
         label={`${source.code} · ${source.title}`}
         pageId={pageId}
         onPageChange={(next) => {

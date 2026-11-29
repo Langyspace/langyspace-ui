@@ -14,6 +14,21 @@ const DevFirstDay = lazy(() =>
     default: m.DevFirstDayLesson,
   })),
 )
+const DevSupport = lazy(() =>
+  import('../DevSupport/DevSupportLesson').then((m) => ({
+    default: m.DevSupportLesson,
+  })),
+)
+const DevChangeReview = lazy(() =>
+  import('../DevChangeReview/DevChangeReviewLesson').then((m) => ({
+    default: m.DevChangeReviewLesson,
+  })),
+)
+const DevOneOnOne = lazy(() =>
+  import('../DevOneOnOne/DevOneOnOneLesson').then((m) => ({
+    default: m.DevOneOnOneLesson,
+  })),
+)
 const Course = lazy(() =>
   import('../Course/CourseLesson').then((m) => ({ default: m.CourseLesson })),
 )
@@ -77,6 +92,9 @@ export function MaterialView({
   materialKey,
   studentPortalOrigin,
 }: MaterialViewProps) {
+  if (materialKey === 'extra-dev-support') return <DevSupport />
+  if (materialKey === 'extra-dev-change-review') return <DevChangeReview />
+  if (materialKey === 'extra-dev-one-on-one') return <DevOneOnOne />
   if (materialKey === 'extra-dev-study') return <DevStudy />
   if (materialKey === 'extra-dev-interviews') return <DevInterviews />
   if (materialKey === 'extra-dev-first-day') return <DevFirstDay />

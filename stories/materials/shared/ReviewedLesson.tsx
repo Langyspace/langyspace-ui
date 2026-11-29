@@ -6,6 +6,7 @@ import {
 } from './lessonOpeningPolicy'
 import { LessonHomeworkClosing } from './LessonHomeworkClosing'
 import { hasLessonHomework } from './LessonHomeworkGallery'
+import { getExposureMission } from './exposureMissions'
 import { LessonOpening, LessonPracticePlan } from './LessonBookends'
 import { KeyValueList } from '../../../src/components/Details/KeyValueList'
 import { RevealCard } from '../../../src/components/Exercise/RevealCard'
@@ -598,6 +599,7 @@ export function ReviewedLesson({
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={materialKey}
         label={`${code} · ${title}${learnerName ? ' · ' + learnerName : ''}`}
         pageId={pageId}
         onPageChange={(id) => {
@@ -642,10 +644,16 @@ export function ReviewedLesson({
                     />
                   ),
                 }
-              if (page.kind === 'homework' && hasLessonHomework(materialKey))
+              if (
+                page.kind === 'homework' &&
+                (getExposureMission(materialKey) ||
+                  hasLessonHomework(materialKey))
+              )
                 return {
                   id: page.id,
-                  label: 'Class complete — your homework',
+                  label:
+                    getExposureMission(materialKey)?.title ??
+                    'Class complete — your homework',
                   content: (
                     <LessonHomeworkClosing
                       materialKey={materialKey}

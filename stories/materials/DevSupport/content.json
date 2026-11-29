@@ -1,0 +1,442 @@
+{
+  "vocab": [
+    {
+      "id": "V.1",
+      "word": "triage a ticket",
+      "example": "Let’s triage this ticket. Is anyone blocked?",
+      "translation": "fazer a triagem de um chamado",
+      "text": "triage a ticket. Let’s triage this ticket. Is anyone blocked?",
+      "imageKey": "./assets/cards/1.webp",
+      "imageAlt": "A support developer moves a locked-account ticket ahead of a colour request"
+    },
+    {
+      "id": "V.2",
+      "word": "reproduce the issue",
+      "example": "I can reproduce the issue on my phone",
+      "translation": "reproduzir o problema",
+      "text": "reproduce the issue. I can reproduce the issue on my phone",
+      "imageKey": "./assets/cards/7.webp",
+      "imageAlt": "Two colleagues try the same sequence on matching phones"
+    },
+    {
+      "id": "V.3",
+      "word": "expected behaviour",
+      "example": "The expected behaviour is a confirmation message",
+      "translation": "comportamento esperado",
+      "text": "expected behaviour. The expected behaviour is a confirmation message",
+      "imageKey": "./assets/cards/13.webp",
+      "imageAlt": "An engineer sketches the confirmation she expects after a form is sent",
+      "badge": "Design spec"
+    },
+    {
+      "id": "V.4",
+      "word": "actual behaviour",
+      "example": "The actual behaviour is that nothing happens",
+      "translation": "comportamento observado",
+      "text": "actual behaviour. The actual behaviour is that nothing happens",
+      "imageKey": "./assets/cards/14.webp",
+      "imageAlt": "A tester looks at the unchanged form on a real phone",
+      "badge": "Test recording"
+    },
+    {
+      "id": "V.5",
+      "word": "a temporary workaround",
+      "example": "Using a laptop is a temporary workaround",
+      "translation": "uma solução temporária para contornar o problema",
+      "text": "a temporary workaround. Using a laptop is a temporary workaround",
+      "imageKey": "./assets/cards/15.webp",
+      "imageAlt": "A customer completes the task on a laptop while the phone is still blocked"
+    },
+    {
+      "id": "V.6",
+      "word": "verify the fix",
+      "example": "Let’s verify the fix on the same phone",
+      "translation": "verificar a correção",
+      "text": "verify the fix. Let’s verify the fix on the same phone",
+      "imageKey": "./assets/cards/16.webp",
+      "imageAlt": "A QA colleague repeats a test and checks off a successful result"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "D.1",
+      "speaker": "Ruby",
+      "text": "I look after password reset. What did the two customers tell you?",
+      "translation": "Eu cuido da redefinição de senha. O que as duas clientes te contaram?"
+    },
+    {
+      "id": "D.2",
+      "speaker": "Niamh",
+      "text": "Both were using their phones. The first customer couldn’t send the link",
+      "translation": "As duas estavam usando o celular. A primeira não conseguiu enviar o link"
+    },
+    {
+      "id": "D.3",
+      "speaker": "Ruby",
+      "text": "Did the second customer get stuck at the same step?",
+      "translation": "A segunda cliente travou na mesma etapa?"
+    },
+    {
+      "id": "D.4",
+      "speaker": "Niamh",
+      "text": "I don’t know yet. She only said she’d entered her email",
+      "translation": "Ainda não sei. Ela só disse que tinha digitado o e-mail"
+    },
+    {
+      "id": "D.5",
+      "speaker": "Ruby",
+      "text": "I’ll keep the reports separate for now. Can you get the steps for the first one?",
+      "translation": "Vou manter os chamados separados por enquanto. Você pode descobrir os passos da primeira cliente?"
+    },
+    {
+      "id": "D.6",
+      "speaker": "Niamh",
+      "text": "Yes. I’ll call her and try it with her. I’ll send you an update afterwards",
+      "translation": "Sim. Vou ligar para ela e testar com ela. Depois te aviso"
+    }
+  ],
+  "guidedQuestions": [
+    {
+      "id": "D.Q.1",
+      "prompt": "What were both customers using?",
+      "hint": "Listen to Niamh’s first reply",
+      "answer": "Both customers were using their phones."
+    },
+    {
+      "id": "D.Q.2",
+      "prompt": "What was the last thing the second customer said she did?",
+      "hint": "Look at Niamh’s answer to Ruby’s question about the second customer",
+      "answer": "The second customer said she had entered her email address."
+    },
+    {
+      "id": "D.Q.3",
+      "prompt": "What will Niamh do before she sends an update?",
+      "hint": "Listen to the last two sentences. Who will she contact?",
+      "answer": "Niamh will call the first customer and try the steps with her."
+    }
+  ],
+  "listeningQuestions": [
+    {
+      "id": "N.Q.1",
+      "prompt": "Which phone and browser was the first customer using?",
+      "hint": "Listen for two names near the beginning",
+      "answer": "She was using Safari on an iPhone."
+    },
+    {
+      "id": "N.Q.2",
+      "prompt": "What happened when Niamh tried to scroll?",
+      "hint": "Listen just after “I tried scrolling”",
+      "answer": "The page didn’t move, so the keyboard still covered the button."
+    },
+    {
+      "id": "N.Q.3",
+      "prompt": "How did the customer manage to send the link?",
+      "hint": "What did she do just before she tapped the button?",
+      "answer": "She closed the keyboard and then tapped Send link."
+    }
+  ],
+  "listening": {
+    "id": "N.1",
+    "text": "I just spoke to the first customer. She’s on an iPhone, using Safari. We both tried the same thing. As soon as we typed an email address, the keyboard covered Send link. I tried scrolling, but the page didn’t move. When she closed the keyboard, she could tap the button and send the link"
+  },
+  "call": [
+    {
+      "id": "CALL.1",
+      "text": "I have the reset page open. What should I do first?",
+      "cue": "Guide Ruby to the failing step",
+      "hint": "Open … Type … Leave …",
+      "model": "Open the reset page in Safari on your iPhone. Type an email address and leave the keyboard open"
+    },
+    {
+      "id": "CALL.2",
+      "text": "I can see the keyboard. I still can’t reach Send link. What should happen when I scroll?",
+      "cue": "Compare what you expect with what Ruby sees",
+      "hint": "I’d expect …, but …",
+      "model": "I’d expect the form to scroll so you can reach Send link, but the page stays still"
+    },
+    {
+      "id": "CALL.3",
+      "text": "What should I tell support until we fix it?",
+      "cue": "Offer a temporary workaround",
+      "hint": "For now, the customer can …",
+      "model": "For now, the customer can close the keyboard, then tap Send link"
+    }
+  ],
+  "cards": [
+    {
+      "id": "support-card-1",
+      "word": "triage a ticket",
+      "translation": "fazer a triagem de um chamado",
+      "example": "Let’s triage the new tickets before we call anyone",
+      "exampleTranslation": "Vamos fazer a triagem dos novos chamados antes de ligar para alguém.",
+      "visualLabel": "triage a ticket",
+      "audioId": "HW.1.front",
+      "backAudioId": "HW.1.back"
+    },
+    {
+      "id": "support-card-2",
+      "word": "be locked out",
+      "translation": "estar sem conseguir acessar a conta",
+      "example": "I’m locked out of the portal",
+      "exampleTranslation": "Não consigo acessar o portal.",
+      "visualLabel": "be locked out",
+      "audioId": "HW.2.front",
+      "backAudioId": "HW.2.back"
+    },
+    {
+      "id": "support-card-3",
+      "word": "reset a password",
+      "translation": "redefinir uma senha",
+      "example": "I need to reset my password",
+      "exampleTranslation": "Preciso redefinir minha senha.",
+      "visualLabel": "reset a password",
+      "audioId": "HW.3.front",
+      "backAudioId": "HW.3.back"
+    },
+    {
+      "id": "support-card-4",
+      "word": "send a reset link",
+      "translation": "enviar um link de redefinição",
+      "example": "Tap here to send a reset link",
+      "exampleTranslation": "Toque aqui para enviar um link de redefinição.",
+      "visualLabel": "send a reset link",
+      "audioId": "HW.4.front",
+      "backAudioId": "HW.4.back"
+    },
+    {
+      "id": "support-card-5",
+      "word": "a dashboard heading",
+      "translation": "um título do painel",
+      "example": "The dashboard heading is off-centre",
+      "exampleTranslation": "O título do painel está desalinhado.",
+      "visualLabel": "a dashboard heading",
+      "audioId": "HW.5.front",
+      "backAudioId": "HW.5.back"
+    },
+    {
+      "id": "support-card-6",
+      "word": "customer impact",
+      "translation": "impacto para a cliente",
+      "example": "What’s the customer impact if the reset button is hidden?",
+      "exampleTranslation": "Qual é o impacto para a cliente se o botão de redefinição estiver escondido?",
+      "visualLabel": "customer impact",
+      "audioId": "HW.6.front",
+      "backAudioId": "HW.6.back"
+    },
+    {
+      "id": "support-card-7",
+      "word": "reproduce the issue",
+      "translation": "reproduzir o problema",
+      "example": "I can reproduce the issue on the same phone",
+      "exampleTranslation": "Consigo reproduzir o problema no mesmo telefone.",
+      "visualLabel": "reproduce the issue",
+      "audioId": "HW.7.front",
+      "backAudioId": "HW.7.back"
+    },
+    {
+      "id": "support-card-8",
+      "word": "walk someone through the steps",
+      "translation": "orientar alguém passo a passo",
+      "example": "Can you walk me through the steps on your phone?",
+      "exampleTranslation": "Pode me orientar pelos passos no seu celular?",
+      "visualLabel": "walk someone through the steps",
+      "audioId": "HW.8.front",
+      "backAudioId": "HW.8.back"
+    },
+    {
+      "id": "support-card-9",
+      "word": "the email field",
+      "translation": "o campo de e-mail",
+      "example": "Type your address in the email field",
+      "exampleTranslation": "Digite seu endereço no campo de e-mail.",
+      "visualLabel": "the email field",
+      "audioId": "HW.9.front",
+      "backAudioId": "HW.9.back"
+    },
+    {
+      "id": "support-card-10",
+      "word": "the on-screen keyboard",
+      "translation": "o teclado na tela",
+      "example": "The on-screen keyboard covers the button",
+      "exampleTranslation": "O teclado na tela cobre o botão.",
+      "visualLabel": "the on-screen keyboard",
+      "audioId": "HW.10.front",
+      "backAudioId": "HW.10.back"
+    },
+    {
+      "id": "support-card-11",
+      "word": "scroll down",
+      "translation": "rolar para baixo",
+      "example": "Scroll down until you can see Send link",
+      "exampleTranslation": "Role para baixo até enxergar Send link.",
+      "visualLabel": "scroll down",
+      "audioId": "HW.11.front",
+      "backAudioId": "HW.11.back"
+    },
+    {
+      "id": "support-card-12",
+      "word": "keep the keyboard open",
+      "translation": "manter o teclado aberto",
+      "example": "Keep the keyboard open while you test it",
+      "exampleTranslation": "Mantenha o teclado aberto durante o teste.",
+      "visualLabel": "keep the keyboard open",
+      "audioId": "HW.12.front",
+      "backAudioId": "HW.12.back"
+    },
+    {
+      "id": "support-card-13",
+      "word": "expected behaviour",
+      "translation": "comportamento esperado",
+      "example": "The expected behaviour is that the form scrolls",
+      "exampleTranslation": "O comportamento esperado é que o formulário role.",
+      "visualLabel": "expected behaviour",
+      "audioId": "HW.13.front",
+      "backAudioId": "HW.13.back"
+    },
+    {
+      "id": "support-card-14",
+      "word": "actual behaviour",
+      "translation": "comportamento observado",
+      "example": "The actual behaviour is that the page stays still",
+      "exampleTranslation": "O que ocorre na prática é que a página fica parada.",
+      "visualLabel": "actual behaviour",
+      "audioId": "HW.14.front",
+      "backAudioId": "HW.14.back"
+    },
+    {
+      "id": "support-card-15",
+      "word": "a temporary workaround",
+      "translation": "uma solução temporária para contornar o problema",
+      "example": "Closing the keyboard is a temporary workaround",
+      "exampleTranslation": "Fechar o teclado é uma solução temporária.",
+      "visualLabel": "a temporary workaround",
+      "audioId": "HW.15.front",
+      "backAudioId": "HW.15.back"
+    },
+    {
+      "id": "support-card-16",
+      "word": "verify the fix",
+      "translation": "verificar a correção",
+      "example": "Can you verify the fix on the same phone?",
+      "exampleTranslation": "Você pode verificar a correção no mesmo telefone?",
+      "visualLabel": "verify the fix",
+      "audioId": "HW.16.front",
+      "backAudioId": "HW.16.back"
+    },
+    {
+      "id": "support-card-17",
+      "word": "a confirmation message",
+      "translation": "uma mensagem de confirmação",
+      "example": "A confirmation message appeared after I tapped the button",
+      "exampleTranslation": "Uma mensagem de confirmação apareceu depois que toquei em Send link.",
+      "visualLabel": "a confirmation message",
+      "audioId": "HW.17.front",
+      "backAudioId": "HW.17.back"
+    },
+    {
+      "id": "support-card-18",
+      "word": "follow up with a customer",
+      "translation": "retomar o contato com uma cliente",
+      "example": "I’ll follow up with the second customer tomorrow",
+      "exampleTranslation": "Vou retomar o contato com a segunda cliente amanhã.",
+      "visualLabel": "follow up with a customer",
+      "audioId": "HW.18.front",
+      "backAudioId": "HW.18.back"
+    },
+    {
+      "id": "support-card-19",
+      "word": "leave a ticket open",
+      "translation": "deixar um chamado em aberto",
+      "example": "Let’s leave this ticket open until the customer replies",
+      "exampleTranslation": "Vamos deixar esse chamado aberto até a cliente responder.",
+      "visualLabel": "leave a ticket open",
+      "audioId": "HW.19.front",
+      "backAudioId": "HW.19.back"
+    },
+    {
+      "id": "support-card-20",
+      "word": "hand over a shift",
+      "translation": "passar o plantão",
+      "example": "I’ll hand over my shift to the evening team",
+      "exampleTranslation": "Vou passar o plantão para a equipe da noite.",
+      "visualLabel": "hand over a shift",
+      "audioId": "HW.20.front",
+      "backAudioId": "HW.20.back"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "SH.1",
+      "speakerId": "niamh",
+      "displayText": "What did you see after you typed your email?",
+      "translation": "O que apareceu depois que você digitou o e-mail?"
+    },
+    {
+      "id": "SH.2",
+      "speakerId": "ruby",
+      "displayText": "Can you leave the keyboard open while you scroll?",
+      "translation": "Você consegue manter o teclado aberto enquanto rola a página?"
+    },
+    {
+      "id": "SH.3",
+      "speakerId": "niamh",
+      "displayText": "I can reproduce the issue in Safari on the iPhone",
+      "translation": "Consigo reproduzir o problema no Safari do iPhone"
+    },
+    {
+      "id": "SH.4",
+      "speakerId": "ruby",
+      "displayText": "Let’s try the same steps again with the fix",
+      "translation": "Vamos repetir os mesmos passos com a correção"
+    },
+    {
+      "id": "SH.5",
+      "speakerId": "niamh",
+      "displayText": "I tapped Send link and saw the confirmation message",
+      "translation": "Toquei em Send link e vi a mensagem de confirmação"
+    },
+    {
+      "id": "SH.6",
+      "speakerId": "ruby",
+      "displayText": "Could you take the dashboard heading ticket?",
+      "translation": "Você poderia assumir o chamado do título do painel?"
+    }
+  ],
+  "video": {
+    "title": "Watch and answer",
+    "instruction": "Watch how the presenter records a sequence, then explain a short flow to a colleague",
+    "video": {
+      "videoId": "rMUayh1QPYs",
+      "startSeconds": 17,
+      "endSeconds": 69,
+      "title": "Record and replay user flow",
+      "credit": "Chrome for Developers"
+    },
+    "items": [
+      {
+        "id": "VID.Q.1",
+        "prompt": "What does she add to the order before checkout?",
+        "hint": "Watch the two drinks she chooses",
+        "answer": "She adds a cappuccino and an Americano before she checks out"
+      },
+      {
+        "id": "VID.Q.2",
+        "prompt": "What does the Recorder panel show as she uses the site?",
+        "hint": "Watch the panel as she clicks",
+        "answer": "It shows her interactions as they happen"
+      },
+      {
+        "id": "VID.Q.3",
+        "prompt": "What can she change about the network when she replays the flow?",
+        "hint": "Listen to the last few seconds",
+        "answer": "She can simulate a slow connection"
+      },
+      {
+        "id": "VID.Q.4",
+        "prompt": "How would you help a colleague reproduce a checkout problem?",
+        "hint": "Give the steps and one condition to try",
+        "answer": "Example: Add the two drinks, go to checkout and try it again on a slow connection. When does the page stop responding?"
+      }
+    ]
+  }
+}

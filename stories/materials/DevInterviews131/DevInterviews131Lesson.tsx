@@ -9,7 +9,7 @@ import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
-import { LessonHomeworkGallery } from '../shared/LessonHomeworkGallery'
+import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'
 import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
@@ -167,7 +167,6 @@ export function DevInterviews131Lesson({
             <ExercisePanel
               variant="monitor"
               title="Customer portal · Login reference"
-              screenAspectRatio={4 / 3}
             >
               <LoginDemoScreen />
             </ExercisePanel>
@@ -255,24 +254,19 @@ export function DevInterviews131Lesson({
       id: 'homework',
       label: 'Class complete — your interview practice',
       content: (
-        <SlidePage
-          eyebrow="After class"
+        <LessonHomeworkClosing
           title="Class complete — your interview practice"
           instruction="Review twenty interview expressions, practise six useful phrases and send your teacher a short project introduction"
-          columns={3}
-          density="compact"
-        >
-          <LessonHomeworkGallery
-            materialKey={source.materialKey}
-            active={pageId === 'homework'}
-          />
-        </SlidePage>
+          materialKey={source.materialKey}
+          active={pageId === 'homework'}
+        />
       ),
     },
   ]
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={source.materialKey}
         label="B1 / B2 · Developer English · Interviews"
         pageId={pageId}
         onPageChange={setPageId}

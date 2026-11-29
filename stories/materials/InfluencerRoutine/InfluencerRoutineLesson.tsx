@@ -253,6 +253,7 @@ export function InfluencerRoutineLesson({
   return (
     <Shell.Stage>
       <MaterialSlideDeck
+        materialKey={source.materialKey}
         label={`A2 / B1 · ${source.title}`}
         pageId={pageId}
         onPageChange={setPageId}

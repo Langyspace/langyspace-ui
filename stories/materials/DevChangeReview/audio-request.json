@@ -1,0 +1,367 @@
+[
+  {
+    "id": "V.0",
+    "text": "open a pull request. I’ll open a pull request and ask you to review it",
+    "speaker": "Kim"
+  },
+  {
+    "id": "V.1",
+    "text": "walk someone through a change. Could you walk me through the change?",
+    "speaker": "Kim"
+  },
+  {
+    "id": "V.2",
+    "text": "an edge case. What if someone searches for spaces only? That’s an edge case",
+    "speaker": "Kim"
+  },
+  {
+    "id": "V.3",
+    "text": "test coverage. We have test coverage for a valid email. What about a blank one?",
+    "speaker": "Kim"
+  },
+  {
+    "id": "V.4",
+    "text": "request changes. I’d request changes because this link takes people to the wrong page",
+    "speaker": "Kim"
+  },
+  {
+    "id": "V.5",
+    "text": "approve a change. The link opens the right page now. I’m ready to approve the change",
+    "speaker": "Kim"
+  },
+  {
+    "id": "D.1",
+    "text": "Could you walk me through what happens when I click Create account?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "D.2",
+    "text": "Sure. The button turns off while the form is sending, so a second click won’t send another request",
+    "speaker": "Owen"
+  },
+  {
+    "id": "D.3",
+    "text": "How do I know the signup worked?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "D.4",
+    "text": "You’ll see the welcome screen as soon as the server confirms the account",
+    "speaker": "Owen"
+  },
+  {
+    "id": "D.5",
+    "text": "Which part did you test?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "D.6",
+    "text": "I tested a successful signup. The test checks that the welcome screen appears",
+    "speaker": "Owen"
+  },
+  {
+    "id": "N.1",
+    "text": "Hey! QA has time for one check on the test phone before lunch. Could you send me the steps and what the person should see? I’ll pass them on. I need your note by eleven thirty",
+    "speaker": "Priya"
+  },
+  {
+    "id": "A.1",
+    "text": "Here’s the signup issue. What would you like to know?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "A.2",
+    "text": "We saw two requests on a slow connection. I don’t know if the customer ended up with two accounts",
+    "speaker": "Owen"
+  },
+  {
+    "id": "C.1",
+    "text": "Can someone who gets the error actually do what the message says?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "C.2",
+    "text": "The request has finished. What would you expect to be able to do now?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "R.1",
+    "text": "Would you merge this version? What makes you say that?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "R.2",
+    "text": "What about changing the name to isSubmitting?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "R.3",
+    "text": "QA has one check before lunch. Which sequence should they run?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "P.1",
+    "text": "We only use this once. What do we gain by moving it?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "P.2",
+    "text": "What would the next developer understand faster?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "P.3",
+    "text": "What should I look for in your next update?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "P.2.undo",
+    "text": "When would it be worth introducing the helper?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "P.2.clarify",
+    "text": "I had to open it to see how it handles spaces. What would make that clearer?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "F.1",
+    "text": "Can we merge it now? What changed your mind, or what evidence do you still need?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "SH.1",
+    "text": "Could you walk me through the change?",
+    "speaker": "Kim"
+  },
+  {
+    "id": "SH.2",
+    "text": "What happens if the first request fails?",
+    "speaker": "Priya"
+  },
+  {
+    "id": "SH.3",
+    "text": "Could we cover that case in a test?",
+    "speaker": "Kim"
+  },
+  {
+    "id": "SH.4",
+    "text": "I’d treat the name as an optional suggestion",
+    "speaker": "Kim"
+  },
+  {
+    "id": "SH.5",
+    "text": "What would be clearer at the call site?",
+    "speaker": "Owen"
+  },
+  {
+    "id": "SH.6",
+    "text": "I’ll keep the check in the form for now",
+    "speaker": "Kim"
+  },
+  {
+    "id": "SH.7",
+    "text": "The retry works now, so I’m happy to approve",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.0.front",
+    "text": "open a pull request",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.0.back",
+    "text": "I’ll open a pull request for the signup change",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.1.front",
+    "text": "review a change",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.1.back",
+    "text": "Could you review this change before lunch?",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.2.front",
+    "text": "walk someone through a change",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.2.back",
+    "text": "Let me walk you through what happens after you click",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.3.front",
+    "text": "the author",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.3.back",
+    "text": "Owen is the author of this pull request",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.4.front",
+    "text": "the reviewer",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.4.back",
+    "text": "The reviewer spotted a problem after a failed request",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.5.front",
+    "text": "a code diff",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.5.back",
+    "text": "The diff shows where Owen moved that line",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.6.front",
+    "text": "an edge case",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.6.back",
+    "text": "An email field filled with spaces is an edge case worth testing",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.7.front",
+    "text": "test coverage",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.7.back",
+    "text": "We have test coverage for signup, but what about retries?",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.8.front",
+    "text": "a failing test",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.8.back",
+    "text": "The failing test showed that the button stayed disabled",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.9.front",
+    "text": "a duplicate request",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.9.back",
+    "text": "A second click used to send a duplicate request",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.10.front",
+    "text": "retry a request",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.10.back",
+    "text": "The customer should be able to retry the request",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.11.front",
+    "text": "a disabled button",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.11.back",
+    "text": "A disabled button can’t be pressed",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.12.front",
+    "text": "a successful response",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.12.back",
+    "text": "The welcome screen appears after a successful response",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.13.front",
+    "text": "an error message",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.13.back",
+    "text": "The error message says to try again",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.14.front",
+    "text": "request changes",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.14.back",
+    "text": "I’ll request changes so we fix the retry first",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.15.front",
+    "text": "an optional suggestion",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.15.back",
+    "text": "The new variable name is an optional suggestion",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.16.front",
+    "text": "a helper function",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.16.back",
+    "text": "The helper function checks whether the field is blank",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.17.front",
+    "text": "a call site",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.17.back",
+    "text": "At the call site, the name tells me what we’re checking",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.18.front",
+    "text": "address a comment",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.18.back",
+    "text": "I’ll address your comment by adding a retry test",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.19.front",
+    "text": "approve a change",
+    "speaker": "Kim"
+  },
+  {
+    "id": "HW.19.back",
+    "text": "I’ll approve the change now that both checks pass",
+    "speaker": "Kim"
+  }
+]

@@ -1,0 +1,209 @@
+{
+  "pages": [
+    {
+      "title": "Your one-on-one with your manager",
+      "instruction": "Talk about your first few weeks and decide what you’d like to do next"
+    },
+    {
+      "title": "Name the pictures",
+      "instruction": "Look at six moments at work. How would you describe each one in a one-on-one?"
+    },
+    {
+      "title": "Listen and answer",
+      "instruction": "Listen to Kim’s message and find out what to bring to your meeting"
+    },
+    {
+      "title": "Pick a contribution you can explain",
+      "instruction": "You have time to bring one work sample. Which would you choose, and what claim does it support?"
+    },
+    {
+      "title": "Practise the conversation",
+      "instruction": "You’re Owen and Teacher is Kim. Practise together, swap roles, then answer the questions"
+    },
+    {
+      "title": "Tell Kim how work feels so far",
+      "instruction": "Tell Kim what it’s like to work at this company. What’s going well, and what would you change?"
+    },
+    {
+      "title": "Talk through your performance",
+      "instruction": "Hear Kim’s feedback, ask for an example and decide what you’d do next time"
+    },
+    {
+      "title": "Give feedback to your manager",
+      "instruction": "Tell Kim how a team decision affected your work and ask for one change"
+    },
+    {
+      "title": "Agree on your next step",
+      "instruction": "Choose something you want to take on and agree on support and a check-in date"
+    },
+    {
+      "title": "Watch and answer",
+      "instruction": "Listen for the role Suzi wants, the feedback she asks for and what they agree to do"
+    },
+    {
+      "title": "Have a free conversation",
+      "instruction": "If you had half an hour with your manager tomorrow, what would you want to talk about first?"
+    },
+    {
+      "title": "Class complete — your homework",
+      "instruction": "Review the expressions, practise asking for feedback and send your teacher a follow-up of up to a minute"
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "V.1",
+      "word": "settle in",
+      "translation": "se ambientar",
+      "example": "I’m starting to settle in"
+    },
+    {
+      "id": "V.2",
+      "word": "a contribution",
+      "translation": "uma contribuição",
+      "example": "One contribution I’m proud of is spotting a gap in our tests"
+    },
+    {
+      "id": "V.3",
+      "word": "take ownership",
+      "translation": "assumir a responsabilidade",
+      "example": "I’d like to take ownership of the next support shift"
+    },
+    {
+      "id": "V.4",
+      "word": "workload",
+      "translation": "carga de trabalho",
+      "example": "My workload is manageable until urgent requests come in"
+    },
+    {
+      "id": "V.5",
+      "word": "room for improvement",
+      "translation": "espaço para melhorar",
+      "example": "There’s room for improvement in how I share updates"
+    },
+    {
+      "id": "V.6",
+      "word": "follow up",
+      "translation": "retomar um assunto",
+      "example": "Could we follow up on this in two weeks?"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "D.1",
+      "speaker": "Kim",
+      "text": "How have your first few weeks working on the portal been?",
+      "translation": "Como têm sido suas primeiras semanas no portal?"
+    },
+    {
+      "id": "D.2",
+      "speaker": "Owen",
+      "text": "Pretty good. I like reviewing changes together. I’d fixed the double-click issue on the signup form",
+      "translation": "Muito boas. Gosto de revisar as mudanças em conjunto. Eu tinha corrigido o problema do duplo clique no cadastro"
+    },
+    {
+      "id": "D.3",
+      "speaker": "Kim",
+      "text": "What did your teammate ask you to check during the review?",
+      "translation": "O que sua colega pediu que você verificasse durante a revisão?"
+    },
+    {
+      "id": "D.4",
+      "speaker": "Owen",
+      "text": "Whether someone could try again after an error. That’s when I noticed the button was still disabled",
+      "translation": "Se seria possível tentar de novo depois de um erro. Foi aí que percebi que o botão continuava desativado"
+    },
+    {
+      "id": "D.5",
+      "speaker": "Kim",
+      "text": "Their question was helpful. One thing you could do earlier is test how someone gets back on track",
+      "translation": "A pergunta dela ajudou. Algo que você poderia testar mais cedo é como a pessoa consegue continuar depois de um erro"
+    },
+    {
+      "id": "D.6",
+      "speaker": "Owen",
+      "text": "That makes sense. Next time I’ll try the form again after a failed request before I ask for a review",
+      "translation": "Faz sentido. Da próxima vez vou tentar enviar o formulário outra vez depois de uma falha, antes de pedir revisão"
+    }
+  ],
+  "note": {
+    "id": "N.1",
+    "text": "Hey, I’ve put half an hour on the calendar for tomorrow. I’d love to hear how you’re finding the team so far. Could you bring one piece of work you’re proud of? I’d also like to hear about something I could do to make your week easier. We can choose a next step together."
+  },
+  "noteQuestions": [
+    {
+      "id": "note.q1",
+      "prompt": "How long have they got for the meeting?",
+      "hint": "Listen for the calendar detail",
+      "answer": "They’ve got half an hour"
+    },
+    {
+      "id": "note.q2",
+      "prompt": "What kind of work does Kim want to hear about?",
+      "hint": "Think of the example she asks you to bring",
+      "answer": "She wants to hear about one piece of work you’re proud of"
+    },
+    {
+      "id": "note.q3",
+      "prompt": "What would Kim like to hear about her own role?",
+      "hint": "Listen for what could make your week easier",
+      "answer": "She’d like to know what she could do to make your week easier"
+    }
+  ],
+  "dialogueQuestions": [
+    {
+      "id": "dialogue.q1",
+      "prompt": "What does Owen like about working on this team?",
+      "hint": "Listen to his first answer",
+      "answer": "He likes reviewing changes together"
+    },
+    {
+      "id": "dialogue.q2",
+      "prompt": "What problem did the review help Owen notice?",
+      "hint": "What happened to the button after an error?",
+      "answer": "The button stayed disabled, so the person couldn’t try again"
+    },
+    {
+      "id": "dialogue.q3",
+      "prompt": "What will Owen try before he asks for another review?",
+      "hint": "Listen to his plan after an error",
+      "answer": "He’ll try submitting the form again after a failed request"
+    }
+  ],
+  "video": {
+    "title": "Watch and answer",
+    "instruction": "Listen for the role Suzi wants, the feedback she asks for and what they agree to do",
+    "video": {
+      "videoId": "X1CqH-aYQQQ",
+      "startSeconds": 3,
+      "endSeconds": 72,
+      "title": "Employee Giving Feedback to Supervisor",
+      "credit": "Xenium HR"
+    },
+    "items": [
+      {
+        "id": "video.q1",
+        "prompt": "What kind of role does Suzi want?",
+        "hint": "Listen for who she’d like to lead",
+        "answer": "She wants to move into a role where she leads people"
+      },
+      {
+        "id": "video.q2",
+        "prompt": "What does she want her supervisor’s feedback on?",
+        "hint": "Listen for knowledge, skills and experience",
+        "answer": "She asks what knowledge, skills or experience she needs to develop"
+      },
+      {
+        "id": "video.q3",
+        "prompt": "What do they agree to do in their next one-on-ones?",
+        "hint": "Notice what they’ll set aside time for",
+        "answer": "They agree to set aside time in their next one-on-ones to build a plan"
+      },
+      {
+        "id": "video.q4",
+        "prompt": "Suzi asks what she needs to develop. What would you ask to prepare for a role you want?",
+        "hint": "Choose a responsibility, ask about a skill and suggest a follow-up",
+        "answer": "Example: I’d like to lead a release. Which skill should I practise first? Could we check in after the next release?"
+      }
+    ]
+  }
+}
