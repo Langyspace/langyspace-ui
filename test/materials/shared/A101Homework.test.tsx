@@ -57,6 +57,6 @@ it('keeps the six existing introduction shadowing phrases and the teacher voice-
     ).toBeDefined()
   }
   expect(prepared.data.voice.prompt).toBe(
-    'Send me a voice note with your name, where you’re from and how you feel',
+    'Send me a voice note introducing yourself',
   )
 })

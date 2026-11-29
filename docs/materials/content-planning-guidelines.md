@@ -30,6 +30,13 @@ Antes de dar uma prática oral por pronta, imagine duas respostas diferentes à 
 
 Os exemplos orientam a autoria. Na tela da aluna entram apenas a situação e a fala úteis naquele momento.
 
+## Missões de exposição ao inglês — 28/11/2026
+
+- Nas aulas escolhidas da trilha principal, a missão substitui o último slide de dever na apresentação. A conversa livre vem imediatamente antes. Exercícios já cadastrados continuam disponíveis no portal do aluno, e as demais aulas usam o encerramento habitual.
+- Usar a grade de duas colunas. À esquerda ficam o cabeçalho padrão com estrela, título e subtítulo. Quando a missão pede uma sequência, apresentar os passos numa lista numerada com a aparência dos cards do material. À direita fica uma ilustração com o celular integrado à situação. Quando o serviço faz parte da missão, identificá-lo dentro da tela do aparelho ilustrado. Em telas estreitas, a instrução vem primeiro.
+- Quando os detalhes de um aplicativo ajudam a entender a missão, reutilizar o frame ilustrado de celular e compor a tela com texto e elementos nativos na escala do aparelho. No A1.01, a página de vídeo usa a miniatura horizontal da Kim, barra de progresso e identificação do canal dentro da mesma tela.
+- Propor uma ação prática para depois da aula, adequada ao nível e ligada ao tema. O slide é estático e a professora pode retomar a experiência na aula seguinte.
+
 ## Cenas como base da conversa, do A1 ao C1 — revisão159
 
 - Procurar nas missões em fichas de texto uma oportunidade de representar uma situação observável. A imagem precisa fornecer evidências ou escolhas para a conversa; não basta ilustrar o título. Preservar textos, gráficos, áudio e fontes quando forem indispensáveis ao raciocínio.
@@ -38,6 +45,8 @@ Os exemplos orientam a autoria. Na tela da aluna entram apenas a situação e a 
 - A cena deve fazer sentido antes de abrir qualquer ponto. A professora usa poucos cliques para destacar o que foi dito ou consultar um fato. Dica/modelo são opcionais e não alteram o tamanho da imagem; nunca exigir abrir todos os alvos para descobrir a tarefa.
 - Em níveis altos, separar fato observado, informação fornecida e interpretação. Profissão, intenção, estado técnico, disponibilidade, acesso financeiro e certeza não podem ser deduzidos só de aparência ou expressão facial. Hipóteses e soluções razoáveis podem variar; não criar gabarito secreto.
 - Na ficha, manter a evidência necessária visível quando a dica ou o modelo aparecerem. Só o apoio de linguagem é substituído a cada clique. Se a cena revelar uma experiência que chega pelo áudio, colocá-la depois da escuta; não antecipar a informação para facilitar a nova composição visual.
+- Ao retomar uma cena depois da escuta, reutilizar a arte e as mesmas áreas selecionáveis, atualizando os fatos nativos da atividade. Distinguir pedido, estimativa, oferta e confirmação; uma imagem do aparelho ou de um quarto não comprova teste concluído, disponibilidade ou silêncio. Nas fichas anteriores à escuta, preservar as incertezas que a mensagem ainda vai resolver.
+- Comparações mantêm as duas imagens visíveis com legendas nativas curtas. Não repetir abaixo os fatos da primeira opção que já aparecem na sua legenda. Uma ilustração de fila/multidão representa um momento do cenário, não substitui dados medidos, não prova falta de serviço nem sustenta sozinha uma previsão; conservar gráficos e fontes quando forem a evidência do argumento.
 - O [mapa de oportunidades159](expansao-cenas-interativas159.md) propõe encaixes nas aulas existentes; ele é planejamento, não comprovação de implementação ou publicação.
 
 ## Cenas de compras — revisão157

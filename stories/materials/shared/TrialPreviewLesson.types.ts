@@ -30,6 +30,13 @@ export interface TrialPreviewLessonProps {
   }
   dialogue: TrialPreviewDialogue
   recordings: readonly PreparedRecording[]
+  speakingTask?: {
+    id: string
+    title: string
+    instruction: string
+    mediaAspectRatio: number
+    content: ReactNode
+  }
   freeConversationInstruction: string
   video?: MaterialVideoPageContent
 }

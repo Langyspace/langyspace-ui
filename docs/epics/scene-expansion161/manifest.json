@@ -1,0 +1,116 @@
+{
+  "baseCommit": "dd0e37bb1fe0e9fc31fbdba05445a16f514558f3",
+  "generationCalls": 4,
+  "newImages": [
+    {
+      "key": "b2-06",
+      "file": "stories/materials/Course/assets/b2-06-scene161.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a21c52-33fc-7d91-a43d-3fc4cda527c3/exec-dd2a9712-4f27-46ab-8bf6-5d4936c91e9a.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "396723f6c47821bacca7ea262c59331d43b0a0feac65b0fa5b739faba9e5740d",
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy; no crop or semantic edit",
+      "promptSha256": "24c47ece0996fc340df54f7addcd54072563c502f058b280f85c4b64c43231b4",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    },
+    {
+      "key": "c1-04",
+      "file": "stories/materials/Course/assets/c1-04-scene161.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a21c52-33fc-7d91-a43d-3fc4cda527c3/exec-31baa060-a747-4e7e-9b4c-2bee930f1917.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "5afc817ffd72bf659aabba73489a5a49092677107bb6c45ec3d1c6c25bfeee19",
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy; no crop or semantic edit",
+      "promptSha256": "9fb5b4286648fcf7caf1c483a291d27f7f7867279e716298fff72d4e8fc4001d",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    },
+    {
+      "key": "a1-08",
+      "file": "stories/materials/Course/assets/a1-08-scene161.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a21c52-33fc-7d91-a43d-3fc4cda527c3/exec-20615aeb-9904-452f-8b12-aaa2627eae3b.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "2b2726cfcf24b60f65ab913063ddb8c97cbceca9959ff20370ea09601160bf72",
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy; no crop or semantic edit",
+      "promptSha256": "a89c2b28924fdbe37e4cf3f67497b459b26c54d693c43db8a78400f94e6b0a99",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    },
+    {
+      "key": "b2-10",
+      "file": "stories/materials/Course/assets/b2-10-scene161.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a21c52-33fc-7d91-a43d-3fc4cda527c3/exec-6e083505-39d1-4664-b709-6f9205686ff9.png",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "e4d04c22aee52bee56a1e9a6a3d1af4514c5ace726623bdb0ded328746a43b96",
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy; no crop or semantic edit",
+      "promptSha256": "a09c62b12f7114e24f583c0a3a148ef411871c12a09f2d9f72f0875e7ed6b28a",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    }
+  ],
+  "changes": [
+    {
+      "key": "b2-06",
+      "pages": [
+        "s_mission",
+        "s_reply"
+      ],
+      "newImage": "b2-06-scene161",
+      "audioFilesChanged": 0
+    },
+    {
+      "key": "c1-04",
+      "pages": [
+        "s_mission",
+        "s_reply"
+      ],
+      "newImage": "c1-04-scene161",
+      "audioFilesChanged": 0
+    },
+    {
+      "key": "a1-08",
+      "pages": [
+        "s_mission"
+      ],
+      "newImage": "a1-08-scene161",
+      "audioFilesChanged": 0
+    },
+    {
+      "key": "b2-10",
+      "pages": [
+        "s_mission",
+        "s_reply"
+      ],
+      "newImage": "b2-10-scene161",
+      "audioFilesChanged": 0
+    }
+  ],
+  "sourceAudioPreserved": true,
+  "knownCompositionLimits": [
+    "Repair: heads higher than brief; popovers target the foreground objects, not the faces",
+    "Home: lower legs extend beyond bottom edge; faces, hands, headphones and doorway remain visible",
+    "A1 hotel: cutaway is a roleplay composition, not a literal hotel floor plan",
+    "B2 hotel: suitcase reaches lower edge; both room doors and the lift remain visible"
+  ],
+  "publication": "none",
+  "visualGateReview": "pending human"
+}

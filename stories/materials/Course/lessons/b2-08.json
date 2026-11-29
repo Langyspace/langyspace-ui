@@ -400,8 +400,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Find a place that meets the brief",
-      "instruction": "Compare the apartments and recommend a work-friendly place with a total cost below $1,000",
+      "title": "Recommend an apartment to view",
+      "instruction": "I work from home two days a week. Recommend a place under $1,000 a month in total and ask what still needs checking",
       "minutes": 4,
       "eyebrow": "Speaking task"
     },
@@ -445,8 +445,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Revise the recommendation. Use the message to update your response and agree on the next step",
+      "title": "Agree on the next viewing",
+      "instruction": "C now totals $1,100. Recommend A or B, ask which trade-off I can accept and agree on one condition for moving forward",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -512,8 +512,8 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "choices",
-      "title": "Work area required · total budget below $1,000",
+      "type": "comparison",
+      "title": "Three apartments for a renter who works from home",
       "options": [
         {
           "id": "A",
@@ -521,13 +521,18 @@
           "facts": [
             {
               "id": "0",
-              "label": "Rent",
-              "value": "$900 · total stated"
+              "label": "Monthly total",
+              "value": "$900"
             },
             {
               "id": "1",
-              "label": "Location",
-              "value": "Near the metro"
+              "label": "Metro",
+              "value": "Nearby"
+            },
+            {
+              "id": "2",
+              "label": "Workspace",
+              "value": "Compact work corner"
             }
           ],
           "pictures": [
@@ -544,13 +549,18 @@
           "facts": [
             {
               "id": "0",
-              "label": "Rent",
-              "value": "$850 · total stated"
+              "label": "Monthly total",
+              "value": "$850"
             },
             {
               "id": "1",
-              "label": "Location",
-              "value": "Twenty-minute walk to metro"
+              "label": "Metro",
+              "value": "20 min on foot"
+            },
+            {
+              "id": "2",
+              "label": "Workspace",
+              "value": "Separate room"
             }
           ],
           "pictures": [
@@ -568,12 +578,17 @@
             {
               "id": "0",
               "label": "Rent",
-              "value": "$950 · fee not yet confirmed"
+              "value": "$950 · fee unconfirmed"
             },
             {
               "id": "1",
-              "label": "Location",
-              "value": "Ten-minute walk to metro"
+              "label": "Metro",
+              "value": "10 min on foot"
+            },
+            {
+              "id": "2",
+              "label": "Features",
+              "value": "Balcony and work corner"
             }
           ],
           "pictures": [
@@ -588,18 +603,18 @@
       "questions": [
         {
           "id": "home",
-          "prompt": "Which apartment would you investigate first?",
-          "hint": "I’d investigate …, which …"
+          "prompt": "Which place would you shortlist for me, and why?",
+          "hint": "I’d shortlist …, which …"
         },
         {
           "id": "@s_mission.q98.2",
-          "prompt": "What compromise would that choice involve?",
-          "hint": "Although …, it …"
+          "prompt": "What trade-off would you ask me to accept?",
+          "hint": "Would you trade … for …?"
         },
         {
           "id": "@s_mission.q98.3",
-          "prompt": "What must be checked before a final recommendation?",
-          "hint": "Before deciding, I’d confirm …"
+          "prompt": "What would you ask the landlord before ruling C in or out?",
+          "hint": "Is … included in the advertised rent?"
         }
       ],
       "questionPurpose": "response",
@@ -611,8 +626,8 @@
       }
     },
     "s_reply": {
-      "type": "choices",
-      "title": "C now costs $1,100 · A and B unchanged",
+      "type": "comparison",
+      "title": "The two apartments within the budget after the fee update",
       "options": [
         {
           "id": "A",
@@ -620,13 +635,18 @@
           "facts": [
             {
               "id": "0",
-              "label": "Rent",
-              "value": "$900 · total stated"
+              "label": "Monthly total",
+              "value": "$900"
             },
             {
               "id": "1",
-              "label": "Location",
-              "value": "Near the metro"
+              "label": "Metro",
+              "value": "Nearby"
+            },
+            {
+              "id": "2",
+              "label": "Workspace",
+              "value": "Compact work corner"
             }
           ],
           "pictures": [
@@ -643,13 +663,18 @@
           "facts": [
             {
               "id": "0",
-              "label": "Rent",
-              "value": "$850 · total stated"
+              "label": "Monthly total",
+              "value": "$850"
             },
             {
               "id": "1",
-              "label": "Location",
-              "value": "Twenty-minute walk to metro"
+              "label": "Metro",
+              "value": "20 min on foot"
+            },
+            {
+              "id": "2",
+              "label": "Workspace",
+              "value": "Separate room"
             }
           ],
           "pictures": [
@@ -664,18 +689,18 @@
       "questions": [
         {
           "id": "revised",
-          "prompt": "How would you explain removing C from consideration?",
+          "prompt": "Why does C drop off the shortlist?",
           "hint": "C, which …, now exceeds …"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "Which remaining trade-off matters most?",
-          "hint": "The key trade-off is … versus …"
+          "prompt": "Which trade-off would you ask me to make?",
+          "hint": "Would you accept … in exchange for …?"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What would you check at the viewing?",
-          "hint": "I’d check whether … would be suitable for …"
+          "prompt": "What condition would you agree before moving forward?",
+          "hint": "I’d proceed with … provided that …"
         }
       ],
       "questionPurpose": "response",
@@ -684,8 +709,7 @@
         "columns": 3,
         "rows": 1,
         "sourceAspectRatio": 3
-      },
-      "referenceLabel": "C now costs $1,100 · A and B unchanged"
+      }
     },
     "s_personal": {
       "type": "comparison",

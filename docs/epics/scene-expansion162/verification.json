@@ -1,0 +1,83 @@
+{
+  "baseCommit": "e7083897a85fbaebdacc0718eb0c78253c59da15",
+  "authorship": [
+    {
+      "lesson": "a1-10",
+      "page": "s_mission",
+      "idsOrderPreserved": true,
+      "otherContentPreserved": true
+    },
+    {
+      "lesson": "a2-05",
+      "page": "s_mission",
+      "idsOrderPreserved": true,
+      "otherContentPreserved": true
+    },
+    {
+      "lesson": "c1-09",
+      "page": "s_reply",
+      "idsOrderPreserved": true,
+      "otherContentPreserved": true
+    }
+  ],
+  "audioFilesChanged": 0,
+  "rawImagesPreserved": true,
+  "canonicalPromptPreserved": true,
+  "publicSourceChanged": false,
+  "publication": "none",
+  "visualGateReview": "pending human",
+  "browser": {
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "move": {
+      "before": {
+        "height": 388.796875,
+        "width": 583.1953125,
+        "x": 348.3984375,
+        "y": 291.125
+      },
+      "after": {
+        "height": 388.796875,
+        "width": 583.1953125,
+        "x": 348.3984375,
+        "y": 291.125
+      },
+      "imageStable": true
+    },
+    "cafe": "Tray hint and example visible; header and target clear",
+    "terminal": "Two equal-width native crops side by side; question answer visible; dark and light inspected"
+  },
+  "types": {
+    "status": "interrupted",
+    "exitCode": 143,
+    "note": "Stopped the local full typecheck while previews and checks were responding slowly; no pass claimed"
+  },
+  "comparisonFactsDuplicated": false,
+  "focusedTests": {
+    "sceneCases": {
+      "cafe": "passed",
+      "movingDay": "passed"
+    },
+    "legacyComparisonWithoutDuplicateFacts": "passed",
+    "transportResponse": {
+      "status": "timeout",
+      "priorFailures": [
+        "duplicate facts found and fixed",
+        "two subsequent runs exceeded 5000ms during local slowness"
+      ],
+      "currentTestTimeoutMs": 5000,
+      "queryRefinement": "Uses semantic ARIA/inert state assertions and one final visibility assertion; timeout unchanged",
+      "exitCode": 1,
+      "lastRun": {
+        "testDurationMs": 8916,
+        "totalDurationSeconds": 95.17,
+        "timeoutMs": 5000
+      },
+      "browserResponseVerified": true
+    },
+    "uniquePassedCases": 3,
+    "uniqueTimedOutCases": 1
+  }
+}
