@@ -108,22 +108,14 @@ it('retains the actual YouTube immersion mission when reviewing the first lesson
 })
 
 it.each([
-  [
-    'extra-dev-study',
-    'extra-dev-interviews',
-    'Try a coding tutorial in English',
-  ],
+  ['extra-dev-study', 'extra-dev-interviews', 'Find two short viral videos'],
   ['extra-dev-interviews', 'extra-dev-first-day', undefined],
-  [
-    'extra-dev-first-day',
-    'extra-dev-support',
-    'Listen to a stand-up in English',
-  ],
+  ['extra-dev-first-day', 'extra-dev-support', 'Watch an episode in English'],
   ['extra-dev-support', 'extra-dev-change-review', undefined],
   [
     'extra-dev-change-review',
     'extra-dev-one-on-one',
-    'Read a real code review',
+    'Find a podcast in English',
   ],
   ['extra-dev-one-on-one', undefined, undefined],
 ])('alternates the homework formats for %s', (lesson, next, missionTitle) => {
