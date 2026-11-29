@@ -66,6 +66,25 @@ const missions: Partial<Record<string, ExposureMission>> = {
         .SeriesMissionVisual,
     })),
   },
+  'a2-01': {
+    title: 'Find a podcast in English',
+    instruction:
+      'Pick a topic you like. Listen during your routine and share one thing you understood next class',
+    reviewInstruction:
+      'What podcast did you choose? Tell me one thing you understood',
+    steps: {
+      lang: 'pt-BR',
+      items: [
+        'Busque um podcast em inglês sobre algo de que você gosta.',
+        'Ouça pelo menos 10 minutos enquanto caminha ou faz outra tarefa.',
+        'Anote o nome do podcast e uma ideia que entendeu. Conte na próxima aula.',
+      ],
+    },
+    Visual: lazy(async () => ({
+      default: (await import('../A201/PodcastMissionVisual'))
+        .PodcastMissionVisual,
+    })),
+  },
   'extra-dev-study': {
     title: 'Try a coding tutorial in English',
     instruction:

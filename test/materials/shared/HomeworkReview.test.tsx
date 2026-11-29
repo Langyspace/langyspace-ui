@@ -101,6 +101,7 @@ it.each([
     'img',
     'An illustration of Rachel in her wedding dress at Central Perk',
   ],
+  ['a2-01', 'a2-02', 'region', 'Illustrated podcast episode on a phone'],
 ])(
   'retains the immersion mission from %s in the next lesson',
   async (key, next, visualRole, visualLabel) => {
