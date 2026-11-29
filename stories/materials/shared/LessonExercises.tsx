@@ -7,6 +7,7 @@ import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { MaterialLearningDialogue as LearningDialogue } from './MaterialLearningDialogue'
 import { GapFillExercise } from '../../../src/components/InteractiveMaterial/GapFillExercise'
 import { QuizOption } from '../../../src/components/Quiz/QuizOption'
+import { PictureImage } from '../../../src/internal/PictureImage'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import * as Styled from './LessonExercises.styles'
 import { useMaterialSpeech } from './useMaterialSpeech'
@@ -113,7 +114,11 @@ export function ChoiceExercise({
       ))}
     </Common.Stack>
   )
-  const media = image ? (
+  const media = image?.region ? (
+    <Styled.SceneRegion>
+      <PictureImage {...image} />
+    </Styled.SceneRegion>
+  ) : image ? (
     <Styled.Scene src={image.src} alt={image.alt} />
   ) : undefined
   return presentation === 'warmup' ? (

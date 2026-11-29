@@ -2,6 +2,7 @@ import type { SceneHotspot } from '../../../src/components/InteractiveMaterial/S
 import type { VocabularyItem } from '../../../src/components/Exercise/VocabularyGrid.types'
 import type { GrammarTableProps } from '../../../src/components/InteractiveMaterial/GrammarTable.types'
 import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PictureImageProps } from '../../../src/internal/PictureImage.types'
 import type { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
 import type { ReactNode } from 'react'
 import type { SlideColumns } from '../../../src/foundations/layout/slideColumns'
@@ -126,7 +127,7 @@ export type ReviewedPage = PageBase &
     | {
         kind: 'image-choice'
         choiceGroup: string
-        image: { src: string; alt: string }
+        image: PictureImageProps
         imageBadge?: { src: string; alt: string }
         options: readonly string[]
         correctIndex: number

@@ -45,6 +45,150 @@
       "eyebrow": "Vocabulary"
     },
     {
+      "id": "s_warmup_hotel",
+      "kind": "image-choice",
+      "choiceGroup": "a1-09.town-places",
+      "title": "What place is this?",
+      "instruction": "Look at the picture and choose the place",
+      "minutes": 0.5,
+      "eyebrow": "Warm-up · Places in town",
+      "image": {
+        "src": "a1-09-town-map152",
+        "alt": "A pink building with rows of windows and a curved awning over the entrance",
+        "region": {
+          "columns": 1536,
+          "rows": 1024,
+          "column": 20,
+          "row": 724,
+          "columnSpan": 450,
+          "rowSpan": 300,
+          "sourceAspectRatio": 1.5
+        }
+      },
+      "options": ["A hotel", "A café", "A bank"],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_warmup_bank",
+      "kind": "image-choice",
+      "choiceGroup": "a1-09.town-places",
+      "title": "What place is this?",
+      "instruction": "Look at the picture and choose the place",
+      "minutes": 0.5,
+      "eyebrow": "Warm-up · Places in town",
+      "image": {
+        "src": "a1-09-town-map152",
+        "alt": "A building with tall columns and steps leading up to its front doors",
+        "region": {
+          "columns": 1536,
+          "rows": 1024,
+          "column": 48,
+          "row": 0,
+          "columnSpan": 405,
+          "rowSpan": 270,
+          "sourceAspectRatio": 1.5
+        }
+      },
+      "options": ["A market", "A pharmacy", "A bank"],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_warmup_cafe",
+      "kind": "image-choice",
+      "choiceGroup": "a1-09.town-places",
+      "title": "What place is this?",
+      "instruction": "Look at the picture and choose the place",
+      "minutes": 0.5,
+      "eyebrow": "Warm-up · Places in town",
+      "image": {
+        "src": "a1-09-town-map152",
+        "alt": "A shopfront with a red awning and two small outdoor tables with chairs",
+        "region": {
+          "columns": 1536,
+          "rows": 1024,
+          "column": 510,
+          "row": 724,
+          "columnSpan": 450,
+          "rowSpan": 300,
+          "sourceAspectRatio": 1.5
+        }
+      },
+      "options": ["A market", "A café", "A hotel"],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_warmup_pharmacy",
+      "kind": "image-choice",
+      "choiceGroup": "a1-09.town-places",
+      "title": "What place is this?",
+      "instruction": "Look at the picture and choose the place",
+      "minutes": 0.5,
+      "eyebrow": "Warm-up · Places in town",
+      "image": {
+        "src": "a1-09-town-map152",
+        "alt": "A shopfront with a green awning and rows of boxes and bottles in its windows",
+        "region": {
+          "columns": 1536,
+          "rows": 1024,
+          "column": 1017,
+          "row": 724,
+          "columnSpan": 465,
+          "rowSpan": 300,
+          "sourceAspectRatio": 1.5
+        }
+      },
+      "options": ["A café", "A bank", "A pharmacy"],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_warmup_market",
+      "kind": "image-choice",
+      "choiceGroup": "a1-09.town-places",
+      "title": "What place is this?",
+      "instruction": "Look at the picture and choose the place",
+      "minutes": 0.5,
+      "eyebrow": "Warm-up · Places in town",
+      "image": {
+        "src": "a1-09-town-map152",
+        "alt": "A brick shop with a striped awning and crates of fruit outside",
+        "region": {
+          "columns": 1536,
+          "rows": 1024,
+          "column": 513,
+          "row": 8,
+          "columnSpan": 435,
+          "rowSpan": 290,
+          "sourceAspectRatio": 1.5
+        }
+      },
+      "options": ["A market", "A park", "A café"],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_warmup_park",
+      "kind": "image-choice",
+      "choiceGroup": "a1-09.town-places",
+      "title": "What place is this?",
+      "instruction": "Look at the picture and choose the place",
+      "minutes": 0.5,
+      "eyebrow": "Warm-up · Places in town",
+      "image": {
+        "src": "a1-09-town-map152",
+        "alt": "A green space with trees, a curved walking path, and a wooden bench",
+        "region": {
+          "columns": 1536,
+          "rows": 1024,
+          "column": 979,
+          "row": 0,
+          "columnSpan": 557,
+          "rowSpan": 308,
+          "sourceAspectRatio": 1.5
+        }
+      },
+      "options": ["A bank", "A park", "A hotel"],
+      "correctIndex": 1
+    },
+    {
       "id": "s_dialogue1",
       "kind": "dialogue",
       "title": "Practise the conversation",

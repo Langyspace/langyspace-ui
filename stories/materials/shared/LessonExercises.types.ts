@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import type { QuestionListProps } from '../../../src/components/Exercise/QuestionList.types'
 import type { VocabularyItem } from '../../../src/components/Exercise/VocabularyGrid.types'
+import type { PictureImageProps } from '../../../src/internal/PictureImage.types'
 
 export interface VocabularyExerciseProps {
   items: readonly VocabularyItem[]
@@ -10,7 +11,7 @@ export interface ChoiceExerciseProps {
   question: string
   options: readonly string[]
   correctIndex: number
-  image?: { src: string; alt: string }
+  image?: PictureImageProps
   imageBadge?: { src: string; alt: string }
   explanation?: string
   presentation?: 'default' | 'warmup'
