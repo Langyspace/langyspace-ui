@@ -60,12 +60,17 @@ function expectImage(url: string | undefined, label: string) {
 }
 
 it('resolves homework images and speaker portraits, with a speech bubble for the abstract C1.05 card', () => {
-  expect(currentCatalog).toHaveLength(67)
-  expect(catalog).toHaveLength(68)
-  expect(practices.size).toBe(65)
+  expect(currentCatalog).toHaveLength(70)
+  expect(catalog).toHaveLength(71)
+  expect(practices.size).toBe(68)
   const rows = catalog.map((material) => {
     const practice = practices.get(material.key)
     if (!practice) return { key: material.key, homework: false }
+    const usesBundledImages = [
+      'extra-dev-support',
+      'extra-dev-change-review',
+      'extra-dev-one-on-one',
+    ].includes(material.key)
     const { data, images } = practice
     const expected = (baseline as Record<string, string>)[data.key]
     if (expected)
@@ -99,9 +104,10 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
         continue
       }
       const image = resolvePracticeImage(card.imageSrc, images)
-      expect(card.imageSrc, `${material.key}/${card.id} signer path`).toMatch(
-        /^\/flashcards(?:-transparent)?\/.+\/image\.webp$/,
-      )
+      if (!usesBundledImages)
+        expect(card.imageSrc, `${material.key}/${card.id} signer path`).toMatch(
+          /^\/flashcards(?:-transparent)?\/.+\/image\.webp$/,
+        )
       expectImage(image, `${material.key}/${card.id}`)
       imageCount++
       if (material.key === 'a1-02' && /^[A-Z0-9]$/.test(card.visualLabel))
@@ -120,9 +126,10 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
         resolvePracticeImage(person.avatarUrl, images),
         `${material.key}/${person.name}`,
       )
-      expect(person.avatarUrl, person.name).toMatch(
-        /^\/flashcards\/course-characters\/[^/]+\/image.webp$/,
-      )
+      if (!usesBundledImages)
+        expect(person.avatarUrl, person.name).toMatch(
+          /^\/flashcards\/course-characters\/[^/]+\/image.webp$/,
+        )
     }
     for (const phrase of data.shadowing.phrases)
       expect(
@@ -155,9 +162,9 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
   expect(
     resolvePracticeImage('/flashcards/not-mapped/image.webp', {}),
   ).toBeUndefined()
-  expect(rows.filter((row) => row.homework)).toHaveLength(65)
-  expect(rows.reduce((n, row) => n + (row.cards ?? 0), 0)).toBe(733)
-  expect(rows.reduce((n, row) => n + (row.imageCount ?? 0), 0)).toBe(732)
+  expect(rows.filter((row) => row.homework)).toHaveLength(68)
+  expect(rows.reduce((n, row) => n + (row.cards ?? 0), 0)).toBe(793)
+  expect(rows.reduce((n, row) => n + (row.imageCount ?? 0), 0)).toBe(792)
   expect(rows.reduce((n, row) => n + (row.visualLabelCount ?? 0), 0)).toBe(36)
   if (process.env.HOMEWORK_MEDIA131_REPORT)
     writeFileSync(
