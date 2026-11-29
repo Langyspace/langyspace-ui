@@ -21,6 +21,9 @@ beforeAll(async () => {
   // Exercise the real lazy views without timing the test runner's first asset transform.
   await Promise.all([
     import('../../../stories/materials/A101/YouTubeVideoPreview'),
+    import('../../../stories/materials/A104/ViralVideoMissionVisual'),
+    import('../../../stories/materials/Course/SeriesMissionVisual'),
+    import('../../../stories/materials/A201/PodcastMissionVisual'),
     import('../../../stories/materials/Practice/lessons/a1-02.module'),
   ])
   vi.stubGlobal(
@@ -94,27 +97,51 @@ it('shows the previous portal assignment with its original voice-note prompt', a
   ).not.toBeInTheDocument()
 })
 
-it('retains the actual YouTube immersion mission when reviewing the first lesson', async () => {
-  const previous = catalog.find((lesson) => lesson.key === 'a1-01')!
-  const mission = getExposureMission(previous.key)!
-  const withReview = withHomeworkReviewPages('a1-02', pages, reviewId)
-  await act(async () => {
-    render(<>{withReview[1]?.content}</>)
-  })
-  expect(screen.getByRole('heading', { name: 'Homework review' })).toBeVisible()
-  expect(
-    screen.getByText(previous.code + ' · ' + previous.title),
-  ).toBeInTheDocument()
-  expect(screen.getByText(mission.reviewInstruction)).toBeVisible()
-  for (const step of mission.steps.items)
-    expect(screen.getByText(step)).toBeVisible()
-  expect(
-    await screen.findByLabelText('Illustrated YouTube video page'),
-  ).toBeInTheDocument()
-  expect(
-    screen.queryByRole('button', { name: /copy homework/i }),
-  ).not.toBeInTheDocument()
-})
+it.each([
+  ['a1-01', 'a1-02', 'region', 'Illustrated YouTube video page'],
+  [
+    'a1-04',
+    'a1-05',
+    'region',
+    'Illustrated phone showing two saved short videos',
+  ],
+  [
+    'a1-12',
+    'a2-01',
+    'img',
+    'An illustration of Rachel in her wedding dress at Central Perk',
+  ],
+  ['a2-01', 'a2-02', 'region', 'Illustrated podcast episode on a phone'],
+])(
+  'retains the immersion mission from %s in the next lesson',
+  async (key, next, visualRole, visualLabel) => {
+    const previous = catalog.find((lesson) => lesson.key === key)!
+    const mission = getExposureMission(previous.key)!
+    const withReview = withHomeworkReviewPages(next, pages, reviewId)
+    await act(async () => {
+      render(<>{withReview[1]?.content}</>)
+    })
+    expect(
+      screen.getByRole('heading', { name: 'Homework review' }),
+    ).toBeVisible()
+    expect(
+      screen.getByText(previous.code + ' · ' + previous.title),
+    ).toBeInTheDocument()
+    expect(screen.getByText(mission.reviewInstruction)).toBeVisible()
+    for (const step of mission.steps.items)
+      expect(screen.getByText(step)).toBeVisible()
+    expect(
+      await screen.findByRole(
+        visualRole,
+        { name: visualLabel },
+        { timeout: 4500 },
+      ),
+    ).toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: /copy homework/i }),
+    ).not.toBeInTheDocument()
+  },
+)
 
 it.each([
   [
