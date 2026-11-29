@@ -88,11 +88,17 @@ it('shows the previous portal assignment with its original voice-note prompt', a
 })
 
 it.each([
-  ['a1-01', 'a1-02', 'Illustrated YouTube video page'],
-  ['a1-04', 'a1-05', 'Illustrated phone showing two saved short videos'],
+  ['a1-01', 'a1-02', 'region', 'Illustrated YouTube video page'],
+  [
+    'a1-04',
+    'a1-05',
+    'region',
+    'Illustrated phone showing two saved short videos',
+  ],
+  ['a1-12', 'a2-01', 'img', 'Illustrated series scene on a landscape phone'],
 ])(
   'retains the immersion mission from %s in the next lesson',
-  async (key, next, visualLabel) => {
+  async (key, next, visualRole, visualLabel) => {
     const previous = catalog.find((lesson) => lesson.key === key)!
     const mission = getExposureMission(previous.key)!
     const withReview = withHomeworkReviewPages(next, pages, reviewId)
@@ -107,7 +113,11 @@ it.each([
     for (const step of mission.steps.items)
       expect(screen.getByText(step)).toBeVisible()
     expect(
-      await screen.findByLabelText(visualLabel, {}, { timeout: 4500 }),
+      await screen.findByRole(
+        visualRole,
+        { name: visualLabel },
+        { timeout: 4500 },
+      ),
     ).toBeInTheDocument()
     expect(
       screen.queryByRole('button', { name: /copy homework/i }),

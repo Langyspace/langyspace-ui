@@ -47,6 +47,25 @@ const missions: Partial<Record<string, ExposureMission>> = {
         .ViralVideoMissionVisual,
     })),
   },
+  'a1-12': {
+    title: 'Watch one scene in English',
+    instruction:
+      'Watch two or three minutes of a series you like. Bring one phrase you recognise',
+    reviewInstruction:
+      'Say one phrase you recognised. What’s happening in that scene?',
+    steps: {
+      lang: 'pt-BR',
+      items: [
+        'Escolha uma série de que você já gosta.',
+        'Assista a dois ou três minutos com áudio e legendas em inglês.',
+        'Anote uma frase que você reconheceu e traga para a próxima aula.',
+      ],
+    },
+    Visual: lazy(async () => ({
+      default: (await import('../Course/SeriesMissionVisual'))
+        .SeriesMissionVisual,
+    })),
+  },
   'extra-dev-study': {
     title: 'Try a coding tutorial in English',
     instruction:
