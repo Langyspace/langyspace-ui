@@ -13,6 +13,14 @@ export const Scene = styled.div`
   background: ${palette.accent.aquaSoft};
 `
 
+export const Backdrop = styled.img`
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+`
+
 export const Phone = styled(MobileFrame)`
   position: absolute;
   top: 0;
@@ -158,4 +166,71 @@ export const Comment = styled.div`
   background: ${palette.neutral[200]};
   font-size: 5.5cqw;
   line-height: 1.5;
+`
+
+export const SavedHeading = styled.h3`
+  margin: 0;
+  padding: 6cqw 6cqw 4cqw;
+  font-size: 9cqw;
+  font-weight: ${theme.typography.fontWeight.bold};
+  line-height: 1.15;
+`
+
+export const SavedVideos = styled.ul`
+  display: grid;
+  gap: 6cqw;
+  margin: 0;
+  padding: 0 6cqw 8cqw;
+  list-style: none;
+`
+
+export const SavedVideo = styled.li`
+  display: grid;
+  gap: 2cqw;
+  font-size: 7cqw;
+  line-height: 1.2;
+`
+
+export const ClipPoster = styled.div`
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 4cqw;
+
+  > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+`
+
+export const ClipPlay = styled.span`
+  position: absolute;
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 15cqw;
+  aspect-ratio: 1;
+  border-radius: ${theme.radius.circle};
+  background: ${palette.extended.ink};
+  color: ${palette.white};
+
+  > svg {
+    width: 9cqw;
+    height: 9cqw;
+  }
+`
+
+export const Duration = styled.span`
+  position: absolute;
+  bottom: 2cqw;
+  right: 2cqw;
+  padding: 1cqw 2cqw;
+  border-radius: 1.5cqw;
+  background: ${palette.extended.ink};
+  color: ${palette.white};
+  font-size: 5.5cqw;
+  font-weight: ${theme.typography.fontWeight.semibold};
 `
