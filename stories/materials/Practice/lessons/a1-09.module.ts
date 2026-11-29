@@ -1,8 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/4d27b61d3a796d93bf538bfb7bea7d7cebbe1ae77ebf2e9479643aa0c21a1ab2.mp3'
+import quiz04Prompt from '../assets/quiz-audio/343874173088365aac941fc1961c09f5dbc4630ba451b7207593ca2226f08f8b.mp3'
+import quiz06Prompt from '../assets/quiz-audio/435acee22fc31dc1bbaabdcdb0c6911550329d5bfdf75070df9c24b83bbf8cba.mp3'
 import quiz92_course_a1_09_q05 from '../assets/quiz-audio/e37bcbd5e2bdcfd5c0fb06aa155ceb1b2649449795eeaa09b2d741fbbda148e2.mp3'
-import quiz92_course_a1_09_q04 from '../assets/quiz-audio/9649258f78b4272cb78a51666f921254580fd8c673cc68c688580b3a5675c843.mp3'
 import quiz92_course_a1_09_q02 from '../assets/quiz-audio/04ae51ff80014ebcc4fca2ae2e435db16ac623629517f1a6e7eb93d802758873.mp3'
-import quiz92_course_a1_09_q01 from '../assets/quiz-audio/847007cf218424b020347a69cf513baae27e1f91c9dfdea88bf288237c94bd42.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/cb0b7d2a546a2ecb9bdd12292043e62c7b6a7531a0ecc22498fdfe681f0b3af5.mp3'
 import quizNarration2 from '../assets/quiz-audio/4fcd952be42c3d51cbb8925584217b5e80f6d5eba27d2d1bb90072196a19d6ef.mp3'
 import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
@@ -25,8 +25,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a1-09-q01.prompt',
-      text: 'Complete the sentence. There blank a café',
-      src: quiz92_course_a1_09_q01,
+      text: 'Complete the sentence. There ___ a café',
+      src: quiz01Prompt,
     },
     {
       id: 'course-a1-09-q01.completion',
@@ -55,8 +55,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-09-q04.prompt',
-      text: 'Complete the sentence. blank there two cafés on this street?',
-      src: quiz92_course_a1_09_q04,
+      text: 'Complete the sentence. ___ there two cafés on this street?',
+      src: quiz04Prompt,
     },
     {
       id: 'course-a1-09-q04.completion',
@@ -75,8 +75,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-09-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Your friend is at the hotel and wants a place to walk. The map shows one park nearby. What do you tell your friend?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-a1-09-q06.completion',

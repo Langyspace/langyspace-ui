@@ -1,7 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/d10a42c4dc5d2c0f2b52763bbf43faf74b2f3342cb529481f09d687e1cf54b64.mp3'
+import quiz04Prompt from '../assets/quiz-audio/7187322c2f9582d43c5314135f12907fc3ae7d267b85015c370e579d1a08c635.mp3'
+import quiz06Prompt from '../assets/quiz-audio/42fdc3661b001cfb8315bc52e4c3888ffee92da61af9e5cf2449f429a908c85e.mp3'
 import quiz92_course_c1_08_q05 from '../assets/quiz-audio/2c193c9d79356a7c05923b888b0a0719d4ed98d2c443ab488cd2f91a3601e4b6.mp3'
-import quiz92_course_c1_08_q04 from '../assets/quiz-audio/9dba192835ecdb828b69853dc7a0429c5762b92a930908d855205fba10bcac38.mp3'
 import quiz92_course_c1_08_q02 from '../assets/quiz-audio/bd556c306ab598d2431a6a36fbe975e49a474b74b014137886a37ea7e294372c.mp3'
-import quiz92_course_c1_08_q01 from '../assets/quiz-audio/336ae986347d1ceab1bb7efc048366547db789b90bb112f0b3bb2f8308d4e44f.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/7d13c22f867d3925667fb1dcc77307c5c440822706319c64e93cdd52b2567696.mp3'
 import quizNarration2 from '../assets/quiz-audio/b81bad7d826a65c357824cf02daf13d7b8c45bc20ba85ea577821f6d1957bd49.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-c1-08-q01.prompt',
-      text: 'Complete the sentence. Much blank I’d like to, I can’t agree',
-      src: quiz92_course_c1_08_q01,
+      text: 'Complete the sentence. Much ___ I’d like to, I can’t agree',
+      src: quiz01Prompt,
     },
     {
       id: 'course-c1-08-q01.completion',
@@ -60,8 +61,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-08-q04.prompt',
-      text: 'Complete the sentence. Much as I would blank to agree, the dates don’t work',
-      src: quiz92_course_c1_08_q04,
+      text: 'Complete the sentence. Much as I would ___ to agree, the dates don’t work',
+      src: quiz04Prompt,
     },
     {
       id: 'course-c1-08-q04.completion',
@@ -80,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-08-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Which wording preserves that relationship?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-c1-08-q06.completion',

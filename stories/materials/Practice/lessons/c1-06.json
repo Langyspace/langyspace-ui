@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "read, the"
+            "id": "b",
+            "text": "less"
           },
           {
-            "id": "b",
-            "text": "read,"
+            "id": "a",
+            "text": "the less"
           }
         ],
         "correctOptionId": "a",
@@ -30,19 +30,19 @@
             "message": "Não é só a primeira que recebe essa marca. Por isso: “The more I read, the less certain I feel”"
           }
         },
-        "context": "The more I ___ less certain I feel"
+        "context": "The more I read, ___ certain I feel."
       },
       {
         "id": "course-c1-06-q02",
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -60,28 +60,29 @@
       },
       {
         "id": "course-c1-06-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence fits that intention?",
         "options": [
           {
             "id": "b",
-            "text": "This course is considerably much expensive"
+            "text": "Course B is considerably more expensive than Course A."
           },
           {
             "id": "a",
-            "text": "This course is considerably more expensive"
+            "text": "Course B is slightly more expensive than Course A."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Considerably indica o tamanho da diferença, mas não substitui o comparativo. Ainda precisamos de more antes de expensive. Por isso: “This course is considerably more expensive”"
+            "message": "As duas formas contêm o comparativo more expensive. Slightly apresenta a diferença como pequena, enquanto considerably a caracterizaria como expressiva."
           },
           "wrong": {
-            "title": "Considerably indica o tamanho da diferença, mas não substitui o comparativo.",
-            "message": "Ainda precisamos de more antes de expensive. Por isso: “This course is considerably more expensive”"
+            "title": "As duas formas contêm o comparativo more expensive.",
+            "message": "Slightly apresenta a diferença como pequena, enquanto considerably a caracterizaria como expressiva."
           }
-        }
+        },
+        "context": "Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client."
       },
       {
         "id": "course-c1-06-q04",
@@ -126,11 +127,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Easier já mostra a comparação na segunda parte. Por isso usamos the easier, sem acrescentar more. Por isso: “The more flexible it is, the easier planning becomes”"
+            "message": "Easier já mostra a comparação na segunda parte. Por isso usamos the easier, sem acrescentar more. A frase fica assim: “The more flexible it is, the easier planning becomes”"
           },
           "wrong": {
             "title": "Easier já mostra a comparação na segunda parte.",
-            "message": "Por isso usamos the easier, sem acrescentar more. Por isso: “The more flexible it is, the easier planning becomes”"
+            "message": "Por isso usamos the easier, sem acrescentar more. A frase fica assim: “The more flexible it is, the easier planning becomes”"
           }
         },
         "context": "The more flexible it is, the more easier planning becomes"
@@ -140,12 +141,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "I’d reconsider if the session conflicted with work"
-          },
-          {
             "id": "b",
             "text": "I’d reconsider if the session would conflicted with work"
+          },
+          {
+            "id": "a",
+            "text": "I’d reconsider if the session conflicted with work"
           }
         ],
         "correctOptionId": "a",
@@ -256,10 +257,7 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: weigh a trade-off, explain its priority and specify what could change the recommendation",
     "duration": "90–120 seconds",

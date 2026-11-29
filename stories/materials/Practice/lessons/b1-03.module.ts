@@ -1,14 +1,15 @@
+import quiz01Prompt from '../assets/quiz-audio/63b5b400caec724a9b223b2ca1a526aa10e471a9fe167afcf712be9515f77087.mp3'
+import quiz04Prompt from '../assets/quiz-audio/1c21a36d44b5381e5942a262c5ef893bcca3595abdecacbea8aefca2ba90efd8.mp3'
+import quiz06Prompt from '../assets/quiz-audio/14498a1077d806116902eebc5f4bfb2139f2c90a163565656a4cfe79d70860d6.mp3'
+import quiz06Completion from '../assets/quiz-audio/19bd80bbf58faf7c2256b33123ee9da569f31039cb51ce900396199e1f617d7e.mp3'
 import quiz92_course_b1_03_q05 from '../assets/quiz-audio/7ca6d046c3ef1327787e83372f29e77994fdc51f4a6b51330aaa359ceeaaf5b3.mp3'
-import quiz92_course_b1_03_q04 from '../assets/quiz-audio/3e14033579bb6ae20a97c31fafc77ce0d594e3dde080657b889832e559255232.mp3'
 import quiz92_course_b1_03_q02 from '../assets/quiz-audio/27c6e9b3f65fb54105a076c3626f6318aef1a8646c59522396832996dc95be0e.mp3'
-import quiz92_course_b1_03_q01 from '../assets/quiz-audio/6bb0d93bbea9dd4229ec33f53908897e7dd756406d43325618c4925e71150a03.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/08c4cfbaa72e0467bde2ae566920145e364597c6ab2ad01c24d993fd1aff88eb.mp3'
 import quizNarration2 from '../assets/quiz-audio/891661ac59c3c105bdd8b005aac38014cc15c75746c500943be7f6972083e358.mp3'
 import quizNarration3 from '../assets/quiz-audio/4719dd7d96d984d6989385fa1e2b542ed34f4181635cf52694155946b66bb61d.mp3'
 import quizNarration5 from '../assets/quiz-audio/3cd08f7f3cc79c593139a4dab6d5b48ccdd138bf2ac274ca3fc4cc42cc666523.mp3'
 import quizNarration6 from '../assets/quiz-audio/2303745d2dc8fba8ea6101b3c85994c60cba110ada80d8c087ae4e1865cc92f9.mp3'
-import quizNarration7 from '../assets/quiz-audio/45d2d4cd15d285611b265f1df493b03eafa6709d68ab2b234b4f40f87ce5f24f.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-03.json'
 import asset0 from '../../Course/assets/audio/B103-D81.1.mp3'
@@ -26,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-03-q01.prompt',
-      text: 'Complete the sentence. The show had blank',
-      src: quiz92_course_b1_03_q01,
+      text: 'Complete the sentence. The show had ___',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b1-03-q01.completion',
@@ -56,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-03-q04.prompt',
-      text: 'Complete the sentence. blank left before you arrived?',
-      src: quiz92_course_b1_03_q04,
+      text: 'Complete the sentence. ___ left before you arrived?',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b1-03-q04.completion',
@@ -76,13 +77,13 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-03-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'The show began at eight. You reached your seats at a quarter past eight. Which sentence places the start before your arrival?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-b1-03-q06.completion',
-      text: 'I had written down the wrong date',
-      src: quizNarration7,
+      text: 'When we arrived, the show had started.',
+      src: quiz06Completion,
     },
     {
       id: 'b1-03.shadowing.01',

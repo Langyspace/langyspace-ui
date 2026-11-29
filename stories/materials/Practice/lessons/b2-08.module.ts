@@ -1,14 +1,15 @@
+import quiz01Prompt from '../assets/quiz-audio/7e92fb4d383f2e6ac937133e3c5c2b13f5cf02d182b50e576bcc60bca99cf623.mp3'
+import quiz04Prompt from '../assets/quiz-audio/db28a81b4ecc660d3eb1da6d86c6afbd7146de086f54b9ac9680185ef4573bb5.mp3'
+import quiz06Prompt from '../assets/quiz-audio/3f4bf715e4395f93b6c43c924564cbd7204b572190a0c529bac5df3e842b941a.mp3'
+import quiz06Completion from '../assets/quiz-audio/5693826d7d634866e2f3d2d99608e3fc6f231f567a3f796729e1c61ca0d31115.mp3'
 import quiz92_course_b2_08_q05 from '../assets/quiz-audio/2a4797e6906fc9c5f916197cc15befeae7f69bb5d58bd23d976caa47398e23d1.mp3'
-import quiz92_course_b2_08_q04 from '../assets/quiz-audio/8dfa15a78d90b0d50fb48e7b2035f474893b79d7f01321361ab40d4317c276ec.mp3'
 import quiz92_course_b2_08_q02 from '../assets/quiz-audio/ca075fa8bfd1021438e0931e38bd87bf4d1ebaf71af7094295c95ad4acd8d5fe.mp3'
-import quiz92_course_b2_08_q01 from '../assets/quiz-audio/6c706a1b15392ada38287403f6d8cf7c7ea5f984ae1e9bc8e922770af210dff2.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/5ec201d208b0846d211d9bc5115abd475983945dbbca61f5978a191d76873a14.mp3'
 import quizNarration2 from '../assets/quiz-audio/4124ba54a4747c9fc2b41bcbecd15d3398345da73151714046f287e812190db8.mp3'
 import quizNarration3 from '../assets/quiz-audio/5876ef674d975197a35ea3efad28063e77370add15288c8c6787900f29e6137d.mp3'
 import quizNarration4 from '../assets/quiz-audio/0999f63961ed0afbaf1839bd1f50eff46e94178c8f3341cdb152e25d16e1f5f5.mp3'
 import quizNarration5 from '../assets/quiz-audio/126a5982027de4ac82225aa89c5e0840d69367bbe0f22564da1764e121ca7edd.mp3'
-import quizNarration6 from '../assets/quiz-audio/b416259d2e119c5f50e3b8c886423f2def2cf4e466053199919e52d661c622b9.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b2-08.json'
 import asset0 from '../../Course/assets/audio/B208-D81.1.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-08-q01.prompt',
-      text: 'Complete the sentence. The person blank lives here works from home',
-      src: quiz92_course_b2_08_q01,
+      text: 'Complete the sentence. The person ___ lives here works from home',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b2-08-q01.completion',
@@ -60,8 +61,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-08-q04.prompt',
-      text: 'Complete the sentence. The flats that blank a study cost more',
-      src: quiz92_course_b2_08_q04,
+      text: 'Complete the sentence. The flats that ___ a study cost more',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b2-08-q04.completion',
@@ -80,13 +81,13 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-08-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'You have one sister. Readers already know who she is; working from home is an extra detail. Which punctuation presents that detail as an aside?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-b2-08-q06.completion',
-      text: 'Ana, who works from home, needs a study',
-      src: quizNarration6,
+      text: 'My sister, who works from home, needs a study.',
+      src: quiz06Completion,
     },
     {
       id: 'b2-08.shadowing.01',

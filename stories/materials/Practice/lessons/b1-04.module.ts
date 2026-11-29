@@ -1,7 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/2581e2443ffc0e4867d0971ce3ae58d40f0ffcba8c750d779706db9a8867b38c.mp3'
+import quiz04Prompt from '../assets/quiz-audio/b5b642a5e1038c6dc4dcfe0563dd5c145b92ee71a5463a11c94c9b14c87c35f4.mp3'
+import quiz06Prompt from '../assets/quiz-audio/37b58d9ba75144e8ba9f2f4084b13541c830123a8e33e304dfe370e3a28e6931.mp3'
 import quiz92_course_b1_04_q05 from '../assets/quiz-audio/7687ae2f02e92ca116c04e52feca93f4156b8f398f62a7e54c5b5347bc9ebafe.mp3'
-import quiz92_course_b1_04_q04 from '../assets/quiz-audio/b0fa3ee6c8ac9b6c7e4db2871bc2764c1106ef3966dabd8040c5549a6305a8dd.mp3'
 import quiz92_course_b1_04_q02 from '../assets/quiz-audio/9d5927fa4948ca6cbd79e9c7e63646d31c13817eb61d24321034bfdb097efda1.mp3'
-import quiz92_course_b1_04_q01 from '../assets/quiz-audio/5765f6d307d28a18d88e8881bca01b21b83094d123754cab63b3eb33befdd05c.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/a3f34b14233e2b2625702d7820c07ea68f6076a67e9bf96d0856d461e0596351.mp3'
 import quizNarration2 from '../assets/quiz-audio/d66b32af76d0a473a575bab9fe61e33c20fc281dd8e7a1cee8601cd2ee763f9e.mp3'
@@ -26,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-04-q01.prompt',
-      text: 'Complete the sentence. It blank be Kim’s bag',
-      src: quiz92_course_b1_04_q01,
+      text: 'Complete the sentence. It ___ be Kim’s bag',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b1-04-q01.completion',
@@ -56,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-04-q04.prompt',
-      text: 'Complete the sentence. Could this blank your charger?',
-      src: quiz92_course_b1_04_q04,
+      text: 'Complete the sentence. Could this ___ your charger?',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b1-04-q04.completion',
@@ -76,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-04-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned. How do you suggest a possibility without claiming strong evidence?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-b1-04-q06.completion',

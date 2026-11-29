@@ -1,7 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/3705fc544bc4fb349e5293261f26035051ed88bce1509a054995dec4769ff8c4.mp3'
+import quiz04Prompt from '../assets/quiz-audio/de1c58328b794dd90b75d5d6920a4a149fa4b906730daecbd42b69f6f7487e1e.mp3'
+import quiz06Prompt from '../assets/quiz-audio/f9df1aa1ff64e3b09fcbc5930dcb25f5401ae1879e4dc5f5da0a883c14c46e10.mp3'
 import quiz92_course_b1_12_q05 from '../assets/quiz-audio/65463651e41b2bf4594b376f1e2aad1934db1e64de2c508d1422b065a508ae06.mp3'
-import quiz92_course_b1_12_q04 from '../assets/quiz-audio/1d8c9e368195061c03fb3e0c3b18660a098e99945145329e5b99604fa25bd236.mp3'
 import quiz92_course_b1_12_q02 from '../assets/quiz-audio/43168670eec5c4dce594c51d0cc92e5e2c287ed7d40f875f48ec2bbb2b8dac09.mp3'
-import quiz92_course_b1_12_q01 from '../assets/quiz-audio/3b240e764fb8b5da4cdcef7f682f02bedaf784893121b4b10ebbbe4cdc47e075.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/fef2bea7f2a5acb9a99c8654277bc48973a35572d0d70657468086890d552c23.mp3'
 import quizNarration2 from '../assets/quiz-audio/3fcfe8b5e12881e94e2ffa2dced036bdc5836351e5bf1320e2b439df3d496e2b.mp3'
@@ -26,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-12-q01.prompt',
-      text: 'Complete the sentence. I stay home blank it’s quiet',
-      src: quiz92_course_b1_12_q01,
+      text: 'Complete the sentence. I stay home ___ it’s quiet',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b1-12-q01.completion',
@@ -56,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-12-q04.prompt',
-      text: 'Complete the sentence. The train was late, blank I missed the meeting',
-      src: quiz92_course_b1_12_q04,
+      text: 'Complete the sentence. The train was late, ___ I missed the meeting',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b1-12-q04.completion',
@@ -76,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-12-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'The building work at your office was so loud that you decided to work from home. Which sentence presents the noise as your reason?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-b1-12-q06.completion',

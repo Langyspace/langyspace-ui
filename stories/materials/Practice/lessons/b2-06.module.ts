@@ -1,7 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/4c8f53065d20d0d288eef7ab48a03a2585691b450db8f012c8e0570c37962c0d.mp3'
+import quiz04Prompt from '../assets/quiz-audio/1026b23679bb46bb7b30ae7c3682f41041c6c3af4c332fb09350a8781888ca2c.mp3'
+import quiz06Prompt from '../assets/quiz-audio/d9e1d831673e62757f6fae2fb3af25452f0d560dd152cbb009493af25ece60e3.mp3'
 import quiz92_course_b2_06_q05 from '../assets/quiz-audio/194956c7667e9c8fd639987ef02aa0458cc63ed4e0b83e66f08b38bdc12afba5.mp3'
-import quiz92_course_b2_06_q04 from '../assets/quiz-audio/b880d76203358cecc4fdbd214931d5c0dd7188f06b6a5e87a1a437086e7e8d76.mp3'
 import quiz92_course_b2_06_q02 from '../assets/quiz-audio/bfd07f7cb49ec9028fe3a39caa659334371a09f4eb50b7ef5491a478a233e161.mp3'
-import quiz92_course_b2_06_q01 from '../assets/quiz-audio/402e2c98c590f9edc8428e0b3b066fc2bac6494e512d10ccbec9007df290eac8.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/a065df792a38b7bb65b093111159379f9bf7f7b2ac3d6ca9eee9fe367fe620a6.mp3'
 import quizNarration2 from '../assets/quiz-audio/3269d4f4d0e21d0a2a56aeb6a1c94f07428d9e974bb83547292e2d2ff0a987d8.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-06-q01.prompt',
-      text: 'Complete the sentence. I need to get my screen blank',
-      src: quiz92_course_b2_06_q01,
+      text: 'Complete the sentence. I need to get my screen ___',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b2-06-q01.completion',
@@ -60,8 +61,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-06-q04.prompt',
-      text: 'Complete the sentence. The new screen has blank fitted',
-      src: quiz92_course_b2_06_q04,
+      text: 'Complete the sentence. The new screen has ___ fitted',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b2-06-q04.completion',
@@ -80,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-06-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Your phone is at a repair shop. A technician is doing the work for you right now. How do you describe the arrangement?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-b2-06-q06.completion',

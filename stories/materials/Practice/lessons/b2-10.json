@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O did dá ênfase ao pedido e já carrega o passado. Por isso ask fica na forma básica, sem ed. Por isso: “I did ask for a change”"
+            "message": "O did dá ênfase ao pedido e já carrega o passado. Por isso ask fica na forma básica, sem ed. A frase fica assim: “I did ask for a change”"
           },
           "wrong": {
             "title": "O did dá ênfase ao pedido e já carrega o passado.",
-            "message": "Por isso ask fica na forma básica, sem ed. Por isso: “I did ask for a change”"
+            "message": "Por isso ask fica na forma básica, sem ed. A frase fica assim: “I did ask for a change”"
           }
         }
       },
@@ -88,23 +88,23 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "was"
-          },
-          {
             "id": "b",
             "text": "were"
+          },
+          {
+            "id": "a",
+            "text": "was"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A frase está identificando uma coisa: o barulho. Por isso usamos was nessa construção, não were. Por isso: “What disturbed me was the noise”"
+            "message": "A frase está identificando uma coisa: o barulho. Por isso usamos was nessa construção, não were. A frase fica assim: “What disturbed me was the noise”"
           },
           "wrong": {
             "title": "A frase está identificando uma coisa: o barulho.",
-            "message": "Por isso usamos was nessa construção, não were. Por isso: “What disturbed me was the noise”"
+            "message": "Por isso usamos was nessa construção, não were. A frase fica assim: “What disturbed me was the noise”"
           }
         },
         "context": "What disturbed me ___ the noise"
@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b2-10-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence puts the emphasis in the right place?",
         "options": [
           {
-            "id": "b",
-            "text": "It was the noise that kept me awake"
+            "id": "a",
+            "text": "It was me that the noise kept awake."
           },
           {
-            "id": "a",
-            "text": "It was the noise that it kept me awake"
+            "id": "b",
+            "text": "It was the noise that kept me awake."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O that já funciona como sujeito de kept. Se colocarmos it também, repetimos esse sujeito dentro da oração. Por isso: “It was the noise that kept me awake”"
+            "message": "O termo depois de it was recebe o foco. The noise corrige a causa. Me destacaria quem perdeu o sono, informação que a recepção já tem."
           },
           "wrong": {
-            "title": "O that já funciona como sujeito de kept.",
-            "message": "Se colocarmos it também, repetimos esse sujeito dentro da oração. Por isso: “It was the noise that kept me awake”"
+            "title": "O termo depois de it was recebe o foco.",
+            "message": "The noise corrige a causa. Me destacaria quem perdeu o sono, informação que a recepção já tem."
           }
-        }
+        },
+        "context": "Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake."
       }
     ]
   },
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: explain the impact of a problem and negotiate a solution that meets the actual need",
     "duration": "90–120 seconds",
-    "starters": [
-      "What I need is…",
-      "It was… that…",
-      "I did ask for…"
-    ],
+    "starters": ["What I need is…", "It was… that…", "I did ask for…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

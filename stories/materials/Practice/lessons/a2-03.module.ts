@@ -1,15 +1,15 @@
+import quiz01Prompt from '../assets/quiz-audio/e9618cca9c2e2f8061ddba78a0bc66af1866450e820049d3257f6a29ee434a46.mp3'
+import quiz04Prompt from '../assets/quiz-audio/64a580b169181946707cb093567ad406e2abd20db6d73890c1a0aab5760126d8.mp3'
+import quiz06Prompt from '../assets/quiz-audio/63df5351b5bb9d8b4efb60ef560646a0a48353c62f2ccf54bf64e6631a2e653b.mp3'
+import quiz06Completion from '../assets/quiz-audio/b767f2608e434b71301cb92ac8f0da831f4cbd3df456705128f57b6bf16637de.mp3'
 import quiz92_course_a2_03_q05 from '../assets/quiz-audio/4e24071879e96c4f53249cda205fcf38e3e9d64aeae5c2a97eec5e1c04cfc917.mp3'
-import quiz92_course_a2_03_q04 from '../assets/quiz-audio/7f80730abedeab55aca90848459673ca94400730131aefc85b62012a99849d18.mp3'
 import quiz92_course_a2_03_q02 from '../assets/quiz-audio/52fc982d70328e084c60a97d3193065b923ecdb9dae54617633e42d48c014c01.mp3'
-import quiz92_course_a2_03_q01 from '../assets/quiz-audio/e14219eb8f57fd87541ee8d76eaa93e65a26b356cc087f52c5e08c65cac58273.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/dfa78331c7e9fc637468ea04948e36b1f43dd2b916e60f3ef225794e2251193e.mp3'
 import quizNarration2 from '../assets/quiz-audio/0eeb00e2cf5d57ab4a43fc2d7a2695c22f905bc0fbfa09083d82f164b7522db1.mp3'
 import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
 import quizNarration4 from '../assets/quiz-audio/d0cd725b8001c828f4cbbf21caf55f95283b3852617426be93fc3a75eef932f1.mp3'
 import quizNarration5 from '../assets/quiz-audio/04694c599982f2052a400a723ae8b2c79400c0842c4d86cc9818235647e973da.mp3'
 import quizNarration6 from '../assets/quiz-audio/52d8e741a1ab3f976c565a7be84733dd7ed66f0dfdd8f03bddd11c5f09412f24.mp3'
-import quizNarration7 from '../assets/quiz-audio/fde31a112ba445c11e13627aa644ae3216f9aaf70e41471da516f859e0541006.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-03.json'
 import asset0 from '../../Course/assets/audio/A203-D81.1.mp3'
@@ -27,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-03-q01.prompt',
-      text: 'Complete the sentence. I blank waiting for the bus',
-      src: quiz92_course_a2_03_q01,
+      text: 'Complete the sentence. I ___ waiting for the bus',
+      src: quiz01Prompt,
     },
     {
       id: 'course-a2-03-q01.completion',
@@ -57,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-03-q04.prompt',
-      text: 'Complete the sentence. I was blank when it started raining',
-      src: quiz92_course_a2_03_q04,
+      text: 'Complete the sentence. I was ___ when it started raining',
+      src: quiz04Prompt,
     },
     {
       id: 'course-a2-03-q04.completion',
@@ -77,13 +77,13 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-03-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'You leave home on foot at two. The first drops of rain fall at five past two. Which sentence puts the events in the right order?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-a2-03-q06.completion',
-      text: 'We were walking when the rain started',
-      src: quizNarration7,
+      text: 'We were walking when it started raining.',
+      src: quiz06Completion,
     },
     {
       id: 'a2-03.shadowing.01',

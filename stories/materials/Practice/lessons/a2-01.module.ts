@@ -1,15 +1,15 @@
+import quiz01Prompt from '../assets/quiz-audio/90c571916bb6984e47c7f3d8ea41116054b7ea78096127e762908c6703bc0542.mp3'
+import quiz04Prompt from '../assets/quiz-audio/32c4300c4609cf1c65cff068bf838c2f307d4098be6f4410366827a5bc875080.mp3'
+import quiz06Prompt from '../assets/quiz-audio/818236dd6d521c9f8bdbd47fc0c5fedf3355f2e09e94d004eb5fc8ed500b2f5c.mp3'
+import quiz06Completion from '../assets/quiz-audio/7f41487f73b0f2c39066cb0635acd596fe901b5f4ce75d0cd34cabb0121e5b32.mp3'
 import quiz92_course_a2_01_q05 from '../assets/quiz-audio/8db653d2a6ca8d28eced33a161a94f8846032cecb5260a6db44e62372a23004e.mp3'
-import quiz92_course_a2_01_q04 from '../assets/quiz-audio/9229357d363fb0f478570359bc3cde4dd716ad416e88e56e1700b95f7d3937c3.mp3'
 import quiz92_course_a2_01_q02 from '../assets/quiz-audio/d8843b2f509f832f1e7b5f263dc6716e464a7a02955b636299ac5d09b5d13213.mp3'
-import quiz92_course_a2_01_q01 from '../assets/quiz-audio/ac5b505d4d0cedcc932481419bb78a0b69932386aac88d611757fe9a536a65d2.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/4caac02f64412371da694554b853d6967e21a6a46d7c9470b79f9ef41b474c3f.mp3'
 import quizNarration2 from '../assets/quiz-audio/ecf3a88d6b055f7aacb68d976126d6c3436d0a1b5e9b78197929c4b7b8c1b063.mp3'
 import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
 import quizNarration4 from '../assets/quiz-audio/9844306a02189d6870e6e27dbe7c005f79ee3e5c4d0708c3eb0f34d0f0d2c7b0.mp3'
 import quizNarration5 from '../assets/quiz-audio/f70ee40f6e33acbd68e5ec4077247e8459c6c8f98eca19414d5fa2d356a1a4c3.mp3'
 import quizNarration6 from '../assets/quiz-audio/0d7c9103300a3f5e348fdc9e8f14958fe48aae60f3263ca9aa7e54dd4daac20a.mp3'
-import quizNarration7 from '../assets/quiz-audio/7cc97bc0a6147fd38417cca2c0ef0a210706c787db047d1e5b25a739aca0a206.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-01.json'
 import asset0 from '../../Course/assets/audio/legacy-A201-a201.dialogue.anna-ben.01.mp3'
@@ -25,8 +25,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-01-q01.prompt',
-      text: 'Complete the sentence. blank making coffee',
-      src: quiz92_course_a2_01_q01,
+      text: 'Complete the sentence. ___ making coffee',
+      src: quiz01Prompt,
     },
     {
       id: 'course-a2-01-q01.completion',
@@ -55,8 +55,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-01-q04.prompt',
-      text: 'Complete the sentence. What blank cooking?',
-      src: quiz92_course_a2_01_q04,
+      text: 'Complete the sentence. What ___ cooking?',
+      src: quiz04Prompt,
     },
     {
       id: 'course-a2-01-q04.completion',
@@ -75,13 +75,13 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-01-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'The staff normally work on Mondays. This Monday they have the day off. Which sentence describes this temporary change?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-a2-01-q06.completion',
-      text: 'They aren’t working today',
-      src: quizNarration7,
+      text: 'They aren’t working this Monday.',
+      src: quiz06Completion,
     },
     { id: 'a2-01.shadowing.01', text: 'Hey! What are you doing?', src: asset0 },
     {

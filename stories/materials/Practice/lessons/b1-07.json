@@ -11,23 +11,23 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "booked"
-          },
-          {
             "id": "b",
             "text": "book"
+          },
+          {
+            "id": "a",
+            "text": "booked"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para avaliar uma decisão passada, usamos should have mais o particípio. Por isso a forma é booked, não book. Por isso: “I should have booked earlier”"
+            "message": "Para avaliar uma decisão passada, usamos should have mais o particípio. Por isso a forma é booked, não book. A frase fica assim: “I should have booked earlier”"
           },
           "wrong": {
             "title": "Para avaliar uma decisão passada, usamos should have mais o particípio.",
-            "message": "Por isso a forma é booked, não book. Por isso: “I should have booked earlier”"
+            "message": "Por isso a forma é booked, não book. A frase fica assim: “I should have booked earlier”"
           }
         },
         "context": "I should have ___ earlier"
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b1-07-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence expresses regret about that choice?",
         "options": [
           {
-            "id": "a",
-            "text": "Next time, I’d compare arrival times"
+            "id": "b",
+            "text": "I shouldn’t have taken the direct flight."
           },
           {
-            "id": "b",
-            "text": "Next time, I’d compared arrival times"
+            "id": "a",
+            "text": "I should have taken the direct flight."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aqui I’d significa I would e aponta para uma escolha da próxima vez. Por isso compare fica na forma básica, não compared. Por isso: “Next time, I’d compare arrival times”"
+            "message": "Should have taken avalia como melhor uma opção que você deixou de escolher. Shouldn’t have taken expressaria arrependimento por ter pegado esse voo."
           },
           "wrong": {
-            "title": "Aqui I’d significa I would e aponta para uma escolha da próxima vez.",
-            "message": "Por isso compare fica na forma básica, não compared. Por isso: “Next time, I’d compare arrival times”"
+            "title": "Should have taken avalia como melhor uma opção que você deixou de escolher.",
+            "message": "Shouldn’t have taken expressaria arrependimento por ter pegado esse voo."
           }
-        }
+        },
+        "context": "You missed your connection. The direct flight was available, but you didn’t choose it."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: evaluate a past travel decision and choose a practical next step",
     "duration": "60–90 seconds",
-    "starters": [
-      "I should have…",
-      "I could have…",
-      "Next time, I’d…"
-    ],
+    "starters": ["I should have…", "I could have…", "Next time, I’d…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

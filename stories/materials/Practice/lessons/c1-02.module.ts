@@ -1,7 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/acab1c5b4167e5590dcac594e5aa31c73c85aa20bfa8426fc4fbdbe7898b5191.mp3'
+import quiz04Prompt from '../assets/quiz-audio/85534e02273512dd7383eb4afce7a525ae591e9cb5aa577f8b4c6b4531a9e3b3.mp3'
+import quiz06Prompt from '../assets/quiz-audio/45e26d9a4160c884ebca30e30915cfe159d363a36dd3703ff2ae9d1a47afdcea.mp3'
 import quiz92_course_c1_02_q05 from '../assets/quiz-audio/eeea552b09e8f646cd88d3d51562f8dbc4a0a0e95bd6927c03bcfc882db79323.mp3'
-import quiz92_course_c1_02_q04 from '../assets/quiz-audio/bc36c2d0844e4b9115a88fbf1b1642d762b335ba522909a2dcaa226272819098.mp3'
 import quiz92_course_c1_02_q02 from '../assets/quiz-audio/65bcfcddb39bdc59176f44940912abca393ee1d7496c338e50a96815485a810e.mp3'
-import quiz92_course_c1_02_q01 from '../assets/quiz-audio/2a12dc8f62250ac1defd87387265a953839fc61ab03dc0d1f89a6cb534f5c2a4.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/dd304e51978c00dd9655666a1c246ab020fe26062be04e98ab6996a70c3ba6a2.mp3'
 import quizNarration2 from '../assets/quiz-audio/6a5cccbbb629b3d7f79346c7a2e259a8a3a7130c22c7b8b7d25cfe2f0ac03cc3.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-c1-02-q01.prompt',
-      text: 'Complete the sentence. Had we blank we could have waited',
-      src: quiz92_course_c1_02_q01,
+      text: 'Complete the sentence. Had we ___, we could have waited.',
+      src: quiz01Prompt,
     },
     {
       id: 'course-c1-02-q01.completion',
@@ -60,8 +61,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-02-q04.prompt',
-      text: 'Complete the sentence. Had we not blank the warning, we could have acted',
-      src: quiz92_course_c1_02_q04,
+      text: 'Complete the sentence. Had we not ___ the warning, we could have acted',
+      src: quiz04Prompt,
     },
     {
       id: 'course-c1-02-q04.completion',
@@ -80,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-02-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Which sentence fits the report?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-c1-02-q06.completion',

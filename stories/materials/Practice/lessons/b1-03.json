@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "started"
-          },
-          {
             "id": "b",
             "text": "start"
+          },
+          {
+            "id": "a",
+            "text": "started"
           }
         ],
         "correctOptionId": "a",
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "b",
-            "text": "They didn’t had checked the time"
-          },
-          {
             "id": "a",
             "text": "They hadn’t checked the time"
+          },
+          {
+            "id": "b",
+            "text": "They didn’t had checked the time"
           }
         ],
         "correctOptionId": "a",
@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "Had they"
-          },
-          {
             "id": "a",
             "text": "Did they had"
+          },
+          {
+            "id": "b",
+            "text": "Had they"
           }
         ],
         "correctOptionId": "b",
@@ -126,39 +126,40 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A chegada já está no passado, e o início do show aconteceu antes dela. Por isso usamos had begun, não has begun. Por isso: “By the time we arrived, the show had begun”"
+            "message": "A chegada já está no passado, e o início do show aconteceu antes dela. Por isso usamos had begun, não has begun. A frase fica assim: “By the time we arrived, the show had begun”"
           },
           "wrong": {
             "title": "A chegada já está no passado, e o início do show aconteceu antes dela.",
-            "message": "Por isso usamos had begun, não has begun. Por isso: “By the time we arrived, the show had begun”"
+            "message": "Por isso usamos had begun, não has begun. A frase fica assim: “By the time we arrived, the show had begun”"
           }
         },
         "context": "By the time we arrived, the show has begun"
       },
       {
         "id": "course-b1-03-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence places the start before your arrival?",
         "options": [
           {
-            "id": "b",
-            "text": "I had written down the wrong date"
+            "id": "a",
+            "text": "When we arrived, the show started."
           },
           {
-            "id": "a",
-            "text": "I had wrote down the wrong date"
+            "id": "b",
+            "text": "When we arrived, the show had started."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de had, usamos o particípio written. Wrote fica para o passado simples, sem esse auxiliar. Por isso: “I had written down the wrong date”"
+            "message": "Had started indica que o início foi anterior à chegada. Com os dois verbos no passado simples, a segunda frase apresenta o início como algo que aconteceu na chegada."
           },
           "wrong": {
-            "title": "Depois de had, usamos o particípio written.",
-            "message": "Wrote fica para o passado simples, sem esse auxiliar. Por isso: “I had written down the wrong date”"
+            "title": "Had started indica que o início foi anterior à chegada.",
+            "message": "Com os dois verbos no passado simples, a segunda frase apresenta o início como algo que aconteceu na chegada."
           }
-        }
+        },
+        "context": "The show began at eight. You reached your seats at a quarter past eight."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: explain the earlier event that caused a later problem",
     "duration": "60–90 seconds",
-    "starters": [
-      "She had… before…",
-      "They… after…",
-      "By the time…, they had…"
-    ],
+    "starters": ["She had… before…", "They… after…", "By the time…, they had…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

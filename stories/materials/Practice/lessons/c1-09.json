@@ -11,23 +11,23 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "rise"
-          },
-          {
             "id": "b",
             "text": "rising"
+          },
+          {
+            "id": "a",
+            "text": "rise"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Bound to indica uma previsão bem forte e é seguido do verbo básico. Por isso usamos rise, não rising. Por isso: “Demand is bound to rise”"
+            "message": "Bound to indica uma previsão bem forte e é seguido do verbo básico. Por isso usamos rise, não rising. A frase fica assim: “Demand is bound to rise”"
           },
           "wrong": {
             "title": "Bound to indica uma previsão bem forte e é seguido do verbo básico.",
-            "message": "Por isso usamos rise, não rising. Por isso: “Demand is bound to rise”"
+            "message": "Por isso usamos rise, não rising. A frase fica assim: “Demand is bound to rise”"
           }
         },
         "context": "Demand is bound to ___"
@@ -63,23 +63,23 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "These figures unlikely to improve"
-          },
-          {
             "id": "b",
             "text": "These figures are unlikely to improve"
+          },
+          {
+            "id": "a",
+            "text": "These figures unlikely to improve"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Unlikely é um adjetivo nessa frase, então precisamos de are antes dele. Figures é plural, por isso o auxiliar é are. Por isso: “These figures are unlikely to improve”"
+            "message": "Unlikely é um adjetivo nessa frase, então precisamos de are antes dele. Figures é plural, por isso o auxiliar é are. A frase fica assim: “These figures are unlikely to improve”"
           },
           "wrong": {
             "title": "Unlikely é um adjetivo nessa frase, então precisamos de are antes dele.",
-            "message": "Figures é plural, por isso o auxiliar é are. Por isso: “These figures are unlikely to improve”"
+            "message": "Figures é plural, por isso o auxiliar é are. A frase fica assim: “These figures are unlikely to improve”"
           }
         }
       },
@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "start"
-          },
-          {
             "id": "b",
             "text": "starting"
+          },
+          {
+            "id": "a",
+            "text": "start"
           }
         ],
         "correctOptionId": "a",
@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-c1-09-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which summary is best supported?",
         "options": [
           {
-            "id": "b",
-            "text": "It is likely that demand will rise"
+            "id": "a",
+            "text": "It is certain that demand will rise."
           },
           {
-            "id": "a",
-            "text": "It is likely that demand to rise"
+            "id": "b",
+            "text": "It is likely that demand will rise."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de that, precisamos de uma oração com verbo conjugado ou auxiliar. Demand will rise funciona; demand to rise não completa essa oração. Por isso: “It is likely that demand will rise”"
+            "message": "Likely transmite uma previsão provável. Certain afirmaria certeza, que a estimativa de 70% não sustenta."
           },
           "wrong": {
-            "title": "Depois de that, precisamos de uma oração com verbo conjugado ou auxiliar.",
-            "message": "Demand will rise funciona; demand to rise não completa essa oração. Por isso: “It is likely that demand will rise”"
+            "title": "Likely transmite uma previsão provável.",
+            "message": "Certain afirmaria certeza, que a estimativa de 70% não sustenta."
           }
-        }
+        },
+        "context": "A forecast puts the chance of rising demand at 70%. Communicate the estimate without overstating it."
       }
     ]
   },
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: match a prediction’s certainty to limited data and test its assumptions",
     "duration": "90–120 seconds",
-    "starters": [
-      "… is likely to…",
-      "It’s bound to…",
-      "… is set to…"
-    ],
+    "starters": ["… is likely to…", "It’s bound to…", "… is set to…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

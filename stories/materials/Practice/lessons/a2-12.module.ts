@@ -1,14 +1,15 @@
+import quiz01Prompt from '../assets/quiz-audio/4f01c4cee4f0f782f83d5a25fd3e6c8a345155361b4769d01630386b0508bfa0.mp3'
+import quiz04Prompt from '../assets/quiz-audio/6c3b77d1cd752b9bd98131e873e040e3e65ed144e9d8135fc9c59a5fff701535.mp3'
+import quiz06Prompt from '../assets/quiz-audio/421e37fc6db324c05e522a358e1b8631e4fd51ab36985158a169b05d3af08907.mp3'
+import quiz06Completion from '../assets/quiz-audio/48ee17f9194c066bfc8b28270a7599342d6a9360a0f417d7d103765c2b9a1844.mp3'
 import quiz92_course_a2_12_q05 from '../assets/quiz-audio/1efb56750f8b3b02a56930213a72cc3cf2c3287eeb8d0f4643214ab05a485601.mp3'
-import quiz92_course_a2_12_q04 from '../assets/quiz-audio/97b8768f571b177e7e78fced693afd1b4f42758a9fab45d74be8f4d9280d9515.mp3'
 import quiz92_course_a2_12_q02 from '../assets/quiz-audio/4daa59d59df76b0e6a95a95fe915f1fd70e7b1a8766c17b01644d4e8f897d18a.mp3'
-import quiz92_course_a2_12_q01 from '../assets/quiz-audio/8bd52e2ec1537525c93cbf3e8cfc169ff8e3a2ec13a0b78751a0745bd0258ad6.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/8468233f8fad27f7bfba5bb60e57341842cb9d005c40c6e7a25d044f2607baec.mp3'
 import quizNarration2 from '../assets/quiz-audio/f274021c12d8c1ce015b908c24f6d3819638017570b7ddb65404051e2ce61f77.mp3'
 import quizNarration3 from '../assets/quiz-audio/a95e43c0d3056d55d6ffcc39e87ef00ec04353ba3401ff8d67375bca5b408b78.mp3'
 import quizNarration4 from '../assets/quiz-audio/ced54048931bb89ece8d62959b9df41520e9304a92dec18374f66ae50751675a.mp3'
 import quizNarration5 from '../assets/quiz-audio/abc13e57dc1be0465a42d077afe1ca598772ae44df864f1567679ecae52346f1.mp3'
-import quizNarration6 from '../assets/quiz-audio/e87b084481821af2d7a90fe3419814919632364c387b9f4021ddd3428d5ad123.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-12.json'
 import asset0 from '../assets/audio/23b6302120e5a3a9883a776d4e59952e138d6d7cee874a8a22ac83d94f638f71.mp3'
@@ -26,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-12-q01.prompt',
-      text: 'Complete the sentence. How about blank on Friday?',
-      src: quiz92_course_a2_12_q01,
+      text: 'Complete the sentence. How about ___ on Friday?',
+      src: quiz01Prompt,
     },
     {
       id: 'course-a2-12-q01.completion',
@@ -56,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-12-q04.prompt',
-      text: 'Complete the sentence. That blank good',
-      src: quiz92_course_a2_12_q04,
+      text: 'Complete the sentence. That ___ good',
+      src: quiz04Prompt,
     },
     {
       id: 'course-a2-12-q04.completion',
@@ -76,13 +77,13 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-12-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'A friend asks what to do on Saturday evening. You’d like to share a meal. What do you say?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-a2-12-q06.completion',
-      text: 'How about dinner on Saturday?',
-      src: quizNarration6,
+      text: 'How about having dinner on Saturday?',
+      src: quiz06Completion,
     },
     {
       id: 'a2-12.shadowing.01',

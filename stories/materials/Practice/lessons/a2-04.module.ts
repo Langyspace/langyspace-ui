@@ -1,8 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/6e2518efe00ef160243b544643228ee6ca3b8fb62e245bc06f1be837cba280eb.mp3'
+import quiz04Prompt from '../assets/quiz-audio/8b978b548a224066b686c6ce45f99f38a59843cae0b87e5180dc830b555e8ee6.mp3'
+import quiz06Prompt from '../assets/quiz-audio/6db3f5889e87a1636edc40d266f85d8741516c0c3fc54770661bba648ea80c60.mp3'
 import quiz92_course_a2_04_q05 from '../assets/quiz-audio/d82f6545b5b47f9d182849f28d2bb8fafac577da37730ca04bba3c9e3b310596.mp3'
-import quiz92_course_a2_04_q04 from '../assets/quiz-audio/f377fda1cb8524ceb89d0e65ad9e283247a1b02ea9e2a0625e7ff25bfccd4990.mp3'
 import quiz92_course_a2_04_q02 from '../assets/quiz-audio/4a1e91e9b7123ed7ad9447981e033620915e9e55e618a3d59985067e0d103f26.mp3'
-import quiz92_course_a2_04_q01 from '../assets/quiz-audio/1d5175e601679dec504edf298cc3a7f6e5c41707d2652345831aa453c9a7093d.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/c141e2ab61218ac1ec0d00582899d8f7e1994e54e5e132e76b7cf4750f49375b.mp3'
 import quizNarration2 from '../assets/quiz-audio/61a658a3cfed101112eaed0c4dab7f5ff2bc32e772f22ef02415eb7ec4575e77.mp3'
 import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
@@ -27,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-04-q01.prompt',
-      text: 'Complete the sentence. I’m blank Kim on Saturday',
-      src: quiz92_course_a2_04_q01,
+      text: 'Complete the sentence. I’m ___ Kim on Saturday',
+      src: quiz01Prompt,
     },
     {
       id: 'course-a2-04-q01.completion',
@@ -57,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-04-q04.prompt',
-      text: 'Complete the sentence. She blank going to join us',
-      src: quiz92_course_a2_04_q04,
+      text: 'Complete the sentence. She ___ going to join us',
+      src: quiz04Prompt,
     },
     {
       id: 'course-a2-04-q04.completion',
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-04-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Kim invites you to a concert. You want to go, but you have to work that evening. How do you turn down the invitation politely?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-a2-04-q06.completion',

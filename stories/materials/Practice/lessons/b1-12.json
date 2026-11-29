@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "because"
-          },
-          {
             "id": "b",
             "text": "because of"
+          },
+          {
+            "id": "a",
+            "text": "because"
           }
         ],
         "correctOptionId": "a",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "Although of I prefer home, I value team contact"
-          },
-          {
             "id": "b",
             "text": "Although I prefer home, I value team contact"
+          },
+          {
+            "id": "a",
+            "text": "Although of I prefer home, I value team contact"
           }
         ],
         "correctOptionId": "b",
@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "so"
-          },
-          {
             "id": "a",
             "text": "so because"
+          },
+          {
+            "id": "b",
+            "text": "so"
           }
         ],
         "correctOptionId": "b",
@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b1-12-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence presents the noise as your reason?",
         "options": [
           {
             "id": "a",
-            "text": "I stayed home because of the noise"
+            "text": "I stayed home because of the noise."
           },
           {
             "id": "b",
-            "text": "I stayed home because of it was noisy"
+            "text": "I stayed home despite the noise."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Because of pode ser seguido de the noise. Se você quiser dizer it was noisy, que tem sujeito e verbo, use because sem of. Por isso: “I stayed home because of the noise”"
+            "message": "Because of apresenta o barulho como motivo. Despite trataria o barulho como uma circunstância que você superou para ficar em casa."
           },
           "wrong": {
-            "title": "Because of pode ser seguido de the noise.",
-            "message": "Se você quiser dizer it was noisy, que tem sujeito e verbo, use because sem of. Por isso: “I stayed home because of the noise”"
+            "title": "Because of apresenta o barulho como motivo.",
+            "message": "Despite trataria o barulho como uma circunstância que você superou para ficar em casa."
           }
-        }
+        },
+        "context": "The building work at your office was so loud that you decided to work from home."
       }
     ]
   },
@@ -232,10 +233,7 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: defend a preference, acknowledge a drawback and negotiate a routine",
     "duration": "60–90 seconds",

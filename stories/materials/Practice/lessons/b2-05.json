@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio. Por isso a forma aqui é paid. Por isso: “We needn’t have paid twice”"
+            "message": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio. Por isso a forma aqui é paid. A frase fica assim: “We needn’t have paid twice”"
           },
           "wrong": {
             "title": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio.",
-            "message": "Por isso a forma aqui é paid. Por isso: “We needn’t have paid twice”"
+            "message": "Por isso a forma aqui é paid. A frase fica assim: “We needn’t have paid twice”"
           }
         },
         "context": "We needn’t have ___ twice"
@@ -60,28 +60,29 @@
       },
       {
         "id": "course-b2-05-q03",
-        "prompt": "Choose the correct question",
+        "prompt": "Which sentence sticks to the known facts?",
         "options": [
           {
-            "id": "a",
-            "text": "Did you needed to pay a deposit?"
+            "id": "b",
+            "text": "My colleague didn’t need to pay a deposit."
           },
           {
-            "id": "b",
-            "text": "Did you need to pay a deposit?"
+            "id": "a",
+            "text": "My colleague needn’t have paid a deposit."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O did já marca o passado da pergunta. Por isso o verbo seguinte fica need, não needed. Por isso: “Did you need to pay a deposit?”"
+            "message": "Didn’t need to informa que o pagamento era opcional. Needn’t have paid acrescentaria que ele aconteceu, algo que você desconhece."
           },
           "wrong": {
-            "title": "O did já marca o passado da pergunta.",
-            "message": "Por isso o verbo seguinte fica need, não needed. Por isso: “Did you need to pay a deposit?”"
+            "title": "Didn’t need to informa que o pagamento era opcional.",
+            "message": "Needn’t have paid acrescentaria que ele aconteceu, algo que você desconhece."
           }
-        }
+        },
+        "context": "There was no deposit requirement. You don’t know whether your colleague paid one anyway."
       },
       {
         "id": "course-b2-05-q04",
@@ -114,12 +115,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -140,23 +141,23 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "She didn’t need to pay twice"
-          },
-          {
             "id": "b",
             "text": "She didn’t needed to pay twice"
+          },
+          {
+            "id": "a",
+            "text": "She didn’t need to pay twice"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na negativa com didn’t, o passado já está marcado no auxiliar. Por isso usamos need to pay, não needed to pay. Por isso: “She didn’t need to pay twice”"
+            "message": "Na negativa com didn’t, o passado já está marcado no auxiliar. Por isso usamos need to pay, não needed to pay. A frase fica assim: “She didn’t need to pay twice”"
           },
           "wrong": {
             "title": "Na negativa com didn’t, o passado já está marcado no auxiliar.",
-            "message": "Por isso usamos need to pay, não needed to pay. Por isso: “She didn’t need to pay twice”"
+            "message": "Por isso usamos need to pay, não needed to pay. A frase fica assim: “She didn’t need to pay twice”"
           }
         }
       }
@@ -256,10 +257,7 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: explain an unnecessary payment and request a proportionate correction",
     "duration": "90–120 seconds",

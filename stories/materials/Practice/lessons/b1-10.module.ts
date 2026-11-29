@@ -1,7 +1,8 @@
+import quiz01Prompt from '../assets/quiz-audio/a1f599ec7797716110cb1260c6ffdb4ba6f517bc9277d99c1c5be97a6f5e3398.mp3'
+import quiz04Prompt from '../assets/quiz-audio/b63a8a3346db98fe08366cf2a1e9a0dd0812f97ab0f95783740ba5d7e5c72886.mp3'
+import quiz06Prompt from '../assets/quiz-audio/005657d27406b2690cf7e0b2cb2ca3011c4e049fe36b315056b8b4cce5ea9cac.mp3'
 import quiz92_course_b1_10_q05 from '../assets/quiz-audio/5c24217b26ee8c73de0b98121490577467508b83b9d5bcdf338608de645e1404.mp3'
-import quiz92_course_b1_10_q04 from '../assets/quiz-audio/78483298a83deb7c1ac2df68be7148ebe199c40088a760f34b0a097934f56d7f.mp3'
 import quiz92_course_b1_10_q02 from '../assets/quiz-audio/7c6c976318fb52416aa99072fb9d4a0d2e05097c24da019309b49b0c8be423fe.mp3'
-import quiz92_course_b1_10_q01 from '../assets/quiz-audio/b7861e10d715040eaa16b3bf02d2e7bb31a11d3d63b9309509d226c1fe5440e9.mp3'
 import quizNarration0 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
 import quizNarration1 from '../assets/quiz-audio/d33d9b8c06d8412f08d22b19583c6e28c850eb5826b0e133db847cf8e5642911.mp3'
 import quizNarration2 from '../assets/quiz-audio/b4017fe6f8f240a531771c2714a5c9d7ffe7603bd00381ffb8935c7ad4aa0d66.mp3'
@@ -26,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-10-q01.prompt',
-      text: 'Complete the sentence. Could you tell me where blank',
-      src: quiz92_course_b1_10_q01,
+      text: 'Complete the sentence. Could you tell me where ___?',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b1-10-q01.completion',
@@ -56,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-10-q04.prompt',
-      text: 'Complete the sentence. Where blank',
-      src: quiz92_course_b1_10_q04,
+      text: 'Complete the sentence. Where ___?',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b1-10-q04.completion',
@@ -76,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-10-q06.prompt',
-      text: 'Choose the correct question',
-      src: quizNarration0,
+      text: 'You’re at the ticket desk and you don’t know whether any tickets are left. How do you ask politely about availability?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-b1-10-q06.completion',

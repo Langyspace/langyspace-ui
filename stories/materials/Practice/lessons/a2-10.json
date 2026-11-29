@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "than"
-          },
-          {
             "id": "b",
             "text": "that"
+          },
+          {
+            "id": "a",
+            "text": "than"
           }
         ],
         "correctOptionId": "a",
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "The hotel is too much far away"
-          },
-          {
             "id": "b",
             "text": "The hotel is too far away"
+          },
+          {
+            "id": "a",
+            "text": "The hotel is too much far away"
           }
         ],
         "correctOptionId": "b",
@@ -126,39 +126,40 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Space está sendo usado como espaço disponível, sem contagem de unidades. Por isso usamos there is, mesmo com enough na frase. Por isso: “There is enough space”"
+            "message": "Space está sendo usado como espaço disponível, sem contagem de unidades. Por isso usamos there is, mesmo com enough na frase. A frase fica assim: “There is enough space”"
           },
           "wrong": {
             "title": "Space está sendo usado como espaço disponível, sem contagem de unidades.",
-            "message": "Por isso usamos there is, mesmo com enough na frase. Por isso: “There is enough space”"
+            "message": "Por isso usamos there is, mesmo com enough na frase. A frase fica assim: “There is enough space”"
           }
         },
         "context": "There are enough space"
       },
       {
         "id": "course-a2-10-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "How do you compare the other room with yours?",
         "options": [
           {
-            "id": "b",
-            "text": "This room is smaller than ours"
+            "id": "a",
+            "text": "This room is more smaller than ours."
           },
           {
-            "id": "a",
-            "text": "This room is more smaller than ours"
+            "id": "b",
+            "text": "This room is smaller than ours."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Smaller já é o comparativo de small. Acrescentar more marcaria essa comparação duas vezes. Por isso: “This room is smaller than ours”"
+            "message": "Smaller já é o comparativo de small. Use smaller than para fazer a comparação sem duplicar a marca com more."
           },
           "wrong": {
             "title": "Smaller já é o comparativo de small.",
-            "message": "Acrescentar more marcaria essa comparação duas vezes. Por isso: “This room is smaller than ours”"
+            "message": "Use smaller than para fazer a comparação sem duplicar a marca com more."
           }
-        }
+        },
+        "context": "You are standing in the room next door. Your own room fits three beds. This one only fits one."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: compare places using your needs and explain a trade-off",
     "duration": "45–60 seconds",
-    "starters": [
-      "… is cheaper than…",
-      "It’s too… for me",
-      "It isn’t… enough"
-    ],
+    "starters": ["… is cheaper than…", "It’s too… for me", "It isn’t… enough"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

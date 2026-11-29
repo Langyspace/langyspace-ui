@@ -1,11 +1,12 @@
+import quiz01Prompt from '../assets/quiz-audio/2a96d9046b9f77288049bc57887181a1fb8e70e434adaec4002fa2a3e289795b.mp3'
+import quiz03Prompt from '../assets/quiz-audio/0deff58d6d1674003abe97e7a9af62d0a033dba3d14516ea189de5395e014888.mp3'
+import quiz03Completion from '../assets/quiz-audio/c7f6947eaf712aee15aa712c9b4dca9733218d85259de16d5d3d475b801f8d84.mp3'
+import quiz04Prompt from '../assets/quiz-audio/58a132ddf7c27592d0c796c23c77994dd1b5131ae5b3e2e1c96d1b8fd9b63057.mp3'
 import quiz92_course_b2_02_q05 from '../assets/quiz-audio/c09622146c739998f435e9367587b02cffacba02085399d4166631297a537a50.mp3'
-import quiz92_course_b2_02_q04 from '../assets/quiz-audio/0c7aef2fa67d35695d212c9719a7ad293a71f9d69714cc76e4210420157ead9b.mp3'
 import quiz92_course_b2_02_q02 from '../assets/quiz-audio/fdf9fec5e5a7a3485899906738fd5cd058aa5717fa21a4d15ccf8b5c60dc868f.mp3'
-import quiz92_course_b2_02_q01 from '../assets/quiz-audio/4b695029347305ccd59b805b69f6c5e9ccb77aafed93fa72ccc120072bdabb8c.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/16f5479e815f669ac33224f38c027dd25c21303687da1d3421fad6077ac9735c.mp3'
 import quizNarration2 from '../assets/quiz-audio/2774b93069c3c2a669e718efe513dfb23775e25092af938b9543ad6b96d6cf3b.mp3'
-import quizNarration3 from '../assets/quiz-audio/896315bef32e5e5ea78fcf9bd8f0729cc3d65d9e3321622c4a53e90883458eba.mp3'
 import quizNarration5 from '../assets/quiz-audio/5928f01c6836a6deb901dc16cf8e4890acef05bf361a321a5bff0ac39c041f8c.mp3'
 import quizNarration6 from '../assets/quiz-audio/5c030ff71ec0d3e1531a95acb9020756a868da4667cc13ba319c2434708738bc.mp3'
 import quizNarration7 from '../assets/quiz-audio/aaec274c2c848fcabbf62f339504e152acde17fbde68a89e9a91f6f16b4df616.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-02-q01.prompt',
-      text: 'Complete the sentence. I’ll have blank by Friday',
-      src: quiz92_course_b2_02_q01,
+      text: 'Complete the sentence. I’ll have ___ by Friday',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b2-02-q01.completion',
@@ -50,18 +51,18 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-02-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Printing runs from eleven until two. The client has asked what to expect at noon. Which update matches the schedule?',
+      src: quiz03Prompt,
     },
     {
       id: 'course-b2-02-q03.completion',
-      text: 'We won’t have completed it by noon',
-      src: quizNarration3,
+      text: 'At noon, we’ll still be printing the packs.',
+      src: quiz03Completion,
     },
     {
       id: 'course-b2-02-q04.prompt',
-      text: 'Complete the sentence. Will blank checked everything by then?',
-      src: quiz92_course_b2_02_q04,
+      text: 'Complete the sentence. Will ___ checked everything by then?',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b2-02-q04.completion',

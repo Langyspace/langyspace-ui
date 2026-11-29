@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "was"
-          },
-          {
             "id": "b",
             "text": "were"
+          },
+          {
+            "id": "a",
+            "text": "was"
           }
         ],
         "correctOptionId": "a",
@@ -63,23 +63,23 @@
         "prompt": "Choose the correct question",
         "options": [
           {
-            "id": "b",
-            "text": "What did you doing?"
-          },
-          {
             "id": "a",
             "text": "What were you doing?"
+          },
+          {
+            "id": "b",
+            "text": "What did you doing?"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Você está perguntando o que a pessoa estava fazendo. Por isso usamos were you doing, sem misturar did com doing. Por isso: “What were you doing?”"
+            "message": "Você está perguntando o que a pessoa estava fazendo. Por isso usamos were you doing, sem misturar did com doing. A frase fica assim: “What were you doing?”"
           },
           "wrong": {
             "title": "Você está perguntando o que a pessoa estava fazendo.",
-            "message": "Por isso usamos were you doing, sem misturar did com doing. Por isso: “What were you doing?”"
+            "message": "Por isso usamos were you doing, sem misturar did com doing. A frase fica assim: “What were you doing?”"
           }
         }
       },
@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-a2-03-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence puts the events in the right order?",
         "options": [
           {
-            "id": "b",
-            "text": "We were walking when the rain started"
+            "id": "a",
+            "text": "We started walking when it started raining."
           },
           {
-            "id": "a",
-            "text": "We were walking when the rain start"
+            "id": "b",
+            "text": "We were walking when it started raining."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A caminhada estava em andamento, e a chuva começou durante ela. Esse acontecimento pontual fica no passado simples: started. Por isso: “We were walking when the rain started”"
+            "message": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou. Started walking colocaria o início das duas ações no mesmo momento."
           },
           "wrong": {
-            "title": "A caminhada estava em andamento, e a chuva começou durante ela.",
-            "message": "Esse acontecimento pontual fica no passado simples: started. Por isso: “We were walking when the rain started”"
+            "title": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou.",
+            "message": "Started walking colocaria o início das duas ações no mesmo momento."
           }
-        }
+        },
+        "context": "You leave home on foot at two. The first drops of rain fall at five past two."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: explain an interruption and apologise for a delay",
     "duration": "45–60 seconds",
-    "starters": [
-      "I was… when…",
-      "Sorry I’m late…",
-      "I missed…"
-    ],
+    "starters": ["I was… when…", "Sorry I’m late…", "I missed…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

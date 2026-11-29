@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "who"
-          },
-          {
             "id": "a",
             "text": "which"
+          },
+          {
+            "id": "b",
+            "text": "who"
           }
         ],
         "correctOptionId": "b",
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "Flat C, that has a balcony, is available"
-          },
-          {
             "id": "b",
             "text": "Flat C, which has a balcony, is available"
+          },
+          {
+            "id": "a",
+            "text": "Flat C, that has a balcony, is available"
           }
         ],
         "correctOptionId": "b",
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O verbo da oração se refere a flats, no plural. Por isso usamos have, não has. Por isso: “The flats that have a study cost more”"
+            "message": "O verbo da oração se refere a flats, no plural. Por isso usamos have, não has. A frase fica assim: “The flats that have a study cost more”"
           },
           "wrong": {
             "title": "O verbo da oração se refere a flats, no plural.",
-            "message": "Por isso usamos have, não has. Por isso: “The flats that have a study cost more”"
+            "message": "Por isso usamos have, não has. A frase fica assim: “The flats that have a study cost more”"
           }
         },
         "context": "The flats that ___ a study cost more"
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b2-08-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which punctuation presents that detail as an aside?",
         "options": [
           {
             "id": "b",
-            "text": "Ana, who works from home, needs a study"
+            "text": "My sister, who works from home, needs a study."
           },
           {
             "id": "a",
-            "text": "Ana, which works from home, needs a study"
+            "text": "My sister who works from home needs a study."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A informação extra é sobre Ana, uma pessoa. Por isso usamos who nessa oração, mesmo com as vírgulas. Por isso: “Ana, who works from home, needs a study”"
+            "message": "As duas vírgulas separam um comentário sobre a irmã já identificada. Sem elas, who works from home ajudaria a identificar de qual irmã se fala."
           },
           "wrong": {
-            "title": "A informação extra é sobre Ana, uma pessoa.",
-            "message": "Por isso usamos who nessa oração, mesmo com as vírgulas. Por isso: “Ana, who works from home, needs a study”"
+            "title": "As duas vírgulas separam um comentário sobre a irmã já identificada.",
+            "message": "Sem elas, who works from home ajudaria a identificar de qual irmã se fala."
           }
-        }
+        },
+        "context": "You have one sister. Readers already know who she is; working from home is an extra detail."
       }
     ]
   },
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: add relevant details to a recommendation and check the full cost",
     "duration": "90–120 seconds",
-    "starters": [
-      "The person who…",
-      "The…, which…",
-      "The place where…"
-    ],
+    "starters": ["The person who…", "The…, which…", "The place where…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

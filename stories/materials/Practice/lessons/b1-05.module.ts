@@ -1,14 +1,15 @@
+import quiz01Prompt from '../assets/quiz-audio/b6f2e77bb8d796d65fcfb4b7f3db310c2b97944b4c2177a936744287e3462cf9.mp3'
+import quiz04Prompt from '../assets/quiz-audio/a46c17f3f613439a6e373b3eaa5682f6fd7711811b445811aa12dedfb54220d6.mp3'
+import quiz06Prompt from '../assets/quiz-audio/3aed6f285d3d692a290971865282450ce19a3b6d3e6b1d61aa5829f510195fcb.mp3'
+import quiz06Completion from '../assets/quiz-audio/5e1891927b8374081169e9b0a760cbf3a4c63d0de2e47c71a209413d05d13c97.mp3'
 import quiz92_course_b1_05_q05 from '../assets/quiz-audio/5a8793e074c441d44272e7f8ac4bd2d26cbe02b0f39c89c61521f4207478551c.mp3'
-import quiz92_course_b1_05_q04 from '../assets/quiz-audio/4f7410af8bbe42c99d5dadbba60bf739ff7f08d97cb83b7301345febfe69b37a.mp3'
 import quiz92_course_b1_05_q02 from '../assets/quiz-audio/0a26e8e6a1cdf89644b40faa06859f56de12ca9d048147bf935f552a15115811.mp3'
-import quiz92_course_b1_05_q01 from '../assets/quiz-audio/76e08a5e90be6d6b3045a1ca36700cda5c3b0a0762091b9ff02e59a41f558d7a.mp3'
 import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/15ddfdabf713da4d17e47ea60ff130dc566590d02f568b8042c2c84e0270d1df.mp3'
 import quizNarration2 from '../assets/quiz-audio/8601b49066a4c0f77890209a3f48e77497fa3b970f1f35b8d764768367ceaec7.mp3'
 import quizNarration3 from '../assets/quiz-audio/2503be56a0a207fd3d63544ad8d200f062a4690c65d50cf06877a0aaf0ae04df.mp3'
 import quizNarration4 from '../assets/quiz-audio/d3fc625cec9a7dac85040b1c22f0b13e72400b9dc1d1e243ed544da1dbad07b0.mp3'
 import quizNarration5 from '../assets/quiz-audio/1f9ae8148f31231c2d593a839f81e58d64709087e21e62fdf7b7da11dbf21db7.mp3'
-import quizNarration6 from '../assets/quiz-audio/3d03cb0d45e73776101cbbefb79621088ce1a9a36f992dde8acd006dc4fb8801.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-05.json'
 import asset0 from '../assets/audio/35cd8918a1ea6d67f1a9feb6be38b621b23c21754852f038b3ed7859c956326a.mp3'
@@ -26,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-05-q01.prompt',
-      text: 'Complete the sentence. He blank me the time',
-      src: quiz92_course_b1_05_q01,
+      text: 'Complete the sentence. He ___ me the time',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b1-05-q01.completion',
@@ -56,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-05-q04.prompt',
-      text: 'Complete the sentence. She asked me blank early',
-      src: quiz92_course_b1_05_q04,
+      text: 'Complete the sentence. She asked me ___ early',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b1-05-q04.completion',
@@ -76,13 +77,13 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-05-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Ana didn’t know whether the key was ready. Kim gave her the good news. How do you report the news?',
+      src: quiz06Prompt,
     },
     {
       id: 'course-b1-05-q06.completion',
-      text: 'Kim told Ana that she needed a key',
-      src: quizNarration6,
+      text: 'Kim told Ana that the key was ready.',
+      src: quiz06Completion,
     },
     {
       id: 'b1-05.shadowing.01',

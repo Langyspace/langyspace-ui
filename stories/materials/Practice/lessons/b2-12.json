@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "Despite"
-          },
-          {
             "id": "b",
             "text": "Despite of"
+          },
+          {
+            "id": "a",
+            "text": "Despite"
           }
         ],
         "correctOptionId": "a",
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -63,23 +63,23 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "Despite use headphones, she heard the alerts"
-          },
-          {
             "id": "b",
             "text": "Despite using headphones, she heard the alerts"
+          },
+          {
+            "id": "a",
+            "text": "Despite use headphones, she heard the alerts"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Quando colocamos uma ação depois de despite, usamos a forma com ing. Por isso fica despite using, não despite use. Por isso: “Despite using headphones, she heard the alerts”"
+            "message": "Quando colocamos uma ação depois de despite, usamos a forma com ing. Por isso fica despite using, não despite use. A frase fica assim: “Despite using headphones, she heard the alerts”"
           },
           "wrong": {
             "title": "Quando colocamos uma ação depois de despite, usamos a forma com ing.",
-            "message": "Por isso fica despite using, não despite use. Por isso: “Despite using headphones, she heard the alerts”"
+            "message": "Por isso fica despite using, não despite use. A frase fica assim: “Despite using headphones, she heard the alerts”"
           }
         }
       },
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b2-12-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence presents consistency as the point you concede?",
         "options": [
           {
             "id": "a",
-            "text": "Despite the need for consistency, exceptions matter"
+            "text": "Although consistency matters, I’d allow a medical exception."
           },
           {
             "id": "b",
-            "text": "Despite consistency is necessary, exceptions matter"
+            "text": "Because consistency matters, I’d allow a medical exception."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Despite recebe uma expressão nominal, como the need for consistency. Uma oração completa pediria although ou despite the fact that. Por isso: “Despite the need for consistency, exceptions matter”"
+            "message": "Although reconhece a importância da consistência e introduz uma ressalva. Because apresentaria a consistência como a causa da exceção."
           },
           "wrong": {
-            "title": "Despite recebe uma expressão nominal, como the need for consistency.",
-            "message": "Uma oração completa pediria although ou despite the fact that. Por isso: “Despite the need for consistency, exceptions matter”"
+            "title": "Although reconhece a importância da consistência e introduz uma ressalva.",
+            "message": "Because apresentaria a consistência como a causa da exceção."
           }
-        }
+        },
+        "context": "You support a consistent school rule. A student needs a medical device, so you accept an exception."
       }
     ]
   },
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: agree on a proportionate phone policy and test it against an omitted case",
     "duration": "90–120 seconds",
-    "starters": [
-      "Although…, …",
-      "Despite…, …",
-      "… whereas…"
-    ],
+    "starters": ["Although…, …", "Despite…, …", "… whereas…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {
