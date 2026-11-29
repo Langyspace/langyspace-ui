@@ -51,6 +51,14 @@ function fixture({
               <input aria-label="Name" />
               <input type="number" aria-label="Quantity" />
               <Nested data-testid="nested">Long nested reading</Nested>
+              <Nested
+                data-slide-native-scroll="true"
+                aria-label="Chat history"
+                role="region"
+                tabIndex={0}
+              >
+                <button>Show transcript</button>
+              </Nested>
               <div role="radiogroup" aria-label="Options">
                 <button role="radio" aria-checked={false}>
                   Option
@@ -160,7 +168,7 @@ describe('SlideDeck immediate page gestures', () => {
     expect(scrollTo).toHaveBeenLastCalledWith({ top: 500, behavior: 'instant' })
     for (const delta of [100, 40, 10, 1]) wheel(delta)
     expect(scrollTo).toHaveBeenCalledOnce()
-    wheel(0.1, { gap: 121 })
+    wheel(0.1, { gap: 300 })
     expect(scrollTo).toHaveBeenLastCalledWith({
       top: 1000,
       behavior: 'instant',
@@ -249,6 +257,35 @@ describe('SlideDeck immediate page gestures', () => {
       wheel(0.1, { target: screen.getByTestId('nested') }).defaultPrevented,
     ).toBe(true)
     expect(scrollTo).toHaveBeenLastCalledWith({ top: 620, behavior: 'instant' })
+  })
+  it('lets a scrollable chat own vertical gestures, including at the end of a transcript', () => {
+    const { wheel, touch, scrollTo } = fixture()
+    const history = screen.getByRole('region', { name: 'Chat history' })
+    const message = screen.getByRole('button', { name: 'Show transcript' })
+    Object.defineProperties(history, {
+      clientHeight: { value: 240 },
+      scrollHeight: { value: 640 },
+    })
+    for (const offset of [0, 400]) {
+      history.scrollTop = offset
+      expect(wheel(80, { target: message }).defaultPrevented).toBe(false)
+      expect(fireEvent.keyDown(message, { key: 'PageDown' })).toBe(true)
+      touch('touchstart', [point(220)], message)
+      expect(touch('touchmove', [point(100)], message).defaultPrevented).toBe(
+        false,
+      )
+      touch('touchend', [], message)
+    }
+    expect(scrollTo).not.toHaveBeenCalled()
+    fireEvent.keyDown(message, { key: 'ArrowRight' })
+    expect(scrollTo).toHaveBeenCalledWith({ top: 500, behavior: 'instant' })
+  })
+  it('keeps a short chat on normal slide navigation', () => {
+    const { wheel, scrollTo } = fixture()
+    wheel(1, {
+      target: screen.getByRole('button', { name: 'Show transcript' }),
+    })
+    expect(scrollTo).toHaveBeenCalledWith({ top: 500, behavior: 'instant' })
   })
   it('preserves text editing and browser zoom', () => {
     const { wheel, scrollTo } = fixture()

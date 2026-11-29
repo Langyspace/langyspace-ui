@@ -167,7 +167,11 @@ export function ExercisePanel({
     </>
   )
   return (
-    <Styled.Panel {...props} $warmup={variant === 'warmup'}>
+    <Styled.Panel
+      as={props.role === 'article' ? 'article' : undefined}
+      {...props}
+      $warmup={variant === 'warmup'}
+    >
       {variant === 'warmup' ? (
         <Styled.Warmup>
           {heading}

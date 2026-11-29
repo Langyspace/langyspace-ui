@@ -4,13 +4,13 @@
   "key": "b2-03",
   "title": "If I hadn’t gone to Toronto",
   "goal": "Connect a past decision to present consequences without treating a hypothesis as fact",
-  "freeConversationInstruction": "Reflect on turning points, ask about alternatives and discuss what you can and cannot know about them",
+  "freeConversationInstruction": "Which choice might have taken your life in a different direction? Use your own story or imagine one together",
   "freeConversationMinutes": 10,
   "pages": [
     {
       "id": "s1",
       "kind": "questions",
-      "title": "Bring one idea back",
+      "title": "Review the last lesson",
       "instruction": "Recall a hypothetical choice and a past lesson",
       "minutes": 2,
       "eyebrow": "Review",
@@ -38,12 +38,12 @@
     },
     {
       "id": "s2",
-      "title": "Choices and consequences",
+      "title": "Name the pictures",
       "minutes": 5,
       "eyebrow": "Vocabulary",
       "kind": "vocabulary",
-      "instruction": "Name each picture, then click it to check and listen",
-      "surface": "plain",
+      "instruction": "Say each word or expression in English, then click a picture to check and listen",
+      "surface": "card",
       "alignHeading": true,
       "imageAspectRatio": 1,
       "columns": 3,
@@ -53,13 +53,15 @@
           "word": "a turning point",
           "translation": "",
           "example": "The course became a turning point",
-          "imageUrl": "b2-03-vocabulary81",
+          "imageUrl": "b2-03-vocabulary173",
           "imageAlt": "a turning point",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 0,
-            "row": 0,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 3,
+            "row": 3,
+            "columnSpan": 507,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "B203-FS81.0",
@@ -70,13 +72,15 @@
           "word": "take a chance",
           "translation": "",
           "example": "They decided to take a chance on it",
-          "imageUrl": "b2-03-vocabulary81",
+          "imageUrl": "b2-03-vocabulary173",
           "imageAlt": "take a chance",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 1,
-            "row": 0,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 516,
+            "row": 3,
+            "columnSpan": 505,
+            "rowSpan": 505,
             "sourceAspectRatio": 1.5
           },
           "audioId": "B203-FS81.1",
@@ -87,13 +91,15 @@
           "word": "miss an opportunity",
           "translation": "",
           "example": "Missing one opportunity doesn’t close every path",
-          "imageUrl": "b2-03-vocabulary81",
+          "imageUrl": "b2-03-vocabulary173",
           "imageAlt": "miss an opportunity",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 2,
-            "row": 0,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 1027,
+            "row": 3,
+            "columnSpan": 506,
+            "rowSpan": 505,
             "sourceAspectRatio": 1.5
           },
           "audioId": "B203-FS81.2",
@@ -104,13 +110,15 @@
           "word": "a consequence",
           "translation": "",
           "example": "The collaboration was an unexpected consequence",
-          "imageUrl": "b2-03-vocabulary81",
+          "imageUrl": "b2-03-vocabulary173",
           "imageAlt": "a consequence",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 0,
-            "row": 1,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 3,
+            "row": 515,
+            "columnSpan": 506,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "B203-FS81.3",
@@ -121,13 +129,15 @@
           "word": "a setback",
           "translation": "",
           "example": "A setback may change the route",
-          "imageUrl": "b2-03-vocabulary81",
+          "imageUrl": "b2-03-vocabulary173",
           "imageAlt": "a setback",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 1,
-            "row": 1,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 515,
+            "row": 514,
+            "columnSpan": 507,
+            "rowSpan": 507,
             "sourceAspectRatio": 1.5
           },
           "audioId": "B203-FS81.4",
@@ -138,13 +148,15 @@
           "word": "a fresh start",
           "translation": "",
           "example": "The move offered a fresh start",
-          "imageUrl": "b2-03-vocabulary81",
+          "imageUrl": "b2-03-vocabulary173",
           "imageAlt": "a fresh start",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 2,
-            "row": 1,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 1028,
+            "row": 514,
+            "columnSpan": 505,
+            "rowSpan": 507,
             "sourceAspectRatio": 1.5
           },
           "audioId": "B203-FS81.5",
@@ -168,8 +180,8 @@
     {
       "id": "s_dialogue1",
       "kind": "dialogue",
-      "title": "A turning point",
-      "instruction": "Listen for the problem, the response and the next step",
+      "title": "Practise the conversation",
+      "instruction": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions",
       "minutes": 3,
       "eyebrow": "Guided conversation · 1/3",
       "lines": [
@@ -227,8 +239,8 @@
     {
       "id": "s_dialogue2",
       "kind": "dialogue",
-      "title": "An unexpected consequence",
-      "instruction": "Listen for the problem, the response and the next step",
+      "title": "Practise the conversation",
+      "instruction": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions",
       "minutes": 3,
       "eyebrow": "Guided conversation · 2/3",
       "lines": [
@@ -286,8 +298,8 @@
     {
       "id": "s_dialogue3",
       "kind": "dialogue",
-      "title": "One path, not the only path",
-      "instruction": "Listen for the problem, the response and the next step",
+      "title": "Practise the conversation",
+      "instruction": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions",
       "minutes": 2,
       "eyebrow": "Guided conversation · 3/3",
       "lines": [
@@ -346,57 +358,58 @@
       "id": "s_personal",
       "kind": "activity",
       "title": "Connect a past choice to today",
-      "instruction": "Use the case to explain your view and ask a follow-up question",
+      "instruction": "Take the Toronto profile as your role. Tell Teacher how the course affected you and what might be different",
       "minutes": 2,
       "eyebrow": "Discuss the situation"
     },
     {
       "id": "s_grammar",
       "kind": "grammar",
-      "title": "A past choice with a consequence now",
-      "instruction": "Connect the meaning, the form and the example",
-      "minutes": 3,
       "eyebrow": "Grammar",
+      "title": "Connect different times with mixed conditionals",
+      "instruction": "Use an unreal condition at one time to imagine a result at another",
+      "minutes": 3,
       "layout": "patterns",
       "columns": {
-        "subject": "Use",
+        "subject": "Meaning",
         "verb": "Form",
-        "example": "Pattern and example"
+        "example": "Pattern and examples"
       },
       "rows": [
         {
           "id": "0",
-          "subject": "A past condition, a present result",
-          "verb": "If + had + participle, would + base verb",
-          "example": "If they hadn’t taken the course, they might feel less confident now"
+          "subject": "Past condition → result now",
+          "verb": "If + had + past participle, would + base verb",
+          "example": "If I hadn’t taken the course, I wouldn’t feel so confident now"
         },
         {
           "id": "1",
-          "subject": "Keep uncertainty visible",
-          "verb": "might / could + base verb",
-          "example": "They could have learned another way"
+          "subject": "Present condition → past result",
+          "verb": "If + past form, would have + past participle",
+          "example": "If I were more confident, I would have spoken at the meeting"
         },
         {
           "id": "2",
-          "subject": "Separate evidence and speculation",
-          "verb": "We know … / We can’t know whether …",
-          "example": "We know they met a collaborator; we can’t know every alternative outcome"
+          "subject": "A less certain result now",
+          "verb": "If + had + past participle, might / could + base verb",
+          "example": "If I’d studied elsewhere, I might work in a different team now"
         }
-      ]
+      ],
+      "note": "Make the time relationship clear with context or words such as now. Would states the imagined result; might/could make it less certain. These are hypothetical alternatives, not proven outcomes."
     },
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Two possible paths",
-      "instruction": "Explain how a past choice affects the present",
+      "title": "Use the information to respond",
+      "instruction": "Two possible paths. Explain how a past choice affects the present",
       "minutes": 4,
       "eyebrow": "Speaking task"
     },
     {
       "id": "s_listening",
       "kind": "listening",
-      "title": "The unexpected collaboration",
-      "instruction": "Listen to both voice notes, then answer and decide how to respond",
+      "title": "Listen and answer",
+      "instruction": "The unexpected collaboration. Listen to both voice notes, then answer and decide how to respond",
       "minutes": 5,
       "eyebrow": "Listening",
       "message": "Hi, Ana. There’s one more detail about that short course. The unexpected benefit wasn’t a job offer. The person met someone who later invited them to help with a community project. They still collaborate now, and that work has made it easier to explain their skills to other people",
@@ -440,8 +453,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Describe the other path cautiously",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Respond to the message",
+      "instruction": "Describe the other path cautiously. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -449,7 +462,7 @@
       "id": "s_video102",
       "kind": "video",
       "eyebrow": "Watch and talk",
-      "title": "A past choice, a consequence now",
+      "title": "Watch and answer",
       "instruction": "Watch the breakfast example, then connect a past decision to the present",
       "minutes": 4,
       "video": {
@@ -610,27 +623,27 @@
         {
           "id": "0",
           "prompt": "How has that decision affected your life now?",
-          "cue": "Connect a past decision to a present consequence",
-          "hint": "If I hadn’t …, I wouldn’t … now",
+          "cue": "Link the Toronto course to a skill or responsibility in your profile",
+          "hint": "If I hadn’t taken the course, I might not be leading small projects now",
           "answer": "One possible response"
         },
         {
           "id": "1",
           "prompt": "What might be different in the other scenario?",
-          "cue": "Explore an alternative without pretending to know the outcome",
-          "hint": "I might …, but it’s hard to know whether …",
+          "cue": "Imagine learning the same skills closer to home. Leave the outcome open",
+          "hint": "I could have studied locally, but I don’t know whether I’d be doing the same work today",
           "answer": "One possible response"
         },
         {
           "id": "personal.follow-up94",
-          "prompt": "How would you explain your decision to someone who would have chosen differently?",
-          "cue": "Acknowledge their alternative and defend your choice without claiming certainty",
-          "hint": "I can see why you’d … If I hadn’t …, I might … now, but I can’t know …",
+          "prompt": "I might have stayed closer to home. What would you want to know about my choice?",
+          "cue": "Ask about my reason, then explain one thing that mattered to you",
+          "hint": "Would cost have mattered most to you? For me, the chance to practise was worth the trip",
           "answer": "One possible response"
         }
       ],
       "questionPurpose": "conversation",
-      "referenceLabel": "Situation reference"
+      "referenceLabel": "Your role · the Toronto profile"
     }
   }
 }

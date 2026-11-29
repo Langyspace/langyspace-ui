@@ -4,14 +4,14 @@
   "key": "a2-06",
   "title": "My back hurts",
   "goal": "Describe a fictional symptom and confirm appointment details",
-  "freeConversationInstruction": "Talk about feeling well, everyday habits and asking for help, using fictional situations if you prefer",
+  "freeConversationInstruction": "How do you feel today? You can speak as an imaginary patient and ask each other for help",
   "freeConversationMinutes": 10,
   "pages": [
     {
       "id": "s1",
       "kind": "questions",
-      "title": "Bring one idea back",
-      "instruction": "Use a past question to find out when something happened",
+      "title": "Review the last lesson",
+      "instruction": "Offer help, talk about your plans and check a time you didn’t hear",
       "minutes": 2,
       "eyebrow": "Review",
       "items": [
@@ -38,12 +38,12 @@
     },
     {
       "id": "s2",
-      "title": "How do you feel?",
+      "title": "Name the pictures",
       "minutes": 5,
       "eyebrow": "Vocabulary",
       "kind": "vocabulary",
-      "instruction": "Name each picture, then click it to check and listen",
-      "surface": "plain",
+      "instruction": "Say each word or expression in English, then click a picture to check and listen",
+      "surface": "card",
       "alignHeading": true,
       "imageAspectRatio": 1,
       "columns": 3,
@@ -53,13 +53,15 @@
           "word": "a headache",
           "translation": "",
           "example": "I have a headache",
-          "imageUrl": "a2-06-vocabulary81",
+          "imageUrl": "a2-06-vocabulary173",
           "imageAlt": "a headache",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 0,
-            "row": 0,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 3,
+            "row": 3,
+            "columnSpan": 505,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "A206-FS81.0",
@@ -70,13 +72,15 @@
           "word": "a sore throat",
           "translation": "",
           "example": "My friend has a sore throat",
-          "imageUrl": "a2-06-vocabulary81",
+          "imageUrl": "a2-06-vocabulary173",
           "imageAlt": "a sore throat",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 1,
-            "row": 0,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 514,
+            "row": 3,
+            "columnSpan": 506,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "A206-FS81.1",
@@ -87,13 +91,15 @@
           "word": "a fever",
           "translation": "",
           "example": "I have a fever today",
-          "imageUrl": "a2-06-vocabulary81",
+          "imageUrl": "a2-06-vocabulary173",
           "imageAlt": "a fever",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 2,
-            "row": 0,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 1026,
+            "row": 3,
+            "columnSpan": 507,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "A206-FS81.2",
@@ -104,13 +110,15 @@
           "word": "a cough",
           "translation": "",
           "example": "I’ve had a cough since yesterday",
-          "imageUrl": "a2-06-vocabulary81",
+          "imageUrl": "a2-06-vocabulary173",
           "imageAlt": "a cough",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 0,
-            "row": 1,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 3,
+            "row": 515,
+            "columnSpan": 505,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "A206-FS81.3",
@@ -121,13 +129,15 @@
           "word": "a stomachache",
           "translation": "",
           "example": "She has a stomachache",
-          "imageUrl": "a2-06-vocabulary81",
+          "imageUrl": "a2-06-vocabulary173",
           "imageAlt": "a stomachache",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 1,
-            "row": 1,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 514,
+            "row": 515,
+            "columnSpan": 506,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "A206-FS81.4",
@@ -138,13 +148,15 @@
           "word": "a backache",
           "translation": "",
           "example": "I’d like an appointment for my backache",
-          "imageUrl": "a2-06-vocabulary81",
+          "imageUrl": "a2-06-vocabulary173",
           "imageAlt": "a backache",
           "imageRegion": {
-            "columns": 3,
-            "rows": 2,
-            "column": 2,
-            "row": 1,
+            "columns": 1536,
+            "rows": 1024,
+            "column": 1026,
+            "row": 515,
+            "columnSpan": 507,
+            "rowSpan": 506,
             "sourceAspectRatio": 1.5
           },
           "audioId": "A206-FS81.5",
@@ -155,8 +167,8 @@
     {
       "id": "s_dialogue1",
       "kind": "dialogue",
-      "title": "Asking for an appointment",
-      "instruction": "Listen for the problem, the response and the next step",
+      "title": "Practise the conversation",
+      "instruction": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions",
       "minutes": 4,
       "eyebrow": "Guided conversation · 1/2",
       "lines": [
@@ -214,8 +226,8 @@
     {
       "id": "s_dialogue2",
       "kind": "dialogue",
-      "title": "Checking the details",
-      "instruction": "Listen for the problem, the response and the next step",
+      "title": "Practise the conversation",
+      "instruction": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions",
       "minutes": 3,
       "eyebrow": "Guided conversation · 2/2",
       "lines": [
@@ -273,68 +285,34 @@
     {
       "id": "s_personal",
       "kind": "questions",
-      "title": "Describe how you feel",
-      "instruction": "Answer in your own way and ask your teacher a follow-up question",
+      "title": "Describe your symptoms",
+      "instruction": "Imagine you have a headache or a sore throat. Tell me about it",
       "minutes": 3,
       "eyebrow": "Your turn",
       "items": [
         {
           "id": "0",
           "prompt": "What’s the matter?",
-          "cue": "Describe the symptom on your situation card",
-          "hint": "I have … / My … hurts",
+          "cue": "Choose a symptom",
+          "hint": "I have a headache / My throat hurts",
           "answer": "One possible response"
         },
         {
           "id": "1",
           "prompt": "When did it start?",
-          "cue": "Say when the symptom began",
-          "hint": "It started …",
+          "cue": "Choose a time",
+          "hint": "It started this morning",
           "answer": "One possible response"
         },
         {
           "id": "personal.follow-up94",
           "prompt": "What are you going to do about it?",
-          "cue": "Explain your next step, then ask me for advice",
-          "hint": "I’m going to … What do you think?",
+          "cue": "Say what you plan to do and ask a question",
+          "hint": "I’m going to call the clinic. Do you have the number?",
           "answer": "One possible response"
         }
       ],
       "questionPurpose": "conversation"
-    },
-    {
-      "id": "s_grammar",
-      "kind": "grammar",
-      "title": "Describe the problem and clarify the details",
-      "instruction": "Connect the meaning, the form and the example",
-      "minutes": 3,
-      "eyebrow": "Grammar",
-      "layout": "patterns",
-      "columns": {
-        "subject": "Use",
-        "verb": "Form",
-        "example": "Pattern and example"
-      },
-      "rows": [
-        {
-          "id": "0",
-          "subject": "Describe how you feel",
-          "verb": "I have a … / My … hurts",
-          "example": "I have a headache. My back hurts"
-        },
-        {
-          "id": "1",
-          "subject": "Ask about the start",
-          "verb": "When did it start?",
-          "example": "It started yesterday afternoon"
-        },
-        {
-          "id": "2",
-          "subject": "Clarify information",
-          "verb": "Could you repeat / confirm …?",
-          "example": "Could you confirm the time and the clinic?"
-        }
-      ]
     },
     {
       "id": "s_mission",
@@ -347,8 +325,8 @@
     {
       "id": "s_listening",
       "kind": "listening",
-      "title": "Your appointment time",
-      "instruction": "Listen for the new information and decide how to respond",
+      "title": "Listen and answer",
+      "instruction": "Your appointment time. Listen for the new information and decide how to respond",
       "minutes": 5,
       "eyebrow": "Listening",
       "message": "Hello, Ana. This is a message about your appointment at the Green Clinic. The time is now four o’clock this afternoon, not three. The address is the same. Please come to reception ten minutes before your appointment. You don’t need to reply if four is OK. If you need another time, please call reception. Thank you",
@@ -384,8 +362,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Check the updated appointment",
-      "instruction": "Use the message to update your response and agree on the next step",
+      "title": "Respond to the message",
+      "instruction": "Check the updated appointment. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -393,7 +371,7 @@
       "id": "s_video102",
       "kind": "video",
       "eyebrow": "Watch and talk",
-      "title": "Describe what hurts",
+      "title": "Watch and answer",
       "instruction": "Watch the patient describe the symptoms, then practise with a fictional problem",
       "minutes": 4,
       "video": {
