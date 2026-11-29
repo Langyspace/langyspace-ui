@@ -400,8 +400,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Check the house for me",
-      "instruction": "Ask me to check the house and tell me what to do",
+      "title": "Ask your friend to check the flat",
+      "instruction": "Explain what you remember doing, ask about the door and window, then say what to do if the window is open",
       "minutes": 4,
       "eyebrow": "Speaking task"
     },
@@ -445,8 +445,8 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Give only the remaining instruction. Use the message to update your response and agree on the next step",
+      "title": "Give the one remaining instruction",
+      "instruction": "Acknowledge what Ruby checked, then tell her whether to water the plant today or on Saturday",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -512,84 +512,198 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "facts",
-      "title": "Memory is not a completed check",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Remembered",
-          "value": "Stove off · iron put away"
-        },
-        {
-          "id": "1",
-          "label": "Uncertain",
-          "value": "Door lock · window"
-        },
-        {
-          "id": "2",
-          "label": "Authorised request",
-          "value": "Check; close window if open"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What do you remember doing?",
-          "hint": "I remember …, but …"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "What would you ask your friend to check?",
-          "hint": "Could you check whether …?"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "What action would you authorise if needed?",
-          "hint": "If …, please …; otherwise …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Memory is not a completed check"
+      "type": "scene-choice",
+      "title": "Remembered actions and checks to request",
+      "image": "b2-09-scene163",
+      "questions": [],
+      "scene": {
+        "alt": "Apartment with a front door, stove, clothes iron, window and a potted plant as references for the conversation",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "door",
+            "label": "Door lock",
+            "summary": "Unsure",
+            "example": "Your friend has the spare key",
+            "prompt": "",
+            "xPercent": 15.0,
+            "yPercent": 54.5,
+            "targetBounds": {
+              "xPercent": 11,
+              "yPercent": 48,
+              "widthPercent": 8,
+              "heightPercent": 13
+            },
+            "hint": "Could you check whether …?",
+            "answer": "Could you check whether I locked the door? You can use the spare key"
+          },
+          {
+            "id": "stove",
+            "label": "Stove",
+            "summary": "Remembered",
+            "example": "You remember switching it off",
+            "prompt": "",
+            "xPercent": 33.5,
+            "yPercent": 58.0,
+            "targetBounds": {
+              "xPercent": 24.5,
+              "yPercent": 53,
+              "widthPercent": 18,
+              "heightPercent": 10
+            },
+            "hint": "I remember switching …",
+            "answer": "I remember switching the stove off"
+          },
+          {
+            "id": "iron",
+            "label": "Iron",
+            "summary": "Remembered",
+            "example": "You remember unplugging it",
+            "prompt": "",
+            "xPercent": 55.75,
+            "yPercent": 67.5,
+            "targetBounds": {
+              "xPercent": 48.5,
+              "yPercent": 61,
+              "widthPercent": 14.5,
+              "heightPercent": 13
+            },
+            "hint": "I remember unplugging …",
+            "answer": "I remember unplugging the iron and putting it away"
+          },
+          {
+            "id": "window",
+            "label": "Window",
+            "summary": "Unsure",
+            "example": "Close it if it’s open",
+            "prompt": "",
+            "xPercent": 69.75,
+            "yPercent": 41.0,
+            "targetBounds": {
+              "xPercent": 58,
+              "yPercent": 23,
+              "widthPercent": 23.5,
+              "heightPercent": 36
+            },
+            "hint": "If it’s …, could you …?",
+            "answer": "Could you check the window and close it if it’s open?"
+          },
+          {
+            "id": "plant",
+            "label": "Plant",
+            "summary": "Undecided",
+            "example": "You haven’t chosen when to water it",
+            "prompt": "",
+            "xPercent": 91.0,
+            "yPercent": 59.5,
+            "targetBounds": {
+              "xPercent": 83,
+              "yPercent": 46,
+              "widthPercent": 16,
+              "heightPercent": 27
+            },
+            "hint": "I’ll let you know …",
+            "answer": "I’ll let you know when to water the plant. Please wait until I confirm"
+          }
+        ]
+      }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The friend’s completed checks",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Confirmed",
-          "value": "Door locked · stove off · iron unplugged"
-        },
-        {
-          "id": "1",
-          "label": "Action completed",
-          "value": "Window closed"
-        },
-        {
-          "id": "2",
-          "label": "Awaiting instruction",
-          "value": "Plants · today or Saturday?"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "How would you acknowledge the completed checks?",
-          "hint": "Thanks for checking … and …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What watering instruction would you give?",
-          "hint": "Please … today / on Saturday because …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How would you make clear that the other checks needn’t be repeated?",
-          "hint": "You’ve already confirmed …, so …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "The friend’s completed checks"
+      "type": "scene-choice",
+      "title": "Ruby’s update and the remaining decision",
+      "image": "b2-09-scene163",
+      "questions": [],
+      "scene": {
+        "alt": "Apartment with a front door, stove, clothes iron, window and a potted plant as references for the conversation",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "door",
+            "label": "Door lock",
+            "summary": "Confirmed",
+            "example": "Ruby checked that it was locked",
+            "prompt": "",
+            "xPercent": 15.0,
+            "yPercent": 54.5,
+            "targetBounds": {
+              "xPercent": 11,
+              "yPercent": 48,
+              "widthPercent": 8,
+              "heightPercent": 13
+            },
+            "hint": "Thanks for checking …",
+            "answer": "Thanks for checking the lock. You don’t need to check it again"
+          },
+          {
+            "id": "stove",
+            "label": "Stove",
+            "summary": "Confirmed",
+            "example": "Ruby checked that it was off",
+            "prompt": "",
+            "xPercent": 33.5,
+            "yPercent": 58.0,
+            "targetBounds": {
+              "xPercent": 24.5,
+              "yPercent": 53,
+              "widthPercent": 18,
+              "heightPercent": 10
+            },
+            "hint": "You’ve already checked …",
+            "answer": "You’ve already checked that the stove is off"
+          },
+          {
+            "id": "iron",
+            "label": "Iron",
+            "summary": "Confirmed",
+            "example": "Ruby checked that it was unplugged",
+            "prompt": "",
+            "xPercent": 55.75,
+            "yPercent": 67.5,
+            "targetBounds": {
+              "xPercent": 48.5,
+              "yPercent": 61,
+              "widthPercent": 14.5,
+              "heightPercent": 13
+            },
+            "hint": "You’ve confirmed …",
+            "answer": "You’ve confirmed that the iron is unplugged"
+          },
+          {
+            "id": "window",
+            "label": "Window",
+            "summary": "Done",
+            "example": "Ruby found it open and closed it",
+            "prompt": "",
+            "xPercent": 69.75,
+            "yPercent": 41.0,
+            "targetBounds": {
+              "xPercent": 58,
+              "yPercent": 23,
+              "widthPercent": 23.5,
+              "heightPercent": 36
+            },
+            "hint": "Thanks for closing …",
+            "answer": "Thanks for closing the window. That’s taken care of"
+          },
+          {
+            "id": "plant",
+            "label": "Plant",
+            "summary": "Your decision",
+            "example": "Water it today or on Saturday",
+            "prompt": "",
+            "xPercent": 91.0,
+            "yPercent": 59.5,
+            "targetBounds": {
+              "xPercent": 83,
+              "yPercent": 46,
+              "widthPercent": 16,
+              "heightPercent": 27
+            },
+            "hint": "Please water it … / No need to …",
+            "answer": "Please water it on Saturday. There’s no need to repeat the other checks"
+          }
+        ]
+      }
     },
     "s_personal": {
       "type": "facts",

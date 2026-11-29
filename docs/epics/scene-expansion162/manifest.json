@@ -1,0 +1,90 @@
+{
+  "baseCommit": "e7083897a85fbaebdacc0718eb0c78253c59da15",
+  "generationCalls": 3,
+  "newImages": [
+    {
+      "key": "a1-10",
+      "file": "stories/materials/Course/assets/a1-10-scene162.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a21c52-33fc-7d91-a43d-3fc4cda527c3/exec-2b2e46b7-5377-4524-b0d2-4f0d12fefe24.png",
+      "sha256": "5ff05e8ccdfc07d4e65555ecc31a55ccf0d8948ba80616b5d750b197062c2820",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy; no crop or semantic edit",
+      "promptSha256": "449ed0f0235972df9dab65e4f196d1e8ad2f0f9cec18c4000ef8b48c2b0e79c1",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    },
+    {
+      "key": "a2-05",
+      "file": "stories/materials/Course/assets/a2-05-scene162.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a21c52-33fc-7d91-a43d-3fc4cda527c3/exec-b6a1902a-4dde-41da-8998-af492cc65546.png",
+      "sha256": "ba8e8142a1895edaf2d9fbbc827163fd3a99c215b22175723312ab1724488374",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy; no crop or semantic edit",
+      "promptSha256": "ade617ea76a73e84c6e6c023f38bdf864cb39ff00f17f20c36b85201a35a863c",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    },
+    {
+      "key": "c1-09",
+      "file": "stories/materials/Course/assets/c1-09-scene162.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a21c52-33fc-7d91-a43d-3fc4cda527c3/exec-cc2ac274-972a-4f11-b5be-f8ba548022db.png",
+      "sha256": "a7fe19a4d8907e6a7ef68d5c65c6b5bf207438e823884f0c0cdc73c12b96d717",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy; no crop or semantic edit",
+      "promptSha256": "3a41a7418f5b3b97cc7047a7f1ec8b9622e11660c02297043f5169bcac75124e",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    }
+  ],
+  "changes": [
+    {
+      "key": "a1-10",
+      "page": "s_mission",
+      "menuPricesPreserved": true
+    },
+    {
+      "key": "a2-05",
+      "page": "s_mission",
+      "earlierPlanPreserved": "unpack today; paint tomorrow"
+    },
+    {
+      "key": "c1-09",
+      "page": "s_reply",
+      "missionChartPreserved": [
+        100,
+        120,
+        140
+      ],
+      "nativeImageRegions": {
+        "columns": 1,
+        "rows": 2,
+        "sourceAspectRatio": 0.6666666666666666
+      }
+    }
+  ],
+  "audioFilesChanged": 0,
+  "publicSourceChanged": false,
+  "compositionLimits": [
+    "Café: faces are near the upper edge; food, hands and tray are intact",
+    "Move: door reaches the upper edge; the selectable door handle is the functional point for offering to open it; both hands supporting the box are visible",
+    "Terminal: people are framed above their lower legs and the bus front reaches the right edge; shelter, queue and boarding bay are readable in both unchanged halves",
+    "Terminal daylight is similar across halves; native captions identify time slots, not inferred sky colour"
+  ],
+  "publication": "none",
+  "visualGateReview": "pending human"
+}

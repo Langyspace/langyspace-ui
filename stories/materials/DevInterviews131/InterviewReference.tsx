@@ -40,7 +40,6 @@ export function InterviewRoleBrief() {
       <ExercisePanel
         variant="monitor"
         title="Frontend developer · example vacancy"
-        screenAspectRatio={4 / 3}
       >
         <KeyValueList
           layout="stacked"

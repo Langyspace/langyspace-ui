@@ -243,7 +243,6 @@ export const StandardLightMonitor: Story = {
       <Styled.Preview>
         <ExercisePanel
           variant="monitor"
-          screenAspectRatio={4 / 3}
           title="customer-portal"
           workstationMeta={{ clock: '09:20', date: 'Mon' }}
         >

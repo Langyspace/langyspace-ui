@@ -1,0 +1,1332 @@
+{
+  "items": [
+    {
+      "id": "HW.1.front",
+      "text": "triage a ticket",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "CMRP8UdgG4DKxsxZoOYd",
+      "sha256": "cdf0640ff99fc8270cdd08598205a2d8c5c13168a317fb0e8cd05b2002d0c940",
+      "file": "assets/audio/HW.1.front.mp3"
+    },
+    {
+      "id": "HW.1.back",
+      "text": "Let’s triage the new tickets before we call anyone",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "nXQgTVYkqng8LFDMIOsT",
+      "sha256": "3a35d05e3b1c513bb61544c805b57ce32cbb1bda0474ce69e476050ef77b1fb5",
+      "file": "assets/audio/HW.1.back.mp3"
+    },
+    {
+      "id": "HW.2.front",
+      "text": "be locked out",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "zmc2lyaZsFaXf9cpsRlB",
+      "sha256": "87b78cd0ce8a161f688ef15ab73d8c01fdc0bb2ef7d04e75c85de95931fbedf4",
+      "file": "assets/audio/HW.2.front.mp3"
+    },
+    {
+      "id": "HW.2.back",
+      "text": "I’m locked out of the portal",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "L0uP8phJ3IDdlbG9B2iO",
+      "sha256": "bfdbcba00a2ac87db00e428db6af94a2b7c84075d1fed98351b0f69b780ca121",
+      "file": "assets/audio/HW.2.back.mp3"
+    },
+    {
+      "id": "HW.3.front",
+      "text": "reset a password",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "OkMFQbKzI7KXI1yA9HFD",
+      "sha256": "96d8002f1944d2cedf74b56fb714b318f5099cc6b9b4f253349e5a403c368850",
+      "file": "assets/audio/HW.3.front.mp3"
+    },
+    {
+      "id": "HW.3.back",
+      "text": "I need to reset my password",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "VPQH9f8WS8yofnBZEwl6",
+      "sha256": "a35d45ada4434457c6d65d0f8d781d828814ec67b94fbcd095413b20278c4d34",
+      "file": "assets/audio/HW.3.back.mp3"
+    },
+    {
+      "id": "HW.4.front",
+      "text": "send a reset link",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "HqC9ZWYVynAMrD95T2yA",
+      "sha256": "4ecbb09fcfe71119c39dcb887c23fa36b9aa0595a754cebb0d669dd2503a2a65",
+      "file": "assets/audio/HW.4.front.mp3"
+    },
+    {
+      "id": "HW.4.back",
+      "text": "Tap here to send a reset link",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "8Aj0Qm8ZCLCYgBK6iKDd",
+      "sha256": "eca41a5df9f5d27ce95b259c6e50069219021f4dce82717149db97c8a5144081",
+      "file": "assets/audio/HW.4.back.mp3"
+    },
+    {
+      "id": "HW.5.front",
+      "text": "a dashboard heading",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "dMEa9NDDzfLnV95zzWYU",
+      "sha256": "cb3b404646a4e9e145f99a1e9073fb356ff0b2f18db234986bae7817bde9dfb3",
+      "file": "assets/audio/HW.5.front.mp3"
+    },
+    {
+      "id": "HW.5.back",
+      "text": "The dashboard heading is off-centre",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "kFsxzkY8sMMPmuRvw3PI",
+      "sha256": "9d5557da46cfa86e5a4b5fa5bac9c5eeb9b0203160580c488382141a11ab6f1d",
+      "file": "assets/audio/HW.5.back.mp3"
+    },
+    {
+      "id": "HW.6.front",
+      "text": "customer impact",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "nJKFGZtJkoHUADFnA3sb",
+      "sha256": "5fee1c63749a0bb5ef0de1b9a45dd5a95c2f7b3749e5bf31b2e42c7ca2185cc1",
+      "file": "assets/audio/HW.6.front.mp3"
+    },
+    {
+      "id": "HW.6.back",
+      "text": "What’s the customer impact if the reset button is hidden?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "UPbAQ76bIXc9jVIYQZTY",
+      "sha256": "ec4e558441bbddabd27fac648d6b7f46ef57a3cbde837400078223a2833b8834",
+      "file": "assets/audio/HW.6.back.mp3"
+    },
+    {
+      "id": "HW.7.front",
+      "text": "reproduce the issue",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "16VzdIoMayLpEAO5uQaw",
+      "sha256": "b272c8cbe5bc362c0869cc685edb0e4db890814b5ea823e22f679adc8e5b91fc",
+      "file": "assets/audio/HW.7.front.mp3"
+    },
+    {
+      "id": "HW.7.back",
+      "text": "I can reproduce the issue on the same phone",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "G9lghmjhyf8SewGU04uy",
+      "sha256": "6c8d6a73197aef7dceed9dcf5534f4b72e2f32d2a057d3a98c5b487e3a44d1a5",
+      "file": "assets/audio/HW.7.back.mp3"
+    },
+    {
+      "id": "HW.8.front",
+      "text": "walk someone through the steps",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "KZRmkpstoqic8U81MDEx",
+      "sha256": "389bce4fb111f8c814a1352a93192fea1712ecce109016db4dab4e85fe053a53",
+      "file": "assets/audio/HW.8.front.mp3"
+    },
+    {
+      "id": "HW.8.back",
+      "text": "Can you walk me through the steps on your phone?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "6j1s28HjzUCXHWe7jcWj",
+      "sha256": "b0f311986f23ea718abc682e88bda344b5f159832c0157d746744ec356498af6",
+      "file": "assets/audio/HW.8.back.mp3"
+    },
+    {
+      "id": "HW.9.front",
+      "text": "the email field",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "nJFgh1MNzg7oVBivbaFu",
+      "sha256": "2b53e98e642e7d1f4658630d9d87c7b885c4ad7e2b6609d4ab383f9fb6a1a7d0",
+      "file": "assets/audio/HW.9.front.mp3"
+    },
+    {
+      "id": "HW.9.back",
+      "text": "Type your address in the email field",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "v1VrtRf7rq5zyE6Dz6xf",
+      "sha256": "209cf0c235730d652d598cb5dba324cf2bd31fc381b39578a91b265772b57a35",
+      "file": "assets/audio/HW.9.back.mp3"
+    },
+    {
+      "id": "HW.10.front",
+      "text": "the on-screen keyboard",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "x8F2EYNT25WXGYQ7VzIV",
+      "sha256": "77bb5423749a7246ecb93db05bdbf46655cef1407d83f6518b0696aa01b783b9",
+      "file": "assets/audio/HW.10.front.mp3"
+    },
+    {
+      "id": "HW.10.back",
+      "text": "The on-screen keyboard covers the button",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "DEzc7mEbY2ZDFzrhv7xq",
+      "sha256": "120c326072ed6ac436d8dfbcf60168f3a9f2128b208c8d6d3eedbcb3075ed3ba",
+      "file": "assets/audio/HW.10.back.mp3"
+    },
+    {
+      "id": "HW.11.front",
+      "text": "scroll down",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "1Qjz8doon9QkNIAi5Jb6",
+      "sha256": "53cad9af1073de93757b15c4712ce83bc4192ca8e93d6c9462c01e66bd5364ed",
+      "file": "assets/audio/HW.11.front.mp3"
+    },
+    {
+      "id": "HW.11.back",
+      "text": "Scroll down until you can see Send link",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "V5x9gq2M8Ira6slPDEDa",
+      "sha256": "5841a8dc31884ae5df38a586ac1d9694359d8a6d3e71ef0b2cf1a65f4ef09303",
+      "file": "assets/audio/HW.11.back.mp3"
+    },
+    {
+      "id": "HW.12.front",
+      "text": "keep the keyboard open",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "2wvkHhLudb1CIUlgb4Kv",
+      "sha256": "fda2be977e18106cd2944887729df12138c46999e91f08d068f01b9946ca3348",
+      "file": "assets/audio/HW.12.front.mp3"
+    },
+    {
+      "id": "HW.12.back",
+      "text": "Keep the keyboard open while you test it",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "R8a4aPGycUl7HgjGYzNu",
+      "sha256": "c48780263018e54513352a5e3280eb76b3488e337a6cfd951344c5ac4e62a698",
+      "file": "assets/audio/HW.12.back.mp3"
+    },
+    {
+      "id": "HW.13.front",
+      "text": "expected behaviour",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "Hmrd2IPVLVX87Qjlag5I",
+      "sha256": "8131431abdabad5f10d1f60b14b35e59213953b0e83ae65be8bfdc53e85a263c",
+      "file": "assets/audio/HW.13.front.mp3"
+    },
+    {
+      "id": "HW.13.back",
+      "text": "The expected behaviour is that the form scrolls",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "xfICgb2Bz63fOzF3lLe5",
+      "sha256": "09c733f202be8679f17d4ea671d85b23227116f0aa50c6a5ea2bb955b88b779f",
+      "file": "assets/audio/HW.13.back.mp3"
+    },
+    {
+      "id": "HW.14.front",
+      "text": "actual behaviour",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "60kSSQOT4QeGoMfMO1xX",
+      "sha256": "ef2ddafa388a40212fefa6ff969ee5880b1ff33240e43a903beb6b4e3d245a77",
+      "file": "assets/audio/HW.14.front.mp3"
+    },
+    {
+      "id": "HW.14.back",
+      "text": "The actual behaviour is that the page stays still",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "3Nj4PnVaH2yerOIbmVJX",
+      "sha256": "1c100f4f7db8276d5989a695918ae2dc7230dc4aded9b0384bb627cc70515cce",
+      "file": "assets/audio/HW.14.back.mp3"
+    },
+    {
+      "id": "HW.15.front",
+      "text": "a temporary workaround",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "0ngZWIzDHxwkL89oaOaf",
+      "sha256": "5dde833fe78925ae9ceaac3681d91db1cb2c6fc34dac8dfd99afa0260f279780",
+      "file": "assets/audio/HW.15.front.mp3"
+    },
+    {
+      "id": "HW.15.back",
+      "text": "Closing the keyboard is a temporary workaround",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "qaOc79xCm1eHyVZLXIss",
+      "sha256": "402c8719124e777783b0475d1d9f28d1f2469fb714d468597196f124d562e3fa",
+      "file": "assets/audio/HW.15.back.mp3"
+    },
+    {
+      "id": "HW.16.front",
+      "text": "verify the fix",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "x7WEczAIGXlKNetS0CLH",
+      "sha256": "fc9f37a26f9451a786b248de101be6e26f19680bff986fba0f904d4d16468947",
+      "file": "assets/audio/HW.16.front.mp3"
+    },
+    {
+      "id": "HW.16.back",
+      "text": "Can you verify the fix on the same phone?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "m099ZW2GPrBaXTKb7uck",
+      "sha256": "63bdd06396edbf71cbf8489ed5f646dbb787fb90fec8d8aacd686526e5bf42be",
+      "file": "assets/audio/HW.16.back.mp3"
+    },
+    {
+      "id": "HW.17.front",
+      "text": "a confirmation message",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "2YY5MbU83CheEfhlrFNJ",
+      "sha256": "b3affc4675ce14c8b46ec4330785f0e01f18e1adbf238356b91dc148736ca72f",
+      "file": "assets/audio/HW.17.front.mp3"
+    },
+    {
+      "id": "HW.17.back",
+      "text": "A confirmation message appeared after I tapped the button",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "2F0eiIj6pkluzCyE1bwo",
+      "sha256": "b16a470dc3bd57fbe9f865b1afa6f90a723c3dc805b439320db857aaf29da2da",
+      "file": "assets/audio/HW.17.back.mp3"
+    },
+    {
+      "id": "HW.18.front",
+      "text": "follow up with a customer",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "jjYoGELiTwYL0q9kU5u2",
+      "sha256": "dcb333a60534d1567b2780a7f0344a13dd3f607eb5251a54335c071166635277",
+      "file": "assets/audio/HW.18.front.mp3"
+    },
+    {
+      "id": "HW.18.back",
+      "text": "I’ll follow up with the second customer tomorrow",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "dmj7sonkhyv9Cjv9Dgdd",
+      "sha256": "863a36f92c8f05e01c2df96f3f5fb96ca00c6968dff69f655f0e08bd5c8cb5fc",
+      "file": "assets/audio/HW.18.back.mp3"
+    },
+    {
+      "id": "HW.19.front",
+      "text": "leave a ticket open",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "hcYFnwXewtvUa2odP8Ma",
+      "sha256": "1467fc4b11271ae279daf29e897e57451d66c9f4356b938d20676d4b81d974d5",
+      "file": "assets/audio/HW.19.front.mp3"
+    },
+    {
+      "id": "HW.19.back",
+      "text": "Let’s leave this ticket open until the customer replies",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "XSCrpDrsEuCNms4ih6El",
+      "sha256": "3e42d894f76a765421b60ca7fa1be584ea9907855da50ffa3bd79193438a6d6e",
+      "file": "assets/audio/HW.19.back.mp3"
+    },
+    {
+      "id": "HW.20.front",
+      "text": "hand over a shift",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "InLlqQkocYxgWRYY6Ro8",
+      "sha256": "d0ad923d8e0cdfc06a922bcc88b39a1c3bcf133955d8b1282f2228ae28a02390",
+      "file": "assets/audio/HW.20.front.mp3"
+    },
+    {
+      "id": "HW.20.back",
+      "text": "I’ll hand over my shift to the evening team",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "UtR0mKtcqhGeX3E3FCHA",
+      "sha256": "22928fa78626113cc7b86178ce8636499055bda741d3e8f411475e4ff2aea28b",
+      "file": "assets/audio/HW.20.back.mp3"
+    },
+    {
+      "id": "V.1",
+      "text": "triage a ticket. Let’s triage this ticket. Is anyone blocked?",
+      "speaker": "Ruby",
+      "source": "label-and-example",
+      "sha256": "dddf812ab6d95b97aab2212c2e219b2c011c18ca67c1e390f6b19b3b94907c00",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "CMRP8UdgG4DKxsxZoOYd",
+          "sha256": "cdf0640ff99fc8270cdd08598205a2d8c5c13168a317fb0e8cd05b2002d0c940",
+          "text": "triage a ticket"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "bhCOo2XrudWfol5oQwsZ",
+          "sha256": "9f428505c1c87ecd0ef669e7432081ab0f336e4ed269c210c4227fc102670271",
+          "text": "Let’s triage this ticket. Is anyone blocked?"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.1.mp3"
+    },
+    {
+      "id": "V.2",
+      "text": "reproduce the issue. I can reproduce the issue on my phone",
+      "speaker": "Ruby",
+      "source": "label-and-example",
+      "sha256": "7ad4e694c87cc5f996280cc126744d81d9cb035b29ab3ac0f9820840a93ecacb",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "16VzdIoMayLpEAO5uQaw",
+          "sha256": "b272c8cbe5bc362c0869cc685edb0e4db890814b5ea823e22f679adc8e5b91fc",
+          "text": "reproduce the issue"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "XQMOL9SnwRMR1lln2AnO",
+          "sha256": "feef237960c95d6a727c57de12a285eac67c8f9adf712767a1fbe19e3671f167",
+          "text": "I can reproduce the issue on my phone"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.2.mp3"
+    },
+    {
+      "id": "V.3",
+      "text": "expected behaviour. The expected behaviour is a confirmation message",
+      "speaker": "Ruby",
+      "source": "label-and-example",
+      "sha256": "f7d44b70888e96ca779356ced1b3461af38262ca2070128f3d15c6794fb3a732",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "Hmrd2IPVLVX87Qjlag5I",
+          "sha256": "8131431abdabad5f10d1f60b14b35e59213953b0e83ae65be8bfdc53e85a263c",
+          "text": "expected behaviour"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "3CdqVB6gOGPzTOheXHUc",
+          "sha256": "a04d094a65b6bf90d777d325d25e444d1e7fcc3f8d2a79b7c40c0cb1688ac447",
+          "text": "The expected behaviour is a confirmation message"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.3.mp3"
+    },
+    {
+      "id": "V.4",
+      "text": "actual behaviour. The actual behaviour is that nothing happens",
+      "speaker": "Ruby",
+      "source": "label-and-example",
+      "sha256": "ca9f7da3d6b5ae3fe198b95e0519a357a50716ff3fc8a45c007d103996b257c2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "60kSSQOT4QeGoMfMO1xX",
+          "sha256": "ef2ddafa388a40212fefa6ff969ee5880b1ff33240e43a903beb6b4e3d245a77",
+          "text": "actual behaviour"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "x81oL4aAUR8CCC5aUXN8",
+          "sha256": "8f94ea21858978b52a55c486476a6432d8b3a53ffa59323845cad47b1985b1fd",
+          "text": "The actual behaviour is that nothing happens"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.4.mp3"
+    },
+    {
+      "id": "V.5",
+      "text": "a temporary workaround. Using a laptop is a temporary workaround",
+      "speaker": "Ruby",
+      "source": "label-and-example",
+      "sha256": "5d0edd388cfa926d3eb8d9ba32616628272dafe55c92ba46e5242f44d1c0012c",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "0ngZWIzDHxwkL89oaOaf",
+          "sha256": "5dde833fe78925ae9ceaac3681d91db1cb2c6fc34dac8dfd99afa0260f279780",
+          "text": "a temporary workaround"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "G5qMkPuN49fBcHq1vF15",
+          "sha256": "eef7963f81e82e861da472b75bb33abf8fedcc062212f7c89f87d4214844e286",
+          "text": "Using a laptop is a temporary workaround"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.5.mp3"
+    },
+    {
+      "id": "V.6",
+      "text": "verify the fix. Let’s verify the fix on the same phone",
+      "speaker": "Ruby",
+      "source": "label-and-example",
+      "sha256": "37278dde76554fe3c7947fe7b6f46c3681d2253c72c6ac0da990539c5c48e302",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "sources": [
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "x7WEczAIGXlKNetS0CLH",
+          "sha256": "fc9f37a26f9451a786b248de101be6e26f19680bff986fba0f904d4d16468947",
+          "text": "verify the fix"
+        },
+        {
+          "source": "generated",
+          "provider": "ElevenLabs",
+          "modelId": "eleven_multilingual_v2",
+          "voiceId": "56bWURjYFHyYyVf490Dp",
+          "voiceSettings": {
+            "stability": 0.5,
+            "similarity_boost": 0.75,
+            "style": 0.1,
+            "use_speaker_boost": true,
+            "speed": 0.92
+          },
+          "requestId": "3zfV5GLwUWP6CADNyMwB",
+          "sha256": "f42ded20ceb53941de774189b26b8d5c33c17df2f1f3888fb32acb7d180893aa",
+          "text": "Let’s verify the fix on the same phone"
+        }
+      ],
+      "gapMs": 350,
+      "file": "assets/audio/V.6.mp3"
+    },
+    {
+      "id": "D.1",
+      "text": "I look after password reset. What did the two customers tell you?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "om2CNJ1jnN0sMkC4S4Z2",
+      "sha256": "bfe67df0c3220e9f3e5aff3b4a6573882b6bb365e515e5272ec885948ff1f4a9",
+      "file": "assets/audio/D.1.mp3"
+    },
+    {
+      "id": "D.2",
+      "text": "Both were using their phones. The first customer couldn’t send the link",
+      "speaker": "Niamh",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "t6WJWTYTryhcQnrBHdCr",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "WswlsnB07cGQB5gt4Nun",
+      "sha256": "6780fbfc22b4b27e45e8be0378dd6336415192378689208a86302350199046e0",
+      "file": "assets/audio/D.2.mp3"
+    },
+    {
+      "id": "D.3",
+      "text": "Did the second customer get stuck at the same step?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "vIOeNd3BnaKN69aKp70M",
+      "sha256": "494f59762f5b0b90bb95371d00b3b3b541e6c77e5530e350740bf001412707a6",
+      "file": "assets/audio/D.3.mp3"
+    },
+    {
+      "id": "D.4",
+      "text": "I don’t know yet. She only said she’d entered her email",
+      "speaker": "Niamh",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "t6WJWTYTryhcQnrBHdCr",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "yiYujF6G28LtQaNqN5JU",
+      "sha256": "0da3e2173813cf5ad80c399b0ac22cd045619fa75ba8f307049c0f34e95be667",
+      "file": "assets/audio/D.4.mp3"
+    },
+    {
+      "id": "D.5",
+      "text": "I’ll keep the reports separate for now. Can you get the steps for the first one?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "bwDSWS9oEx37VurSQbko",
+      "sha256": "782d3b73dd033baf22c0bfa15a9a1a4eba7f0c356d021194b24525ab6e29e133",
+      "file": "assets/audio/D.5.mp3"
+    },
+    {
+      "id": "D.6",
+      "text": "Yes. I’ll call her and try it with her. I’ll send you an update afterwards",
+      "speaker": "Niamh",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "t6WJWTYTryhcQnrBHdCr",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "QXqaqtymlwYilijMd31W",
+      "sha256": "5b88a61a7c1f918ae458126cf4c83690b86fbb3e9b72a17bb3f0cea7b25f55a9",
+      "file": "assets/audio/D.6.mp3"
+    },
+    {
+      "id": "N.1",
+      "text": "I just spoke to the first customer. She’s on an iPhone, using Safari. We both tried the same thing. As soon as we typed an email address, the keyboard covered Send link. I tried scrolling, but the page didn’t move. When she closed the keyboard, she could tap the button and send the link",
+      "speaker": "Niamh",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "t6WJWTYTryhcQnrBHdCr",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "WWLjJas5bzgSHnBX1jsM",
+      "sha256": "efe4f80b920037e2ae518f5425720db5ca2fb551049d4bff4432cbd2d7d82ba9",
+      "file": "assets/audio/N.1.mp3"
+    },
+    {
+      "id": "CALL.1",
+      "text": "I have the reset page open. What should I do first?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "rC0pyG7MVDD80T5ir9lE",
+      "sha256": "e869b1879469c45077a4eb0a9d8f3c05d534b4bd0b6b04279cf981f673c4574d",
+      "file": "assets/audio/CALL.1.mp3"
+    },
+    {
+      "id": "CALL.2",
+      "text": "I can see the keyboard. I still can’t reach Send link. What should happen when I scroll?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "Fry8iMwqYRzQaMAZhjZ3",
+      "sha256": "f6045ac62bdd42552b95e50153092dbe0566f10d732cd0c4b3942c6e857de380",
+      "file": "assets/audio/CALL.2.mp3"
+    },
+    {
+      "id": "CALL.3",
+      "text": "What should I tell support until we fix it?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "SJByHePXx1h1FtDA7kX5",
+      "sha256": "db70eda405e650af20929063bcdb28a4b797ac0df93172a98e0a06d3cbb948dd",
+      "file": "assets/audio/CALL.3.mp3"
+    },
+    {
+      "id": "SH.1",
+      "text": "What did you see after you typed your email?",
+      "speaker": "Niamh",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "t6WJWTYTryhcQnrBHdCr",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "DM8Mfi2AGp8CpSv82B9P",
+      "sha256": "3d3a65af359d5b9091a7622ed64186d0f0e315e33369f6062d774b3ddbb6d8fd",
+      "file": "assets/audio/SH.1.mp3"
+    },
+    {
+      "id": "SH.2",
+      "text": "Can you leave the keyboard open while you scroll?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "eAv8ejTqPabSfj3RzShb",
+      "sha256": "11dd32fc6d471b0ce0ae1f66fcb026cf981ff433ac2cf88648263558ada07074",
+      "file": "assets/audio/SH.2.mp3"
+    },
+    {
+      "id": "SH.3",
+      "text": "I can reproduce the issue in Safari on the iPhone",
+      "speaker": "Niamh",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "t6WJWTYTryhcQnrBHdCr",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "XGOSYSgnERGguJUE0qvj",
+      "sha256": "79b27b3fced5d8d9db5d077c2c6067330409944fdecc5c61fbf64cbd2c3d39d3",
+      "file": "assets/audio/SH.3.mp3"
+    },
+    {
+      "id": "SH.4",
+      "text": "Let’s try the same steps again with the fix",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "MU2Q65TbN7w06faqtM7u",
+      "sha256": "c583bd055e2c756b29e1e7414f5808db2df8ae6d70f6b72d9e7213c1d7eb291b",
+      "file": "assets/audio/SH.4.mp3"
+    },
+    {
+      "id": "SH.5",
+      "text": "I tapped Send link and saw the confirmation message",
+      "speaker": "Niamh",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "t6WJWTYTryhcQnrBHdCr",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "NOZSuSgDaK3o51Vidxup",
+      "sha256": "50b5a98b6e83e0e1e6de18a8c413c707367b70d898d68e21b30f4e2a923ae265",
+      "file": "assets/audio/SH.5.mp3"
+    },
+    {
+      "id": "SH.6",
+      "text": "Could you take the dashboard heading ticket?",
+      "speaker": "Ruby",
+      "source": "generated",
+      "provider": "ElevenLabs",
+      "modelId": "eleven_multilingual_v2",
+      "voiceId": "56bWURjYFHyYyVf490Dp",
+      "voiceSettings": {
+        "stability": 0.5,
+        "similarity_boost": 0.75,
+        "style": 0.1,
+        "use_speaker_boost": true,
+        "speed": 0.92
+      },
+      "requestId": "K1E89xNS24abLNQSM5Q2",
+      "sha256": "3f7f8514e8ec770a4f28e6550e5e50269553752f36e5c66f9479344cca686d26",
+      "file": "assets/audio/SH.6.mp3"
+    }
+  ]
+}

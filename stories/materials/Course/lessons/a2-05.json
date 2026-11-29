@@ -352,8 +352,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Help with the move",
-      "instruction": "Offer help with one action at a time and agree who will do what",
+      "title": "Help us move in",
+      "instruction": "Look at what needs doing, offer to help and tell me what you will do next",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -464,90 +464,67 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "choices",
-      "title": "Moving-day situations",
-      "image": "a2-05-vocabulary173",
-      "options": [
-        {
-          "id": "door",
-          "title": "At the door",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Problem",
-              "value": "Heavy box · door closed"
+      "type": "scene-choice",
+      "title": "A free hand and more space",
+      "image": "a2-05-scene162",
+      "questions": [],
+      "scene": {
+        "alt": "Ana holds a large box with both hands in front of a closed door; Kim is ready to help and a wooden chair blocks the route",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "box",
+            "label": "The box",
+            "summary": "Hands full",
+            "example": "Unpack today",
+            "prompt": "",
+            "xPercent": 23.5,
+            "yPercent": 41.5,
+            "targetBounds": {
+              "xPercent": 12,
+              "yPercent": 29,
+              "widthPercent": 23,
+              "heightPercent": 25
             },
-            {
-              "id": "1",
-              "label": "Need",
-              "value": "A free hand"
+            "hint": "I’ll carry … so you can …",
+            "answer": "I’ll carry the box so you can open the door"
+          },
+          {
+            "id": "door",
+            "label": "Door handle",
+            "summary": "Door closed",
+            "example": "Someone needs a free hand",
+            "prompt": "",
+            "xPercent": 38.5,
+            "yPercent": 42.5,
+            "targetBounds": {
+              "xPercent": 34.5,
+              "yPercent": 39,
+              "widthPercent": 8,
+              "heightPercent": 7
             },
-            {
-              "id": "2",
-              "label": "Earlier plan",
-              "value": "Paint tomorrow"
-            }
-          ],
-          "pictures": [
-            {
-              "id": "view0",
-              "index": 0,
-              "label": ""
+            "hint": "I’ll open … Then I’ll …",
+            "answer": "I’ll open the door. Then I’ll help you with the box"
+          },
+          {
+            "id": "chair",
+            "label": "The chair",
+            "summary": "In the way",
+            "example": "Make space today; paint tomorrow",
+            "prompt": "",
+            "xPercent": 54.75,
+            "yPercent": 71.0,
+            "targetBounds": {
+              "xPercent": 43,
+              "yPercent": 43.5,
+              "widthPercent": 23.5,
+              "heightPercent": 55
             },
-            {
-              "id": "view1",
-              "index": 1,
-              "label": ""
-            }
-          ]
-        },
-        {
-          "id": "chair",
-          "title": "In the room",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Problem",
-              "value": "Chair blocks the space"
-            },
-            {
-              "id": "1",
-              "label": "Need",
-              "value": "Room for the boxes"
-            },
-            {
-              "id": "2",
-              "label": "Earlier plan",
-              "value": "Unpack today"
-            }
-          ],
-          "pictures": [
-            {
-              "id": "view3",
-              "index": 3,
-              "label": ""
-            }
-          ]
-        }
-      ],
-      "questions": [
-        {
-          "id": "help",
-          "prompt": "Can you give me a hand?",
-          "hint": "I’ll …"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "What will you do after that?",
-          "hint": "Then I’ll … so we can …"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "Are we painting today?",
-          "hint": "No, we’re going to … tomorrow. Today …"
-        }
-      ],
-      "questionPurpose": "response"
+            "hint": "I’ll move … / We’re going to …",
+            "answer": "I’ll move this chair so we can unpack. We’re going to paint tomorrow"
+          }
+        ]
+      }
     },
     "s_reply": {
       "type": "facts",

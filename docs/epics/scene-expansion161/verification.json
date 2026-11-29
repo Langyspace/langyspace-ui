@@ -1,0 +1,169 @@
+{
+  "baseCommit": "dd0e37bb1fe0e9fc31fbdba05445a16f514558f3",
+  "authorship": [
+    {
+      "key": "b2-06",
+      "page": "s_mission",
+      "otherContentPreserved": true,
+      "boundsWithinImage": true,
+      "hotspotCount": 3
+    },
+    {
+      "key": "b2-06",
+      "page": "s_reply",
+      "otherContentPreserved": true,
+      "boundsWithinImage": true,
+      "hotspotCount": 3
+    },
+    {
+      "key": "c1-04",
+      "page": "s_mission",
+      "otherContentPreserved": true,
+      "boundsWithinImage": true,
+      "hotspotCount": 4
+    },
+    {
+      "key": "c1-04",
+      "page": "s_reply",
+      "otherContentPreserved": true,
+      "boundsWithinImage": true,
+      "hotspotCount": 4
+    },
+    {
+      "key": "a1-08",
+      "page": "s_mission",
+      "otherContentPreserved": true,
+      "boundsWithinImage": true,
+      "hotspotCount": 3
+    },
+    {
+      "key": "b2-10",
+      "page": "s_mission",
+      "otherContentPreserved": true,
+      "boundsWithinImage": true,
+      "hotspotCount": 4
+    },
+    {
+      "key": "b2-10",
+      "page": "s_reply",
+      "otherContentPreserved": true,
+      "boundsWithinImage": true,
+      "hotspotCount": 4
+    }
+  ],
+  "audioFilesChanged": 0,
+  "canonicalPrefixPreserved": true,
+  "rawPngsPreserved": true,
+  "publicSourceChanged": false,
+  "tests": {
+    "passedAcrossFocusedRuns": 11,
+    "firstRun": {
+      "passed": 9,
+      "timeout": 2
+    },
+    "retryFailedOnly": {
+      "passed": 2,
+      "maxWorkers": 1,
+      "timeoutUnchangedMs": 5000
+    },
+    "afterCopyRefinement": {
+      "passed": 4,
+      "scope": "C1.04 and B2.10 before/after listening",
+      "maxWorkers": 1
+    }
+  },
+  "typecheckExitCode": 0,
+  "publication": "none",
+  "visualGateReview": "pending human",
+  "browser": [
+    {
+      "page": "b2-06-mission",
+      "imageStable": true,
+      "cardBaseAndWidthStable": true,
+      "cardGrowsUp": true,
+      "pageNotDisplaced": true,
+      "headerClearancePx": 233.78,
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "page": "b2-06-reply",
+      "imageStable": true,
+      "cardBaseAndWidthStable": true,
+      "cardGrowsUp": true,
+      "pageNotDisplaced": true,
+      "headerClearancePx": 167.38,
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "page": "c1-04-mission",
+      "imageStable": true,
+      "cardBaseAndWidthStable": true,
+      "cardGrowsUp": true,
+      "pageNotDisplaced": true,
+      "headerClearancePx": 20.09,
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "page": "c1-04-reply",
+      "imageStable": true,
+      "cardBaseAndWidthStable": true,
+      "cardGrowsUp": true,
+      "pageNotDisplaced": true,
+      "headerClearancePx": 20.09,
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "page": "a1-08-mission",
+      "imageStable": true,
+      "cardBaseAndWidthStable": true,
+      "cardGrowsUp": true,
+      "pageNotDisplaced": true,
+      "headerClearancePx": 51.2,
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "page": "b2-10-mission",
+      "imageStable": true,
+      "cardBaseAndWidthStable": true,
+      "cardGrowsUp": true,
+      "pageNotDisplaced": true,
+      "headerClearancePx": 47.31,
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    },
+    {
+      "page": "b2-10-reply",
+      "imageStable": true,
+      "cardBaseAndWidthStable": true,
+      "cardGrowsUp": true,
+      "pageNotDisplaced": true,
+      "headerClearancePx": 47.0,
+      "viewport": {
+        "height": 720,
+        "width": 1280
+      }
+    }
+  ],
+  "themes": {
+    "dark": "7 representative page states at 1280x720",
+    "light": "C1.04 reply; native contrast observed; dark restored"
+  },
+  "listeningContinuityChecks": true
+}

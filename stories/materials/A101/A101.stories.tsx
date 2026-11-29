@@ -73,4 +73,8 @@ export const Dialogue: Story = { args: { initialPageId: 's6' } }
 export const Listening: Story = {
   args: { initialPageId: 's9', learnerName: 'Carla' },
 }
-export const Homework: Story = { args: { initialPageId: 's13' } }
+export const Homework: Story = {
+  name: 'Use YouTube in English',
+  args: { initialPageId: 's13' },
+  tags: ['visual-review'],
+}

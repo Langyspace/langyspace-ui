@@ -1,0 +1,32 @@
+{
+  "lesson": "b1-09",
+  "page": "s_reply",
+  "newImages": [
+    {
+      "file": "stories/materials/Course/assets/b1-09-bike-detail163.png",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2223e-aa0f-75c1-a2aa-b4aa78f2de3a/exec-ad3b7c93-82ed-4d45-98db-2ad443fe87c2.png",
+      "sha256": "0abc3f897f262de7e8e076292743c75211e8217adf86fb1ffb577adf67178980",
+      "dimensions": [1536, 1024],
+      "tool": "built-in image_gen",
+      "generationCalls": 1,
+      "references": [],
+      "processing": "byte-identical PNG copy, no semantic editing",
+      "promptFile": "docs/epics/scene-expansion163/b1-09.prompt.txt",
+      "promptSha256": "35836c06428301f9be138189a3bd2d1cedd38c3e7e13a9ce96a0e362db032e76",
+      "requestFile": "docs/epics/scene-expansion163/b1-09.request.json",
+      "requestSha256": "70f624777e125998028795f635ab88bded86ee4a62040b03036ee0fb2ed46997",
+      "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489"
+    }
+  ],
+  "reusedImages": [
+    {
+      "file": "stories/materials/Course/assets/b1-09-bicycle123.webp",
+      "sha256": "2cb100ad85fe3ad58e26b227bd34313d64e8ee3fab87369fdade4817e2a6317a",
+      "role": "Owner’s reference photo"
+    }
+  ],
+  "visualNotes": "The partial view shows the blue frame and black basket. Its angle and framing do not verify the sticker or serial number. The newer illustration represents only a possible match.",
+  "audioFilesChanged": 0,
+  "publication": "none",
+  "visualGateReview": "pending human"
+}

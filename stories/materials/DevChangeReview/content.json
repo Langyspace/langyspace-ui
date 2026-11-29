@@ -1,0 +1,464 @@
+{
+  "key": "extra-dev-change-review",
+  "title": "Reviewing changes together",
+  "vocabulary": [
+    {
+      "id": "V.0",
+      "word": "open a pull request",
+      "example": "I’ll open a pull request and ask you to review it",
+      "translation": "abrir um pedido de revisão da mudança",
+      "exampleTranslation": "Vou abrir um pedido de revisão e pedir para você revisar."
+    },
+    {
+      "id": "V.1",
+      "word": "walk someone through a change",
+      "example": "Could you walk me through the change?",
+      "translation": "explicar a alteração passo a passo",
+      "exampleTranslation": "Você pode me explicar a mudança passo a passo?"
+    },
+    {
+      "id": "V.2",
+      "word": "an edge case",
+      "example": "What if someone searches for spaces only? That’s an edge case",
+      "translation": "uma situação fora do caminho mais comum",
+      "exampleTranslation": "E se alguém buscar só por espaços? É um caso que vale testar."
+    },
+    {
+      "id": "V.3",
+      "word": "test coverage",
+      "example": "We have test coverage for a valid email. What about a blank one?",
+      "translation": "cobertura dos testes",
+      "exampleTranslation": "Temos cobertura de testes para um e-mail válido. E se estiver em branco?"
+    },
+    {
+      "id": "V.4",
+      "word": "request changes",
+      "example": "I’d request changes because this link takes people to the wrong page",
+      "translation": "pedir ajustes antes da aprovação",
+      "exampleTranslation": "Eu pediria ajustes porque esse link leva à página errada."
+    },
+    {
+      "id": "V.5",
+      "word": "approve a change",
+      "example": "The link opens the right page now. I’m ready to approve the change",
+      "translation": "aprovar uma alteração",
+      "exampleTranslation": "Agora o link abre a página certa. Podemos aprovar a mudança."
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "D.1",
+      "speaker": "Priya",
+      "text": "Could you walk me through what happens when I click Create account?"
+    },
+    {
+      "id": "D.2",
+      "speaker": "Owen",
+      "text": "Sure. The button turns off while the form is sending, so a second click won’t send another request"
+    },
+    {
+      "id": "D.3",
+      "speaker": "Priya",
+      "text": "How do I know the signup worked?"
+    },
+    {
+      "id": "D.4",
+      "speaker": "Owen",
+      "text": "You’ll see the welcome screen as soon as the server confirms the account"
+    },
+    {
+      "id": "D.5",
+      "speaker": "Priya",
+      "text": "Which part did you test?"
+    },
+    {
+      "id": "D.6",
+      "speaker": "Owen",
+      "text": "I tested a successful signup. The test checks that the welcome screen appears"
+    }
+  ],
+  "dialogueQuestions": [
+    {
+      "id": "dq1",
+      "prompt": "Why does the button turn off?",
+      "hint": "Listen for what a second click could do.",
+      "answer": "It turns off to prevent a second request while the first one is sending."
+    },
+    {
+      "id": "dq2",
+      "prompt": "When does the welcome screen appear?",
+      "hint": "What does the server have to do first?",
+      "answer": "The welcome screen appears when the server confirms the account."
+    },
+    {
+      "id": "dq3",
+      "prompt": "What did Owen’s test check?",
+      "hint": "Which screen did the test look for?",
+      "answer": "It checked that the welcome screen appeared after a successful signup."
+    }
+  ],
+  "note": {
+    "id": "N.1",
+    "speaker": "Priya",
+    "text": "Hey! QA has time for one check on the test phone before lunch. Could you send me the steps and what the person should see? I’ll pass them on. I need your note by eleven thirty"
+  },
+  "noteQuestions": [
+    {
+      "id": "nq1",
+      "prompt": "What limits the check you can ask QA to run?",
+      "hint": "Listen for the device, the time available and the number of checks",
+      "answer": "QA can run one check on the test phone before lunch."
+    },
+    {
+      "id": "nq2",
+      "prompt": "What two things does Priya want in the note?",
+      "hint": "Think about action and result.",
+      "answer": "Priya wants the steps to follow and what the person should see."
+    },
+    {
+      "id": "nq3",
+      "prompt": "When does Priya need your note, and what will she do with it?",
+      "hint": "Listen for the deadline and who gets the details next",
+      "answer": "She needs it by 11:30 so she can pass the details on to QA"
+    }
+  ],
+  "ask": [
+    {
+      "id": "A.1",
+      "speaker": "Owen",
+      "text": "Here’s the signup issue. What would you like to know?",
+      "cue": "Find out what the team saw",
+      "hint": "Did both clicks …?",
+      "example": "Did both clicks send a request, or did the customer only see the button light up twice?"
+    },
+    {
+      "id": "A.2",
+      "speaker": "Owen",
+      "text": "We saw two requests on a slow connection. I don’t know if the customer ended up with two accounts",
+      "cue": "Check what one signup should do",
+      "hint": "So the form should …",
+      "example": "So even when someone clicks twice, the form should only send one request. Is that right?"
+    }
+  ],
+  "compare": [
+    {
+      "id": "C.1",
+      "speaker": "Owen",
+      "text": "Can someone who gets the error actually do what the message says?",
+      "cue": "Describe what the person can do next",
+      "hint": "The message tells me to …, but …",
+      "example": "The message tells me to try again, but the button stays disabled even after the request has finished"
+    },
+    {
+      "id": "C.2",
+      "speaker": "Owen",
+      "text": "The request has finished. What would you expect to be able to do now?",
+      "cue": "Explain what should change",
+      "hint": "I’d expect the button to …",
+      "example": "I’d expect the button to become available so I can try again"
+    }
+  ],
+  "review": [
+    {
+      "id": "R.1",
+      "speaker": "Owen",
+      "text": "Would you merge this version? What makes you say that?",
+      "cue": "Give a decision and explain what a user would experience",
+      "hint": "After an error, …",
+      "example": "I’d request changes. Someone who gets an error can’t press the button again"
+    },
+    {
+      "id": "R.2",
+      "speaker": "Owen",
+      "text": "What about changing the name to isSubmitting?",
+      "cue": "Say whether the name should hold up the review",
+      "hint": "I’d treat the name as …",
+      "example": "I’d treat the name as an optional suggestion. It makes the code clearer, but it won’t let the user retry"
+    },
+    {
+      "id": "R.3",
+      "speaker": "Owen",
+      "text": "QA has one check before lunch. Which sequence should they run?",
+      "cue": "Give the steps and the result QA should look for",
+      "hint": "First … Then check whether …",
+      "example": "Make the first request fail, then try submitting again. Check that the button is available and the welcome screen appears when the retry succeeds"
+    }
+  ],
+  "author": [
+    {
+      "id": "P.1",
+      "speaker": "Priya",
+      "text": "We only use this once. What do we gain by moving it?",
+      "cue": "Explain your choice or ask what’s unclear",
+      "hint": "I chose this because …",
+      "example": "I chose the helper because its name tells me what the form is checking"
+    },
+    {
+      "id": "P.2",
+      "speaker": "Priya",
+      "text": "What would the next developer understand faster?",
+      "cue": "Explain what the name makes clearer",
+      "hint": "At the call site, …",
+      "example": "At the call site, the name tells me what we’re checking. I don’t need to open the helper to see its purpose"
+    },
+    {
+      "id": "P.3",
+      "speaker": "Priya",
+      "text": "What should I look for in your next update?",
+      "cue": "Agree on what to do and why",
+      "hint": "I’ll … because …",
+      "example": "I’ll keep the check in the form for now. If another field needs the same rule, I’ll extract it then"
+    }
+  ],
+  "authorAlternatives": [
+    {
+      "id": "P.2.undo",
+      "speaker": "Priya",
+      "text": "When would it be worth introducing the helper?",
+      "cue": "Say when reuse would help",
+      "hint": "If another field …",
+      "example": "If a second field needs the same spaces-only check, I’d give the rule a name and reuse it"
+    },
+    {
+      "id": "P.2.clarify",
+      "speaker": "Priya",
+      "text": "I had to open it to see how it handles spaces. What would make that clearer?",
+      "cue": "Address Priya’s concern",
+      "hint": "To make that clearer, I could …",
+      "example": "I could name the rule more precisely or keep the short check here so you can see exactly what it does"
+    }
+  ],
+  "finish": [
+    {
+      "id": "F.1",
+      "speaker": "Owen",
+      "text": "Can we merge it now? What changed your mind, or what evidence do you still need?",
+      "cue": "Make a decision and cite the evidence",
+      "hint": "The two tests show … / My remaining concern is …",
+      "example": "I’d approve. Two quick clicks send only one request, and people can try again after an error. The name can wait"
+    }
+  ],
+  "cards": [
+    {
+      "id": "HW.0",
+      "word": "open a pull request",
+      "translation": "abrir um pedido de revisão da mudança",
+      "example": "I’ll open a pull request for the signup change",
+      "exampleTranslation": "Vou abrir um pedido de revisão para a mudança no cadastro."
+    },
+    {
+      "id": "HW.1",
+      "word": "review a change",
+      "translation": "revisar uma alteração",
+      "example": "Could you review this change before lunch?",
+      "exampleTranslation": "Você pode revisar esta alteração antes do almoço?"
+    },
+    {
+      "id": "HW.2",
+      "word": "walk someone through a change",
+      "translation": "explicar a alteração passo a passo",
+      "example": "Let me walk you through what happens after you click",
+      "exampleTranslation": "Vou mostrar passo a passo o que acontece depois do clique."
+    },
+    {
+      "id": "HW.3",
+      "word": "the author",
+      "translation": "quem propôs a alteração",
+      "example": "Owen is the author of this pull request",
+      "exampleTranslation": "Owen é o autor deste pedido de revisão."
+    },
+    {
+      "id": "HW.4",
+      "word": "the reviewer",
+      "translation": "quem revisa a alteração",
+      "example": "The reviewer spotted a problem after a failed request",
+      "exampleTranslation": "Quem revisou percebeu um problema após uma solicitação com falha."
+    },
+    {
+      "id": "HW.5",
+      "word": "a code diff",
+      "translation": "comparação entre versões do código",
+      "example": "The diff shows where Owen moved that line",
+      "exampleTranslation": "A comparação mostra para onde Owen moveu aquela linha."
+    },
+    {
+      "id": "HW.6",
+      "word": "an edge case",
+      "translation": "uma situação fora do caminho mais comum",
+      "example": "An email field filled with spaces is an edge case worth testing",
+      "exampleTranslation": "Um campo de e-mail só com espaços é um caso que vale testar."
+    },
+    {
+      "id": "HW.7",
+      "word": "test coverage",
+      "translation": "cobertura dos testes",
+      "example": "We have test coverage for signup, but what about retries?",
+      "exampleTranslation": "Temos testes para o cadastro, mas e para as novas tentativas?"
+    },
+    {
+      "id": "HW.8",
+      "word": "a failing test",
+      "translation": "um teste que falha",
+      "example": "The failing test showed that the button stayed disabled",
+      "exampleTranslation": "O teste que falhou mostrou que o botão continuava desativado."
+    },
+    {
+      "id": "HW.9",
+      "word": "a duplicate request",
+      "translation": "uma solicitação duplicada",
+      "example": "A second click used to send a duplicate request",
+      "exampleTranslation": "Antes, um segundo clique enviava uma solicitação duplicada."
+    },
+    {
+      "id": "HW.10",
+      "word": "retry a request",
+      "translation": "tentar enviar a solicitação de novo",
+      "example": "The customer should be able to retry the request",
+      "exampleTranslation": "A pessoa deve conseguir tentar enviar a solicitação novamente."
+    },
+    {
+      "id": "HW.11",
+      "word": "a disabled button",
+      "translation": "um botão desativado",
+      "example": "A disabled button can’t be pressed",
+      "exampleTranslation": "Não dá para pressionar um botão desativado."
+    },
+    {
+      "id": "HW.12",
+      "word": "a successful response",
+      "translation": "uma resposta de sucesso",
+      "example": "The welcome screen appears after a successful response",
+      "exampleTranslation": "A tela de boas-vindas aparece após uma resposta de sucesso."
+    },
+    {
+      "id": "HW.13",
+      "word": "an error message",
+      "translation": "uma mensagem de erro",
+      "example": "The error message says to try again",
+      "exampleTranslation": "A mensagem de erro diz para tentar novamente."
+    },
+    {
+      "id": "HW.14",
+      "word": "request changes",
+      "translation": "pedir ajustes antes da aprovação",
+      "example": "I’ll request changes so we fix the retry first",
+      "exampleTranslation": "Vou pedir alterações para corrigirmos primeiro a nova tentativa."
+    },
+    {
+      "id": "HW.15",
+      "word": "an optional suggestion",
+      "translation": "uma sugestão opcional",
+      "example": "The new variable name is an optional suggestion",
+      "exampleTranslation": "O novo nome da variável é uma sugestão opcional."
+    },
+    {
+      "id": "HW.16",
+      "word": "a helper function",
+      "translation": "uma função auxiliar",
+      "example": "The helper function checks whether the field is blank",
+      "exampleTranslation": "A função auxiliar verifica se o campo está em branco."
+    },
+    {
+      "id": "HW.17",
+      "word": "a call site",
+      "translation": "o ponto do código que chama a função",
+      "example": "At the call site, the name tells me what we’re checking",
+      "exampleTranslation": "No ponto de chamada, o nome me diz o que estamos verificando."
+    },
+    {
+      "id": "HW.18",
+      "word": "address a comment",
+      "translation": "responder ao ponto levantado no comentário",
+      "example": "I’ll address your comment by adding a retry test",
+      "exampleTranslation": "Vou tratar seu comentário acrescentando um teste de nova tentativa."
+    },
+    {
+      "id": "HW.19",
+      "word": "approve a change",
+      "translation": "aprovar uma alteração",
+      "example": "I’ll approve the change now that both checks pass",
+      "exampleTranslation": "Vou aprovar a mudança agora que as duas verificações passaram."
+    }
+  ],
+  "shadowing": [
+    {
+      "id": "SH.1",
+      "speaker": "Kim",
+      "text": "Could you walk me through the change?",
+      "translation": "Pode me explicar a alteração passo a passo?"
+    },
+    {
+      "id": "SH.2",
+      "speaker": "Priya",
+      "text": "What happens if the first request fails?",
+      "translation": "O que acontece se a primeira solicitação falhar?"
+    },
+    {
+      "id": "SH.3",
+      "speaker": "Kim",
+      "text": "Could we cover that case in a test?",
+      "translation": "Dá para cobrir esse caso com um teste?"
+    },
+    {
+      "id": "SH.4",
+      "speaker": "Kim",
+      "text": "I’d treat the name as an optional suggestion",
+      "translation": "Eu deixaria a mudança de nome como sugestão opcional"
+    },
+    {
+      "id": "SH.5",
+      "speaker": "Owen",
+      "text": "What would be clearer at the call site?",
+      "translation": "O que ficaria mais claro no ponto em que a função é chamada?"
+    },
+    {
+      "id": "SH.6",
+      "speaker": "Kim",
+      "text": "I’ll keep the check in the form for now",
+      "translation": "Por enquanto vou deixar a verificação no formulário"
+    },
+    {
+      "id": "SH.7",
+      "speaker": "Kim",
+      "text": "The retry works now, so I’m happy to approve",
+      "translation": "A nova tentativa já funciona. Por mim, podemos aprovar"
+    }
+  ],
+  "video": {
+    "title": "Watch and answer",
+    "instruction": "Watch how Matt sends suggestions. Decide when you would ask the author to make a change",
+    "video": {
+      "videoId": "LheeJPkdCu8",
+      "startSeconds": 490,
+      "endSeconds": 543,
+      "title": "How to Review a Pull Request Like a Senior Developer",
+      "credit": "Matt Stauffer"
+    },
+    "items": [
+      {
+        "id": "vq1",
+        "prompt": "Why does Matt start a review?",
+        "hint": "Listen for how many suggestions he expects to make",
+        "answer": "He starts a review because he expects to make more than one suggestion"
+      },
+      {
+        "id": "vq2",
+        "prompt": "How does he make the small edit easy for the author to apply?",
+        "hint": "Watch what he puts in the inline comment",
+        "answer": "He adds a suggested edit that the author can accept directly"
+      },
+      {
+        "id": "vq3",
+        "prompt": "When would he choose “Request changes”?",
+        "hint": "Listen for what he wants the author to do before he looks again",
+        "answer": "He would choose it when the author needs to fix something before he reviews the change again"
+      },
+      {
+        "id": "vq4",
+        "prompt": "A teammate’s edit leaves an outdated help link on screen. Would you suggest an edit or request changes? Why?",
+        "hint": "Consider whether you know the right destination and who needs to check it",
+        "answer": "Example: If I know the correct URL, I can suggest it directly. If we still need to confirm where customers should go, I’d ask the author to check before merging"
+      }
+    ]
+  }
+}

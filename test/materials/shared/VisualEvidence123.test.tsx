@@ -38,17 +38,17 @@ describe('Visual oral practice', () => {
     expect(screen.getByText('$25', { exact: true })).toBeVisible()
     expect(screen.queryByText('$12', { exact: true })).not.toBeInTheDocument()
   })
-  it('lets a learner identify a wrong delivery from pictures, then start a fresh order', () => {
+  it('lets a learner compare a spoken order with the tray and confirm or correct it', () => {
     show(cafe.activities.s_mission)
-    fireEvent.click(screen.getByRole('button', { name: 'Check the tray' }))
-    expect(screen.getByRole('img', { name: 'Coffee' })).toBeVisible()
-    expect(screen.getByRole('img', { name: 'Cake' })).toBeVisible()
-    expect(
-      screen.queryByText('On the tray: coffee and cake'),
-    ).not.toBeInTheDocument()
-    fireEvent.click(screen.getByRole('button', { name: 'Order again' }))
-    fireEvent.click(screen.getByRole('button', { name: 'Coffee' }))
-    fireEvent.click(screen.getByRole('button', { name: 'Check the tray' }))
-    expect(screen.getByRole('img', { name: 'Tea' })).toBeVisible()
+    fireEvent.click(screen.getByRole('button', { name: 'Your tray' }))
+    const model = cafe.activities.s_mission.scene.hotspots.find(
+      (item) => item.label === 'Your tray',
+    )!
+    expect(screen.getByText(model.example)).toBeVisible()
+    expect(screen.queryByText(model.answer)).not.toBeInTheDocument()
+    fireEvent.click(screen.getByRole('button', { name: 'Show a hint' }))
+    expect(screen.getByText(model.hint)).toBeVisible()
+    fireEvent.click(screen.getByRole('button', { name: 'Show an example' }))
+    expect(screen.getByText(model.answer)).toBeVisible()
   })
 })

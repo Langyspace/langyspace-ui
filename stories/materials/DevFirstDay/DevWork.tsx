@@ -24,7 +24,7 @@ function WorkMonitor(
 ) {
   return (
     <ThemeProvider theme={theme}>
-      <ExercisePanel {...props} variant="monitor" screenAspectRatio={4 / 3} />
+      <ExercisePanel {...props} variant="monitor" />
     </ThemeProvider>
   )
 }

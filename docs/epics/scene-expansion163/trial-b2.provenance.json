@@ -1,0 +1,32 @@
+{
+  "material": "trial-b2",
+  "page": "work-boundary",
+  "tool": "image_gen (built-in)",
+  "references": [],
+  "canonicalPrompt": {
+    "path": "docs/materials/prompts/langy-illustration-v1.8.txt",
+    "sha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489",
+    "prefixBytes": 1909
+  },
+  "prompt": {
+    "path": "docs/epics/scene-expansion163/trial-b2.prompt.txt",
+    "sha256": "7d4a37a8636e7290a6de2337399c983dd0b160843f7e72f7f1e72d0c731040f2"
+  },
+  "request": {
+    "path": "docs/epics/scene-expansion163/trial-b2.request.json",
+    "sha256": "33e8d0e21c22259c2dd7c5aaedf1ee30dcf8da11a1b3a1187ebd04d734354350"
+  },
+  "original": "/Users/margaridamartins/.codex/generated_images/01a2223e-7be9-7173-a5fa-036c922ceaa6/exec-c8f42fb8-55f8-4889-8866-463453d08c37.png",
+  "asset": {
+    "path": "stories/materials/TrialB2/assets/scene-after-hours163.png",
+    "sha256": "c3586fae71e7c3e73362c1d5a22ff7da33345a404e5bc0ade8d89078965166fa",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1869723
+  },
+  "checks": {
+    "sameBytesAsOriginal": true,
+    "canonicalPrefixVerified": true,
+    "visual": "Ana with a closed laptop and phone, Kim with pen over a blank planner, and both faces and hands visible."
+  }
+}

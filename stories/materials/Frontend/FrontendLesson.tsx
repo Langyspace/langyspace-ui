@@ -215,6 +215,7 @@ export function FrontendLesson({ initialPageId }: FrontendLessonProps) {
   return (
     <S.Stage>
       <MaterialSlideDeck
+        materialKey="tema-frontend"
         label="B1 Tech · Frontend"
         pageId={pageId}
         onPageChange={(next) => {

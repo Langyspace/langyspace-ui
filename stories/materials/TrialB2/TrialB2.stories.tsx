@@ -16,6 +16,10 @@ export const Introduction: Story = {
 }
 export const PictureTalk: Story = { args: { initialPageId: 's2' } }
 export const Dialogue: Story = { args: { initialPageId: 's3' } }
+export const AfterHoursCoverage: Story = {
+  args: { initialPageId: 'work-boundary' },
+  tags: ['visual-review', 'layout-boundary'],
+}
 export const WorkLocation: Story = { args: { initialPageId: 's41' } }
 export const WorkSchedule: Story = { args: { initialPageId: 's42' } }
 export const Priorities: Story = { args: { initialPageId: 's43' } }

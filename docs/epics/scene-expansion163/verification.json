@@ -1,0 +1,95 @@
+{
+  "baseCommit": "21067187",
+  "courseTargets": {
+    "a2-03": [
+      "s_mission"
+    ],
+    "a2-07": [
+      "s_mission",
+      "s_reply"
+    ],
+    "a2-10": [
+      "s_mission",
+      "s_reply"
+    ],
+    "a2-11": [
+      "s_mission",
+      "s_reply"
+    ],
+    "b1-09": [
+      "s_reply"
+    ],
+    "b1-12": [
+      "s_mission",
+      "s_reply"
+    ],
+    "b2-08": [
+      "s_mission",
+      "s_reply"
+    ],
+    "b2-09": [
+      "s_mission",
+      "s_reply"
+    ]
+  },
+  "trialAddedPage": "work-boundary",
+  "pagesChangedOrAdded": 15,
+  "imageGenCalls": 6,
+  "newAssets": [
+    {
+      "lesson": "a2-07",
+      "asset": "stories/materials/Course/assets/a2-07-scene163.png",
+      "sha256": "eee092926a3b3620d09d30b510260f83d2f90169b1fa545e0cc06556204fd3cb",
+      "prompt": "docs/epics/scene-expansion163/a2-07.prompt.txt",
+      "request": "docs/epics/scene-expansion163/a2-07.request.json",
+      "provenance": "docs/epics/scene-expansion163/a2-07.media.json"
+    },
+    {
+      "lesson": "a2-11",
+      "asset": "stories/materials/Course/assets/a2-11-scene163.png",
+      "sha256": "f27661f400c8c046e3eae2dd5a45af3fed3311ed3b9e7f00987992af56a1cbb2",
+      "prompt": "docs/epics/scene-expansion163/a2-11.prompt.txt",
+      "request": "docs/epics/scene-expansion163/a2-11.request.json",
+      "provenance": "docs/epics/scene-expansion163/a2-11.media.json"
+    },
+    {
+      "lesson": "b1-09",
+      "asset": "stories/materials/Course/assets/b1-09-bike-detail163.png",
+      "sha256": "0abc3f897f262de7e8e076292743c75211e8217adf86fb1ffb577adf67178980",
+      "prompt": "docs/epics/scene-expansion163/b1-09.prompt.txt",
+      "request": "docs/epics/scene-expansion163/b1-09.request.json",
+      "provenance": "docs/epics/scene-expansion163/b1-09.media.json"
+    },
+    {
+      "lesson": "b1-12",
+      "asset": "stories/materials/Course/assets/b1-12-scene163.png",
+      "sha256": "e991466b087340461fe1fcc83e787f42df284842d7ac2126256a8f7b17a1ac65",
+      "prompt": "docs/epics/scene-expansion163/b1-12.prompt.txt",
+      "request": "docs/epics/scene-expansion163/b1-12.request.json",
+      "provenance": "docs/epics/scene-expansion163/b1-12.media.json"
+    },
+    {
+      "lesson": "b2-09",
+      "asset": "stories/materials/Course/assets/b2-09-scene163.png",
+      "sha256": "536f64b6a06cf79b706b93c0fbbb9fe5c7a32804fbea0b2469f1d2737d623dc9",
+      "prompt": "docs/epics/scene-expansion163/b2-09.prompt.txt",
+      "request": "docs/epics/scene-expansion163/b2-09.request.json",
+      "provenance": "docs/epics/scene-expansion163/b2-09.media.json"
+    },
+    {
+      "lesson": "trial-b2",
+      "asset": "stories/materials/TrialB2/assets/scene-after-hours163.png",
+      "sha256": "c3586fae71e7c3e73362c1d5a22ff7da33345a404e5bc0ade8d89078965166fa",
+      "prompt": "docs/epics/scene-expansion163/trial-b2.prompt.txt",
+      "request": "docs/epics/scene-expansion163/trial-b2.request.json",
+      "provenance": "docs/epics/scene-expansion163/trial-b2.provenance.json"
+    }
+  ],
+  "canonicalPrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489",
+  "existingAudioChanged": false,
+  "sourceAndPageOrderVerified": true,
+  "publication": "local preview",
+  "browserVerification": "9 lessons at 1280 × 720, representative interactions in B2.09 and experimental C1/C2",
+  "tests": "16 passed across 3 files",
+  "typecheck": "passed"
+}

@@ -1,11 +1,15 @@
 import { useState } from 'react'
 import { withFreeConversationPageIds } from './freeConversationEnding'
+import { withHomeworkReviewPageIds } from './homeworkReview'
 export function useLessonPage(
   initialPageId: string | undefined,
   materialKey: string,
   authoredIds: readonly string[],
 ) {
-  const ids = withFreeConversationPageIds(authoredIds)
+  const ids = withHomeworkReviewPageIds(
+    materialKey,
+    withFreeConversationPageIds(authoredIds),
+  )
   const key = 'langy-page:' + materialKey
   const [id, setId] = useState(() => {
     if (initialPageId !== undefined)

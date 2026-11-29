@@ -97,6 +97,7 @@ export function TrialPreviewLesson({
   vocabulary,
   dialogue,
   recordings,
+  speakingTask,
   freeConversationInstruction,
   video,
 }: TrialPreviewLessonProps) {
@@ -118,10 +119,29 @@ export function TrialPreviewLesson({
       }
     : undefined
   const introductionPages = introductionPage ? [introductionPage] : []
+  const speakingTaskPages = speakingTask
+    ? [
+        {
+          id: speakingTask.id,
+          label: speakingTask.title,
+          content: (
+            <SlidePage
+              eyebrow="Roleplay"
+              title={speakingTask.title}
+              instruction={speakingTask.instruction}
+              width={{ mediaAspectRatio: speakingTask.mediaAspectRatio }}
+            >
+              {speakingTask.content}
+            </SlidePage>
+          ),
+        },
+      ]
+    : []
   const pageIds = [
     ...introductionPages.map((page) => page.id),
     's2',
     's3',
+    ...speakingTaskPages.map((page) => page.id),
     ...(video ? ['s_video_comedy'] : []),
     'free-conversation',
     'next-steps',
@@ -162,6 +182,7 @@ export function TrialPreviewLesson({
                 />
               ),
             },
+            ...speakingTaskPages,
             ...(video
               ? [
                   {

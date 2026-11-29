@@ -728,5 +728,35 @@
     "kind": "extra",
     "tags": ["Developer English", "Trabalho", "Conversação"],
     "coverSource": "stories/materials/DevFirstDay/assets/cover95.png"
+  },
+  {
+    "key": "extra-dev-support",
+    "code": "DEV.04",
+    "title": "A day on support",
+    "description": "Faça a triagem de chamados, reproduza um problema, acompanhe o reteste e passe o plantão em inglês.",
+    "levels": ["B1", "B2"],
+    "kind": "extra",
+    "tags": ["Developer English", "Trabalho", "Conversação"],
+    "coverSource": "stories/materials/DevSupport/assets/cover.webp"
+  },
+  {
+    "key": "extra-dev-change-review",
+    "code": "DEV.05",
+    "title": "Reviewing changes together",
+    "description": "Revise o cadastro com Owen, responda ao feedback de Priya e decida se está pronto para aprovação.",
+    "levels": ["B2"],
+    "kind": "extra",
+    "tags": ["Developer English", "Trabalho", "Conversação"],
+    "coverSource": "stories/materials/DevChangeReview/assets/cover.webp"
+  },
+  {
+    "key": "extra-dev-one-on-one",
+    "code": "DEV.06",
+    "title": "Your one-on-one with your manager",
+    "description": "Converse sobre as primeiras semanas no time, peça feedback e combine seu próximo passo.",
+    "levels": ["B2", "C1"],
+    "kind": "extra",
+    "tags": ["Developer English", "Trabalho", "Conversação"],
+    "coverSource": "stories/materials/DevOneOnOne/assets/cover.webp"
   }
 ]

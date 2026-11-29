@@ -308,8 +308,8 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Role-play the situation",
-      "instruction": "Can you help me? Choose a room problem, tell reception your room number and ask for help",
+      "title": "Ask reception for help",
+      "instruction": "Choose the shower or the light, say you’re in room 204 and ask for help",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -420,79 +420,66 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "choices",
-      "title": "Room problems",
-      "options": [
-        {
-          "id": "shower",
-          "title": "Shower",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Room",
-              "value": "204"
+      "type": "scene-choice",
+      "title": "A room problem and a request",
+      "image": "a1-08-scene161",
+      "questions": [],
+      "scene": {
+        "alt": "Hotel receptionist Kim listens to Ana; the cutaway room shows an unlit lamp, a shower without running water and two folded towels; native roleplay facts identify the problem",
+        "aspectRatio": 1.5,
+        "hotspots": [
+          {
+            "id": "shower",
+            "label": "Shower",
+            "summary": "Room 204",
+            "example": "Roleplay problem: the shower doesn’t work",
+            "prompt": "",
+            "xPercent": 92.0,
+            "yPercent": 44.5,
+            "targetBounds": {
+              "xPercent": 85,
+              "yPercent": 27,
+              "widthPercent": 14,
+              "heightPercent": 35
             },
-            {
-              "id": "2",
-              "label": "You need",
-              "value": "Two towels"
-            }
-          ],
-          "pictures": [
-            {
-              "id": "view0",
-              "index": 0,
-              "label": ""
-            }
-          ]
-        },
-        {
-          "id": "light",
-          "title": "Light",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Room",
-              "value": "204"
+            "hint": "I’m in room … / The … doesn’t work",
+            "answer": "I’m in room two oh four. The shower doesn’t work. Can you help me, please?"
+          },
+          {
+            "id": "light",
+            "label": "Light",
+            "summary": "Room 204",
+            "example": "Roleplay problem: the light doesn’t work",
+            "prompt": "",
+            "xPercent": 75.0,
+            "yPercent": 63.5,
+            "targetBounds": {
+              "xPercent": 69,
+              "yPercent": 53,
+              "widthPercent": 12,
+              "heightPercent": 21
             },
-            {
-              "id": "2",
-              "label": "You need",
-              "value": "Help this evening"
-            }
-          ],
-          "pictures": [
-            {
-              "id": "view1",
-              "index": 1,
-              "label": ""
-            }
-          ]
-        }
-      ],
-      "questions": [
-        {
-          "id": "help",
-          "prompt": "What room are you in?",
-          "hint": "I’m in room …"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "What’s the problem?",
-          "hint": "The … doesn’t work"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "What do you need?",
-          "hint": "Can I have …, please?"
-        }
-      ],
-      "questionPurpose": "response",
-      "image": "a1-08-hotel-problems123",
-      "pictureGrid": {
-        "columns": 2,
-        "rows": 1,
-        "sourceAspectRatio": 2
+            "hint": "The … doesn’t work / Can someone …?",
+            "answer": "I’m in room two oh four. The light doesn’t work. Can someone come this evening, please?"
+          },
+          {
+            "id": "towels",
+            "label": "Two towels",
+            "summary": "A request",
+            "example": "Room 204; ask for two clean towels",
+            "prompt": "",
+            "xPercent": 92.5,
+            "yPercent": 67.5,
+            "targetBounds": {
+              "xPercent": 86,
+              "yPercent": 63,
+              "widthPercent": 13,
+              "heightPercent": 9
+            },
+            "hint": "Can I have …, please?",
+            "answer": "Can I have two clean towels for room two oh four, please?"
+          }
+        ]
       }
     },
     "s_reply": {

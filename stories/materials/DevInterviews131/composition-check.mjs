@@ -140,14 +140,15 @@ assert.deepEqual(
 assert.deepEqual(pageIds.slice(-3), ['video', 'free-conversation', 'homework'])
 assert(
   lesson.includes('<FreeConversationPage') &&
-    lesson.includes('<LessonHomeworkGallery'),
+    lesson.includes('<LessonHomeworkClosing'),
 )
 const modulePath = resolve(
   root,
   'stories/materials/Practice/lessons/extra-dev-interviews.module.ts',
 )
 const moduleText = await readFile(modulePath, 'utf8')
-assert.match(moduleText, /publishedEnvironments:\s*\['staging'\]/)
+assert.deepEqual(source.homework.publishedEnvironments, ['staging', 'production'])
+assert.match(moduleText, /publishedEnvironments:\s*\['staging', 'production'\]/)
 assert.match(
   moduleText,
   /\/flashcards-transparent\/course-practice\/dev-interviews131\/[a-f0-9]{64}\/image\.webp/,

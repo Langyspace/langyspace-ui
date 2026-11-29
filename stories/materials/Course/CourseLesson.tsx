@@ -74,6 +74,7 @@ function PreparedLesson({
               : activity
           }
           image={activity.image ? image(activity.image) : undefined}
+          resolveImage={image}
           onPlayPlace={(clipId, text) => speech.speak([{ id: clipId, text }])}
         />
       ),
