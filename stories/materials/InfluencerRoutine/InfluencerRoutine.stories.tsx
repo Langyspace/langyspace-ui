@@ -11,6 +11,9 @@ export const Lesson: StoryObj<typeof meta> = {}
 export const MorningScene: StoryObj<typeof meta> = {
   args: { initialPageId: 'morning-scene' },
 }
+export const MorningWarmup: StoryObj<typeof meta> = {
+  args: { initialPageId: 'morning-warmup-V.1.1' },
+}
 export const GuidedConversation: StoryObj<typeof meta> = {
   args: { initialPageId: 'ready-dialogue' },
 }

@@ -1,0 +1,226 @@
+{
+  "provider": "built-in image_gen",
+  "canonicalPrompt": "docs/materials/prompts/langy-illustration-v1.8.txt",
+  "canonicalPromptSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489",
+  "generationCalls": 24,
+  "references": 0,
+  "processing": "Proportional whole-image WebP resize to 900 × 600, no crop",
+  "images": [
+    {
+      "id": "V.1.1",
+      "file": "assets/warmups/V.1.1.webp",
+      "sha256": "38ddfc5bac9e8d9eabb49ff0dc7b94b09ad2017e660a662cba910e0e66cd217a",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "670329733f85515d6edce527efb46f9631a22ae983c3713b599df4943c364d5e",
+      "promptSha256": "7e6d958eac56d2310305ed52236a1535835dfebeaf717e1d1d4f236690445ce4"
+    },
+    {
+      "id": "V.1.2",
+      "file": "assets/warmups/V.1.2.webp",
+      "sha256": "4654e17b8704b0255b3262566bbd4f53e18d4f79461615468f2c551408886e05",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "26c68ccd6ccd9b1b58ee4a2e05a44caf2a97066defa3e800c2e91df857ca1890",
+      "promptSha256": "816c0a0705d640a8c01115383f12ddd3e6175fb970052a98eec6957ca927679e"
+    },
+    {
+      "id": "V.1.3",
+      "file": "assets/warmups/V.1.3.webp",
+      "sha256": "f6434d6f93fdd875a249eee5058f374284b6f34ec3020861b30ed243565621d9",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "22417db93a38b4e1f649e59c36169633440feff274a5c08c06293e9bfa8243c8",
+      "promptSha256": "6de0a0515fe6600c157e47e88d088dff6c01b8906875c21478962939b9d3d902"
+    },
+    {
+      "id": "V.1.4",
+      "file": "assets/warmups/V.1.4.webp",
+      "sha256": "41167af40573927a302045153ff3e808d36883150e7fe0e9a3c9081ebd4d3597",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "65f6e896cbebb5622ed8c850a001cb80639555083cb2edc218a51074ed18bfe1",
+      "promptSha256": "065a90740989ba194b0653607ad32b1df7ca84ade4bf762a311a2a63cb4c4876"
+    },
+    {
+      "id": "V.1.5",
+      "file": "assets/warmups/V.1.5.webp",
+      "sha256": "f6b0a83e9b295a046287a0c5de5ffa469598e9b4860fc6126d08dd3a20ea4bc3",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "15abae2b583b195c99495343cc868f0aa18d98db2945456b6e5bf97f1a23776d",
+      "promptSha256": "cd4651118633e2d387b3f6951cdfcb9a4bada6b1a003c8996d5da752126e2a96"
+    },
+    {
+      "id": "V.1.6",
+      "file": "assets/warmups/V.1.6.webp",
+      "sha256": "cb401090fd7710247048d280062e33f206304cf40d3edd4f4eb43f94c22da3b1",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "f76b696598def264249489c340a33e468a440b104b9987484b677a5dbb01df04",
+      "promptSha256": "7fef51d5ed537c6745ad8cb9cfe94d131e188c62716f97760df120c5d329e275"
+    },
+    {
+      "id": "V.2.1",
+      "file": "assets/warmups/V.2.1.webp",
+      "sha256": "dd8593decf76e16c118994521b679c0032feff3756751e59ef1752202508112d",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "37363a22fafc2342239064f1559cf0bada234a5f81eebc82b37768fcddfb21d3",
+      "promptSha256": "35925fae79a865f4a1881e6b28a417d84d023382244375ab4cc1b3ef9ef336f0"
+    },
+    {
+      "id": "V.2.2",
+      "file": "assets/warmups/V.2.2.webp",
+      "sha256": "1d44b3446c675d9693fa1f47338589b88238fcf7e8504ac3f388a90f86b2d097",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "db575ab8281c031c8b4c5a4ae0c7736dfeecb2428dc63939048015d7fe640fcd",
+      "promptSha256": "e53c8e6059a1ee417add9672c6b6948cd71fac4e830668d61d48b59f374a90ee"
+    },
+    {
+      "id": "V.2.3",
+      "file": "assets/warmups/V.2.3.webp",
+      "sha256": "3e1f0c97a7be9e385b3c928865a3d4b975babc65295dd5b46ef3009286eee96c",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "401b3f3a625375399ba0f0ac7eb1dee094e117f3a34c6e9b145ef3047f488bf5",
+      "promptSha256": "8aebf214aef8bc9147589a76f6010e556c9c428d98342eafd10bcd538275924d"
+    },
+    {
+      "id": "V.2.4",
+      "file": "assets/warmups/V.2.4.webp",
+      "sha256": "e4e972c74853afe4fac62751228cc48e1243f80de97812c67b15e8cddad992a2",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "3205d880d680086ceb00d149188685c95bedf7a51e547e7e9b4a97bcdafd52e4",
+      "promptSha256": "730676b1186677b26e97c5b3a03032188164c505d4e3418e439f7bd96454da3c"
+    },
+    {
+      "id": "V.2.5",
+      "file": "assets/warmups/V.2.5.webp",
+      "sha256": "87a53a40c291452c4ccf03ffcbe3caddc394113e26a380bee2807eb497152d9b",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "9d383870a21a74b627effb61e197d7f03df7d9dbd7e295089a2b3df34b6684f2",
+      "promptSha256": "e3fb8b155e8ba6a8fafca79b42c3c6bbb757e3b65fcb5f14dc61eb646f765899"
+    },
+    {
+      "id": "V.2.6",
+      "file": "assets/warmups/V.2.6.webp",
+      "sha256": "6de701942ac259e24fe302dbb831f2e255abb8a0a5541169579de8337d5a9c01",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "b7ef4946175162cfb27f799de847834ae9e2de1b06e7e210c34033706a7ab4d7",
+      "promptSha256": "24fc03986b5618a9967f9f3848363f2087e8bcd7c06b8248c5eba2457d355666"
+    },
+    {
+      "id": "V.3.1",
+      "file": "assets/warmups/V.3.1.webp",
+      "sha256": "d03647431aa7e83a749f9832d284aa066facfd70cfbaf9bf9aba799dd91efc6a",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "d6a71c7bbe8039a792147f7d96e585bc73a68ed0d94bb4665d77f72d2e901726",
+      "promptSha256": "d46935a5e6bbf2a8c9f8dbf388e6667bec809dac79ee6a03f1c7bd331a7f535b"
+    },
+    {
+      "id": "V.3.2",
+      "file": "assets/warmups/V.3.2.webp",
+      "sha256": "4b08b04c6767d0cfd1812d192bfd6b1fb2ff81c76eaa9c1797c2ee09128d269f",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "bbe148406546d0e4e1944ecf9aa8ce158ae840f447830ebc0fb77ccc6978ab81",
+      "promptSha256": "6711b90faaf5749888899d0662e3c78b3f4d82ecad1f55ae7a1eeb5659614fd6"
+    },
+    {
+      "id": "V.3.3",
+      "file": "assets/warmups/V.3.3.webp",
+      "sha256": "dda9750ec020f92542627680e8becebc64187152a3e4bdc5228f48a831154ea6",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "c59e4d841380e71432455017c9338a951c1cfe849a42f390fae6e8182ed89ef0",
+      "promptSha256": "06cf01a66b813a32bc7bd14f6aa30f7cbd31668f43a19e7556f5a9742b96aef6"
+    },
+    {
+      "id": "V.3.4",
+      "file": "assets/warmups/V.3.4.webp",
+      "sha256": "867432877aa59e40e43b16788c806f42dfe58e3b205658d7a3e3e7a675c1b10c",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "5c541fc41124027d33b2e1e481c2fdff04c8a1eb9b3f3d498555c8f889bbb595",
+      "promptSha256": "9828d7f4db30ee4718a8d464442034ab5df330cc21bce517d403e3114ccdebae"
+    },
+    {
+      "id": "V.3.5",
+      "file": "assets/warmups/V.3.5.webp",
+      "sha256": "5cd1fb4253c0eb5c458e3faddddf611e42fda402cc090767c84dfc6abe79f24e",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "675f4a9f677330c494bb6ece720898bfb129038f266b8fef2d77f1a46dcaf81f",
+      "promptSha256": "1ef055e2e106654cda283f115d3e4443f2f5d1253791cb6764ea2f4631228d20"
+    },
+    {
+      "id": "V.3.6",
+      "file": "assets/warmups/V.3.6.webp",
+      "sha256": "51a2e11ec37ce07b79981a88fd091005950ef2ffc095a16f5ff3aa4c4ee68d2b",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "21b3e6dafb452dc73002f2e42cd21423b4c11b81ca02b9ac609c35855c007ec6",
+      "promptSha256": "30657f999739031c39a88397f578105e08c4fe21e5b462165fe911cc7af8432b"
+    },
+    {
+      "id": "V.4.1",
+      "file": "assets/warmups/V.4.1.webp",
+      "sha256": "a8b39473aadfb74813ea517b87d50c1e94a8e3bade47a60f3e9b9acc2ebe245c",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "15b52b5273c0b78d47439e3b3c1877e8141f4cf395038c8ed1d34805b7d0546a",
+      "promptSha256": "a3201dbab315fcb1e87c3e289d7ddd4996db66cb3b369cfe979f428b5b034fa2"
+    },
+    {
+      "id": "V.4.2",
+      "file": "assets/warmups/V.4.2.webp",
+      "sha256": "4c80a76de5907fe74a23d7e388e156aa826b9692d8281ac243be609fc54918a0",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "546879534362540d45c4490efda21a39ea2ecc2c5365fa3abfe1294efae83be3",
+      "promptSha256": "48602bd51fb7406202b1d5aa8af46e4b26b063ee8a5b17743fc24dbce4f436a6"
+    },
+    {
+      "id": "V.4.3",
+      "file": "assets/warmups/V.4.3.webp",
+      "sha256": "cce67c92e03c4b33291b61be927ce7d05440d13c8045f94fd6abba3c7d30bd25",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "df69e26df545d59e512f27aa2d9f3985857cbb3f161a53eca3af6b9d8462fda1",
+      "promptSha256": "d9d85e840b6471cfb4bf9ddea42421a3e9e2e3f10600aaa6b633f9ca29395252"
+    },
+    {
+      "id": "V.4.4",
+      "file": "assets/warmups/V.4.4.webp",
+      "sha256": "f78353c73f41cbbfc59fd5ddfed25cacda62f6e81760abd0e1dab7042cc81f3e",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "05ee28a181469ef6e6eb7bd8a0883cfd44d243415473d7e508e8cc0b09cde244",
+      "promptSha256": "c32beaf2a9fdf1f4e0df8a40fa46c7de6079590f1f94182b096acb881a92b701"
+    },
+    {
+      "id": "V.4.5",
+      "file": "assets/warmups/V.4.5.webp",
+      "sha256": "268a299cf78321b4c187a452f579cce471bcf6c3e3a93f58b2eea0b0348ad00b",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "c113c1c5241f712c137f1384f2445cef2b18ce98039cb3e38e2c0b55782aa382",
+      "promptSha256": "ebe55a1b580f118e5232dc283dc6a06e2e88841358a8c2d9220d2ea9a0f035ce"
+    },
+    {
+      "id": "V.4.6",
+      "file": "assets/warmups/V.4.6.webp",
+      "sha256": "30c85aa49d36e9dcff9a46c13f7739a3100affc0c344597d62005fb1700258bb",
+      "width": 900,
+      "height": 600,
+      "originalSha256": "f4b88b75ed6066b664af63f839060918434d67fc1700ea5688b250c9df596426",
+      "promptSha256": "cad144c41d7eea3afba332b958b38f1cdfd5d397a014268b74b61aec25619fab"
+    }
+  ]
+}
