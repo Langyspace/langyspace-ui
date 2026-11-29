@@ -13,6 +13,14 @@ export const Scene = styled.div`
   background: ${palette.accent.aquaSoft};
 `
 
+export const Backdrop = styled.img`
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+`
+
 export const Phone = styled(MobileFrame)`
   position: absolute;
   top: 0;
@@ -158,4 +166,51 @@ export const Comment = styled.div`
   background: ${palette.neutral[200]};
   font-size: 5.5cqw;
   line-height: 1.5;
+`
+
+export const CreatorHeading = styled.h3`
+  margin: 1cqw 6cqw 0;
+  font-size: 7cqw;
+  font-weight: ${theme.typography.fontWeight.bold};
+  line-height: 1.15;
+`
+
+export const CreatorFeed = styled.ul`
+  display: grid;
+  gap: 5cqw;
+  margin: 0;
+  padding: 5cqw 6cqw;
+  list-style: none;
+`
+
+export const CreatorRow = styled.li`
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 4cqw;
+  align-items: center;
+
+  > img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 3cqw;
+  }
+`
+
+export const CreatorInfo = styled.div`
+  display: grid;
+  justify-items: start;
+  gap: 3cqw;
+  min-width: 0;
+  font-size: 6.3cqw;
+  line-height: 1.2;
+`
+
+export const Subscribe = styled.span`
+  padding: 1.8cqw 3cqw;
+  border-radius: ${theme.radius.pill};
+  background: ${palette.extended.ink};
+  color: ${palette.white};
+  font-size: 5.2cqw;
+  font-weight: ${theme.typography.fontWeight.semibold};
 `

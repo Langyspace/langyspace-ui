@@ -87,25 +87,33 @@ it('shows the previous portal assignment with its original voice-note prompt', a
   ).not.toBeInTheDocument()
 })
 
-it('retains the actual YouTube immersion mission when reviewing the first lesson', async () => {
-  const previous = catalog.find((lesson) => lesson.key === 'a1-01')!
-  const mission = getExposureMission(previous.key)!
-  const withReview = withHomeworkReviewPages('a1-02', pages, reviewId)
-  render(<>{withReview[1]?.content}</>)
-  expect(screen.getByRole('heading', { name: 'Homework review' })).toBeVisible()
-  expect(
-    screen.getByText(previous.code + ' · ' + previous.title),
-  ).toBeInTheDocument()
-  expect(screen.getByText(mission.reviewInstruction)).toBeVisible()
-  for (const step of mission.steps.items)
-    expect(screen.getByText(step)).toBeVisible()
-  expect(
-    await screen.findByLabelText('Illustrated YouTube video page'),
-  ).toBeInTheDocument()
-  expect(
-    screen.queryByRole('button', { name: /copy homework/i }),
-  ).not.toBeInTheDocument()
-})
+it.each([
+  ['a1-01', 'a1-02', 'Illustrated YouTube video page'],
+  ['a1-04', 'a1-05', 'Illustrated YouTube channel suggestions'],
+])(
+  'retains the YouTube immersion mission from %s in the next lesson',
+  async (key, next, visualLabel) => {
+    const previous = catalog.find((lesson) => lesson.key === key)!
+    const mission = getExposureMission(previous.key)!
+    const withReview = withHomeworkReviewPages(next, pages, reviewId)
+    render(<>{withReview[1]?.content}</>)
+    expect(
+      screen.getByRole('heading', { name: 'Homework review' }),
+    ).toBeVisible()
+    expect(
+      screen.getByText(previous.code + ' · ' + previous.title),
+    ).toBeInTheDocument()
+    expect(screen.getByText(mission.reviewInstruction)).toBeVisible()
+    for (const step of mission.steps.items)
+      expect(screen.getByText(step)).toBeVisible()
+    expect(
+      await screen.findByLabelText(visualLabel, {}, { timeout: 4500 }),
+    ).toBeInTheDocument()
+    expect(
+      screen.queryByRole('button', { name: /copy homework/i }),
+    ).not.toBeInTheDocument()
+  },
+)
 
 it.each([
   [

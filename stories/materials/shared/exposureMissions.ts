@@ -28,6 +28,25 @@ const missions: Partial<Record<string, ExposureMission>> = {
         .YouTubeVideoPreview,
     })),
   },
+  'a1-04': {
+    title: 'Follow three English-speaking creators',
+    instruction:
+      'Find three channels in English about things you like. Watch one short video a day this week',
+    reviewInstruction:
+      'What kind of videos did you find? Tell your teacher about one you watched or would like to watch',
+    steps: {
+      lang: 'pt-BR',
+      items: [
+        'Pesquise em inglês um assunto que você já gosta de acompanhar. Exemplo: morning routine.',
+        'Inscreva-se em três canais que publicam vídeos em inglês.',
+        'Nesta semana, assista a um vídeo curto por dia de um desses canais.',
+      ],
+    },
+    Visual: lazy(async () => ({
+      default: (await import('../A104/CreatorMissionVisual'))
+        .CreatorMissionVisual,
+    })),
+  },
   'extra-dev-study': {
     title: 'Try a coding tutorial in English',
     instruction:

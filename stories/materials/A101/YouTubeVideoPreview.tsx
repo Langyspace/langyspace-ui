@@ -1,3 +1,4 @@
+import type { ReactNode } from 'react'
 import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
 import langyProfile from '../../../src/assets/brand/profile.png'
 import videoPoster from '../DevFirstDay/assets/cover95.png'
@@ -16,17 +17,19 @@ const morningRoutine = {
   comment: 'I do this too!',
 }
 
-export function YouTubeVideoPreview({
-  video = morningRoutine,
+function YouTubePhonePreview({
+  children,
+  label,
+  backdrop,
 }: {
-  video?: typeof morningRoutine
+  children: ReactNode
+  label: string
+  backdrop?: string
 }) {
   return (
     <S.Scene>
-      <S.Phone
-        illustration={illustration}
-        aria-label="Illustrated YouTube video page"
-      >
+      {backdrop && <S.Backdrop src={backdrop} alt="" />}
+      <S.Phone illustration={illustration} aria-label={label}>
         <S.WatchPage>
           <S.Status aria-hidden="true">
             <span>9:41</span>
@@ -38,26 +41,66 @@ export function YouTubeVideoPreview({
             </S.AppMark>
             YouTube
           </S.AppBar>
-          <S.Video>
-            <img src={video.poster} alt={video.posterAlt} />
-          </S.Video>
-          <S.Details>
-            <S.VideoTitle>{video.title}</S.VideoTitle>
-            <S.Channel>
-              <img src={langyProfile} alt="" />
-              <span>Langy</span>
-            </S.Channel>
-            <S.Actions aria-hidden="true">
-              <span>Like</span>
-              <span>Share</span>
-            </S.Actions>
-            <S.Comment>
-              <strong>Comments</strong>
-              <span>{video.comment}</span>
-            </S.Comment>
-          </S.Details>
+          {children}
         </S.WatchPage>
       </S.Phone>
     </S.Scene>
+  )
+}
+
+export function YouTubeVideoPreview({
+  video = morningRoutine,
+}: {
+  video?: typeof morningRoutine
+}) {
+  return (
+    <YouTubePhonePreview label="Illustrated YouTube video page">
+      <S.Video>
+        <img src={video.poster} alt={video.posterAlt} />
+      </S.Video>
+      <S.Details>
+        <S.VideoTitle>{video.title}</S.VideoTitle>
+        <S.Channel>
+          <img src={langyProfile} alt="" />
+          <span>Langy</span>
+        </S.Channel>
+        <S.Actions aria-hidden="true">
+          <span>Like</span>
+          <span>Share</span>
+        </S.Actions>
+        <S.Comment>
+          <strong>Comments</strong>
+          <span>{video.comment}</span>
+        </S.Comment>
+      </S.Details>
+    </YouTubePhonePreview>
+  )
+}
+
+export function YouTubeCreatorPreview({
+  backdrop,
+  channels,
+}: {
+  backdrop: string
+  channels: readonly { title: string; poster: string }[]
+}) {
+  return (
+    <YouTubePhonePreview
+      label="Illustrated YouTube channel suggestions"
+      backdrop={backdrop}
+    >
+      <S.CreatorHeading>Channels</S.CreatorHeading>
+      <S.CreatorFeed role="list">
+        {channels.map(({ title, poster }) => (
+          <S.CreatorRow key={title}>
+            <img src={poster} alt="" />
+            <S.CreatorInfo>
+              <strong>{title}</strong>
+              <S.Subscribe>Subscribe</S.Subscribe>
+            </S.CreatorInfo>
+          </S.CreatorRow>
+        ))}
+      </S.CreatorFeed>
+    </YouTubePhonePreview>
   )
 }
