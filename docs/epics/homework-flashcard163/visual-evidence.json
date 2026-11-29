@@ -1,0 +1,89 @@
+{
+  "baseline": "53d7f2f64993e8cb24532d3f20023434b16fdf18",
+  "matrix": [
+    {
+      "label": "C1.05 · at first",
+      "width": 1280,
+      "height": 720,
+      "theme": "dark",
+      "files": {
+        "before": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-before.jpg",
+          "sha256": "ca5acb2821f89fe985d6b4b9e312ffb113f9b56c1167d9e4759afb0077ed972e"
+        },
+        "after": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-after.jpg",
+          "sha256": "2afabc3a20071d582839d003f1c7759e7452937135cfe6115e2324be1e853ec2"
+        }
+      }
+    },
+    {
+      "label": "C1.05 · to my surprise",
+      "width": 1280,
+      "height": 720,
+      "theme": "dark",
+      "files": {
+        "before": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-square-before.jpg",
+          "sha256": "78a8d9420e046c5cfd2087c46e633a5b6cab93cb6aec4c73d8785be6d586cd37"
+        },
+        "after": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-square-after.jpg",
+          "sha256": "26e59cfae6f5c98bcb31ba52db569f594dc26f5da29b64b353d2c1772ed888a2"
+        }
+      }
+    },
+    {
+      "label": "C1.05 · at first",
+      "width": 1280,
+      "height": 720,
+      "theme": "light",
+      "files": {
+        "before": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-light-before.jpg",
+          "sha256": "cca72578f851e0dd3952a2589e30b70c87134da4954563ca287f217726ca3b27"
+        },
+        "after": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-light-after.jpg",
+          "sha256": "a7ed94da60747ae2c473af2cd2f4698c9ac4fa52afe7b94e7685f5a3e56d6600"
+        }
+      }
+    },
+    {
+      "label": "C1.05 · at first",
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "files": {
+        "before": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-narrow-before.jpg",
+          "sha256": "879829da49cfee63ee875c40253fb8416b731e5eda0a0879d7c71073664f9e95"
+        },
+        "after": {
+          "path": "docs/epics/homework-flashcard163/evidence/c1-05-narrow-after.jpg",
+          "sha256": "e7d195e60e4451209fcc792644dcb6637d8c29d3fcd31ea385a0feb4c81b06ba"
+        }
+      }
+    },
+    {
+      "label": "Canonical renderer · square/landscape/portrait",
+      "width": 1280,
+      "height": 720,
+      "theme": "dark",
+      "files": {
+        "before": {
+          "path": "docs/epics/homework-flashcard163/evidence/regions-before.jpg",
+          "sha256": "8fa02872cf40897cf483dbab35c8d024a58af9d6fdd41f629f0507e38fe3b440"
+        },
+        "after": {
+          "path": "docs/epics/homework-flashcard163/evidence/regions-after.jpg",
+          "sha256": "996ead599197bb5f4ac3e07366a6c1fcd419808de3d508b86efdfaf996b383bb"
+        }
+      }
+    }
+  ],
+  "baselineCaptureSource": "Existing local preview8863; its video-only revisions do not change flashcard renderer, assets or C1.05 homework compared with main53.",
+  "narrowCapture": "Tab-scoped CDP viewport390x844 and raw Page.captureScreenshot, because browser-scoped viewport affected the other tab. Overrides cleared afterwards.",
+  "review": "pending human",
+  "currentVisualIteration": "Native speech bubble and an example contrasting a first impression with the outcome. Timeline at 403799d1 superseded."
+}

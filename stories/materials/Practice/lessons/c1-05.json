@@ -10,10 +10,9 @@
         "id": "course-c1-05-at-first",
         "word": "at first",
         "translation": "inicialmente",
-        "example": "At first, I assumed it had disappeared on the train",
-        "exampleTranslation": "A princípio, presumi que tivesse desaparecido no trem",
-        "visualLabel": "at first",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/10b700191a677be7a0d9adf9b8de668f939aa2ef8b5644ff77860805045572c2/image.webp",
+        "example": "At first I thought I’d lost my scarf, but the café had it",
+        "exampleTranslation": "No começo, achei que tinha perdido meu cachecol, mas ele estava no café",
+        "visualLabel": "💬",
         "audioId": "course-c1-05-at-first.front",
         "backAudioId": "course-c1-05-at-first.back"
       },
@@ -322,7 +321,10 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: shape a story so the listener understands why the ending is surprising",
     "duration": "90–120 seconds",

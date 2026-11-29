@@ -305,10 +305,54 @@ describe('VoiceMessageExercise', () => {
     expect(onAnswer).not.toHaveBeenCalled()
   })
 
-  it('reports native media errors and permits a retry without incrementing listens', async () => {
+  it('keeps a failed preload quiet and reloads it on the first click', async () => {
     const { container } = render(<VoiceMessageExercise {...fixture} />)
-    fireEvent.error(media(container))
+    const audio = media(container)
+    Object.defineProperty(audio, 'error', {
+      configurable: true,
+      value: { code: 2 },
+    })
+    fireEvent.error(audio)
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+    expect(play).not.toHaveBeenCalled()
+    await start()
+    expect(audio.load).toHaveBeenCalledOnce()
+    expect(play).toHaveBeenCalledOnce()
+    expect(container.querySelector('[data-listens]')).toHaveAttribute(
+      'data-listens',
+      '1',
+    )
+  })
+
+  it('recovers a transient startup failure on the same click', async () => {
+    play.mockRejectedValueOnce(
+      new DOMException('interrupted download', 'NetworkError'),
+    )
+    const { container } = render(<VoiceMessageExercise {...fixture} />)
+    await start()
+    expect(media(container).load).toHaveBeenCalledOnce()
+    expect(play).toHaveBeenCalledTimes(2)
+    expect(container.querySelector('[data-listens]')).toHaveAttribute(
+      'data-listens',
+      '1',
+    )
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+  })
+
+  it('reports a persistent native playback error and offers manual retry', async () => {
+    const { container } = render(<VoiceMessageExercise {...fixture} />)
+    const audio = media(container)
+    play.mockImplementation(() => new Promise<void>(() => {}))
+    await start()
+    Object.defineProperty(audio, 'error', {
+      configurable: true,
+      value: { code: 2 },
+    })
+    fireEvent.error(audio)
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+    fireEvent.error(audio)
     expect(screen.getByRole('alert')).toBeInTheDocument()
+    expect(play).toHaveBeenCalledTimes(2)
     expect(container.querySelector('[data-listens]')).toHaveAttribute(
       'data-listens',
       '0',
@@ -317,6 +361,41 @@ describe('VoiceMessageExercise', () => {
       fireEvent.click(screen.getByRole('button', { name: 'Tentar novamente' }))
     })
     expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+    expect(play).toHaveBeenCalledTimes(3)
+  })
+
+  it('does not rewind a message when a native error interrupts speech already heard', async () => {
+    const { container } = render(<VoiceMessageExercise {...fixture} />)
+    await start()
+    const audio = media(container)
+    audio.currentTime = 2.75
+    Object.defineProperty(audio, 'error', {
+      configurable: true,
+      value: { code: 2 },
+    })
+    fireEvent.error(audio)
+    expect(screen.getByRole('alert')).toBeInTheDocument()
+    expect(audio.load).not.toHaveBeenCalled()
+    expect(play).toHaveBeenCalledOnce()
+    expect(audio.currentTime).toBe(2.75)
+  })
+
+  it('ignores a late network event after leaving the listening slide', async () => {
+    const { container, rerender } = render(
+      <VoiceMessageExercise {...fixture} />,
+    )
+    play.mockImplementationOnce(() => new Promise<void>(() => {}))
+    await start()
+    const audio = media(container)
+    rerender(<VoiceMessageExercise {...fixture} active={false} />)
+    Object.defineProperty(audio, 'error', {
+      configurable: true,
+      value: { code: 2 },
+    })
+    fireEvent.error(audio)
+    expect(screen.queryByRole('alert')).not.toBeInTheDocument()
+    expect(audio.load).not.toHaveBeenCalled()
+    expect(play).toHaveBeenCalledOnce()
   })
 
   it('renders SSR with a theme override and keeps the transcript out of the initial markup', () => {

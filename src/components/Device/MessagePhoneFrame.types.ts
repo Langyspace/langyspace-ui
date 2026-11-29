@@ -9,7 +9,7 @@ export interface MessagePhoneFrameProps extends Omit<
   children: ReactNode
   /** Default follows the current phone recipe; large matches the spacious listening preview. */
   size?: 'default' | 'large'
-  /** Keep the device at its configured height and fit a static conversation inside it. */
+  /** Natural scrolls the history inside a fixed device; fit scales static content to the viewport. */
   contentSizing?: 'natural' | 'fit'
   time?: string
   composerPlaceholder?: string

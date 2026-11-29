@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { observeFeedbackMedia } from '../../internal/feedbackSounds'
+import { playPreparedAudio } from '../../internal/playPreparedAudio'
 
 /** Count native playing events for new listening passes, never clicks or resumes. */
 export function useVoiceMessageAudio(active: boolean) {
@@ -32,7 +32,10 @@ export function useVoiceMessageAudio(active: boolean) {
       mountedRef.current = false
       intentRef.current = false
       attemptRef.current += 1
-      audio?.pause()
+      if (audio) {
+        audio.onerror = null
+        audio.pause()
+      }
     }
   }, [])
 
@@ -44,10 +47,9 @@ export function useVoiceMessageAudio(active: boolean) {
     }
   }, [active])
 
-  const toggle = async () => {
+  const toggle = () => {
     const audio = audioRef.current
     if (!audio || !active) return
-    observeFeedbackMedia(audio)
     if (intentRef.current) {
       intentRef.current = false
       attemptRef.current += 1
@@ -58,15 +60,21 @@ export function useVoiceMessageAudio(active: boolean) {
     const request = ++attemptRef.current
     intentRef.current = true
     setStatus('loading')
-    try {
-      if (status === 'error') audio.load()
-      if (audio.ended) audio.currentTime = 0
-      audio.playbackRate = speed
-      await audio.play()
-    } catch {
-      if (!mountedRef.current || request !== attemptRef.current) return
+    const isCurrent = () =>
+      mountedRef.current && intentRef.current && request === attemptRef.current
+    const onFailure = () => {
+      if (!isCurrent()) return
       intentRef.current = false
       setStatus('error')
+    }
+    try {
+      // A failed speculative preload is not a failed listen. Reopen it on the user's click.
+      if (audio.error || status === 'error') audio.load()
+      if (audio.ended) audio.currentTime = 0
+      audio.playbackRate = speed
+      playPreparedAudio(audio, { isCurrent, onFailure })
+    } catch {
+      onFailure()
     }
   }
 
@@ -96,7 +104,9 @@ export function useVoiceMessageAudio(active: boolean) {
         setStatus('playing')
       },
       onPause: () => {
-        if (audioRef.current?.ended || audioRef.current?.error) return
+        const audio = audioRef.current
+        // A prior pause/load can queue this event before a new play on the same element.
+        if (!audio?.paused || audio.ended || audio.error) return
         attemptRef.current += 1
         intentRef.current = false
         setStatus('paused')
@@ -108,11 +118,6 @@ export function useVoiceMessageAudio(active: boolean) {
       },
       onWaiting: () => {
         if (intentRef.current) setStatus('loading')
-      },
-      onError: () => {
-        intentRef.current = false
-        attemptRef.current += 1
-        setStatus('error')
       },
       onTimeUpdate: () => {
         const value = audioRef.current?.currentTime ?? 0
