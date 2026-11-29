@@ -3,160 +3,139 @@ import type { RoutineBlock } from './InfluencerRoutine.types'
 interface RoutineWarmup {
   question: string
   answer: string
-  cue: string
-  focus: readonly [number, number]
+  alt: string
 }
 
 const warmups: Readonly<Record<string, RoutineWarmup>> = {
   'V.1.1': {
     question: 'Ana is asleep when the alarm rings. What happens first?',
     answer: 'She wakes up',
-    cue: 'The alarm clock is highlighted.',
-    focus: [48, 54],
+    alt: 'Ana opens her eyes under the covers with an alarm clock beside the bed.',
   },
   'V.1.2': {
-    question: 'Ana is awake but still under the covers. What does she do next?',
+    question: 'Ana is awake. What does she do next?',
     answer: 'She gets out of bed',
-    cue: 'The edge of the bed is highlighted.',
-    focus: [8, 88],
+    alt: 'Ana sits on the edge of the bed with her feet reaching the floor.',
   },
   'V.1.3': {
     question: 'How does Ana let more daylight into the room?',
     answer: 'She opens the curtains',
-    cue: 'The curtains beside the window are highlighted.',
-    focus: [15, 40],
+    alt: 'Ana pulls the fabric to the side of the bedroom window.',
   },
   'V.1.4': {
     question: 'Ana wants the bed to look tidy. What does she do?',
     answer: 'She makes the bed',
-    cue: 'The bedspread is highlighted.',
-    focus: [26, 66],
+    alt: 'Ana straightens the covers on the empty bed.',
   },
   'V.1.5': {
-    question:
-      'Ana wants a hot drink. What does she do before she fills her mug?',
+    question: 'How does Ana get her morning drink ready?',
     answer: 'She makes coffee',
-    cue: 'The mug is highlighted.',
-    focus: [50, 76],
+    alt: 'Ana pours a hot drink from a glass pot into a mug.',
   },
   'V.1.6': {
     question: 'What does Ana do when she sits down with eggs and toast?',
     answer: 'She has breakfast',
-    cue: 'The plate of eggs and toast is highlighted.',
-    focus: [65, 88],
+    alt: 'Ana lifts a bite of food from her plate of eggs and toast.',
   },
   'V.2.1': {
     question: 'Ana hasn’t decided what to wear to the gym. What does she do?',
     answer: 'She chooses an outfit',
-    cue: 'The clothes on the hanger are highlighted.',
-    focus: [11, 29],
+    alt: 'Ana compares two gym tops on hangers.',
   },
   'V.2.2': {
     question:
       'Ana has chosen her gym clothes. What does she do with them next?',
     answer: 'She gets dressed',
-    cue: 'The top Ana is wearing is highlighted.',
-    focus: [36, 42],
+    alt: 'Ana slips into her pink workout shirt.',
   },
   'V.2.3': {
     question: 'What does Ana put on her feet before she leaves for the gym?',
     answer: 'She puts on her sneakers',
-    cue: 'The shoes on the floor are highlighted.',
-    focus: [16, 88],
+    alt: 'Ana slides a foot into a sneaker before leaving.',
   },
   'V.2.4': {
     question: 'How does Ana keep her hair off her face during her workout?',
     answer: 'She ties her hair up',
-    cue: 'Ana’s ponytail is highlighted.',
-    focus: [29, 11],
+    alt: 'Ana gathers her curls with both hands and a hair tie.',
   },
   'V.2.5': {
     question: 'What does Ana do with the brush by her cheek?',
     answer: 'She puts on makeup',
-    cue: 'The brush Ana holds near her face is highlighted.',
-    focus: [34, 17],
+    alt: 'Ana holds a brush against her cheek.',
   },
   'V.2.6': {
-    question:
-      'How does Ana get her towel and water bottle ready to take with her?',
+    question: 'What does Ana do with her towel before she leaves for the gym?',
     answer: 'She packs her gym bag',
-    cue: 'The open bag next to the towel is highlighted.',
-    focus: [79, 56],
+    alt: 'Ana places a folded towel into her open gym bag.',
   },
   'V.3.1': {
     question: 'What does Ana do to get her body ready before lifting?',
     answer: 'She warms up',
-    cue: 'The exercise mat is highlighted.',
-    focus: [12, 83],
+    alt: 'Ana marches in place, raising one knee before lifting.',
   },
   'V.3.2': {
     question: 'What does Ana do with the dumbbells?',
     answer: 'She lifts weights',
-    cue: 'One of the dumbbells in Ana’s hands is highlighted.',
-    focus: [40, 37],
+    alt: 'Ana raises two dumbbells.',
   },
   'V.3.3': {
-    question: 'What does Ana do at the exercise station on the right?',
+    question: 'What does Ana do at this exercise station?',
     answer: 'She uses a machine',
-    cue: 'The equipment with a seat and handles is highlighted.',
-    focus: [85, 43],
+    alt: 'Ana grips the handles of a seated resistance machine.',
   },
   'V.3.4': {
     question: 'What does Ana do on the bench between sets?',
     answer: 'She takes a break',
-    cue: 'The bench is highlighted.',
-    focus: [23, 53],
+    alt: 'Ana sits on a bench with her hands resting on her legs.',
   },
   'V.3.5': {
     question: 'Ana is thirsty during her workout. What does she do?',
     answer: 'She drinks water',
-    cue: 'The bottle on the bench is highlighted.',
-    focus: [16, 42],
+    alt: 'Ana raises a water bottle to her lips.',
   },
   'V.3.6': {
     question: 'Her workout is over. What does Ana do to loosen up her muscles?',
     answer: 'She stretches',
-    cue: 'The foam roller beside the mat is highlighted.',
-    focus: [32, 73],
+    alt: 'Ana reaches towards her foot with one leg extended on the mat.',
   },
   'V.4.1': {
     question: 'What does Ana use the cotton pads for at night?',
     answer: 'She removes her makeup',
-    cue: 'The cotton pads by the sink are highlighted.',
-    focus: [22, 92],
+    alt: 'Ana wipes her cheek with a cotton pad by the vanity.',
   },
   'V.4.2': {
-    question: 'Ana has taken her makeup off. What does she do at the sink?',
+    question: 'What does Ana do at the sink before bed?',
     answer: 'She washes her face',
-    cue: 'The sink is highlighted.',
-    focus: [6, 78],
+    alt: 'Ana brings water from the sink to her face.',
   },
   'V.4.3': {
     question: 'What does Ana do with the cream in the jar?',
     answer: 'She puts on moisturizer',
-    cue: 'The open jar of cream is highlighted.',
-    focus: [44, 87],
+    alt: 'Ana dabs cream onto her cheek with one fingertip.',
   },
   'V.4.4': {
-    question: 'What does Ana do with the clothes on the stool?',
+    question: 'What does Ana change into at night?',
     answer: 'She puts on her pajamas',
-    cue: 'The folded clothes on the stool are highlighted.',
-    focus: [87, 78],
+    alt: 'Ana slips an arm into the sleeve of a pink pajama top.',
   },
   'V.4.5': {
     question: 'How does Ana make sure the clock will wake her in the morning?',
     answer: 'She sets an alarm',
-    cue: 'The clock on the nightstand is highlighted.',
-    focus: [76, 50],
+    alt: 'Ana adjusts the knob of the bedside clock.',
   },
   'V.4.6': {
     question:
       'Ana has finished getting ready for the night. What does she do next?',
     answer: 'She goes to bed',
-    cue: 'The pillow and bed are highlighted.',
-    focus: [92, 49],
+    alt: 'Ana lowers her head towards the pillow and pulls up the blanket.',
   },
 }
+
+const images = import.meta.glob<string>('./assets/warmups/*.webp', {
+  eager: true,
+  import: 'default',
+  query: '?url',
+})
 
 const correctPositions = [
   [1, 0, 2, 0, 2, 1],
@@ -180,8 +159,10 @@ export function routineWarmups(block: RoutineBlock, blockIndex: number) {
       question: round.question,
       correctIndex,
       options,
-      focus: round.focus,
-      cue: round.cue,
+      image: {
+        src: images[`./assets/warmups/${block.vocab[index]!.id}.webp`]!,
+        alt: round.alt,
+      },
       counter: `${index + 1}/${rounds.length}`,
     }
   })

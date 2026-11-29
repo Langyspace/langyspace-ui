@@ -19,7 +19,7 @@ import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
 import { characterPortrait } from '../shared/characterPortraits'
 import { lessonVoiceMessageTheme } from '../shared/deviceTheme'
 import { RoutineDialogue } from './RoutineDialogue'
-import { RoutineScene, routineScenes } from './RoutineScene'
+import { RoutineScene } from './RoutineScene'
 import { RoutinePersonal } from './RoutinePersonal'
 import { routineWarmups } from './routineWarmups'
 import { routineRecordings } from './InfluencerRoutine.recordings'
@@ -96,7 +96,7 @@ export function InfluencerRoutineLesson({
             width="focused"
             eyebrow="Warm-up"
             title={round.question}
-            instruction="Look at the highlighted clue. Say your answer, then choose it"
+            instruction="Look at the picture and choose the sentence that matches"
           >
             <ChoiceExercise
               presentation="warmup"
@@ -104,11 +104,7 @@ export function InfluencerRoutineLesson({
               question={round.question}
               options={round.options}
               correctIndex={round.correctIndex}
-              image={{
-                src: routineScenes[block.key as keyof typeof routineScenes],
-                alt: round.cue,
-                focus: round.focus,
-              }}
+              image={round.image}
             />
           </SlidePage>
         ),

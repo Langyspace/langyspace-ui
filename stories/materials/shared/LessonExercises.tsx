@@ -113,16 +113,7 @@ export function ChoiceExercise({
       ))}
     </Common.Stack>
   )
-  const media = image?.focus ? (
-    <Styled.FocusedScene>
-      <img src={image.src} alt={image.alt} />
-      <Styled.SceneFocus
-        aria-hidden="true"
-        $x={image.focus[0]}
-        $y={image.focus[1]}
-      />
-    </Styled.FocusedScene>
-  ) : image ? (
+  const media = image ? (
     <Styled.Scene src={image.src} alt={image.alt} />
   ) : undefined
   return presentation === 'warmup' ? (

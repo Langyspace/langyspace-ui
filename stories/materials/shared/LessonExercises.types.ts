@@ -10,12 +10,7 @@ export interface ChoiceExerciseProps {
   question: string
   options: readonly string[]
   correctIndex: number
-  image?: {
-    src: string
-    alt: string
-    /** Coordinates in the original image. Marks visual evidence without revealing the answer. */
-    focus?: readonly [xPercent: number, yPercent: number]
-  }
+  image?: { src: string; alt: string }
   imageBadge?: { src: string; alt: string }
   explanation?: string
   presentation?: 'default' | 'warmup'
