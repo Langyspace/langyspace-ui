@@ -1,3 +1,4 @@
+import { LessonHomeworkGallery } from '../../../stories/materials/shared/LessonHomeworkGallery'
 import { fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import {
@@ -18,6 +19,16 @@ afterEach(() => {
   vi.restoreAllMocks()
 })
 describe('Student material audience', () => {
+  it('returns homework practice to the authorized host instead of mounting embedded exercise content', () => {
+    history.replaceState(null, '', '/?audience=student')
+    render(<LessonHomeworkGallery materialKey="a1-02" active />)
+    expect(
+      screen.getByRole('button', { name: 'Open your exercises' }),
+    ).toBeTruthy()
+    expect(
+      screen.queryByRole('button', { name: /Flip|Next card|Choose/i }),
+    ).toBeNull()
+  })
   it('offers no Notes, roster selection, notes bridge or popup', () => {
     history.replaceState(null, '', '/?audience=student')
     const open = vi.spyOn(window, 'open')
