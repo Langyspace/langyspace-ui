@@ -48,17 +48,17 @@ const missions: Partial<Record<string, ExposureMission>> = {
     })),
   },
   'a1-12': {
-    title: 'Watch one scene in English',
+    title: 'Watch an episode in English',
     instruction:
-      'Watch two or three minutes of a series you like. Bring one phrase you recognise',
+      'Watch a full episode of a series you like. Say a few lines the way the characters say them',
     reviewInstruction:
-      'Say one phrase you recognised. What’s happening in that scene?',
+      'Pick a line you practised. Say it the way the character said it',
     steps: {
       lang: 'pt-BR',
       items: [
         'Escolha uma série de que você já gosta.',
-        'Assista a dois ou três minutos com áudio e legendas em inglês.',
-        'Anote uma frase que você reconheceu e traga para a próxima aula.',
+        'Assista a um episódio completo com áudio e legendas em inglês.',
+        'Pause e repita algumas falas em voz alta, imitando o ritmo e a entonação dos personagens.',
       ],
     },
     Visual: lazy(async () => ({
