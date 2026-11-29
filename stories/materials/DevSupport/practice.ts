@@ -10,7 +10,7 @@ const prepared: PreparedPractice = {
     key: 'extra-dev-support',
     code: 'DEV.04',
     title: 'A day on support',
-    publishedEnvironments: [],
+    publishedEnvironments: ['staging', 'production'],
     homeworkCopy: {
       title: 'Seu dever de hoje continua o plantão de suporte',
       first: 'Revise os 20 flashcards da aula',

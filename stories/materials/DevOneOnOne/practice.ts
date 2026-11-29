@@ -18,7 +18,7 @@ const prepared: PreparedPractice = {
     key: materialKey,
     code: 'DEV.06',
     title: 'Your one-on-one with your manager',
-    publishedEnvironments: [],
+    publishedEnvironments: ['staging', 'production'],
     first: {
       kind: 'flashcards',
       id: materialKey + '-flashcards',
