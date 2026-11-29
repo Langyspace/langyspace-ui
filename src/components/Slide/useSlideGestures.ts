@@ -13,6 +13,14 @@ export const SLIDE_EDITABLE_SELECTOR =
 const TOUCH_TAP_TOLERANCE_PX = 4
 const TOUCH_SWIPE_INTENT_PX = 16
 
+export function hasNativeSlideScroll(target: EventTarget | null) {
+  const region =
+    target instanceof Element
+      ? target.closest<HTMLElement>('[data-slide-native-scroll="true"]')
+      : null
+  return region !== null && region.scrollHeight > region.clientHeight + 1
+}
+
 /** Check the live anchor: fonts, portraits and Hint expansion can move its pixels. */
 export function isSlideMovementPending(
   viewport: HTMLElement,
@@ -68,7 +76,11 @@ export function useSlideGestures({
         event.shiftKey
       )
         return
-      if (!event.deltaY || Math.abs(event.deltaX) > Math.abs(event.deltaY))
+      if (
+        !event.deltaY ||
+        Math.abs(event.deltaX) > Math.abs(event.deltaY) ||
+        hasNativeSlideScroll(event.target)
+      )
         return
       if (event.cancelable) event.preventDefault()
       const direction = wheelIntent(event)
@@ -84,7 +96,9 @@ export function useSlideGestures({
               y: point.clientY,
               lastY: point.clientY,
               consumedContent: false,
-              native: nativeTarget(event.target),
+              native:
+                nativeTarget(event.target) ||
+                hasNativeSlideScroll(event.target),
               moving: false,
             }
           : undefined

@@ -79,7 +79,11 @@ export function MessagePhoneFrame({
         <Phone.Back aria-hidden="true">‹</Phone.Back>
         {contact}
       </Phone.Contact>
-      <Phone.Conversation {...conversationProps}>
+      <Phone.Conversation
+        tabIndex={contentSizing === 'natural' ? 0 : undefined}
+        {...conversationProps}
+        data-slide-native-scroll={contentSizing === 'natural' || undefined}
+      >
         {contentSizing === 'fit' ? (
           <Styled.FitViewport ref={viewport} data-message-fit="true">
             <Styled.FitMessages

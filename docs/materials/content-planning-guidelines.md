@@ -638,6 +638,7 @@ O modelo visual e o payload publicado não são intercambiáveis: PictureRegion 
 
 ## Variação dos chats de WhatsApp — revisão141
 
+- No celular, mantenha a proporção da moldura ao tocar o áudio, mostrar um erro ou abrir uma transcrição. Quando as mensagens ultrapassarem a tela do aparelho, só o histórico rola. O contato e a barra inferior continuam visíveis, e a professora pode ler até o fim sem avançar a aula. Use esse comportamento do componente também para conversas com duas notas ou foto.
 - Distribuir personagens e formatos entre aulas; a versão de uma aula é estável ao reabrir. Nunca sortear um áudio sem suas próprias perguntas e referências. Reutilizar o [registro de personagens](../characters/character-media.json): nome, retrato, ID de voz/sotaque, prompt/hash e estilo de conversa. Persona editorial não inventa nacionalidade, idade ou história anterior.
 - Variar com propósito: uma nota objetiva; duas notas em continuidade da mesma pessoa; uma imagem pertinente com áudio; ou um link de vídeo compartilhado com áudio. Não incluir todos os formatos no mesmo chat. Uma mensagem escrita curta contextualiza cada conversa; evitar repetir “I have an update for you” em todas as aulas.
 - Duas notas dividem informação nova em pontos naturais, sem saudação repetida. Preservar fatos, gramática, nível e as respostas das perguntas. Trocar o contato exige voz e retrato correspondentes; nunca renomear a gravação de Kim como Priya. Usar IDs únicos por aula e correspondência exata de ID+texto.

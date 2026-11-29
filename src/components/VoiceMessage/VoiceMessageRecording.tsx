@@ -216,7 +216,7 @@ export function VoiceMessageRecording({
             variant="text-danger"
             onClick={() => {
               void media.toggle()
-              playRef.current?.focus()
+              playRef.current?.focus({ preventScroll: true })
             }}
           >
             {labels.retry}

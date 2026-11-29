@@ -40,6 +40,14 @@ export const Layout = styled.div<{
   width: min(100%, ${(p) => recipe(p).contentWidth});
   margin-inline: auto;
 
+  ${(p) =>
+    p.$alignment === 'stretch' &&
+    css`
+      > ${Phone} {
+        align-self: start;
+      }
+    `}
+
   @container (max-width: ${theme.breakpoints.sm}) {
     grid-template-columns: minmax(0, 1fr);
     gap: ${theme.spacing[6]};
@@ -50,8 +58,6 @@ export const Phone = styled.div`
   position: relative;
   display: flex;
   flex-direction: column;
-  width: min(100%, ${(p) => recipe(p).phoneWidth});
-  height: ${(p) => recipe(p).phoneHeight};
   min-width: 0;
   margin-inline: auto;
   box-shadow:
@@ -62,14 +68,12 @@ export const Phone = styled.div`
   background: ${(p) => recipe(p).canvas};
   overflow: hidden;
   box-sizing: border-box;
-  :where([data-slide-fit]) && {
-    height: auto;
-    min-height: ${(p) => recipe(p).phoneHeight};
-  }
+  min-height: 0;
 `
 
 export const Contact = styled.div`
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: ${theme.spacing[2]};
   padding: ${theme.voiceMessage.conversationInset};
@@ -86,9 +90,10 @@ export const Conversation = styled.div`
   gap: ${theme.voiceMessage.conversationInset};
   padding: ${theme.spacing[2]} ${theme.voiceMessage.conversationInset};
   overflow-y: auto;
-  :where([data-slide-fit]) & {
-    overflow-y: visible;
-    min-height: max-content;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  > * {
+    flex-shrink: 0;
   }
   overscroll-behavior: contain;
   &:focus-visible {
