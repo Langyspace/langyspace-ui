@@ -1,8 +1,16 @@
 import { build } from 'vite'
+import { projectStudentMaterials } from './project-student-materials.mjs'
 import react from '@vitejs/plugin-react'
 import { execFileSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
-import { mkdir, readFile, readdir, copyFile, writeFile } from 'node:fs/promises'
+import {
+  mkdir,
+  readFile,
+  readdir,
+  copyFile,
+  writeFile,
+  link,
+} from 'node:fs/promises'
 import { resolve, relative, extname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { styledComponentsBuild } from './styled-components-build.mjs'
@@ -10,6 +18,11 @@ import { auditStyling } from '../audit/index.mjs'
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)))
 const preview = process.argv.includes('--preview')
 const environment = 'neutral'
+// Reuse only bytes identical to Vite's output; useful for local builds on a small disk.
+const reuseArg = process.argv.indexOf('--reuse-assets-from')
+const reuseDirectory =
+  reuseArg >= 0 ? resolve(process.argv[reuseArg + 1]) : undefined
+const reusedAssets = []
 const outputArg = process.argv.indexOf('--out')
 const outDir = resolve(
   root,
@@ -24,6 +37,7 @@ const dirty = git(
   'src',
   'stories',
   'scripts/build-materials.mjs',
+  'scripts/project-student-materials.mjs',
 )
 if (dirty && !preview) throw new Error('materials_source_must_be_committed')
 const sourceCommit = git('rev-parse', 'HEAD')
@@ -39,6 +53,48 @@ await build({
   base: './',
   publicDir: false,
   plugins: [
+    ...(reuseDirectory
+      ? [
+          {
+            name: 'reuse-identical-material-assets',
+            async generateBundle(_options, bundle) {
+              for (const [name, output] of Object.entries(bundle)) {
+                if (output.type !== 'asset') continue
+                const existing = resolve(reuseDirectory, name)
+                try {
+                  const bytes = await readFile(existing)
+                  const generated =
+                    typeof output.source === 'string'
+                      ? Buffer.from(output.source)
+                      : Buffer.from(output.source)
+                  if (!bytes.equals(generated)) continue
+                  reusedAssets.push({
+                    name,
+                    existing,
+                    digest: createHash('sha256').update(bytes).digest('hex'),
+                  })
+                  delete bundle[name]
+                } catch (error) {
+                  if (error.code !== 'ENOENT') throw error
+                }
+              }
+            },
+            async writeBundle() {
+              for (const { name, existing, digest } of reusedAssets) {
+                const destination = resolve(outDir, name)
+                await mkdir(resolve(destination, '..'), { recursive: true })
+                await link(existing, destination)
+                if (
+                  createHash('sha256')
+                    .update(await readFile(destination))
+                    .digest('hex') !== digest
+                )
+                  throw new Error('reused_material_asset_changed')
+              }
+            },
+          },
+        ]
+      : []),
     {
       name: 'material-consumer-destinations',
       enforce: 'pre',
@@ -78,6 +134,10 @@ await writeFile(
   resolve(outDir, 'catalog.json'),
   JSON.stringify(catalog, null, 2) + '\n',
 )
+await writeFile(
+  resolve(outDir, 'student-catalog.json'),
+  JSON.stringify(await projectStudentMaterials(root, catalog), null, 2) + '\n',
+)
 const noticeFiles = [
   ['THIRD_PARTY_NOTICES.md', 'ui-third-party.md'],
   [
@@ -111,6 +171,7 @@ async function walk(dir) {
 await walk(outDir)
 const manifest = {
   schemaVersion: 1,
+  studentAudienceVersion: 1,
   environment,
   destinationBinding: 'validated studentPortalOrigin consumer parameter',
   sourceRepository: 'https://github.com/Langyspace/langyspace-ui',

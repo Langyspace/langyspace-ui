@@ -1,3 +1,4 @@
+import { isStudentMaterialView } from './materialAudience'
 import { createContext, useContext, useEffect, useState } from 'react'
 import type {
   NotesCapability,
@@ -10,6 +11,7 @@ export function NotesHostProvider({
   children,
 }: NotesHostProviderProps) {
   const [capability, setCapability] = useState<NotesCapability>(() => {
+    if (isStudentMaterialView()) return { mode: 'student' }
     try {
       if (
         window.parent !== window &&
@@ -22,6 +24,7 @@ export function NotesHostProvider({
     return { mode: 'preview-local' }
   })
   useEffect(() => {
+    if (isStudentMaterialView()) return
     const receive = (event: MessageEvent<unknown>) => {
       if (
         event.source !== window.parent ||

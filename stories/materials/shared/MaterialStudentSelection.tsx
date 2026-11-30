@@ -1,3 +1,4 @@
+import { isStudentMaterialView } from './materialAudience'
 import { createContext, useContext, useEffect, useState } from 'react'
 import { ActionMenu } from '../../../src/components/ActionMenu/ActionMenu'
 import { Avatar } from '../../../src/components/Avatar/Avatar'
@@ -16,6 +17,7 @@ export function MaterialStudentSelectionProvider({
     useState<Omit<MaterialStudentSelection, 'select'>>()
   useEffect(() => {
     setSelection(undefined)
+    if (isStudentMaterialView()) return
     if (window.parent === window) return
     const receive = (event: MessageEvent) => {
       const data = event.data
@@ -93,6 +95,7 @@ export function MaterialStudentSelectionMenu() {
   const selected = context?.options.find(
     (option) => option.id === context.selectedId,
   )
+  if (isStudentMaterialView()) return null
   return (
     <ActionMenu
       size="sm"

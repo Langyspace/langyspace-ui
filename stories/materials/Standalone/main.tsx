@@ -1,3 +1,4 @@
+import { isStudentMaterialView } from '../shared/materialAudience'
 import { MaterialsCatalogView } from '../catalog/MaterialsCatalogView'
 import { MaterialPracticeOrigin } from '../shared/MaterialPracticeContext'
 import { MaterialNotesEditor } from './MaterialNotesEditor'
@@ -31,7 +32,11 @@ if (root)
     <>
       <GlobalStyles />
       <FontStyles />
-      {new URLSearchParams(window.location.search).get('view') === 'notes' ? (
+      {isStudentMaterialView() &&
+      new URLSearchParams(window.location.search).has('view') ? (
+        <p role="alert">Material não encontrado. Volte ao portal do aluno.</p>
+      ) : new URLSearchParams(window.location.search).get('view') ===
+        'notes' ? (
         <MaterialNotesEditor materialKey="notes" />
       ) : studentPortalOrigin &&
         new URLSearchParams(window.location.search).get('view') ===
