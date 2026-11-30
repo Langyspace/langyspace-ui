@@ -252,7 +252,15 @@
     "edits": {
       "exampleTranslation": {
         "before": "Eu li um livro.",
-        "after": "Eu leio um livro."
+        "after": "Geralmente, leio um livro."
+      },
+      "backAudioId": {
+        "before": "deck-a1-verbs-read.front",
+        "after": "deck-a1-verbs-read.back"
+      },
+      "example": {
+        "before": "I read a book.",
+        "after": "I usually read a book."
       }
     }
   },
@@ -6195,6 +6203,93 @@
       "frontPrompt": {
         "before": null,
         "after": "My ___ was heavy. (bagagem)"
+      }
+    }
+  },
+  {
+    "lesson": "a1-01",
+    "id": "deck-a2-countries-south-africa",
+    "word": "South Africa",
+    "edits": {
+      "audioSrc": {
+        "before": "/flashcards/a2/countries/south-africa/audio.mp3",
+        "after": "/flashcards/pronunciation-20261130/4abb28bfac228d0f772b6af7774e79a05ae70b8c4eed503991f70414d55235d6.mp3"
+      },
+      "backAudioId": {
+        "before": "deck-a2-countries-south-africa.front",
+        "after": "deck-a2-countries-south-africa.back"
+      },
+      "backAudioSrc": {
+        "before": null,
+        "after": "/flashcards/pronunciation-20261130/195e2b52a0a62ef7b38fe2d976905f151ee792e0dd7028d4ebe846c3669ea8c5.mp3"
+      },
+      "example": {
+        "before": "Eleven official languages are spoken in South Africa.",
+        "after": "Where are you from? — South Africa."
+      },
+      "exampleTranslation": {
+        "before": "Onze idiomas oficiais são falados na África do Sul.",
+        "after": "De onde você é? — Da África do Sul."
+      }
+    }
+  },
+  {
+    "lesson": "tema-frontend",
+    "id": "course-tema-frontend-v1",
+    "word": "a button",
+    "edits": {
+      "example": {
+        "before": "I click the button",
+        "after": "Click the button to sign in"
+      },
+      "exampleTranslation": {
+        "before": "Clico no botão",
+        "after": "Clique no botão para entrar"
+      }
+    }
+  },
+  {
+    "lesson": "tema-frontend",
+    "id": "course-tema-frontend-v2",
+    "word": "a form",
+    "edits": {
+      "example": {
+        "before": "I’ve filled in the form",
+        "after": "The form shows an error when a field is empty"
+      },
+      "exampleTranslation": {
+        "before": "Preenchi o formulário",
+        "after": "O formulário mostra um erro quando um campo está vazio"
+      }
+    }
+  },
+  {
+    "lesson": "tema-frontend",
+    "id": "course-tema-frontend-v3",
+    "word": "a menu",
+    "edits": {
+      "example": {
+        "before": "The menu doesn’t open on mobile",
+        "after": "I’ve fixed the menu, but I haven’t deployed it yet."
+      },
+      "exampleTranslation": {
+        "before": "O menu não abre no celular",
+        "after": "Corrigi o menu, mas ainda não publiquei a mudança."
+      }
+    }
+  },
+  {
+    "lesson": "tema-frontend",
+    "id": "course-tema-frontend-v5",
+    "word": "a pop-up",
+    "edits": {
+      "example": {
+        "before": "The pop-up covers the button",
+        "after": "When the pop-up opens, it covers the button."
+      },
+      "exampleTranslation": {
+        "before": "A janela cobre o botão",
+        "after": "Quando a janela pop-up abre, ela cobre o botão."
       }
     }
   }
