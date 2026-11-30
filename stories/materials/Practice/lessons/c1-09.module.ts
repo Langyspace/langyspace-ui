@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/0eb4e51d54f6dc5eb786a86d01754fb2f728132cf686f9e618b6a92ef09d9f5a.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/d0ec5044ee94c565b74ec37682537db48627ad8848c36a63e61751ca2939526c.mp3'
 import quiz01Prompt from '../assets/quiz-audio/6123b022c456126f31014264a96ef9ebd7bbeadc8916b9c39f71aed7730567cb.mp3'
 import quiz04Prompt from '../assets/quiz-audio/8ccad26c71eefc0405d26566ca47cffd7993980eb6c9cf887521cee630874e55.mp3'
-import quiz06Prompt from '../assets/quiz-audio/f9ef78261c948c120753131a6dd1369b818c0362ff135fbd0cbda8f142caf8b4.mp3'
 import quiz92_course_c1_09_q05 from '../assets/quiz-audio/b47cc43bca2e2bda968eacf67221d2a0f4d1beea8e49046822c56bb3710e54f2.mp3'
 import quiz92_course_c1_09_q02 from '../assets/quiz-audio/2be5a3d3b72f3a699dfd17442cda31dc35eeb349148d873aa8db8e30124db6e8.mp3'
 import quizNarration1 from '../assets/quiz-audio/8565916b4aec93b9f5a71d94576c1ea47f8bed4c1b64fb838f0f89cf3dbcf559.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-09-q06.prompt',
-      text: 'A forecast puts the chance of rising demand at seventy percent. Communicate the estimate without overstating it. Which summary is best supported?',
-      src: quiz06Prompt,
+      text: 'Which summary is best supported. A forecast puts the chance of rising demand at 70%. Communicate the estimate without overstating it. Option one: It is certain that demand will rise. Option two: It is likely that demand will rise.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-09-q06.completion',

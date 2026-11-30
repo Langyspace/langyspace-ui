@@ -1,6 +1,6 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/832166c2daa8602edb622946bbcf8b38c89d0638ee886e14698589d1d74eb225.mp3'
 import quizEditorial20261129_06 from '../assets/quiz-audio/b4a925082f089ac2804bfaffee701110cb6b282465770d1e77d024c4952eaccc.mp3'
 import quiz01Prompt from '../assets/quiz-audio/ac5af7afe993d740e97444dba41196370c561c0142b85f92d4f8023b16ef8a54.mp3'
-import quiz03Prompt from '../assets/quiz-audio/a8b20adc296da4d85665b8c7ffc2eb3eddc5af5924f8cacfd5c709b180fe065a.mp3'
 import quiz04Prompt from '../assets/quiz-audio/2f635703a966af42d9ccce968c8965d745c5b03be341f5063adccb7c7969f2fa.mp3'
 import quiz92_course_c1_10_q05 from '../assets/quiz-audio/33293103f65e06ce894c89a13ba76d9b06eff15ea18fb9dbfe8dfcd2d40e13bd.mp3'
 import quiz92_course_c1_10_q02 from '../assets/quiz-audio/d8193b003e83c26eefa4bf13ce786a83d70b7da5e134a1f60ae303d1b36f32c8.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-10-q03.prompt',
-      text: 'You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Which request fits?',
-      src: quiz03Prompt,
+      text: 'Which request fits. You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Option one: Please confirm whether you can attend. Option two: Please confirm that you can attend.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-c1-10-q03.completion',

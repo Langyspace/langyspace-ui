@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/d208bed055c21f987c16f862adcf5443a6374df36c4bb19676b133ec4d975aa6.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/23af2fc013a286c74417ebdc6a437246e5cc0b53318f3097ce58376fa56fee29.mp3'
 import quiz01Prompt from '../assets/quiz-audio/e0b16787ecb00b5d6505d6e91d933e42b38d1d9ad9b22e550e2fd657473689a5.mp3'
 import quiz04Prompt from '../assets/quiz-audio/3c8f62e67cc030bd9e359f96bbd9043f16bd1634e5e2ee409c93a9d3f1505300.mp3'
-import quiz06Prompt from '../assets/quiz-audio/3d450872bf84ad823f4b892bd182922ae8b0b33044f798b4d9416d8c0aecc7a8.mp3'
 import quiz06Completion from '../assets/quiz-audio/1b31475e035de888f10605c08fe0a9a25e01831f360b519c7c0369cf81369c94.mp3'
 import quiz92_course_b1_07_q05 from '../assets/quiz-audio/6617535c4e8e94b8483ec46b82520be235ea400a5ba0923f88eacdf2d5a12fe4.mp3'
 import quiz92_course_b1_07_q02 from '../assets/quiz-audio/3ccfe508cb05e51a2349ebd9542d6b45aabdb6088afa79ce0f2830b97236d5e5.mp3'
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-07-q06.prompt',
-      text: 'You missed your connection. The direct flight was available, but you didn’t choose it. Which sentence expresses regret about that choice?',
-      src: quiz06Prompt,
+      text: 'Which sentence expresses regret about that choice. You missed your connection. The direct flight was available, but you didn’t choose it. Option one: I shouldn’t have taken the direct flight. Option two: I should have taken the direct flight.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b1-07-q06.completion',

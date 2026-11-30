@@ -9,4 +9,5 @@
 - Narrar a tarefa e a estrutura inteira. Silêncio digital 650ms nas lacunas, sem dizer blank ou antecipar isoladamente a resposta.
 - Em seleção de fala completa, narrar as duas opções em ordem neutra. Na correção, ler a frase avaliada e reservar a versão corrigida para depois da resposta.
 - Vincular decisões e roteiros ao hash de todo o item e verificar arquivos de mídia; edição posterior invalida a revisão. Áudio pendente bloqueia publicação.
-- Staging e produção têm estado separado; nenhuma publicação integra esta preparação.
+- Staging e produção têm estado separado. A promoção foi autorizada pela usuária, mas exige os
+  gates técnicos e a qualificação real de staging.

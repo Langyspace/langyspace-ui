@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/5bea4eb5d8ba7284991cfb0aaae8d5de32d5a8060f4b0fd916fa2a72a88f258c.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/2ad1e8725cd1168584a9e73213d5420b0d9b93fae16fc177697cdc9b2582c5e9.mp3'
 import quiz01Prompt from '../assets/quiz-audio/4149e14d1d8446c39f8f59318cf56882bba23042e0b2c1988763095081b10846.mp3'
 import quiz04Prompt from '../assets/quiz-audio/17dbd7bfff38814cb83491f4f733951d53225b2f65e3ba132b5a2a7af569f8e0.mp3'
-import quiz06Prompt from '../assets/quiz-audio/cdf1b5ef47ec1abfa2cb73b278f272d3272c39b0d26d54fd158b60cbbb2f18db.mp3'
 import quiz06Completion from '../assets/quiz-audio/af645dc31572379f676dad3a0183fdde1a2402cabc3c9f9e438033afb1e11d8f.mp3'
 import quiz92_course_b2_09_q05 from '../assets/quiz-audio/e903aaacb4b8ba43ad9b934631757e6f553b23d3782097a17b23c7e5ac812595.mp3'
 import quiz92_course_b2_09_q02 from '../assets/quiz-audio/2c17618e48435bf8a5877248f1e056705f660fd2dcdb3c46b97b29a94bff9c86.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-09-q06.prompt',
-      text: 'Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Which question asks about that memory?',
-      src: quiz06Prompt,
+      text: 'Which question asks about that memory. Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Option one: Do you remember locking the door. Option two: Did you remember to lock the door.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-09-q06.completion',

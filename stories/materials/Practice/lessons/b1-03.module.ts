@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/16ae0a57c7cf265b21565aaed5fe8c48eddcda3a444336e973bf5770e0bcd5d5.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/2c8ab1c1895a91d2fa67628d870130e67ca06bb3661a01fb45a4cc0b82bf7edd.mp3'
 import quiz01Prompt from '../assets/quiz-audio/63b5b400caec724a9b223b2ca1a526aa10e471a9fe167afcf712be9515f77087.mp3'
 import quiz04Prompt from '../assets/quiz-audio/1c21a36d44b5381e5942a262c5ef893bcca3595abdecacbea8aefca2ba90efd8.mp3'
-import quiz06Prompt from '../assets/quiz-audio/14498a1077d806116902eebc5f4bfb2139f2c90a163565656a4cfe79d70860d6.mp3'
 import quiz06Completion from '../assets/quiz-audio/19bd80bbf58faf7c2256b33123ee9da569f31039cb51ce900396199e1f617d7e.mp3'
 import quiz92_course_b1_03_q05 from '../assets/quiz-audio/7ca6d046c3ef1327787e83372f29e77994fdc51f4a6b51330aaa359ceeaaf5b3.mp3'
 import quiz92_course_b1_03_q02 from '../assets/quiz-audio/27c6e9b3f65fb54105a076c3626f6318aef1a8646c59522396832996dc95be0e.mp3'
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-03-q06.prompt',
-      text: 'The show began at eight. You reached your seats at a quarter past eight. Which sentence places the start before your arrival?',
-      src: quiz06Prompt,
+      text: 'Which sentence places the start before your arrival. The show began at eight. You reached your seats at a quarter past eight. Option one: When we arrived, the show started. Option two: When we arrived, the show had started.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b1-03-q06.completion',

@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/5cfba576cb0b544c5f9917fe0c91aa1c9ddc9f49dce262a150f10ad87cc47121.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/09e70d5e766c05f16605c28e05a4586cf0a6de49b46fb103d185b42b4bb00730.mp3'
 import quiz01Prompt from '../assets/quiz-audio/90c571916bb6984e47c7f3d8ea41116054b7ea78096127e762908c6703bc0542.mp3'
 import quiz04Prompt from '../assets/quiz-audio/32c4300c4609cf1c65cff068bf838c2f307d4098be6f4410366827a5bc875080.mp3'
-import quiz06Prompt from '../assets/quiz-audio/818236dd6d521c9f8bdbd47fc0c5fedf3355f2e09e94d004eb5fc8ed500b2f5c.mp3'
 import quiz06Completion from '../assets/quiz-audio/7f41487f73b0f2c39066cb0635acd596fe901b5f4ce75d0cd34cabb0121e5b32.mp3'
 import quiz92_course_a2_01_q05 from '../assets/quiz-audio/8db653d2a6ca8d28eced33a161a94f8846032cecb5260a6db44e62372a23004e.mp3'
 import quiz92_course_a2_01_q02 from '../assets/quiz-audio/d8843b2f509f832f1e7b5f263dc6716e464a7a02955b636299ac5d09b5d13213.mp3'
@@ -75,8 +75,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-01-q06.prompt',
-      text: 'The staff normally work on Mondays. This Monday they have the day off. Which sentence describes this temporary change?',
-      src: quiz06Prompt,
+      text: 'Which sentence describes this temporary change. The staff normally work on Mondays. This Monday they have the day off. Option one: They aren’t working this Monday. Option two: They don’t work on Mondays.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a2-01-q06.completion',

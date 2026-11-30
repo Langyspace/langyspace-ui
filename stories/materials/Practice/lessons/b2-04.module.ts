@@ -1,6 +1,6 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/003e7bb0874532d7ca73f4509bfb42eb78bf43167d12dfb25984405426eb2d93.mp3'
 import quizEditorial20261129_06 from '../assets/quiz-audio/8cf88edd10a0f411ed261f5ecc877dec7f3c7d33873f8b726ce8e894ab9ed06f.mp3'
 import quiz01Prompt from '../assets/quiz-audio/28cbe7791cf970862c7e6f3a8bf740c7966984ab2f189a26c15c6d363bcab7ce.mp3'
-import quiz03Prompt from '../assets/quiz-audio/ea72599c48e2888a5712b5726594f1140686d9a54c5a7f3685c6073e85dd16c7.mp3'
 import quiz03Completion from '../assets/quiz-audio/62451342f2346d8632832f338d01b13ebb497b952e0f973def785cc34e236b0f.mp3'
 import quiz04Prompt from '../assets/quiz-audio/d3779902f0e026bb659c3459f9875132fc4b111550bc065d6bcab64a080c2a9d.mp3'
 import quiz92_course_b2_04_q05 from '../assets/quiz-audio/0c3173cbe4a07efbc75c3f7e8c5fef91317f2ad435169b1b57f7497092aa667a.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-04-q03.prompt',
-      text: 'The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. What follows about the old key?',
-      src: quiz03Prompt,
+      text: 'What follows about the old key. The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. Option one: She might have used that key today. Option two: She can’t have used that key today.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-04-q03.completion',

@@ -11,3 +11,10 @@ O backfill antigo preserva o contexto nos planos, mas não pode gravar: não com
 A semântica não é provada por regex. As decisões editoriais constam por questão e ficam vinculadas ao conteúdo revisado. As guardas detectam mudanças e omissões, mas não substituem julgamento editorial ou aprovação visual humana.
 
 Superfície: /licoes?tab=quiz, início, acerto/erro e resumo; celular390px e exemplos1440px. Fixture fictícia do próprio portal. A captura usa o player real; os testes sem som simulam apenas reprodução. A reprodução nativa usa MP3 reais. A1/A2/B1 tiveram ambos arquivos concluídos no primeiro ensaio; B2/C1 foram concluídos no ensaio seguinte, com os sons de acerto/erro desligados para contornar encerramento travado do Chrome. As gravações de fala são nativas em ambos.
+
+## Retomada de áudio em30 de novembro
+
+A cota foi restabelecida. Todos os1172 vínculos passaram no gate; os62 prompts de curso foram
+sincronizados na UI e os372 vínculos autorais comparados ao catálogo nativo. O plano de produção
+foi autorizado, mas a publicação aguarda CI e qualificação oficial de staging. Não foi realizada
+nenhuma mutação em dados remotos nesta retomada. Ver progress.md para fontes e próximo passo.

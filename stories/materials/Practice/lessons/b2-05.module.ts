@@ -1,6 +1,6 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/edfffb40a6c9dd069452e605104f36346c017bc5c38621a017d8cd508617831d.mp3'
 import quizEditorial20261129_06 from '../assets/quiz-audio/a7d373033ab8c0a84e479a2988a9d77378d64ed686c943f6222de56c0193055d.mp3'
 import quiz01Prompt from '../assets/quiz-audio/93dfcfaab74071b2eeb7fa2fbc92d3d55bc6220d4f34e1e58e8f8021bd5b5de7.mp3'
-import quiz03Prompt from '../assets/quiz-audio/da8f6d4b38f60b469516156a42dc3d65ecf1d2db5d2092ba16989fffaaf19988.mp3'
 import quiz03Completion from '../assets/quiz-audio/d23da48e912cff816b461089a01dc028d8cacabfb10a642e000b645438a3b812.mp3'
 import quiz04Prompt from '../assets/quiz-audio/ce9c94329fffcd16e767a2078dacc0b5e9783942a7b09e838854829de947901d.mp3'
 import quiz92_course_b2_05_q05 from '../assets/quiz-audio/90bb4ca1b5de672e00f954de6054fc625c428cc99961b1152d0e839348e1c6fa.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-05-q03.prompt',
-      text: 'There was no deposit requirement. You don’t know whether your colleague paid one anyway. Which sentence sticks to the known facts?',
-      src: quiz03Prompt,
+      text: 'Which sentence sticks to the known facts. There was no deposit requirement. You don’t know whether your colleague paid one anyway. Option one: My colleague didn’t need to pay a deposit. Option two: My colleague needn’t have paid a deposit.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-05-q03.completion',

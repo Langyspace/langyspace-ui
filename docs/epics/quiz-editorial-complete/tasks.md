@@ -8,6 +8,7 @@
 - [x] Percorrer586 itens no celular e 46 itens representativos no desktop, antes/depois da resposta, sem áudio real.
 - [x] Capturar exemplos dos cinco níveis e tocar10 MP3 reais até o fim.
 - [x] Sincronizar39 prompts prontos na autoria da UI.
-- [ ] Concluir516 vínculos de áudio pendentes e sincronizar os prompts de curso restantes.
-- [ ] Aprovar o gate completo de1172 vínculos, revisão visual humana, integração e staging.
-- [ ] Publicação de produção, fora desta preparação.
+- [x] Concluir516 vínculos de áudio pendentes e sincronizar os62 prompts de curso.
+- [x] Aprovar o gate editorial completo de1172 vínculos; manter a revisão visual aceita.
+- [ ] Integrar e qualificar em staging após resolução dos bloqueios de CI.
+- [ ] Promover para produção pelo fluxo oficial, conforme autorização da usuária.

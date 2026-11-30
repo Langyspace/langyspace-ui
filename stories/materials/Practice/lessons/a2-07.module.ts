@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/3b31abbbab757755bbb57344c1a6df2e13ff2a01754729fc96062eae70eff831.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/1ca16ddb0d93966a0cc9cd4e36e678161ec9420efad6dad106195379eddab1f3.mp3'
 import quiz01Prompt from '../assets/quiz-audio/cb9a62d3f726f6815091a931281bfd0a2f1530d44828095bdfe09121d4c05aa4.mp3'
 import quiz04Prompt from '../assets/quiz-audio/b228712a2d14c28da29ba2b8f0f0a34e65eb3d915c7ad60f4e06806566a8b10a.mp3'
-import quiz06Prompt from '../assets/quiz-audio/ce83190de89cb2a2e76e0b8d7730e2e76461a799acc94955026b3916fe6f7d5b.mp3'
 import quiz92_course_a2_07_q05 from '../assets/quiz-audio/b810c77a38a0135428bdbff11e0293e47b593f733729a195cb4c5bfc1a9d10c5.mp3'
 import quiz92_course_a2_07_q02 from '../assets/quiz-audio/07c268871ca26d268bad7f46425de8712015f16b5e61c8d1507899ae205b0870.mp3'
 import quizNarration1 from '../assets/quiz-audio/58bf6a9667062f5d881d0327b7095fecd6ccf459427569aef126b581d1d92937.mp3'
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-07-q06.prompt',
-      text: 'Cleaning the pool is optional for Ben. He can help if he wants. Which sentence gives the rule?',
-      src: quiz06Prompt,
+      text: 'Which sentence gives the rule. Cleaning the pool is optional for Ben. He can help if he wants. Option one: He mustn’t clean the pool. Option two: He doesn’t have to clean the pool.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a2-07-q06.completion',

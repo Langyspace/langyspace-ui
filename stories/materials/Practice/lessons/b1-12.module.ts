@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/e81599c65d21ff34364418683835692e977fb2eef6dac02ec94ca2d59d2a8189.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/9943f50c24b537ef50601b0cf4d6a7d31f237e6a4e08179982a34deb19872354.mp3'
 import quiz01Prompt from '../assets/quiz-audio/3705fc544bc4fb349e5293261f26035051ed88bce1509a054995dec4769ff8c4.mp3'
 import quiz04Prompt from '../assets/quiz-audio/de1c58328b794dd90b75d5d6920a4a149fa4b906730daecbd42b69f6f7487e1e.mp3'
-import quiz06Prompt from '../assets/quiz-audio/f9df1aa1ff64e3b09fcbc5930dcb25f5401ae1879e4dc5f5da0a883c14c46e10.mp3'
 import quiz92_course_b1_12_q05 from '../assets/quiz-audio/65463651e41b2bf4594b376f1e2aad1934db1e64de2c508d1422b065a508ae06.mp3'
 import quiz92_course_b1_12_q02 from '../assets/quiz-audio/43168670eec5c4dce594c51d0cc92e5e2c287ed7d40f875f48ec2bbb2b8dac09.mp3'
 import quizNarration1 from '../assets/quiz-audio/fef2bea7f2a5acb9a99c8654277bc48973a35572d0d70657468086890d552c23.mp3'
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-12-q06.prompt',
-      text: 'The building work at your office was so loud that you decided to work from home. Which sentence presents the noise as your reason?',
-      src: quiz06Prompt,
+      text: 'Which sentence presents the noise as your reason. The building work at your office was so loud that you decided to work from home. Option one: I stayed home because of the noise. Option two: I stayed home despite the noise.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b1-12-q06.completion',

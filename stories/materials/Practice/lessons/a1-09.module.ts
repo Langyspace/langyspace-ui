@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/2b92bbb41fce519e475a6a617903e5e9e9e4e1708521c8b6b8e7a90f1484d6a5.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/bf52ac8398396e6ec52c4c61a449c270de316173b18cddcdcecc8731929e6f31.mp3'
 import quiz01Prompt from '../assets/quiz-audio/4d27b61d3a796d93bf538bfb7bea7d7cebbe1ae77ebf2e9479643aa0c21a1ab2.mp3'
 import quiz04Prompt from '../assets/quiz-audio/343874173088365aac941fc1961c09f5dbc4630ba451b7207593ca2226f08f8b.mp3'
-import quiz06Prompt from '../assets/quiz-audio/435acee22fc31dc1bbaabdcdb0c6911550329d5bfdf75070df9c24b83bbf8cba.mp3'
 import quiz92_course_a1_09_q05 from '../assets/quiz-audio/e37bcbd5e2bdcfd5c0fb06aa155ceb1b2649449795eeaa09b2d741fbbda148e2.mp3'
 import quiz92_course_a1_09_q02 from '../assets/quiz-audio/04ae51ff80014ebcc4fca2ae2e435db16ac623629517f1a6e7eb93d802758873.mp3'
 import quizNarration1 from '../assets/quiz-audio/cb0b7d2a546a2ecb9bdd12292043e62c7b6a7531a0ecc22498fdfe681f0b3af5.mp3'
@@ -75,8 +75,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-09-q06.prompt',
-      text: 'Your friend is at the hotel and wants a place to walk. The map shows one park nearby. What do you tell your friend?',
-      src: quiz06Prompt,
+      text: 'What do you tell your friend. Your friend is at the hotel and wants a place to walk. The map shows one park nearby. Option one: There are a park near the hotel. Option two: There’s a park near the hotel.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a1-09-q06.completion',

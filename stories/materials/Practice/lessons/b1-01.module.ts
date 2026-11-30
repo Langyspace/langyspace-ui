@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/27280d5278154a47a336b88ad07b448ecd976877df7e118f6543be2a53fa2b03.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/721b4cd0857bcdf3117c910cf6d040534aa1600ef8c36d41f106666c92c05fc3.mp3'
 import quiz01Prompt from '../assets/quiz-audio/94ea93b315ace4d8c671ff060ff458cd99f58ff97ce8e08d6cfc86d78e04ebc5.mp3'
 import quiz04Prompt from '../assets/quiz-audio/fac1095c965ab077259ba73d1bb63668a5fba3699dd929ec14b4bee4b2960573.mp3'
-import quiz06Prompt from '../assets/quiz-audio/132c8ad0243dfab3ac790983aeb21aadbbeae9695609aa116637c45ab4cc4929.mp3'
 import quiz06Completion from '../assets/quiz-audio/61af927fd0bc30d97c1325333bdd228383637052fbce5df4405ea3127124150c.mp3'
 import quiz92_course_b1_01_q05 from '../assets/quiz-audio/fe7d9b36d0719ef7f902016e68775cc9280866a4c1045cee8e97af01299c2cbc.mp3'
 import quiz92_course_b1_01_q02 from '../assets/quiz-audio/8b13f7f0cb78ec205e4fe92f40401c89f6bcbc97d26fcd236f29f3503f3dd750.mp3'
@@ -80,8 +80,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b1-01-q06.prompt',
-      text: 'The bedroom walls are dry and ready. You’re halfway through painting the hall. Which update matches the progress on both rooms?',
-      src: quiz06Prompt,
+      text: 'Which update matches the progress on both rooms. The bedroom walls are dry and ready. You’re halfway through painting the hall. Option one: I’m still painting the bedroom, but I’ve finished painting the hall. Option two: I’ve finished painting the bedroom, but I’m still painting the hall.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b1-01-q06.completion',

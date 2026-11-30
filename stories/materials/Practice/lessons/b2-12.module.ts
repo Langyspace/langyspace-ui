@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/cc44a75472927fae9c10d272986fb3dddc6ac6a7bf8b46df3c0f40ab39c2ee07.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/404d0d6a7a3364be19d8c0c378a677eca5e1996e2b9216c11eaa0f00f358ee12.mp3'
 import quiz01Prompt from '../assets/quiz-audio/3faff9d06dd17ce71afcc4bdcc23e6b0445f70abb7da6ba96bd8b752e512e986.mp3'
 import quiz04Prompt from '../assets/quiz-audio/89d06ff8fa9360f844c2c9b75d2b8177ffeed3d1d8c43892f0aeb8b07e01351c.mp3'
-import quiz06Prompt from '../assets/quiz-audio/815d23c42ac0db3fba7dff1244778401706c9a1f3a2c542910e1f8cac3a21f68.mp3'
 import quiz06Completion from '../assets/quiz-audio/ba8c8d0f0f6a1cd27cc8d64865ff0f62189cdc850f7b133d2c3ca8762347f91e.mp3'
 import quiz92_course_b2_12_q05 from '../assets/quiz-audio/d33e6d57f85851ec7c6ff57d6300a94d5bd96d6852dd8f6396da7f27ca0b6143.mp3'
 import quiz92_course_b2_12_q02 from '../assets/quiz-audio/461cac836ad73a5127c65670abea283317df3ee5986ba74fd562587c03a6cb70.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-12-q06.prompt',
-      text: 'You support a consistent school rule. A student needs a medical device, so you accept an exception. Which sentence presents consistency as the point you concede?',
-      src: quiz06Prompt,
+      text: 'Which sentence presents consistency as the point you concede. You support a consistent school rule. A student needs a medical device, so you accept an exception. Option one: Although consistency matters, I’d allow a medical exception. Option two: Because consistency matters, I’d allow a medical exception.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-12-q06.completion',

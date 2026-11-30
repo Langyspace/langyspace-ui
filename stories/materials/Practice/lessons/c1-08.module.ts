@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/2c8b02aa083cfc235505c77176cddb2a1d03a0fa37a48c94399407abe65494ba.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/4e251668bb25af5f7b0671bdb8992baee65f014a4d6efd1fcb2369158a5aa4a8.mp3'
 import quiz01Prompt from '../assets/quiz-audio/d10a42c4dc5d2c0f2b52763bbf43faf74b2f3342cb529481f09d687e1cf54b64.mp3'
 import quiz04Prompt from '../assets/quiz-audio/7187322c2f9582d43c5314135f12907fc3ae7d267b85015c370e579d1a08c635.mp3'
-import quiz06Prompt from '../assets/quiz-audio/42fdc3661b001cfb8315bc52e4c3888ffee92da61af9e5cf2449f429a908c85e.mp3'
 import quiz92_course_c1_08_q05 from '../assets/quiz-audio/2c193c9d79356a7c05923b888b0a0719d4ed98d2c443ab488cd2f91a3601e4b6.mp3'
 import quiz92_course_c1_08_q02 from '../assets/quiz-audio/bd556c306ab598d2431a6a36fbe975e49a474b74b014137886a37ea7e294372c.mp3'
 import quizNarration1 from '../assets/quiz-audio/7d13c22f867d3925667fb1dcc77307c5c440822706319c64e93cdd52b2567696.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-08-q06.prompt',
-      text: 'The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Which wording preserves that relationship?',
-      src: quiz06Prompt,
+      text: 'Which wording preserves that relationship. The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Option one: The change helps because I need more notice. Option two: The change helps. Even so, I need more notice.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-08-q06.completion',

@@ -1,6 +1,6 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/df64ee2a5516f94dfd04b0fece6168dc4e8c45d95d1904f24cb9b40ae4386dc9.mp3'
 import quizEditorial20261129_06 from '../assets/quiz-audio/e52bab86d7dd8b7f4cc53b49cf8814f629b9bc6038c3c0bfcbd0fe1e42dab7ea.mp3'
 import quiz01Prompt from '../assets/quiz-audio/8efc6710303c6658dd8883a5bf25023a5a21b70e951de84b63848cfbda594607.mp3'
-import quiz03Prompt from '../assets/quiz-audio/9fc0378d715194cfeb67fec69e54358a7943941b6b36b3f52444f3204e8de4e8.mp3'
 import quiz03Completion from '../assets/quiz-audio/47f7c4cad0c151461b2add452244686fcd19899ebe37f7714a78ae0437a7a7d2.mp3'
 import quiz04Prompt from '../assets/quiz-audio/ddb9a610bc50b4aaa21ea02c145363aea0b305d3beaa5891eec67410f6cd1b55.mp3'
 import quiz92_course_c1_06_q05 from '../assets/quiz-audio/c9c870dd43d0ef3f3fadbd7630d9b7daf3743ab39d94c5b8b75bdb481cd17429.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-06-q03.prompt',
-      text: 'Course A costs three hundred euros and Course B costs three hundred and ten euros. Present the difference as modest in a comparison for a client. Which sentence fits that intention?',
-      src: quiz03Prompt,
+      text: 'Which sentence fits that intention. Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client. Option one: Course B is considerably more expensive than Course A. Option two: Course B is slightly more expensive than Course A.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-c1-06-q03.completion',

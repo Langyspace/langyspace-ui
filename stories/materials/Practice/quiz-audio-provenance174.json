@@ -79,28 +79,32 @@
       ]
     },
     {
-      "text": "Your friend is at the hotel and wants a place to walk. The map shows one park nearby. What do you tell your friend?",
-      "questionId": "course-a1-09-q06",
       "activityId": "course-practice-a1-09-quiz",
+      "questionId": "course-a1-09-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a1-09-quiz/course-a1-09-q06-435acee22fc31dc1/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a1-09-quiz/course-a1-09-q06/prompt.mp3",
-      "sha256": "435acee22fc31dc1bbaabdcdb0c6911550329d5bfdf75070df9c24b83bbf8cba",
-      "bytes": 140059,
-      "duration": 8.684263038548753,
+      "prompt": "What do you tell your friend?",
+      "context": "Your friend is at the hotel and wants a place to walk. The map shows one park nearby.",
+      "spokenText": "What do you tell your friend. Your friend is at the hotel and wants a place to walk. The map shows one park nearby. Option one: There are a park near the hotel. Option two: There’s a park near the hotel.",
+      "storagePath": "quiz-audio/course-practice-a1-09-quiz/course-a1-09-q06-2b92bbb41fce519e/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a1-09-quiz/course-a1-09-q06-2b92bbb41fce519e/prompt.mp3",
+      "sha256": "2b92bbb41fce519e475a6a617903e5e9e9e4e1708521c8b6b8e7a90f1484d6a5",
+      "bytes": 270880,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 382976,
+      "duration": 16.857687074829933,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Your friend is at the hotel and wants a place to walk. The map shows one park nearby. What do you tell your friend?",
-          "cacheId": "e9405e11acb7833d7cf4122ef778048dd697603b6f20193e310f354451f63eb7",
-          "requestId": "Q1tvNJdqjDi7cLHpaIST",
-          "sha256": "435acee22fc31dc1bbaabdcdb0c6911550329d5bfdf75070df9c24b83bbf8cba",
+          "text": "What do you tell your friend. Your friend is at the hotel and wants a place to walk. The map shows one park nearby. Option one: There are a park near the hotel. Option two: There’s a park near the hotel.",
+          "cacheId": "9c1a1a40879db72ea74d0f20640904cee55ffe94c9ab061d3b2b5419ada8a498",
+          "requestId": "glwaeaP5QwKZNtplS3uz",
+          "sha256": "2b92bbb41fce519e475a6a617903e5e9e9e4e1708521c8b6b8e7a90f1484d6a5",
           "startFrame": 0,
-          "frames": 382976
+          "frames": 743424
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 743424,
+      "status": "ready",
+      "text": "What do you tell your friend. Your friend is at the hotel and wants a place to walk. The map shows one park nearby. Option one: There are a park near the hotel. Option two: There’s a park near the hotel."
     },
     {
       "text": "Complete the sentence. Let’s ___ to the park",
@@ -287,28 +291,32 @@
       ]
     },
     {
-      "text": "The staff normally work on Mondays. This Monday they have the day off. Which sentence describes this temporary change?",
-      "questionId": "course-a2-01-q06",
       "activityId": "course-practice-a2-01-quiz",
+      "questionId": "course-a2-01-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a2-01-quiz/course-a2-01-q06-818236dd6d521c9f/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a2-01-quiz/course-a2-01-q06/prompt.mp3",
-      "sha256": "818236dd6d521c9f8bdbd47fc0c5fedf3355f2e09e94d004eb5fc8ed500b2f5c",
-      "bytes": 147582,
-      "duration": 9.148662131519274,
+      "prompt": "Which sentence describes this temporary change?",
+      "context": "The staff normally work on Mondays. This Monday they have the day off.",
+      "spokenText": "Which sentence describes this temporary change. The staff normally work on Mondays. This Monday they have the day off. Option one: They aren’t working this Monday. Option two: They don’t work on Mondays.",
+      "storagePath": "quiz-audio/course-practice-a2-01-quiz/course-a2-01-q06-5cfba576cb0b544c/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-01-quiz/course-a2-01-q06-5cfba576cb0b544c/prompt.mp3",
+      "sha256": "5cfba576cb0b544c5f9917fe0c91aa1c9ddc9f49dce262a150f10ad87cc47121",
+      "bytes": 266283,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 403456,
+      "duration": 16.579047619047618,
       "timeline": [
         {
           "kind": "speech",
-          "text": "The staff normally work on Mondays. This Monday they have the day off. Which sentence describes this temporary change?",
-          "cacheId": "2f2b520efae8e02364a5a6f471849f8d23f5a35a451f67edde1a06011ef07182",
-          "requestId": "0fPpfL3JRpaFASIS5xKU",
-          "sha256": "818236dd6d521c9f8bdbd47fc0c5fedf3355f2e09e94d004eb5fc8ed500b2f5c",
+          "text": "Which sentence describes this temporary change. The staff normally work on Mondays. This Monday they have the day off. Option one: They aren’t working this Monday. Option two: They don’t work on Mondays.",
+          "cacheId": "f0f919bff931c40fe04faa51c54c398034446101dbe34b237bb153941638dc01",
+          "requestId": "8Cut26kzD4A3oPF3EvlR",
+          "sha256": "5cfba576cb0b544c5f9917fe0c91aa1c9ddc9f49dce262a150f10ad87cc47121",
           "startFrame": 0,
-          "frames": 403456
+          "frames": 731136
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 731136,
+      "status": "ready",
+      "text": "Which sentence describes this temporary change. The staff normally work on Mondays. This Monday they have the day off. Option one: They aren’t working this Monday. Option two: They don’t work on Mondays."
     },
     {
       "text": "They aren’t working this Monday.",
@@ -413,28 +421,32 @@
       ]
     },
     {
-      "text": "You leave home on foot at two. The first drops of rain fall at five past two. Which sentence puts the events in the right order?",
-      "questionId": "course-a2-03-q06",
       "activityId": "course-practice-a2-03-quiz",
+      "questionId": "course-a2-03-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a2-03-quiz/course-a2-03-q06-63df5351b5bb9d8b/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a2-03-quiz/course-a2-03-q06/prompt.mp3",
-      "sha256": "63df5351b5bb9d8b4efb60ef560646a0a48353c62f2ccf54bf64e6631a2e653b",
-      "bytes": 160957,
-      "duration": 9.984580498866213,
+      "prompt": "Which sentence puts the events in the right order?",
+      "context": "You leave home on foot at two. The first drops of rain fall at five past two.",
+      "spokenText": "Which sentence puts the events in the right order. You leave home on foot at two. The first drops of rain fall at five past two. Option one: We started walking when it started raining. Option two: We were walking when it started raining.",
+      "storagePath": "quiz-audio/course-practice-a2-03-quiz/course-a2-03-q06-73eb142a03041c73/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-03-quiz/course-a2-03-q06-73eb142a03041c73/prompt.mp3",
+      "sha256": "73eb142a03041c7341a309b4c6a70c5b72dc688b6c6104d943ee379aca2b8b10",
+      "bytes": 303481,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 440320,
+      "duration": 18.901043083900227,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You leave home on foot at two. The first drops of rain fall at five past two. Which sentence puts the events in the right order?",
-          "cacheId": "044af8c7ce9c029d72bd64b0b94c2deabc204addbb139f0d819dff4897f550db",
-          "requestId": "t7Cs68wewFMVZNBTu9W7",
-          "sha256": "63df5351b5bb9d8b4efb60ef560646a0a48353c62f2ccf54bf64e6631a2e653b",
+          "text": "Which sentence puts the events in the right order. You leave home on foot at two. The first drops of rain fall at five past two. Option one: We started walking when it started raining. Option two: We were walking when it started raining.",
+          "cacheId": "fd48e3054a2ec7eb474469c573cd892d7eb291177a49303a227ab62f31f61ecd",
+          "requestId": "PuCZ4CVmyQ5GLHsCAT8h",
+          "sha256": "73eb142a03041c7341a309b4c6a70c5b72dc688b6c6104d943ee379aca2b8b10",
           "startFrame": 0,
-          "frames": 440320
+          "frames": 833536
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 833536,
+      "status": "ready",
+      "text": "Which sentence puts the events in the right order. You leave home on foot at two. The first drops of rain fall at five past two. Option one: We started walking when it started raining. Option two: We were walking when it started raining."
     },
     {
       "text": "We were walking when it started raining.",
@@ -645,28 +657,32 @@
       ]
     },
     {
-      "text": "Cleaning the pool is optional for Ben. He can help if he wants. Which sentence gives the rule?",
-      "questionId": "course-a2-07-q06",
       "activityId": "course-practice-a2-07-quiz",
+      "questionId": "course-a2-07-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a2-07-quiz/course-a2-07-q06-ce83190de89cb2a2/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a2-07-quiz/course-a2-07-q06/prompt.mp3",
-      "sha256": "ce83190de89cb2a2e76e0b8d7730e2e76461a799acc94955026b3916fe6f7d5b",
-      "bytes": 118325,
-      "duration": 7.337505668934241,
+      "prompt": "Which sentence gives the rule?",
+      "context": "Cleaning the pool is optional for Ben. He can help if he wants.",
+      "spokenText": "Which sentence gives the rule. Cleaning the pool is optional for Ben. He can help if he wants. Option one: He mustn’t clean the pool. Option two: He doesn’t have to clean the pool.",
+      "storagePath": "quiz-audio/course-practice-a2-07-quiz/course-a2-07-q06-3b31abbbab757755/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-07-quiz/course-a2-07-q06-3b31abbbab757755/prompt.mp3",
+      "sha256": "3b31abbbab757755bbb57344c1a6df2e13ff2a01754729fc96062eae70eff831",
+      "bytes": 244967,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 323584,
+      "duration": 15.232290249433106,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Cleaning the pool is optional for Ben. He can help if he wants. Which sentence gives the rule?",
-          "cacheId": "0d6ad65b84c44be77f5880b98573d829a30a313b00ef7bcc92a3fe3eafb7f3f7",
-          "requestId": "MNVYjQZZdiA9h5CtOJju",
-          "sha256": "ce83190de89cb2a2e76e0b8d7730e2e76461a799acc94955026b3916fe6f7d5b",
+          "text": "Which sentence gives the rule. Cleaning the pool is optional for Ben. He can help if he wants. Option one: He mustn’t clean the pool. Option two: He doesn’t have to clean the pool.",
+          "cacheId": "9e12ab3b7895e6744c673914ce68fad76885adf53672a4ec063ed14911d86d4d",
+          "requestId": "YLtfJwX9dUAuo5DTAkOf",
+          "sha256": "3b31abbbab757755bbb57344c1a6df2e13ff2a01754729fc96062eae70eff831",
           "startFrame": 0,
-          "frames": 323584
+          "frames": 671744
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 671744,
+      "status": "ready",
+      "text": "Which sentence gives the rule. Cleaning the pool is optional for Ben. He can help if he wants. Option one: He mustn’t clean the pool. Option two: He doesn’t have to clean the pool."
     },
     {
       "text": "Complete the sentence. I’ve lived here ___ 2022",
@@ -974,28 +990,32 @@
       ]
     },
     {
-      "text": "A friend asks what to do on Saturday evening. You’d like to share a meal. What do you say?",
-      "questionId": "course-a2-12-q06",
       "activityId": "course-practice-a2-12-quiz",
+      "questionId": "course-a2-12-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a2-12-quiz/course-a2-12-q06-421e37fc6db324c0/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-a2-12-quiz/course-a2-12-q06/prompt.mp3",
-      "sha256": "421e37fc6db324c05e522a358e1b8631e4fd51ab36985158a169b05d3af08907",
-      "bytes": 104532,
-      "duration": 6.455147392290249,
+      "prompt": "What do you say?",
+      "context": "A friend asks what to do on Saturday evening. You’d like to share a meal.",
+      "spokenText": "What do you say. A friend asks what to do on Saturday evening. You’d like to share a meal. Option one: How about having dinner on Saturday. Option two: How about have dinner on Saturday.",
+      "storagePath": "quiz-audio/course-practice-a2-12-quiz/course-a2-12-q06-287b661a9dd9daad/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-a2-12-quiz/course-a2-12-q06-287b661a9dd9daad/prompt.mp3",
+      "sha256": "287b661a9dd9daad487fb2ab76689ec1d19bfe29f696953c82b0d261a2262ffe",
+      "bytes": 226158,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 284672,
+      "duration": 14.071292517006803,
       "timeline": [
         {
           "kind": "speech",
-          "text": "A friend asks what to do on Saturday evening. You’d like to share a meal. What do you say?",
-          "cacheId": "127f1154b0f867ab8afaeecbc479343303824931389f0a51cc550df04f1caa90",
-          "requestId": "dB9qIpPpyQnbK0VTHngN",
-          "sha256": "421e37fc6db324c05e522a358e1b8631e4fd51ab36985158a169b05d3af08907",
+          "text": "What do you say. A friend asks what to do on Saturday evening. You’d like to share a meal. Option one: How about having dinner on Saturday. Option two: How about have dinner on Saturday.",
+          "cacheId": "b24acbb36c7f0713dcfb0be5df9e625b5237294c0fdb56a4fb069a68fdaf09a5",
+          "requestId": "uvTPK9KDdfZJ22IusS6X",
+          "sha256": "287b661a9dd9daad487fb2ab76689ec1d19bfe29f696953c82b0d261a2262ffe",
           "startFrame": 0,
-          "frames": 284672
+          "frames": 620544
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 620544,
+      "status": "ready",
+      "text": "What do you say. A friend asks what to do on Saturday evening. You’d like to share a meal. Option one: How about having dinner on Saturday. Option two: How about have dinner on Saturday."
     },
     {
       "text": "How about having dinner on Saturday?",
@@ -1091,28 +1111,32 @@
       ]
     },
     {
-      "text": "The bedroom walls are dry and ready. You’re halfway through painting the hall. Which update matches the progress on both rooms?",
-      "questionId": "course-b1-01-q06",
       "activityId": "course-practice-b1-01-quiz",
+      "questionId": "course-b1-01-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-01-quiz/course-b1-01-q06-132c8ad0243dfab3/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b1-01-quiz/course-b1-01-q06/prompt.mp3",
-      "sha256": "132c8ad0243dfab3ac790983aeb21aadbbeae9695609aa116637c45ab4cc4929",
-      "bytes": 142149,
-      "duration": 8.823582766439909,
+      "prompt": "Which update matches the progress on both rooms?",
+      "context": "The bedroom walls are dry and ready. You’re halfway through painting the hall.",
+      "spokenText": "Which update matches the progress on both rooms. The bedroom walls are dry and ready. You’re halfway through painting the hall. Option one: I’m still painting the bedroom, but I’ve finished painting the hall. Option two: I’ve finished painting the bedroom, but I’m still painting the hall.",
+      "storagePath": "quiz-audio/course-practice-b1-01-quiz/course-b1-01-q06-27280d5278154a47/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-01-quiz/course-b1-01-q06-27280d5278154a47/prompt.mp3",
+      "sha256": "27280d5278154a47a336b88ad07b448ecd976877df7e118f6543be2a53fa2b03",
+      "bytes": 331902,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 389120,
+      "duration": 20.66575963718821,
       "timeline": [
         {
           "kind": "speech",
-          "text": "The bedroom walls are dry and ready. You’re halfway through painting the hall. Which update matches the progress on both rooms?",
-          "cacheId": "b6a9e66a583593eb955952761bd379ea91ac85c071df9b9ed875bfb626d2da48",
-          "requestId": "qsL8Vh9b04Tru0MftSdu",
-          "sha256": "132c8ad0243dfab3ac790983aeb21aadbbeae9695609aa116637c45ab4cc4929",
+          "text": "Which update matches the progress on both rooms. The bedroom walls are dry and ready. You’re halfway through painting the hall. Option one: I’m still painting the bedroom, but I’ve finished painting the hall. Option two: I’ve finished painting the bedroom, but I’m still painting the hall.",
+          "cacheId": "1bdd18b1916de225f9451b658b359d6dcb778fca8a6fd95ae80dfecb791dde8f",
+          "requestId": "SdeUmgYgR6eE0vMzZAnT",
+          "sha256": "27280d5278154a47a336b88ad07b448ecd976877df7e118f6543be2a53fa2b03",
           "startFrame": 0,
-          "frames": 389120
+          "frames": 911360
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 911360,
+      "status": "ready",
+      "text": "Which update matches the progress on both rooms. The bedroom walls are dry and ready. You’re halfway through painting the hall. Option one: I’m still painting the bedroom, but I’ve finished painting the hall. Option two: I’ve finished painting the bedroom, but I’m still painting the hall."
     },
     {
       "text": "I’ve finished painting the bedroom, but I’m still painting the hall.",
@@ -1208,28 +1232,32 @@
       ]
     },
     {
-      "text": "The show began at eight. You reached your seats at a quarter past eight. Which sentence places the start before your arrival?",
-      "questionId": "course-b1-03-q06",
       "activityId": "course-practice-b1-03-quiz",
+      "questionId": "course-b1-03-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-03-quiz/course-b1-03-q06-14498a1077d80611/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b1-03-quiz/course-b1-03-q06/prompt.mp3",
-      "sha256": "14498a1077d806116902eebc5f4bfb2139f2c90a163565656a4cfe79d70860d6",
-      "bytes": 151344,
-      "duration": 9.380861678004536,
+      "prompt": "Which sentence places the start before your arrival?",
+      "context": "The show began at eight. You reached your seats at a quarter past eight.",
+      "spokenText": "Which sentence places the start before your arrival. The show began at eight. You reached your seats at a quarter past eight. Option one: When we arrived, the show started. Option two: When we arrived, the show had started.",
+      "storagePath": "quiz-audio/course-practice-b1-03-quiz/course-b1-03-q06-16ae0a57c7cf265b/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-03-quiz/course-b1-03-q06-16ae0a57c7cf265b/prompt.mp3",
+      "sha256": "16ae0a57c7cf265b21565aaed5fe8c48eddcda3a444336e973bf5770e0bcd5d5",
+      "bytes": 289270,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 413696,
+      "duration": 18.018684807256236,
       "timeline": [
         {
           "kind": "speech",
-          "text": "The show began at eight. You reached your seats at a quarter past eight. Which sentence places the start before your arrival?",
-          "cacheId": "28d776d1220e8149d99b79791db7b95f4e485b6479d3a6e306c9162484a513c9",
-          "requestId": "qAsOhjvuiFxwBMkIgryK",
-          "sha256": "14498a1077d806116902eebc5f4bfb2139f2c90a163565656a4cfe79d70860d6",
+          "text": "Which sentence places the start before your arrival. The show began at eight. You reached your seats at a quarter past eight. Option one: When we arrived, the show started. Option two: When we arrived, the show had started.",
+          "cacheId": "e76bb9a94a1131e71f13223f80f0a6a1031fc2167c4e781ec547e9ba63ebf602",
+          "requestId": "GJ0mpG39sQth0v1U5edv",
+          "sha256": "16ae0a57c7cf265b21565aaed5fe8c48eddcda3a444336e973bf5770e0bcd5d5",
           "startFrame": 0,
-          "frames": 413696
+          "frames": 794624
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 794624,
+      "status": "ready",
+      "text": "Which sentence places the start before your arrival. The show began at eight. You reached your seats at a quarter past eight. Option one: When we arrived, the show started. Option two: When we arrived, the show had started."
     },
     {
       "text": "When we arrived, the show had started.",
@@ -1570,28 +1598,32 @@
       ]
     },
     {
-      "text": "You missed your connection. The direct flight was available, but you didn’t choose it. Which sentence expresses regret about that choice?",
-      "questionId": "course-b1-07-q06",
       "activityId": "course-practice-b1-07-quiz",
+      "questionId": "course-b1-07-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-07-quiz/course-b1-07-q06-3d450872bf84ad82/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b1-07-quiz/course-b1-07-q06/prompt.mp3",
-      "sha256": "3d450872bf84ad823f4b892bd182922ae8b0b33044f798b4d9416d8c0aecc7a8",
-      "bytes": 161375,
-      "duration": 10.031020408163265,
+      "prompt": "Which sentence expresses regret about that choice?",
+      "context": "You missed your connection. The direct flight was available, but you didn’t choose it.",
+      "spokenText": "Which sentence expresses regret about that choice. You missed your connection. The direct flight was available, but you didn’t choose it. Option one: I shouldn’t have taken the direct flight. Option two: I should have taken the direct flight.",
+      "storagePath": "quiz-audio/course-practice-b1-07-quiz/course-b1-07-q06-d208bed055c21f98/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-07-quiz/course-b1-07-q06-d208bed055c21f98/prompt.mp3",
+      "sha256": "d208bed055c21f987c16f862adcf5443a6374df36c4bb19676b133ec4d975aa6",
+      "bytes": 312258,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 442368,
+      "duration": 19.458321995464853,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You missed your connection. The direct flight was available, but you didn’t choose it. Which sentence expresses regret about that choice?",
-          "cacheId": "bb29949f16c3a7081c0b5629d390b32a91849694c604fe5f609c21d182ad90df",
-          "requestId": "x0sfiy0tdLNOsJQR8IlZ",
-          "sha256": "3d450872bf84ad823f4b892bd182922ae8b0b33044f798b4d9416d8c0aecc7a8",
+          "text": "Which sentence expresses regret about that choice. You missed your connection. The direct flight was available, but you didn’t choose it. Option one: I shouldn’t have taken the direct flight. Option two: I should have taken the direct flight.",
+          "cacheId": "489dfbb77aef694c9f6a42327904057264a9fb6796e9c3a6fe2c00a796b28295",
+          "requestId": "cUolWDwQSNivqznehmee",
+          "sha256": "d208bed055c21f987c16f862adcf5443a6374df36c4bb19676b133ec4d975aa6",
           "startFrame": 0,
-          "frames": 442368
+          "frames": 858112
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 858112,
+      "status": "ready",
+      "text": "Which sentence expresses regret about that choice. You missed your connection. The direct flight was available, but you didn’t choose it. Option one: I shouldn’t have taken the direct flight. Option two: I should have taken the direct flight."
     },
     {
       "text": "I should have taken the direct flight.",
@@ -1784,28 +1816,32 @@
       ]
     },
     {
-      "text": "The building work at your office was so loud that you decided to work from home. Which sentence presents the noise as your reason?",
-      "questionId": "course-b1-12-q06",
       "activityId": "course-practice-b1-12-quiz",
+      "questionId": "course-b1-12-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-12-quiz/course-b1-12-q06-f9df1aa1ff64e3b0/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b1-12-quiz/course-b1-12-q06/prompt.mp3",
-      "sha256": "f9df1aa1ff64e3b09fcbc5930dcb25f5401ae1879e4dc5f5da0a883c14c46e10",
-      "bytes": 155523,
-      "duration": 9.659501133786849,
+      "prompt": "Which sentence presents the noise as your reason?",
+      "context": "The building work at your office was so loud that you decided to work from home.",
+      "spokenText": "Which sentence presents the noise as your reason. The building work at your office was so loud that you decided to work from home. Option one: I stayed home because of the noise. Option two: I stayed home despite the noise.",
+      "storagePath": "quiz-audio/course-practice-b1-12-quiz/course-b1-12-q06-e81599c65d21ff34/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b1-12-quiz/course-b1-12-q06-e81599c65d21ff34/prompt.mp3",
+      "sha256": "e81599c65d21ff34364418683835692e977fb2eef6dac02ec94ca2d59d2a8189",
+      "bytes": 289270,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 425984,
+      "duration": 18.018684807256236,
       "timeline": [
         {
           "kind": "speech",
-          "text": "The building work at your office was so loud that you decided to work from home. Which sentence presents the noise as your reason?",
-          "cacheId": "ba988c17ac8b7d6b2e65be5fb8d96c51995936bc04cded942bc7d28e1fda7b7c",
-          "requestId": "Mrw0oEgkUjAIPViXXWbp",
-          "sha256": "f9df1aa1ff64e3b09fcbc5930dcb25f5401ae1879e4dc5f5da0a883c14c46e10",
+          "text": "Which sentence presents the noise as your reason. The building work at your office was so loud that you decided to work from home. Option one: I stayed home because of the noise. Option two: I stayed home despite the noise.",
+          "cacheId": "7906533a7baa1ce5fa9820e4c281f6785fd43388024bd8792a121526efcf546a",
+          "requestId": "0M0rhVjsWqQwYwQu9l9X",
+          "sha256": "e81599c65d21ff34364418683835692e977fb2eef6dac02ec94ca2d59d2a8189",
           "startFrame": 0,
-          "frames": 425984
+          "frames": 794624
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 794624,
+      "status": "ready",
+      "text": "Which sentence presents the noise as your reason. The building work at your office was so loud that you decided to work from home. Option one: I stayed home because of the noise. Option two: I stayed home despite the noise."
     },
     {
       "text": "Complete the sentence. I’ll have ___ by Friday",
@@ -1847,28 +1883,32 @@
       ]
     },
     {
-      "text": "Printing runs from eleven until two. The client has asked what to expect at noon. Which update matches the schedule?",
-      "questionId": "course-b2-02-q03",
       "activityId": "course-practice-b2-02-quiz",
+      "questionId": "course-b2-02-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-02-quiz/course-b2-02-q03-0deff58d6d167400/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-02-quiz/course-b2-02-q03/prompt.mp3",
-      "sha256": "0deff58d6d1674003abe97e7a9af62d0a033dba3d14516ea189de5395e014888",
-      "bytes": 148000,
-      "duration": 9.195102040816327,
+      "prompt": "Which update matches the schedule?",
+      "context": "Printing runs from eleven until two. The client has asked what to expect at noon.",
+      "spokenText": "Which update matches the schedule. Printing runs from eleven until two. The client has asked what to expect at noon. Option one: At noon, we’ll still be printing the packs. Option two: By noon, we’ll have printed the packs.",
+      "storagePath": "quiz-audio/course-practice-b2-02-quiz/course-b2-02-q03-68836e483aae0611/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-02-quiz/course-b2-02-q03-68836e483aae0611/prompt.mp3",
+      "sha256": "68836e483aae061110f74a47dcdeeec554a5e3150b96fed0d6a675421cb527ee",
+      "bytes": 281747,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 405504,
+      "duration": 17.554285714285715,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Printing runs from eleven until two. The client has asked what to expect at noon. Which update matches the schedule?",
-          "cacheId": "37ecb2f7325345a9978e88438047a863a9302dfa0779a8c9f9cadc17264d1cac",
-          "requestId": "TFPjcrBSGVNjKuzWrdXy",
-          "sha256": "0deff58d6d1674003abe97e7a9af62d0a033dba3d14516ea189de5395e014888",
+          "text": "Which update matches the schedule. Printing runs from eleven until two. The client has asked what to expect at noon. Option one: At noon, we’ll still be printing the packs. Option two: By noon, we’ll have printed the packs.",
+          "cacheId": "97ec5f2171adb4bd9b74ddfd6fa5a0bef765a58ec53b6fb074896e180cc4c3e0",
+          "requestId": "UUzM89qcXs9lG0wKPASP",
+          "sha256": "68836e483aae061110f74a47dcdeeec554a5e3150b96fed0d6a675421cb527ee",
           "startFrame": 0,
-          "frames": 405504
+          "frames": 774144
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 774144,
+      "status": "ready",
+      "text": "Which update matches the schedule. Printing runs from eleven until two. The client has asked what to expect at noon. Option one: At noon, we’ll still be printing the packs. Option two: By noon, we’ll have printed the packs."
     },
     {
       "text": "At noon, we’ll still be printing the packs.",
@@ -1973,28 +2013,32 @@
       ]
     },
     {
-      "text": "The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. What follows about the old key?",
-      "questionId": "course-b2-04-q03",
       "activityId": "course-practice-b2-04-quiz",
+      "questionId": "course-b2-04-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-04-quiz/course-b2-04-q03-ea72599c48e2888a/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-04-quiz/course-b2-04-q03/prompt.mp3",
-      "sha256": "ea72599c48e2888a5712b5726594f1140686d9a54c5a7f3685c6073e85dd16c7",
-      "bytes": 179347,
-      "duration": 11.145578231292516,
+      "prompt": "What follows about the old key?",
+      "context": "The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today.",
+      "spokenText": "What follows about the old key. The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. Option one: She might have used that key today. Option two: She can’t have used that key today.",
+      "storagePath": "quiz-audio/course-practice-b2-04-quiz/course-b2-04-q03-003e7bb0874532d7/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-04-quiz/course-b2-04-q03-003e7bb0874532d7/prompt.mp3",
+      "sha256": "003e7bb0874532d7ca73f4509bfb42eb78bf43167d12dfb25984405426eb2d93",
+      "bytes": 310168,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 491520,
+      "duration": 19.319002267573698,
       "timeline": [
         {
           "kind": "speech",
-          "text": "The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. What follows about the old key?",
-          "cacheId": "27da14cc9914c20deb312352901a8a814539e40d2ad29f72f80af5cfdff0086a",
-          "requestId": "27VocEsOZCqoiMfdEJ7j",
-          "sha256": "ea72599c48e2888a5712b5726594f1140686d9a54c5a7f3685c6073e85dd16c7",
+          "text": "What follows about the old key. The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. Option one: She might have used that key today. Option two: She can’t have used that key today.",
+          "cacheId": "4ace09c9aa30ac11bada5777b5e2341523a191273e7d47eb6620f898fff8b472",
+          "requestId": "hdjLF737waJcgVIs1r64",
+          "sha256": "003e7bb0874532d7ca73f4509bfb42eb78bf43167d12dfb25984405426eb2d93",
           "startFrame": 0,
-          "frames": 491520
+          "frames": 851968
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 851968,
+      "status": "ready",
+      "text": "What follows about the old key. The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. Option one: She might have used that key today. Option two: She can’t have used that key today."
     },
     {
       "text": "She can’t have used that key today.",
@@ -2099,28 +2143,32 @@
       ]
     },
     {
-      "text": "There was no deposit requirement. You don’t know whether your colleague paid one anyway. Which sentence sticks to the known facts?",
-      "questionId": "course-b2-05-q03",
       "activityId": "course-practice-b2-05-quiz",
+      "questionId": "course-b2-05-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-05-quiz/course-b2-05-q03-da8f6d4b38f60b46/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-05-quiz/course-b2-05-q03/prompt.mp3",
-      "sha256": "da8f6d4b38f60b469516156a42dc3d65ecf1d2db5d2092ba16989fffaaf19988",
-      "bytes": 137969,
-      "duration": 8.544943310657596,
+      "prompt": "Which sentence sticks to the known facts?",
+      "context": "There was no deposit requirement. You don’t know whether your colleague paid one anyway.",
+      "spokenText": "Which sentence sticks to the known facts. There was no deposit requirement. You don’t know whether your colleague paid one anyway. Option one: My colleague didn’t need to pay a deposit. Option two: My colleague needn’t have paid a deposit.",
+      "storagePath": "quiz-audio/course-practice-b2-05-quiz/course-b2-05-q03-edfffb40a6c9dd06/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-05-quiz/course-b2-05-q03-edfffb40a6c9dd06/prompt.mp3",
+      "sha256": "edfffb40a6c9dd069452e605104f36346c017bc5c38621a017d8cd508617831d",
+      "bytes": 308496,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 376832,
+      "duration": 19.22612244897959,
       "timeline": [
         {
           "kind": "speech",
-          "text": "There was no deposit requirement. You don’t know whether your colleague paid one anyway. Which sentence sticks to the known facts?",
-          "cacheId": "eb88888fe5e96049f11fa69033d988322bfb52a94f2f8123779f6f72faa08c76",
-          "requestId": "xv3mIK8LXiVm3IS8MZda",
-          "sha256": "da8f6d4b38f60b469516156a42dc3d65ecf1d2db5d2092ba16989fffaaf19988",
+          "text": "Which sentence sticks to the known facts. There was no deposit requirement. You don’t know whether your colleague paid one anyway. Option one: My colleague didn’t need to pay a deposit. Option two: My colleague needn’t have paid a deposit.",
+          "cacheId": "0fd08810719883dba60ab2a3d7bf0b25d09480d894b70749223aca289f24f7d4",
+          "requestId": "jzkx4pixT9kD4KICtddz",
+          "sha256": "edfffb40a6c9dd069452e605104f36346c017bc5c38621a017d8cd508617831d",
           "startFrame": 0,
-          "frames": 376832
+          "frames": 847872
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 847872,
+      "status": "ready",
+      "text": "Which sentence sticks to the known facts. There was no deposit requirement. You don’t know whether your colleague paid one anyway. Option one: My colleague didn’t need to pay a deposit. Option two: My colleague needn’t have paid a deposit."
     },
     {
       "text": "My colleague didn’t need to pay a deposit.",
@@ -2361,28 +2409,32 @@
       ]
     },
     {
-      "text": "You have one sister. Readers already know who she is; working from home is an extra detail. Which punctuation presents that detail as an aside?",
-      "questionId": "course-b2-08-q06",
       "activityId": "course-practice-b2-08-quiz",
+      "questionId": "course-b2-08-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-08-quiz/course-b2-08-q06-3f4bf715e4395f93/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-08-quiz/course-b2-08-q06/prompt.mp3",
-      "sha256": "3f4bf715e4395f93b6c43c924564cbd7204b572190a0c529bac5df3e842b941a",
-      "bytes": 189796,
-      "duration": 11.795736961451247,
+      "prompt": "Which punctuation presents that detail as an aside?",
+      "context": "You have one sister. Readers already know who she is; working from home is an extra detail.",
+      "spokenText": "Which punctuation presents that detail as an aside. You have one sister. Readers already know who she is; working from home is an extra detail. Option one: My sister, who works from home, needs a study. Option two: My sister who works from home needs a study.",
+      "storagePath": "quiz-audio/course-practice-b2-08-quiz/course-b2-08-q06-a3a559f1c6d5ffaf/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-08-quiz/course-b2-08-q06-a3a559f1c6d5ffaf/prompt.mp3",
+      "sha256": "a3a559f1c6d5ffaf6a5a90dd9dcdd7f79a90d0c4f6cb32059b4b8a7bb0daae06",
+      "bytes": 359905,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 520192,
+      "duration": 22.430476190476192,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You have one sister. Readers already know who she is; working from home is an extra detail. Which punctuation presents that detail as an aside?",
-          "cacheId": "24ee173a390bb79e45f9314be684b3e939763e3d9e394b3ee76745e4265848f4",
-          "requestId": "Df3GWz0kDpsT7hRt8klU",
-          "sha256": "3f4bf715e4395f93b6c43c924564cbd7204b572190a0c529bac5df3e842b941a",
+          "text": "Which punctuation presents that detail as an aside. You have one sister. Readers already know who she is; working from home is an extra detail. Option one: My sister, who works from home, needs a study. Option two: My sister who works from home needs a study.",
+          "cacheId": "ec1020fd5ae5e55ca23ab4d4869b3a88c665d9cc244ca3e32626085c6566325f",
+          "requestId": "QlC8UXzFhEt5EKk16Dj6",
+          "sha256": "a3a559f1c6d5ffaf6a5a90dd9dcdd7f79a90d0c4f6cb32059b4b8a7bb0daae06",
           "startFrame": 0,
-          "frames": 520192
+          "frames": 989184
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 989184,
+      "status": "ready",
+      "text": "Which punctuation presents that detail as an aside. You have one sister. Readers already know who she is; working from home is an extra detail. Option one: My sister, who works from home, needs a study. Option two: My sister who works from home needs a study."
     },
     {
       "text": "My sister, who works from home, needs a study.",
@@ -2487,28 +2539,32 @@
       ]
     },
     {
-      "text": "Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Which question asks about that memory?",
-      "questionId": "course-b2-09-q06",
       "activityId": "course-practice-b2-09-quiz",
+      "questionId": "course-b2-09-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-09-quiz/course-b2-09-q06-cdf1b5ef47ec1abf/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-09-quiz/course-b2-09-q06/prompt.mp3",
-      "sha256": "cdf1b5ef47ec1abfa2cb73b278f272d3272c39b0d26d54fd158b60cbbb2f18db",
-      "bytes": 201499,
-      "duration": 12.538775510204081,
+      "prompt": "Which question asks about that memory?",
+      "context": "Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task.",
+      "spokenText": "Which question asks about that memory. Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Option one: Do you remember locking the door. Option two: Did you remember to lock the door.",
+      "storagePath": "quiz-audio/course-practice-b2-09-quiz/course-b2-09-q06-5bea4eb5d8ba7284/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-09-quiz/course-b2-09-q06-5bea4eb5d8ba7284/prompt.mp3",
+      "sha256": "5bea4eb5d8ba7284991cfb0aaae8d5de32d5a8060f4b0fd916fa2a72a88f258c",
+      "bytes": 339843,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 552960,
+      "duration": 21.176598639455783,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Which question asks about that memory?",
-          "cacheId": "97adee322b7c8a87c23f545356486ee2bc2796cff888d60dabc37aa704adb234",
-          "requestId": "0aPDvsmHG8jsJvrpzXQE",
-          "sha256": "cdf1b5ef47ec1abfa2cb73b278f272d3272c39b0d26d54fd158b60cbbb2f18db",
+          "text": "Which question asks about that memory. Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Option one: Do you remember locking the door. Option two: Did you remember to lock the door.",
+          "cacheId": "3078f059e4736a82ca4ccb4544520ae3d9509db13546c6b5ca6546019e80e543",
+          "requestId": "jXQa4utU0F12oJsCmQJP",
+          "sha256": "5bea4eb5d8ba7284991cfb0aaae8d5de32d5a8060f4b0fd916fa2a72a88f258c",
           "startFrame": 0,
-          "frames": 552960
+          "frames": 933888
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 933888,
+      "status": "ready",
+      "text": "Which question asks about that memory. Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Option one: Do you remember locking the door. Option two: Did you remember to lock the door."
     },
     {
       "text": "Do you remember locking the door?",
@@ -2613,28 +2669,32 @@
       ]
     },
     {
-      "text": "Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake. Which sentence puts the emphasis in the right place?",
-      "questionId": "course-b2-10-q06",
       "activityId": "course-practice-b2-10-quiz",
+      "questionId": "course-b2-10-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-10-quiz/course-b2-10-q06-76f8d629a33c8b27/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-10-quiz/course-b2-10-q06/prompt.mp3",
-      "sha256": "76f8d629a33c8b27595ca70c028224940708dffd7792c8b84fb6080bbdbf926c",
-      "bytes": 204007,
-      "duration": 12.678095238095239,
+      "prompt": "Which sentence puts the emphasis in the right place?",
+      "context": "Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake.",
+      "spokenText": "Which sentence puts the emphasis in the right place. Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake. Option one: It was me that the noise kept awake. Option two: It was the noise that kept me awake.",
+      "storagePath": "quiz-audio/course-practice-b2-10-quiz/course-b2-10-q06-acb801e102d8e3ab/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-10-quiz/course-b2-10-q06-acb801e102d8e3ab/prompt.mp3",
+      "sha256": "acb801e102d8e3abee29f9fdb480e35906355f5c1d97e606dec8bc8d7b861f8b",
+      "bytes": 367429,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 559104,
+      "duration": 22.894875283446712,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake. Which sentence puts the emphasis in the right place?",
-          "cacheId": "6440ec79839c4c9aaaa01dd82984963d433e8fa204b5d3a2e809c929d5138dbe",
-          "requestId": "0nv6iKJ4BdNC5eDSexta",
-          "sha256": "76f8d629a33c8b27595ca70c028224940708dffd7792c8b84fb6080bbdbf926c",
+          "text": "Which sentence puts the emphasis in the right place. Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake. Option one: It was me that the noise kept awake. Option two: It was the noise that kept me awake.",
+          "cacheId": "ecbfdeb82bac40b8e2376894bdb18630b7de85a1650acfd968b9dfe15994e5c4",
+          "requestId": "5CQWUjJajZ9sv46V2zSa",
+          "sha256": "acb801e102d8e3abee29f9fdb480e35906355f5c1d97e606dec8bc8d7b861f8b",
           "startFrame": 0,
-          "frames": 559104
+          "frames": 1009664
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 1009664,
+      "status": "ready",
+      "text": "Which sentence puts the emphasis in the right place. Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake. Option one: It was me that the noise kept awake. Option two: It was the noise that kept me awake."
     },
     {
       "text": "Complete the sentence. ___ the noise, I could concentrate",
@@ -2715,28 +2775,32 @@
       ]
     },
     {
-      "text": "You support a consistent school rule. A student needs a medical device, so you accept an exception. Which sentence presents consistency as the point you concede?",
-      "questionId": "course-b2-12-q06",
       "activityId": "course-practice-b2-12-quiz",
+      "questionId": "course-b2-12-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-12-quiz/course-b2-12-q06-815d23c42ac0db3f/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-b2-12-quiz/course-b2-12-q06/prompt.mp3",
-      "sha256": "815d23c42ac0db3fba7dff1244778401706c9a1f3a2c542910e1f8cac3a21f68",
-      "bytes": 198573,
-      "duration": 12.353015873015874,
+      "prompt": "Which sentence presents consistency as the point you concede?",
+      "context": "You support a consistent school rule. A student needs a medical device, so you accept an exception.",
+      "spokenText": "Which sentence presents consistency as the point you concede. You support a consistent school rule. A student needs a medical device, so you accept an exception. Option one: Although consistency matters, I’d allow a medical exception. Option two: Because consistency matters, I’d allow a medical exception.",
+      "storagePath": "quiz-audio/course-practice-b2-12-quiz/course-b2-12-q06-cc44a75472927fae/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-b2-12-quiz/course-b2-12-q06-cc44a75472927fae/prompt.mp3",
+      "sha256": "cc44a75472927fae9c10d272986fb3dddc6ac6a7bf8b46df3c0f40ab39c2ee07",
+      "bytes": 400030,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 544768,
+      "duration": 24.938231292517006,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You support a consistent school rule. A student needs a medical device, so you accept an exception. Which sentence presents consistency as the point you concede?",
-          "cacheId": "dc2b6ed44be354746eed9034fd37bc57bda99a7a2750ed82518f462faf57119d",
-          "requestId": "e8wfTBLKWKNfHyNADS1Q",
-          "sha256": "815d23c42ac0db3fba7dff1244778401706c9a1f3a2c542910e1f8cac3a21f68",
+          "text": "Which sentence presents consistency as the point you concede. You support a consistent school rule. A student needs a medical device, so you accept an exception. Option one: Although consistency matters, I’d allow a medical exception. Option two: Because consistency matters, I’d allow a medical exception.",
+          "cacheId": "58ac720b8809522f1a92cd066b03454ae7c78c17927fda9a40c7f80897e3e9cc",
+          "requestId": "PjFOSRk5K1w0DPMXvbzp",
+          "sha256": "cc44a75472927fae9c10d272986fb3dddc6ac6a7bf8b46df3c0f40ab39c2ee07",
           "startFrame": 0,
-          "frames": 544768
+          "frames": 1099776
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 1099776,
+      "status": "ready",
+      "text": "Which sentence presents consistency as the point you concede. You support a consistent school rule. A student needs a medical device, so you accept an exception. Option one: Although consistency matters, I’d allow a medical exception. Option two: Because consistency matters, I’d allow a medical exception."
     },
     {
       "text": "Although consistency matters, I’d allow a medical exception.",
@@ -2841,28 +2905,32 @@
       ]
     },
     {
-      "text": "The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Which sentence fits the report?",
-      "questionId": "course-c1-02-q06",
       "activityId": "course-practice-c1-02-quiz",
+      "questionId": "course-c1-02-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-c1-02-quiz/course-c1-02-q06-45e26d9a4160c884/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-c1-02-quiz/course-c1-02-q06/prompt.mp3",
-      "sha256": "45e26d9a4160c884ebca30e30915cfe159d363a36dd3703ff2ae9d1a47afdcea",
-      "bytes": 195647,
-      "duration": 12.167256235827665,
+      "prompt": "Which sentence fits the report?",
+      "context": "The safety test was never completed, so opening was impossible. Express the unreal past condition without if.",
+      "spokenText": "Which sentence fits the report. The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Option one: Should the test be completed, we may be able to open. Option two: Had the test been completed, we could have opened.",
+      "storagePath": "quiz-audio/course-practice-c1-02-quiz/course-c1-02-q06-6876e8f0349523dc/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-02-quiz/course-c1-02-q06-6876e8f0349523dc/prompt.mp3",
+      "sha256": "6876e8f0349523dc2f7c1c2cd3b1e21c6bc11cc318306091000a75a06f50cfb6",
+      "bytes": 365339,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 536576,
+      "duration": 22.755555555555556,
       "timeline": [
         {
           "kind": "speech",
-          "text": "The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Which sentence fits the report?",
-          "cacheId": "55c6c38418e42318948bcedca28eea5a74392f4db2f7c1e2bad1667f4aeff397",
-          "requestId": "khY2Wh5Zqn9akDUuwHV8",
-          "sha256": "45e26d9a4160c884ebca30e30915cfe159d363a36dd3703ff2ae9d1a47afdcea",
+          "text": "Which sentence fits the report. The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Option one: Should the test be completed, we may be able to open. Option two: Had the test been completed, we could have opened.",
+          "cacheId": "ee2fa6246534dcfebee3e55ec0d24d89d55a271f29a737b265c0b98b09b1ce75",
+          "requestId": "WTU3QXyk8mSfOhJZnaSu",
+          "sha256": "6876e8f0349523dc2f7c1c2cd3b1e21c6bc11cc318306091000a75a06f50cfb6",
           "startFrame": 0,
-          "frames": 536576
+          "frames": 1003520
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 1003520,
+      "status": "ready",
+      "text": "Which sentence fits the report. The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Option one: Should the test be completed, we may be able to open. Option two: Had the test been completed, we could have opened."
     },
     {
       "text": "Complete the sentence. The café is said to ___ closing",
@@ -2904,28 +2972,32 @@
       ]
     },
     {
-      "text": "Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report. Which sentence meets those requirements?",
-      "questionId": "course-c1-03-q03",
       "activityId": "course-practice-c1-03-quiz",
+      "questionId": "course-c1-03-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-c1-03-quiz/course-c1-03-q03-69686c25a6fa3561/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-c1-03-quiz/course-c1-03-q03/prompt.mp3",
-      "sha256": "69686c25a6fa35618445c830f1ac62b793f198bd06aab0fb4c26cdcd20562ab7",
-      "bytes": 201499,
-      "duration": 12.538775510204081,
+      "prompt": "Which sentence meets those requirements?",
+      "context": "Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report.",
+      "spokenText": "Which sentence meets those requirements. Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report. Option one: It reported that the dining area will close. Option two: It is reported that the dining area will close.",
+      "storagePath": "quiz-audio/course-practice-c1-03-quiz/course-c1-03-q03-a910b045c295fc54/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-03-quiz/course-c1-03-q03-a910b045c295fc54/prompt.mp3",
+      "sha256": "a910b045c295fc5422baac04cbd63d6289dc5dd68516ab7ec4572cb1883575df",
+      "bytes": 361995,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 552960,
+      "duration": 22.569795918367348,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report. Which sentence meets those requirements?",
-          "cacheId": "d5d5178859764128adc63aa57a238ae6ad6108d92486cdf70407c871388ac7e9",
-          "requestId": "2ZyT73XQNDVXtJzEL2xd",
-          "sha256": "69686c25a6fa35618445c830f1ac62b793f198bd06aab0fb4c26cdcd20562ab7",
+          "text": "Which sentence meets those requirements. Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report. Option one: It reported that the dining area will close. Option two: It is reported that the dining area will close.",
+          "cacheId": "37dcdc7a5e49d30a450ec84b1ce6ecffef8ef2a757be1035212c08a24fdb29fb",
+          "requestId": "HpGxkAzTeP0c68DccKel",
+          "sha256": "a910b045c295fc5422baac04cbd63d6289dc5dd68516ab7ec4572cb1883575df",
           "startFrame": 0,
-          "frames": 552960
+          "frames": 995328
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 995328,
+      "status": "ready",
+      "text": "Which sentence meets those requirements. Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report. Option one: It reported that the dining area will close. Option two: It is reported that the dining area will close."
     },
     {
       "text": "Complete the sentence. ___ the notice, the café is being renovated",
@@ -3006,28 +3078,32 @@
       ]
     },
     {
-      "text": "Course A costs three hundred euros and Course B costs three hundred and ten euros. Present the difference as modest in a comparison for a client. Which sentence fits that intention?",
-      "questionId": "course-c1-06-q03",
       "activityId": "course-practice-c1-06-quiz",
+      "questionId": "course-c1-06-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-c1-06-quiz/course-c1-06-q03-9fc0378d715194cf/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-c1-06-quiz/course-c1-06-q03/prompt.mp3",
-      "sha256": "9fc0378d715194cfeb67fec69e54358a7943941b6b36b3f52444f3204e8de4e8",
-      "bytes": 232010,
-      "duration": 14.44281179138322,
+      "prompt": "Which sentence fits that intention?",
+      "context": "Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client.",
+      "spokenText": "Which sentence fits that intention. Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client. Option one: Course B is considerably more expensive than Course A. Option two: Course B is slightly more expensive than Course A.",
+      "storagePath": "quiz-audio/course-practice-c1-06-quiz/course-c1-06-q03-df64ee2a5516f94d/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-06-quiz/course-c1-06-q03-df64ee2a5516f94d/prompt.mp3",
+      "sha256": "df64ee2a5516f94dfd04b0fece6168dc4e8c45d95d1904f24cb9b40ae4386dc9",
+      "bytes": 379967,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 636928,
+      "duration": 23.684353741496597,
       "timeline": [
         {
           "kind": "speech",
-          "text": "Course A costs three hundred euros and Course B costs three hundred and ten euros. Present the difference as modest in a comparison for a client. Which sentence fits that intention?",
-          "cacheId": "9ae7c4aded44ef10a124be5f3389e3c0ee3773568899b9f0e0809e254b0d1e3d",
-          "requestId": "Wwle9kdlyZ2n1dKqClFA",
-          "sha256": "9fc0378d715194cfeb67fec69e54358a7943941b6b36b3f52444f3204e8de4e8",
+          "text": "Which sentence fits that intention. Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client. Option one: Course B is considerably more expensive than Course A. Option two: Course B is slightly more expensive than Course A.",
+          "cacheId": "32eff96e8488d278718fb770f3f6d60f40d829699ee9229756c8f4650b8573ff",
+          "requestId": "jSVj4YzpQ9s1MZU5jPpd",
+          "sha256": "df64ee2a5516f94dfd04b0fece6168dc4e8c45d95d1904f24cb9b40ae4386dc9",
           "startFrame": 0,
-          "frames": 636928
+          "frames": 1044480
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 1044480,
+      "status": "ready",
+      "text": "Which sentence fits that intention. Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client. Option one: Course B is considerably more expensive than Course A. Option two: Course B is slightly more expensive than Course A."
     },
     {
       "text": "Course B is slightly more expensive than Course A.",
@@ -3171,28 +3247,32 @@
       ]
     },
     {
-      "text": "The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Which wording preserves that relationship?",
-      "questionId": "course-c1-08-q06",
       "activityId": "course-practice-c1-08-quiz",
+      "questionId": "course-c1-08-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-c1-08-quiz/course-c1-08-q06-42fdc3661b001cfb/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-c1-08-quiz/course-c1-08-q06/prompt.mp3",
-      "sha256": "42fdc3661b001cfb8315bc52e4c3888ffee92da61af9e5cf2449f429a908c85e",
-      "bytes": 196483,
-      "duration": 12.213696145124716,
+      "prompt": "Which wording preserves that relationship?",
+      "context": "The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection.",
+      "spokenText": "Which wording preserves that relationship. The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Option one: The change helps because I need more notice. Option two: The change helps. Even so, I need more notice.",
+      "storagePath": "quiz-audio/course-practice-c1-08-quiz/course-c1-08-q06-2c8b02aa083cfc23/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-08-quiz/course-c1-08-q06-2c8b02aa083cfc23/prompt.mp3",
+      "sha256": "2c8b02aa083cfc235505c77176cddb2a1d03a0fa37a48c94399407abe65494ba",
+      "bytes": 375370,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 538624,
+      "duration": 23.405714285714286,
       "timeline": [
         {
           "kind": "speech",
-          "text": "The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Which wording preserves that relationship?",
-          "cacheId": "610dadfb9625e4d722e9bdee2c52b880521a4570cb8067438a2d9169d98a5737",
-          "requestId": "YMoO8gOLRoaNMPNbPeJA",
-          "sha256": "42fdc3661b001cfb8315bc52e4c3888ffee92da61af9e5cf2449f429a908c85e",
+          "text": "Which wording preserves that relationship. The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Option one: The change helps because I need more notice. Option two: The change helps. Even so, I need more notice.",
+          "cacheId": "2adc22f813ec7f3435d9ff092ca93f5ab351a425f91a6f8b562d8ca75a397884",
+          "requestId": "Z5SSR0NVV9lI3RFQQFy0",
+          "sha256": "2c8b02aa083cfc235505c77176cddb2a1d03a0fa37a48c94399407abe65494ba",
           "startFrame": 0,
-          "frames": 538624
+          "frames": 1032192
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 1032192,
+      "status": "ready",
+      "text": "Which wording preserves that relationship. The new schedule helps, but you still need additional notice. Acknowledge the improvement and maintain your objection. Option one: The change helps because I need more notice. Option two: The change helps. Even so, I need more notice."
     },
     {
       "text": "Complete the sentence. Demand is bound to ___",
@@ -3264,28 +3344,32 @@
       ]
     },
     {
-      "text": "A forecast puts the chance of rising demand at seventy percent. Communicate the estimate without overstating it. Which summary is best supported?",
-      "questionId": "course-c1-09-q06",
       "activityId": "course-practice-c1-09-quiz",
+      "questionId": "course-c1-09-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-c1-09-quiz/course-c1-09-q06-f9ef78261c948c12/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-c1-09-quiz/course-c1-09-q06/prompt.mp3",
-      "sha256": "f9ef78261c948c120753131a6dd1369b818c0362ff135fbd0cbda8f142caf8b4",
-      "bytes": 191468,
-      "duration": 11.888616780045352,
+      "prompt": "Which summary is best supported?",
+      "context": "A forecast puts the chance of rising demand at 70%. Communicate the estimate without overstating it.",
+      "spokenText": "Which summary is best supported. A forecast puts the chance of rising demand at 70%. Communicate the estimate without overstating it. Option one: It is certain that demand will rise. Option two: It is likely that demand will rise.",
+      "storagePath": "quiz-audio/course-practice-c1-09-quiz/course-c1-09-q06-0eb4e51d54f6dc5e/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-09-quiz/course-c1-09-q06-0eb4e51d54f6dc5e/prompt.mp3",
+      "sha256": "0eb4e51d54f6dc5eb786a86d01754fb2f728132cf686f9e618b6a92ef09d9f5a",
+      "bytes": 320617,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 524288,
+      "duration": 19.969160997732427,
       "timeline": [
         {
           "kind": "speech",
-          "text": "A forecast puts the chance of rising demand at seventy percent. Communicate the estimate without overstating it. Which summary is best supported?",
-          "cacheId": "4406c9d09ee85c68fcfcf3d736f530f51146ea905e379cfd85d064e88dea2917",
-          "requestId": "vqJ7LK2pdYesaBcHQBQp",
-          "sha256": "f9ef78261c948c120753131a6dd1369b818c0362ff135fbd0cbda8f142caf8b4",
+          "text": "Which summary is best supported. A forecast puts the chance of rising demand at 70%. Communicate the estimate without overstating it. Option one: It is certain that demand will rise. Option two: It is likely that demand will rise.",
+          "cacheId": "b3c742210acb8b5efb326adc0a62800ff84495319839fd88b8b4eb3e321f3340",
+          "requestId": "PvJLx7WQKsr10S8AflQg",
+          "sha256": "0eb4e51d54f6dc5eb786a86d01754fb2f728132cf686f9e618b6a92ef09d9f5a",
           "startFrame": 0,
-          "frames": 524288
+          "frames": 880640
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 880640,
+      "status": "ready",
+      "text": "Which summary is best supported. A forecast puts the chance of rising demand at 70%. Communicate the estimate without overstating it. Option one: It is certain that demand will rise. Option two: It is likely that demand will rise."
     },
     {
       "text": "Complete the sentence. I’m writing to ___ you know",
@@ -3327,28 +3411,32 @@
       ]
     },
     {
-      "text": "You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Which request fits?",
-      "questionId": "course-c1-10-q03",
       "activityId": "course-practice-c1-10-quiz",
+      "questionId": "course-c1-10-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-c1-10-quiz/course-c1-10-q03-a8b20adc296da4d8/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-c1-10-quiz/course-c1-10-q03/prompt.mp3",
-      "sha256": "a8b20adc296da4d85665b8c7ffc2eb3eddc5af5924f8cacfd5c709b180fe065a",
-      "bytes": 173496,
-      "duration": 10.7740589569161,
+      "prompt": "Which request fits?",
+      "context": "You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance.",
+      "spokenText": "Which request fits. You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Option one: Please confirm whether you can attend. Option two: Please confirm that you can attend.",
+      "storagePath": "quiz-audio/course-practice-c1-10-quiz/course-c1-10-q03-832166c2daa8602e/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-10-quiz/course-c1-10-q03-832166c2daa8602e/prompt.mp3",
+      "sha256": "832166c2daa8602edb622946bbcf8b38c89d0638ee886e14698589d1d74eb225",
+      "bytes": 299719,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 475136,
+      "duration": 18.668843537414965,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Which request fits?",
-          "cacheId": "196b5e668521cc62b6ec656394ed6efd01e3ec79064eecc4cd36556f86a6cc1c",
-          "requestId": "c4NrMcQ47FXRZkBZ8cUH",
-          "sha256": "a8b20adc296da4d85665b8c7ffc2eb3eddc5af5924f8cacfd5c709b180fe065a",
+          "text": "Which request fits. You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Option one: Please confirm whether you can attend. Option two: Please confirm that you can attend.",
+          "cacheId": "c1f936e776ea4c48cd3a154087f4122ce34932b3a1fda5c5f694c944aa4396c1",
+          "requestId": "cA1QJRGm3N0wwD8hkKOh",
+          "sha256": "832166c2daa8602edb622946bbcf8b38c89d0638ee886e14698589d1d74eb225",
           "startFrame": 0,
-          "frames": 475136
+          "frames": 823296
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 823296,
+      "status": "ready",
+      "text": "Which request fits. You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Option one: Please confirm whether you can attend. Option two: Please confirm that you can attend."
     },
     {
       "text": "Complete the sentence. I’m writing to let ___ know about the change",
@@ -3468,28 +3556,32 @@
       ]
     },
     {
-      "text": "You currently support digital payments. Higher fees might exclude people in future. That would make you reconsider, but it hasn’t happened yet. Which statement accurately describes your position?",
-      "questionId": "course-c1-12-q06",
       "activityId": "course-practice-c1-12-quiz",
+      "questionId": "course-c1-12-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-c1-12-quiz/course-c1-12-q06-9f19f67800ce96c1/prompt.mp3",
-      "previousSrc": "/quiz-audio/course-practice-c1-12-quiz/course-c1-12-q06/prompt.mp3",
-      "sha256": "9f19f67800ce96c1579c05f8425ffeed561e86c46f0d269fc0e703230741620a",
-      "bytes": 229084,
-      "duration": 14.257052154195012,
+      "prompt": "Which statement accurately describes your position?",
+      "context": "You currently support digital payments. Higher fees might exclude people in future. That would make you reconsider, but it hasn’t happened yet.",
+      "spokenText": "Which statement accurately describes your position. You currently support digital payments. Higher fees might exclude people in future. That would make you reconsider, but it hasn’t happened yet. Option one: I revised my position because the fees excluded more people. Option two: I’d revise my position if the fees excluded more people.",
+      "storagePath": "quiz-audio/course-practice-c1-12-quiz/course-c1-12-q06-749447c7e631e3c3/prompt.mp3",
+      "audioSrc": "/quiz-audio/course-practice-c1-12-quiz/course-c1-12-q06-749447c7e631e3c3/prompt.mp3",
+      "sha256": "749447c7e631e3c3d682916a4bb2acddabb12d3a176af6c5fca9d45df3979c53",
+      "bytes": 447677,
       "sampleRate": 44100,
-      "verifiedDecodedFrames": 628736,
+      "duration": 27.910385487528345,
       "timeline": [
         {
           "kind": "speech",
-          "text": "You currently support digital payments. Higher fees might exclude people in future. That would make you reconsider, but it hasn’t happened yet. Which statement accurately describes your position?",
-          "cacheId": "376d043b571a0f6f962f20b3837aa3ee32049fc8a6d86cb39bac609713eae223",
-          "requestId": "VDO5Y562hZPz4WHQzzT0",
-          "sha256": "9f19f67800ce96c1579c05f8425ffeed561e86c46f0d269fc0e703230741620a",
+          "text": "Which statement accurately describes your position. You currently support digital payments. Higher fees might exclude people in future. That would make you reconsider, but it hasn’t happened yet. Option one: I revised my position because the fees excluded more people. Option two: I’d revise my position if the fees excluded more people.",
+          "cacheId": "9e311d810ee7ad1c7853c7db43334523b41d23cf81626f6d96438b1cba83be3f",
+          "requestId": "74KYkLCJY8xNwn3Q9YWU",
+          "sha256": "749447c7e631e3c3d682916a4bb2acddabb12d3a176af6c5fca9d45df3979c53",
           "startFrame": 0,
-          "frames": 628736
+          "frames": 1230848
         }
-      ]
+      ],
+      "verifiedDecodedFrames": 1230848,
+      "status": "ready",
+      "text": "Which statement accurately describes your position. You currently support digital payments. Higher fees might exclude people in future. That would make you reconsider, but it hasn’t happened yet. Option one: I revised my position because the fees excluded more people. Option two: I’d revise my position if the fees excluded more people."
     },
     {
       "text": "I’d revise my position if the fees excluded more people.",

@@ -1,6 +1,6 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/68836e483aae061110f74a47dcdeeec554a5e3150b96fed0d6a675421cb527ee.mp3'
 import quizEditorial20261129_06 from '../assets/quiz-audio/600ff33d3e04fbae09adfd84c5e01cf4dd01fab287c912e6285b298a2266046c.mp3'
 import quiz01Prompt from '../assets/quiz-audio/2a96d9046b9f77288049bc57887181a1fb8e70e434adaec4002fa2a3e289795b.mp3'
-import quiz03Prompt from '../assets/quiz-audio/0deff58d6d1674003abe97e7a9af62d0a033dba3d14516ea189de5395e014888.mp3'
 import quiz03Completion from '../assets/quiz-audio/c7f6947eaf712aee15aa712c9b4dca9733218d85259de16d5d3d475b801f8d84.mp3'
 import quiz04Prompt from '../assets/quiz-audio/58a132ddf7c27592d0c796c23c77994dd1b5131ae5b3e2e1c96d1b8fd9b63057.mp3'
 import quiz92_course_b2_02_q05 from '../assets/quiz-audio/c09622146c739998f435e9367587b02cffacba02085399d4166631297a537a50.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-02-q03.prompt',
-      text: 'Printing runs from eleven until two. The client has asked what to expect at noon. Which update matches the schedule?',
-      src: quiz03Prompt,
+      text: 'Which update matches the schedule. Printing runs from eleven until two. The client has asked what to expect at noon. Option one: At noon, we’ll still be printing the packs. Option two: By noon, we’ll have printed the packs.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-02-q03.completion',

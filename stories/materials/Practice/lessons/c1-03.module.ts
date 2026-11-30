@@ -1,6 +1,6 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/a910b045c295fc5422baac04cbd63d6289dc5dd68516ab7ec4572cb1883575df.mp3'
 import quizEditorial20261129_06 from '../assets/quiz-audio/51c725b8beccaf8e1429f5bfafb6ac58401174249d652d388a11e3626c506bc7.mp3'
 import quiz01Prompt from '../assets/quiz-audio/a1f7bf5714bd4cdcf66f3247edeca5fff4b2e6460c8159880d4fafb6c5a802ee.mp3'
-import quiz03Prompt from '../assets/quiz-audio/69686c25a6fa35618445c830f1ac62b793f198bd06aab0fb4c26cdcd20562ab7.mp3'
 import quiz04Prompt from '../assets/quiz-audio/9dd7f557a89643cc24553168bfad67e115a076f1c32cf6232bbc78270fac6b10.mp3'
 import quiz92_course_c1_03_q05 from '../assets/quiz-audio/871220b36cceca6e1bb5e23229fcabf86cb1524f41e8625325a29eff0dbbccb0.mp3'
 import quiz92_course_c1_03_q02 from '../assets/quiz-audio/6abe80960490021e94e95a06a191ae4d58dc3c1c287bd43934066a44be13268e.mp3'
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-03-q03.prompt',
-      text: 'Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report. Which sentence meets those requirements?',
-      src: quiz03Prompt,
+      text: 'Which sentence meets those requirements. Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report. Option one: It reported that the dining area will close. Option two: It is reported that the dining area will close.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-c1-03-q03.completion',

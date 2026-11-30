@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/6876e8f0349523dc2f7c1c2cd3b1e21c6bc11cc318306091000a75a06f50cfb6.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/85a2cdd411d9353ceb7f3b8e68bcd6958558e1dade877159653ba07f5ded1cea.mp3'
 import quiz01Prompt from '../assets/quiz-audio/acab1c5b4167e5590dcac594e5aa31c73c85aa20bfa8426fc4fbdbe7898b5191.mp3'
 import quiz04Prompt from '../assets/quiz-audio/85534e02273512dd7383eb4afce7a525ae591e9cb5aa577f8b4c6b4531a9e3b3.mp3'
-import quiz06Prompt from '../assets/quiz-audio/45e26d9a4160c884ebca30e30915cfe159d363a36dd3703ff2ae9d1a47afdcea.mp3'
 import quiz92_course_c1_02_q05 from '../assets/quiz-audio/eeea552b09e8f646cd88d3d51562f8dbc4a0a0e95bd6927c03bcfc882db79323.mp3'
 import quiz92_course_c1_02_q02 from '../assets/quiz-audio/65bcfcddb39bdc59176f44940912abca393ee1d7496c338e50a96815485a810e.mp3'
 import quizNarration1 from '../assets/quiz-audio/dd304e51978c00dd9655666a1c246ab020fe26062be04e98ab6996a70c3ba6a2.mp3'
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-02-q06.prompt',
-      text: 'The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Which sentence fits the report?',
-      src: quiz06Prompt,
+      text: 'Which sentence fits the report. The safety test was never completed, so opening was impossible. Express the unreal past condition without if. Option one: Should the test be completed, we may be able to open. Option two: Had the test been completed, we could have opened.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-02-q06.completion',

@@ -1,7 +1,7 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/73eb142a03041c7341a309b4c6a70c5b72dc688b6c6104d943ee379aca2b8b10.mp3'
 import quizEditorial20261129_03 from '../assets/quiz-audio/6461170b5319d2d29117da9774dcaaf507ea00d99f924033b0cd256d37268f54.mp3'
 import quiz01Prompt from '../assets/quiz-audio/e9618cca9c2e2f8061ddba78a0bc66af1866450e820049d3257f6a29ee434a46.mp3'
 import quiz04Prompt from '../assets/quiz-audio/64a580b169181946707cb093567ad406e2abd20db6d73890c1a0aab5760126d8.mp3'
-import quiz06Prompt from '../assets/quiz-audio/63df5351b5bb9d8b4efb60ef560646a0a48353c62f2ccf54bf64e6631a2e653b.mp3'
 import quiz06Completion from '../assets/quiz-audio/b767f2608e434b71301cb92ac8f0da831f4cbd3df456705128f57b6bf16637de.mp3'
 import quiz92_course_a2_03_q05 from '../assets/quiz-audio/4e24071879e96c4f53249cda205fcf38e3e9d64aeae5c2a97eec5e1c04cfc917.mp3'
 import quiz92_course_a2_03_q02 from '../assets/quiz-audio/52fc982d70328e084c60a97d3193065b923ecdb9dae54617633e42d48c014c01.mp3'
@@ -77,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-03-q06.prompt',
-      text: 'You leave home on foot at two. The first drops of rain fall at five past two. Which sentence puts the events in the right order?',
-      src: quiz06Prompt,
+      text: 'Which sentence puts the events in the right order. You leave home on foot at two. The first drops of rain fall at five past two. Option one: We started walking when it started raining. Option two: We were walking when it started raining.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a2-03-q06.completion',
