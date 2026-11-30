@@ -1,0 +1,129 @@
+{
+  "newSynthesis": 0,
+  "files": [
+    {
+      "name": "cook-dinner-word.mp3",
+      "version": "word",
+      "src": "stories/materials/A201/assets/audio/a201.dialogue.emma-lucas.04.mp3",
+      "sourceSHA256": "f268368dc0514643b9def988796f2cb4d0af88b79ae9d88416366d193e36b907",
+      "sourceRequestId": "5fFA3eRIBYuBZ7zXqy2R",
+      "voiceId": "bIHbv24MWmeRgasZH58o",
+      "sourceText": "Yes! I usually cook dinner every evening. But today, I am making pasta.",
+      "trim": [
+        0.963,
+        1.433
+      ],
+      "text": "cook dinner",
+      "localASR": "Cook dinner.",
+      "sha256": "b517a73a1b151c8551281d6e1a9a298d4dbea255f802c2214be9b20b381c7f8d",
+      "newSynthesis": false
+    },
+    {
+      "name": "cook-dinner-example.mp3",
+      "version": "example",
+      "src": "stories/materials/A201/assets/audio/a201.dialogue.emma-lucas.04.mp3",
+      "sourceSHA256": "f268368dc0514643b9def988796f2cb4d0af88b79ae9d88416366d193e36b907",
+      "sourceRequestId": "5fFA3eRIBYuBZ7zXqy2R",
+      "voiceId": "bIHbv24MWmeRgasZH58o",
+      "sourceText": "Yes! I usually cook dinner every evening. But today, I am making pasta.",
+      "trim": [
+        0.44,
+        2.34
+      ],
+      "text": "I usually cook dinner every evening.",
+      "localASR": "I usually cook dinner every evening.",
+      "sha256": "4df38bdcda47f1616aef985f2f234a11b508e6e425d264eb9794e8e00e438181",
+      "newSynthesis": false
+    },
+    {
+      "name": "read-present-example.mp3",
+      "version": "example",
+      "src": "stories/materials/A201/assets/audio/a201.dialogue.emma-lucas.07.mp3",
+      "sourceSHA256": "29ee6863497a0821605d47f8ee5043205f9c1ba78c667834600943d0aa5d6a67",
+      "sourceRequestId": "qLGIFyOOk5QA0YzdBuY3",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "sourceText": "I usually read a book, but these days I'm watching a new series.",
+      "trim": [
+        0,
+        0.97
+      ],
+      "text": "I usually read a book.",
+      "localASR": "I usually read a book.",
+      "sha256": "e4c43173475ed570fb76a557e85a77ee2e589858cfcaf78be5f9c017f05891b7",
+      "newSynthesis": false
+    },
+    {
+      "file": "read-present-infinitive.mp3",
+      "source": "stories/materials/A201/assets/audio/a201.dialogue.anna-ben.05.mp3",
+      "sourceSHA256": "d4ed22eb6e3ca5f82997bad0fac1994c14fd1985d29f15a0586d31c7f143ad9f",
+      "sourceRequestId": "p71jt65Redn17zn3vqt2",
+      "trimSeconds": [
+        0.976,
+        1.18
+      ],
+      "asr": "Read.",
+      "sha256": "20bf7d71b51399cb9d76a56c6ace811430853f1ae717d6d9090a92ce3af302e4",
+      "synthesis": false
+    },
+    {
+      "file": "south-africa-country.mp3",
+      "sources": [
+        {
+          "source": "/flashcards/a2/countries/south-africa/audio.mp3",
+          "sha256": "d459c375144024ee123742c3cf471aa5493753b925e598c793ab9da5ca66c460",
+          "fromSec": 0,
+          "toSec": 1.14
+        }
+      ],
+      "asr": "South Africa",
+      "sha256": "4abb28bfac228d0f772b6af7774e79a05ae70b8c4eed503991f70414d55235d6",
+      "synthesis": false
+    },
+    {
+      "file": "south-africa-conversation.mp3",
+      "sources": [
+        {
+          "source": "stories/materials/A101/assets/audio/D110.4.mp3",
+          "sha256": "75915597e05854644115a0494942b30bb76f4f47389f05e16accc78f5bb0ddb2",
+          "fromSec": 1.82,
+          "toSec": 3.0
+        },
+        {
+          "source": "/flashcards/a2/countries/south-africa/audio.mp3",
+          "sha256": "d459c375144024ee123742c3cf471aa5493753b925e598c793ab9da5ca66c460",
+          "fromSec": 0,
+          "toSec": 1.14
+        }
+      ],
+      "asr": "Where are you from, South Africa?",
+      "sha256": "195e2b52a0a62ef7b38fe2d976905f151ee792e0dd7028d4ebe846c3669ea8c5",
+      "synthesis": false
+    },
+    {
+      "file": "popup-example.mp3",
+      "sources": [
+        {
+          "source": "stories/materials/Frontend/assets/audio/D.3.mp3",
+          "sha256": "725595e15fa249ea5863887a5c7d362f2237921204e62b922e38e5e6c5227987",
+          "fromSec": 1.83,
+          "toSec": 4.65
+        }
+      ],
+      "asr": "When the pop-up opens, it covers the button.",
+      "sha256": "6748bc093fe806e69b2c7eadd39796e7f76f4ec26197fe02b41ed41456528b9d",
+      "synthesis": false
+    },
+    {
+      "file": "menu-example.mp3",
+      "source": "stories/materials/Frontend/assets/audio/W.2.mp3",
+      "sha256": "2db4e36d754ff70230a3f03ce31c1bba201bba213d11657ed22b5e8654f7ab16",
+      "asr": "I've fixed the menu, but I haven't deployed it yet.",
+      "synthesis": false
+    }
+  ],
+  "existingReusedInProduction": [
+    "/flashcards/course-practice/a1-01/course-a1-01-tired/back-audio.mp3",
+    "/flashcards/course-practice/extra-dev-first-day/bd4b7d1bcc78faab872be6be316edf143fdc80ad0569542854ac177bdfdd5839.mp3",
+    "/flashcards/course-practice/extra-dev-first-day/c9bf7b8d4a823317ac0599f6ba432465e3de381ab264bbb68129c4f900358798.mp3"
+  ]
+}

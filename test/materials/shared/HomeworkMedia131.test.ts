@@ -13,6 +13,8 @@ const catalog = [
 import baseline from '../../../docs/epics/homework-media131/exercise-content.baseline130.json'
 import type { PreparedPractice } from '../../../stories/materials/Practice/Practice.types'
 import { resolvePracticeImage } from '../../../stories/materials/Practice/resolvePracticeImage'
+import additions from '../../../docs/epics/flashcard-content-20261129/additions.json'
+import { withPreReviewContent } from './flashcardContentReview'
 
 const modules = import.meta.glob<{ default: PreparedPractice }>(
   '../../../stories/materials/Practice/lessons/*.module.ts',
@@ -24,15 +26,27 @@ const practices = new Map(
     practice,
   ]),
 )
-function withoutMedia(value: unknown): unknown {
-  if (Array.isArray(value)) return value.map(withoutMedia)
+function withoutMedia(value: unknown, lesson = ''): unknown {
+  if (Array.isArray(value))
+    return value
+      .filter((item) => {
+        const addition = additions.find(
+          (row) => row.lesson === lesson && row.card.id === item.id,
+        )
+        if (!addition) return true
+        expect(item).toEqual(addition.card)
+        return false
+      })
+      .map((item) => withoutMedia(item, lesson))
   if (value && typeof value === 'object')
     return Object.fromEntries(
-      Object.entries(value)
+      Object.entries(
+        withPreReviewContent(lesson, value as Record<string, unknown>),
+      )
         .filter(
           ([key]) => !['imageSrc', 'imageRegion', 'avatarUrl'].includes(key),
         )
-        .map(([key, item]) => [key, withoutMedia(item)]),
+        .map(([key, item]) => [key, withoutMedia(item, lesson)]),
     )
   return value
 }
@@ -78,7 +92,7 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
         createHash('sha256')
           .update(
             JSON.stringify({
-              first: withoutMedia(data.first),
+              first: withoutMedia(data.first, data.key),
               shadowing: withoutMedia(data.shadowing),
             }),
           )
@@ -89,8 +103,26 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
     let imageCount = 0,
       visualLabelCount = 0
     for (const card of cards) {
+      const addition = additions.find(
+        (row) => row.lesson === material.key && row.card.id === card.id,
+      )
+      if (addition) {
+        expect(card).toEqual(addition.card)
+        expect(card.frontPrompt).toBeTruthy()
+        expect(
+          practice.recordings.some(
+            (recording) => recording.id === card.audioId,
+          ),
+        ).toBe(true)
+        continue
+      }
       if (material.key === 'c1-05' && card.id === 'course-c1-05-at-first') {
-        expect(card).toEqual({
+        expect(
+          withPreReviewContent(
+            data.key,
+            card as unknown as Record<string, unknown>,
+          ),
+        ).toEqual({
           id: 'course-c1-05-at-first',
           word: 'at first',
           translation: 'inicialmente',
@@ -163,7 +195,9 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
     resolvePracticeImage('/flashcards/not-mapped/image.webp', {}),
   ).toBeUndefined()
   expect(rows.filter((row) => row.homework)).toHaveLength(68)
-  expect(rows.reduce((n, row) => n + (row.cards ?? 0), 0)).toBe(793)
+  expect(rows.reduce((n, row) => n + (row.cards ?? 0), 0)).toBe(
+    793 + additions.length,
+  )
   expect(rows.reduce((n, row) => n + (row.imageCount ?? 0), 0)).toBe(792)
   expect(rows.reduce((n, row) => n + (row.visualLabelCount ?? 0), 0)).toBe(36)
   if (process.env.HOMEWORK_MEDIA131_REPORT)

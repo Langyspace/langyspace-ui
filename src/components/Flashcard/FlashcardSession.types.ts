@@ -12,6 +12,10 @@ export interface FlashcardSessionCard {
   translation: ReactNode
   example?: ReactNode
   backExample?: ReactNode
+  /** A retrieval cue shown instead of the term, phonetic and revealing example on the front. */
+  frontPrompt?: ReactNode
+  /** Keep the term and examples on the back when an image or symbol is the retrieval cue. */
+  hideFrontText?: boolean
   image?: { src: string; alt?: string; region?: PictureRegion }
   emoji?: ReactNode
 }

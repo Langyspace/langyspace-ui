@@ -154,7 +154,15 @@ function PreparedHomework({
           word: card.word,
           translation: card.translation,
           example: card.example,
-          backExample: card.exampleTranslation,
+          frontPrompt: card.frontPrompt,
+          hideFrontText: true,
+          backExample: (
+            <>
+              {card.example}
+              <br />
+              {card.exampleTranslation}
+            </>
+          ),
           image: cardImage
             ? { src: cardImage, region: card.imageRegion }
             : undefined,

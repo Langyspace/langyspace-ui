@@ -74,58 +74,63 @@
       },
       {
         "example": "A: Have you been to London? B: I've been there.",
-        "exampleTranslation": "R: Você já esteve em Londres? B: Eu estive lá.",
+        "exampleTranslation": "A: Você já esteve em Londres? B: Eu estive lá.",
         "id": "deck-b1-conversation-starters-ive-been-there",
         "translation": "Eu já estive lá.",
         "visualLabel": "IBT",
         "word": "I've been there.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/0f776939485da7ecf459f3371043992c6267ca91882abdfe0dc6b568097eb837/image.webp",
         "audioId": "deck-b1-conversation-starters-ive-been-there.front",
-        "backAudioId": "deck-b1-conversation-starters-ive-been-there.front"
+        "backAudioId": "deck-b1-conversation-starters-ive-been-there.front",
+        "frontPrompt": "A: Do you know Lisbon? B: Yes! ___ I visited last year."
       },
       {
         "example": "A: Do you like sushi? B: I've never tried it.",
-        "exampleTranslation": "R: Você gosta de sushi? B: Nunca experimentei.",
+        "exampleTranslation": "A: Você gosta de sushi? B: Nunca experimentei.",
         "id": "deck-b1-conversation-starters-ive-never-tried-it",
         "translation": "Eu nunca experimentei isso.",
         "visualLabel": "INTI",
         "word": "I've never tried it.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/39a414d4c6482789fdbe596dd19af43b6db1176fce48943d7c5f4534cdde9f0a/image.webp",
         "audioId": "deck-b1-conversation-starters-ive-never-tried-it.front",
-        "backAudioId": "deck-b1-conversation-starters-ive-never-tried-it.front"
+        "backAudioId": "deck-b1-conversation-starters-ive-never-tried-it.front",
+        "frontPrompt": "A: Do you like sushi? B: I don't know. ___."
       },
       {
         "example": "A: I had a job interview. B: How was it?",
-        "exampleTranslation": "R: Tive uma entrevista de emprego. B: Como foi?",
+        "exampleTranslation": "A: Tive uma entrevista de emprego. B: Como foi?",
         "id": "deck-b1-conversation-starters-how-was-it",
         "translation": "Como foi?",
         "visualLabel": "HWI",
         "word": "How was it?",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/7de85663fbf90b53122f3c392b7a592f327e73935f3778e1675ee83c6c1613d1/image.webp",
         "audioId": "deck-b1-conversation-starters-how-was-it.front",
-        "backAudioId": "deck-b1-conversation-starters-how-was-it.front"
+        "backAudioId": "deck-b1-conversation-starters-how-was-it.front",
+        "frontPrompt": "A: I went to a concert yesterday. B: ___?"
       },
       {
         "example": "A: How was the party? B: It was fun.",
-        "exampleTranslation": "R: Como foi a festa? B: Foi divertido.",
+        "exampleTranslation": "A: Como foi a festa? B: Foi divertido.",
         "id": "deck-b1-conversation-starters-it-was-fun",
         "translation": "Foi divertido.",
         "visualLabel": "IWF",
         "word": "It was fun.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/512af2d90e0752bc2b373ff35e36f778763daaa365b3dff1501e7f23a5c57334/image.webp",
         "audioId": "deck-b1-conversation-starters-it-was-fun.front",
-        "backAudioId": "deck-b1-conversation-starters-it-was-fun.front"
+        "backAudioId": "deck-b1-conversation-starters-it-was-fun.front",
+        "frontPrompt": "A: Did you enjoy the party? B: Yes! ___ We laughed all evening."
       },
       {
         "example": "A: How was the mall? B: It was too crowded.",
-        "exampleTranslation": "R: Como foi o shopping? B: Estava muito lotado.",
+        "exampleTranslation": "A: Como foi o shopping? B: Estava muito lotado.",
         "id": "deck-b1-conversation-starters-it-was-too-crowded",
         "translation": "Estava lotado demais.",
         "visualLabel": "IWTC",
         "word": "It was too crowded.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/665a9812abeb5c1c5414c6076057d4dced0093e6a0547953d5536ae64f50b645/image.webp",
         "audioId": "deck-b1-conversation-starters-it-was-too-crowded.front",
-        "backAudioId": "deck-b1-conversation-starters-it-was-too-crowded.front"
+        "backAudioId": "deck-b1-conversation-starters-it-was-too-crowded.front",
+        "frontPrompt": "A: Did you enjoy the market? B: No. ___ We could hardly move."
       },
       {
         "example": "The trip was expensive, but it was worth it.",
@@ -136,18 +141,20 @@
         "word": "It was worth it.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/ca1d75d77f2512c1ec257c7d0e53a7da385cefc12ebb1f142ddb715189e0bfb8/image.webp",
         "audioId": "deck-b1-conversation-starters-it-was-worth-it.front",
-        "backAudioId": "deck-b1-conversation-starters-it-was-worth-it.front"
+        "backAudioId": "deck-b1-conversation-starters-it-was-worth-it.front",
+        "frontPrompt": "The tickets were expensive, but the concert was amazing. ___."
       },
       {
         "example": "A: How was the movie? B: I really enjoyed it.",
-        "exampleTranslation": "R: Como foi o filme? B: Eu gostei muito.",
+        "exampleTranslation": "A: Como foi o filme? B: Eu gostei muito.",
         "id": "deck-b1-conversation-starters-i-really-enjoyed-it",
         "translation": "Eu gostei muito.",
         "visualLabel": "IREI",
         "word": "I really enjoyed it.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/436c7d1778ff43fb06f7857a0e238143a97c00ffbe89d06568f2166ce1e22775/image.webp",
         "audioId": "deck-b1-conversation-starters-i-really-enjoyed-it.front",
-        "backAudioId": "deck-b1-conversation-starters-i-really-enjoyed-it.front"
+        "backAudioId": "deck-b1-conversation-starters-i-really-enjoyed-it.front",
+        "frontPrompt": "A: Did you like the film? B: Yes, ___. I'd watch it again."
       },
       {
         "example": "I tried something new yesterday.",
@@ -158,40 +165,44 @@
         "word": "I tried something new.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/bf0b62cd86ee8314032b4ceae21995cae58de1347478b6f6a6b801360dd5fbce/image.webp",
         "audioId": "deck-b1-conversation-starters-i-tried-something-new.front",
-        "backAudioId": "deck-b1-conversation-starters-i-tried-something-new.front"
+        "backAudioId": "deck-b1-conversation-starters-i-tried-something-new.front",
+        "frontPrompt": "I usually order pizza, but yesterday I had sushi for the first time. ___."
       },
       {
         "example": "A: I went to the beach. B: That sounds nice.",
-        "exampleTranslation": "R: Fui à praia. B: Isso parece legal.",
+        "exampleTranslation": "A: Fui à praia. B: Isso parece legal.",
         "id": "deck-b1-conversation-starters-that-sounds-nice",
         "translation": "Isso parece legal.",
         "visualLabel": "TSN",
         "word": "That sounds nice.",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/d13c1e04476e76bd306e7c16c9ba5d315723036073ad20571b430ff9359038dc/image.webp",
         "audioId": "deck-b1-conversation-starters-that-sounds-nice.front",
-        "backAudioId": "deck-b1-conversation-starters-that-sounds-nice.front"
+        "backAudioId": "deck-b1-conversation-starters-that-sounds-nice.front",
+        "frontPrompt": "A: We're having a picnic by the sea. B: ___! Have a good time."
       },
       {
         "example": "A: I started a new course. B: Tell me more.",
-        "exampleTranslation": "R: Comecei um novo curso. B: Conte-me mais.",
+        "exampleTranslation": "A: Comecei um novo curso. B: Conte-me mais.",
         "id": "deck-b1-conversation-starters-tell-me-more",
         "translation": "Me conta mais.",
         "visualLabel": "TMM",
         "word": "Tell me more.",
         "imageSrc": "/flashcards-transparent/b1/conversation-starters/tell-me-more/image.webp",
         "audioId": "deck-b1-conversation-starters-tell-me-more.front",
-        "backAudioId": "deck-b1-conversation-starters-tell-me-more.front"
+        "backAudioId": "deck-b1-conversation-starters-tell-me-more.front",
+        "frontPrompt": "A: I've started a new job. B: ___! What's it like?"
       },
       {
         "example": "A: I'm leaving early today. B: How come?",
-        "exampleTranslation": "R: Vou sair mais cedo hoje. B: Como assim?",
+        "exampleTranslation": "A: Vou sair mais cedo hoje. B: Como assim?",
         "id": "deck-b1-conversation-starters-how-come",
         "translation": "Como assim? / Por quê?",
         "visualLabel": "HC",
         "word": "How come?",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/f70f74d47d2aa847b7c5f5b6d7b1102026f83d971626049a48c5a619e69cfc0b/image.webp",
         "audioId": "deck-b1-conversation-starters-how-come.front",
-        "backAudioId": "deck-b1-conversation-starters-how-come.front"
+        "backAudioId": "deck-b1-conversation-starters-how-come.front",
+        "frontPrompt": "A: I'm leaving the party already. B: ___? It's only nine!"
       },
       {
         "example": "I like coffee. What about you?",
@@ -202,7 +213,8 @@
         "word": "What about you?",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/6fcc4b03511eb2ebf9fb44f04f9634012536d7b0866c557981c210a316ff08a8/image.webp",
         "audioId": "deck-b1-conversation-starters-what-about-you.front",
-        "backAudioId": "deck-b1-conversation-starters-what-about-you.front"
+        "backAudioId": "deck-b1-conversation-starters-what-about-you.front",
+        "frontPrompt": "I like tea. ___? Do you prefer tea or coffee?"
       },
       {
         "example": "How do I get there?",
@@ -213,18 +225,20 @@
         "word": "How do I get there?",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/39b028b9ea46c8caae8062c2ebc10ceffc79f4f80129672be4fd77fb2f868caf/image.webp",
         "audioId": "deck-a2-travel-how-do-i-get-there.front",
-        "backAudioId": "deck-a2-travel-how-do-i-get-there.front"
+        "backAudioId": "deck-a2-travel-how-do-i-get-there.front",
+        "frontPrompt": "A: The hotel is near the park. B: ___ from the station?"
       },
       {
         "example": "A: Can you help me? B: Of course.",
-        "exampleTranslation": "R: Você pode me ajudar? B: Claro.",
+        "exampleTranslation": "A: Você pode me ajudar? B: Claro.",
         "id": "deck-b1-conversation-starters-of-course",
         "translation": "Claro.",
         "visualLabel": "OC",
         "word": "Of course.",
         "imageSrc": "/flashcards-transparent/b1/conversation-starters/of-course/image.webp",
         "audioId": "deck-b1-conversation-starters-of-course.front",
-        "backAudioId": "deck-b1-conversation-starters-of-course.front"
+        "backAudioId": "deck-b1-conversation-starters-of-course.front",
+        "frontPrompt": "A: Could you help me? B: ___! What do you need?"
       }
     ]
   },
@@ -298,11 +312,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: ask about an experience and choose a follow-up that fits the answer",
     "duration": "45–60 seconds",
-    "starters": ["Have you ever…?", "I’ve never…", "When did you…?"],
+    "starters": [
+      "Have you ever…?",
+      "I’ve never…",
+      "When did you…?"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

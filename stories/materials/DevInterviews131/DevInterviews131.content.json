@@ -1,7 +1,10 @@
 {
   "materialKey": "extra-dev-interviews",
   "code": "DEV.02",
-  "levels": ["B1", "B2"],
+  "levels": [
+    "B1",
+    "B2"
+  ],
   "title": "Your developer job interviews",
   "instruction": "Explain your experience, meet a hiring manager and think aloud in a technical interview",
   "vocabulary": [
@@ -75,7 +78,8 @@
       "exampleTranslation": "A recrutadora explicou as próximas etapas da entrevista.",
       "visualLabel": "recruiter",
       "audioId": "HW.0.front",
-      "backAudioId": "HW.0.back"
+      "backAudioId": "HW.0.back",
+      "frontPrompt": "She finds candidates for the company and arranges interviews. She's the ___."
     },
     {
       "id": "dev-interviews-word-02",
@@ -85,7 +89,8 @@
       "exampleTranslation": "Eu li a descrição da vaga antes da entrevista.",
       "visualLabel": "a job description",
       "audioId": "HW.1.front",
-      "backAudioId": "HW.1.back"
+      "backAudioId": "HW.1.back",
+      "frontPrompt": "Before applying, I read the document explaining the role. It's ___."
     },
     {
       "id": "dev-interviews-word-03",
@@ -95,7 +100,8 @@
       "exampleTranslation": "Tenho experiência em desenvolver aplicações web.",
       "visualLabel": "experience",
       "audioId": "HW.2.front",
-      "backAudioId": "HW.2.back"
+      "backAudioId": "HW.2.back",
+      "frontPrompt": "I've worked on web apps for three years. That's relevant ___."
     },
     {
       "id": "dev-interviews-word-04",
@@ -105,7 +111,8 @@
       "exampleTranslation": "Minhas principais habilidades são React e resolução de problemas.",
       "visualLabel": "skills",
       "audioId": "HW.3.front",
-      "backAudioId": "HW.3.back"
+      "backAudioId": "HW.3.back",
+      "frontPrompt": "I can write tests and explain technical problems clearly. Those are my ___."
     },
     {
       "id": "dev-interviews-word-05",
@@ -115,7 +122,8 @@
       "exampleTranslation": "O desafio de programação é melhorar um formulário de login.",
       "visualLabel": "a coding task",
       "audioId": "HW.4.front",
-      "backAudioId": "HW.4.back"
+      "backAudioId": "HW.4.back",
+      "frontPrompt": "The interviewer asked me to build a small feature. They gave me ___."
     },
     {
       "id": "dev-interviews-word-06",
@@ -125,7 +133,8 @@
       "exampleTranslation": "Você poderia me dar um retorno sobre minha abordagem?",
       "visualLabel": "feedback",
       "audioId": "HW.5.front",
-      "backAudioId": "HW.5.back"
+      "backAudioId": "HW.5.back",
+      "frontPrompt": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
     },
     {
       "id": "dev-interviews-word-07",
@@ -135,7 +144,8 @@
       "exampleTranslation": "Eu fui responsável pelo formulário de login.",
       "visualLabel": "a contribution",
       "audioId": "HW.6.front",
-      "backAudioId": "HW.6.back"
+      "backAudioId": "HW.6.back",
+      "frontPrompt": "What did you personally add to this project? Tell me about ___."
     },
     {
       "id": "dev-interviews-word-08",
@@ -145,7 +155,8 @@
       "exampleTranslation": "Deixe-me dar um exemplo específico.",
       "visualLabel": "a challenge",
       "audioId": "HW.7.front",
-      "backAudioId": "HW.7.back"
+      "backAudioId": "HW.7.back",
+      "frontPrompt": "What was difficult about the project? Describe ___."
     },
     {
       "id": "dev-interviews-word-09",
@@ -155,7 +166,8 @@
       "exampleTranslation": "Eu começaria verificando a resposta de erro.",
       "visualLabel": "an approach",
       "audioId": "HW.8.front",
-      "backAudioId": "HW.8.back"
+      "backAudioId": "HW.8.back",
+      "frontPrompt": "How would you solve the problem? Explain ___."
     },
     {
       "id": "dev-interviews-word-10",
@@ -165,7 +177,8 @@
       "exampleTranslation": "Uma mensagem de erro clara é um dos requisitos.",
       "visualLabel": "a requirement",
       "audioId": "HW.9.front",
-      "backAudioId": "HW.9.back"
+      "backAudioId": "HW.9.back",
+      "frontPrompt": "The app must work without a network connection. That's ___."
     },
     {
       "id": "dev-interviews-word-11",
@@ -175,7 +188,8 @@
       "exampleTranslation": "Uma senha incorreta é um caso de teste útil.",
       "visualLabel": "a test case",
       "audioId": "HW.10.front",
-      "backAudioId": "HW.10.back"
+      "backAudioId": "HW.10.back",
+      "frontPrompt": "Choose specific inputs and an expected result to check the behaviour. Write ___."
     },
     {
       "id": "dev-interviews-word-12",
@@ -185,7 +199,8 @@
       "exampleTranslation": "Deixe-me confirmar uma suposição antes de começar.",
       "visualLabel": "an assumption",
       "audioId": "HW.11.front",
-      "backAudioId": "HW.11.back"
+      "backAudioId": "HW.11.back",
+      "frontPrompt": "I haven't checked this yet; I'm treating it as true. It's ___."
     },
     {
       "id": "dev-interviews-word-13",
@@ -195,7 +210,8 @@
       "exampleTranslation": "Você poderia esclarecer o comportamento esperado?",
       "visualLabel": "to clarify",
       "audioId": "HW.12.front",
-      "backAudioId": "HW.12.back"
+      "backAudioId": "HW.12.back",
+      "frontPrompt": "I want to make my meaning clearer. I'd like ___ what I meant."
     },
     {
       "id": "dev-interviews-word-14",
@@ -205,7 +221,8 @@
       "exampleTranslation": "Deixe-me explicar minha solução passo a passo.",
       "visualLabel": "to walk someone through",
       "audioId": "HW.13.front",
-      "backAudioId": "HW.13.back"
+      "backAudioId": "HW.13.back",
+      "frontPrompt": "I want to explain the process step by step. I'd like ___ it."
     },
     {
       "id": "dev-interviews-word-15",
@@ -215,7 +232,8 @@
       "exampleTranslation": "Eu reproduzi o problema antes de alterar o código.",
       "visualLabel": "to troubleshoot",
       "audioId": "HW.14.front",
-      "backAudioId": "HW.14.back"
+      "backAudioId": "HW.14.back",
+      "frontPrompt": "Something is going wrong. We need ___ the problem systematically."
     },
     {
       "id": "dev-interviews-word-16",
@@ -225,7 +243,8 @@
       "exampleTranslation": "Esta solução é mais simples, mas precisa de outro teste.",
       "visualLabel": "a trade-off",
       "audioId": "HW.15.front",
-      "backAudioId": "HW.15.back"
+      "backAudioId": "HW.15.back",
+      "frontPrompt": "The cheaper flat is farther from work. It's ___ between cost and convenience."
     },
     {
       "id": "dev-interviews-word-17",
@@ -235,7 +254,8 @@
       "exampleTranslation": "Um campo de email vazio é um caso limite a verificar.",
       "visualLabel": "an edge case",
       "audioId": "HW.16.front",
-      "backAudioId": "HW.16.back"
+      "backAudioId": "HW.16.back",
+      "frontPrompt": "What happens if someone enters only spaces? That's ___ we should test."
     },
     {
       "id": "dev-interviews-word-18",
@@ -245,7 +265,8 @@
       "exampleTranslation": "Poderíamos marcar uma próxima conversa na semana que vem?",
       "visualLabel": "a follow-up",
       "audioId": "HW.17.front",
-      "backAudioId": "HW.17.back"
+      "backAudioId": "HW.17.back",
+      "frontPrompt": "They haven't answered my email. I'll send ___ tomorrow."
     },
     {
       "id": "dev-interviews-word-19",
@@ -255,7 +276,8 @@
       "exampleTranslation": "Quinta-feira às dez funciona para mim.",
       "visualLabel": "availability",
       "audioId": "HW.18.front",
-      "backAudioId": "HW.18.back"
+      "backAudioId": "HW.18.back",
+      "frontPrompt": "When are you free for an interview? Could you share your ___?"
     },
     {
       "id": "dev-interviews-word-20",
@@ -265,7 +287,8 @@
       "exampleTranslation": "Como vocês apoiam novos desenvolvedores?",
       "visualLabel": "onboarding",
       "audioId": "HW.19.front",
-      "backAudioId": "HW.19.back"
+      "backAudioId": "HW.19.back",
+      "frontPrompt": "I've just joined the company. I'm learning the tools, people and routines during ___."
     }
   ],
   "dialogue": [
@@ -472,7 +495,13 @@
   "homework": {
     "flashcardsId": "dev-interviews-flashcards",
     "shadowingId": "dev-interviews-shadowing",
-    "ownerTags": ["dev-track131", "extra-dev-interviews"],
-    "publishedEnvironments": ["staging", "production"]
+    "ownerTags": [
+      "dev-track131",
+      "extra-dev-interviews"
+    ],
+    "publishedEnvironments": [
+      "staging",
+      "production"
+    ]
   }
 }

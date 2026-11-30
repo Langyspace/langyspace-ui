@@ -244,140 +244,160 @@
       "word": "open a pull request",
       "translation": "abrir um pedido de revisão da mudança",
       "example": "I’ll open a pull request for the signup change",
-      "exampleTranslation": "Vou abrir um pedido de revisão para a mudança no cadastro."
+      "exampleTranslation": "Vou abrir um pedido de revisão para a mudança no cadastro.",
+      "frontPrompt": "My change is ready for teammates to review. I'll ___ before merging it."
     },
     {
       "id": "HW.1",
       "word": "review a change",
       "translation": "revisar uma alteração",
       "example": "Could you review this change before lunch?",
-      "exampleTranslation": "Você pode revisar esta alteração antes do almoço?"
+      "exampleTranslation": "Você pode revisar esta alteração antes do almoço?",
+      "frontPrompt": "Can you check what I modified and tell me what you think? Please ___."
     },
     {
       "id": "HW.2",
       "word": "walk someone through a change",
       "translation": "explicar a alteração passo a passo",
       "example": "Let me walk you through what happens after you click",
-      "exampleTranslation": "Vou mostrar passo a passo o que acontece depois do clique."
+      "exampleTranslation": "Vou mostrar passo a passo o que acontece depois do clique.",
+      "frontPrompt": "Don't just send the diff. Explain each step: ___ so they understand it."
     },
     {
       "id": "HW.3",
       "word": "the author",
       "translation": "quem propôs a alteração",
       "example": "Owen is the author of this pull request",
-      "exampleTranslation": "Owen é o autor deste pedido de revisão."
+      "exampleTranslation": "Owen é o autor deste pedido de revisão.",
+      "frontPrompt": "Owen wrote this change. He is ___."
     },
     {
       "id": "HW.4",
       "word": "the reviewer",
       "translation": "quem revisa a alteração",
       "example": "The reviewer spotted a problem after a failed request",
-      "exampleTranslation": "Quem revisou percebeu um problema após uma solicitação com falha."
+      "exampleTranslation": "Quem revisou percebeu um problema após uma solicitação com falha.",
+      "frontPrompt": "Priya checks Owen's change and leaves comments. She is ___."
     },
     {
       "id": "HW.5",
       "word": "a code diff",
       "translation": "comparação entre versões do código",
       "example": "The diff shows where Owen moved that line",
-      "exampleTranslation": "A comparação mostra para onde Owen moveu aquela linha."
+      "exampleTranslation": "A comparação mostra para onde Owen moveu aquela linha.",
+      "frontPrompt": "This view shows the lines we added and removed. It's ___."
     },
     {
       "id": "HW.6",
       "word": "an edge case",
       "translation": "uma situação fora do caminho mais comum",
       "example": "An email field filled with spaces is an edge case worth testing",
-      "exampleTranslation": "Um campo de e-mail só com espaços é um caso que vale testar."
+      "exampleTranslation": "Um campo de e-mail só com espaços é um caso que vale testar.",
+      "frontPrompt": "What happens if someone enters only spaces? That's ___ we should test."
     },
     {
       "id": "HW.7",
       "word": "test coverage",
       "translation": "cobertura dos testes",
       "example": "We have test coverage for signup, but what about retries?",
-      "exampleTranslation": "Temos testes para o cadastro, mas e para as novas tentativas?"
+      "exampleTranslation": "Temos testes para o cadastro, mas e para as novas tentativas?",
+      "frontPrompt": "Which parts of the feature do our automated checks exercise? We need to check ___."
     },
     {
       "id": "HW.8",
       "word": "a failing test",
       "translation": "um teste que falha",
       "example": "The failing test showed that the button stayed disabled",
-      "exampleTranslation": "O teste que falhou mostrou que o botão continuava desativado."
+      "exampleTranslation": "O teste que falhou mostrou que o botão continuava desativado.",
+      "frontPrompt": "The check expected the button to work, but it was disabled. We have ___."
     },
     {
       "id": "HW.9",
       "word": "a duplicate request",
       "translation": "uma solicitação duplicada",
       "example": "A second click used to send a duplicate request",
-      "exampleTranslation": "Antes, um segundo clique enviava uma solicitação duplicada."
+      "exampleTranslation": "Antes, um segundo clique enviava uma solicitação duplicada.",
+      "frontPrompt": "The user clicked once, but the server received the same operation twice. That's ___."
     },
     {
       "id": "HW.10",
       "word": "retry a request",
       "translation": "tentar enviar a solicitação de novo",
       "example": "The customer should be able to retry the request",
-      "exampleTranslation": "A pessoa deve conseguir tentar enviar a solicitação novamente."
+      "exampleTranslation": "A pessoa deve conseguir tentar enviar a solicitação novamente.",
+      "frontPrompt": "The first attempt failed because the connection dropped. Let's ___."
     },
     {
       "id": "HW.11",
       "word": "a disabled button",
       "translation": "um botão desativado",
       "example": "A disabled button can’t be pressed",
-      "exampleTranslation": "Não dá para pressionar um botão desativado."
+      "exampleTranslation": "Não dá para pressionar um botão desativado.",
+      "frontPrompt": "The control is greyed out and won't respond to clicks. It's ___."
     },
     {
       "id": "HW.12",
       "word": "a successful response",
       "translation": "uma resposta de sucesso",
       "example": "The welcome screen appears after a successful response",
-      "exampleTranslation": "A tela de boas-vindas aparece após uma resposta de sucesso."
+      "exampleTranslation": "A tela de boas-vindas aparece após uma resposta de sucesso.",
+      "frontPrompt": "The server accepted the new account and returned 201. That's ___."
     },
     {
       "id": "HW.13",
       "word": "an error message",
       "translation": "uma mensagem de erro",
       "example": "The error message says to try again",
-      "exampleTranslation": "A mensagem de erro diz para tentar novamente."
+      "exampleTranslation": "A mensagem de erro diz para tentar novamente.",
+      "frontPrompt": "The app tells me something went wrong. It displays ___."
     },
     {
       "id": "HW.14",
       "word": "request changes",
       "translation": "pedir ajustes antes da aprovação",
       "example": "I’ll request changes so we fix the retry first",
-      "exampleTranslation": "Vou pedir alterações para corrigirmos primeiro a nova tentativa."
+      "exampleTranslation": "Vou pedir alterações para corrigirmos primeiro a nova tentativa.",
+      "frontPrompt": "This problem must be fixed before merging. I'll ___ in my review."
     },
     {
       "id": "HW.15",
       "word": "an optional suggestion",
       "translation": "uma sugestão opcional",
       "example": "The new variable name is an optional suggestion",
-      "exampleTranslation": "O novo nome da variável é uma sugestão opcional."
+      "exampleTranslation": "O novo nome da variável é uma sugestão opcional.",
+      "frontPrompt": "This would be a nice improvement, but it needn't block the merge. It's ___."
     },
     {
       "id": "HW.16",
       "word": "a helper function",
       "translation": "uma função auxiliar",
       "example": "The helper function checks whether the field is blank",
-      "exampleTranslation": "A função auxiliar verifica se o campo está em branco."
+      "exampleTranslation": "A função auxiliar verifica se o campo está em branco.",
+      "frontPrompt": "This small reusable piece of code trims an email address. It's ___."
     },
     {
       "id": "HW.17",
       "word": "a call site",
       "translation": "o ponto do código que chama a função",
       "example": "At the call site, the name tells me what we’re checking",
-      "exampleTranslation": "No ponto de chamada, o nome me diz o que estamos verificando."
+      "exampleTranslation": "No ponto de chamada, o nome me diz o que estamos verificando.",
+      "frontPrompt": "Where in the program do we use that function? Show me ___."
     },
     {
       "id": "HW.18",
       "word": "address a comment",
       "translation": "responder ao ponto levantado no comentário",
       "example": "I’ll address your comment by adding a retry test",
-      "exampleTranslation": "Vou tratar seu comentário acrescentando um teste de nova tentativa."
+      "exampleTranslation": "Vou tratar seu comentário acrescentando um teste de nova tentativa.",
+      "frontPrompt": "The reviewer asked about this line. I'll ___ by explaining or fixing it."
     },
     {
       "id": "HW.19",
       "word": "approve a change",
       "translation": "aprovar uma alteração",
       "example": "I’ll approve the change now that both checks pass",
-      "exampleTranslation": "Vou aprovar a mudança agora que as duas verificações passaram."
+      "exampleTranslation": "Vou aprovar a mudança agora que as duas verificações passaram.",
+      "frontPrompt": "The checks passed and I have no remaining concerns. I'm ready to ___."
     }
   ],
   "shadowing": [

@@ -15,7 +15,8 @@
         "visualLabel": "a key takeaway",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/543143e9c27a90934b84053aee135e363a507a1a113d76567290df463303ce90/image.webp",
         "audioId": "course-c1-07-key-takeaway.front",
-        "backAudioId": "course-c1-07-key-takeaway.back"
+        "backAudioId": "course-c1-07-key-takeaway.back",
+        "frontPrompt": "If you remember just one thing from this meeting, it's this. That's ___."
       },
       {
         "id": "course-c1-07-constraint",
@@ -26,7 +27,8 @@
         "visualLabel": "a constraint",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/3e51f43e0d17e407eb36e30e94a24e34660429674d229154562bad9ea1a44d20/image.webp",
         "audioId": "course-c1-07-constraint.front",
-        "backAudioId": "course-c1-07-constraint.back"
+        "backAudioId": "course-c1-07-constraint.back",
+        "frontPrompt": "We only have two weeks and no extra money. Time is ___."
       },
       {
         "id": "course-c1-07-outcome",
@@ -37,7 +39,8 @@
         "visualLabel": "an outcome",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/1acfdb15fac96c8091293b9116576f0c3bc8302cb0bbe8de7818b200540df7bd/image.webp",
         "audioId": "course-c1-07-outcome.front",
-        "backAudioId": "course-c1-07-outcome.back"
+        "backAudioId": "course-c1-07-outcome.back",
+        "frontPrompt": "We negotiated for weeks and finally reached ___. (um resultado)"
       },
       {
         "id": "course-c1-07-action-point",
@@ -48,7 +51,8 @@
         "visualLabel": "an action point",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/93b405615f1e5f414e138a87b7fe6782836870ce5e6e803b0190a0f448b82db7/image.webp",
         "audioId": "course-c1-07-action-point.front",
-        "backAudioId": "course-c1-07-action-point.back"
+        "backAudioId": "course-c1-07-action-point.back",
+        "frontPrompt": "Before we finish, what does each person need to do? Let's record ___."
       },
       {
         "id": "course-c1-07-supporting-detail",
@@ -59,7 +63,8 @@
         "visualLabel": "a supporting detail",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/b6d765b3f755d180953faa5ea0b021dc4b0807e974e6851b262453776b607ac3/image.webp",
         "audioId": "course-c1-07-supporting-detail.front",
-        "backAudioId": "course-c1-07-supporting-detail.back"
+        "backAudioId": "course-c1-07-supporting-detail.back",
+        "frontPrompt": "The main point is clear. Add ___ to explain why."
       },
       {
         "id": "course-c1-07-executive-summary",
@@ -70,7 +75,8 @@
         "visualLabel": "an executive summary",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/0b28877e86fbd16ee932954f89f2a389a5457e3a7f7b73bd791fe221058ad2cc/image.webp",
         "audioId": "course-c1-07-executive-summary.front",
-        "backAudioId": "course-c1-07-executive-summary.back"
+        "backAudioId": "course-c1-07-executive-summary.back",
+        "frontPrompt": "The director needs the main findings on one page. Write ___."
       },
       {
         "example": "Can you send me an update?",
@@ -81,7 +87,8 @@
         "word": "update",
         "imageSrc": "/flashcards-transparent/b2/business/update/image.webp",
         "audioId": "deck-b2-business-update.front",
-        "backAudioId": "deck-b2-business-update.front"
+        "backAudioId": "deck-b2-business-update.front",
+        "frontPrompt": "Has anything changed since yesterday? Could you give me an ___?"
       },
       {
         "id": "course124-c110-v81-1",
@@ -92,7 +99,8 @@
         "visualLabel": "a recipient",
         "audioId": "C110-FS81.1",
         "backAudioId": "C110-FS81.1",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/b539314d3f4146fc123103a3ed2fc944bef6d75766f69884a8a6d9bf4c4b7901/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/b539314d3f4146fc123103a3ed2fc944bef6d75766f69884a8a6d9bf4c4b7901/image.webp",
+        "frontPrompt": "Who will read this email? We need to choose ___."
       },
       {
         "id": "course124-c110-v81-2",
@@ -103,7 +111,8 @@
         "visualLabel": "a tone",
         "audioId": "C110-FS81.2",
         "backAudioId": "C110-FS81.2",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/4ccf8caf81444273022e7e3781d435d56d88a9eeed5756919ab3070a4374075a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/4ccf8caf81444273022e7e3781d435d56d88a9eeed5756919ab3070a4374075a/image.webp",
+        "frontPrompt": "It isn't just the words: the email has ___ that sounds unfriendly."
       },
       {
         "id": "course124-c110-v81-3",
@@ -114,7 +123,8 @@
         "visualLabel": "an acknowledgement",
         "audioId": "C110-FS81.3",
         "backAudioId": "C110-FS81.3",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/145f4ab9d4c51e0efd52c58cf89309df9d33ec20c983692da98ec68263c306c4/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/145f4ab9d4c51e0efd52c58cf89309df9d33ec20c983692da98ec68263c306c4/image.webp",
+        "frontPrompt": "I haven't answered the question yet. I've just sent ___ to say I received it."
       },
       {
         "id": "course124-c110-v81-4",
@@ -125,7 +135,8 @@
         "visualLabel": "a call to action",
         "audioId": "C110-FS81.4",
         "backAudioId": "C110-FS81.4",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/9a99068746037ec5495a786bbc94c86f2d503a38c0b643b53ea9777c8b3bfbeb/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/9a99068746037ec5495a786bbc94c86f2d503a38c0b643b53ea9777c8b3bfbeb/image.webp",
+        "frontPrompt": "The message ends by asking readers to book a place. That sentence is ___."
       },
       {
         "id": "course124-c110-v81-5",
@@ -136,7 +147,8 @@
         "visualLabel": "a follow-up",
         "audioId": "C110-FS81.5",
         "backAudioId": "C110-FS81.5",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/d76f4d876e9e55a409491d31a0a075f7c8d84e15328ef1dc1a3937e891663c9e/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/d76f4d876e9e55a409491d31a0a075f7c8d84e15328ef1dc1a3937e891663c9e/image.webp",
+        "frontPrompt": "They haven't answered my email. I'll send ___ tomorrow."
       },
       {
         "id": "course124-c103-v81-2",
@@ -147,7 +159,8 @@
         "visualLabel": "a reliable source",
         "audioId": "C103-FS81.2",
         "backAudioId": "C103-FS81.2",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/93c590480e895d5ad2be7524e02644e294351536e415955fab23432f6bfcd475/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/93c590480e895d5ad2be7524e02644e294351536e415955fab23432f6bfcd475/image.webp",
+        "frontPrompt": "She checked the records herself and knows the facts. She is ___."
       },
       {
         "id": "course124-c103-v81-4",
@@ -158,7 +171,8 @@
         "visualLabel": "an official statement",
         "audioId": "C103-FS81.4",
         "backAudioId": "C103-FS81.4",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/f3212374a58385305da289542e4d5ca49f29eae1fc7b58bf33d10b34b6aa8b4c/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/f3212374a58385305da289542e4d5ca49f29eae1fc7b58bf33d10b34b6aa8b4c/image.webp",
+        "frontPrompt": "The organisation has published its response. They've issued ___."
       },
       {
         "id": "course124-c103-v81-5",
@@ -169,7 +183,8 @@
         "visualLabel": "verify a claim",
         "audioId": "C103-FS81.5",
         "backAudioId": "C103-FS81.5",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/26b1402a3aa38630ea5adb146f95d11dd9272f0423063858f6fdaf3ecd1e3d72/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/26b1402a3aa38630ea5adb146f95d11dd9272f0423063858f6fdaf3ecd1e3d72/image.webp",
+        "frontPrompt": "Before we share that story, we should check the evidence and ___."
       },
       {
         "id": "course124-c106-v81-0",
@@ -180,7 +195,8 @@
         "visualLabel": "a trade-off",
         "audioId": "C106-FS81.0",
         "backAudioId": "C106-FS81.0",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/57c4eb6e8fdc8eb1b7431f4cd5fb887dbccc45f2ec6237d4f3668c65c738c13f/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/57c4eb6e8fdc8eb1b7431f4cd5fb887dbccc45f2ec6237d4f3668c65c738c13f/image.webp",
+        "frontPrompt": "The cheaper flat is farther from work. It's ___ between cost and convenience."
       },
       {
         "example": "This project is our top priority.",
@@ -191,7 +207,8 @@
         "word": "priority",
         "imageSrc": "/flashcards-transparent/b2/business/priority/image.webp",
         "audioId": "deck-b2-business-priority.front",
-        "backAudioId": "deck-b2-business-priority.front"
+        "backAudioId": "deck-b2-business-priority.front",
+        "frontPrompt": "We have many tasks, but safety comes first. It's our top ___."
       },
       {
         "example": "The estimate relies on the assumption that the API contract will not change.",
@@ -202,7 +219,8 @@
         "word": "assumption",
         "imageSrc": "/flashcards/b2/software-development-vocabulary/assumption/image.webp",
         "audioId": "deck-b2-software-development-vocabulary-assumption.front",
-        "backAudioId": "deck-b2-software-development-vocabulary-assumption.front"
+        "backAudioId": "deck-b2-software-development-vocabulary-assumption.front",
+        "frontPrompt": "I thought she was the manager, but nobody had told me. That was just an ___."
       },
       {
         "id": "course124-c102-v81-4",
@@ -213,7 +231,8 @@
         "visualLabel": "a root cause",
         "audioId": "C102-FS81.4",
         "backAudioId": "C102-FS81.4",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/1097bfb0e55deae08fa310f7b5154bef6c25ee44d64fbcf5231650addf960531/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/1097bfb0e55deae08fa310f7b5154bef6c25ee44d64fbcf5231650addf960531/image.webp",
+        "frontPrompt": "We've fixed the symptoms. What actually started the problem? We need to find ___."
       },
       {
         "id": "course124-b202-v81-5",
@@ -224,7 +243,8 @@
         "visualLabel": "a handover",
         "audioId": "B202-FS81.5",
         "backAudioId": "B202-FS81.5",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/74553ad3a2586c2538ab4920b60a7512a7544f647c5e4097cadde200b20dd10a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/74553ad3a2586c2538ab4920b60a7512a7544f647c5e4097cadde200b20dd10a/image.webp",
+        "frontPrompt": "I'm leaving the role on Friday. Let's arrange ___ so you have all the information."
       }
     ]
   },
@@ -322,11 +342,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: brief two audiences with the same facts but different priorities",
     "duration": "90–120 seconds",
-    "starters": ["Having checked…", "Given…", "After we…"],
+    "starters": [
+      "Having checked…",
+      "Given…",
+      "After we…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

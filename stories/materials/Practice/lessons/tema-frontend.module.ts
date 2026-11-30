@@ -1,3 +1,7 @@
+import buttonExample from '../assets/flashcards124/bd4b7d1bcc78faab872be6be316edf143fdc80ad0569542854ac177bdfdd5839.mp3'
+import formExample from '../assets/flashcards124/c9bf7b8d4a823317ac0599f6ba432465e3de381ab264bbb68129c4f900358798.mp3'
+import menuExample from '../../Frontend/assets/audio/W.2.mp3'
+import popupExample from '../assets/pronunciation-20261130/popup-example.mp3'
 import nativeView159_0 from '../assets/native-crop159/b59848f48f439d607f1666e7af8dbb0731112b445f78362eb76c5459e9638d99.webp'
 import nativeView159_1 from '../assets/native-crop159/b40c2541cef37a4b712b8c08b79fb56cbcc1ed8030d27e7f233a9b74033e2a64.webp'
 import nativeView159_2 from '../assets/native-crop159/77ba3ace0dab35ce5083dad350ed8f769da9bf6ed757da72c20446f2b9755761.webp'
@@ -173,11 +177,11 @@ const prepared: PreparedPractice = {
       src: expanded124Asset35,
     },
     { id: 'course-tema-frontend-v1.front', text: 'a button', src: extraAsset0 },
-    { id: 'course-tema-frontend-v1.back', text: 'a button', src: extraAsset0 },
+    { id: 'course-tema-frontend-v1.back', text: 'Click the button to sign in', src: buttonExample },
     { id: 'course-tema-frontend-v2.front', text: 'a form', src: extraAsset1 },
-    { id: 'course-tema-frontend-v2.back', text: 'a form', src: extraAsset1 },
+    { id: 'course-tema-frontend-v2.back', text: 'The form shows an error when a field is empty', src: formExample },
     { id: 'course-tema-frontend-v3.front', text: 'a menu', src: extraAsset2 },
-    { id: 'course-tema-frontend-v3.back', text: 'a menu', src: extraAsset2 },
+    { id: 'course-tema-frontend-v3.back', text: 'I’ve fixed the menu, but I haven’t deployed it yet.', src: menuExample },
     {
       id: 'course-tema-frontend-v4.front',
       text: 'a search bar',
@@ -189,7 +193,7 @@ const prepared: PreparedPractice = {
       src: extraAsset3,
     },
     { id: 'course-tema-frontend-v5.front', text: 'a pop-up', src: extraAsset4 },
-    { id: 'course-tema-frontend-v5.back', text: 'a pop-up', src: extraAsset4 },
+    { id: 'course-tema-frontend-v5.back', text: 'When the pop-up opens, it covers the button.', src: popupExample },
     {
       id: 'course-tema-frontend-v6.front',
       text: 'a checkbox',

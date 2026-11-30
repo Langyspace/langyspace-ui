@@ -7,6 +7,7 @@ import nativeViews159 from '../../../stories/materials/Practice/native-views159.
 import nativeScenes161 from '../../../stories/materials/Practice/native-scenes161.provenance.json'
 import nativeScenes173 from '../../../stories/materials/Practice/native-scenes173.provenance.json'
 import type { CoursePracticeData } from '../../../stories/materials/Practice/Practice.types'
+import { withPreReviewContent } from './flashcardContentReview'
 
 const directory = resolve('stories/materials/Practice/lessons')
 const outputs: Readonly<
@@ -48,6 +49,7 @@ const concept = (word: string) =>
 // Restore only their documented old media fields for the content baseline;
 // HomeworkMedia131 still checks the actual current image bindings.
 function withBaselineMedia(lesson: string, card: Record<string, unknown>) {
+  card = withPreReviewContent(lesson, card)
   if (card.id === 'course-c1-05-at-first') {
     // Its new spoken example uses a speech bubble in place of the historical artwork.
     expect(card.imageSrc).toBeUndefined()
