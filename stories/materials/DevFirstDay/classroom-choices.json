@@ -5,7 +5,7 @@
     "instruction": "Ask the teammate who can help and specify which account needs access",
     "image": {
       "src": "extra-dev-first-day-choice-access",
-      "alt": "A new developer looks at a laptop with a small lock symbol."
+      "alt": "A new developer faces her laptop and sees a padlock on the screen."
     },
     "options": [
       "I’ll try again tomorrow without telling anyone.",
@@ -20,7 +20,7 @@
     "instruction": "The first task says “Login”. Ask where its boundaries are before starting",
     "image": {
       "src": "extra-dev-first-day-choice-task",
-      "alt": "A newcomer looks at a task board and a sign-in sketch."
+      "alt": "A newcomer compares a task checklist with a sign-in sketch on her desk."
     },
     "options": [
       "Am I working on sign-in only, or does this include password reset?",
@@ -50,7 +50,7 @@
     "instruction": "You want a useful review of the form’s feedback. Ask something the teammate can check",
     "image": {
       "src": "extra-dev-first-day-choice-review",
-      "alt": "A developer shows a new screen to a teammate."
+      "alt": "A developer points out a form error on the laptop screen she and her teammate can both see."
     },
     "options": [
       "Could you redo the whole screen and tell me later?",

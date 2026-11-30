@@ -1,4 +1,7 @@
 import { useState } from 'react'
+import { QuestionRoulette } from '../../../src/components/Exercise/QuestionRoulette'
+import { GuidedScenario } from '../shared/GuidedScenario'
+import { characterPortrait } from '../shared/characterPortraits'
 import { KeyValueList } from '../../../src/components/Details/KeyValueList'
 import { RouteMap } from '../../../src/components/InteractiveMaterial/RouteMap'
 import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
@@ -17,11 +20,13 @@ import type { CourseActivity as ActivitySpec } from './Course.types'
 
 export function CourseActivity({
   activity,
+  active = true,
   image,
   resolveImage,
   onPlayPlace,
 }: {
   activity: ActivitySpec
+  active?: boolean
   image?: string
   resolveImage?: (key: string) => string
   onPlayPlace?: (id: string, text: string) => void
@@ -74,6 +79,26 @@ export function CourseActivity({
             },
           ]
         })}
+      />
+    )
+  if (activity.type === 'roulette' && activity.topics)
+    return <QuestionRoulette topics={activity.topics} disabled={!active} />
+  const scenario = activity.scenario
+  if (activity.type === 'guided-scenario' && scenario && image)
+    return (
+      <GuidedScenario
+        selectionLabel={activity.title}
+        factLayout="inline"
+        compactView={{ reference: 'Shop', task: 'Conversation' }}
+        cases={scenario.cases.map((buyer) => ({
+          ...buyer,
+          facts: activity.facts ?? [],
+          image: { src: image, alt: scenario.imageAlt },
+          lines: buyer.lines.map((line) => ({
+            ...line,
+            avatarUrl: characterPortrait(line.speaker),
+          })),
+        }))}
       />
     )
   if (comparison && !activity.questions.length) return comparison

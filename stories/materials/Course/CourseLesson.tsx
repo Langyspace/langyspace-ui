@@ -56,9 +56,10 @@ function PreparedLesson({
   const activities = Object.fromEntries(
     Object.entries(data.activities).map(([id, activity]) => [
       id,
-      ({ speech }: ReviewedActivityContext) => (
+      ({ speech, active }: ReviewedActivityContext) => (
         <CourseActivity
           key={id}
+          active={active}
           activity={
             activity.map?.image
               ? {
