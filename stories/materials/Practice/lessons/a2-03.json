@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Com I, a forma passada de be aqui é was. Depois dela, waiting mostra que a ação já estava acontecendo. Por isso: “I was waiting for the bus”"
+            "message": "Com I no passado contínuo, use was + verbo com -ing."
           },
           "wrong": {
-            "title": "Com I, a forma passada de be aqui é was.",
-            "message": "Depois dela, waiting mostra que a ação já estava acontecendo. Por isso: “I was waiting for the bus”"
+            "title": "Veja a regra.",
+            "message": "Com I no passado contínuo, use was + verbo com -ing."
           }
         },
         "context": "I ___ waiting for the bus"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "They pede were, não was. A estrutura para essa ação em andamento é were mais o verbo com ing. Por isso: “They were waiting outside”"
+            "message": "They pede were, não was."
           },
           "wrong": {
-            "title": "They pede were, não was.",
-            "message": "A estrutura para essa ação em andamento é were mais o verbo com ing. Por isso: “They were waiting outside”"
+            "title": "Veja a regra.",
+            "message": "They pede were, não was."
           }
         },
         "context": "They was waiting outside"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Você está perguntando o que a pessoa estava fazendo. Por isso usamos were you doing, sem misturar did com doing. A frase fica assim: “What were you doing?”"
+            "message": "No passado contínuo, a pergunta usa were + you + verbo com -ing."
           },
           "wrong": {
-            "title": "Você está perguntando o que a pessoa estava fazendo.",
-            "message": "Por isso usamos were you doing, sem misturar did com doing. A frase fica assim: “What were you doing?”"
+            "title": "Veja a regra.",
+            "message": "No passado contínuo, a pergunta usa were + you + verbo com -ing."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A espera já estava acontecendo quando a chuva começou. Waiting vai com was; o acontecimento que interrompe vem no passado simples. Por isso: “I was waiting when it started raining”"
+            "message": "Use was waiting para a ação que já acontecia quando a chuva começou."
           },
           "wrong": {
-            "title": "A espera já estava acontecendo quando a chuva começou.",
-            "message": "Waiting vai com was; o acontecimento que interrompe vem no passado simples. Por isso: “I was waiting when it started raining”"
+            "title": "Veja a regra.",
+            "message": "Use was waiting para a ação que já acontecia quando a chuva começou."
           }
         },
         "context": "I was ___ when it started raining"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para negar essa ação em andamento, usamos wasn’t driving. Didn’t seria seguido de um verbo básico, não de driving. Por isso: “She wasn’t driving when I called”"
+            "message": "Para negar essa ação em andamento, usamos wasn’t driving."
           },
           "wrong": {
-            "title": "Para negar essa ação em andamento, usamos wasn’t driving.",
-            "message": "Didn’t seria seguido de um verbo básico, não de driving. Por isso: “She wasn’t driving when I called”"
+            "title": "Veja a regra.",
+            "message": "Para negar essa ação em andamento, usamos wasn’t driving."
           }
         },
         "context": "She wasn’t driving when I called"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou. Started walking colocaria o início das duas ações no mesmo momento."
+            "message": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou."
           },
           "wrong": {
-            "title": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou.",
-            "message": "Started walking colocaria o início das duas ações no mesmo momento."
+            "title": "Veja a regra.",
+            "message": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou."
           }
         },
         "context": "You leave home on foot at two. The first drops of rain fall at five past two."

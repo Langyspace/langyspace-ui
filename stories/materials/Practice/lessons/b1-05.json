@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Com tell, a pessoa que recebeu a informação vem diretamente depois: told me. Não colocamos to entre told e me. Por isso: “He told me the time”"
+            "message": "Com tell, a pessoa que recebeu a informação vem diretamente depois: told me."
           },
           "wrong": {
-            "title": "Com tell, a pessoa que recebeu a informação vem diretamente depois: told me.",
-            "message": "Não colocamos to entre told e me. Por isso: “He told me the time”"
+            "title": "Veja a regra.",
+            "message": "Com tell, a pessoa que recebeu a informação vem diretamente depois: told me."
           }
         },
         "context": "He ___ me the time"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Podemos usar said e já começar o que foi dito. Se quisermos mencionar o ouvinte, seria said to me, não said me. Por isso: “She said she was busy”"
+            "message": "Say não recebe a pessoa diretamente: use said ou said to me."
           },
           "wrong": {
-            "title": "Podemos usar said e já começar o que foi dito.",
-            "message": "Se quisermos mencionar o ouvinte, seria said to me, não said me. Por isso: “She said she was busy”"
+            "title": "Veja a regra.",
+            "message": "Say não recebe a pessoa diretamente: use said ou said to me."
           }
         },
         "context": "She said she was busy"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para transmitir um pedido, usamos asked, a pessoa e to mais o verbo. Esse to precisa aparecer antes de leave. Por isso: “He asked us to leave a key”"
+            "message": "Para transmitir um pedido, usamos asked, a pessoa e to mais o verbo."
           },
           "wrong": {
-            "title": "Para transmitir um pedido, usamos asked, a pessoa e to mais o verbo.",
-            "message": "Esse to precisa aparecer antes de leave. Por isso: “He asked us to leave a key”"
+            "title": "Veja a regra.",
+            "message": "Para transmitir um pedido, usamos asked, a pessoa e to mais o verbo."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para transmitir um pedido negativo, a construção ensinada é asked me not to mais o verbo básico. Aqui, não usamos calling. Por isso: “She asked me not to call early”"
+            "message": "Para transmitir um pedido negativo, a construção ensinada é asked me not to mais o verbo básico."
           },
           "wrong": {
-            "title": "Para transmitir um pedido negativo, a construção ensinada é asked me not to mais o verbo básico.",
-            "message": "Aqui, não usamos calling. Por isso: “She asked me not to call early”"
+            "title": "Veja a regra.",
+            "message": "Para transmitir um pedido negativo, a construção ensinada é asked me not to mais o verbo básico."
           }
         },
         "context": "She asked me ___ early"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de would, o verbo fica na forma básica. Então usamos come, mesmo que o relato comece com said. Por isso: “He said he would come on Thursday”"
+            "message": "Depois de would, o verbo fica na forma básica."
           },
           "wrong": {
-            "title": "Depois de would, o verbo fica na forma básica.",
-            "message": "Então usamos come, mesmo que o relato comece com said. Por isso: “He said he would come on Thursday”"
+            "title": "Veja a regra.",
+            "message": "Depois de would, o verbo fica na forma básica."
           }
         },
         "context": "He said he would came on Thursday"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Tell recebe a pessoa diretamente, por isso a forma é told Ana. Para usar said e mencionar quem ouviu, seria said to Ana."
+            "message": "Tell recebe a pessoa diretamente, por isso a forma é told Ana."
           },
           "wrong": {
-            "title": "Tell recebe a pessoa diretamente, por isso a forma é told Ana.",
-            "message": "Para usar said e mencionar quem ouviu, seria said to Ana."
+            "title": "Veja a regra.",
+            "message": "Tell recebe a pessoa diretamente, por isso a forma é told Ana."
           }
         },
         "context": "Ana didn’t know whether the key was ready. Kim gave her the good news."

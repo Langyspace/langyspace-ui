@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Bound to indica uma previsão bem forte e é seguido do verbo básico. Por isso usamos rise, não rising. A frase fica assim: “Demand is bound to rise”"
+            "message": "Bound to indica uma previsão bem forte e é seguido do verbo básico."
           },
           "wrong": {
-            "title": "Bound to indica uma previsão bem forte e é seguido do verbo básico.",
-            "message": "Por isso usamos rise, não rising. A frase fica assim: “Demand is bound to rise”"
+            "title": "Veja a regra.",
+            "message": "Bound to indica uma previsão bem forte e é seguido do verbo básico."
           }
         },
         "context": "Demand is bound to ___"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A construção para essa previsão é likely to mais o verbo. O to precisa aparecer antes de increase. Por isso: “Demand is likely to increase”"
+            "message": "A construção para essa previsão é likely to mais o verbo."
           },
           "wrong": {
-            "title": "A construção para essa previsão é likely to mais o verbo.",
-            "message": "O to precisa aparecer antes de increase. Por isso: “Demand is likely to increase”"
+            "title": "Veja a regra.",
+            "message": "A construção para essa previsão é likely to mais o verbo."
           }
         },
         "context": "Demand is likely increase"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Unlikely é um adjetivo nessa frase, então precisamos de are antes dele. Figures é plural, por isso o auxiliar é are. A frase fica assim: “These figures are unlikely to improve”"
+            "message": "Unlikely é um adjetivo nessa frase, então precisamos de are antes dele."
           },
           "wrong": {
-            "title": "Unlikely é um adjetivo nessa frase, então precisamos de are antes dele.",
-            "message": "Figures é plural, por isso o auxiliar é are. A frase fica assim: “These figures are unlikely to improve”"
+            "title": "Veja a regra.",
+            "message": "Unlikely é um adjetivo nessa frase, então precisamos de are antes dele."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para um desenvolvimento previsto, usamos set to mais o verbo básico. Aqui fica start, não starting. Por isso: “The service is set to start next month”"
+            "message": "Para um desenvolvimento previsto, usamos set to mais o verbo básico."
           },
           "wrong": {
-            "title": "Para um desenvolvimento previsto, usamos set to mais o verbo básico.",
-            "message": "Aqui fica start, não starting. Por isso: “The service is set to start next month”"
+            "title": "Veja a regra.",
+            "message": "Para um desenvolvimento previsto, usamos set to mais o verbo básico."
           }
         },
         "context": "The service is set to ___ next month"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Mesmo quando a intenção está no passado, going to recebe o verbo básico. Were muda o tempo da expectativa; recommend não vira recommended. Por isso: “We were going to recommend no action”"
+            "message": "Mesmo quando a intenção está no passado, going to recebe o verbo básico."
           },
           "wrong": {
-            "title": "Mesmo quando a intenção está no passado, going to recebe o verbo básico.",
-            "message": "Were muda o tempo da expectativa; recommend não vira recommended. Por isso: “We were going to recommend no action”"
+            "title": "Veja a regra.",
+            "message": "Mesmo quando a intenção está no passado, going to recebe o verbo básico."
           }
         },
         "context": "We were going to recommend no action"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Likely transmite uma previsão provável. Certain afirmaria certeza, que a estimativa de 70% não sustenta."
+            "message": "Likely expressa probabilidade; certain expressaria uma certeza que a estimativa não sustenta."
           },
           "wrong": {
-            "title": "Likely transmite uma previsão provável.",
-            "message": "Certain afirmaria certeza, que a estimativa de 70% não sustenta."
+            "title": "Veja a regra.",
+            "message": "Likely expressa probabilidade; certain expressaria uma certeza que a estimativa não sustenta."
           }
         },
         "context": "A forecast puts the chance of rising demand at 70%. Communicate the estimate without overstating it."

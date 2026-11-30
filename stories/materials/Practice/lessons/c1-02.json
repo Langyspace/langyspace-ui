@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Nessa condicional invertida, had vem antes do sujeito e pede um particípio depois. Known funciona aqui; knew é o passado simples. Por isso: “Had we known, we could have waited”"
+            "message": "Nessa condicional invertida, had vem antes do sujeito e pede um particípio depois."
           },
           "wrong": {
-            "title": "Nessa condicional invertida, had vem antes do sujeito e pede um particípio depois.",
-            "message": "Known funciona aqui; knew é o passado simples. Por isso: “Had we known, we could have waited”"
+            "title": "Veja a regra.",
+            "message": "Nessa condicional invertida, had vem antes do sujeito e pede um particípio depois."
           }
         },
         "context": "Had we ___, we could have waited."
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Você pode começar com had we checked ou com if we had checked. A inversão já substitui o if; não usamos as duas formas juntas. Por isso: “Had we checked the test, we could have delayed opening”"
+            "message": "Você pode começar com had we checked ou com if we had checked."
           },
           "wrong": {
-            "title": "Você pode começar com had we checked ou com if we had checked.",
-            "message": "A inversão já substitui o if; não usamos as duas formas juntas. Por isso: “Had we checked the test, we could have delayed opening”"
+            "title": "Veja a regra.",
+            "message": "Você pode começar com had we checked ou com if we had checked."
           }
         },
         "context": "Had we checked the test, we could have delayed opening"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A versão com if é tão válida quanto a invertida. Nela mantemos we had known, com known no particípio, não knew. Por isso: “If we had known, we could have waited”"
+            "message": "Com if, mantenha had + particípio: if we had known."
           },
           "wrong": {
-            "title": "A versão com if é tão válida quanto a invertida.",
-            "message": "Nela mantemos we had known, com known no particípio, não knew. Por isso: “If we had known, we could have waited”"
+            "title": "Veja a regra.",
+            "message": "Com if, mantenha had + particípio: if we had known."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Mesmo com not, o verbo depois de had precisa estar no particípio. Por isso usamos ignored, não ignore. A frase fica assim: “Had we not ignored the warning, we could have acted”"
+            "message": "Mesmo com not, o verbo depois de had precisa estar no particípio."
           },
           "wrong": {
-            "title": "Mesmo com not, o verbo depois de had precisa estar no particípio.",
-            "message": "Por isso usamos ignored, não ignore. A frase fica assim: “Had we not ignored the warning, we could have acted”"
+            "title": "Veja a regra.",
+            "message": "Mesmo com not, o verbo depois de had precisa estar no particípio."
           }
         },
         "context": "Had we not ___ the warning, we could have acted"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "No resultado dessa condição passada, could é seguido de have. Não colocamos had depois do modal. Por isso: “Had we known, we could have delayed the launch”"
+            "message": "No resultado dessa condição passada, could é seguido de have."
           },
           "wrong": {
-            "title": "No resultado dessa condição passada, could é seguido de have.",
-            "message": "Não colocamos had depois do modal. Por isso: “Had we known, we could have delayed the launch”"
+            "title": "Veja a regra.",
+            "message": "No resultado dessa condição passada, could é seguido de have."
           }
         },
         "context": "Had we known, we could had delayed the launch"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Had the test been completed imagina um passado que não aconteceu. Should the test be completed deixaria aberta a possibilidade futura de abrir."
+            "message": "Had the test been completed imagina um passado que não aconteceu."
           },
           "wrong": {
-            "title": "Had the test been completed imagina um passado que não aconteceu.",
-            "message": "Should the test be completed deixaria aberta a possibilidade futura de abrir."
+            "title": "Veja a regra.",
+            "message": "Had the test been completed imagina um passado que não aconteceu."
           }
         },
         "context": "The safety test was never completed, so opening was impossible. Express the unreal past condition without if."

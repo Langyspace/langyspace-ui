@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Despite já introduz a ideia de apesar de. Ele recebe the noise diretamente, sem um of no meio. Por isso: “Despite the noise, I could concentrate”"
+            "message": "Despite recebe uma expressão nominal diretamente, sem of."
           },
           "wrong": {
-            "title": "Despite já introduz a ideia de apesar de.",
-            "message": "Ele recebe the noise diretamente, sem um of no meio. Por isso: “Despite the noise, I could concentrate”"
+            "title": "Veja a regra.",
+            "message": "Despite recebe uma expressão nominal diretamente, sem of."
           }
         },
         "context": "___ the noise, I could concentrate"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Although pode introduzir uma oração completa, como phones distract. Não colocamos of entre although e essa oração. Por isso: “Although phones distract, they can help”"
+            "message": "Although pode introduzir uma oração completa, como phones distract."
           },
           "wrong": {
-            "title": "Although pode introduzir uma oração completa, como phones distract.",
-            "message": "Não colocamos of entre although e essa oração. Por isso: “Although phones distract, they can help”"
+            "title": "Veja a regra.",
+            "message": "Although pode introduzir uma oração completa, como phones distract."
           }
         },
         "context": "Although phones distract, they can help"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Quando colocamos uma ação depois de despite, usamos a forma com ing. Por isso fica despite using, não despite use. A frase fica assim: “Despite using headphones, she heard the alerts”"
+            "message": "Quando colocamos uma ação depois de despite, usamos a forma com ing."
           },
           "wrong": {
-            "title": "Quando colocamos uma ação depois de despite, usamos a forma com ing.",
-            "message": "Por isso fica despite using, não despite use. A frase fica assim: “Despite using headphones, she heard the alerts”"
+            "title": "Veja a regra.",
+            "message": "Quando colocamos uma ação depois de despite, usamos a forma com ing."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Whereas liga duas orações para contrastar as situações. Ele não recebe of antes da segunda oração. Por isso: “Messages distract, whereas a reading tool can help”"
+            "message": "Whereas liga duas orações para contrastar as situações."
           },
           "wrong": {
-            "title": "Whereas liga duas orações para contrastar as situações.",
-            "message": "Ele não recebe of antes da segunda oração. Por isso: “Messages distract, whereas a reading tool can help”"
+            "title": "Veja a regra.",
+            "message": "Whereas liga duas orações para contrastar as situações."
           }
         },
         "context": "Messages distract, ___ a reading tool can help"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aqui while reconhece um ponto antes de apresentar uma ressalva. A oração vem diretamente depois, sem of. Por isso: “While I support the rule, I’d allow an exception”"
+            "message": "Aqui while reconhece um ponto antes de apresentar uma ressalva."
           },
           "wrong": {
-            "title": "Aqui while reconhece um ponto antes de apresentar uma ressalva.",
-            "message": "A oração vem diretamente depois, sem of. Por isso: “While I support the rule, I’d allow an exception”"
+            "title": "Veja a regra.",
+            "message": "Aqui while reconhece um ponto antes de apresentar uma ressalva."
           }
         },
         "context": "While of I support the rule, I’d allow an exception"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Although reconhece a importância da consistência e introduz uma ressalva. Because apresentaria a consistência como a causa da exceção."
+            "message": "Although reconhece a importância da consistência e introduz uma ressalva."
           },
           "wrong": {
-            "title": "Although reconhece a importância da consistência e introduz uma ressalva.",
-            "message": "Because apresentaria a consistência como a causa da exceção."
+            "title": "Veja a regra.",
+            "message": "Although reconhece a importância da consistência e introduz uma ressalva."
           }
         },
         "context": "You support a consistent school rule. A student needs a medical device, so you accept an exception."

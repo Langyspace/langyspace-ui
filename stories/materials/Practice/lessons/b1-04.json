@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de must, usamos o verbo básico. No caso de be, ele entra sem to e sem virar is. Por isso: “It must be Kim’s bag”"
+            "message": "Depois de must, usamos o verbo básico."
           },
           "wrong": {
-            "title": "Depois de must, usamos o verbo básico.",
-            "message": "No caso de be, ele entra sem to e sem virar is. Por isso: “It must be Kim’s bag”"
+            "title": "Veja a regra.",
+            "message": "Depois de must, usamos o verbo básico."
           }
         },
         "context": "It ___ be Kim’s bag"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O might já funciona como auxiliar. Por isso belong fica sem s, mesmo com um sujeito singular. A frase fica assim: “The pass might belong to Leo”"
+            "message": "Depois de might, use o verbo básico: belong, sem -s."
           },
           "wrong": {
-            "title": "O might já funciona como auxiliar.",
-            "message": "Por isso belong fica sem s, mesmo com um sujeito singular. A frase fica assim: “The pass might belong to Leo”"
+            "title": "Veja a regra.",
+            "message": "Depois de might, use o verbo básico: belong, sem -s."
           }
         },
         "context": "The pass might belong to Leo"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de can’t, precisamos da forma básica be. Is não entra depois desse modal. Por isso: “It can’t be the bag she described”"
+            "message": "Depois de can’t, precisamos da forma básica be."
           },
           "wrong": {
-            "title": "Depois de can’t, precisamos da forma básica be.",
-            "message": "Is não entra depois desse modal. Por isso: “It can’t be the bag she described”"
+            "title": "Veja a regra.",
+            "message": "Depois de can’t, precisamos da forma básica be."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na pergunta, could vem antes do sujeito, mas o verbo seguinte continua be. Não trocamos be por is. Por isso: “Could this be your charger?”"
+            "message": "Na pergunta, could vem antes do sujeito, mas o verbo seguinte continua be."
           },
           "wrong": {
-            "title": "Na pergunta, could vem antes do sujeito, mas o verbo seguinte continua be.",
-            "message": "Não trocamos be por is. Por isso: “Could this be your charger?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta, could vem antes do sujeito, mas o verbo seguinte continua be."
           }
         },
         "context": "Could this ___ your charger?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O sujeito phone é singular, mas o must já vem antes do verbo. Por isso usamos need, sem acrescentar s. A frase fica assim: “The phone must need charging”"
+            "message": "Depois de must, use need, sem -s, mesmo com sujeito singular."
           },
           "wrong": {
-            "title": "O sujeito phone é singular, mas o must já vem antes do verbo.",
-            "message": "Por isso usamos need, sem acrescentar s. A frase fica assim: “The phone must need charging”"
+            "title": "Veja a regra.",
+            "message": "Depois de must, use need, sem -s, mesmo com sujeito singular."
           }
         },
         "context": "The phone must needs charging"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Might apresenta uma possibilidade em aberto. Must apresentaria uma conclusão forte, e o cartão sozinho não sustenta essa certeza."
+            "message": "Might indica possibilidade; o cartão não justifica a certeza expressa por must."
           },
           "wrong": {
-            "title": "Might apresenta uma possibilidade em aberto.",
-            "message": "Must apresentaria uma conclusão forte, e o cartão sozinho não sustenta essa certeza."
+            "title": "Veja a regra.",
+            "message": "Might indica possibilidade; o cartão não justifica a certeza expressa por must."
           }
         },
         "context": "You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned."

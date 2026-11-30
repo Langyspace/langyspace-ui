@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Cheaper já está comparando dois hotéis. Para apresentar o segundo, usamos than, não that. Por isso: “This hotel is cheaper than that one”"
+            "message": "Para comparar dois hotéis, use cheaper than."
           },
           "wrong": {
-            "title": "Cheaper já está comparando dois hotéis.",
-            "message": "Para apresentar o segundo, usamos than, não that. Por isso: “This hotel is cheaper than that one”"
+            "title": "Veja a regra.",
+            "message": "Para comparar dois hotéis, use cheaper than."
           }
         },
         "context": "This hotel is cheaper ___ that one"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para comparar com comfortable, usamos more comfortable. Não acrescentamos er a esse adjetivo. Por isso: “This room is more comfortable”"
+            "message": "Para comparar com comfortable, usamos more comfortable."
           },
           "wrong": {
-            "title": "Para comparar com comfortable, usamos more comfortable.",
-            "message": "Não acrescentamos er a esse adjetivo. Por isso: “This room is more comfortable”"
+            "title": "Veja a regra.",
+            "message": "Para comparar com comfortable, usamos more comfortable."
           }
         },
         "context": "This room is more comfortable"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Quando too vem antes de um adjetivo como far, ele entra diretamente. Não precisamos colocar much no meio. Por isso: “The hotel is too far away”"
+            "message": "Too vem diretamente antes do adjetivo: too far."
           },
           "wrong": {
-            "title": "Quando too vem antes de um adjetivo como far, ele entra diretamente.",
-            "message": "Não precisamos colocar much no meio. Por isso: “The hotel is too far away”"
+            "title": "Veja a regra.",
+            "message": "Too vem diretamente antes do adjetivo: too far."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Com um adjetivo, enough vem depois: quiet enough. A ideia é dizer que o quarto é silencioso o suficiente. Por isso: “This room is quiet enough”"
+            "message": "Com um adjetivo, enough vem depois: quiet enough."
           },
           "wrong": {
-            "title": "Com um adjetivo, enough vem depois: quiet enough.",
-            "message": "A ideia é dizer que o quarto é silencioso o suficiente. Por isso: “This room is quiet enough”"
+            "title": "Veja a regra.",
+            "message": "Com um adjetivo, enough vem depois: quiet enough."
           }
         },
         "context": "This room is ___"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Space está sendo usado como espaço disponível, sem contagem de unidades. Por isso usamos there is, mesmo com enough na frase. A frase fica assim: “There is enough space”"
+            "message": "Space é incontável neste contexto: use there is."
           },
           "wrong": {
-            "title": "Space está sendo usado como espaço disponível, sem contagem de unidades.",
-            "message": "Por isso usamos there is, mesmo com enough na frase. A frase fica assim: “There is enough space”"
+            "title": "Veja a regra.",
+            "message": "Space é incontável neste contexto: use there is."
           }
         },
         "context": "There are enough space"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Smaller já é o comparativo de small. Use smaller than para fazer a comparação sem duplicar a marca com more."
+            "message": "Smaller já é comparativo; não acrescente more."
           },
           "wrong": {
-            "title": "Smaller já é o comparativo de small.",
-            "message": "Use smaller than para fazer a comparação sem duplicar a marca com more."
+            "title": "Veja a regra.",
+            "message": "Smaller já é comparativo; não acrescente more."
           }
         },
         "context": "You are standing in the room next door. Your own room fits three beds. This one only fits one."

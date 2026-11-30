@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Com she, have to vira has to. O verbo da obrigação continua book, na forma básica. Por isso: “She has to book the grill”"
+            "message": "Com she, have to vira has to."
           },
           "wrong": {
-            "title": "Com she, have to vira has to.",
-            "message": "O verbo da obrigação continua book, na forma básica. Por isso: “She has to book the grill”"
+            "title": "Veja a regra.",
+            "message": "Com she, have to vira has to."
           }
         },
         "context": "She ___ to book the grill"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na expressão don’t have to, o to continua antes da ação. Ela diz que trazer cadeiras não é obrigatório. Por isso: “We don’t have to bring chairs”"
+            "message": "Na expressão don’t have to, o to continua antes da ação."
           },
           "wrong": {
-            "title": "Na expressão don’t have to, o to continua antes da ação.",
-            "message": "Ela diz que trazer cadeiras não é obrigatório. Por isso: “We don’t have to bring chairs”"
+            "title": "Veja a regra.",
+            "message": "Na expressão don’t have to, o to continua antes da ação."
           }
         },
         "context": "We don’t have to bring chairs"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Mustn’t já funciona como um verbo modal. Depois dele, usamos use diretamente, sem acrescentar to. Por isso: “You mustn’t use the pool at night”"
+            "message": "Depois de mustn’t, use o verbo básico, sem to."
           },
           "wrong": {
-            "title": "Mustn’t já funciona como um verbo modal.",
-            "message": "Depois dele, usamos use diretamente, sem acrescentar to. Por isso: “You mustn’t use the pool at night”"
+            "title": "Veja a regra.",
+            "message": "Depois de mustn’t, use o verbo básico, sem to."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O does já carrega a marca de she na pergunta. Por isso usamos have, não has, logo depois. A frase fica assim: “Does she have to book it?”"
+            "message": "Depois de does, use have, sem a marca de terceira pessoa de has."
           },
           "wrong": {
-            "title": "O does já carrega a marca de she na pergunta.",
-            "message": "Por isso usamos have, não has, logo depois. A frase fica assim: “Does she have to book it?”"
+            "title": "Veja a regra.",
+            "message": "Depois de does, use have, sem a marca de terceira pessoa de has."
           }
         },
         "context": "Does she ___ to book it?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para dizer que existe uma obrigação, usamos have to antes da ação. Sem o to, essa construção fica incompleta. Por isso: “They have to leave by ten”"
+            "message": "Para dizer que existe uma obrigação, usamos have to antes da ação."
           },
           "wrong": {
-            "title": "Para dizer que existe uma obrigação, usamos have to antes da ação.",
-            "message": "Sem o to, essa construção fica incompleta. Por isso: “They have to leave by ten”"
+            "title": "Veja a regra.",
+            "message": "Para dizer que existe uma obrigação, usamos have to antes da ação."
           }
         },
         "context": "They have leave by ten"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Doesn’t have to indica que a tarefa é opcional. Mustn’t seria uma proibição."
+            "message": "Doesn’t have to indica que a tarefa é opcional."
           },
           "wrong": {
-            "title": "Doesn’t have to indica que a tarefa é opcional.",
-            "message": "Mustn’t seria uma proibição."
+            "title": "Veja a regra.",
+            "message": "Doesn’t have to indica que a tarefa é opcional."
           }
         },
         "context": "Cleaning the pool is optional for Ben. He can help if he wants."

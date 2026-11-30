@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para destacar uma atividade que vem acontecendo, usamos have been mais o verbo com ing. Aqui precisamos de painting, não paint. Por isso: “I’ve been painting”"
+            "message": "Para destacar uma atividade que vem acontecendo, usamos have been mais o verbo com ing."
           },
           "wrong": {
-            "title": "Para destacar uma atividade que vem acontecendo, usamos have been mais o verbo com ing.",
-            "message": "Aqui precisamos de painting, não paint. Por isso: “I’ve been painting”"
+            "title": "Veja a regra.",
+            "message": "Para destacar uma atividade que vem acontecendo, usamos have been mais o verbo com ing."
           }
         },
         "context": "I’ve been ___"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O sujeito é she, então o auxiliar é has. O restante da construção continua been cycling. Por isso: “She has been cycling to work”"
+            "message": "O sujeito é she, então o auxiliar é has."
           },
           "wrong": {
-            "title": "O sujeito é she, então o auxiliar é has.",
-            "message": "O restante da construção continua been cycling. Por isso: “She has been cycling to work”"
+            "title": "Veja a regra.",
+            "message": "O sujeito é she, então o auxiliar é has."
           }
         },
         "context": "She has been cycling to work"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O present perfect precisa do particípio depois de have. Para send, esse particípio é sent; assim você destaca os e-mails concluídos. Por isso: “I’ve sent all three emails”"
+            "message": "O particípio de send é sent: have sent."
           },
           "wrong": {
-            "title": "O present perfect precisa do particípio depois de have.",
-            "message": "Para send, esse particípio é sent; assim você destaca os e-mails concluídos. Por isso: “I’ve sent all three emails”"
+            "title": "Veja a regra.",
+            "message": "O particípio de send é sent: have sent."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na pergunta direta, have vem antes de you. Been baking continua junto depois do sujeito. Por isso: “How long have you been baking?”"
+            "message": "Na pergunta direta, have vem antes de you."
           },
           "wrong": {
-            "title": "Na pergunta direta, have vem antes de you.",
-            "message": "Been baking continua junto depois do sujeito. Por isso: “How long have you been baking?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta direta, have vem antes de you."
           }
         },
         "context": "How long ___ been baking?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A month é uma duração. Por isso usamos for; since precisaria de um ponto de início, como last month. A frase fica assim: “He’s been working here for a month”"
+            "message": "Use for com uma duração: for a month."
           },
           "wrong": {
-            "title": "A month é uma duração.",
-            "message": "Por isso usamos for; since precisaria de um ponto de início, como last month. A frase fica assim: “He’s been working here for a month”"
+            "title": "Veja a regra.",
+            "message": "Use for com uma duração: for a month."
           }
         },
         "context": "He’s been working here since a month"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "I’ve finished painting apresenta o resultado no quarto. I’m still painting indica que o trabalho no corredor continua. Na outra frase, o mesmo contraste se aplica aos cômodos trocados."
+            "message": "Finished destaca o resultado; still painting indica uma ação que continua."
           },
           "wrong": {
-            "title": "I’ve finished painting apresenta o resultado no quarto.",
-            "message": "I’m still painting indica que o trabalho no corredor continua. Na outra frase, o mesmo contraste se aplica aos cômodos trocados."
+            "title": "Veja a regra.",
+            "message": "Finished destaca o resultado; still painting indica uma ação que continua."
           }
         },
         "context": "The bedroom walls are dry and ready. You’re halfway through painting the hall."

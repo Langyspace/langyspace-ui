@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aqui o to apresenta a finalidade de escrever. Depois dele, usamos o verbo básico let, não letting. Por isso: “I’m writing to let you know”"
+            "message": "Para indicar a finalidade, use to + verbo básico: to let."
           },
           "wrong": {
-            "title": "Aqui o to apresenta a finalidade de escrever.",
-            "message": "Depois dele, usamos o verbo básico let, não letting. Por isso: “I’m writing to let you know”"
+            "title": "Veja a regra.",
+            "message": "Para indicar a finalidade, use to + verbo básico: to let."
           }
         },
         "context": "I’m writing to ___ you know"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na construção let you know, know vem na forma básica. Não colocamos knowing depois da pessoa que recebe a informação. Por isso: “Just to let you know, the date has changed”"
+            "message": "Na construção let you know, know vem na forma básica."
           },
           "wrong": {
-            "title": "Na construção let you know, know vem na forma básica.",
-            "message": "Não colocamos knowing depois da pessoa que recebe a informação. Por isso: “Just to let you know, the date has changed”"
+            "title": "Veja a regra.",
+            "message": "Na construção let you know, know vem na forma básica."
           }
         },
         "context": "Just to let you knowing, the date has changed"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Whether deixa em aberto as respostas sim e não. Confirm that you can attend pede a confirmação de que a pessoa pode comparecer."
+            "message": "Whether deixa em aberto as respostas sim e não."
           },
           "wrong": {
-            "title": "Whether deixa em aberto as respostas sim e não.",
-            "message": "Confirm that you can attend pede a confirmação de que a pessoa pode comparecer."
+            "title": "Veja a regra.",
+            "message": "Whether deixa em aberto as respostas sim e não."
           }
         },
         "context": "You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance."
@@ -101,11 +101,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O primeiro to indica a finalidade: to let. Mas depois de let you, usamos know sem outro to. Por isso: “I’m writing to let you know about the change”"
+            "message": "O primeiro to indica a finalidade: to let."
           },
           "wrong": {
-            "title": "O primeiro to indica a finalidade: to let.",
-            "message": "Mas depois de let you, usamos know sem outro to. Por isso: “I’m writing to let you know about the change”"
+            "title": "Veja a regra.",
+            "message": "O primeiro to indica a finalidade: to let."
           }
         },
         "context": "I’m writing to let ___ know about the change"
@@ -127,11 +127,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Olhe para o núcleo do sujeito: quem mudou foram as datas. Mesmo com we agreed on no meio, dates continua plural e pede have changed. Por isso: “Quick update: the dates we agreed on have changed”"
+            "message": "O núcleo do sujeito é dates, no plural: use have changed."
           },
           "wrong": {
-            "title": "Olhe para o núcleo do sujeito: quem mudou foram as datas.",
-            "message": "Mesmo com we agreed on no meio, dates continua plural e pede have changed. Por isso: “Quick update: the dates we agreed on have changed”"
+            "title": "Veja a regra.",
+            "message": "O núcleo do sujeito é dates, no plural: use have changed."
           }
         },
         "context": "Quick update: the dates we agreed on have changed"
@@ -153,11 +153,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Você precisa de uma confirmação até o prazo de sexta. By marca esse limite; until indicaria algo que continua acontecendo até lá. Por isso: “Please confirm by Friday”"
+            "message": "Use by para o prazo final; until indicaria uma ação contínua até lá."
           },
           "wrong": {
-            "title": "Você precisa de uma confirmação até o prazo de sexta.",
-            "message": "By marca esse limite; until indicaria algo que continua acontecendo até lá. Por isso: “Please confirm by Friday”"
+            "title": "Veja a regra.",
+            "message": "Use by para o prazo final; until indicaria uma ação contínua até lá."
           }
         },
         "context": "You need one confirmation no later than Friday"

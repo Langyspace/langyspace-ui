@@ -1,7 +1,6 @@
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { alpha } from '../../foundations/theme/alpha'
-import { applicationPhone } from '../../foundations/layout/applicationPhone'
 import { Button } from '../Button/Button'
 import * as HeaderStyles from './QuizSessionHeader.styles'
 import * as PromptHeaderStyles from './QuizPromptHeader.styles'
@@ -29,10 +28,13 @@ export const Root = styled.section.withConfig({
   gap: ${theme.spacing[3]};
   margin: 0 auto;
   color: var(--quiz-ink);
-  ${({ $preview, $reviewing }) =>
+  ${({ $preview }) =>
     $preview &&
     css`
       gap: ${theme.spacing[1]};
+      max-height: 100%;
+      overflow-y: auto;
+      overscroll-behavior: contain;
       ${HeaderStyles.Header} {
         padding: ${theme.spacing[1]};
         gap: ${theme.spacing[2]};
@@ -79,19 +81,6 @@ export const Root = styled.section.withConfig({
           display: none;
         }
       }
-      ${
-        $reviewing &&
-        css`
-          ${PromptHeaderStyles.Root}, ${QuestionStyles.PromptLine} {
-            display: none;
-          }
-          @media (max-height: ${applicationPhone.compactScreenHeight}) {
-            ${Prompt}, ${Options} {
-              display: none;
-            }
-          }
-        `
-      }
     `}
 `
 export const Card = styled.div`
@@ -127,7 +116,7 @@ export const Action = styled.div`
   text-align: center;
   .hint {
     margin: 0;
-    color: var(--quiz-muted-2);
+    color: var(--quiz-muted);
     font-size: ${theme.typography.fontSize.xs};
   }
   .hint kbd {

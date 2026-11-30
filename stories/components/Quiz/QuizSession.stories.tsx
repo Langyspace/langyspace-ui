@@ -5,6 +5,7 @@ import { MobileFrame } from '../../../src/components/Device/MobileFrame'
 import { IconButton } from '../../../src/components/IconButton/IconButton'
 import { PracticeResultPanel } from '../../../src/components/PracticeResultPanel/PracticeResultPanel'
 import homework from '../../materials/Practice/lessons/a1-12.json'
+import a204 from '../../materials/Practice/lessons/a2-04.json'
 const meta = {
   component: QuizSession,
   title: 'Quiz/QuizSession',
@@ -71,9 +72,15 @@ export const Result: Story = {
   tags: ['visual-review'],
 }
 
-function HomeworkPreview() {
+function HomeworkPreview({
+  lesson = homework,
+  questionIndex = 0,
+}: {
+  lesson?: typeof homework
+  questionIndex?: number
+}) {
   const [selected, setSelected] = useState<string>()
-  const question = homework.first.questions[0]!
+  const question = lesson.first.questions[questionIndex]!
   const feedback = selected
     ? selected === question.correctOptionId
       ? question.feedback.correct
@@ -85,12 +92,13 @@ function HomeworkPreview() {
         presentation="preview"
         header={{
           ...meta.args.header,
-          name: homework.title,
+          name: lesson.title,
+          counter: `${questionIndex + 1}/${lesson.first.questions.length}`,
           onBack: () => setSelected(undefined),
         }}
         question={{
-          level: 'A1',
-          counter: 'Questão 1 de 6',
+          level: lesson.code.split('.')[0]!,
+          counter: `Questão ${questionIndex + 1} de ${lesson.first.questions.length}`,
           detail: 'Gramática',
           prompt: question.prompt,
           context: question.context,
@@ -146,6 +154,17 @@ export const HomeworkPhonePreview: Story = {
 }
 export const ShortHomeworkPhonePreview: Story = {
   ...HomeworkPhonePreview,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  tags: ['layout-boundary', 'visual-review'],
+}
+
+export const A204HomeworkReview: Story = {
+  render: () => <HomeworkPreview lesson={a204} questionIndex={2} />,
+  tags: ['visual-review'],
+}
+
+export const ShortA204HomeworkReview: Story = {
+  ...A204HomeworkReview,
   globals: { viewport: { value: 'mobile1', isRotated: false } },
   tags: ['layout-boundary', 'visual-review'],
 }
