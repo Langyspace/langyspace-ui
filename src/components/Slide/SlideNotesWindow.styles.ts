@@ -16,7 +16,7 @@ export const Root = styled.main.withConfig({
     max(${theme.spacing[4]}, env(safe-area-inset-left, 0px));
   display: flex;
   flex-direction: column;
-  @media (max-height: 340px) {
+  @media (max-height: ${theme.viewportHeights.xs}) {
     padding: ${theme.spacing[2]};
     gap: ${theme.spacing[1]};
   }
@@ -27,7 +27,7 @@ export const Root = styled.main.withConfig({
 `
 export const Editor = styled(NotesEditor)`
   min-height: ${theme.spacing[24]};
-  @media (max-height: 340px) {
+  @media (max-height: ${theme.viewportHeights.xs}) {
     min-height: ${theme.spacing[12]};
     padding: ${theme.spacing[2]};
   }
