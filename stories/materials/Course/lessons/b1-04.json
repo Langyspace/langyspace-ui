@@ -143,14 +143,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 1,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "Whose bag is this?",
+      "subject": "A backpack by the café table",
       "paragraphs": [
-        "Lost-property example: open backpack, charger, boarding pass with no readable date, black notebook with a silver star, red fish key ring. Do not read personal document details or infer the owner’s nationality or job. Reception handles collection."
+        "When two customers stood up to leave, they noticed a backpack under the table next to theirs. A boarding pass was sticking out of the front pocket. One customer thought the owner might be on the way to the airport. The other pointed out that they couldn’t see the date.",
+        "They took the bag to reception. Soon someone called and said, “I left a backpack with a charger inside.” Several bags at the desk had chargers. The receptionist could see a silver star on a black notebook and a small red fish on the key ring. She asked the caller to describe those two things before coming to collect the bag."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "Why couldn’t the customers tell if the owner was flying that day?",
+          "hint": "Think about what they could see on the boarding pass",
+          "answer": "They could see a boarding pass, but they couldn’t see its date."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "Why wasn’t the charger enough to identify the bag?",
+          "hint": "Look at the other bags at reception",
+          "answer": "Several bags at the desk had chargers inside."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "Which two details could the owner describe to reception?",
+          "hint": "Look for one detail on the notebook and one on the keys",
+          "answer": "The notebook had a silver star, and the key ring was a small red fish."
+        }
       ]
     },
     {
@@ -272,14 +293,6 @@
       "dialogueGroup": "b1-04.model"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Interpret the objects",
-      "instruction": "Look at the objects found at reception. Discuss possible owners with Teacher and explain your evidence",
-      "minutes": 3,
-      "eyebrow": "Discuss the situation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -353,6 +366,14 @@
       "correctIndex": 0
     },
     {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Interpret the objects",
+      "instruction": "Look at the objects found at reception. Discuss possible owners with Teacher and explain your evidence",
+      "minutes": 3,
+      "eyebrow": "Discuss the situation"
+    },
+    {
       "id": "s_choice_key",
       "kind": "image-choice",
       "choiceGroup": "b1-04.classroom",
@@ -387,44 +408,6 @@
         "Why did you take my coat?",
         "Did you leave a grey coat by the door?",
         "Are you sure it’s my coat?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_match",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Avoid assuming from location",
-      "instruction": "The chair is the only clue. Give a cautious deduction, then say what would make you more certain",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-match",
-        "alt": "An umbrella is leaning near a friend’s chair."
-      },
-      "options": [
-        "It must be theirs because I know the owner.",
-        "It can’t belong to anybody.",
-        "It could be theirs. It was by their chair."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_found",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Suggest the next check",
-      "instruction": "The two tags look different. Suggest a check that can confirm whose bag it is",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-found",
-        "alt": "Someone compares two luggage tags on a counter."
-      },
-      "options": [
-        "Two tags prove that the bag is yours.",
-        "Shall we check the tag numbers with reception?",
-        "I’m sure I know who left them here."
       ],
       "correctIndex": 1
     },
@@ -480,6 +463,44 @@
       "instruction": "Compare the caller’s description with the objects and recommend the next check",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_match",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Avoid assuming from location",
+      "instruction": "The chair is the only clue. Give a cautious deduction, then say what would make you more certain",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-match",
+        "alt": "An umbrella is leaning near a friend’s chair."
+      },
+      "options": [
+        "It must be theirs because I know the owner.",
+        "It can’t belong to anybody.",
+        "It could be theirs. It was by their chair."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_found",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Suggest the next check",
+      "instruction": "The two tags look different. Suggest a check that can confirm whose bag it is",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-found",
+        "alt": "Someone compares two luggage tags on a counter."
+      },
+      "options": [
+        "Two tags prove that the bag is yours.",
+        "Shall we check the tag numbers with reception?",
+        "I’m sure I know who left them here."
+      ],
+      "correctIndex": 1
     },
     {
       "id": "s_video102",

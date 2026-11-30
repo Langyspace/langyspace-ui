@@ -143,14 +143,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 1,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "There used to be a cinema here",
+      "subject": "A walk around the old neighbourhood",
       "paragraphs": [
-        "Fictional neighbourhood record: the corner cinema is now a pharmacy. The playground and its swings remain; new trees have been added. A former factory stands beside the square. The council has not yet confirmed its current use in this record."
+        "I almost walked into the pharmacy to buy a cinema ticket. The sign has changed, but I still remember the queue outside that same door on a Saturday. The tickets used to be cheap, so my friends and I went almost every week.",
+        "Across the street I recognised the old swings. There are new trees behind them, and now parents can wait in the shade. The factory beside the square is still standing. Someone told me it was a block of flats now, but the council hasn’t said what the building is used for."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "What used to be where the pharmacy is now?",
+          "hint": "Think about what the writer bought on Saturdays",
+          "answer": "There used to be a cinema on that corner."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "How has the playground changed?",
+          "hint": "Compare the swings with the trees",
+          "answer": "The old swings are still there, but new trees give people shade."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "Why is the writer unsure about the factory?",
+          "hint": "Who gave the writer that information?",
+          "answer": "Someone said it was flats, but the council hasn’t confirmed what it is used for."
+        }
       ]
     },
     {
@@ -272,38 +293,6 @@
       "dialogueGroup": "b1-02.model"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Compare your neighbourhoods",
-      "instruction": "Describe a neighbourhood you know. Ask your teacher what has changed where they live",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What did your neighbourhood use to be like?",
-          "cue": "Think of a shop, a park or a street. Say what has changed or stayed the same",
-          "hint": "There used to be a small shop near my house. Now it’s a café",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Has that changed anything you do?",
-          "cue": "Describe an old habit or one you still have",
-          "hint": "I used to buy bread there. Now I stop there for coffee",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Was it better before, or do you prefer it now?",
-          "cue": "Explain one preference and ask about a change where I live",
-          "hint": "I like having a café, but I miss the shop. What’s changed near you?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -377,6 +366,38 @@
       "correctIndex": 1
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Compare your neighbourhoods",
+      "instruction": "Describe a neighbourhood you know. Ask your teacher what has changed where they live",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "What did your neighbourhood use to be like?",
+          "cue": "Think of a shop, a park or a street. Say what has changed or stayed the same",
+          "hint": "There used to be a small shop near my house. Now it’s a café",
+          "answer": "One possible response"
+        },
+        {
+          "id": "1",
+          "prompt": "Has that changed anything you do?",
+          "cue": "Describe an old habit or one you still have",
+          "hint": "I used to buy bread there. Now I stop there for coffee",
+          "answer": "One possible response"
+        },
+        {
+          "id": "personal.follow-up94",
+          "prompt": "Was it better before, or do you prefer it now?",
+          "cue": "Explain one preference and ask about a change where I live",
+          "hint": "I like having a café, but I miss the shop. What’s changed near you?",
+          "answer": "One possible response"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_garden",
       "kind": "image-choice",
       "choiceGroup": "b1-02.classroom",
@@ -413,44 +434,6 @@
         "Did you shop here tomorrow?"
       ],
       "correctIndex": 0
-    },
-    {
-      "id": "s_choice_school",
-      "kind": "image-choice",
-      "choiceGroup": "b1-02.classroom",
-      "title": "Compare how you travelled",
-      "instruction": "The bus was your old routine. Explain what you do now, then ask about a change in travel",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-02-choice-school",
-        "alt": "A cyclist passes a stopped bus near a school."
-      },
-      "options": [
-        "I’m used to taking the bus now.",
-        "I used to take the bus, but now I cycle.",
-        "I’ll take the bus for the first time."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_memories",
-      "kind": "image-choice",
-      "choiceGroup": "b1-02.classroom",
-      "title": "Make a follow-up about an old meeting place",
-      "instruction": "The café closed years ago. Ask about the past habit, then tell your teacher a memory",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-02-choice-memories",
-        "alt": "An adult shows a faded photo of friends near a café."
-      },
-      "options": [
-        "What time will you go there tomorrow?",
-        "How much is a coffee there today?",
-        "Who did you use to meet there?"
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -504,6 +487,44 @@
       "instruction": "Explain the newly confirmed change. Use the message to update your response and agree on the next step",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_school",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Compare how you travelled",
+      "instruction": "The bus was your old routine. Explain what you do now, then ask about a change in travel",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-school",
+        "alt": "A cyclist passes a stopped bus near a school."
+      },
+      "options": [
+        "I’m used to taking the bus now.",
+        "I used to take the bus, but now I cycle.",
+        "I’ll take the bus for the first time."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_memories",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Make a follow-up about an old meeting place",
+      "instruction": "The café closed years ago. Ask about the past habit, then tell your teacher a memory",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-memories",
+        "alt": "An adult shows a faded photo of friends near a café."
+      },
+      "options": [
+        "What time will you go there tomorrow?",
+        "How much is a coffee there today?",
+        "Who did you use to meet there?"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

@@ -287,120 +287,6 @@
       "dialogueGroup": "c1-12.model"
     },
     {
-      "id": "s_choice_tradeoff",
-      "kind": "image-choice",
-      "choiceGroup": "c1-12.classroom",
-      "title": "Represent both viewpoints fairly",
-      "instruction": "Summarise both priorities before stating your own view",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-12-choice-tradeoff",
-        "alt": "A customer pays at a counter with both cash and card visible."
-      },
-      "options": [
-        "Cash customers simply dislike change.",
-        "Card payments can be convenient, while keeping cash helps some customers pay independently.",
-        "Card payments never make anything easier."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_outage",
-      "kind": "image-choice",
-      "choiceGroup": "c1-12.classroom",
-      "title": "Design a fallback",
-      "instruction": "The card network fails occasionally. Recommend a practical fallback and say how it would work",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-12-choice-outage",
-        "alt": "A shopper stands by an unlit payment terminal."
-      },
-      "options": [
-        "Keep a way to accept cash when the terminal goes down.",
-        "If the terminal stops, close the shop without a backup.",
-        "Everyone can always wait until the network is restored."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_access",
-      "kind": "image-choice",
-      "choiceGroup": "c1-12.classroom",
-      "title": "Test the policy against a missing case",
-      "instruction": "The draft policy assumes all customers can pay by card. Ask a question that tests that assumption",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-12-choice-access",
-        "alt": "A shopper counts notes at a market stand."
-      },
-      "options": [
-        "How would a customer with cash but no usable card make this purchase?",
-        "Anyone without a card could always pay online instead.",
-        "All customers already have working bank cards."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_security",
-      "kind": "image-choice",
-      "choiceGroup": "c1-12.classroom",
-      "title": "Keep a security claim proportionate",
-      "instruction": "The manager wants less cash handling. Present a benefit while leaving room for other considerations",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-12-choice-security",
-        "alt": "A shop worker locks a till after closing."
-      },
-      "options": [
-        "Card-only payments would eliminate every security risk.",
-        "Card-only payment could reduce how much cash staff handle. It has other risks to manage.",
-        "Handling cash is always equally risky for every shop."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_pilot",
-      "kind": "image-choice",
-      "choiceGroup": "c1-12.classroom",
-      "title": "Recommend a policy you can evaluate",
-      "instruction": "You want evidence about convenience and access. Propose a pilot with a backup and useful measures",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-12-choice-pilot",
-        "alt": "Two workers put up a plain information card at a till."
-      },
-      "options": [
-        "Change every shop at once and judge by the first day.",
-        "Ask only customers who already prefer card payments.",
-        "Try it in one location with a cash fallback, and count missed sales and payment delays."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_condition",
-      "kind": "image-choice",
-      "choiceGroup": "c1-12.classroom",
-      "title": "State when you would change your mind",
-      "instruction": "Say what evidence would change your recommendation, then ask your teacher what they’d measure",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-12-choice-condition",
-        "alt": "A shop manager compares two payment queues."
-      },
-      "options": [
-        "The first preference should stay forever regardless of results.",
-        "Any isolated complaint means every shop should be cash-only.",
-        "I’d revisit the policy if the trial showed people couldn’t pay even with the fallback."
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": "s_dialogue3",
       "kind": "dialogue",
       "title": "Practise the conversation",
@@ -460,12 +346,88 @@
       "dialogueGroup": "c1-12.model"
     },
     {
+      "id": "s_choice_tradeoff",
+      "kind": "image-choice",
+      "choiceGroup": "c1-12.classroom",
+      "title": "Represent both viewpoints fairly",
+      "instruction": "Summarise both priorities before stating your own view",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-12-choice-tradeoff",
+        "alt": "A customer pays at a counter with both cash and card visible."
+      },
+      "options": [
+        "Cash customers simply dislike change.",
+        "Card payments can be convenient, while keeping cash helps some customers pay independently.",
+        "Card payments never make anything easier."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_outage",
+      "kind": "image-choice",
+      "choiceGroup": "c1-12.classroom",
+      "title": "Design a fallback",
+      "instruction": "The card network fails occasionally. Recommend a practical fallback and say how it would work",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-12-choice-outage",
+        "alt": "A shopper stands by an unlit payment terminal."
+      },
+      "options": [
+        "Keep a way to accept cash when the terminal goes down.",
+        "If the terminal stops, close the shop without a backup.",
+        "Everyone can always wait until the network is restored."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_personal",
       "kind": "activity",
       "title": "Consider who may be excluded",
       "instruction": "Teacher manages the venue. You represent customers. Discuss digital payment and a usable fallback",
       "minutes": 2,
       "eyebrow": "Discuss the situation"
+    },
+    {
+      "id": "s_choice_access",
+      "kind": "image-choice",
+      "choiceGroup": "c1-12.classroom",
+      "title": "Test the policy against a missing case",
+      "instruction": "The draft policy assumes all customers can pay by card. Ask a question that tests that assumption",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-12-choice-access",
+        "alt": "A shopper counts notes at a market stand."
+      },
+      "options": [
+        "How would a customer with cash but no usable card make this purchase?",
+        "Anyone without a card could always pay online instead.",
+        "All customers already have working bank cards."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_security",
+      "kind": "image-choice",
+      "choiceGroup": "c1-12.classroom",
+      "title": "Keep a security claim proportionate",
+      "instruction": "The manager wants less cash handling. Present a benefit while leaving room for other considerations",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-12-choice-security",
+        "alt": "A shop worker locks a till after closing."
+      },
+      "options": [
+        "Card-only payments would eliminate every security risk.",
+        "Card-only payment could reduce how much cash staff handle. It has other risks to manage.",
+        "Handling cash is always equally risky for every shop."
+      ],
+      "correctIndex": 1
     },
     {
       "id": "s_mission",
@@ -519,6 +481,44 @@
       "instruction": "Use the experience you heard to propose a workable fallback, then test it against another customer’s needs",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_pilot",
+      "kind": "image-choice",
+      "choiceGroup": "c1-12.classroom",
+      "title": "Recommend a policy you can evaluate",
+      "instruction": "You want evidence about convenience and access. Propose a pilot with a backup and useful measures",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-12-choice-pilot",
+        "alt": "Two workers put up a plain information card at a till."
+      },
+      "options": [
+        "Change every shop at once and judge by the first day.",
+        "Ask only customers who already prefer card payments.",
+        "Try it in one location with a cash fallback, and count missed sales and payment delays."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_condition",
+      "kind": "image-choice",
+      "choiceGroup": "c1-12.classroom",
+      "title": "State when you would change your mind",
+      "instruction": "Say what evidence would change your recommendation, then ask your teacher what they’d measure",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-12-choice-condition",
+        "alt": "A shop manager compares two payment queues."
+      },
+      "options": [
+        "The first preference should stay forever regardless of results.",
+        "Any isolated complaint means every shop should be cash-only.",
+        "I’d revisit the policy if the trial showed people couldn’t pay even with the fallback."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

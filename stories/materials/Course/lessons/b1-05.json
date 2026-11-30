@@ -143,14 +143,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 1,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "He said he’d come on Thursday",
+      "subject": "A message about the leaking tap",
       "paragraphs": [
-        "Original repair message: “I’ll come on Thursday at ten. Please leave a spare key at reception. The repair should take about an hour, but I need to see the tap first.” Pass on the details; do not assume the repair is guaranteed to finish within an hour."
+        "When I got home, there was a message from the plumber. “I’ll come on Thursday at ten,” he said. “Please leave a spare key at reception so I can get in if you’re out.” I wrote the time down because the building manager needed to know when to expect him.",
+        "The manager asked whether the kitchen would be free at eleven. The plumber had said the repair should take about an hour, but he needed to see the tap first. I passed that on and asked the manager to make sure someone would be at reception at ten."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "When does the plumber plan to arrive?",
+          "hint": "Look for the day and the time",
+          "answer": "He plans to arrive on Thursday at ten."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "What will let the plumber into the flat if the writer is out?",
+          "hint": "Think about the arrangement at reception",
+          "answer": "He can collect a spare key from reception."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "Why can’t the writer promise the kitchen will be free at eleven?",
+          "hint": "What does the plumber need to do first?",
+          "answer": "An hour is an estimate. The plumber needs to see the tap before he knows how long the repair will take."
+        }
       ]
     },
     {
@@ -272,14 +293,6 @@
       "dialogueGroup": "b1-05.model"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Pass on a message",
-      "instruction": "Pass the repair worker’s message to Teacher, your housemate. Check the appointment and spare-key request",
-      "minutes": 3,
-      "eyebrow": "Discuss the situation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -353,6 +366,14 @@
       "correctIndex": 0
     },
     {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Pass on a message",
+      "instruction": "Pass the repair worker’s message to Teacher, your housemate. Check the appointment and spare-key request",
+      "minutes": 3,
+      "eyebrow": "Discuss the situation"
+    },
+    {
       "id": "s_choice_early",
       "kind": "image-choice",
       "choiceGroup": "b1-05.classroom",
@@ -389,44 +410,6 @@
         "She asked if I’d waited there."
       ],
       "correctIndex": 1
-    },
-    {
-      "id": "s_choice_price",
-      "kind": "image-choice",
-      "choiceGroup": "b1-05.classroom",
-      "title": "Clarify a misunderstood number",
-      "instruction": "The seller said “fifteen” and your teacher heard “fifty”. Correct them, then swap roles",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-05-choice-price",
-        "alt": "A buyer checks a plain receipt at a counter."
-      },
-      "options": [
-        "He said it was fifteen, not fifty.",
-        "He asked me to pay fifty.",
-        "He agreed it was fifty."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_day",
-      "kind": "image-choice",
-      "choiceGroup": "b1-05.classroom",
-      "title": "Ask what someone actually said",
-      "instruction": "You hear two different days for the visit. Ask for clarification, then confirm what to pass on",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-05-choice-day",
-        "alt": "Two coworkers compare different plans."
-      },
-      "options": [
-        "Where are you having lunch today?",
-        "Did you tell him I was angry?",
-        "Did she say Tuesday or Thursday?"
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -480,6 +463,44 @@
       "instruction": "Relay the updated message. Pass on the updated message and replace the earlier booking",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_price",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Clarify a misunderstood number",
+      "instruction": "The seller said “fifteen” and your teacher heard “fifty”. Correct them, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-price",
+        "alt": "A buyer checks a plain receipt at a counter."
+      },
+      "options": [
+        "He said it was fifteen, not fifty.",
+        "He asked me to pay fifty.",
+        "He agreed it was fifty."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_day",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Ask what someone actually said",
+      "instruction": "You hear two different days for the visit. Ask for clarification, then confirm what to pass on",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-day",
+        "alt": "Two coworkers compare different plans."
+      },
+      "options": [
+        "Where are you having lunch today?",
+        "Did you tell him I was angry?",
+        "Did she say Tuesday or Thursday?"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

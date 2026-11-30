@@ -259,38 +259,6 @@
       "dialogueGroup": "a2-02.model"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Describe what happened",
-      "instruction": "Tell me about your weekend, even if you stayed home. Then ask about mine",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What did you do last weekend?",
-          "cue": "Describe two activities in order",
-          "hint": "First I … Then I …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "How was it?",
-          "cue": "Give your opinion and add one detail",
-          "hint": "It was … because …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Were you on your own or with someone?",
-          "cue": "Say who was there, then ask about my weekend",
-          "hint": "I was on my own / I was with a friend. How was your weekend?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -364,6 +332,38 @@
       "correctIndex": 1
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Describe what happened",
+      "instruction": "Tell me about your weekend, even if you stayed home. Then ask about mine",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "What did you do last weekend?",
+          "cue": "Describe two activities in order",
+          "hint": "First I … Then I …",
+          "answer": "One possible response"
+        },
+        {
+          "id": "1",
+          "prompt": "How was it?",
+          "cue": "Give your opinion and add one detail",
+          "hint": "It was … because …",
+          "answer": "One possible response"
+        },
+        {
+          "id": "personal.follow-up94",
+          "prompt": "Were you on your own or with someone?",
+          "cue": "Say who was there, then ask about my weekend",
+          "hint": "I was on my own / I was with a friend. How was your weekend?",
+          "answer": "One possible response"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_miss",
       "kind": "image-choice",
       "choiceGroup": "a2-02.classroom",
@@ -400,44 +400,6 @@
         "Do you win every day?"
       ],
       "correctIndex": 0
-    },
-    {
-      "id": "s_choice_time",
-      "kind": "image-choice",
-      "choiceGroup": "a2-02.classroom",
-      "title": "Check an event time",
-      "instruction": "The show was yesterday. Ask when it started, then ask about a real event",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-02-choice-time",
-        "alt": "A guest arrives outside a theatre after dark."
-      },
-      "options": [
-        "What time does it start tomorrow?",
-        "What time did the show start?",
-        "How often do you go to shows?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_stay",
-      "kind": "image-choice",
-      "choiceGroup": "a2-02.classroom",
-      "title": "Explain a quiet weekend",
-      "instruction": "Your teacher asks what you did when it rained. Reply, then ask back",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-02-choice-stay",
-        "alt": "A woman sits reading at home with rain outside."
-      },
-      "options": [
-        "I went out all weekend.",
-        "I visit friends every Saturday.",
-        "I stayed home and read."
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -499,6 +461,44 @@
       "instruction": "Ask about the change. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "Check an event time",
+      "instruction": "The show was yesterday. Ask when it started, then ask about a real event",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-time",
+        "alt": "A guest arrives outside a theatre after dark."
+      },
+      "options": [
+        "What time does it start tomorrow?",
+        "What time did the show start?",
+        "How often do you go to shows?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_stay",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "Explain a quiet weekend",
+      "instruction": "Your teacher asks what you did when it rained. Reply, then ask back",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-stay",
+        "alt": "A woman sits reading at home with rain outside."
+      },
+      "options": [
+        "I went out all weekend.",
+        "I visit friends every Saturday.",
+        "I stayed home and read."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

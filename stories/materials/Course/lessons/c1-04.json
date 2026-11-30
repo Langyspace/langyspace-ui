@@ -346,14 +346,6 @@
       "dialogueGroup": "c1-04.model"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Raise a difficult issue",
-      "instruction": "You need quiet to work. Teacher needs late family calls. Discuss an arrangement that respects both needs",
-      "minutes": 2,
-      "eyebrow": "Discuss the situation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -427,6 +419,14 @@
       "correctIndex": 2
     },
     {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Raise a difficult issue",
+      "instruction": "You need quiet to work. Teacher needs late family calls. Discuss an arrangement that respects both needs",
+      "minutes": 2,
+      "eyebrow": "Discuss the situation"
+    },
+    {
       "id": "s_choice_work",
       "kind": "image-choice",
       "choiceGroup": "c1-04.classroom",
@@ -463,44 +463,6 @@
         "I’d rather not tell you anything it’s important to know."
       ],
       "correctIndex": 1
-    },
-    {
-      "id": "s_choice_response",
-      "kind": "image-choice",
-      "choiceGroup": "c1-04.classroom",
-      "title": "Ask what arrangement would work for both",
-      "instruction": "One person needs fresh air and the other needs quiet overnight. Offer a compromise",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-04-choice-response",
-        "alt": "Two flatmates discuss shared space near a window."
-      },
-      "options": [
-        "Would it help if we opened it before ten and closed it at bedtime?",
-        "I want my way, and we’ll discuss your concerns later.",
-        "It seems obvious what we should do."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_review",
-      "kind": "image-choice",
-      "choiceGroup": "c1-04.classroom",
-      "title": "Check that the agreement is understood",
-      "instruction": "You agreed to a weekday trial. Confirm the scope and review date, then swap roles",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-04-choice-review",
-        "alt": "Someone gestures at a simple weekly schedule."
-      },
-      "options": [
-        "We both agree that this can never change.",
-        "I’ll assume you’ll remember what I meant.",
-        "So we’ll use this arrangement on weekdays and revisit it on Sunday?"
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -570,6 +532,44 @@
       "instruction": "Test whether the offer protects both needs, confirm the urgent-call exception and agree how to review it",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_response",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "Ask what arrangement would work for both",
+      "instruction": "One person needs fresh air and the other needs quiet overnight. Offer a compromise",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-response",
+        "alt": "Two flatmates discuss shared space near a window."
+      },
+      "options": [
+        "Would it help if we opened it before ten and closed it at bedtime?",
+        "I want my way, and we’ll discuss your concerns later.",
+        "It seems obvious what we should do."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_review",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "Check that the agreement is understood",
+      "instruction": "You agreed to a weekday trial. Confirm the scope and review date, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-review",
+        "alt": "Someone gestures at a simple weekly schedule."
+      },
+      "options": [
+        "We both agree that this can never change.",
+        "I’ll assume you’ll remember what I meant.",
+        "So we’ll use this arrangement on weekdays and revisit it on Sunday?"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

@@ -213,35 +213,6 @@
       ]
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Talk about yourself",
-      "instruction": "Compare a usual morning with today. Ask me about my day too",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What do you usually do in the morning?",
-          "cue": "Describe a habit and ask about your teacher’s routine",
-          "hint": "I usually … What do you usually do?"
-        },
-        {
-          "id": "1",
-          "prompt": "Is today a normal day for you?",
-          "cue": "Say what’s the same or different",
-          "hint": "Yes, I’m working as usual / I usually work, but today I’m studying"
-        },
-        {
-          "id": "routine.questions.3",
-          "prompt": "What are you doing right now?",
-          "cue": "Say what you’re doing and ask about me",
-          "hint": "I’m practising English. What are you doing after class?"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -315,6 +286,35 @@
       "correctIndex": 1
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Talk about yourself",
+      "instruction": "Compare a usual morning with today. Ask me about my day too",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "What do you usually do in the morning?",
+          "cue": "Describe a habit and ask about your teacher’s routine",
+          "hint": "I usually … What do you usually do?"
+        },
+        {
+          "id": "1",
+          "prompt": "Is today a normal day for you?",
+          "cue": "Say what’s the same or different",
+          "hint": "Yes, I’m working as usual / I usually work, but today I’m studying"
+        },
+        {
+          "id": "routine.questions.3",
+          "prompt": "What are you doing right now?",
+          "cue": "Say what you’re doing and ask about me",
+          "hint": "I’m practising English. What are you doing after class?"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_cook",
       "kind": "image-choice",
       "choiceGroup": "a2-01.classroom",
@@ -351,44 +351,6 @@
         "How often do you take the train?"
       ],
       "correctIndex": 0
-    },
-    {
-      "id": "s_choice_meet",
-      "kind": "image-choice",
-      "choiceGroup": "a2-01.classroom",
-      "title": "Explain a short-term change",
-      "instruction": "You usually meet in person. Explain today’s change, then ask your teacher how they join calls",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-01-choice-meet",
-        "alt": "A woman in a café uses a laptop and headphones."
-      },
-      "options": [
-        "I’m meeting him at his office now.",
-        "I’m joining the meeting from a café today.",
-        "I have all my meetings in this office."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_break",
-      "kind": "image-choice",
-      "choiceGroup": "a2-01.classroom",
-      "title": "Ask a routine follow-up",
-      "instruction": "Ask if this is a routine. Then answer the same question about your own day",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-01-choice-break",
-        "alt": "A worker eats fruit at a desk."
-      },
-      "options": [
-        "Are you having lunch now?",
-        "Do you work at this desk today?",
-        "Do you usually eat lunch at your desk?"
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_gap99",
@@ -543,6 +505,44 @@
       "instruction": "Ask about Anna’s family. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_meet",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Explain a short-term change",
+      "instruction": "You usually meet in person. Explain today’s change, then ask your teacher how they join calls",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-meet",
+        "alt": "A woman in a café uses a laptop and headphones."
+      },
+      "options": [
+        "I’m meeting him at his office now.",
+        "I’m joining the meeting from a café today.",
+        "I have all my meetings in this office."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_break",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Ask a routine follow-up",
+      "instruction": "Ask if this is a routine. Then answer the same question about your own day",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-break",
+        "alt": "A worker eats fruit at a desk."
+      },
+      "options": [
+        "Are you having lunch now?",
+        "Do you work at this desk today?",
+        "Do you usually eat lunch at your desk?"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

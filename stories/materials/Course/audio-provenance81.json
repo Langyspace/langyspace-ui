@@ -15712,10 +15712,10 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "DOiWoPxi5CLk8mJ9IyIJ",
-      "synthesisInput": "the queue",
+      "requestId": "Ling6HsJQGWsr0ZZEWOp",
+      "synthesisInput": "The queue.",
       "requestBody": {
-        "text": "the queue",
+        "text": "The queue.",
         "model_id": "eleven_multilingual_v2",
         "voice_settings": {
           "stability": 0.5,
@@ -15725,16 +15725,16 @@
           "speed": 0.92
         }
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset",
       "providerHeaders": {
-        "request-id": "DOiWoPxi5CLk8mJ9IyIJ",
+        "request-id": "Ling6HsJQGWsr0ZZEWOp",
         "character-cost": "4",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "7db15e349215ddb7e3844874d2f2d94d227f37044bfb206fab46434b900bbea0",
-      "bytes": 33061,
-      "durationSeconds": 1.996916
+      "sha256": "787bfe8218d91f8be4f159984c7bbd0505e71568eb2c38d6b961f768dbe38902",
+      "bytes": 21776,
+      "durationSeconds": 1.300317
     },
     {
       "material": "Course",
@@ -17770,10 +17770,10 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "OBhd9lpZz0Y2ZJ4DoQ6m",
-      "synthesisInput": "Yes. He said he'd come on Thursday at ten.",
+      "requestId": "LODSKvbxEn9USCqfOQnt",
+      "synthesisInput": "Yes, he said he’d come on Thursday at ten.",
       "requestBody": {
-        "text": "Yes. He said he'd come on Thursday at ten.",
+        "text": "Yes, he said he’d come on Thursday at ten.",
         "model_id": "eleven_multilingual_v2",
         "voice_settings": {
           "stability": 0.5,
@@ -17781,18 +17781,19 @@
           "style": 0.1,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 325871
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset",
       "providerHeaders": {
-        "request-id": "OBhd9lpZz0Y2ZJ4DoQ6m",
+        "request-id": "LODSKvbxEn9USCqfOQnt",
         "character-cost": "17",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "38a18265fc657d8506192e7b484e0dd2a26cb3c0b74b38a4dad9dfa2006511aa",
-      "bytes": 39749,
-      "durationSeconds": 2.414875
+      "sha256": "5a8e7c8b2f61589043b95ae48619b90a733a7c6669c024887658242905404ace",
+      "bytes": 36823,
+      "durationSeconds": 2.229116
     },
     {
       "material": "Course",
@@ -21550,7 +21551,7 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "mnESyudrg7xaqEtHSQ2i",
+      "requestId": "CXU4XsCyED0dZN5ffUY8",
       "synthesisInput": "Not yet. A similar bike was seen nearby, but nobody has checked the number.",
       "requestBody": {
         "text": "Not yet. A similar bike was seen nearby, but nobody has checked the number.",
@@ -21561,18 +21562,19 @@
           "style": 0.1,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 325871
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset",
       "providerHeaders": {
-        "request-id": "mnESyudrg7xaqEtHSQ2i",
+        "request-id": "CXU4XsCyED0dZN5ffUY8",
         "character-cost": "30",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "07530e13cd8faebca89d7b5cbe985c20d08f28522b51d90fd1d7f860724a69ab",
-      "bytes": 77783,
-      "durationSeconds": 4.783311
+      "sha256": "a829af5ef73b414bff11bc86e2815d4da79087349d358f97e87d3ca73f72a392",
+      "bytes": 70260,
+      "durationSeconds": 4.318912
     },
     {
       "material": "Course",
@@ -52658,29 +52660,29 @@
       "provider": "elevenlabs",
       "voiceId": "Nhs7eitvQWFTQBsf0yiT",
       "requestId": null,
-      "sourceRequestIds": ["DOiWoPxi5CLk8mJ9IyIJ", "P0MZsUE8GmefkmZmaVsr"],
+      "sourceRequestIds": ["Ling6HsJQGWsr0ZZEWOp", "P0MZsUE8GmefkmZmaVsr"],
       "sources": [
         {
-          "leadingQuietFrames": 0,
+          "leadingQuietFrames": 441,
           "trailingQuietFrames": 2646,
           "trimStartFrames": 0,
-          "trimEndFrames": 5778,
-          "sourceSha256": "7db15e349215ddb7e3844874d2f2d94d227f37044bfb206fab46434b900bbea0"
+          "trimEndFrames": 12803,
+          "sourceSha256": "787bfe8218d91f8be4f159984c7bbd0505e71568eb2c38d6b961f768dbe38902"
         },
         {
-          "leadingQuietFrames": 1540,
+          "leadingQuietFrames": 2205,
           "trailingQuietFrames": 2646,
           "trimStartFrames": 0,
-          "trimEndFrames": 10774,
+          "trimEndFrames": 11651,
           "sourceSha256": "7f6660d8b046e24d5917a5cfada0b43b0dcd22c031d71be600a40f1f656afcb9"
         }
       ],
-      "insertedSilenceFrames": 11249,
+      "insertedSilenceFrames": 10584,
       "boundaryQuietMilliseconds": 350.0,
       "phonemeInteriorsModified": false,
-      "sha256": "2265d3f55af750788f794eb88370813513f07c835bea219560675f19d02adafa",
-      "bytes": 71932,
-      "durationSeconds": 4.430862
+      "sha256": "28642c604d59bea0e166f75548a3de41de50662aa04ad34552bfd0990ab2b089",
+      "bytes": 57721,
+      "durationSeconds": 3.54
     },
     {
       "material": "Course",

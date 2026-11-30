@@ -162,14 +162,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 2,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "Dead phone, no charger",
+      "subject": "The café with no free sockets",
       "paragraphs": [
-        "New York episode: phone died at 4 pm after use as a map; charger at hotel; dinner planned for 7 pm; doorman suggested café, no free outlets; waited twenty minutes; a woman lent a power bank; Ana had a cable and arrived by taxi at 8 pm. Do not infer that Kim was the stranger who helped."
+        "By four that afternoon I’d been using my phone as a map for hours. When it died, my charger was back at the hotel and I was supposed to meet a friend for dinner at seven. A doorman pointed me towards a café where I might be able to charge it.",
+        "Every socket in the café was in use. After I’d waited twenty minutes, a woman at the next table offered me her power bank. Luckily, I had a cable in my bag. I could finally check the address and take a taxi. By the time I reached the restaurant, it was eight."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "Why did the doorman suggest the café?",
+          "hint": "Think about what the phone needed",
+          "answer": "He thought the traveller might find somewhere to charge the phone there."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "What did the traveller already have that made the woman’s offer useful?",
+          "hint": "The woman lent only part of what was needed",
+          "answer": "The traveller had a cable to connect the phone to the power bank."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "How late was the traveller for dinner?",
+          "hint": "Compare the arrangement with the arrival",
+          "answer": "Dinner was arranged for seven and the traveller arrived at eight, one hour late."
+        }
       ]
     },
     {
@@ -350,14 +371,6 @@
       "dialogueGroup": "new-york-story"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Reconstruct the evening",
-      "instruction": "Use Ana’s timeline to explain to Teacher why she arrived late for dinner and how she got there",
-      "minutes": 2,
-      "eyebrow": "Discuss the situation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -437,6 +450,14 @@
       "correctIndex": 2
     },
     {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Reconstruct the evening",
+      "instruction": "Use Ana’s timeline to explain to Teacher why she arrived late for dinner and how she got there",
+      "minutes": 2,
+      "eyebrow": "Discuss the situation"
+    },
+    {
       "id": "s_choice_ask",
       "kind": "image-choice",
       "choiceGroup": "b2-01.classroom",
@@ -473,44 +494,6 @@
         "The bus had been waiting forty minutes before I stopped."
       ],
       "correctIndex": 1
-    },
-    {
-      "id": "s_choice_help",
-      "kind": "image-choice",
-      "choiceGroup": "b2-01.classroom",
-      "title": "Give the scene and then the event",
-      "instruction": "The other passenger helped. Tell the turning point and ask how your teacher would react",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-01-choice-help",
-        "alt": "A passenger offers a spare cable to another."
-      },
-      "options": [
-        "I offered a cable after my phone had charged.",
-        "A passenger saw me looking for a socket and offered me a cable.",
-        "I’d offered a cable before I’d even noticed my phone was dead."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_end",
-      "kind": "image-choice",
-      "choiceGroup": "b2-01.classroom",
-      "title": "Connect the story to a lesson",
-      "instruction": "You arrived late and changed a habit. End the story, then ask about a habit learned the hard way",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-01-choice-end",
-        "alt": "A traveller arrives safely with a phone and suitcase."
-      },
-      "options": [
-        "I’d brought a spare cable, so I never had a problem.",
-        "I didn’t get there and decided to ignore the issue.",
-        "I got there in the end. Since then, I’ve carried a spare cable."
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_gap99",
@@ -649,6 +632,44 @@
       "instruction": "Add the missing viewpoint. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_help",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Give the scene and then the event",
+      "instruction": "The other passenger helped. Tell the turning point and ask how your teacher would react",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-help",
+        "alt": "A passenger offers a spare cable to another."
+      },
+      "options": [
+        "I offered a cable after my phone had charged.",
+        "A passenger saw me looking for a socket and offered me a cable.",
+        "I’d offered a cable before I’d even noticed my phone was dead."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_end",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Connect the story to a lesson",
+      "instruction": "You arrived late and changed a habit. End the story, then ask about a habit learned the hard way",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-end",
+        "alt": "A traveller arrives safely with a phone and suitcase."
+      },
+      "options": [
+        "I’d brought a spare cable, so I never had a problem.",
+        "I didn’t get there and decided to ignore the issue.",
+        "I got there in the end. Since then, I’ve carried a spare cable."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

@@ -247,38 +247,6 @@
       "dialogueGroup": "a2-03.model"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Describe what happened",
-      "instruction": "Imagine you’re late to meet me. It started raining on the way",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What were you doing when it started to rain?",
-          "cue": "Say what you were doing when the rain started",
-          "hint": "I was walking to the bus stop when it started to rain",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Why were you late?",
-          "cue": "Apologise and explain the delay",
-          "hint": "Sorry I’m late. I missed the bus",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What happened next?",
-          "cue": "Finish your story and ask about my trip here",
-          "hint": "I took the next bus. How did you get here?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -352,6 +320,38 @@
       "correctIndex": 1
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Describe what happened",
+      "instruction": "Imagine you’re late to meet me. It started raining on the way",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "What were you doing when it started to rain?",
+          "cue": "Say what you were doing when the rain started",
+          "hint": "I was walking to the bus stop when it started to rain",
+          "answer": "One possible response"
+        },
+        {
+          "id": "1",
+          "prompt": "Why were you late?",
+          "cue": "Apologise and explain the delay",
+          "hint": "Sorry I’m late. I missed the bus",
+          "answer": "One possible response"
+        },
+        {
+          "id": "personal.follow-up94",
+          "prompt": "What happened next?",
+          "cue": "Finish your story and ask about my trip here",
+          "hint": "I took the next bus. How did you get here?",
+          "answer": "One possible response"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_spill",
       "kind": "image-choice",
       "choiceGroup": "a2-03.classroom",
@@ -388,44 +388,6 @@
         "I’m leaving early because it’s open."
       ],
       "correctIndex": 0
-    },
-    {
-      "id": "s_choice_fix",
-      "kind": "image-choice",
-      "choiceGroup": "a2-03.classroom",
-      "title": "Clarify the order of events",
-      "instruction": "You were already walking home. Tell what happened, then say what you did next",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-03-choice-fix",
-        "alt": "A woman carrying a bag stops when its handle breaks."
-      },
-      "options": [
-        "I bought a bag when I was walking home.",
-        "I was walking home when my bag broke.",
-        "I was breaking my bag when I got home."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_eta",
-      "kind": "image-choice",
-      "choiceGroup": "a2-03.classroom",
-      "title": "Give an arrival update",
-      "instruction": "You’ve caught the bus. Give your teacher a useful update, then answer as the person waiting",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-03-choice-eta",
-        "alt": "Someone messages from a bus seat."
-      },
-      "options": [
-        "I missed the bus yesterday.",
-        "You can take the next one.",
-        "I’m on the bus now. I’ll be there in ten minutes."
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -487,6 +449,44 @@
       "instruction": "Update the lunch plan. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_fix",
+      "kind": "image-choice",
+      "choiceGroup": "a2-03.classroom",
+      "title": "Clarify the order of events",
+      "instruction": "You were already walking home. Tell what happened, then say what you did next",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-03-choice-fix",
+        "alt": "A woman carrying a bag stops when its handle breaks."
+      },
+      "options": [
+        "I bought a bag when I was walking home.",
+        "I was walking home when my bag broke.",
+        "I was breaking my bag when I got home."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_eta",
+      "kind": "image-choice",
+      "choiceGroup": "a2-03.classroom",
+      "title": "Give an arrival update",
+      "instruction": "You’ve caught the bus. Give your teacher a useful update, then answer as the person waiting",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-03-choice-eta",
+        "alt": "Someone messages from a bus seat."
+      },
+      "options": [
+        "I missed the bus yesterday.",
+        "You can take the next one.",
+        "I’m on the bus now. I’ll be there in ten minutes."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

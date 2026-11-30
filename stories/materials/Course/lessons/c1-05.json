@@ -346,14 +346,6 @@
       "dialogueGroup": "c1-05.model"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Tell the story of the missing scarf",
-      "instruction": "You are the traveller. Use the café and train timeline to tell Teacher how you found your missing scarf",
-      "minutes": 2,
-      "eyebrow": "Discuss the situation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -427,6 +419,14 @@
       "correctIndex": 2
     },
     {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Tell the story of the missing scarf",
+      "instruction": "You are the traveller. Use the café and train timeline to tell Teacher how you found your missing scarf",
+      "minutes": 2,
+      "eyebrow": "Discuss the situation"
+    },
+    {
       "id": "s_choice_only",
       "kind": "image-choice",
       "choiceGroup": "c1-05.classroom",
@@ -463,44 +463,6 @@
         "I saw the ending coming and immediately solved it."
       ],
       "correctIndex": 0
-    },
-    {
-      "id": "s_choice_time",
-      "kind": "image-choice",
-      "choiceGroup": "c1-05.classroom",
-      "title": "Make the near-immediate sequence clear",
-      "instruction": "The train moved almost as soon as you sat. Mark the quick sequence, then add your reaction",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-05-choice-time",
-        "alt": "A passenger sits down as a train begins to move."
-      },
-      "options": [
-        "The train left much earlier than I expected and I stayed home.",
-        "No sooner had I sat down than the train pulled away.",
-        "No sooner I sat down when yesterday the train had left."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_payoff",
-      "kind": "image-choice",
-      "choiceGroup": "c1-05.classroom",
-      "title": "Resolve the story with a concrete detail",
-      "instruction": "End the story with the detail that explains the mix-up, then tell it from the other person’s perspective",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-05-choice-payoff",
-        "alt": "Two travellers reunite with matching bags at a desk."
-      },
-      "options": [
-        "Then a lot of other things happened somewhere.",
-        "That was when I bought a bag and forgot the story.",
-        "We met at lost property and discovered we’d each taken the other’s bag."
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -558,6 +520,44 @@
       "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
       "minutes": 4,
       "eyebrow": "Reading comprehension"
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Make the near-immediate sequence clear",
+      "instruction": "The train moved almost as soon as you sat. Mark the quick sequence, then add your reaction",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-time",
+        "alt": "A passenger sits down as a train begins to move."
+      },
+      "options": [
+        "The train left much earlier than I expected and I stayed home.",
+        "No sooner had I sat down than the train pulled away.",
+        "No sooner I sat down when yesterday the train had left."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_payoff",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Resolve the story with a concrete detail",
+      "instruction": "End the story with the detail that explains the mix-up, then tell it from the other person’s perspective",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-payoff",
+        "alt": "Two travellers reunite with matching bags at a desk."
+      },
+      "options": [
+        "Then a lot of other things happened somewhere.",
+        "That was when I bought a bag and forgot the story.",
+        "We met at lost property and discovered we’d each taken the other’s bag."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

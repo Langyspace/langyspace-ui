@@ -1,3 +1,4 @@
+import { ArticleReadingSlide } from './ArticleReadingSlide'
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
 import {
   withLessonOpeningPages,
@@ -644,11 +645,20 @@ export function ReviewedLesson({
                   ? page.lines.map(recordingLine)
                   : page.titleAudio
               const playing = lines?.some((x) => x.id === speech.playingId)
+              const pairedReading =
+                /^B[12]\./.test(code) &&
+                page.kind === 'source' &&
+                page.presentation === 'article' &&
+                Boolean(page.questions?.length)
+              const Page = pairedReading ? ArticleReadingSlide : SlidePage
               return {
                 id: page.id,
                 label: `${page.eyebrow} · ${page.title}`,
                 content: (
-                  <SlidePage
+                  <Page
+                    {...(pairedReading
+                      ? { readingActive: pageId === page.id }
+                      : {})}
                     layout={page.kind === 'homework' ? 'split' : 'stacked'}
                     title={page.title}
                     questions={
@@ -754,7 +764,7 @@ export function ReviewedLesson({
                           : undefined
                       }
                     />
-                  </SlidePage>
+                  </Page>
                 ),
               }
             })

@@ -259,38 +259,6 @@
       "dialogueGroup": "a2-04.model"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Make plans together",
-      "instruction": "Invite each other to the food festival. Agree on a day, time and meeting place",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Are you doing anything on Saturday?",
-          "cue": "Describe a plan or say you are free",
-          "hint": "I’m … on Saturday / I’m free on …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Would you like to go to the food festival together?",
-          "cue": "Accept or offer another day",
-          "hint": "I’d love to / I can’t on Saturday. How about Sunday?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Where shall we meet?",
-          "cue": "Agree on a meeting point and check the time",
-          "hint": "Let’s meet at … Does … work for you?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -364,6 +332,38 @@
       "correctIndex": 1
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Make plans together",
+      "instruction": "Invite each other to the food festival. Agree on a day, time and meeting place",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "Are you doing anything on Saturday?",
+          "cue": "Describe a plan or say you are free",
+          "hint": "I’m … on Saturday / I’m free on …",
+          "answer": "One possible response"
+        },
+        {
+          "id": "1",
+          "prompt": "Would you like to go to the food festival together?",
+          "cue": "Accept or offer another day",
+          "hint": "I’d love to / I can’t on Saturday. How about Sunday?",
+          "answer": "One possible response"
+        },
+        {
+          "id": "personal.follow-up94",
+          "prompt": "Where shall we meet?",
+          "cue": "Agree on a meeting point and check the time",
+          "hint": "Let’s meet at … Does … work for you?",
+          "answer": "One possible response"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_sunday",
       "kind": "image-choice",
       "choiceGroup": "a2-04.classroom",
@@ -400,44 +400,6 @@
         "We ate there at seven yesterday."
       ],
       "correctIndex": 0
-    },
-    {
-      "id": "s_choice_early",
-      "kind": "image-choice",
-      "choiceGroup": "a2-04.classroom",
-      "title": "Change the time",
-      "instruction": "You’re working until seven. Move your plan later, then have your teacher confirm a time",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-04-choice-early",
-        "alt": "A person closes a laptop in late-afternoon light."
-      },
-      "options": [
-        "Can we meet a little earlier?",
-        "Can we meet after eight instead?",
-        "Can we cancel next week?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_where",
-      "kind": "image-choice",
-      "choiceGroup": "a2-04.classroom",
-      "title": "Agree a place",
-      "instruction": "You’ve fixed the time. Suggest where to meet, then ask for directions",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-04-choice-where",
-        "alt": "Two adults look at a café across the street."
-      },
-      "options": [
-        "I met you outside the café yesterday.",
-        "I’m at home all day.",
-        "Let’s meet outside the café."
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -492,6 +454,44 @@
       "instruction": "Confirm or suggest an alternative. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_early",
+      "kind": "image-choice",
+      "choiceGroup": "a2-04.classroom",
+      "title": "Change the time",
+      "instruction": "You’re working until seven. Move your plan later, then have your teacher confirm a time",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-04-choice-early",
+        "alt": "A person closes a laptop in late-afternoon light."
+      },
+      "options": [
+        "Can we meet a little earlier?",
+        "Can we meet after eight instead?",
+        "Can we cancel next week?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_where",
+      "kind": "image-choice",
+      "choiceGroup": "a2-04.classroom",
+      "title": "Agree a place",
+      "instruction": "You’ve fixed the time. Suggest where to meet, then ask for directions",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-04-choice-where",
+        "alt": "Two adults look at a café across the street."
+      },
+      "options": [
+        "I met you outside the café yesterday.",
+        "I’m at home all day.",
+        "Let’s meet outside the café."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

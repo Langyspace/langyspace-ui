@@ -143,14 +143,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 2,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "Should phones be banned at school?",
+      "subject": "One phone policy, three different needs",
       "paragraphs": [
-        "Fictional school discussion, not a research finding: social-message checking interrupts lessons. Consider three uses separately: social notifications, an approved accessibility tool, and urgent family contact. No policy outcome is claimed to be universal. The group must agree a purpose, a restriction and a private exception route."
+        "In our school discussion, several teachers described lessons interrupted by social-message notifications. One proposal was to put every phone away for the entire lesson. A student pointed out that she uses an approved tool on her phone to take part in class. Under that rule she would lose the tool as well as the notifications.",
+        "Another parent asked how an urgent family message could reach a student. The group agreed to look at those two cases before voting. It still needs a way to handle exceptions privately and a clear route for urgent contact. Neither requires social notifications to stay on for the whole class."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "Which classroom problem prompted the proposal?",
+          "hint": "What was interrupting lessons?",
+          "answer": "Social-message notifications were interrupting lessons."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "Why could putting every phone away prevent one student from participating?",
+          "hint": "Look for the phone’s other use",
+          "answer": "She uses an approved tool on her phone to take part in class."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "Which two arrangements remain to be worked out before a vote?",
+          "hint": "Consider exceptions and family messages",
+          "answer": "The group needs a private way to handle exceptions and a route for urgent family contact."
+        }
       ]
     },
     {
@@ -331,14 +352,6 @@
       "dialogueGroup": "b2-12.model"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Define the policy’s purpose",
-      "instruction": "Use the three school-phone situations to discuss a rule with Teacher, including a practical exception",
-      "minutes": 2,
-      "eyebrow": "Discuss the situation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -412,6 +425,14 @@
       "correctIndex": 0
     },
     {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Define the policy’s purpose",
+      "instruction": "Use the three school-phone situations to discuss a rule with Teacher, including a practical exception",
+      "minutes": 2,
+      "eyebrow": "Discuss the situation"
+    },
+    {
       "id": "s_choice_emergency",
       "kind": "image-choice",
       "choiceGroup": "b2-12.classroom",
@@ -448,44 +469,6 @@
         "Students can use phones for a specific task when the teacher asks them to."
       ],
       "correctIndex": 2
-    },
-    {
-      "id": "s_choice_fair",
-      "kind": "image-choice",
-      "choiceGroup": "b2-12.classroom",
-      "title": "Choose evidence before extending a rule",
-      "instruction": "The policy is new. Check benefits as well as unintended effects, then discuss what would change your mind",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-12-choice-fair",
-        "alt": "Two staff review a plain sheet with tallies."
-      },
-      "options": [
-        "One complaint is enough to make the rule permanent.",
-        "Let’s compare interruptions and look for access problems during a short trial.",
-        "Let’s only count students who already disagree."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_balance",
-      "kind": "image-choice",
-      "choiceGroup": "b2-12.classroom",
-      "title": "Propose a proportionate policy",
-      "instruction": "Summarise a policy that addresses routine distraction and allows planned exceptions",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-12-choice-balance",
-        "alt": "A phone sits in a bag beside a classroom desk."
-      },
-      "options": [
-        "Despite some useful exceptions, phones should generally stay away during lessons.",
-        "Anyone can use a phone whenever they like in class.",
-        "All devices should be banned from every place at all times."
-      ],
-      "correctIndex": 0
     },
     {
       "id": "s_mission",
@@ -539,6 +522,44 @@
       "instruction": "Revise one condition, not the whole purpose. Test the exception process and revise one condition without changing the policy’s purpose",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_fair",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Choose evidence before extending a rule",
+      "instruction": "The policy is new. Check benefits as well as unintended effects, then discuss what would change your mind",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-fair",
+        "alt": "Two staff review a plain sheet with tallies."
+      },
+      "options": [
+        "One complaint is enough to make the rule permanent.",
+        "Let’s compare interruptions and look for access problems during a short trial.",
+        "Let’s only count students who already disagree."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_balance",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Propose a proportionate policy",
+      "instruction": "Summarise a policy that addresses routine distraction and allows planned exceptions",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-balance",
+        "alt": "A phone sits in a bag beside a classroom desk."
+      },
+      "options": [
+        "Despite some useful exceptions, phones should generally stay away during lessons.",
+        "Anyone can use a phone whenever they like in class.",
+        "All devices should be banned from every place at all times."
+      ],
+      "correctIndex": 0
     },
     {
       "id": "s_video102",

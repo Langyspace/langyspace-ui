@@ -346,14 +346,6 @@
       "dialogueGroup": "c1-09.model"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Make a cautious prediction",
-      "instruction": "You advise a transport planner, played by your teacher. Discuss what the figures justify and what to check next",
-      "minutes": 2,
-      "eyebrow": "Your turn"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -427,6 +419,14 @@
       "correctIndex": 1
     },
     {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Make a cautious prediction",
+      "instruction": "You advise a transport planner, played by your teacher. Discuss what the figures justify and what to check next",
+      "minutes": 2,
+      "eyebrow": "Your turn"
+    },
+    {
       "id": "s_choice_confound",
       "kind": "image-choice",
       "choiceGroup": "c1-09.classroom",
@@ -461,44 +461,6 @@
         "Delays are likely, though we don’t yet know how long they’ll be.",
         "We know delays will be exactly one hour in every case.",
         "Delays can’t happen because we can’t measure them yet."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_update",
-      "kind": "image-choice",
-      "choiceGroup": "c1-09.classroom",
-      "title": "Revise the forecast when the input changes",
-      "instruction": "You predicted a longer wait and another till has opened. Update your forecast",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-09-choice-update",
-        "alt": "A cashier turns on the light at a second checkout."
-      },
-      "options": [
-        "The queue is bound to get worse even though capacity doubled.",
-        "Nothing can possibly change the wait.",
-        "With a second till opening, the wait is likely to ease."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_test",
-      "kind": "image-choice",
-      "choiceGroup": "c1-09.classroom",
-      "title": "Propose a way to check the assumption",
-      "instruction": "You need evidence across several comparable days. Propose a simple test",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-09-choice-test",
-        "alt": "Two workers count arrivals at a doorway."
-      },
-      "options": [
-        "Let’s count arrivals over the next three days and compare with last week.",
-        "Let’s ask only people who agree it’s busier.",
-        "Let’s stop measuring as soon as we see one busy moment."
       ],
       "correctIndex": 0
     },
@@ -562,6 +524,44 @@
       "instruction": "Use the two illustrative views and the message to qualify the claim, identify a gap and set a review trigger",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_update",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Revise the forecast when the input changes",
+      "instruction": "You predicted a longer wait and another till has opened. Update your forecast",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-update",
+        "alt": "A cashier turns on the light at a second checkout."
+      },
+      "options": [
+        "The queue is bound to get worse even though capacity doubled.",
+        "Nothing can possibly change the wait.",
+        "With a second till opening, the wait is likely to ease."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_test",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Propose a way to check the assumption",
+      "instruction": "You need evidence across several comparable days. Propose a simple test",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-test",
+        "alt": "Two workers count arrivals at a doorway."
+      },
+      "options": [
+        "Let’s count arrivals over the next three days and compare with last week.",
+        "Let’s ask only people who agree it’s busier.",
+        "Let’s stop measuring as soon as we see one busy moment."
+      ],
+      "correctIndex": 0
     },
     {
       "id": "s_video102",
@@ -633,19 +633,25 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [100]
+            "values": [
+              100
+            ]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [120]
+            "values": [
+              120
+            ]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [140]
+            "values": [
+              140
+            ]
           }
         ]
       },
@@ -715,19 +721,25 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [100]
+            "values": [
+              100
+            ]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [120]
+            "values": [
+              120
+            ]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [140]
+            "values": [
+              140
+            ]
           }
         ]
       },

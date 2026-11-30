@@ -143,14 +143,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 1,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "I’m getting used to the cold",
+      "subject": "A bus timetable on my fridge",
       "paragraphs": [
-        "Fictional relocation profile: previously drove most places. Now takes the bus and checks the timetable. Joined a weekly social group. Cold weather and occasional homesickness remain difficult. These are role facts, not a permanent biography for the speakers."
+        "Before I moved, I used to drive almost everywhere. Here I take the bus. In my first week I missed the last bus twice. Now I keep the timetable on my fridge and check it before I go out, especially when I’m coming home late.",
+        "One evening a week I go to a local group. It’s easier to walk into the room now that I recognise a few faces. I still miss people back home sometimes. And I’m still getting used to the cold: yesterday I remembered the bus times but wished I’d taken another layer."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "How did the writer usually travel before the move?",
+          "hint": "Think about the old routine",
+          "answer": "The writer used to drive almost everywhere."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "Why does the writer check the timetable before going out?",
+          "hint": "What happened twice in the first week?",
+          "answer": "The writer missed the last bus twice and wants to get home on time."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "What makes it easier to walk into the group now?",
+          "hint": "Think about who is in the room",
+          "answer": "The writer recognises some of the people there."
+        }
       ]
     },
     {
@@ -272,38 +293,6 @@
       "dialogueGroup": "b1-08.model"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Compare changing routines",
-      "instruction": "Pick a change in your routine, real or imagined. Compare what helps each of you adjust",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What are you still getting used to?",
-          "cue": "Try a new journey, an early start or a different meal time",
-          "hint": "I’m getting used to an earlier bus. What have you had to get used to?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Is it getting easier, or is part of it still difficult?",
-          "cue": "Tell me about one thing that feels different now",
-          "hint": "I’m used to the route now, but getting up early is still hard",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What could I try if I had the same problem?",
-          "cue": "Suggest a small step and ask whether it would work for me",
-          "hint": "I put my bag by the door at night. Would that help you on an early morning?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -377,6 +366,38 @@
       "correctIndex": 0
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Compare changing routines",
+      "instruction": "Pick a change in your routine, real or imagined. Compare what helps each of you adjust",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "What are you still getting used to?",
+          "cue": "Try a new journey, an early start or a different meal time",
+          "hint": "I’m getting used to an earlier bus. What have you had to get used to?",
+          "answer": "One possible response"
+        },
+        {
+          "id": "1",
+          "prompt": "Is it getting easier, or is part of it still difficult?",
+          "cue": "Tell me about one thing that feels different now",
+          "hint": "I’m used to the route now, but getting up early is still hard",
+          "answer": "One possible response"
+        },
+        {
+          "id": "personal.follow-up94",
+          "prompt": "What could I try if I had the same problem?",
+          "cue": "Suggest a small step and ask whether it would work for me",
+          "hint": "I put my bag by the door at night. Would that help you on an early morning?",
+          "answer": "One possible response"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_dark",
       "kind": "image-choice",
       "choiceGroup": "b1-08.classroom",
@@ -413,44 +434,6 @@
         "I’m already used to every sort of food."
       ],
       "correctIndex": 1
-    },
-    {
-      "id": "s_choice_noise",
-      "kind": "image-choice",
-      "choiceGroup": "b1-08.classroom",
-      "title": "Correct an inaccurate assumption",
-      "instruction": "The traffic used to bother you, and now it usually doesn’t. Reply to your teacher, then compare experiences",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-08-choice-noise",
-        "alt": "A resident reads next to a busy street window."
-      },
-      "options": [
-        "I’m used to the traffic noise now.",
-        "I used to live on a quiet street, so I still can’t concentrate.",
-        "I’m getting more bothered by it every day."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_home",
-      "kind": "image-choice",
-      "choiceGroup": "b1-08.classroom",
-      "title": "Ask a friend about adaptation",
-      "instruction": "They moved in two weeks ago. Ask how it’s going, then say what you find hard when you move",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-08-choice-home",
-        "alt": "Someone unpacks a box in a small new home."
-      },
-      "options": [
-        "Did you use to live here ten years ago?",
-        "Are you moving out tomorrow?",
-        "Are you getting used to the new place?"
-      ],
-      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -512,6 +495,44 @@
       "instruction": "Respond to both sides of the update. Use the message to update your response and agree on the next step",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_noise",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Correct an inaccurate assumption",
+      "instruction": "The traffic used to bother you, and now it usually doesn’t. Reply to your teacher, then compare experiences",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-noise",
+        "alt": "A resident reads next to a busy street window."
+      },
+      "options": [
+        "I’m used to the traffic noise now.",
+        "I used to live on a quiet street, so I still can’t concentrate.",
+        "I’m getting more bothered by it every day."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_home",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Ask a friend about adaptation",
+      "instruction": "They moved in two weeks ago. Ask how it’s going, then say what you find hard when you move",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-home",
+        "alt": "Someone unpacks a box in a small new home."
+      },
+      "options": [
+        "Did you use to live here ten years ago?",
+        "Are you moving out tomorrow?",
+        "Are you getting used to the new place?"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",
