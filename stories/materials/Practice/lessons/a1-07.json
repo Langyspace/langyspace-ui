@@ -141,7 +141,8 @@
         "word": "seat",
         "imageSrc": "/flashcards-transparent/a2/travel/seat/image.webp",
         "audioId": "deck-a2-travel-seat.front",
-        "backAudioId": "deck-a2-travel-seat.front"
+        "backAudioId": "deck-a2-travel-seat.front",
+        "frontPrompt": "My ___ was near the window. (assento)"
       },
       {
         "example": "My luggage was heavy.",
@@ -152,7 +153,8 @@
         "word": "luggage",
         "imageSrc": "/flashcards-transparent/a2/travel/luggage/image.webp",
         "audioId": "deck-a2-travel-luggage.front",
-        "backAudioId": "deck-a2-travel-luggage.front"
+        "backAudioId": "deck-a2-travel-luggage.front",
+        "frontPrompt": "At the airport, the word for all my bags together is ___."
       },
       {
         "example": "My flight was late.",
@@ -175,7 +177,8 @@
         "word": "baggage claim",
         "imageSrc": "/flashcards-transparent/a2/travel/baggage-claim/image.webp",
         "audioId": "deck-a2-travel-baggage-claim.front",
-        "backAudioId": "deck-a2-travel-baggage-claim.front"
+        "backAudioId": "deck-a2-travel-baggage-claim.front",
+        "frontPrompt": "I waited at ___. (esteira de bagagem)"
       },
       {
         "example": "I arrived at the airport early.",
@@ -208,7 +211,8 @@
         "word": "aisle seat",
         "imageSrc": "/flashcards-transparent/a2/travel/aisle-seat/image.webp",
         "audioId": "deck-a2-travel-aisle-seat.front",
-        "backAudioId": "deck-a2-travel-aisle-seat.front"
+        "backAudioId": "deck-a2-travel-aisle-seat.front",
+        "frontPrompt": "I want to get up without climbing over anyone. Can I have an ___?"
       },
       {
         "example": "I passed the security check.",

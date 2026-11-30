@@ -48,7 +48,8 @@
         "visualLabel": "light",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/9a2ead116afaa5a66fa45486bface29e8880eac22f0bcdfdd9487086e612195a/image.webp",
         "audioId": "course-a1-08-light.front",
-        "backAudioId": "course-a1-08-light.back"
+        "backAudioId": "course-a1-08-light.back",
+        "frontPrompt": "It’s too dark to read. Please turn on the ___."
       },
       {
         "id": "course-a1-08-towel",
@@ -94,7 +95,8 @@
         "word": "single room",
         "imageSrc": "/flashcards-transparent/a2/travel/single-room/image.webp",
         "audioId": "deck-a2-travel-single-room.front",
-        "backAudioId": "deck-a2-travel-single-room.front"
+        "backAudioId": "deck-a2-travel-single-room.front",
+        "frontPrompt": "Just one guest tonight. I’d like a ___, please."
       },
       {
         "example": "We booked a double room.",
@@ -105,7 +107,8 @@
         "word": "double room",
         "imageSrc": "/flashcards-transparent/a2/travel/double-room/image.webp",
         "audioId": "deck-a2-travel-double-room.front",
-        "backAudioId": "deck-a2-travel-double-room.front"
+        "backAudioId": "deck-a2-travel-double-room.front",
+        "frontPrompt": "Two guests, one large bed. We’d like a ___, please."
       },
       {
         "example": "I checked in at three.",
@@ -152,7 +155,8 @@
         "word": "room service",
         "imageSrc": "/flashcards-transparent/a2/travel/room-service/image.webp",
         "audioId": "deck-a2-travel-room-service.front",
-        "backAudioId": "deck-a2-travel-room-service.front"
+        "backAudioId": "deck-a2-travel-room-service.front",
+        "frontPrompt": "I ordered ___. (serviço de quarto)"
       },
       {
         "id": "course-a1-06-bed",

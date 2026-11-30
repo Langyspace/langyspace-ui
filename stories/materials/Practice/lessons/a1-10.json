@@ -48,7 +48,8 @@
         "visualLabel": "juice",
         "imageSrc": "/flashcards-transparent/course-practice/native-crop159/81f1fde2dd1eae0eee6d5d1b06a514528f5928cad019b9f320a7d34f7ca12b87/image.webp",
         "audioId": "course-a1-10-juice.front",
-        "backAudioId": "course-a1-10-juice.back"
+        "backAudioId": "course-a1-10-juice.back",
+        "frontPrompt": "Apple, grape or orange? All three drinks are types of ___."
       },
       {
         "id": "course-a1-10-sandwich",
@@ -171,7 +172,8 @@
         "word": "orange juice",
         "imageSrc": "/flashcards-transparent/a1/food-combinations/orange-juice/image.webp",
         "audioId": "deck-a1-food-combinations-orange-juice.front",
-        "backAudioId": "deck-a1-food-combinations-orange-juice.front"
+        "backAudioId": "deck-a1-food-combinations-orange-juice.front",
+        "frontPrompt": "I squeezed three oranges to make some ___."
       },
       {
         "example": "I drink a smoothie in the morning.",
