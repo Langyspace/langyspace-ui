@@ -7,7 +7,7 @@ import type {
 import { CourseActivity } from './CourseActivity'
 import type { CourseLessonProps, PreparedCourseData } from './Course.types'
 import { characterPortrait } from '../shared/characterPortraits'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialOpening } from '../../../packages/material-opening/index.mjs'
 
 function PreparedLesson({
   prepared,
@@ -113,14 +113,19 @@ const views = Object.fromEntries(
 )
 
 /** One lesson loads its own pictures and active recordings; provenance is not a runtime payload. */
-export function CourseLesson({ materialKey, ...props }: CourseLessonProps) {
+export function CourseLessonContent({
+  materialKey,
+  ...props
+}: CourseLessonProps) {
   const View = views[materialKey]
   if (!View) throw new Error(`Missing authored lesson: ${materialKey}`)
+  return <View {...props} />
+}
+
+export function CourseLesson(props: CourseLessonProps) {
   return (
-    <Suspense
-      fallback={<Common.Hint role="status">Loading lesson…</Common.Hint>}
-    >
-      <View {...props} />
+    <Suspense fallback={<MaterialOpening />}>
+      <CourseLessonContent {...props} />
     </Suspense>
   )
 }

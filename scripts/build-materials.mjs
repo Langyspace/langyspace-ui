@@ -1,4 +1,5 @@
 import { build } from 'vite'
+import { materialOpeningBootstrap } from './material-opening-bootstrap.mjs'
 import { projectStudentMaterials } from './project-student-materials.mjs'
 import react from '@vitejs/plugin-react'
 import { execFileSync } from 'node:child_process'
@@ -36,6 +37,8 @@ const dirty = git(
   '--',
   'src',
   'stories',
+  'packages/material-opening',
+  'scripts/material-opening-bootstrap.mjs',
   'scripts/build-materials.mjs',
   'scripts/project-student-materials.mjs',
 )
@@ -44,7 +47,7 @@ const sourceCommit = git('rev-parse', 'HEAD')
 const sourceDate = git('show', '-s', '--format=%cI', 'HEAD')
 const audit = await auditStyling({
   root,
-  sourceRoots: ['src', 'stories', '.storybook'],
+  sourceRoots: ['src', 'stories', '.storybook', 'packages/material-opening'],
 })
 if (audit.failures.length) throw new Error('materials_styling_audit_failed')
 await build({
@@ -106,6 +109,7 @@ await build({
           return code.replaceAll('https://student.langy.space', '')
       },
     },
+    materialOpeningBootstrap(),
     styledComponentsBuild(),
     react(),
   ],
