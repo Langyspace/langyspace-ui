@@ -1,6 +1,7 @@
 import { act, renderHook, cleanup } from '@testing-library/react'
 import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import { usePreparedAudio } from '../../src/internal/usePreparedAudio'
+import { usePracticePlayback } from '../../stories/materials/shared/usePracticePlayback'
 import { useRecordedAudio } from '../../src/internal/useRecordedAudio'
 class Media {
   static all: Media[] = []
@@ -20,6 +21,7 @@ class Media {
     this.paused = true
   })
   load = vi.fn()
+  getAttribute = () => this.src || null
   removeAttribute = vi.fn(() => {
     this.src = ''
   })
@@ -160,4 +162,40 @@ it('warms only the active page’s first recording and reuses it for a single cl
   ])
   expect(Media.all[1]!.load).toHaveBeenCalledOnce()
   expect(Media.all[1]!.play).toHaveBeenCalledOnce()
+})
+
+it('shares one decoder across homework phones and releases it when leaving the review', async () => {
+  const recordings = Array.from({ length: 20 }, (_, i) => ({
+    id: String(i),
+    text: String(i),
+    src: '/' + i + '.mp3',
+  }))
+  const { result, rerender } = renderHook(
+    ({ active }) => usePracticePlayback(active, recordings),
+    { initialProps: { active: true } },
+  )
+  expect(Media.all).toHaveLength(0)
+  act(() => result.current.play('0', '0'))
+  const player = Media.all[0]!
+  expect(player.play).toHaveBeenCalledOnce()
+  const quizEnded = player.onended
+  act(() => result.current.play('12', '12'))
+  act(() => quizEnded?.())
+  expect(Media.all).toHaveLength(1)
+  expect(player.src).toBe('/12.mp3')
+  expect(result.current.playingId).toBe('12')
+
+  player.play.mockRejectedValueOnce(
+    new DOMException('Blocked', 'NotAllowedError'),
+  )
+  await act(async () => result.current.play('0', '0'))
+  expect(result.current.errorId).toBe('0')
+  expect(result.current.error).toContain('could not play')
+  act(() => result.current.play('12', '12'))
+  expect(result.current.errorId).toBeUndefined()
+  expect(result.current.playingId).toBe('12')
+  rerender({ active: false })
+  expect(player.src).toBe('')
+  expect(result.current.playingId).toBeUndefined()
+  expect(Media.all).toHaveLength(1)
 })
