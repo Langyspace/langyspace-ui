@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para sugerir uma ação depois de how about, usamos o verbo com ing. Por isso a sugestão é meeting, não meet. Por isso: “How about meeting on Friday?”"
+            "message": "Para sugerir uma ação depois de how about, usamos o verbo com ing. Por isso a sugestão é meeting, não meet. A frase fica assim: “How about meeting on Friday?”"
           },
           "wrong": {
             "title": "Para sugerir uma ação depois de how about, usamos o verbo com ing.",
-            "message": "Por isso a sugestão é meeting, não meet. Por isso: “How about meeting on Friday?”"
+            "message": "Por isso a sugestão é meeting, não meet. A frase fica assim: “How about meeting on Friday?”"
           }
         },
         "context": "How about ___ on Friday?"
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "sounds"
-          },
-          {
             "id": "a",
             "text": "sound"
+          },
+          {
+            "id": "b",
+            "text": "sounds"
           }
         ],
         "correctOptionId": "b",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-a2-12-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "What do you say?",
         "options": [
           {
             "id": "a",
-            "text": "How about dinner on Saturday?"
+            "text": "How about having dinner on Saturday?"
           },
           {
             "id": "b",
-            "text": "How about to dinner on Saturday?"
+            "text": "How about have dinner on Saturday?"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "How about pode ser seguido diretamente de uma ideia, como dinner on Saturday. Não colocamos to antes de dinner. Por isso: “How about dinner on Saturday?”"
+            "message": "Depois de how about, uma ação aparece na forma com -ing, como having dinner. Também se pode fazer a sugestão com o substantivo sozinho, How about dinner?"
           },
           "wrong": {
-            "title": "How about pode ser seguido diretamente de uma ideia, como dinner on Saturday.",
-            "message": "Não colocamos to antes de dinner. Por isso: “How about dinner on Saturday?”"
+            "title": "Depois de how about, uma ação aparece na forma com -ing, como having dinner.",
+            "message": "Também se pode fazer a sugestão com o substantivo sozinho, How about dinner?"
           }
-        }
+        },
+        "context": "A friend asks what to do on Saturday evening. You’d like to share a meal."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: agree on a social plan and update it when someone cannot attend",
     "duration": "45–60 seconds",
-    "starters": [
-      "How about…?",
-      "Why don’t we…?",
-      "I’d love to, but…"
-    ],
+    "starters": ["How about…?", "Why don’t we…?", "I’d love to, but…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

@@ -1,8 +1,9 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/7dd02bf568db474dc896622d6a485674e04da0c6bb38c0a43c16e47ff4bb8b64.mp3'
+import quizEditorial20261129_03 from '../assets/quiz-audio/2f10e8d6c55779f443ca6f9d4ea54d0271db88db500b89c0a7cb810d80efd5ea.mp3'
+import quiz01Prompt from '../assets/quiz-audio/313ad17d8c288789a772b55178eff9de252cdfb49a72cfe0d234b297d2763cc4.mp3'
+import quiz04Prompt from '../assets/quiz-audio/050de1b89dfa740595200bfa5114ef6b3ae21224270d0dfd3b7ae68e35f52d21.mp3'
 import quiz92_course_a1_12_q05 from '../assets/quiz-audio/b9b4321eca43e18c23af7260b45337a888b8095b26aece1da29eace7b36b501e.mp3'
-import quiz92_course_a1_12_q04 from '../assets/quiz-audio/0b90fa42a3eafee592e6a72e4537acce68c3f969603d966357499601bdfae535.mp3'
 import quiz92_course_a1_12_q02 from '../assets/quiz-audio/405b5e773797f65a7bacd5688676c0ab8e0cbb98a464f5e56d08942f55513b7f.mp3'
-import quiz92_course_a1_12_q01 from '../assets/quiz-audio/1bc71afbff931afd9e226e0044f403b4753cfad33133ce190a064b05262d803a.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/56e3ff7b43f8a009a25b30c6487a08ae2e2c53c648d092c6df2df25cd7bdef11.mp3'
 import quizNarration2 from '../assets/quiz-audio/dc5c826b6f66053f90b14fd899065933ac32448403cb0ddc168afe918eb5c266.mp3'
 import quizNarration3 from '../assets/quiz-audio/9257f2006378889b2459385426e1df2bbdaf3ccb1b854ae45920ca7a271a073f.mp3'
@@ -24,8 +25,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a1-12-q01.prompt',
-      text: 'Complete the sentence. Let’s blank to the park',
-      src: quiz92_course_a1_12_q01,
+      text: 'Complete the sentence. Let’s ___ to the park',
+      src: quiz01Prompt,
     },
     {
       id: 'course-a1-12-q01.completion',
@@ -44,8 +45,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-12-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: Let’s meet at ten. Option two: Let’s to meet at ten.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-a1-12-q03.completion',
@@ -54,8 +55,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-12-q04.prompt',
-      text: 'Complete the sentence. Let’s meet blank nine',
-      src: quiz92_course_a1_12_q04,
+      text: 'Complete the sentence. Let’s meet ___ nine',
+      src: quiz04Prompt,
     },
     {
       id: 'course-a1-12-q04.completion',
@@ -74,8 +75,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-12-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'How do you describe the weather. Your friend asks about the weather for your day trip. Rain is falling outside. Option one: It’s rainy today. Option two: It’s rain today.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a1-12-q06.completion',

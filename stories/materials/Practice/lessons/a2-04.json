@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "meeting"
-          },
-          {
             "id": "b",
             "text": "meet"
+          },
+          {
+            "id": "a",
+            "text": "meeting"
           }
         ],
         "correctOptionId": "a",
@@ -37,23 +37,23 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica. Por isso dizemos try, não trying. Por isso: “I’m going to try yoga”"
+            "message": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica. Por isso dizemos try, não trying. A frase fica assim: “I’m going to try yoga”"
           },
           "wrong": {
             "title": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica.",
-            "message": "Por isso dizemos try, não trying. Por isso: “I’m going to try yoga”"
+            "message": "Por isso dizemos try, não trying. A frase fica assim: “I’m going to try yoga”"
           }
         },
         "context": "I’m going to try yoga"
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-a2-04-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "How do you turn down the invitation politely?",
         "options": [
           {
             "id": "b",
-            "text": "I’d love to come, but I’m busy"
+            "text": "I’d love to come, but I’m busy."
           },
           {
             "id": "a",
-            "text": "I’d love to coming, but I’m busy"
+            "text": "I’d love to coming, but I’m busy."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de I’d love to, usamos o verbo básico. Come funciona aqui; coming não completa essa estrutura. Por isso: “I’d love to come, but I’m busy”"
+            "message": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come. But I’m busy explica por que você recusa."
           },
           "wrong": {
-            "title": "Depois de I’d love to, usamos o verbo básico.",
-            "message": "Come funciona aqui; coming não completa essa estrutura. Por isso: “I’d love to come, but I’m busy”"
+            "title": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come.",
+            "message": "But I’m busy explica por que você recusa."
           }
-        }
+        },
+        "context": "Kim invites you to a concert. You want to go, but you have to work that evening."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: invite someone, explain a conflict and find another time",
     "duration": "45–60 seconds",
-    "starters": [
-      "I’m… on Saturday",
-      "I’m going to…",
-      "I’d love to, but…"
-    ],
+    "starters": ["I’m… on Saturday", "I’m going to…", "I’d love to, but…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

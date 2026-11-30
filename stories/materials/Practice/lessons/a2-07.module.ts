@@ -1,8 +1,9 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/3b31abbbab757755bbb57344c1a6df2e13ff2a01754729fc96062eae70eff831.mp3'
+import quizEditorial20261129_03 from '../assets/quiz-audio/1ca16ddb0d93966a0cc9cd4e36e678161ec9420efad6dad106195379eddab1f3.mp3'
+import quiz01Prompt from '../assets/quiz-audio/cb9a62d3f726f6815091a931281bfd0a2f1530d44828095bdfe09121d4c05aa4.mp3'
+import quiz04Prompt from '../assets/quiz-audio/b228712a2d14c28da29ba2b8f0f0a34e65eb3d915c7ad60f4e06806566a8b10a.mp3'
 import quiz92_course_a2_07_q05 from '../assets/quiz-audio/b810c77a38a0135428bdbff11e0293e47b593f733729a195cb4c5bfc1a9d10c5.mp3'
-import quiz92_course_a2_07_q04 from '../assets/quiz-audio/b8b7e3b2f0a1a27c1542b460e3abca214a70a08c45a6a222ee7ae25b39016247.mp3'
 import quiz92_course_a2_07_q02 from '../assets/quiz-audio/07c268871ca26d268bad7f46425de8712015f16b5e61c8d1507899ae205b0870.mp3'
-import quiz92_course_a2_07_q01 from '../assets/quiz-audio/7b4cf80dbddf1f16005b71518a7bf6f4702cbbcf15bd66bd6d75157902939e83.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/58bf6a9667062f5d881d0327b7095fecd6ccf459427569aef126b581d1d92937.mp3'
 import quizNarration2 from '../assets/quiz-audio/5e9a638db005879a9ed9e1b7d45092b6a5039ada72e8c77faa30065c0a4fea2d.mp3'
 import quizNarration3 from '../assets/quiz-audio/92bc887c31c1fb3eaca2bfd94c4b965446c21a60b820c7cb7199f1125d48412e.mp3'
@@ -26,8 +27,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-07-q01.prompt',
-      text: 'Complete the sentence. She blank to book the grill',
-      src: quiz92_course_a2_07_q01,
+      text: 'Complete the sentence. She ___ to book the grill',
+      src: quiz01Prompt,
     },
     {
       id: 'course-a2-07-q01.completion',
@@ -46,8 +47,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-07-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: You mustn’t use the pool at night. Option two: You mustn’t to use the pool at night.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-a2-07-q03.completion',
@@ -56,8 +57,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-07-q04.prompt',
-      text: 'Complete the sentence. Does she blank to book it?',
-      src: quiz92_course_a2_07_q04,
+      text: 'Complete the sentence. Does she ___ to book it?',
+      src: quiz04Prompt,
     },
     {
       id: 'course-a2-07-q04.completion',
@@ -76,8 +77,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a2-07-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Which sentence gives the rule. Cleaning the pool is optional for Ben. He can help if he wants. Option one: He mustn’t clean the pool. Option two: He doesn’t have to clean the pool.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-a2-07-q06.completion',

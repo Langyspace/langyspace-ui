@@ -1,11 +1,12 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/df64ee2a5516f94dfd04b0fece6168dc4e8c45d95d1904f24cb9b40ae4386dc9.mp3'
+import quizEditorial20261129_06 from '../assets/quiz-audio/e52bab86d7dd8b7f4cc53b49cf8814f629b9bc6038c3c0bfcbd0fe1e42dab7ea.mp3'
+import quiz01Prompt from '../assets/quiz-audio/8efc6710303c6658dd8883a5bf25023a5a21b70e951de84b63848cfbda594607.mp3'
+import quiz03Completion from '../assets/quiz-audio/47f7c4cad0c151461b2add452244686fcd19899ebe37f7714a78ae0437a7a7d2.mp3'
+import quiz04Prompt from '../assets/quiz-audio/ddb9a610bc50b4aaa21ea02c145363aea0b305d3beaa5891eec67410f6cd1b55.mp3'
 import quiz92_course_c1_06_q05 from '../assets/quiz-audio/c9c870dd43d0ef3f3fadbd7630d9b7daf3743ab39d94c5b8b75bdb481cd17429.mp3'
-import quiz92_course_c1_06_q04 from '../assets/quiz-audio/b390473bd48bd51975412b74459b7983b00efc31fcc4e2ec32cf5dabf4014efa.mp3'
 import quiz92_course_c1_06_q02 from '../assets/quiz-audio/9f57b51505e4f3996a4ba6aca58aa2ca2987baac3257e3d8cfd5d6cbabffdec1.mp3'
-import quiz92_course_c1_06_q01 from '../assets/quiz-audio/ab6e4714483f88c4b91090601ee77acaa880d9df24b03c8023af4f27b32d8bc5.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/ad4df1c8e4711b3fda0bf2f83bbb2bd675fdd922a4032f42a2cf619e31f29486.mp3'
 import quizNarration2 from '../assets/quiz-audio/05114f07ad0814932d949994b0ea0c84ca920683d065d499b0bf6ba53c85f918.mp3'
-import quizNarration3 from '../assets/quiz-audio/404c17b09fd5ff3c25050f394ca611dad562f6efefc2f11983267e5d175af55e.mp3'
 import quizNarration4 from '../assets/quiz-audio/2079a84f86596cbc9d6ab8116f1ef569068c101d70a78722b6a66b72b0c43e53.mp3'
 import quizNarration5 from '../assets/quiz-audio/11163b3c77be4d6847ad1ac9e7056b534004c080dc290f26398da1e66596ef2b.mp3'
 import quizNarration6 from '../assets/quiz-audio/93f6135f6fe64346d74eeb061fe623e0bc81277b73e5229d8c3c3b4d2f2dee07.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-c1-06-q01.prompt',
-      text: 'Complete the sentence. The more I blank less certain I feel',
-      src: quiz92_course_c1_06_q01,
+      text: 'Complete the sentence. The more I read, ___ certain I feel.',
+      src: quiz01Prompt,
     },
     {
       id: 'course-c1-06-q01.completion',
@@ -50,18 +51,18 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-06-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Which sentence fits that intention. Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client. Option one: Course B is considerably more expensive than Course A. Option two: Course B is slightly more expensive than Course A.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-c1-06-q03.completion',
-      text: 'This course is considerably more expensive',
-      src: quizNarration3,
+      text: 'Course B is slightly more expensive than Course A.',
+      src: quiz03Completion,
     },
     {
       id: 'course-c1-06-q04.prompt',
-      text: 'Complete the sentence. The timetable is blank more flexible',
-      src: quiz92_course_c1_06_q04,
+      text: 'Complete the sentence. The timetable is ___ more flexible',
+      src: quiz04Prompt,
     },
     {
       id: 'course-c1-06-q04.completion',
@@ -80,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-06-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: I’d reconsider if the session would conflicted with work. Option two: I’d reconsider if the session conflicted with work.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-06-q06.completion',

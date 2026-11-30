@@ -3,6 +3,7 @@ import { readFileSync, existsSync } from 'node:fs'
 import path from 'node:path'
 import { createHash } from 'node:crypto'
 import ts from 'typescript'
+import { validateGrammarQuizSource } from './validate-grammar-quiz-source.mjs'
 
 const root = 'stories/materials'
 const read = (name) => JSON.parse(readFileSync(path.join(root, name), 'utf8'))
@@ -424,4 +425,5 @@ for (const page of a101.pages.filter((x) => x.kind === 'vocabulary'))
     }
   }
 assert.equal(report.materials.length, 66)
+report.grammarQuizSource = validateGrammarQuizSource()
 console.log(JSON.stringify(report, null, 2))

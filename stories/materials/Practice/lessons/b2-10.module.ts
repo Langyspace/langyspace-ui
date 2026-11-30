@@ -1,8 +1,9 @@
+import quizEditorial20261129_06 from '../assets/quiz-audio/acb801e102d8e3abee29f9fdb480e35906355f5c1d97e606dec8bc8d7b861f8b.mp3'
+import quizEditorial20261129_03 from '../assets/quiz-audio/661c308f721dc3f96f914ea63e8c86e572273eff23921e6651d3e89fa51c5e8d.mp3'
+import quiz01Prompt from '../assets/quiz-audio/39e6ad5216991dcb99ba978b1987a86ca6d578b459d67a79fcbf7b0fa2ad560b.mp3'
+import quiz04Prompt from '../assets/quiz-audio/36c080fc0e0869b4d69ad02cb80ef977430f3cb7092bdc2e5c5d8f50bace6a35.mp3'
 import quiz92_course_b2_10_q05 from '../assets/quiz-audio/6102e3cbe3e2e5aec4e703871d20280ee0c1abb43e8f1c1f491a566cc64fefaf.mp3'
-import quiz92_course_b2_10_q04 from '../assets/quiz-audio/8aba022265a22550f76f6d228c0775db7041d7e21098a1d26b8d649bf1ad2569.mp3'
 import quiz92_course_b2_10_q02 from '../assets/quiz-audio/79ee0bfe0b64a375ae0addd2893636b2ebdb543db1ff857304bd14b91922329b.mp3'
-import quiz92_course_b2_10_q01 from '../assets/quiz-audio/101583ec9fee34f0425729d144849bf7bb8f025c902b31b5b8a36f575a13dc69.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/a6d97d826a6de98211a130aa5614e689baa5f5c4c6c1b945dbc145e38a8b2bbc.mp3'
 import quizNarration2 from '../assets/quiz-audio/da4fd3a32371ab74e600ece00331ee2049ef005ffa24fe6ec553124301043b26.mp3'
 import quizNarration3 from '../assets/quiz-audio/1737bef5f44222d6afcf29fba89ff6ad90e26e2c83682f4479d11100cc9d1258.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-10-q01.prompt',
-      text: 'Complete the sentence. blank I need is a quiet room',
-      src: quiz92_course_b2_10_q01,
+      text: 'Complete the sentence. ___ I need is a quiet room',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b2-10-q01.completion',
@@ -50,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-10-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: I did asked for a change. Option two: I did ask for a change.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-10-q03.completion',
@@ -60,8 +61,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-10-q04.prompt',
-      text: 'Complete the sentence. What disturbed me blank the noise',
-      src: quiz92_course_b2_10_q04,
+      text: 'Complete the sentence. What disturbed me ___ the noise',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b2-10-q04.completion',
@@ -80,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-10-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Which sentence puts the emphasis in the right place. Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake. Option one: It was me that the noise kept awake. Option two: It was the noise that kept me awake.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-10-q06.completion',

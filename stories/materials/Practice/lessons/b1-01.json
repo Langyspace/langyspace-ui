@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -126,39 +126,40 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A month é uma duração. Por isso usamos for; since precisaria de um ponto de início, como last month. Por isso: “He’s been working here for a month”"
+            "message": "A month é uma duração. Por isso usamos for; since precisaria de um ponto de início, como last month. A frase fica assim: “He’s been working here for a month”"
           },
           "wrong": {
             "title": "A month é uma duração.",
-            "message": "Por isso usamos for; since precisaria de um ponto de início, como last month. Por isso: “He’s been working here for a month”"
+            "message": "Por isso usamos for; since precisaria de um ponto de início, como last month. A frase fica assim: “He’s been working here for a month”"
           }
         },
         "context": "He’s been working here since a month"
       },
       {
         "id": "course-b1-01-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which update matches the progress on both rooms?",
         "options": [
           {
-            "id": "b",
-            "text": "I’ve finished the room, but I’m still painting the hall"
+            "id": "a",
+            "text": "I’m still painting the bedroom, but I’ve finished painting the hall."
           },
           {
-            "id": "a",
-            "text": "I’ve been finished the room, but I’m still painting the hall"
+            "id": "b",
+            "text": "I’ve finished painting the bedroom, but I’m still painting the hall."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O quarto já foi terminado, então usamos have finished para esse resultado. A pintura do corredor continua em andamento e aparece com am painting. Por isso: “I’ve finished the room, but I’m still painting the hall”"
+            "message": "I’ve finished painting apresenta o resultado no quarto. I’m still painting indica que o trabalho no corredor continua. Na outra frase, o mesmo contraste se aplica aos cômodos trocados."
           },
           "wrong": {
-            "title": "O quarto já foi terminado, então usamos have finished para esse resultado.",
-            "message": "A pintura do corredor continua em andamento e aparece com am painting. Por isso: “I’ve finished the room, but I’m still painting the hall”"
+            "title": "I’ve finished painting apresenta o resultado no quarto.",
+            "message": "I’m still painting indica que o trabalho no corredor continua. Na outra frase, o mesmo contraste se aplica aos cômodos trocados."
           }
-        }
+        },
+        "context": "The bedroom walls are dry and ready. You’re halfway through painting the hall."
       }
     ]
   },
@@ -250,18 +251,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: catch up on recent activities and distinguish progress from completed results",
     "duration": "60–90 seconds",
-    "starters": [
-      "I’ve been…",
-      "I’ve finished…",
-      "How long have you…?"
-    ],
+    "starters": ["I’ve been…", "I’ve finished…", "How long have you…?"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

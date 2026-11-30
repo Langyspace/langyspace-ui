@@ -12,11 +12,11 @@
         "options": [
           {
             "id": "a",
-            "text": "the exit is?"
+            "text": "the exit is"
           },
           {
             "id": "b",
-            "text": "is the exit?"
+            "text": "is the exit"
           }
         ],
         "correctOptionId": "a",
@@ -30,7 +30,7 @@
             "message": "Dentro dela, usamos a ordem de uma afirmação: the exit is, não is the exit. Por isso: “Could you tell me where the exit is?”"
           }
         },
-        "context": "Could you tell me where ___"
+        "context": "Could you tell me where ___?"
       },
       {
         "id": "course-b1-10-q02",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct question",
         "options": [
           {
-            "id": "a",
-            "text": "Do you know when does the museum close?"
-          },
-          {
             "id": "b",
             "text": "Do you know when the museum closes?"
+          },
+          {
+            "id": "a",
+            "text": "Do you know when does the museum close?"
           }
         ],
         "correctOptionId": "b",
@@ -88,38 +88,38 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "is the cloakroom?"
+            "id": "a",
+            "text": "the cloakroom is"
           },
           {
-            "id": "a",
-            "text": "the cloakroom is?"
+            "id": "b",
+            "text": "is the cloakroom"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aqui a pergunta é direta, sem uma expressão antes. Por isso is vem antes de the cloakroom. Por isso: “Where is the cloakroom?”"
+            "message": "Aqui a pergunta é direta, sem uma expressão antes. Por isso is vem antes de the cloakroom. A frase fica assim: “Where is the cloakroom?”"
           },
           "wrong": {
             "title": "Aqui a pergunta é direta, sem uma expressão antes.",
-            "message": "Por isso is vem antes de the cloakroom. Por isso: “Where is the cloakroom?”"
+            "message": "Por isso is vem antes de the cloakroom. A frase fica assim: “Where is the cloakroom?”"
           }
         },
-        "context": "Where ___"
+        "context": "Where ___?"
       },
       {
         "id": "course-b1-10-q05",
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b1-10-q06",
-        "prompt": "Choose the correct question",
+        "prompt": "How do you ask politely about availability?",
         "options": [
-          {
-            "id": "b",
-            "text": "Do you know if tickets are available?"
-          },
           {
             "id": "a",
             "text": "Do you know if are tickets available?"
+          },
+          {
+            "id": "b",
+            "text": "Do you know if tickets are available?"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de if, usamos a ordem de afirmação: tickets are available. A inversão já está em do you know. Por isso: “Do you know if tickets are available?”"
+            "message": "Depois de if, a pergunta indireta mantém a ordem tickets are available. A inversão já está no começo, em do you know."
           },
           "wrong": {
-            "title": "Depois de if, usamos a ordem de afirmação: tickets are available.",
-            "message": "A inversão já está em do you know. Por isso: “Do you know if tickets are available?”"
+            "title": "Depois de if, a pergunta indireta mantém a ordem tickets are available.",
+            "message": "A inversão já está no começo, em do you know."
           }
-        }
+        },
+        "context": "You’re at the ticket desk and you don’t know whether any tickets are left."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: ask polite follow-up questions to plan a visit",
     "duration": "60–90 seconds",
-    "starters": [
-      "Where is…?",
-      "Could you tell me where…?",
-      "Do you know if…?"
-    ],
+    "starters": ["Where is…?", "Could you tell me where…?", "Do you know if…?"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {
