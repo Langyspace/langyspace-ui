@@ -24,6 +24,11 @@ export const PageNavigation = styled.div`
   align-items: center;
   gap: ${theme.spacing[2]};
   pointer-events: none;
+
+  @media (max-width: ${(p) => recipe(p).compactBreakpoint}) {
+    flex-direction: column-reverse;
+    gap: ${theme.spacing[1]};
+  }
 `
 
 export const PageCount = styled.span`
