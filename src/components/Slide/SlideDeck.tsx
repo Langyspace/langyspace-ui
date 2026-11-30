@@ -180,6 +180,9 @@ export function SlideDeck({
       </Styled.Viewport>
       {pages.length > 0 ? (
         <Styled.PageNavigation>
+          <Styled.PageCount aria-hidden="true">
+            {index + 1}/{pages.length}
+          </Styled.PageCount>
           {pages.length > 1 ? (
             <Styled.FirstPageButton
               variant="neutral"
@@ -207,9 +210,6 @@ export function SlideDeck({
               </svg>
             </Styled.FirstPageButton>
           ) : null}
-          <Styled.PageCount aria-hidden="true">
-            {index + 1}/{pages.length}
-          </Styled.PageCount>
         </Styled.PageNavigation>
       ) : null}
       {overlay}

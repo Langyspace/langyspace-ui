@@ -2,6 +2,8 @@
 
 Fonte central de regras de conteúdo e apresentação. Ler antes de criar ou replanejar uma aula.
 
+O rodapé compartilhado dos materiais mostra a página atual e o total no canto inferior esquerdo. A seta para voltar à primeira página fica no canto inferior direito. A apresentação da professora e a revisão da aluna usam a mesma disposição.
+
 ## Revisão do dever na aula seguinte
 
 Sempre que uma aula passar um dever de casa, a aula seguinte da mesma sequência dedica o **segundo slide, logo após a capa**, a retomar aquele dever. A professora deve reconhecer na tela exatamente o que propôs. Use a mesma fonte de conteúdo e a mesma composição do encerramento anterior:
