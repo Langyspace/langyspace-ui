@@ -46,12 +46,41 @@ export const Vocabulary = styled.div.withConfig({
           margin-inline: auto;
         `
       : undefined}
+  [data-slide-fit] &[data-slide-native-scroll='true'] {
+    grid-auto-rows: max-content;
+    max-height: 58cqh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    align-content: start;
+    padding: ${theme.spacing[1]};
+    box-sizing: border-box;
+    scrollbar-width: thin;
+  }
   @container (max-width: ${theme.breakpoints.sm}) {
     ${(p) => centeredRows(p.$reference ? 4 : p.$native || p.$columns === 4 ? 2 : (p.$columns ?? 2), p.$count)}
+    &[data-slide-native-scroll='true'] {
+      ${(p) => centeredRows(2, p.$count)}
+    }
   }
+`
+export const Artwork = styled.span<{
+  $scene?: boolean
+  $regular?: boolean
+  $imageAspectRatio?: number
+}>`
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-width: 0;
+  height: ${(p) => (p.$scene && p.$regular ? 'auto' : p.$regular ? theme.exercises.vocabularyRegularHeight : p.$scene ? theme.exercises.sceneHeight : theme.exercises.vocabularyImageHeight)};
+  aspect-ratio: ${(p) => (p.$scene && p.$regular ? (p.$imageAspectRatio && p.$imageAspectRatio > 0 ? p.$imageAspectRatio : '3 / 2') : 'auto')};
+  border-radius: inherit;
+  overflow: hidden;
 `
 export const Word = styled(Pressable)<{
   $native?: boolean
+  $separateCaption?: boolean
   $plain?: boolean
   $static?: boolean
   $symbol?: boolean
@@ -100,6 +129,17 @@ export const Word = styled(Pressable)<{
   color: ${(p) => recipe(p).foreground};
   margin: 0;
   cursor: ${(p) => (p.$static ? 'default' : 'pointer')};
+  ${(p) =>
+    p.$separateCaption &&
+    css`
+      display: flex;
+      flex-direction: column;
+      align-self: start;
+      align-items: stretch;
+      height: auto;
+      min-height: 0;
+      aspect-ratio: auto;
+    `}
   &:focus-visible,
   &[data-selected-example='true'] {
     outline: 2px solid ${(p) => recipe(p).accent};
@@ -209,7 +249,7 @@ const vocabularyLabel = css`
   line-height: 1.15;
   letter-spacing: -0.01em;
   z-index: 1;
-  @media (max-width: 600px) {
+  @media (max-width: ${theme.breakpoints.sm}) {
     bottom: 6px;
     padding: 4px 10px;
     font-size: 13px;
@@ -223,6 +263,7 @@ export const WordLabel = styled.span<{
   $revealed: boolean
   $reference?: boolean
   $hasExample?: boolean
+  $separateCaption?: boolean
 }>`
   ${vocabularyLabel}
   border-radius: ${(p) => (p.$hasExample ? theme.radius.lg : undefined)};
@@ -237,11 +278,35 @@ export const WordLabel = styled.span<{
     font-size: ${theme.typography.fontSize.xs};
     line-height: ${theme.typography.lineHeight.snug};
   }
-  @media (max-width: 600px) {
+  @media (max-width: ${theme.breakpoints.sm}) {
     b {
       font-size: ${(p) => (p.$revealed ? '13.5px' : '13px')};
     }
   }
+  ${(p) =>
+    p.$separateCaption &&
+    css`
+      && {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        transform: none;
+        padding: ${theme.spacing[2]};
+        border: 0;
+        border-radius: ${theme.radius.md};
+        background: ${recipe(p).surface};
+        color: ${recipe(p).foreground};
+        box-shadow: none;
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+        overflow-wrap: anywhere;
+        line-height: ${theme.typography.lineHeight.snug};
+      }
+      && b {
+        color: inherit;
+      }
+    `}
   ${(p) =>
     p.$reference
       ? css`

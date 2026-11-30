@@ -50,7 +50,7 @@ export function VideoExercise({
   )
   if (presentation === 'inline')
     return (
-      <Styled.Root as="section" {...props}>
+      <Styled.Root as="section" {...props} data-inline-video="true">
         {title ? <Common.Heading>{title}</Common.Heading> : null}
         {beforeWatch}
         {video}

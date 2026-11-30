@@ -1,3 +1,4 @@
+import { cumulativeWordControls } from '../shared/lessonState'
 import { useState } from 'react'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
@@ -98,9 +99,21 @@ export function DevStudyVocabulary({ speech }: DevStudyRecordedProps) {
         showAll={all}
         controls={{
           showInitial: initial,
-          showAll: all,
+          ...cumulativeWordControls(
+            source.vocabulary.map((item) => item.audioId),
+            revealed,
+            all,
+            setRevealed,
+            setAll,
+            speech.stop,
+          ),
           onToggleInitial: () => setInitial((value) => !value),
-          onToggleAll: () => setAll((value) => !value),
+          onReset: () => {
+            setRevealed([])
+            setAll(false)
+            setInitial(false)
+            speech.stop()
+          },
         }}
         onReveal={(id) =>
           setRevealed((old) => (old.includes(id) ? old : [...old, id]))

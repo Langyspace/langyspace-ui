@@ -17,8 +17,8 @@ export function LikesBoardSection() {
       instructions=""
       items={likeItems}
       categories={[
-        { id: 'like', label: 'I like' },
-        { id: 'dislike', label: 'I don’t like' },
+        { id: 'like', label: 'I like', preference: 'positive' },
+        { id: 'dislike', label: 'I don’t like', preference: 'negative' },
       ]}
       assignments={assignments}
       selectedId={selectedId}

@@ -47,6 +47,19 @@ describe('Scene recording ownership and recovery', () => {
     expect(Player.all[0]?.pause).toHaveBeenCalled()
     expect(Player.all).toHaveLength(2)
   })
+  it('plays a cold second hotspot on its first click and reuses its buffer on replay', () => {
+    const { result } = fixture()
+    expect(Player.all.map((x) => x.src)).toEqual(['/first.mp3'])
+    act(() => result.current.play('second'))
+    const selected = Player.all[1]!
+    expect(selected.src).toBe('/second.mp3')
+    expect(selected.play).toHaveBeenCalledOnce()
+    expect(selected.load).toHaveBeenCalledOnce()
+    act(() => selected.onended?.())
+    act(() => result.current.play('second'))
+    expect(selected.play).toHaveBeenCalledTimes(2)
+    expect(selected.load).toHaveBeenCalledOnce()
+  })
   it('does not warm or play inactive pages, and releases buffers on exit', () => {
     const { result, rerender } = renderHook(
       ({ active }) => useSceneAudio(active, clips),
@@ -56,13 +69,13 @@ describe('Scene recording ownership and recovery', () => {
     act(() => result.current.play('first'))
     expect(Player.all).toHaveLength(0)
     rerender({ active: true })
-    expect(Player.all).toHaveLength(2)
+    expect(Player.all).toHaveLength(1)
     act(() => result.current.play('first'))
     rerender({ active: false })
     expect(result.current.playingId).toBeUndefined()
     expect(Player.all.every((x) => x.src === '')).toBe(true)
     rerender({ active: true })
-    expect(Player.all).toHaveLength(4)
+    expect(Player.all).toHaveLength(2)
   })
   it('recovers a transient media error and reports only a persistent failure', () => {
     const { result } = fixture()

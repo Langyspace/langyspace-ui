@@ -55,6 +55,10 @@ export const Root = styled.div.withConfig({
     [data-slide-fit] &:has([data-question-view]) {
       justify-content: flex-start;
     }
+    [data-slide-fit]
+      &:has([data-question-view='reference'] [data-inline-video]) {
+      justify-content: center;
+    }
   }
 `
 
@@ -78,7 +82,7 @@ export const Content = styled.div<{
     const sizes = recipe(p)
     if (p.$columns) return slideColumnWidth(sizes, p.$columns)
     if (p.$layout === 'split') return sizes.introductionWidth
-    if (p.$width && typeof p.$width === 'object') {
+    if (typeof p.$width === 'object') {
       if ('vocabularyColumns' in p.$width)
         return regularVocabularyMaxWidth(p.$width.vocabularyColumns)
       const ratio = p.$width.mediaAspectRatio
@@ -220,6 +224,20 @@ export const Body = styled.div<{ $columns?: SlidePageProps['columns'] }>`
   grid-template-columns: repeat(${(p) => p.$columns ?? 1}, minmax(0, 1fr));
   /* Only the outer exercise reserves the expanded footprint. Its cards still fit their content. */
   min-block-size: var(--slide-answer-space, 0px);
+  @container (min-width: ${theme.breakpoints.md}) {
+    &:has([data-inline-video]):has(
+        [data-question-panel] [data-slide-native-scroll]
+      ) {
+      min-block-size: 0;
+      [data-question-panel] [data-slide-native-scroll] {
+        max-block-size: 44cqh;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        padding: ${theme.spacing[1]};
+        scrollbar-width: thin;
+      }
+    }
+  }
   align-content: start;
   [data-measuring-answers] & {
     min-block-size: 0;

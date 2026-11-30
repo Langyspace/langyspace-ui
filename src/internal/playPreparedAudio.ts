@@ -23,14 +23,19 @@ export function playPreparedAudio(
       reason && typeof reason === 'object' && 'name' in reason
         ? reason.name
         : undefined
-    // pause(), page changes and load() can reject an older play; these are not media failures.
-    if (name === 'AbortError') {
+    const code = audio.error?.code
+    // Native preload interruption can reject the still-current first click. An explicit
+    // pause also rejects with AbortError, but leaves the element paused without a load error.
+    const interruptedLoad =
+      code === 1 || (name === 'AbortError' && audio.paused === false)
+    if (name === 'AbortError' && !interruptedLoad) {
       failed = true
       return
     }
     const recoverable =
       name !== 'NotAllowedError' &&
-      ([2, 3, 4].includes(audio.error?.code ?? 0) ||
+      (interruptedLoad ||
+        [2, 3, 4].includes(code ?? 0) ||
         name === 'NetworkError' ||
         name === 'NotSupportedError')
     // load() resets currentTime. A late error must not replay an already heard prefix,

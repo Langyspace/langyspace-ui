@@ -3484,10 +3484,7 @@
           "from": "eleven_multilingual_v2",
           "to": "eleven_flash_v2"
         },
-        "omittedUnsupportedFields": [
-          "style",
-          "use_speaker_boost"
-        ]
+        "omittedUnsupportedFields": ["style", "use_speaker_boost"]
       },
       "provider": "elevenlabs",
       "requestId": "NoNb0D6HHVJPWx2aLZSz",
@@ -13483,41 +13480,20 @@
       "sourceProvenance": "stories/materials/Course/audio-provenance81.json",
       "modelId": "eleven_multilingual_v2",
       "voiceSettings": {
-        "stability": 0.5,
+        "stability": 0.58,
         "similarity_boost": 0.75,
-        "style": 0.1,
+        "style": 0,
         "use_speaker_boost": true,
         "speed": 0.92
-      },
-      "synthesisInput": "All right. I'll bring a raincoat. What about lunch?",
-      "requestBody": {
-        "text": "All right. I'll bring a raincoat. What about lunch?",
-        "model_id": "eleven_multilingual_v2",
-        "voice_settings": {
-          "stability": 0.5,
-          "similarity_boost": 0.75,
-          "style": 0.1,
-          "use_speaker_boost": true,
-          "speed": 0.92
-        }
       },
       "file": "assets/audio/A211-D81.6.mp3",
       "phoneticControl": null,
       "configurationDelta": {},
       "provider": "elevenlabs",
-      "requestId": "4lSbgBZvsZAIIUzejUb5",
-      "providerHeaders": {
-        "request-id": "4lSbgBZvsZAIIUzejUb5",
-        "character-cost": "20",
-        "content-type": "audio/mpeg",
-        "history-item-id": "ineycmwj23sCDUSOIv5C"
-      },
       "httpStatus": 200,
-      "sha256": "22cce3421cd61079482bb6f04a5f27ff8e964624d0ecc01f6d558d2875ec4a77",
-      "bytes": 57721,
-      "processing": "Raw provider MP3; no trim, cut, gain, crossfade or composition",
-      "generationAttempts": 1,
-      "generatedAt": "2026-11-27T17:09:17.912Z",
+      "sha256": "c8e1cdc73095eea8ec9364f7228871e8608cbc3790ceea5702191a71a6bf6bb7",
+      "bytes": 57303,
+      "generatedAt": "2026-11-30T18:29:34.990862+00:00",
       "pcmAnalysis": {
         "thresholdDbFS": -45,
         "method": "first/last PCM sample with absolute amplitude above threshold; measurement only",
@@ -13525,13 +13501,49 @@
         "trailingQuietFrames": 14091,
         "totalFrames": 155648
       },
-      "durationSeconds": 3.5294331065759637,
+      "durationSeconds": 3.50299,
       "sampleRate": 44100,
       "channels": 1,
-      "correctiveRevision": 156,
-      "replacesSha256": "9f6fdbfeb4790ea97d588411e700f5fc00b9da18ef8f7faf65fa81e30f4ab995",
+      "replacesSha256": "22cce3421cd61079482bb6f04a5f27ff8e964624d0ecc01f6d558d2875ec4a77",
       "lesson": "A2.11",
-      "status": "ready"
+      "status": "ready",
+      "sourceSha256": "5944f3163e13ba795b5396005f73262869ab25c1119dc8334dbc733ddf60ae07",
+      "sourceRequestId": "tyh5oFHTQw7ND3kh2Y74",
+      "synthesisInput": "All right, I'll bring a raincoat. What about lunch?",
+      "requestBody": {
+        "model_id": "eleven_multilingual_v2",
+        "language_code": "en",
+        "voice_settings": {
+          "stability": 0.58,
+          "similarity_boost": 0.75,
+          "style": 0,
+          "use_speaker_boost": true,
+          "speed": 0.92
+        },
+        "seed": 98413,
+        "text": "All right, I'll bring a raincoat. What about lunch?",
+        "previous_text": "At nine. If we miss it, we can take the next one at nine thirty.",
+        "next_text": "If we go to the museum, we'll eat at the café inside."
+      },
+      "requestId": "tyh5oFHTQw7ND3kh2Y74",
+      "providerHeaders": {
+        "request-id": "tyh5oFHTQw7ND3kh2Y74",
+        "history-item-id": "zWpp30MTfxelJNNdBVBj",
+        "character-cost": "20",
+        "content-type": "audio/mpeg"
+      },
+      "disposition": "contextual_retaking",
+      "processing": {
+        "sampleRate": 44100,
+        "preRollSamples": 882,
+        "interSegmentPaddingSamples": [],
+        "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3."
+      },
+      "verification": {
+        "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+        "transcript": "All right, I'll bring a raincoat. What about lunch?",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "material": "Course",
@@ -14468,41 +14480,20 @@
       "sourceProvenance": "stories/materials/Course/audio-provenance81.json",
       "modelId": "eleven_multilingual_v2",
       "voiceSettings": {
-        "stability": 0.5,
+        "stability": 0.63,
         "similarity_boost": 0.75,
-        "style": 0.1,
+        "style": 0,
         "use_speaker_boost": true,
         "speed": 0.92
-      },
-      "synthesisInput": "Great. Let's split the bill so it's simple for everyone.",
-      "requestBody": {
-        "text": "Great. Let's split the bill so it's simple for everyone.",
-        "model_id": "eleven_multilingual_v2",
-        "voice_settings": {
-          "stability": 0.5,
-          "similarity_boost": 0.75,
-          "style": 0.1,
-          "use_speaker_boost": true,
-          "speed": 0.92
-        }
       },
       "file": "assets/audio/A212-D81.8.mp3",
       "phoneticControl": null,
       "configurationDelta": {},
       "provider": "elevenlabs",
-      "requestId": "j52ygxBGEN0uMKiP6ztl",
-      "providerHeaders": {
-        "request-id": "j52ygxBGEN0uMKiP6ztl",
-        "character-cost": "22",
-        "content-type": "audio/mpeg",
-        "history-item-id": "4c07ne1puAhdkXpY0ZJ5"
-      },
       "httpStatus": 200,
-      "sha256": "fdc29604048e8a03a8c4ad869d906ecc5267d0565f7921137a1665e8f9a1be8c",
-      "bytes": 53123,
-      "processing": "Raw provider MP3; no trim, cut, gain, crossfade or composition",
-      "generationAttempts": 1,
-      "generatedAt": "2026-11-27T17:09:18.356Z",
+      "sha256": "1cb8e56d9f37598ec057ad9339a3c11ef343d7bbd753816ad851430a274e7696",
+      "bytes": 53959,
+      "generatedAt": "2026-11-30T18:24:02.826505+00:00",
       "pcmAnalysis": {
         "thresholdDbFS": -45,
         "method": "first/last PCM sample with absolute amplitude above threshold; measurement only",
@@ -14510,13 +14501,48 @@
         "trailingQuietFrames": 15978,
         "totalFrames": 143360
       },
-      "durationSeconds": 3.250793650793651,
+      "durationSeconds": 3.31723,
       "sampleRate": 44100,
       "channels": 1,
-      "correctiveRevision": 156,
-      "replacesSha256": "e60fbeba11b1e14be6e747bfb9116efe07326b4a2cad63513636aea65f77c6bf",
+      "replacesSha256": "fdc29604048e8a03a8c4ad869d906ecc5267d0565f7921137a1665e8f9a1be8c",
       "lesson": "A2.12",
-      "status": "ready"
+      "status": "ready",
+      "sourceSha256": "ed146d567a7e63c72a589630498e56e0a534e1761bdeeb8ccdaaed9744dd6be4",
+      "sourceRequestId": "mGqpMxq5J5V9pZbjZqO8",
+      "synthesisInput": "Great, let's split the bill so it's simple for everyone.",
+      "requestBody": {
+        "model_id": "eleven_multilingual_v2",
+        "language_code": "en",
+        "voice_settings": {
+          "stability": 0.63,
+          "similarity_boost": 0.75,
+          "style": 0,
+          "use_speaker_boost": true,
+          "speed": 0.92
+        },
+        "seed": 537290,
+        "text": "Great, let's split the bill so it's simple for everyone.",
+        "previous_text": "Thanks. I can book the table when they reply."
+      },
+      "requestId": "mGqpMxq5J5V9pZbjZqO8",
+      "providerHeaders": {
+        "request-id": "mGqpMxq5J5V9pZbjZqO8",
+        "history-item-id": "Bbx5qkwj1shJTJVRS9yq",
+        "character-cost": "22",
+        "content-type": "audio/mpeg"
+      },
+      "disposition": "contextual_retaking",
+      "processing": {
+        "sampleRate": 44100,
+        "preRollSamples": 882,
+        "interSegmentPaddingSamples": [],
+        "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3."
+      },
+      "verification": {
+        "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+        "transcript": "Great. Let's split the bill so it's simple for everyone",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "material": "Course",
@@ -32532,36 +32558,64 @@
       "voiceId": "cgSgspJ2msm6clMCkdW9",
       "modelId": "eleven_multilingual_v2",
       "voiceSettings": {
-        "stability": 0.5,
+        "stability": 0.76,
         "similarity_boost": 0.75,
-        "style": 0.1,
+        "style": 0,
         "use_speaker_boost": true,
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "HWWUITZUJGntsD0RUA2u",
+      "httpStatus": 200,
+      "sha256": "cc92085eef7eb324ab7f7da660849b56d7cc6fd91f0522ad116b115c7a15969e",
+      "bytes": 61901,
+      "durationSeconds": 3.80188,
+      "replacesSha256": "165201309d7617d236ba33382d04b5e66fad33ac7ae13a9096a00a648503c68f",
+      "sampleRate": 44100,
+      "channels": 1,
+      "sourceSha256": "0bc8976b8e1293a893ab41092f0d7718ba2697e3ffcae5716fa60b6fcad2f65b",
+      "sourceRequestId": "KgTulYt0jHOTmbHZjVLU",
       "synthesisInput": "Of course. Then we'll know what's done and what still needs a decision.",
       "requestBody": {
-        "text": "Of course. Then we'll know what's done and what still needs a decision.",
         "model_id": "eleven_multilingual_v2",
+        "language_code": "en",
         "voice_settings": {
-          "stability": 0.5,
+          "stability": 0.76,
           "similarity_boost": 0.75,
-          "style": 0.1,
+          "style": 0,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 723429,
+        "text": "Of course. Then we'll know what's done and what still needs a decision.",
+        "previous_text": "Thanks. Please say what you've checked, not just that everything looks fine."
       },
-      "disposition": "generated_missing",
+      "requestId": "KgTulYt0jHOTmbHZjVLU",
       "providerHeaders": {
-        "request-id": "HWWUITZUJGntsD0RUA2u",
+        "request-id": "KgTulYt0jHOTmbHZjVLU",
+        "history-item-id": "WKdDD3KHYAgbNc7iQKgD",
         "character-cost": "28",
         "content-type": "audio/mpeg"
       },
-      "httpStatus": 200,
-      "sha256": "165201309d7617d236ba33382d04b5e66fad33ac7ae13a9096a00a648503c68f",
-      "bytes": 60647,
-      "durationSeconds": 3.715193
+      "disposition": "contextual_retaking",
+      "generatedAt": "2026-11-30T18:31:58.458726+00:00",
+      "processing": {
+        "sampleRate": 44100,
+        "preRollSamples": 1323,
+        "interSegmentPaddingSamples": [],
+        "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3.",
+        "quietCutBetweenWords": {
+          "afterWords": 2,
+          "startSample": 38523,
+          "removedSamples": 28224,
+          "maxRemovedAbsoluteSample16bit": 14,
+          "originalSelectedFileSha256": "28debeeb7bc8a0da9007be737a469a07b2531f4e9901fdd00bca72a577c97628"
+        }
+      },
+      "verification": {
+        "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+        "transcript": "Of course. Then we'll know what's done and what still needs a decision",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "material": "Course",
@@ -39394,36 +39448,65 @@
       "voiceId": "cgSgspJ2msm6clMCkdW9",
       "modelId": "eleven_multilingual_v2",
       "voiceSettings": {
-        "stability": 0.5,
+        "stability": 0.63,
         "similarity_boost": 0.75,
-        "style": 0.1,
+        "style": 0,
         "use_speaker_boost": true,
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "StJu5PE5auy2002ioprO",
+      "httpStatus": 200,
+      "sha256": "845ff54d1e08530da5a2411f70cf3c839d7fd9e6b3bdf6a3f4dbd774da2f7177",
+      "bytes": 100771,
+      "durationSeconds": 6.23091,
+      "replacesSha256": "6b4271376cf3759a26d34d935096073f9205d93190a89326ea3c4857fba18de8",
+      "sampleRate": 44100,
+      "channels": 1,
+      "sourceSha256": "665a0552c4afe41aca990dec3d3b095673770b73ceb362c3a5a95d1284fc75fa",
+      "sourceRequestId": "FgFZrcn3BOXh7rotbLpe",
       "synthesisInput": "Not yet, but the café staff think they've seen it. I was convinced it had gone on the train.",
       "requestBody": {
-        "text": "Not yet, but the café staff think they've seen it. I was convinced it had gone on the train.",
         "model_id": "eleven_multilingual_v2",
+        "language_code": "en",
         "voice_settings": {
-          "stability": 0.5,
+          "stability": 0.63,
           "similarity_boost": 0.75,
-          "style": 0.1,
+          "style": 0,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 537290,
+        "text": "Not yet, but the café staff think they've seen it. I was convinced it had gone on the train.",
+        "previous_text": "You look relieved. Have you found the scarf you thought you'd lost?",
+        "next_text": "When did you actually notice it was missing?"
       },
-      "disposition": "generated_missing",
+      "requestId": "FgFZrcn3BOXh7rotbLpe",
       "providerHeaders": {
-        "request-id": "StJu5PE5auy2002ioprO",
+        "request-id": "FgFZrcn3BOXh7rotbLpe",
+        "history-item-id": "8yQBDq3n0uRbHBMiX8lB",
         "character-cost": "37",
         "content-type": "audio/mpeg"
       },
-      "httpStatus": 200,
-      "sha256": "6b4271376cf3759a26d34d935096073f9205d93190a89326ea3c4857fba18de8",
-      "bytes": 84470,
-      "durationSeconds": 5.20127
+      "disposition": "contextual_retaking",
+      "generatedAt": "2026-11-30T18:24:00.666865+00:00",
+      "processing": {
+        "sampleRate": 44100,
+        "preRollSamples": 1323,
+        "interSegmentPaddingSamples": [],
+        "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3.",
+        "quietCutBetweenWords": {
+          "afterWords": 2,
+          "startSample": 33113,
+          "removedSamples": 19404,
+          "maxRemovedAbsoluteSample16bit": 32,
+          "originalSelectedFileSha256": "0bef1c370ae377979b799710181c1e98af7329009d8edf75f2dc0a5a05133a3d"
+        }
+      },
+      "verification": {
+        "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+        "transcript": "Not yet, but the cafe staff think they've seen it. I was convinced it had gone on the train",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "material": "Course",
@@ -42880,36 +42963,65 @@
       "voiceId": "cgSgspJ2msm6clMCkdW9",
       "modelId": "eleven_multilingual_v2",
       "voiceSettings": {
-        "stability": 0.5,
+        "stability": 0.63,
         "similarity_boost": 0.75,
-        "style": 0.1,
+        "style": 0,
         "use_speaker_boost": true,
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "PEclKE2rkSF6mPlUWEcn",
+      "httpStatus": 200,
+      "sha256": "327f66e28e36c73913576e4f94de5d6701e4e1925c2d374bbd0781a5f9cfc743",
+      "bytes": 96591,
+      "durationSeconds": 5.96227,
+      "replacesSha256": "82420b1cafa604de308346e9a3213bf9f3c1ffa1af1cc034ba9aedfee6f7873f",
+      "sampleRate": 44100,
+      "channels": 1,
+      "sourceSha256": "e2fa149fd655f1ca4ed4a54da1f238c95eb1365e3938c13db3b8f1c7b43b4d81",
+      "sourceRequestId": "0w6NA7kNYGkOSRWz8Yrv",
       "synthesisInput": "Yes, provided the dates are agreed a week ahead. The trial shouldn't erase that limit.",
       "requestBody": {
-        "text": "Yes, provided the dates are agreed a week ahead. The trial shouldn't erase that limit.",
         "model_id": "eleven_multilingual_v2",
+        "language_code": "en",
         "voice_settings": {
-          "stability": 0.5,
+          "stability": 0.63,
           "similarity_boost": 0.75,
-          "style": 0.1,
+          "style": 0,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 537290,
+        "text": "Yes, provided the dates are agreed a week ahead. The trial shouldn't erase that limit.",
+        "previous_text": "Would you agree to a four-week trial before reviewing it?",
+        "next_text": "Then the shared interest is regular contact; frequency and notice are the variables."
       },
-      "disposition": "generated_missing",
+      "requestId": "0w6NA7kNYGkOSRWz8Yrv",
       "providerHeaders": {
-        "request-id": "PEclKE2rkSF6mPlUWEcn",
+        "request-id": "0w6NA7kNYGkOSRWz8Yrv",
+        "history-item-id": "IHdDU0x6Tn9EMaDcwL2U",
         "character-cost": "34",
         "content-type": "audio/mpeg"
       },
-      "httpStatus": 200,
-      "sha256": "82420b1cafa604de308346e9a3213bf9f3c1ffa1af1cc034ba9aedfee6f7873f",
-      "bytes": 88650,
-      "durationSeconds": 5.479909
+      "disposition": "contextual_retaking",
+      "generatedAt": "2026-11-30T18:24:02.123554+00:00",
+      "processing": {
+        "sampleRate": 44100,
+        "preRollSamples": 882,
+        "interSegmentPaddingSamples": [],
+        "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3.",
+        "quietCutBetweenWords": {
+          "afterWords": 1,
+          "startSample": 28917,
+          "removedSamples": 18522,
+          "maxRemovedAbsoluteSample16bit": 20,
+          "originalSelectedFileSha256": "67da694f9fd5163f1395f03f0ba4f8a693679cc6d8bc12da3cf6440ee8d2ef53"
+        }
+      },
+      "verification": {
+        "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+        "transcript": "Yes, provided the dates are agreed a week ahead. The trial shouldn't erase that limit",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "material": "Course",
@@ -49711,64 +49823,44 @@
       "text": "bag. How much is this bag?",
       "file": "assets/audio/A111-FS81.3.mp3",
       "provider": "elevenlabs",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "modelId": null,
+      "sha256": "cc6c7e006507c99cd0bff851935f17262e1738d426895e1ccebc8ae057c1f182",
+      "bytes": 35151,
+      "durationSeconds": 2.1332,
+      "sampleRate": 44100,
+      "channels": 1,
+      "replacesSha256": "2a70cea43468ef12e9437e94af92f220dc450ac70d2add1e4b0dd44dc60270a8",
+      "lesson": "A1.11",
+      "status": "ready",
       "kind": "derived-speech",
       "isDerived": true,
       "requestId": null,
-      "sourceRequestIds": [
-        "NoNb0D6HHVJPWx2aLZSz",
-        "moE4eeheuLEvuMxTkVwC"
-      ],
-      "voiceId": "cgSgspJ2msm6clMCkdW9",
-      "modelId": null,
-      "sourceModelIds": [
-        "eleven_flash_v2",
-        "eleven_multilingual_v2"
-      ],
-      "sha256": "2a70cea43468ef12e9437e94af92f220dc450ac70d2add1e4b0dd44dc60270a8",
-      "bytes": 34315,
-      "durationSeconds": 2.0661678004535147,
-      "sampleRate": 44100,
-      "channels": 1,
+      "disposition": "complete_label_and_example",
       "derivation": {
-        "method": "Concatenate complete decoded new controlled label and original example with measured quiet plus only remaining silence to350ms; no trimming/crossfade/gain/time-stretch",
+        "sampleRate": 44100,
+        "preRollSamples": 1323,
+        "interSegmentPaddingSamples": [591],
+        "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3.",
         "sourceLabel": {
-          "id": "A111-V81.3",
-          "sha256": "7dfa43e38dd26336ea00bd65002ded7c34dd29b55fd9fa43178a0b872a19812e",
-          "requestId": "NoNb0D6HHVJPWx2aLZSz",
-          "file": "assets/audio/A111-V81.3.mp3",
-          "frames": 28672,
-          "leadingQuietFrames": 3298,
-          "trailingQuietFrames": 10558
+          "sha256": "839c60d31ae8b1612ca76b498624a78da5aeef84e65b9c707ee581284f4f3de1",
+          "file": "Practice/assets/pronunciation-followup-20261130/bag.mp3",
+          "requestId": "exqF3Qg3yqMVl0y6KU1V",
+          "phoneme": "B AE1 G"
         },
         "sourceExample": {
-          "id": "A111-FE81.3",
-          "text": "How much is this bag?",
           "sha256": "e485b3ce27e37ad0b3cb093aabb321cca36d3c6adf54a5708815c47d94624a59",
-          "requestId": "moE4eeheuLEvuMxTkVwC",
-          "file": "assets/audio/A111-FE81.3.mp3",
-          "frames": 61440,
-          "leadingQuietFrames": 3871,
-          "trailingQuietFrames": 14467
-        },
-        "pauseTargetFrames": 15435,
-        "naturalEdgeQuietFrames": 14429,
-        "insertedSilenceFrames": 1006,
-        "boundaryQuietFrames": 15435,
-        "boundaryQuietMilliseconds": 350.0,
-        "quietMeasurementMethod": "first/last PCM sample with absolute amplitude above threshold; measurement only",
-        "quietThresholdDbFS": -45,
-        "trim": false,
-        "crossfade": false,
-        "gain": false,
-        "timeStretch": false,
-        "pcmFrames": 91118,
-        "pcmMasterSha256": "a30dabc11ac5b6210b6e2d6d73a842103a6e0d93550eebd73430c8e90fd47673",
-        "newPhonemesGeneratedForExample": false
+          "file": "Course/assets/audio/A111-FE81.3.mp3",
+          "requestId": "moE4eeheuLEvuMxTkVwC"
+        }
       },
-      "correctiveRevision": 156,
-      "replacesSha256": "fb9076884ba5cc997427adf1c66cb4203d5635634fd8b8925c0cce3b849f93a1",
-      "lesson": "A1.11",
-      "status": "ready"
+      "sourceModelIds": ["eleven_flash_v2", "eleven_multilingual_v2"],
+      "sourceRequestIds": ["exqF3Qg3yqMVl0y6KU1V", "moE4eeheuLEvuMxTkVwC"],
+      "verification": {
+        "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+        "transcript": "Bag. How much is this bag?",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "material": "Course",
@@ -59958,12 +60050,7 @@
   ],
   "feedback156": {
     "scope": "Only newly reported high-priority audio; existing completed corrections preserved",
-    "ids": [
-      "A111-V81.3",
-      "A211-D81.6",
-      "A212-D81.8",
-      "A111-FS81.3"
-    ],
+    "ids": ["A111-V81.3", "A211-D81.6", "A212-D81.8", "A111-FS81.3"],
     "deltaSha256": "0c5c38f2372a129b5bbf0755f3d5b8270973923716b8519fd540e0883b36c6bb"
   }
 }

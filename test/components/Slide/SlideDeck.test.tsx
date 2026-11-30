@@ -288,6 +288,28 @@ describe('SlideDeck', () => {
     },
   )
 
+  it('offers the available directions and keeps the separate return to the beginning', () => {
+    render(<SlideDeck label="Aula" pages={pages} />)
+    const { scroll, scrollTo } = geometry()
+    const previous = () =>
+      screen.queryByRole('button', { name: 'Página anterior' })
+    const next = () => screen.queryByRole('button', { name: 'Próxima página' })
+    expect(previous()).toBeNull()
+    fireEvent.click(next()!)
+    expect(scrollTo).toHaveBeenLastCalledWith({ top: 500, behavior: 'smooth' })
+    scroll(500)
+    expect(previous()).toBeVisible()
+    expect(next()).toBeVisible()
+    scroll(1000)
+    expect(next()).toBeNull()
+    fireEvent.click(previous()!)
+    expect(scrollTo).toHaveBeenLastCalledWith({ top: 500, behavior: 'smooth' })
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Voltar à primeira página' }),
+    )
+    expect(scrollTo).toHaveBeenLastCalledWith({ top: 0, behavior: 'smooth' })
+  })
+
   it('navigates previous, preserving keyboard focus when the first-page button disappears', () => {
     render(<SlideDeck label="Aula" pages={pages} />)
     const { scroll, scrollTo, viewport } = geometry()

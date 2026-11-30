@@ -11,6 +11,8 @@ export interface ImageSortItem {
 export interface ImageSortCategory {
   id: string
   label: string
+  /** A personal preference, independent of right/wrong grading. */
+  preference?: 'positive' | 'negative'
 }
 export interface ImageSortBoardProps extends Omit<
   ComponentPropsWithRef<'section'>,

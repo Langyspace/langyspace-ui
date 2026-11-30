@@ -3,6 +3,7 @@ import { playPreparedAudio } from '../../src/internal/playPreparedAudio'
 const fixture = () => {
   const audio = {
     currentTime: 0,
+    paused: true,
     error: null as { code: number } | null,
     onerror: null as (() => void) | null,
     play: vi.fn(() => Promise.resolve()),
@@ -38,6 +39,29 @@ describe('Owned native media recovery', () => {
     expect(f.audio.play).toHaveBeenCalledTimes(2)
     expect(f.onFailure).not.toHaveBeenCalled()
     expect(f.onStarted).toHaveBeenCalledOnce()
+  })
+  it('recovers a native MEDIA_ERR_ABORTED on the current first click', async () => {
+    const f = fixture()
+    playPreparedAudio(f.element, f)
+    f.audio.error = { code: 1 }
+    f.audio.onerror?.()
+    await settle()
+    expect(f.audio.load).toHaveBeenCalledOnce()
+    expect(f.audio.play).toHaveBeenCalledTimes(2)
+    expect(f.onStarted).toHaveBeenCalledOnce()
+    expect(f.onFailure).not.toHaveBeenCalled()
+  })
+  it('recovers an interrupted pending play while the same unpaused request owns it', async () => {
+    const f = fixture()
+    f.audio.paused = false
+    f.audio.play.mockRejectedValueOnce(
+      new DOMException('interrupted load', 'AbortError'),
+    )
+    playPreparedAudio(f.element, f)
+    await settle()
+    expect(f.audio.play).toHaveBeenCalledTimes(2)
+    expect(f.onStarted).toHaveBeenCalledOnce()
+    expect(f.onFailure).not.toHaveBeenCalled()
   })
   it('reports a persistent failure once without an infinite load/retry loop', () => {
     const f = fixture()

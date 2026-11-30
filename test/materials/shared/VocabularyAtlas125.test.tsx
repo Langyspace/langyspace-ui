@@ -42,24 +42,24 @@ it('keeps the mixed seven-item atlas regions separate instead of treating it as 
   if (page.kind !== 'vocabulary' || !('items' in page))
     throw Error('Expected vocabulary cards')
   expect(page.items).toHaveLength(7)
-  expect(page.items[3]!.imageRegion).toMatchObject({
-    columns: 1280,
-    rows: 721,
-    column: 945,
-    row: 0,
-    columnSpan: 335,
-    rowSpan: 360,
-  })
-  expect(page.items[4]!.imageRegion).toMatchObject({
-    column: 0,
-    row: 360,
-    columnSpan: 427,
-    rowSpan: 361,
-  })
-  expect(page.items[6]!.imageRegion).toMatchObject({
-    column: 853,
-    row: 360,
-    columnSpan: 427,
-    rowSpan: 361,
-  })
+  // The November classroom artwork keeps four scenes above three panoramic cells.
+  const regions = page.items.map((item) => item.imageRegion!)
+  expect(
+    regions.map(({ column, row, columnSpan, rowSpan }) => [
+      column,
+      row,
+      columnSpan,
+      rowSpan,
+    ]),
+  ).toEqual([
+    [1, 1, 416, 467],
+    [420, 1, 415, 467],
+    [838, 1, 414, 467],
+    [1255, 1, 416, 467],
+    [1, 471, 540, 469],
+    [544, 471, 551, 469],
+    [1098, 471, 573, 469],
+  ])
+  for (const region of regions)
+    expect(region).toMatchObject({ columns: 1672, rows: 941 })
 })

@@ -9,7 +9,10 @@ export function useSceneAudio(
   active: boolean,
   clips: Readonly<Record<string, string>>,
 ) {
-  const preparedAudio = usePreparedAudio(active ? Object.values(clips) : [])
+  // A scene can have many independent hotspots. Warm its first clip, then give
+  // the user’s actual selection priority and keep visited recordings for replay.
+  const sources = active ? Object.values(clips) : []
+  const preparedAudio = usePreparedAudio(sources, sources.slice(0, 1))
   const playerRef = useRef<HTMLAudioElement | null>(null)
   const requestRef = useRef(0)
   const [playingId, setPlayingId] = useState<string>()

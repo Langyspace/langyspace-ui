@@ -77,6 +77,29 @@ it('keeps exact recorded dialogue identity, sequencing and resume on the same el
   expect(result.current.error).toContain('unavailable')
   expect(result.current.has({ id: 'one', text: 'Different text' })).toBe(false)
 })
+it('plays turns two, three and four with the element authorized by the initial gesture', () => {
+  const clips = ['one', 'two', 'three', 'four'].map((id) => ({
+    id,
+    text: id,
+    src: `/${id}.mp3`,
+  }))
+  const { result } = renderHook(() => useRecordedAudio(clips))
+  act(() => result.current.speak(clips))
+  const authorized = Media.all[0]!
+  const firstEnd = authorized.onended
+  for (const clip of clips.slice(1)) {
+    act(() => authorized.onended?.())
+    expect(authorized.src).toBe(clip.src)
+    expect(result.current.playingId).toBe(clip.id)
+    act(() => firstEnd?.())
+    expect(result.current.playingId).toBe(clip.id)
+  }
+  expect(authorized.play).toHaveBeenCalledTimes(4)
+  expect(
+    Media.all.slice(1).every((audio) => audio.play.mock.calls.length === 0),
+  ).toBe(true)
+})
+
 it('cancels a recorded request and frees its decoder when the recording scope changes', () => {
   const clips = [{ id: 'one', text: 'First', src: '/one.mp3' }]
   const { result, rerender } = renderHook(
@@ -110,7 +133,9 @@ it('lets the first gesture start its clip on a cold lesson and only preloads the
   expect(Media.all[0]!.play).toHaveBeenCalledOnce()
   expect(Media.all[1]!.play).not.toHaveBeenCalled()
   act(() => Media.all[0]!.onended?.())
-  expect(Media.all[1]!.play).toHaveBeenCalledOnce()
+  expect(Media.all[0]!.src).toBe('/next.mp3')
+  expect(Media.all[0]!.play).toHaveBeenCalledTimes(2)
+  expect(Media.all[1]!.play).not.toHaveBeenCalled()
 })
 
 it('keeps the first pending request on a repeated click and allows a different selection to take over', () => {

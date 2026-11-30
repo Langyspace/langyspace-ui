@@ -133,7 +133,7 @@
       "id": "HW.1.back",
       "speaker": "Ana",
       "displayText": "I read the job description before the interview.",
-      "synthesisInput": "I read the job description before the interview.",
+      "synthesisInput": "I <phoneme alphabet=\"cmu-arpabet\" ph=\"R EH1 D\">read</phoneme> the job description before the interview.",
       "file": "assets/audio/HW.1.back.mp3",
       "usage": "homework vocabulary and introductory vocabulary",
       "lesson": "interviews",
@@ -141,35 +141,54 @@
       "provider": "elevenlabs",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
       "voiceName": "Jessica",
-      "modelId": "eleven_multilingual_v2",
+      "modelId": "eleven_flash_v2",
       "languageCode": "en",
       "outputFormat": "mp3_44100_128",
       "voiceSettings": {
-        "stability": 0.5,
+        "stability": 0.55,
         "similarity_boost": 0.75,
-        "style": 0.1,
-        "use_speaker_boost": true,
         "speed": 0.92
       },
-      "assetPath": "/Users/margaridamartins/Documents/Codex/2026-11-18/new-chat-3/outputs/material-review131/developer-audio/interviews/assets/audio/HW.1.back.mp3",
+      "assetPath": "stories/materials/DevInterviews131/assets/audio/HW.1.back.mp3",
       "status": "ready",
       "generationAttempts": 1,
-      "requestId": "BrhKAhCnBe0eJgdLHS97",
-      "synthesisFingerprint": "2ed5b32241f4a7007d4b7cd49b42f2cddbdcfc28405758cf995288f9c584d873",
-      "disposition": "generated_missing",
+      "requestId": "UhCN681hDcH3QyeN9cMX",
+      "synthesisFingerprint": "c1cc9eb3cf9051dd2733dd4467b88cc1ea7383cb9c4af922cb6ee2dd885cf353",
+      "disposition": "past_tense_pronunciation",
       "httpStatus": 200,
       "providerHeaders": {
-        "request-id": "BrhKAhCnBe0eJgdLHS97",
-        "character-cost": "19",
-        "Content-Length": "42674",
+        "request-id": "UhCN681hDcH3QyeN9cMX",
+        "history-item-id": "KSaJMfXGzcogHWK5Noow",
+        "character-cost": "9",
         "content-type": "audio/mpeg"
       },
-      "bytes": 42674,
-      "sha256": "1562c0bb23fab29ad47c966548c9859dd7efa044e9d4ce2d464f6052fa5feabb",
-      "durationSeconds": 2.600635,
+      "bytes": 35987,
+      "sha256": "fdd65f6b15a4a3dc043dc18abe4497668f0c66ba7db3a99040e0429c6c8b0635",
+      "durationSeconds": 2.182676,
       "codec": "mp3",
       "sampleRate": 44100,
-      "bitRate": 128000
+      "bitRate": 128000,
+      "replacesSha256": "1562c0bb23fab29ad47c966548c9859dd7efa044e9d4ce2d464f6052fa5feabb",
+      "requestBody": {
+        "model_id": "eleven_flash_v2",
+        "language_code": "en",
+        "voice_settings": {
+          "stability": 0.55,
+          "similarity_boost": 0.75,
+          "speed": 0.92
+        },
+        "seed": 98413,
+        "text": "I <phoneme alphabet=\"cmu-arpabet\" ph=\"R EH1 D\">read</phoneme> the job description before the interview."
+      },
+      "phoneticControl": {
+        "alphabet": "cmu-arpabet",
+        "phoneme": "R EH1 D",
+        "meaning": "past simple; original Portuguese example: Eu li a descrição da vaga antes da entrevista."
+      },
+      "verification": {
+        "transcript": "I read the job description before the interview",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "id": "HW.2.front",
