@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para sugerir uma ação depois de how about, usamos o verbo com ing. Por isso a sugestão é meeting, não meet. A frase fica assim: “How about meeting on Friday?”"
+            "message": "Para sugerir uma ação depois de how about, usamos o verbo com ing."
           },
           "wrong": {
-            "title": "Para sugerir uma ação depois de how about, usamos o verbo com ing.",
-            "message": "Por isso a sugestão é meeting, não meet. A frase fica assim: “How about meeting on Friday?”"
+            "title": "Veja a regra.",
+            "message": "Para sugerir uma ação depois de how about, usamos o verbo com ing."
           }
         },
         "context": "How about ___ on Friday?"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de why don’t we, o verbo fica na forma básica. Use book, sem ing. Por isso: “Why don’t we book a table?”"
+            "message": "Depois de why don’t we, o verbo fica na forma básica."
           },
           "wrong": {
-            "title": "Depois de why don’t we, o verbo fica na forma básica.",
-            "message": "Use book, sem ing. Por isso: “Why don’t we book a table?”"
+            "title": "Veja a regra.",
+            "message": "Depois de why don’t we, o verbo fica na forma básica."
           }
         },
         "context": "Why don’t we book a table?"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Let’s já introduz a sugestão. O verbo check vem diretamente depois, sem to. Por isso: “Let’s check the time first”"
+            "message": "Depois de let’s, use o verbo básico, sem to: check."
           },
           "wrong": {
-            "title": "Let’s já introduz a sugestão.",
-            "message": "O verbo check vem diretamente depois, sem to. Por isso: “Let’s check the time first”"
+            "title": "Veja a regra.",
+            "message": "Depois de let’s, use o verbo básico, sem to: check."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "That é singular, então o verbo fica sounds. É a mesma concordância que você já usa em she works. Por isso: “That sounds good”"
+            "message": "That é singular, então o verbo fica sounds."
           },
           "wrong": {
-            "title": "That é singular, então o verbo fica sounds.",
-            "message": "É a mesma concordância que você já usa em she works. Por isso: “That sounds good”"
+            "title": "Veja a regra.",
+            "message": "That é singular, então o verbo fica sounds."
           }
         },
         "context": "That ___ good"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para dizer que gostaria muito de participar, a combinação é would love to mais o verbo. O to precisa aparecer antes de join. Por isso: “I’d love to join you”"
+            "message": "Para dizer que gostaria muito de participar, a combinação é would love to mais o verbo."
           },
           "wrong": {
-            "title": "Para dizer que gostaria muito de participar, a combinação é would love to mais o verbo.",
-            "message": "O to precisa aparecer antes de join. Por isso: “I’d love to join you”"
+            "title": "Veja a regra.",
+            "message": "Para dizer que gostaria muito de participar, a combinação é would love to mais o verbo."
           }
         },
         "context": "I’d love join you"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de how about, uma ação aparece na forma com -ing, como having dinner. Também se pode fazer a sugestão com o substantivo sozinho, How about dinner?"
+            "message": "Depois de how about, uma ação aparece na forma com -ing, como having dinner."
           },
           "wrong": {
-            "title": "Depois de how about, uma ação aparece na forma com -ing, como having dinner.",
-            "message": "Também se pode fazer a sugestão com o substantivo sozinho, How about dinner?"
+            "title": "Veja a regra.",
+            "message": "Depois de how about, uma ação aparece na forma com -ing, como having dinner."
           }
         },
         "context": "A friend asks what to do on Saturday evening. You’d like to share a meal."

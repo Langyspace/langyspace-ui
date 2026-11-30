@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para mostrar que um fato aconteceu antes de outro momento passado, usamos had mais o particípio. Aqui, esse particípio é started. Por isso: “The show had started”"
+            "message": "Para mostrar que um fato aconteceu antes de outro momento passado, usamos had mais o particípio."
           },
           "wrong": {
-            "title": "Para mostrar que um fato aconteceu antes de outro momento passado, usamos had mais o particípio.",
-            "message": "Aqui, esse particípio é started. Por isso: “The show had started”"
+            "title": "Veja a regra.",
+            "message": "Para mostrar que um fato aconteceu antes de outro momento passado, usamos had mais o particípio."
           }
         },
         "context": "The show had ___"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Forgot é o passado simples; forgotten é o particípio. Como temos had antes, precisamos de forgotten. Por isso: “She had forgotten her wristband”"
+            "message": "Forgot é o passado simples; forgotten é o particípio."
           },
           "wrong": {
-            "title": "Forgot é o passado simples; forgotten é o particípio.",
-            "message": "Como temos had antes, precisamos de forgotten. Por isso: “She had forgotten her wristband”"
+            "title": "Veja a regra.",
+            "message": "Forgot é o passado simples; forgotten é o particípio."
           }
         },
         "context": "She had forgotten her wristband"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O had recebe o not diretamente: hadn’t. Não precisamos acrescentar didn’t para negar o past perfect. Por isso: “They hadn’t checked the time”"
+            "message": "O had recebe o not diretamente: hadn’t."
           },
           "wrong": {
-            "title": "O had recebe o not diretamente: hadn’t.",
-            "message": "Não precisamos acrescentar didn’t para negar o past perfect. Por isso: “They hadn’t checked the time”"
+            "title": "Veja a regra.",
+            "message": "O had recebe o not diretamente: hadn’t."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para fazer essa pergunta, colocamos had antes do sujeito. Não juntamos did e had na mesma estrutura. Por isso: “Had they left before you arrived?”"
+            "message": "Para fazer essa pergunta, colocamos had antes do sujeito."
           },
           "wrong": {
-            "title": "Para fazer essa pergunta, colocamos had antes do sujeito.",
-            "message": "Não juntamos did e had na mesma estrutura. Por isso: “Had they left before you arrived?”"
+            "title": "Veja a regra.",
+            "message": "Para fazer essa pergunta, colocamos had antes do sujeito."
           }
         },
         "context": "___ left before you arrived?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A chegada já está no passado, e o início do show aconteceu antes dela. Por isso usamos had begun, não has begun. A frase fica assim: “By the time we arrived, the show had begun”"
+            "message": "Use had begun para o início do show, anterior à chegada."
           },
           "wrong": {
-            "title": "A chegada já está no passado, e o início do show aconteceu antes dela.",
-            "message": "Por isso usamos had begun, não has begun. A frase fica assim: “By the time we arrived, the show had begun”"
+            "title": "Veja a regra.",
+            "message": "Use had begun para o início do show, anterior à chegada."
           }
         },
         "context": "By the time we arrived, the show has begun"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Had started indica que o início foi anterior à chegada. Com os dois verbos no passado simples, a segunda frase apresenta o início como algo que aconteceu na chegada."
+            "message": "Had started indica que o início foi anterior à chegada."
           },
           "wrong": {
-            "title": "Had started indica que o início foi anterior à chegada.",
-            "message": "Com os dois verbos no passado simples, a segunda frase apresenta o início como algo que aconteceu na chegada."
+            "title": "Veja a regra.",
+            "message": "Had started indica que o início foi anterior à chegada."
           }
         },
         "context": "The show began at eight. You reached your seats at a quarter past eight."

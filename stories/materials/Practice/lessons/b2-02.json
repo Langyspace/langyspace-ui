@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para indicar algo concluído até um momento futuro, usamos will have mais o particípio. Aqui, o verbo precisa ser finished. Por isso: “I’ll have finished by Friday”"
+            "message": "Para indicar algo concluído até um momento futuro, usamos will have mais o particípio."
           },
           "wrong": {
-            "title": "Para indicar algo concluído até um momento futuro, usamos will have mais o particípio.",
-            "message": "Aqui, o verbo precisa ser finished. Por isso: “I’ll have finished by Friday”"
+            "title": "Veja a regra.",
+            "message": "Para indicar algo concluído até um momento futuro, usamos will have mais o particípio."
           }
         },
         "context": "I’ll have ___ by Friday"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A atividade estará acontecendo às dez. Para essa ação em andamento no futuro, usamos will be mais o verbo com ing. Por isso: “At ten, I’ll be handing over the packs”"
+            "message": "Uma ação em andamento no futuro usa will be + verbo com -ing."
           },
           "wrong": {
-            "title": "A atividade estará acontecendo às dez.",
-            "message": "Para essa ação em andamento no futuro, usamos will be mais o verbo com ing. Por isso: “At ten, I’ll be handing over the packs”"
+            "title": "Veja a regra.",
+            "message": "Uma ação em andamento no futuro usa will be + verbo com -ing."
           }
         },
         "context": "At ten, I’ll be hand over the packs"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Will still be printing situa a impressão em andamento ao meio-dia. Will have printed indicaria que ela já estaria concluída naquele horário."
+            "message": "Will still be printing situa a impressão em andamento ao meio-dia."
           },
           "wrong": {
-            "title": "Will still be printing situa a impressão em andamento ao meio-dia.",
-            "message": "Will have printed indicaria que ela já estaria concluída naquele horário."
+            "title": "Veja a regra.",
+            "message": "Will still be printing situa a impressão em andamento ao meio-dia."
           }
         },
         "context": "Printing runs from eleven until two. The client has asked what to expect at noon."
@@ -101,11 +101,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na pergunta, will vem antes do sujeito e have fica depois dele. A sequência é will you have checked. Por isso: “Will you have checked everything by then?”"
+            "message": "Na pergunta, will vem antes do sujeito e have fica depois dele."
           },
           "wrong": {
-            "title": "Na pergunta, will vem antes do sujeito e have fica depois dele.",
-            "message": "A sequência é will you have checked. Por isso: “Will you have checked everything by then?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta, will vem antes do sujeito e have fica depois dele."
           }
         },
         "context": "Will ___ checked everything by then?"
@@ -127,11 +127,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Provided introduz uma condição com sujeito e verbo. Por isso usamos the brief stays, não the brief to stay. A frase fica assim: “We’ll finish provided the brief stays the same”"
+            "message": "Provided introduz uma condição com sujeito e verbo."
           },
           "wrong": {
-            "title": "Provided introduz uma condição com sujeito e verbo.",
-            "message": "Por isso usamos the brief stays, não the brief to stay. A frase fica assim: “We’ll finish provided the brief stays the same”"
+            "title": "Veja a regra.",
+            "message": "Provided introduz uma condição com sujeito e verbo."
           }
         },
         "context": "We’ll finish provided the brief stays the same"
@@ -153,11 +153,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O sujeito da condição é the client, no singular. No presente simples, isso pede approves, com s. Por isso: “We’ll be ready as long as the client approves it”"
+            "message": "The client é singular: no presente simples, use approves."
           },
           "wrong": {
-            "title": "O sujeito da condição é the client, no singular.",
-            "message": "No presente simples, isso pede approves, com s. Por isso: “We’ll be ready as long as the client approves it”"
+            "title": "Veja a regra.",
+            "message": "The client é singular: no presente simples, use approves."
           }
         }
       }

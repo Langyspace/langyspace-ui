@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aqui você está falando de um encontro marcado. Use am com meeting; am meet deixa a construção incompleta. Por isso: “I’m meeting Kim on Saturday”"
+            "message": "Um encontro marcado pode usar am + verbo com -ing: am meeting."
           },
           "wrong": {
-            "title": "Aqui você está falando de um encontro marcado.",
-            "message": "Use am com meeting; am meet deixa a construção incompleta. Por isso: “I’m meeting Kim on Saturday”"
+            "title": "Veja a regra.",
+            "message": "Um encontro marcado pode usar am + verbo com -ing: am meeting."
           }
         },
         "context": "I’m ___ Kim on Saturday"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica. Por isso dizemos try, não trying. A frase fica assim: “I’m going to try yoga”"
+            "message": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica."
           },
           "wrong": {
-            "title": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica.",
-            "message": "Por isso dizemos try, não trying. A frase fica assim: “I’m going to try yoga”"
+            "title": "Veja a regra.",
+            "message": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica."
           }
         },
         "context": "I’m going to try yoga"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Essa pergunta usa o presente contínuo para um compromisso. Comece com are you going, não do you going. Por isso: “Are you going to the concert?”"
+            "message": "Em perguntas no presente contínuo, use are + you + verbo com -ing."
           },
           "wrong": {
-            "title": "Essa pergunta usa o presente contínuo para um compromisso.",
-            "message": "Comece com are you going, não do you going. Por isso: “Are you going to the concert?”"
+            "title": "Veja a regra.",
+            "message": "Em perguntas no presente contínuo, use are + you + verbo com -ing."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para negar essa intenção, colocamos not no verbo be: isn’t going to. Não usamos doesn’t antes de going. Por isso: “She isn’t going to join us”"
+            "message": "Para negar essa intenção, colocamos not no verbo be: isn’t going to."
           },
           "wrong": {
-            "title": "Para negar essa intenção, colocamos not no verbo be: isn’t going to.",
-            "message": "Não usamos doesn’t antes de going. Por isso: “She isn’t going to join us”"
+            "title": "Veja a regra.",
+            "message": "Para negar essa intenção, colocamos not no verbo be: isn’t going to."
           }
         },
         "context": "She ___ going to join us"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A pergunta é sobre uma intenção para domingo. Coloque are antes de you e mantenha going to do depois. Por isso: “What are you going to do on Sunday?”"
+            "message": "Na pergunta sobre uma intenção, coloque are antes de you: are you going to do."
           },
           "wrong": {
-            "title": "A pergunta é sobre uma intenção para domingo.",
-            "message": "Coloque are antes de you e mantenha going to do depois. Por isso: “What are you going to do on Sunday?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta sobre uma intenção, coloque are antes de you: are you going to do."
           }
         },
         "context": "What you are going to do on Sunday?"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come. But I’m busy explica por que você recusa."
+            "message": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come."
           },
           "wrong": {
-            "title": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come.",
-            "message": "But I’m busy explica por que você recusa."
+            "title": "Veja a regra.",
+            "message": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come."
           }
         },
         "context": "Kim invites you to a concert. You want to go, but you have to work that evening."

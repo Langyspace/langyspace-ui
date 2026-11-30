@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A pergunta já começa com could you tell me. Dentro dela, usamos a ordem de uma afirmação: the exit is, não is the exit. Por isso: “Could you tell me where the exit is?”"
+            "message": "Na pergunta indireta, use sujeito + verbo: the exit is."
           },
           "wrong": {
-            "title": "A pergunta já começa com could you tell me.",
-            "message": "Dentro dela, usamos a ordem de uma afirmação: the exit is, não is the exit. Por isso: “Could you tell me where the exit is?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta indireta, use sujeito + verbo: the exit is."
           }
         },
         "context": "Could you tell me where ___?"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de if, a parte interna mantém a ordem the tour is included. A inversão da pergunta fica só no começo: do you know. Por isso: “Do you know if the tour is included?”"
+            "message": "Depois de if, a parte interna mantém a ordem the tour is included."
           },
           "wrong": {
-            "title": "Depois de if, a parte interna mantém a ordem the tour is included.",
-            "message": "A inversão da pergunta fica só no começo: do you know. Por isso: “Do you know if the tour is included?”"
+            "title": "Veja a regra.",
+            "message": "Depois de if, a parte interna mantém a ordem the tour is included."
           }
         },
         "context": "Do you know if is the tour included?"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Dentro da pergunta indireta, usamos when the museum closes. Não acrescentamos does nessa parte interna. Por isso: “Do you know when the museum closes?”"
+            "message": "Dentro da pergunta indireta, usamos when the museum closes."
           },
           "wrong": {
-            "title": "Dentro da pergunta indireta, usamos when the museum closes.",
-            "message": "Não acrescentamos does nessa parte interna. Por isso: “Do you know when the museum closes?”"
+            "title": "Veja a regra.",
+            "message": "Dentro da pergunta indireta, usamos when the museum closes."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aqui a pergunta é direta, sem uma expressão antes. Por isso is vem antes de the cloakroom. A frase fica assim: “Where is the cloakroom?”"
+            "message": "Na pergunta direta, is vem antes do sujeito: is the cloakroom."
           },
           "wrong": {
-            "title": "Aqui a pergunta é direta, sem uma expressão antes.",
-            "message": "Por isso is vem antes de the cloakroom. A frase fica assim: “Where is the cloakroom?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta direta, is vem antes do sujeito: is the cloakroom."
           }
         },
         "context": "Where ___?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na parte interna da pergunta, o sujeito I vem antes de can. A ordem can I ficaria em uma pergunta direta. Por isso: “Could you tell me where I can leave my bag?”"
+            "message": "Na parte interna da pergunta, o sujeito I vem antes de can."
           },
           "wrong": {
-            "title": "Na parte interna da pergunta, o sujeito I vem antes de can.",
-            "message": "A ordem can I ficaria em uma pergunta direta. Por isso: “Could you tell me where I can leave my bag?”"
+            "title": "Veja a regra.",
+            "message": "Na parte interna da pergunta, o sujeito I vem antes de can."
           }
         },
         "context": "Could you tell me where I can leave my bag?"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de if, a pergunta indireta mantém a ordem tickets are available. A inversão já está no começo, em do you know."
+            "message": "Depois de if, a pergunta indireta mantém a ordem tickets are available."
           },
           "wrong": {
-            "title": "Depois de if, a pergunta indireta mantém a ordem tickets are available.",
-            "message": "A inversão já está no começo, em do you know."
+            "title": "Veja a regra.",
+            "message": "Depois de if, a pergunta indireta mantém a ordem tickets are available."
           }
         },
         "context": "You’re at the ticket desk and you don’t know whether any tickets are left."

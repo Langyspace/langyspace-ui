@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de is said to, usamos o verbo básico be. A expressão relata o que dizem sobre o café, sem transformar isso em um fato confirmado. Por isso: “The café is said to be closing”"
+            "message": "Depois de is said to, usamos o verbo básico be."
           },
           "wrong": {
-            "title": "Depois de is said to, usamos o verbo básico be.",
-            "message": "A expressão relata o que dizem sobre o café, sem transformar isso em um fato confirmado. Por isso: “The café is said to be closing”"
+            "title": "Veja a regra.",
+            "message": "Depois de is said to, usamos o verbo básico be."
           }
         },
         "context": "The café is said to ___ closing"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para relatar um acontecimento anterior, usamos to have mais o particípio. Aqui precisamos de closed, não close. Por isso: “The café is thought to have closed”"
+            "message": "Para relatar um acontecimento anterior, usamos to have mais o particípio."
           },
           "wrong": {
-            "title": "Para relatar um acontecimento anterior, usamos to have mais o particípio.",
-            "message": "Aqui precisamos de closed, não close. Por isso: “The café is thought to have closed”"
+            "title": "Veja a regra.",
+            "message": "Para relatar um acontecimento anterior, usamos to have mais o particípio."
           }
         },
         "context": "The café is thought to have close"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "It is reported that introduz o relato impessoal na voz passiva. It reported seria uma ativa e precisaria de um referente para it, como um jornal citado antes."
+            "message": "It is reported that introduz o relato impessoal na voz passiva."
           },
           "wrong": {
-            "title": "It is reported that introduz o relato impessoal na voz passiva.",
-            "message": "It reported seria uma ativa e precisaria de um referente para it, como um jornal citado antes."
+            "title": "Veja a regra.",
+            "message": "It is reported that introduz o relato impessoal na voz passiva."
           }
         },
         "context": "Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report."
@@ -101,11 +101,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para indicar a fonte, a expressão é according to. Esse to faz parte dela e precisa aparecer antes de the notice. Por isso: “According to the notice, the café is being renovated”"
+            "message": "Para indicar a fonte, a expressão é according to."
           },
           "wrong": {
-            "title": "Para indicar a fonte, a expressão é according to.",
-            "message": "Esse to faz parte dela e precisa aparecer antes de the notice. Por isso: “According to the notice, the café is being renovated”"
+            "title": "Veja a regra.",
+            "message": "Para indicar a fonte, a expressão é according to."
           }
         },
         "context": "___ the notice, the café is being renovated"
@@ -127,11 +127,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O relato fala de uma venda anterior em que o prédio recebeu a ação. Por isso usamos to have been sold, com been, não being. A frase fica assim: “The building is reported to have been sold”"
+            "message": "Uma venda passiva anterior usa to have been sold, com been."
           },
           "wrong": {
-            "title": "O relato fala de uma venda anterior em que o prédio recebeu a ação.",
-            "message": "Por isso usamos to have been sold, com been, não being. A frase fica assim: “The building is reported to have been sold”"
+            "title": "Veja a regra.",
+            "message": "Uma venda passiva anterior usa to have been sold, com been."
           }
         },
         "context": "The building is reported to have been sold"
@@ -153,11 +153,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O sujeito é figures, no plural. O auxiliar precisa acompanhar esse sujeito: are thought, não is thought. Por isso: “The figures are thought to be incomplete”"
+            "message": "Figures é plural: use are thought, não is thought."
           },
           "wrong": {
-            "title": "O sujeito é figures, no plural.",
-            "message": "O auxiliar precisa acompanhar esse sujeito: are thought, não is thought. Por isso: “The figures are thought to be incomplete”"
+            "title": "Veja a regra.",
+            "message": "Figures é plural: use are thought, não is thought."
           }
         }
       }

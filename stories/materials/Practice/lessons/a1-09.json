@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Estamos falando de um café só, então usamos there is. Para dois ou mais lugares, usamos there are. Por isso: “There is a café”"
+            "message": "Estamos falando de um café só, então usamos there is."
           },
           "wrong": {
-            "title": "Estamos falando de um café só, então usamos there is.",
-            "message": "Para dois ou mais lugares, usamos there are. Por isso: “There is a café”"
+            "title": "Veja a regra.",
+            "message": "Estamos falando de um café só, então usamos there is."
           }
         },
         "context": "There ___ a café"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Two banks são dois bancos, então a frase está no plural. Nesse caso, precisamos de there are, não there is. Por isso: “There are two banks”"
+            "message": "Two banks é plural: use there are."
           },
           "wrong": {
-            "title": "Two banks são dois bancos, então a frase está no plural.",
-            "message": "Nesse caso, precisamos de there are, não there is. Por isso: “There are two banks”"
+            "title": "Veja a regra.",
+            "message": "Two banks é plural: use there are."
           }
         },
         "context": "There is two banks"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para perguntar se existe uma farmácia por perto, começamos com Is there. Não precisamos acrescentar does nessa pergunta. Por isso: “Is there a pharmacy near here?”"
+            "message": "Para perguntar se existe uma farmácia por perto, começamos com Is there."
           },
           "wrong": {
-            "title": "Para perguntar se existe uma farmácia por perto, começamos com Is there.",
-            "message": "Não precisamos acrescentar does nessa pergunta. Por isso: “Is there a pharmacy near here?”"
+            "title": "Veja a regra.",
+            "message": "Para perguntar se existe uma farmácia por perto, começamos com Is there."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Como a pergunta fala de dois cafés, usamos Are there. Is there fica para um lugar só. Por isso: “Are there two cafés on this street?”"
+            "message": "Como a pergunta fala de dois cafés, usamos Are there."
           },
           "wrong": {
-            "title": "Como a pergunta fala de dois cafés, usamos Are there.",
-            "message": "Is there fica para um lugar só. Por isso: “Are there two cafés on this street?”"
+            "title": "Veja a regra.",
+            "message": "Como a pergunta fala de dois cafés, usamos Are there."
           }
         },
         "context": "___ there two cafés on this street?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Você está dando uma orientação direta. Comece com o verbo turn, sem colocar to antes dele. Por isso: “Turn right at the bank”"
+            "message": "Para dar uma direção, use o verbo direto: turn, sem to."
           },
           "wrong": {
-            "title": "Você está dando uma orientação direta.",
-            "message": "Comece com o verbo turn, sem colocar to antes dele. Por isso: “Turn right at the bank”"
+            "title": "Veja a regra.",
+            "message": "Para dar uma direção, use o verbo direto: turn, sem to."
           }
         },
         "context": "Turn right at the bank"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Use there’s, a forma curta de there is, para dizer que existe um parque. There are acompanha um plural, como two parks."
+            "message": "Use there’s, a forma curta de there is, para dizer que existe um parque."
           },
           "wrong": {
-            "title": "Use there’s, a forma curta de there is, para dizer que existe um parque.",
-            "message": "There are acompanha um plural, como two parks."
+            "title": "Veja a regra.",
+            "message": "Use there’s, a forma curta de there is, para dizer que existe um parque."
           }
         },
         "context": "Your friend is at the hotel and wants a place to walk. The map shows one park nearby."

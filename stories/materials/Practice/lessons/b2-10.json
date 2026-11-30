@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Essa construção começa com what I need, na ordem de uma afirmação. Não usamos a inversão do I need, porque essa parte não é uma pergunta direta. Por isso: “What I need is a quiet room”"
+            "message": "Essa construção começa com what I need, na ordem de uma afirmação."
           },
           "wrong": {
-            "title": "Essa construção começa com what I need, na ordem de uma afirmação.",
-            "message": "Não usamos a inversão do I need, porque essa parte não é uma pergunta direta. Por isso: “What I need is a quiet room”"
+            "title": "Veja a regra.",
+            "message": "Essa construção começa com what I need, na ordem de uma afirmação."
           }
         },
         "context": "___ I need is a quiet room"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para destacar o que causou o problema, usamos it was e depois ligamos o restante com that. What não faz essa ligação aqui. Por isso: “It was the lift that woke me”"
+            "message": "Para destacar o que causou o problema, usamos it was e depois ligamos o restante com that."
           },
           "wrong": {
-            "title": "Para destacar o que causou o problema, usamos it was e depois ligamos o restante com that.",
-            "message": "What não faz essa ligação aqui. Por isso: “It was the lift that woke me”"
+            "title": "Veja a regra.",
+            "message": "Para destacar o que causou o problema, usamos it was e depois ligamos o restante com that."
           }
         },
         "context": "It was the lift what woke me"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O did dá ênfase ao pedido e já carrega o passado. Por isso ask fica na forma básica, sem ed. A frase fica assim: “I did ask for a change”"
+            "message": "Did dá ênfase e já marca o passado: use ask, não asked."
           },
           "wrong": {
-            "title": "O did dá ênfase ao pedido e já carrega o passado.",
-            "message": "Por isso ask fica na forma básica, sem ed. A frase fica assim: “I did ask for a change”"
+            "title": "Veja a regra.",
+            "message": "Did dá ênfase e já marca o passado: use ask, não asked."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A frase está identificando uma coisa: o barulho. Por isso usamos was nessa construção, não were. A frase fica assim: “What disturbed me was the noise”"
+            "message": "O foco é o barulho, uma coisa singular: use it was."
           },
           "wrong": {
-            "title": "A frase está identificando uma coisa: o barulho.",
-            "message": "Por isso usamos was nessa construção, não were. A frase fica assim: “What disturbed me was the noise”"
+            "title": "Veja a regra.",
+            "message": "O foco é o barulho, uma coisa singular: use it was."
           }
         },
         "context": "What disturbed me ___ the noise"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O did já marca o passado e destaca que ela realmente explicou. Depois dele, usamos explain, sem ed. Por isso: “She did explain the problem at reception”"
+            "message": "Depois do did enfático, use explain na forma básica."
           },
           "wrong": {
-            "title": "O did já marca o passado e destaca que ela realmente explicou.",
-            "message": "Depois dele, usamos explain, sem ed. Por isso: “She did explain the problem at reception”"
+            "title": "Veja a regra.",
+            "message": "Depois do did enfático, use explain na forma básica."
           }
         },
         "context": "She did explain the problem at reception"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O termo depois de it was recebe o foco. The noise corrige a causa. Me destacaria quem perdeu o sono, informação que a recepção já tem."
+            "message": "Em it was … that, o termo destacado responde à informação que falta: the noise."
           },
           "wrong": {
-            "title": "O termo depois de it was recebe o foco.",
-            "message": "The noise corrige a causa. Me destacaria quem perdeu o sono, informação que a recepção já tem."
+            "title": "Veja a regra.",
+            "message": "Em it was … that, o termo destacado responde à informação que falta: the noise."
           }
         },
         "context": "Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake."
