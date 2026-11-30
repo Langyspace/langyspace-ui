@@ -9,13 +9,11 @@ import { GrammarTable } from '../../../src/components/InteractiveMaterial/Gramma
 import { CallSimulation } from '../../../src/components/InteractiveMaterial/CallSimulation'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { FluencyTimer } from '../../../src/components/InteractiveMaterial/FluencyTimer'
-import { RolePlayExercise } from '../../../src/components/InteractiveMaterial/RolePlayExercise'
 import { KeyValueList } from '../../../src/components/Details/KeyValueList'
 import { FieldRoot } from '../../../src/components/Form/FieldRoot'
 import { TextInput } from '../../../src/components/Form/TextInput'
 import { QuizOption } from '../../../src/components/Quiz/QuizOption'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { PromptExercise } from '../shared/LessonExercises'
 import { withVoiceMessageLayout } from '../shared/deviceTheme'
 import {
   numbers,
@@ -24,11 +22,9 @@ import {
   dialogue,
   gaps,
   portraits,
-  prompts,
   anaContact,
   call,
 } from './A102.data'
-import scene from './assets/scene-ana-offering-contact.webp'
 import reception from './assets/scene-school-reception.webp'
 import ringtone from './assets/classic-phone-ring.mp3'
 import type { A102Speech, SymbolItem } from './A102.types'
@@ -484,19 +480,6 @@ export function Homework() {
             'Practise your name, spelling and a made-up phone number. Ask someone to write what they hear.',
         },
       ]}
-    />
-  )
-}
-export function ContactIntroduction() {
-  return (
-    <RolePlayExercise
-      presentation="instructions"
-      situation="Ana and Kim want to save each other’s contact details."
-      image={{ src: scene, alt: 'Ana smiles and holds a smartphone.' }}
-      steps={[]}
-      completedIds={[]}
-      onStepToggle={() => undefined}
-      tracker={<PromptExercise items={prompts.review} />}
     />
   )
 }
