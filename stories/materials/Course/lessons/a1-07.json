@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Use a made-up name and number from our contact lesson",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What’s your last name?",
-          "hint": "My last name is …",
-          "cue": "Say your last name"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How do you spell it?",
-          "hint": "That’s …",
-          "cue": "Spell your last name"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What’s your phone number?",
-          "hint": "My phone number is …",
-          "cue": "Say your phone number"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

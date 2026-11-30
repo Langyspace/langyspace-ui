@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Pick a hotel for our trip and explain your choice",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "For our trip, would you prefer a hotel near the centre or one by the beach?",
-          "hint": "I’d choose the one by the beach",
-          "cue": "Choose one of the two hotels"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What makes it a better option for you?",
-          "hint": "It’s quieter / The other one is closer to the shops",
-          "cue": "Compare them using one detail"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What would make a hotel a bad choice for you?",
-          "hint": "It’s too far from the centre / The rooms aren’t big enough",
-          "cue": "Give one reason you’d choose another hotel"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

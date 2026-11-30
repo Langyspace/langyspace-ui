@@ -5,32 +5,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Choose a friend or someone in your family. Tell me about them",
-      "minutes": 2,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "Who would you like to introduce?",
-          "hint": "This is my friend … / This is my sister …",
-          "cue": "Say their name and how you know them"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What does that person do?",
-          "hint": "She’s a student / He’s a cook / I’m not sure",
-          "cue": "Say what they do, if you know"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "Where is that person from?",
-          "hint": "He’s from … / I’m not sure. Where’s your friend from?",
-          "cue": "Say where they’re from or ask about someone I know"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

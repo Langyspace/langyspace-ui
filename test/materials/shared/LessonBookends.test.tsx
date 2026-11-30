@@ -6,7 +6,6 @@ import {
   TrialNextSteps,
 } from '../../../stories/materials/shared/LessonBookends'
 import catalog from '../../../stories/materials/Standalone/catalog.json'
-import { lessonOpeningReviews } from '../../../stories/materials/shared/lessonOpeningPolicy.data'
 
 afterEach(cleanup)
 
@@ -19,7 +18,7 @@ it.each(catalog)(
     ).toBeInTheDocument()
     expect(screen.getByRole('img')).toHaveAttribute(
       'src',
-      expect.stringContaining('catalog-cover40.webp'),
+      expect.stringContaining(entry.coverSource.split('/').at(-1)!),
     )
     expect(
       screen
@@ -31,39 +30,6 @@ it.each(catalog)(
     expect(screen.queryByText(/^Review:/)).not.toBeInTheDocument()
   },
 )
-
-it.each(Object.keys(lessonOpeningReviews))(
-  'keeps only the explicit earlier-content review beside %s',
-  (materialKey) => {
-    render(
-      <LessonOpening
-        materialKey={materialKey}
-        review={{
-          title: 'Earlier content',
-          instruction: 'Recall the previous topic',
-          content: <button>Reveal my answer</button>,
-        }}
-      />,
-    )
-    expect(
-      screen.getByRole('heading', { name: 'Review: Earlier content' }),
-    ).toBeVisible()
-    expect(
-      screen.getByRole('button', { name: 'Reveal my answer' }),
-    ).toBeVisible()
-    expect(
-      document.querySelector('[data-slide-introduction]'),
-    ).not.toContainElement(screen.getByRole('button'))
-  },
-)
-
-it('keeps a cover-only opening free of empty review controls', () => {
-  render(<LessonOpening materialKey="a1-01" />)
-  expect(
-    screen.queryByRole('heading', { name: 'Review' }),
-  ).not.toBeInTheDocument()
-  expect(screen.queryByRole('button')).not.toBeInTheDocument()
-})
 
 it('presents genuine tasks and the optional example without inventing practice destinations', () => {
   render(

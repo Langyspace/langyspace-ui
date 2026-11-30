@@ -1,5 +1,5 @@
 import type {
-  ReviewedPage,
+  AuthoredLessonPage,
   ReviewedPrompt,
 } from '../shared/ReviewedLesson.types'
 import type { RouteMapProps } from '../../../src/components/InteractiveMaterial/RouteMap.types'
@@ -69,7 +69,7 @@ export interface CourseLessonData {
   notesStorageKey?: string
   freeConversationInstruction: string
   freeConversationMinutes: number
-  pages: readonly ReviewedPage[]
+  pages: readonly AuthoredLessonPage[]
   activities: Readonly<Record<string, CourseActivity>>
 }
 export interface CourseLessonProps {

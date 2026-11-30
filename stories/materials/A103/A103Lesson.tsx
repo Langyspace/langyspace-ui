@@ -1,6 +1,6 @@
 import { prepareMaterialRecordings } from '../shared/prepareMaterialRecordings'
 import { ReviewedLesson } from '../shared/ReviewedLesson'
-import type { ReviewedPage } from '../shared/ReviewedLesson.types'
+import type { AuthoredLessonPage } from '../shared/ReviewedLesson.types'
 import data from './A103.review.json'
 import provenance from './audio-provenance.json'
 import type { A103LessonProps } from './A103.types'
@@ -18,7 +18,7 @@ const audio = import.meta.glob('./assets/audio/*.mp3', {
 const image = (id: string) =>
   images[`./assets/${id}.webp`] ?? images[`./assets/${id}.png`] ?? ''
 const recordings = prepareMaterialRecordings(provenance.items, audio)
-const pages = (data.pages as readonly ReviewedPage[]).map((page) => {
+const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) => {
   if (page.kind === 'vocabulary')
     return {
       ...page,

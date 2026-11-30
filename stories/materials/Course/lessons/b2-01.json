@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall explaining what happened before another past event",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What problem have you had while travelling?",
-          "hint": "I … while I was …",
-          "cue": "Introduce a travel problem"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What had happened before the problem?",
-          "hint": "I’d …, so …",
-          "cue": "Explain what happened earlier"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What eventually helped you resolve it?",
-          "hint": "I’d been … when …; eventually …",
-          "cue": "Describe the turning point"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

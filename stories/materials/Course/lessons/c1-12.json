@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Bring together source, concession and clarification",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "How would you state a policy preference without overstating it?",
-          "hint": "I’d support …, provided …",
-          "cue": "State a conditional view"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "Whose experience might your preference overlook?",
-          "hint": "It could overlook people who …",
-          "cue": "Consider whose access is overlooked"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What evidence would make you change your view?",
-          "hint": "I’d revise my view if …",
-          "cue": "Define what would change your view"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

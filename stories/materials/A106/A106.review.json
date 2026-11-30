@@ -6,32 +6,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Say what you like, then ask about me",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What food do you like?",
-          "hint": "I like … What about you?",
-          "cue": "Name food you like"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What food don’t you like?",
-          "hint": "I don’t like …",
-          "cue": "Name food you don’t like"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What fruit does a friend or someone in your family like?",
-          "hint": "My friend likes … / I’m not sure. What fruit do you like?",
-          "cue": "Say what they like, or ask me"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

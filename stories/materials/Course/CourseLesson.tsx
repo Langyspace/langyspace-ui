@@ -2,7 +2,7 @@ import { lazy, Suspense } from 'react'
 import { ReviewedLesson } from '../shared/ReviewedLesson'
 import type {
   ReviewedActivityContext,
-  ReviewedPage,
+  AuthoredLessonPage,
 } from '../shared/ReviewedLesson.types'
 import { CourseActivity } from './CourseActivity'
 import type { CourseLessonProps, PreparedCourseData } from './Course.types'
@@ -52,7 +52,7 @@ function PreparedLesson({
       : activity?.type === 'map' && !activity.questions.length
         ? { ...media, mediaAspectRatio: 1.5 }
         : media
-  }) as readonly ReviewedPage[]
+  }) as readonly AuthoredLessonPage[]
   const activities = Object.fromEntries(
     Object.entries(data.activities).map(([id, activity]) => [
       id,

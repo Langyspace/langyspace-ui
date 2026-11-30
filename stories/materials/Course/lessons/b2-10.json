@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall how to distinguish a problem from its solution",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What outcome would help with a noisy room?",
-          "hint": "What I need is …",
-          "cue": "State the outcome you need"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How would you explain the practical impact?",
-          "hint": "It’s … that prevents me from …",
-          "cue": "Explain the practical impact"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What would you check before accepting another room?",
-          "hint": "Could you confirm whether …?",
-          "cue": "Check that the alternative helps"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

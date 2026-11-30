@@ -1,6 +1,6 @@
 import { ReviewedLesson } from '../shared/ReviewedLesson'
 import { prepareMaterialRecordings } from '../shared/prepareMaterialRecordings'
-import type { ReviewedPage } from '../shared/ReviewedLesson.types'
+import type { AuthoredLessonPage } from '../shared/ReviewedLesson.types'
 import {
   NumberReference,
   AlphabetReference,
@@ -36,7 +36,7 @@ export function A102Lesson({ initialPageId, learnerName }: A102LessonProps) {
     <ReviewedLesson
       code={data.code}
       title={data.title}
-      pages={data.pages as readonly ReviewedPage[]}
+      pages={data.pages as readonly AuthoredLessonPage[]}
       recordings={recordings}
       initialPageId={initialPageId}
       learnerName={learnerName}

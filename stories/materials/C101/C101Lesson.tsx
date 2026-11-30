@@ -1,5 +1,5 @@
 import { ReviewedLesson } from '../shared/ReviewedLesson'
-import type { ReviewedPage } from '../shared/ReviewedLesson.types'
+import type { AuthoredLessonPage } from '../shared/ReviewedLesson.types'
 import { raj } from '../shared/characterPortraits'
 import { FeedbackActivity } from './FeedbackActivity'
 import data from './C101.review.json'
@@ -27,7 +27,7 @@ const recordings = [
   if (!src) throw new Error(`Missing prepared C1 recording: ${item.id}`)
   return { id: item.id.replace(/^c101-D6-/, 'D6.'), text: item.text, src }
 })
-const pages = (data.pages as readonly ReviewedPage[]).map((page) => {
+const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) => {
   if (page.kind === 'vocabulary')
     return {
       ...page,

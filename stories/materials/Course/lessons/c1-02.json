@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Discuss a missed meeting with your teacher. Work out what you know and what you would need to check",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "The room changed, and two guests missed the meeting. Does that tell us why?",
-          "hint": "We know two guests missed it. Had they gone to the old room, that might explain why",
-          "cue": "State the confirmed facts and suggest one possible explanation"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "I emailed the new room number. Would that settle it for you?",
-          "hint": "I’d want to know when they saw the email. Sending it doesn’t tell us that",
-          "cue": "Distinguish sending the email from the guests seeing it in time"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What should I check before asking someone to take responsibility?",
-          "hint": "Could we ask the guests what directions they received before we draw conclusions?",
-          "cue": "Suggest a fair next step and explain how it would help"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall an evaluation of a past choice",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What could a traveller check before paying?",
-          "hint": "They could check whether …",
-          "cue": "Suggest a pre-payment check"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How would you explain an unnecessary payment?",
-          "hint": "We needn’t have … because …",
-          "cue": "Explain an unnecessary payment"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How would you request clarification politely?",
-          "hint": "Could you confirm whether …?",
-          "cue": "Ask politely for clarification"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

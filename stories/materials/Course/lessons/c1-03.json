@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "A colleague missed the start of an event. Decide with your teacher what you can tell them about the delay",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "Our event started late. Someone in the queue blamed the speaker. Can we pass that on?",
-          "hint": "A guest said the speaker was late. We know the event started late, but we haven’t confirmed the cause",
-          "cue": "Attribute the claim and say what you can verify"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "The organiser confirms there was a sound problem. Does that settle the question about the speaker?",
-          "hint": "It confirms the sound problem. It doesn’t tell us when the speaker arrived",
-          "cue": "Separate what the organiser confirms from what is still open"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "I already mentioned the speaker to our colleague. How should I correct that?",
-          "hint": "I passed on an unconfirmed explanation earlier. The organiser has since confirmed a sound problem",
-          "cue": "Offer a short correction they could actually send"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

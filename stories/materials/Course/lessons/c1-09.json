@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall how to attribute a claim and mark its uncertainty",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What does a short trend actually establish?",
-          "hint": "The observations show …, but not necessarily …",
-          "cue": "Bound the observed trend"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What condition would you attach to a forecast?",
-          "hint": "It is likely to … if …",
-          "cue": "State a forecast condition"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What observation would make you revise a recommendation?",
-          "hint": "If we observed …, I’d reconsider …",
-          "cue": "Define a decision trigger"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

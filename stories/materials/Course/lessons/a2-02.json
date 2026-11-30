@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Tell me about yesterday, at home or somewhere else",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What did you do yesterday?",
-          "hint": "Yesterday I …",
-          "cue": "Say what you did"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "Where were you?",
-          "hint": "I was at home / I went to the park",
-          "cue": "Say where you spent part of the day"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How was it?",
-          "hint": "It was … What about your day?",
-          "cue": "Describe how it was"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

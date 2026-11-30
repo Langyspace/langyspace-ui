@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Think about a place you would enjoy staying",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What matters to you when choosing a place to stay?",
-          "hint": "I need … I’d like …",
-          "cue": "Give a priority for a place"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "Have you ever stayed somewhere like that?",
-          "hint": "Yes, I stayed in … / Not yet. I’d like to stay near …",
-          "cue": "Describe a stay or say what you’d like to try"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What detail would you ask before booking?",
-          "hint": "Is there …? Is it … enough?",
-          "cue": "Ask for a booking detail"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

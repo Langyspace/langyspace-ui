@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Bring back a useful phrase from shopping",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "How do you ask politely for an item?",
-          "hint": "Can I have …, please?",
-          "cue": "Ask politely for an item"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How do you check its price?",
-          "hint": "How much is it?",
-          "cue": "Ask its price"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How do you choose a colour or size?",
-          "hint": "The … one in …, please",
-          "cue": "Choose a colour or size"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

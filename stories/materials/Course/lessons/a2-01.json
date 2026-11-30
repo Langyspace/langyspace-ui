@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall a routine action and a time",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What do you usually do in the morning?",
-          "hint": "I usually … in the morning",
-          "cue": "Describe your morning routine"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What time do you do that?",
-          "hint": "I usually … at …",
-          "cue": "Add the usual time"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "Is your routine different at the weekend?",
-          "hint": "It’s the same / At the weekend, I … instead",
-          "cue": "Say if your routine changes"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

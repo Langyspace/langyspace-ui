@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall how to introduce someone without inventing facts",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "How would you introduce someone you know?",
-          "hint": "This is … They’re …",
-          "cue": "Introduce someone you know"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What action can help another person recognise them?",
-          "hint": "They’re the person who …",
-          "cue": "Describe a recognisable action"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What shouldn’t you guess about them?",
-          "hint": "I know …, but I don’t know …",
-          "cue": "Separate known facts from guesses"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

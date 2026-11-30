@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Imagine you’re at the airport. Choose a hotel and a number of days",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "Welcome! Which hotel are you staying at?",
-          "hint": "I’m staying at the Park Hotel",
-          "cue": "Name a place to stay"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How long are you staying?",
-          "hint": "For two days",
-          "cue": "Say how many days"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "Your gate is next to the café. Can you ask me to say that again?",
-          "hint": "Sorry, can you say that again?",
-          "cue": "Ask me to repeat the direction"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

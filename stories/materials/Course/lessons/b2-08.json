@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall needs versus preferences",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "Which housing criteria are non-negotiable for you?",
-          "hint": "A place would have to …",
-          "cue": "State a fixed housing need"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "Which attractive feature could you compromise on?",
-          "hint": "I’d like …, but I could …",
-          "cue": "Identify a negotiable preference"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What missing cost would you check?",
-          "hint": "Before comparing, I’d ask whether …",
-          "cue": "Ask about a missing cost"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

@@ -9,9 +9,8 @@ import langyProfile from '../../../src/assets/brand/profile.png'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import catalog from '../Standalone/catalog.json'
 import type { LessonOpeningProps } from './LessonBookends.types'
-import { hasLessonOpeningReview } from './lessonOpeningPolicy.data'
 
-const covers = import.meta.glob('../*/assets/*cover*.webp', {
+const covers = import.meta.glob('../*/assets/*cover*.{webp,png}', {
   eager: true,
   query: '?url',
   import: 'default',
@@ -39,22 +38,9 @@ const goals: Readonly<Record<string, string>> = {
 
 export function LessonOpening({
   materialKey,
-  review,
-  reviewTitle,
-  instruction,
   closing = false,
   children,
 }: LessonOpeningProps) {
-  if (review && !hasLessonOpeningReview(materialKey))
-    throw new Error(
-      `Opening review must identify earlier content: ${materialKey}`,
-    )
-  const sideContent = closing ? children : review?.content
-  const sideTitle = closing
-    ? reviewTitle
-    : review
-      ? `Review: ${review.title}`
-      : undefined
   const entry = catalog.find((item) => item.key === materialKey)
   if (!entry) throw new Error(`Missing lesson cover: ${materialKey}`)
   const src =
@@ -71,22 +57,19 @@ export function LessonOpening({
       }
       instruction={
         closing
-          ? (instruction ??
-            'Fale com a equipe da Langy para começar seu curso de inglês. Você pode usar a mensagem abaixo')
-          : (review?.instruction ?? goals[materialKey])
+          ? 'Fale com a equipe da Langy para começar seu curso de inglês. Você pode usar a mensagem abaixo'
+          : goals[materialKey]
       }
       cover={{ src, alt: `Illustration for ${entry.title}` }}
       coverPlacement="after-heading"
-      layout={sideContent ? 'split' : 'stacked'}
-      width={sideContent ? 'expanded' : { mediaAspectRatio: 16 / 9 }}
+      layout={closing ? 'split' : 'stacked'}
+      width={closing ? 'expanded' : { mediaAspectRatio: 16 / 9 }}
       density="compact"
     >
-      {sideContent ? (
+      {closing ? (
         <Common.Stack>
-          <Common.Heading $align={closing ? 'center' : undefined}>
-            {sideTitle}
-          </Common.Heading>
-          {sideContent}
+          <Common.Heading $align="center">WhatsApp · Langy</Common.Heading>
+          {children}
         </Common.Stack>
       ) : null}
     </SlidePage>
@@ -123,11 +106,7 @@ export function LessonPracticePlan({
 
 export function TrialNextSteps({ materialKey }: { materialKey: string }) {
   return (
-    <LessonOpening
-      materialKey={materialKey}
-      reviewTitle="WhatsApp · Langy"
-      closing
-    >
+    <LessonOpening materialKey={materialKey} closing>
       <MessagePhoneFrame
         contact={
           <Avatar

@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Think of one place you know. Tell me its rules",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What rule do you have to follow at home or work?",
-          "hint": "I have to …",
-          "cue": "Explain one rule"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What is not allowed there?",
-          "hint": "You mustn’t …",
-          "cue": "Say what isn’t allowed"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What don’t you have to do?",
-          "hint": "You don’t have to …",
-          "cue": "Describe something optional"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

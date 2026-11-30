@@ -30,7 +30,7 @@ export function FrontendLesson({ initialPageId }: FrontendLessonProps) {
   const [pageId, setPageId] = useLessonPage(
       initialPageId,
       'tema-frontend',
-      withLessonOpeningPageIds('tema-frontend', order),
+      withLessonOpeningPageIds(order),
     ),
     { audioRef, events, ...media } = useFrontendAudio()
 

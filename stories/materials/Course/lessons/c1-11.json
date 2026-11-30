@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Clarify a booking message with your teacher. Work out what each person is actually agreeing to",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "I’ve asked the venue to “hold Friday”. What might they think I’m asking for?",
-          "hint": "They might reserve the room briefly, or think you’re ready to book it",
-          "cue": "Compare two possible meanings of “hold”"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "I can’t confirm until the team replies. How could I make that clear?",
-          "hint": "Could you keep Friday free until tomorrow? I’ll confirm once I’ve heard from the team",
-          "cue": "Explain what the venue can do now and what has to wait"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "So if the venue writes “Friday is yours”, what would you check?",
-          "hint": "Do you mean you’re holding it until tomorrow, or have you already booked us in?",
-          "cue": "Ask a question that distinguishes a temporary hold from a confirmed booking"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

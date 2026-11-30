@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Offer some help with a shared activity",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What can you do to help at home?",
-          "hint": "I can …",
-          "cue": "Say how you can help"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What will you offer to do today?",
-          "hint": "I’ll …",
-          "cue": "Make a specific offer"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How can you politely ask someone for help?",
-          "hint": "Could you help me with …?",
-          "cue": "Ask politely for help"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

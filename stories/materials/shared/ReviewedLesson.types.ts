@@ -167,10 +167,13 @@ export type ReviewedPage = PageBase &
         tasks: readonly { title: string; description: string }[]
       }
   )
+export type AuthoredLessonPage =
+  ReviewedPage | { kind: 'cover'; id: string; minutes: number }
+
 export interface ReviewedLessonProps {
   code: string
   title: string
-  pages: readonly ReviewedPage[]
+  pages: readonly AuthoredLessonPage[]
   recordings: readonly PreparedRecording[]
   initialPageId?: string
   learnerName?: string
