@@ -1,25 +1,20 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
-import {
-  playPreparedAudio,
-  resetPreparedAudio,
-  usePreparedAudio,
-} from './usePreparedAudio'
+import { playPreparedAudio, resetPreparedAudio } from './usePreparedAudio'
 
 /** Preview transport only: exact prepared clips, no learner progress or fallback speech. */
 export function usePracticePlayback(
   active: boolean,
   recordings: readonly PreparedRecording[],
 ) {
-  const prepare = usePreparedAudio(
-    active ? recordings.map((clip) => clip.src) : [],
-  )
+  // These controls share a single transport. Open a decoder only when a clip is requested.
+  const player = useRef<HTMLAudioElement | null>(null)
   const current = useRef<HTMLAudioElement | null>(null)
   const version = useRef(0)
   const intent = useRef(false)
   const [playingId, setPlaying] = useState<string>()
   const [paused, setPaused] = useState(false)
-  const [error, setError] = useState('')
+  const [failure, setFailure] = useState<{ id: string; message: string }>()
   const stop = useCallback(() => {
     version.current++
     intent.current = false
@@ -27,7 +22,7 @@ export function usePracticePlayback(
     current.current = null
     setPlaying(undefined)
     setPaused(false)
-    setError('')
+    setFailure(undefined)
   }, [])
   const play = useCallback(
     (id: string, text: string, rate = 1, onEnded?: () => void) => {
@@ -37,11 +32,18 @@ export function usePracticePlayback(
         (item) => item.id === id && item.text === text,
       )
       if (!clip) {
-        setError('Audio is unavailable. Read with your teacher.')
+        setFailure({
+          id,
+          message: 'Audio is unavailable. Read with your teacher.',
+        })
         return
       }
       const request = version.current
-      const audio = prepare(clip.src)
+      const audio = (player.current ??= new Audio())
+      if (audio.getAttribute('src') !== clip.src || audio.error) {
+        audio.src = clip.src
+        audio.load()
+      }
       current.current = audio
       intent.current = true
       audio.playbackRate = rate
@@ -53,7 +55,7 @@ export function usePracticePlayback(
       const failed = () => {
         if (!owns()) return
         stop()
-        setError('Audio could not play. Please try again.')
+        setFailure({ id, message: 'Audio could not play. Please try again.' })
       }
       audio.onended = () => {
         if (!owns()) return
@@ -62,11 +64,11 @@ export function usePracticePlayback(
       }
       playPreparedAudio(audio, { isCurrent: owns, onFailure: failed })
     },
-    [active, prepare, recordings, stop],
+    [active, recordings, stop],
   )
   const togglePause = () => {
     const audio = current.current
-    if (!audio) return
+    if (!audio || !playingId) return
     if (!audio.paused) {
       intent.current = false
       audio.pause()
@@ -83,20 +85,43 @@ export function usePracticePlayback(
       onStarted: () => setPaused(false),
       onFailure: () => {
         stop()
-        setError('Audio could not play. Please try again.')
+        setFailure({
+          id: playingId,
+          message: 'Audio could not play. Please try again.',
+        })
       },
     })
   }
-  useEffect(() => stop, [active, stop])
+  const release = useCallback(() => {
+    stop()
+    const audio = player.current
+    if (!audio) return
+    audio.removeAttribute('src')
+    audio.load()
+    player.current = null
+  }, [stop])
   useEffect(() => {
+    if (!active) return
     const hide = () => {
-      if (document.hidden) stop()
+      if (document.hidden) release()
     }
     document.addEventListener('visibilitychange', hide)
     return () => {
       document.removeEventListener('visibilitychange', hide)
-      stop()
+      release()
     }
-  }, [stop])
-  return { play, stop, togglePause, playingId, paused, error }
+  }, [active, release])
+  useEffect(() => {
+    const src = player.current?.getAttribute('src')
+    if (src && !recordings.some((clip) => clip.src === src)) release()
+  }, [recordings, release])
+  return {
+    play,
+    stop,
+    togglePause,
+    playingId,
+    paused,
+    error: failure?.message ?? '',
+    errorId: failure?.id,
+  }
 }
