@@ -1,11 +1,36 @@
 import { isStudentMaterialView } from './materialAudience'
-import { createContext, useContext, useEffect, useState } from 'react'
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+  useSyncExternalStore,
+} from 'react'
 import type {
   NotesCapability,
   NotesHostProviderProps,
 } from './NotesHostContext.types'
 const Context = createContext<NotesCapability>({ mode: 'preview-local' })
 export const useNotesCapability = () => useContext(Context)
+const compactNotesQuery =
+  '(max-width: 700px), (pointer: coarse) and (max-height: 600px)'
+function subscribeViewport(notify: () => void) {
+  const match = window.matchMedia(compactNotesQuery)
+  match.addEventListener('change', notify)
+  return () => match.removeEventListener('change', notify)
+}
+export function useInlineNotesAvailable() {
+  const capability = useNotesCapability()
+  const compact = useSyncExternalStore(
+    subscribeViewport,
+    () => window.matchMedia(compactNotesQuery).matches,
+    () => false,
+  )
+  return (
+    compact && capability.mode === 'teacher-popup' && capability.panelSupported
+  )
+}
+
 export function NotesHostProvider({
   materialKey,
   children,
@@ -65,7 +90,13 @@ export function NotesHostProvider({
           url.origin === window.location.origin &&
           url.pathname === '/materiais/anotacoes'
         )
-          setCapability({ mode: 'teacher-popup', popupUrl: url.href })
+          setCapability({
+            mode: 'teacher-popup',
+            popupUrl: url.href,
+            materialKey,
+            panelSupported:
+              'panelSupported' in value && value.panelSupported === true,
+          })
       }
     }
     window.addEventListener('message', receive)

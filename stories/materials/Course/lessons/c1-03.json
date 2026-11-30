@@ -4,7 +4,7 @@
   "key": "c1-03",
   "title": "The company is said to be…",
   "goal": "Attribute a claim responsibly and revise it when the source changes",
-  "freeConversationInstruction": "You hear a company might close. What would you say to a friend who works there? Discuss what would make you trust or question the news",
+  "freeConversationInstruction": "Your teacher spins. Discuss what the sources support, then ask your partner to challenge or refine your account",
   "freeConversationMinutes": 10,
   "pages": [
     {
@@ -730,6 +730,61 @@
       ],
       "questionPurpose": "conversation",
       "referenceLabel": "Café notice and neighbourhood claim"
+    },
+    "free-conversation": {
+      "type": "roulette",
+      "title": "Conversation topics",
+      "topics": [
+        {
+          "id": "source",
+          "label": "Sources",
+          "questions": [
+            {
+              "id": "closure",
+              "prompt": "A customer says a company is closing. The manager confirms only that one branch is under review. How would you brief a colleague?",
+              "hint": "Attribute each statement. Distinguish a review from a decision."
+            },
+            {
+              "id": "survey",
+              "prompt": "An anonymous post says staff oppose a move. A named union officer says no vote has taken place. What can you report?",
+              "hint": "Separate the claim about opinions from the fact about the vote."
+            }
+          ]
+        },
+        {
+          "id": "scope",
+          "label": "Scope",
+          "questions": [
+            {
+              "id": "shift",
+              "prompt": "A rota shows one team has lost its Saturday shift. A headline says the company is cutting hours. What would you change in the headline?",
+              "hint": "Keep the claim within the team and dates the rota covers."
+            },
+            {
+              "id": "sales",
+              "prompt": "A director says online orders rose. A shop owner says sales fell in her store. Do these accounts conflict?",
+              "hint": "Compare the sales channels before deciding whether either source is mistaken."
+            }
+          ]
+        },
+        {
+          "id": "update",
+          "label": "Updates",
+          "questions": [
+            {
+              "id": "budget",
+              "prompt": "Yesterday you reported that a library would close. Today the council minutes say closure was only one budget option. How would you correct your report?",
+              "hint": "Say what you reported, what the minutes establish and what remains open."
+            },
+            {
+              "id": "date",
+              "prompt": "An organiser announces a June launch. A later notice says the date depends on a permit. What would you tell someone booking travel?",
+              "hint": "Attribute the update and make the condition clear before offering advice."
+            }
+          ]
+        }
+      ],
+      "questions": []
     }
   }
 }

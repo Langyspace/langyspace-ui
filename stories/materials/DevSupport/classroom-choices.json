@@ -5,7 +5,7 @@
     "instruction": "You have one report and haven’t seen the problem yourself. State what you know",
     "image": {
       "src": "extra-dev-support-choice-report",
-      "alt": "A support agent looks at a checkout alert on a monitor."
+      "alt": "A support agent sees a shopping-cart alert on her monitor."
     },
     "options": [
       "The customer reports that checkout stops after they press Pay.",
@@ -35,7 +35,7 @@
     "instruction": "Say what you observed in your test and where it happened",
     "image": {
       "src": "extra-dev-support-choice-steps",
-      "alt": "A tester sees an alert at the end of checkout on a phone."
+      "alt": "A tester checks a phone on its stand and points to the warning on its screen."
     },
     "options": [
       "Every customer must be seeing it.",
@@ -50,7 +50,7 @@
     "instruction": "One path passed and the other is pending. Give an accurate update",
     "image": {
       "src": "extra-dev-support-choice-retest",
-      "alt": "A support colleague compares a mobile phone and a laptop."
+      "alt": "A support colleague compares a phone showing a check mark and a laptop still loading."
     },
     "options": [
       "The mobile test passed. We still need to check desktop.",

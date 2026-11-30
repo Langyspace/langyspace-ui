@@ -12,32 +12,35 @@ export const freeConversationInstruction =
 
 export function FreeConversationPage({
   instruction = freeConversationInstruction,
+  children,
 }: FreeConversationPageProps) {
   return (
     <SlidePage
-      width={{ mediaAspectRatio: 16 / 9 }}
+      width={children ? 'wide' : { mediaAspectRatio: 16 / 9 }}
       eyebrow="Speaking"
       title={freeConversationTitle}
       instruction={instruction}
     >
-      <MeetingFrame
-        aria-label="Your conversation with your teacher"
-        layout="spotlight"
-        stageTone="sky"
-        insetPresentation="video"
-        main={{
-          name: 'Teacher',
-          imageUrl: teacherScene,
-          imageAlt:
-            'An illustrated teacher smiling and speaking during a relaxed conversation',
-        }}
-        inset={{
-          name: 'Student',
-          imageUrl: learnerScene,
-          imageAlt:
-            'An illustrated student smiling and responding during the conversation',
-        }}
-      />
+      {children ?? (
+        <MeetingFrame
+          aria-label="Your conversation with your teacher"
+          layout="spotlight"
+          stageTone="sky"
+          insetPresentation="video"
+          main={{
+            name: 'Teacher',
+            imageUrl: teacherScene,
+            imageAlt:
+              'An illustrated teacher smiling and speaking during a relaxed conversation',
+          }}
+          inset={{
+            name: 'Student',
+            imageUrl: learnerScene,
+            imageAlt:
+              'An illustrated student smiling and responding during the conversation',
+          }}
+        />
+      )}
     </SlidePage>
   )
 }

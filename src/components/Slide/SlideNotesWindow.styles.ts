@@ -16,6 +16,10 @@ export const Root = styled.main.withConfig({
     max(${theme.spacing[4]}, env(safe-area-inset-left, 0px));
   display: flex;
   flex-direction: column;
+  @media (max-height: 340px) {
+    padding: ${theme.spacing[2]};
+    gap: ${theme.spacing[1]};
+  }
   gap: ${theme.spacing[3]};
   color: ${(p) => resolveSlideTheme(p).foreground};
   background: ${(p) => resolveSlideTheme(p).canvas};
@@ -23,6 +27,10 @@ export const Root = styled.main.withConfig({
 `
 export const Editor = styled(NotesEditor)`
   min-height: ${theme.spacing[24]};
+  @media (max-height: 340px) {
+    min-height: ${theme.spacing[12]};
+    padding: ${theme.spacing[2]};
+  }
 `
 export const Context = styled.p`
   margin: 0;

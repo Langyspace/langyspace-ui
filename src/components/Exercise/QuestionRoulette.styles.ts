@@ -122,12 +122,12 @@ export const Pointer = styled.svg`
 `
 export const Spin = styled(Button)`
   position: absolute;
-  inset: calc(50% - ${theme.spacing[6]}) auto auto
-    calc(50% - ${theme.spacing[6]});
+  inset: calc(50% - ${theme.spacing[8]}) auto auto
+    calc(50% - ${theme.spacing[8]});
   border-radius: ${theme.radius.circle};
-  width: ${theme.spacing[12]};
-  height: ${theme.spacing[12]};
-  min-height: ${theme.spacing[12]};
+  width: ${theme.spacing[16]};
+  height: ${theme.spacing[16]};
+  min-height: ${theme.spacing[16]};
   padding: ${theme.spacing[1]};
   font-size: ${theme.typography.fontSize.sm};
   line-height: ${theme.typography.lineHeight.tight};

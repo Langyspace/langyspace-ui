@@ -4,7 +4,7 @@
   "key": "b2-04",
   "title": "Someone must have been here",
   "goal": "Test explanations about a past event using evidence and uncertainty",
-  "freeConversationInstruction": "A wet umbrella appears in a room you left empty. What might have happened? Add your own clues and challenge each other’s explanation",
+  "freeConversationInstruction": "Your teacher spins. Discuss the clue, explain your reasoning and ask your partner a follow-up question",
   "freeConversationMinutes": 10,
   "pages": [
     {
@@ -771,6 +771,61 @@
       "questionPurpose": "conversation",
       "image": "b2-04-flat-evidence123",
       "referenceLabel": "The flat’s recorded clues"
+    },
+    "free-conversation": {
+      "type": "roulette",
+      "title": "Conversation topics",
+      "topics": [
+        {
+          "id": "clues",
+          "label": "Clues",
+          "questions": [
+            {
+              "id": "umbrella",
+              "prompt": "You find a wet umbrella in a room you left empty. What might have happened?",
+              "hint": "Name the clue first. Try two explanations with “might have”."
+            },
+            {
+              "id": "mugs",
+              "prompt": "There are two warm mugs on a desk, but only one person is in the room. What could explain the second mug?",
+              "hint": "What does the second mug suggest? Could one person have used both?"
+            }
+          ]
+        },
+        {
+          "id": "doubt",
+          "label": "Doubt",
+          "questions": [
+            {
+              "id": "door",
+              "prompt": "You hear a door slam, but you see no one. Your friend says a visitor left. How sure are you?",
+              "hint": "Separate what you heard from what your friend thinks happened."
+            },
+            {
+              "id": "ticket",
+              "prompt": "A friend has a ticket for last night’s concert. Does that mean she went?",
+              "hint": "Say what the ticket shows. Ask for one more clue."
+            }
+          ]
+        },
+        {
+          "id": "updates",
+          "label": "New clues",
+          "questions": [
+            {
+              "id": "footprints",
+              "prompt": "You think the wet footprints came from a visitor. Then you find your own wet shoes by the door. How does your theory change?",
+              "hint": "Start with “At first I thought …”. Say what might have happened instead."
+            },
+            {
+              "id": "lights",
+              "prompt": "You saw lights on and thought the shop was open. Now you learn the lights are on a timer. What would you check?",
+              "hint": "Explain which clue lost its value. Ask about something you could actually check."
+            }
+          ]
+        }
+      ],
+      "questions": []
     }
   }
 }

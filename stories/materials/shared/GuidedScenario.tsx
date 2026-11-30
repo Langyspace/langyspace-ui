@@ -11,6 +11,7 @@ export function GuidedScenario({
   cases,
   selectionLabel,
   factLayout,
+  compactView,
 }: GuidedScenarioProps) {
   const [index, setIndex] = useState(0)
   const [level, setLevel] = useState<'cue' | 'hint' | 'full'>('cue')
@@ -20,7 +21,8 @@ export function GuidedScenario({
     <RolePlayExercise
       presentation="instructions"
       density="compact"
-      situation=""
+      compactView={compactView}
+      situation={current.situation ?? ''}
       steps={[]}
       completedIds={[]}
       onStepToggle={() => undefined}

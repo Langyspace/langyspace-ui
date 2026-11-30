@@ -85,3 +85,16 @@ export const StableQuestionReveals: Story = {
     }
   },
 }
+
+export const ShopWithASpendingLimit: Story = {
+  args: { materialKey: 'a1-11', initialPageId: 's_shoppers' },
+  tags: ['visual-review', 'layout-boundary'],
+}
+export const DiscussClues: Story = {
+  args: { materialKey: 'b2-04', initialPageId: 'free-conversation' },
+  tags: ['visual-review', 'layout-boundary'],
+}
+export const WeighSources: Story = {
+  args: { materialKey: 'c1-03', initialPageId: 'free-conversation' },
+  tags: ['visual-review', 'layout-boundary'],
+}

@@ -805,7 +805,9 @@ export function ReviewedLesson({
                       content: (
                         <FreeConversationPage
                           instruction={freeConversationInstruction}
-                        />
+                        >
+                          {activityFor(freeConversationPageId)}
+                        </FreeConversationPage>
                       ),
                     },
                     page,

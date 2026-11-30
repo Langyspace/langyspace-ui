@@ -1,14 +1,20 @@
+import { useInlineNotesAvailable } from './NotesHostContext'
 import { isStudentMaterialView } from './materialAudience'
 import type { NotesTriggerProps } from './Lesson.types'
 import { Trigger } from './LessonNotes.styles'
 export function LessonNotesTrigger({ open, onClick, ref }: NotesTriggerProps) {
+  const inline = useInlineNotesAvailable()
   if (isStudentMaterialView()) return null
   return (
     <Trigger
       ref={ref}
       variant="secondary"
       data-window-open={open || undefined}
-      aria-label="Notes, abrir em uma janela separada"
+      aria-label={
+        inline
+          ? 'Notes, abrir na apresentação'
+          : 'Notes, abrir em uma janela separada'
+      }
       onClick={onClick}
       iconStart={
         <svg

@@ -430,6 +430,14 @@
       "eyebrow": "Your turn"
     },
     {
+      "id": "s_shoppers",
+      "kind": "activity",
+      "title": "Choose a shopper and role-play",
+      "instruction": "For another round, choose a shopper. You buy and your teacher is the shop assistant",
+      "minutes": 2,
+      "eyebrow": "Roleplay"
+    },
+    {
       "id": "s_video102",
       "kind": "video",
       "eyebrow": "Watch and talk",
@@ -811,6 +819,139 @@
           }
         ]
       }
+    },
+    "s_shoppers": {
+      "type": "guided-scenario",
+      "title": "Choose your shopper",
+      "image": "a1-11-gift-options123",
+      "facts": [
+        {
+          "id": "0",
+          "label": "Blue T-shirt",
+          "value": "L · $12"
+        },
+        {
+          "id": "1",
+          "label": "Green T-shirt",
+          "value": "M · $12"
+        },
+        {
+          "id": "2",
+          "label": "Blue jacket",
+          "value": "M · $25"
+        }
+      ],
+      "scenario": {
+        "imageAlt": "A blue T-shirt, a green T-shirt and a blue jacket, in that order",
+        "cases": [
+          {
+            "id": "ruby",
+            "label": "Ruby",
+            "lines": [
+              {
+                "id": "hello",
+                "speaker": "Kim",
+                "side": "start",
+                "content": "Hi! Can I help you?"
+              },
+              {
+                "id": "ask",
+                "speaker": "Ruby",
+                "side": "end",
+                "content": "I have fifteen dollars. Do you have a T-shirt in medium?",
+                "cue": "Ask for a gift in your budget.",
+                "hint": "I have … dollars. Do you have …?"
+              },
+              {
+                "id": "offer",
+                "speaker": "Kim",
+                "side": "start",
+                "content": "Yes. The green one is medium. It’s twelve dollars."
+              },
+              {
+                "id": "choose",
+                "speaker": "Ruby",
+                "side": "end",
+                "content": "Great! I’ll take the green one, please.",
+                "cue": "Choose a gift you can afford.",
+                "hint": "Great! I’ll take …"
+              }
+            ],
+            "situation": "Your sister wears medium. You have $15 for her gift."
+          },
+          {
+            "id": "leo",
+            "label": "Leo",
+            "lines": [
+              {
+                "id": "hello",
+                "speaker": "Kim",
+                "side": "start",
+                "content": "Hello! What size do you need?"
+              },
+              {
+                "id": "ask",
+                "speaker": "Leo",
+                "side": "end",
+                "content": "Do you have this blue jacket in large?",
+                "cue": "Ask for the jacket in your size.",
+                "hint": "Do you have this … in …?"
+              },
+              {
+                "id": "offer",
+                "speaker": "Kim",
+                "side": "start",
+                "content": "Sorry, only medium. The blue T-shirt is large. It’s twelve dollars."
+              },
+              {
+                "id": "choose",
+                "speaker": "Leo",
+                "side": "end",
+                "content": "I’ll take the blue T-shirt in large, please.",
+                "cue": "Choose the item in your size.",
+                "hint": "I’ll take … in …, please."
+              }
+            ],
+            "situation": "You want a blue jacket in large. A T-shirt is OK, too."
+          },
+          {
+            "id": "raj",
+            "label": "Raj",
+            "lines": [
+              {
+                "id": "hello",
+                "speaker": "Kim",
+                "side": "start",
+                "content": "This blue jacket is twenty-five dollars."
+              },
+              {
+                "id": "ask",
+                "speaker": "Raj",
+                "side": "end",
+                "content": "Do you have a cheaper top in medium?",
+                "cue": "Ask for a cheaper top in your size.",
+                "hint": "Do you have a cheaper … in …?"
+              },
+              {
+                "id": "offer",
+                "speaker": "Kim",
+                "side": "start",
+                "content": "Yes. This green T-shirt is twelve dollars."
+              },
+              {
+                "id": "choose",
+                "speaker": "Raj",
+                "side": "end",
+                "content": "That’s fine. I’ll take the green T-shirt.",
+                "cue": "Accept the cheaper option.",
+                "hint": "That’s fine. I’ll take …"
+              }
+            ],
+            "situation": "You want a top in medium. You have $20."
+          }
+        ]
+      },
+      "questions": []
     }
   }
 }

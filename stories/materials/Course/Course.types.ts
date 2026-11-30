@@ -3,6 +3,8 @@ import type {
   ReviewedPrompt,
 } from '../shared/ReviewedLesson.types'
 import type { RouteMapProps } from '../../../src/components/InteractiveMaterial/RouteMap.types'
+import type { QuestionRouletteTopic } from '../../../src/components/Exercise/QuestionRoulette.types'
+import type { GuidedScenarioCase } from '../shared/GuidedScenario.types'
 import type { SceneHotspot } from '../../../src/components/InteractiveMaterial/SceneExplorer.types'
 export interface CourseOption {
   pictures?: readonly { id: string; label: string; index: number }[]
@@ -25,7 +27,14 @@ export interface CourseActivity {
     | 'timeline'
     | 'chart'
     | 'scene-choice'
+    | 'roulette'
+    | 'guided-scenario'
   title: string
+  topics?: readonly QuestionRouletteTopic[]
+  scenario?: {
+    imageAlt: string
+    cases: readonly Omit<GuidedScenarioCase, 'image' | 'facts'>[]
+  }
   /** Optional noun/metadata label for the reference, never task instructions. */
   referenceLabel?: string
   /** Coherent reference prose, kept beside its evidence-based questions. */
