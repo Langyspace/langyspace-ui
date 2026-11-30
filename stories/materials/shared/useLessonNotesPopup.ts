@@ -1,3 +1,4 @@
+import { isStudentMaterialView } from './materialAudience'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNotesCapability } from './NotesHostContext'
 import { launchNotesWindow } from './notesWindow'
@@ -67,6 +68,7 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
     return () => window.clearInterval(timer)
   }, [isOpen])
   const open = () => {
+    if (isStudentMaterialView()) return
     setError('')
     if (capability.mode === 'pending') {
       setError('As anotações ainda estão carregando. Tente novamente.')

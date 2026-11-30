@@ -21,3 +21,10 @@ export function readStudentPortalOrigin(search: string) {
     return undefined
   }
 }
+
+/** Local preview messages contain only lifecycle/navigation, never learner or notes data. */
+export const studentMaterialHostTarget = () =>
+  import.meta.env.DEV &&
+  ['localhost', '127.0.0.1'].includes(window.location.hostname)
+    ? '*'
+    : readStudentPortalOrigin(window.location.search)

@@ -1,3 +1,5 @@
+import { isStudentMaterialView } from './materialAudience'
+import { returnToMaterialCatalog } from './materialCatalogNavigation'
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import { Fragment } from 'react'
 import { DeviceGallery } from '../../../src/components/Device/DeviceGallery'
@@ -440,6 +442,12 @@ export function LessonHomeworkGallery({
 }: HomeworkPresentation & {
   materialKey: string
 }) {
+  if (isStudentMaterialView())
+    return (
+      <Button variant="primary" onClick={() => returnToMaterialCatalog()}>
+        Open your exercises
+      </Button>
+    )
   const View = views[materialKey]
   return View ? (
     <Suspense

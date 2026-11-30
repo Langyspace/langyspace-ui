@@ -1,3 +1,5 @@
+import { isStudentMaterialView } from './materialAudience'
+import { studentMaterialHostTarget } from '../Standalone/destinations'
 /** Keep an opener only for a catalog link into this same application origin. */
 export function materialCatalogLinkRel(href: string, origin: string): string {
   try {
@@ -40,6 +42,16 @@ function isOriginalCatalog(candidate: Window, destination: string): boolean {
 
 /** Focus is best-effort: confirm it before abandoning the same-tab fallback. */
 export function returnToMaterialCatalog(source: Window = window) {
+  if (isStudentMaterialView()) {
+    const origin = studentMaterialHostTarget()
+    if (origin && source.parent !== source) {
+      source.parent.postMessage(
+        { type: 'langy.material.close', version: 1 },
+        origin,
+      )
+    }
+    return
+  }
   let presentation = source
   try {
     if (
