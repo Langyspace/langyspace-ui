@@ -8,7 +8,8 @@ import { MaterialSlideDeck } from '../../../stories/materials/shared/MaterialSli
 import { SlideDeck } from '../../../src/components/Slide/SlideDeck'
 import { theme } from '../../../src/foundations/theme/theme'
 import { materialDarkTheme } from '../../../src/foundations/theme/materialDarkTheme'
-import { useMaterialThemeToggle } from '../../../stories/materials/shared/MaterialAppearanceContext'
+import { LessonShell } from '../../../stories/materials/shared/LessonShell'
+import { feedbackSoundsEnabled } from '../../../src/internal/feedbackSounds'
 
 const scrollToDescriptor = Object.getOwnPropertyDescriptor(
   HTMLElement.prototype,
@@ -115,21 +116,27 @@ it('starts dark and toggles all nested wrappers without remounting exercise stat
     materialDarkTheme.slides.canvas,
   )
 })
-function LegacyHeader() {
-  return (
-    <SlideDeck
-      label="Experimental"
-      pages={pages}
-      themeToggle={useMaterialThemeToggle()}
-    />
-  )
-}
-it('also exposes the switch to the experimental shell and defaults new presentations to dark', () => {
+it('uses the shared sound, student and theme controls in the experimental presentation shell', () => {
   const { unmount } = render(
     <MaterialTheme>
-      <LegacyHeader />
+      <LessonShell
+        materialKey="trial-a1-a2"
+        initialPageId="one"
+        label="Experimental"
+        pageIds={pages.map((page) => page.id)}
+        pages={() => pages}
+      />
     </MaterialTheme>,
   )
+  const sounds = screen.getByRole('button', { name: 'Answer sounds' })
+  const initiallyEnabled = feedbackSoundsEnabled()
+  expect(sounds).toHaveAttribute('aria-pressed', String(initiallyEnabled))
+  fireEvent.click(sounds)
+  expect(feedbackSoundsEnabled()).toBe(!initiallyEnabled)
+  expect(sounds).toHaveAttribute('aria-pressed', String(!initiallyEnabled))
+  fireEvent.click(sounds)
+  expect(feedbackSoundsEnabled()).toBe(initiallyEnabled)
+  expect(screen.getByRole('button', { name: 'Selecionar aluna' })).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: 'Tema claro' }))
   expect(screen.getByTestId('colors')).toHaveTextContent(theme.slides.canvas)
   unmount()

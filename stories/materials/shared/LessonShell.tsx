@@ -2,14 +2,11 @@ import { useLessonNotesPopup } from './useLessonNotesPopup'
 
 import { useLessonPage } from './useLessonPage'
 import { LessonNotesTrigger } from './LessonNotesTrigger'
-import { SlideDeck } from '../../../src/components/Slide/SlideDeck'
+import { MaterialSlideDeck } from './MaterialSlideDeck'
 import { useLessonSpeech } from './useLessonSpeech'
 import { LessonNotes } from './LessonNotes'
 import type { LessonShellProps, LessonIntroProps } from './Lesson.types'
 import * as S from './Lesson.styles'
-import { withFreeConversationEnding } from './freeConversationEnding'
-import { withHomeworkReviewPages } from './homeworkReview'
-import { useMaterialThemeToggle } from './MaterialAppearanceContext'
 export function LessonIntro({
   level,
   lesson,
@@ -51,14 +48,12 @@ export function LessonShell({
   const notePopup = useLessonNotesPopup('langy-notes:' + materialKey, pageId)
 
   const speech = useLessonSpeech()
-  const themeToggle = useMaterialThemeToggle()
 
   return (
     <S.Stage>
-      <SlideDeck
-        themeToggle={themeToggle}
+      <MaterialSlideDeck
+        materialKey={materialKey}
         navigationMode={navigationMode}
-        tabIndex={-1}
         label={label}
         previousPageLabel="Back"
         pageId={pageId}
@@ -66,11 +61,7 @@ export function LessonShell({
           if (id !== pageId) speech.stop()
           setPageId(id)
         }}
-        pages={withHomeworkReviewPages(
-          materialKey,
-          withFreeConversationEnding(pages(speech, pageId)),
-          pageId,
-        )}
+        pages={pages(speech, pageId)}
         overlay={
           <LessonNotes
             storageKey={'langy-notes:' + materialKey}
