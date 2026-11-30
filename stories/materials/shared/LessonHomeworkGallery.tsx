@@ -138,6 +138,9 @@ function PreparedHomework({
       } else repeat(repetitions + 1)
     })
   }
+  const audioError = audio.error && (
+    <S.Error role="alert">{audio.error}</S.Error>
+  )
   const firstView =
     first.kind === 'flashcards' && card ? (
       <FlashcardSession
@@ -196,7 +199,8 @@ function PreparedHomework({
         )}
         onRate={advanceFirst}
       >
-        {audio.error && <S.Error role="alert">{audio.error}</S.Error>}
+        {audio.errorId === (flipped ? card.backAudioId : card.audioId) &&
+          audioError}
       </FlashcardSession>
     ) : first.kind === 'quiz' && question ? (
       <QuizSession
@@ -277,7 +281,9 @@ function PreparedHomework({
           hint: <p className="hint">Escolha a melhor resposta</p>,
         }}
       >
-        {audio.error && <S.Error role="alert">{audio.error}</S.Error>}
+        {(audio.errorId === question.id + '.prompt' ||
+          audio.errorId === question.id + '.completion') &&
+          audioError}
       </QuizSession>
     ) : first.kind === 'quiz' ? (
       <QuizSession
@@ -403,9 +409,7 @@ function PreparedHomework({
                       onTranslationToggle: () => translate(!translation),
                     }}
                   >
-                    {audio.error && (
-                      <S.Error role="alert">{audio.error}</S.Error>
-                    )}
+                    {audio.errorId === phrase.id && audioError}
                   </ShadowingSession>
                 </MobileFrame>
               </S.Item>
