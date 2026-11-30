@@ -14,5 +14,7 @@ it('uses the new spoken update to distinguish an achieved result from an ongoing
     'lines' in p ? (p.lines ?? []) : [],
   )
   expect(dialogue.length).toBeGreaterThanOrEqual(6)
-  expect(lesson.freeConversationInstruction).toContain('follow-up')
+  expect(lesson.freeConversationInstruction).toMatch(
+    /still doing.*just finished/i,
+  )
 })
