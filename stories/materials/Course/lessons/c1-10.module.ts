@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/c1-10-choice-opening.webp'
+import choiceImage1 from '../assets/c1-10-choice-ask.webp'
+import choiceImage2 from '../assets/c1-10-choice-tone.webp'
+import choiceImage3 from '../assets/c1-10-choice-facts.webp'
+import choiceImage4 from '../assets/c1-10-choice-formality.webp'
+import choiceImage5 from '../assets/c1-10-choice-clarify.webp'
 import data from './c1-10.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -122,6 +128,14 @@ const prepared: PreparedCourseData = {
       src: a18,
     },
   ],
-  images: { 'c1-10-vocabulary173': i0 },
+  images: {
+    'c1-10-choice-opening': choiceImage0,
+    'c1-10-choice-ask': choiceImage1,
+    'c1-10-choice-tone': choiceImage2,
+    'c1-10-choice-facts': choiceImage3,
+    'c1-10-choice-formality': choiceImage4,
+    'c1-10-choice-clarify': choiceImage5,
+    'c1-10-vocabulary173': i0,
+  },
 }
 export default prepared

@@ -416,6 +416,120 @@
       "note": "A simple form can also describe a continuing situation: I’ve known her for years. The continuous form does not itself tell us whether the activity has just stopped or continues."
     },
     {
+      "id": "s_choice_bread",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Give a progress update",
+      "instruction": "The dough still needs time. Explain what you’ve been doing, then ask how your teacher’s morning is going",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-bread",
+        "alt": "Someone has flour on their hands and dough on the table."
+      },
+      "options": [
+        "I’ve already baked all the bread.",
+        "I’ve been making bread all morning.",
+        "I made the bread tomorrow."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_shelves",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Share a result",
+      "instruction": "The job is finished. Share the result, then ask about something your teacher has finished recently",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-shelves",
+        "alt": "Three new shelves are up on a wall."
+      },
+      "options": [
+        "I’ve been trying to buy shelves for weeks.",
+        "I’ll put them up eventually.",
+        "I’ve put up all three shelves."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_cycle",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Catch up with a friend",
+      "instruction": "You know they’ve been using the bike regularly. Ask how it has been going, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-cycle",
+        "alt": "A person in cycling kit takes off a helmet."
+      },
+      "options": [
+        "Have you been cycling a lot lately?",
+        "How many races have you won today?",
+        "Did you buy that helmet when you were six?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_book",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Distinguish progress from a finished result",
+      "instruction": "You’re only halfway through. Give an update and say whether you’d recommend it so far",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-book",
+        "alt": "A book lies open with a marker halfway through."
+      },
+      "options": [
+        "I gave the book away last week.",
+        "I’ve read the whole book.",
+        "I’ve been reading it this week."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_count",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Give a useful count",
+      "instruction": "The listener needs to know how many are ready. Choose a reply, then say what is still left",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-count",
+        "alt": "A person sets the third packed box beside two others."
+      },
+      "options": [
+        "I’ve been moving house all year.",
+        "I’ve packed three boxes so far.",
+        "I’m going to pack three next week."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_question",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Ask about an unfinished project",
+      "instruction": "Ask about the effort so far, then describe an unfinished project of your own",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-question",
+        "alt": "A friend is painting half of a wall."
+      },
+      "options": [
+        "How long have you been working on it?",
+        "What have you bought for breakfast?",
+        "When did you finish it?"
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_gap99",
       "kind": "dialogue",
       "title": "Complete the conversation",

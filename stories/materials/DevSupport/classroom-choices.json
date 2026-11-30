@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_report",
+    "title": "Acknowledge what the customer actually reported",
+    "instruction": "You have one report and haven’t seen the problem yourself. State what you know",
+    "image": {
+      "src": "extra-dev-support-choice-report",
+      "alt": "A support agent looks at a checkout alert on a monitor."
+    },
+    "options": [
+      "The customer reports that checkout stops after they press Pay.",
+      "We’ve confirmed the whole site is down.",
+      "The customer says every order failed this week."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_clarify",
+    "title": "Ask for the most useful details",
+    "instruction": "Ask for enough detail to check the report while keeping the request focused",
+    "image": {
+      "src": "extra-dev-support-choice-clarify",
+      "alt": "A support worker checks a laptop and a clock."
+    },
+    "options": [
+      "Can you send your password so I can try it?",
+      "Could you share when it happened and which device you used?",
+      "Can you forward your other unrelated conversations?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_steps",
+    "title": "Describe the observation precisely",
+    "instruction": "Say what you observed in your test and where it happened",
+    "image": {
+      "src": "extra-dev-support-choice-steps",
+      "alt": "A tester sees an alert at the end of checkout on a phone."
+    },
+    "options": [
+      "Every customer must be seeing it.",
+      "I know who caused it.",
+      "I saw the same message after pressing Pay on mobile."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_retest",
+    "title": "Give a retest update with limits",
+    "instruction": "One path passed and the other is pending. Give an accurate update",
+    "image": {
+      "src": "extra-dev-support-choice-retest",
+      "alt": "A support colleague compares a mobile phone and a laptop."
+    },
+    "options": [
+      "The mobile test passed. We still need to check desktop.",
+      "Everything is fixed everywhere.",
+      "Testing is impossible because we checked once."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_customer",
+    "title": "Communicate what a customer can do now",
+    "instruction": "The mobile test passed and you want the customer to confirm. Give a clear next action",
+    "image": {
+      "src": "extra-dev-support-choice-customer",
+      "alt": "A support agent responds to someone on the phone."
+    },
+    "options": [
+      "Keep pressing Pay until something happens.",
+      "Please try once more on mobile and let us know if the message appears again.",
+      "We guarantee you’ll never see an issue again."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_handover",
+    "title": "Pass on what remains",
+    "instruction": "Hand over the evidence and make the next action clear. Then ask for confirmation",
+    "image": {
+      "src": "extra-dev-support-choice-handover",
+      "alt": "Two support workers exchange notes at a shared desk."
+    },
+    "options": [
+      "The issue is finished. You don’t need any context.",
+      "Something went wrong. Look into it eventually.",
+      "Mobile passed after the change. Please check desktop and update the ticket."
+    ],
+    "correctIndex": 2
+  }
+]

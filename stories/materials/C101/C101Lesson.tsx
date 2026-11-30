@@ -36,6 +36,12 @@ const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) => {
         imageUrl: images[`./assets/${item.imageUrl}.webp`],
       })),
     }
+  if (page.kind === 'image-choice') {
+    const src = images[`./assets/${page.image.src}.webp`]
+    if (!src)
+      throw new Error(`Missing C1.01 choice illustration: ${page.image.src}`)
+    return { ...page, image: { ...page.image, src } }
+  }
   if (page.kind === 'listening')
     return { ...page, contact: { name: 'Raj', avatarUrl: raj } }
   return page

@@ -7,6 +7,11 @@ import additions from './audio-provenance81.json'
 import { MarketCase } from './MarketCase'
 import { scene } from './A105.data'
 import type { A105LessonProps } from './A105.types'
+const choiceImages = import.meta.glob('./assets/a1-05-choice-*.webp', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>
 const assets = import.meta.glob('./assets/audio/*.mp3', {
   eager: true,
   query: '?url',
@@ -16,8 +21,14 @@ const recordings = prepareMaterialRecordings(
   [...provenance.items, ...additions.items],
   assets,
 )
-const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) =>
-  page.kind === 'vocabulary'
+const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) => {
+  if (page.kind === 'image-choice') {
+    const src = choiceImages[`./assets/${page.image.src}.webp`]
+    if (!src)
+      throw new Error(`Missing A1.05 choice illustration: ${page.image.src}`)
+    return { ...page, image: { ...page.image, src } }
+  }
+  return page.kind === 'vocabulary'
     ? {
         ...page,
         items: page.items.map((item) => ({
@@ -25,8 +36,8 @@ const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) =>
           imageUrl: scene((item.imageUrl ?? '').replace('scene-', '')),
         })),
       }
-    : page,
-)
+    : page
+})
 export function A105Lesson({ initialPageId, learnerName }: A105LessonProps) {
   return (
     <ReviewedLesson

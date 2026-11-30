@@ -196,6 +196,116 @@
       ]
     },
     {
+      "id": "s_choice_apple",
+      "kind": "image-choice",
+      "choiceGroup": "a1-05.classroom",
+      "title": "Choose what you like",
+      "instruction": "You like the fruit in the picture. Say so, then tell your teacher about your favourite fruit",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-05-choice-apple",
+        "alt": "A shopper reaches for an apple at a fruit stall."
+      },
+      "options": ["I like apples.", "I like bananas.", "I like oranges."],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_banana",
+      "kind": "image-choice",
+      "choiceGroup": "a1-05.classroom",
+      "title": "Ask about bananas",
+      "instruction": "Ask your teacher if they like this fruit. Then ask why",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-05-choice-banana",
+        "alt": "A seller holds up a bunch of yellow bananas."
+      },
+      "options": [
+        "Do you have any apples?",
+        "Do you like bananas?",
+        "What colour are the bananas?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_tomato",
+      "kind": "image-choice",
+      "choiceGroup": "a1-05.classroom",
+      "title": "Say what you don’t like",
+      "instruction": "Ana tells you she dislikes this food. Say what she dislikes, then name a food you avoid",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-05-choice-tomato",
+        "alt": "A shopper moves a basket of red tomatoes aside."
+      },
+      "options": [
+        "She doesn’t like carrots.",
+        "She likes tomatoes.",
+        "She doesn’t like tomatoes."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_grapes",
+      "kind": "image-choice",
+      "choiceGroup": "a1-05.classroom",
+      "title": "Ask about a price",
+      "instruction": "You want this fruit. Ask the seller for the price, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-05-choice-grapes",
+        "alt": "A shopper points at a bunch of purple grapes."
+      },
+      "options": [
+        "How much are the grapes?",
+        "Do you like oranges?",
+        "How much is the banana?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_both",
+      "kind": "image-choice",
+      "choiceGroup": "a1-05.classroom",
+      "title": "Say you like both",
+      "instruction": "Say you like both. Then tell your teacher two things you like",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-05-choice-both",
+        "alt": "An adult looks at a display with pears and apples."
+      },
+      "options": [
+        "I don’t like either.",
+        "I like pears and apples.",
+        "I like pears, but I don’t like apples."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_alternative",
+      "kind": "image-choice",
+      "choiceGroup": "a1-05.classroom",
+      "title": "Offer a different fruit",
+      "instruction": "The apples are sold out. Offer what you can see, then ask your teacher what they’d choose",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-05-choice-alternative",
+        "alt": "A seller holds out an orange beside an empty crate."
+      },
+      "options": [
+        "These apples are fresh.",
+        "I don’t have any oranges.",
+        "Would you like an orange?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s5",
       "kind": "questions",
       "title": "Talk about yourself",

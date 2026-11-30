@@ -294,6 +294,120 @@
       "note": "An important exception is at night. Ask with When …? or What time …? Keep the preposition in the answer: At seven / On Monday."
     },
     {
+      "id": "s_choice_wake",
+      "kind": "image-choice",
+      "choiceGroup": "a1-04.classroom",
+      "title": "Wake up at seven",
+      "instruction": "Choose her morning routine. Then tell your teacher when you wake up",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-04-choice-wake",
+        "alt": "A woman sits up in bed as morning light enters the room."
+      },
+      "options": [
+        "I wake up at seven.",
+        "I go to bed at seven.",
+        "I have lunch at seven."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_lunch",
+      "kind": "image-choice",
+      "choiceGroup": "a1-04.classroom",
+      "title": "Talk about lunch",
+      "instruction": "It’s 12 p.m. Choose the best sentence. Then tell your teacher when you have lunch",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-04-choice-lunch",
+        "alt": "A man has lunch at a table in bright midday light."
+      },
+      "options": [
+        "He has lunch in the morning.",
+        "He has lunch at noon.",
+        "He has dinner at noon."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_evening",
+      "kind": "image-choice",
+      "choiceGroup": "a1-04.classroom",
+      "title": "Talk about the evening",
+      "instruction": "Choose the sentence. Then ask your teacher what they do in the evening",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-04-choice-evening",
+        "alt": "A woman reads beside a lit window at dusk."
+      },
+      "options": [
+        "She reads on the evening.",
+        "She reads at the evening.",
+        "She reads in the evening."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_monday",
+      "kind": "image-choice",
+      "choiceGroup": "a1-04.classroom",
+      "title": "Choose a day to meet",
+      "instruction": "Monday works for both of you. Suggest it, then choose a day with your teacher",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-04-choice-monday",
+        "alt": "Two people look at their calendars at a table."
+      },
+      "options": [
+        "Let’s meet on Monday.",
+        "Let’s meet at Monday.",
+        "Let’s meet in Monday."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "a1-04.classroom",
+      "title": "Choose a time to meet",
+      "instruction": "You’re free at 6 p.m. Suggest a time, then ask your teacher if it works",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-04-choice-time",
+        "alt": "A woman gestures to her wrist while talking to a friend."
+      },
+      "options": [
+        "Can we meet in six?",
+        "Can we meet at six?",
+        "Can we meet on six?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_cant",
+      "kind": "image-choice",
+      "choiceGroup": "a1-04.classroom",
+      "title": "Offer another time",
+      "instruction": "You work until six. Reply to “Can you meet at five?” Then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-04-choice-cant",
+        "alt": "Someone in a work apron takes a phone call behind a counter."
+      },
+      "options": [
+        "Yes, I finish at five.",
+        "I can meet at five.",
+        "I can’t at five. How about six?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_gap99",
       "kind": "dialogue",
       "title": "Complete the conversation",

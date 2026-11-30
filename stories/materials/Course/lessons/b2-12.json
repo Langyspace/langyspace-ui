@@ -374,6 +374,120 @@
       "note": "Although takes a full clause; despite does not normally take one directly. To follow despite with a clause, use despite the fact that. Despite has no of."
     },
     {
+      "id": "s_choice_class",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Distinguish lesson time from all-day restrictions",
+      "instruction": "Address the classroom distraction. Recognise a legitimate use and say when phones should be away",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-class",
+        "alt": "A student’s phone lights up during class."
+      },
+      "options": [
+        "Despite phones can help, we should remove them for the whole day.",
+        "Although phones can help with homework, they should be put away during discussion.",
+        "Although that student checked a phone, every student always does."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_access",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Make an accessibility exception",
+      "instruction": "Test the rule against a student who uses their phone to read. Propose a workable exception",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-access",
+        "alt": "A student uses a phone to enlarge small print."
+      },
+      "options": [
+        "A lesson-time restriction should make an exception for agreed access tools.",
+        "I’d treat every use of a phone in exactly the same way.",
+        "Any accessibility use should happen after school."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_emergency",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Offer an emergency route",
+      "instruction": "Preserve an emergency contact route and reduce ordinary interruptions. Explain it to a parent",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-emergency",
+        "alt": "A school receptionist answers the phone."
+      },
+      "options": [
+        "Every family should call students during lessons.",
+        "A restriction means families can never reach the school.",
+        "Despite the lesson-time restriction, families can still reach students through reception."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_teacher",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Set an explicit condition for instructional use",
+      "instruction": "Make the teaching-use exception clear and discuss how to end it when the task finishes",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-teacher",
+        "alt": "A teacher demonstrates use of a phone camera in class."
+      },
+      "options": [
+        "Teachers should give digital tasks that no one can access.",
+        "Students can use phones for any reason if the teacher is in the room.",
+        "Students can use phones for a specific task when the teacher asks them to."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_fair",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Choose evidence before extending a rule",
+      "instruction": "The policy is new. Check benefits as well as unintended effects, then discuss what would change your mind",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-fair",
+        "alt": "Two staff review a plain sheet with tallies."
+      },
+      "options": [
+        "One complaint is enough to make the rule permanent.",
+        "Let’s compare interruptions and look for access problems during a short trial.",
+        "Let’s only count students who already disagree."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_balance",
+      "kind": "image-choice",
+      "choiceGroup": "b2-12.classroom",
+      "title": "Propose a proportionate policy",
+      "instruction": "Summarise a policy that addresses routine distraction and allows planned exceptions",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-12-choice-balance",
+        "alt": "A phone sits in a bag beside a classroom desk."
+      },
+      "options": [
+        "Despite some useful exceptions, phones should generally stay away during lessons.",
+        "Anyone can use a phone whenever they like in class.",
+        "All devices should be banned from every place at all times."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Role-play the situation",

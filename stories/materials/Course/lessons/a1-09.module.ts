@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a1-09-choice-hotel.webp'
+import choiceImage1 from '../assets/a1-09-choice-bank.webp'
+import choiceImage2 from '../assets/a1-09-choice-cafe.webp'
+import choiceImage3 from '../assets/a1-09-choice-pharmacy.webp'
+import choiceImage4 from '../assets/a1-09-choice-market.webp'
+import choiceImage5 from '../assets/a1-09-choice-park.webp'
 import data from './a1-09.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -65,6 +71,15 @@ const prepared: PreparedCourseData = {
     { id: 'A109-FS81.4', text: 'park. Let’s meet at the park.', src: a11 },
     { id: 'A109-FS81.5', text: 'hotel. Start at the hotel.', src: a12 },
   ],
-  images: { 'a1-09-cover81': w141photo, 'a1-09-town-map152': townMap152 },
+  images: {
+    'a1-09-choice-hotel': choiceImage0,
+    'a1-09-choice-bank': choiceImage1,
+    'a1-09-choice-cafe': choiceImage2,
+    'a1-09-choice-pharmacy': choiceImage3,
+    'a1-09-choice-market': choiceImage4,
+    'a1-09-choice-park': choiceImage5,
+    'a1-09-cover81': w141photo,
+    'a1-09-town-map152': townMap152,
+  },
 }
 export default prepared

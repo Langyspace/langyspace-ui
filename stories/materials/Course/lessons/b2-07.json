@@ -374,6 +374,120 @@
       "note": "Learn the reporting verb with its pattern. After a preposition such as on, use -ing. Suggest can also take that + clause: She suggested that we check first."
     },
     {
+      "id": "s_choice_pay",
+      "kind": "image-choice",
+      "choiceGroup": "b2-07.classroom",
+      "title": "Report an insistence",
+      "instruction": "She said “I’m paying. I won’t let you pay.” Report her stance, then say how you’d respond",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-07-choice-pay",
+        "alt": "Two diners reach for the café bill."
+      },
+      "options": [
+        "She admitted paying the wrong bill.",
+        "She offered to let me pay.",
+        "She insisted on paying."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_offer",
+      "kind": "image-choice",
+      "choiceGroup": "b2-07.classroom",
+      "title": "Distinguish an offer from an obligation",
+      "instruction": "He said “I can carry that for you, if you like.” Report it, then act out a response",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-07-choice-offer",
+        "alt": "A friend reaches for another person’s bag."
+      },
+      "options": [
+        "He offered to carry it for me.",
+        "He reminded me to carry it.",
+        "He promised I would carry it."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_admit",
+      "kind": "image-choice",
+      "choiceGroup": "b2-07.classroom",
+      "title": "Report what someone acknowledged",
+      "instruction": "She said “Yes, it was me. I left the key at home.” Tell your teacher what she acknowledged",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-07-choice-admit",
+        "alt": "A colleague holds up a key after a missed appointment."
+      },
+      "options": [
+        "She admitted leaving the key at home.",
+        "She threatened to leave it at home.",
+        "She denied leaving it at home."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_promise",
+      "kind": "image-choice",
+      "choiceGroup": "b2-07.classroom",
+      "title": "Preserve an actual commitment",
+      "instruction": "He said “I promise I’ll send it this afternoon.” Pass on the commitment and check its timing",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-07-choice-promise",
+        "alt": "Someone talks on the phone with a package ready to send."
+      },
+      "options": [
+        "He suggested that I send it today.",
+        "He promised to send it today.",
+        "He warned me against sending it."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_suggest",
+      "kind": "image-choice",
+      "choiceGroup": "b2-07.classroom",
+      "title": "Report an idea without overstating it",
+      "instruction": "She said “Maybe we could use that room?” Report the idea with the right strength",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-07-choice-suggest",
+        "alt": "Two coworkers look at a quieter meeting space."
+      },
+      "options": [
+        "She decided to move every meeting.",
+        "She insisted we never meet here again.",
+        "She suggested moving this meeting to the smaller room."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_remind",
+      "kind": "image-choice",
+      "choiceGroup": "b2-07.classroom",
+      "title": "Relay a reminder",
+      "instruction": "He said “Don’t forget to book a table.” Report it, then tell your teacher something they could remind you about",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-07-choice-remind",
+        "alt": "A colleague points to an unmarked planner."
+      },
+      "options": [
+        "He agreed that I’d already booked a table.",
+        "He reminded me to book a table.",
+        "He advised me against booking one."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Give me the accurate version",

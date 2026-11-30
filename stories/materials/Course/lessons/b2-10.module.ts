@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b2-10-choice-quiet.webp'
+import choiceImage1 from '../assets/b2-10-choice-warmth.webp'
+import choiceImage2 from '../assets/b2-10-choice-step.webp'
+import choiceImage3 from '../assets/b2-10-choice-internet.webp'
+import choiceImage4 from '../assets/b2-10-choice-now.webp'
+import choiceImage5 from '../assets/b2-10-choice-confirm.webp'
 import contextual161 from '../assets/b2-10-vocabulary161.webp'
 import data from './b2-10.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -123,6 +129,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'b2-10-choice-quiet': choiceImage0,
+    'b2-10-choice-warmth': choiceImage1,
+    'b2-10-choice-step': choiceImage2,
+    'b2-10-choice-internet': choiceImage3,
+    'b2-10-choice-now': choiceImage4,
+    'b2-10-choice-confirm': choiceImage5,
+
     'b2-10-scene161': scene161,
     'b2-10-vocabulary161': contextual161,
     'b2-10-vocabulary81': i0,

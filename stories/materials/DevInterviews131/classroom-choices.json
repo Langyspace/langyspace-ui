@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_intro",
+    "title": "Connect your recent experience to the role",
+    "instruction": "Give a short overview and one concrete past example, then swap roles",
+    "image": {
+      "src": "extra-dev-interviews-choice-intro",
+      "alt": "A candidate sits opposite a hiring manager."
+    },
+    "options": [
+      "I’ve used a lot of tools, but I don’t have an example.",
+      "I’ve worked on two customer portals. On the last one, I redesigned the sign-in page.",
+      "I redesigned sign-in one day, so I’ll never need to learn it again."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_impact",
+    "title": "Show your own contribution",
+    "instruction": "Explain the change you made and who benefited. Then give a different example",
+    "image": {
+      "src": "extra-dev-interviews-choice-impact",
+      "alt": "A candidate holds up two versions of a phone screen."
+    },
+    "options": [
+      "I simplified the first step so customers needed fewer fields to get started.",
+      "Everything improved, and I can’t explain my part.",
+      "I was on the team, but I’ll say I did the entire project."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_clarify",
+    "title": "Clarify the task before solving it",
+    "instruction": "One requirement is unclear. Ask a focused question before proposing a solution",
+    "image": {
+      "src": "extra-dev-interviews-choice-clarify",
+      "alt": "A candidate studies a drawn sign-in layout."
+    },
+    "options": [
+      "I’ll build it before asking about the requirements.",
+      "Can we move straight to a completely different task?",
+      "Should users be able to sign in with email only, or with a username too?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_tradeoff",
+    "title": "Explain a design decision",
+    "instruction": "Explain your choice and one thing you would check with users",
+    "image": {
+      "src": "extra-dev-interviews-choice-tradeoff",
+      "alt": "Someone compares a short form and a much longer one."
+    },
+    "options": [
+      "I’d make it longer just because it looks more complete.",
+      "I’d start with fewer fields so setup is faster, and ask for extra details later.",
+      "I’d copy whatever screen I saw last without checking the goal."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_test",
+    "title": "Describe how you would check the result",
+    "instruction": "Give two clear checks a hiring manager can follow, then answer a follow-up",
+    "image": {
+      "src": "extra-dev-interviews-choice-test",
+      "alt": "A candidate tests a simple screen on a phone."
+    },
+    "options": [
+      "I’d try a successful sign-in and check what happens with an invalid entry.",
+      "If it works once on my laptop, I’m done.",
+      "I’ll measure how many colours the screen uses."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_unknown",
+    "title": "Be honest and give a plan",
+    "instruction": "You haven’t used the tool. Give a credible first step, then ask what they expect",
+    "image": {
+      "src": "extra-dev-interviews-choice-unknown",
+      "alt": "A candidate pauses thoughtfully while considering a difficult question."
+    },
+    "options": [
+      "I’d tell them I’ve done it even if I haven’t.",
+      "I’d stop the interview because I don’t know.",
+      "I haven’t done that before. I’d check the requirements and try a small example first."
+    ],
+    "correctIndex": 2
+  }
+]

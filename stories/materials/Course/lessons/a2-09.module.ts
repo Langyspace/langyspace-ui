@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a2-09-choice-move.webp'
+import choiceImage1 from '../assets/a2-09-choice-since.webp'
+import choiceImage2 from '../assets/a2-09-choice-classes.webp'
+import choiceImage3 from '../assets/a2-09-choice-seen.webp'
+import choiceImage4 from '../assets/a2-09-choice-change.webp'
+import choiceImage5 from '../assets/a2-09-choice-job.webp'
 import contextual161 from '../assets/a2-09-vocabulary161.webp'
 import data from './a2-09.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -86,6 +92,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a2-09-choice-move': choiceImage0,
+    'a2-09-choice-since': choiceImage1,
+    'a2-09-choice-classes': choiceImage2,
+    'a2-09-choice-seen': choiceImage3,
+    'a2-09-choice-change': choiceImage4,
+    'a2-09-choice-job': choiceImage5,
+
     'a2-09-vocabulary161': contextual161,
     'a2-09-vocabulary81': i0,
   },

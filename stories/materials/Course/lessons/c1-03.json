@@ -389,6 +389,120 @@
       "note": "To have + participle places the reported event before the reporting time. A reporting structure attributes a claim; it does not make an unsupported claim true."
     },
     {
+      "id": "s_choice_rumour",
+      "kind": "image-choice",
+      "choiceGroup": "c1-03.classroom",
+      "title": "Attribute an unconfirmed claim",
+      "instruction": "You heard this from two colleagues, with no official statement. Pass it on with the right degree of certainty",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-03-choice-rumour",
+        "alt": "Two coworkers talk quietly beside a plain office door."
+      },
+      "options": [
+        "The company has confirmed it will move.",
+        "The company is said to be considering a move.",
+        "It’s a fact that the company has already moved."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_source",
+      "kind": "image-choice",
+      "choiceGroup": "c1-03.classroom",
+      "title": "Identify the source of a claim",
+      "instruction": "The paper reported a review, not a decision. Summarise it and state what remains unknown",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-03-choice-source",
+        "alt": "A person looks at a newspaper page on a table."
+      },
+      "options": [
+        "Everybody knows the office is closing.",
+        "The company said it is definitely closing next month.",
+        "According to the local paper, the company is reviewing its leases."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_revision",
+      "kind": "image-choice",
+      "choiceGroup": "c1-03.classroom",
+      "title": "Update a statement when a source changes",
+      "instruction": "The company has issued a direct correction. Update your teacher clearly",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-03-choice-revision",
+        "alt": "A worker reads an update on a phone."
+      },
+      "options": [
+        "The company says it will keep this office open. That changes what I said earlier.",
+        "The update proves all previous reporting was dishonest.",
+        "The first claim is still true because it spread widely."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_scope",
+      "kind": "image-choice",
+      "choiceGroup": "c1-03.classroom",
+      "title": "Distinguish one location from the whole business",
+      "instruction": "The report covers one branch only. Relay the scope and ask what else is confirmed",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-03-choice-scope",
+        "alt": "A person looks at two separate office buildings."
+      },
+      "options": [
+        "One branch is reported to be closing. The other hasn’t been mentioned.",
+        "The whole company is reported to be closing.",
+        "Both branches have already closed."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_conditional",
+      "kind": "image-choice",
+      "choiceGroup": "c1-03.classroom",
+      "title": "Report a proposal held under conditions",
+      "instruction": "The project depends on planning permission. Report the company’s position accurately",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-03-choice-conditional",
+        "alt": "An adult looks over a building plan in a meeting."
+      },
+      "options": [
+        "The extension will be built even if permission is refused.",
+        "The extension is said to have opened yesterday.",
+        "Management says the extension could go ahead if permission is granted."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_checks",
+      "kind": "image-choice",
+      "choiceGroup": "c1-03.classroom",
+      "title": "Find a better source",
+      "instruction": "Two posts trace back to one rumour. Suggest a source that could independently confirm it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-03-choice-checks",
+        "alt": "A reader compares a printout with a phone."
+      },
+      "options": [
+        "Ask what the first person guessed.",
+        "Check whether the company published a statement or filed a formal notice.",
+        "Treat both posts as confirmation because they agree."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",

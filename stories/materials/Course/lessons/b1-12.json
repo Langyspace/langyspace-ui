@@ -339,6 +339,120 @@
       "note": "Because takes a subject and verb; because of takes a noun phrase. Do not use although and but to join the same two clauses."
     },
     {
+      "id": "s_choice_quiet",
+      "kind": "image-choice",
+      "choiceGroup": "b1-12.classroom",
+      "title": "Support a preference with a reason",
+      "instruction": "The quiet helps you focus. Explain your preference, then ask what matters to your teacher",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-12-choice-quiet",
+        "alt": "Someone works in a quiet room at home."
+      },
+      "options": [
+        "I work at home although it’s easier for me.",
+        "I prefer the office, so it’s quiet in my house.",
+        "I prefer working at home because I can concentrate."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_together",
+      "kind": "image-choice",
+      "choiceGroup": "b1-12.classroom",
+      "title": "Acknowledge convenience and a benefit",
+      "instruction": "You value the convenience of home and the team’s help in person. Say both, then describe one example",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-12-choice-together",
+        "alt": "Two workers solve a problem at a whiteboard."
+      },
+      "options": [
+        "Home is convenient, but solving things together is easier at the office.",
+        "The office is better because I don’t need to talk to anyone.",
+        "I’m never going to the office, so meetings are easy."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_travel",
+      "kind": "image-choice",
+      "choiceGroup": "b1-12.classroom",
+      "title": "Make the result explicit",
+      "instruction": "Use the commute length to explain your plan, then ask how your teacher handles delays",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-12-choice-travel",
+        "alt": "A commuter waits on a crowded platform."
+      },
+      "options": [
+        "I’ll go in more often because the commute is long.",
+        "The commute is short, although I lose an hour each way.",
+        "The commute takes an hour, so I’d work from home some days."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_interrupt",
+      "kind": "image-choice",
+      "choiceGroup": "b1-12.classroom",
+      "title": "Acknowledge a drawback",
+      "instruction": "You like not travelling but interruptions make work harder. Say both, then suggest a change",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-12-choice-interrupt",
+        "alt": "Someone tries to work at a table near household activity."
+      },
+      "options": [
+        "Home is convenient, although I get interrupted.",
+        "Home is convenient because I never get interrupted.",
+        "The office is noisy, so I work there every day."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_agree",
+      "kind": "image-choice",
+      "choiceGroup": "b1-12.classroom",
+      "title": "Negotiate a shared schedule",
+      "instruction": "Both people need focus time and one in-person meeting. Propose how to meet both needs",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-12-choice-agree",
+        "alt": "Two coworkers look at an unmarked planner."
+      },
+      "options": [
+        "Let’s always make everyone come in five days.",
+        "How about one office day for team work and home for focused tasks?",
+        "It’s easier to leave it and never meet."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_check",
+      "kind": "image-choice",
+      "choiceGroup": "b1-12.classroom",
+      "title": "Test whether your plan works",
+      "instruction": "Your team wants a reversible trial. Suggest a short test, then say what evidence you’d use",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-12-choice-check",
+        "alt": "Colleagues check in over a laptop."
+      },
+      "options": [
+        "Everyone agrees, so we won’t ask.",
+        "Let’s try it for two weeks and see how it goes.",
+        "Change all the days starting tomorrow."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Recommend a working routine",

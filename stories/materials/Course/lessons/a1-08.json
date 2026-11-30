@@ -282,6 +282,120 @@
       "note": "Can stays the same with every subject. The next verb is the base form: can open, can check. Do not add to or an -s ending."
     },
     {
+      "id": "s_choice_key",
+      "kind": "image-choice",
+      "choiceGroup": "a1-08.classroom",
+      "title": "Ask for a room key",
+      "instruction": "You’re checking in. Make the request, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-08-choice-key",
+        "alt": "A guest with luggage speaks to a hotel receptionist."
+      },
+      "options": [
+        "Can I have the room key, please?",
+        "Can I have the menu, please?",
+        "Can I pay for the taxi, please?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_shower",
+      "kind": "image-choice",
+      "choiceGroup": "a1-08.classroom",
+      "title": "Report a broken shower",
+      "instruction": "Tell reception about the problem. Then ask for help",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-08-choice-shower",
+        "alt": "A guest looks at a shower head with no water coming out."
+      },
+      "options": [
+        "The Wi-Fi isn’t working.",
+        "The shower isn’t working.",
+        "The room is too noisy."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_towels",
+      "kind": "image-choice",
+      "choiceGroup": "a1-08.classroom",
+      "title": "Ask for another towel",
+      "instruction": "There are two guests and only one towel. Ask for a second one",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-08-choice-towels",
+        "alt": "A guest holds one towel beside an empty towel rail."
+      },
+      "options": [
+        "Can we have another key?",
+        "Can we have another chair?",
+        "Can we have another towel?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_noise",
+      "kind": "image-choice",
+      "choiceGroup": "a1-08.classroom",
+      "title": "Ask for a quieter room",
+      "instruction": "There’s noise from the street. Ask reception for a change, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-08-choice-noise",
+        "alt": "A guest covers one ear by a street-facing hotel window."
+      },
+      "options": [
+        "Can I have a quieter room?",
+        "Can I have a bigger bag?",
+        "Can I have a shower, please?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_checkout",
+      "kind": "image-choice",
+      "choiceGroup": "a1-08.classroom",
+      "title": "Ask when to leave",
+      "instruction": "You’re leaving tomorrow. Check the time with reception",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-08-choice-checkout",
+        "alt": "A guest with a packed suitcase looks at a clock near reception."
+      },
+      "options": [
+        "How much is breakfast?",
+        "What time is check-out?",
+        "Where’s the shower?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_wifi",
+      "kind": "image-choice",
+      "choiceGroup": "a1-08.classroom",
+      "title": "Ask for the Wi-Fi password",
+      "instruction": "You can’t connect your phone. Make a request, then answer as reception",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-08-choice-wifi",
+        "alt": "A guest shows a phone with a connection symbol."
+      },
+      "options": [
+        "Can I have your phone number?",
+        "What’s the room number?",
+        "Can I have the Wi-Fi password?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Ask reception for help",

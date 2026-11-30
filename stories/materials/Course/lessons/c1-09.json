@@ -389,6 +389,120 @@
       "note": "Change be for the subject and time: is likely, are likely, was likely. Bound to expresses a much stronger expectation than likely to; the form itself supplies no evidence."
     },
     {
+      "id": "s_choice_trend",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Calibrate a prediction to a small sample",
+      "instruction": "Only three periods are available. Give a qualified prediction and say which assumption matters",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-trend",
+        "alt": "An analyst sees three rising bars on a chart."
+      },
+      "options": [
+        "The rise is bound to continue forever.",
+        "The numbers are likely to rise again if the same conditions hold.",
+        "The rise can’t happen again because it happened three times."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_full",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Choose stronger certainty when evidence is strong",
+      "instruction": "The two trains are about to arrive together and gate capacity is fixed. Predict the short-term effect",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-full",
+        "alt": "A station queue reaches a small gate."
+      },
+      "options": [
+        "It’s just possible the queue will grow despite nobody arriving.",
+        "With two trains arriving and one gate open, the queue is bound to grow briefly.",
+        "The queue will always be the same regardless of arrivals."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_confound",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Check for another explanation",
+      "instruction": "Today might be unusual. Ask a question that would test the prediction",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-confound",
+        "alt": "A shop manager looks at an unusually busy counter."
+      },
+      "options": [
+        "Demand is bound to grow all year because today is busy.",
+        "Today’s sales prove the change will work everywhere.",
+        "Was there an event nearby that could explain today’s sales?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_range",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Separate likely outcome from size",
+      "instruction": "Staffing makes delays likely and the duration is unclear. Give a useful forecast",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-range",
+        "alt": "A planner looks at two alternative chart lines."
+      },
+      "options": [
+        "Delays are likely, though we don’t yet know how long they’ll be.",
+        "We know delays will be exactly one hour in every case.",
+        "Delays can’t happen because we can’t measure them yet."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_update",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Revise the forecast when the input changes",
+      "instruction": "You predicted a longer wait and another till has opened. Update your forecast",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-update",
+        "alt": "A cashier turns on the light at a second checkout."
+      },
+      "options": [
+        "The queue is bound to get worse even though capacity doubled.",
+        "Nothing can possibly change the wait.",
+        "With a second till opening, the wait is likely to ease."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_test",
+      "kind": "image-choice",
+      "choiceGroup": "c1-09.classroom",
+      "title": "Propose a way to check the assumption",
+      "instruction": "You need evidence across several comparable days. Propose a simple test",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-09-choice-test",
+        "alt": "Two workers count arrivals at a doorway."
+      },
+      "options": [
+        "Let’s count arrivals over the next three days and compare with last week.",
+        "Let’s ask only people who agree it’s busier.",
+        "Let’s stop measuring as soon as we see one busy moment."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",
@@ -519,25 +633,19 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [
-              100
-            ]
+            "values": [100]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [
-              120
-            ]
+            "values": [120]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [
-              140
-            ]
+            "values": [140]
           }
         ]
       },
@@ -607,25 +715,19 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [
-              100
-            ]
+            "values": [100]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [
-              120
-            ]
+            "values": [120]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [
-              140
-            ]
+            "values": [140]
           }
         ]
       },

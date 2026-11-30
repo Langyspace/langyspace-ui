@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_coffee",
+    "title": "Ask about a drink",
+    "instruction": "Start a conversation about this drink. Then answer your teacher’s question",
+    "image": {
+      "src": "trial-a1-a2-choice-coffee",
+      "alt": "A person holds a cup of hot coffee."
+    },
+    "options": [
+      "Do you like running?",
+      "Do you like coffee?",
+      "Do you have a dog?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_music",
+    "title": "Say what you like",
+    "instruction": "Imagine you enjoy this activity. Say so, then ask your teacher what they like",
+    "image": {
+      "src": "trial-a1-a2-choice-music",
+      "alt": "Someone listens to music on headphones."
+    },
+    "options": [
+      "I like listening to music.",
+      "I like cooking.",
+      "I like watching football."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_dog",
+    "title": "Ask about pets",
+    "instruction": "Ask about this kind of pet, then tell your teacher about a pet you like",
+    "image": {
+      "src": "trial-a1-a2-choice-dog",
+      "alt": "A person sits beside a small dog."
+    },
+    "options": [
+      "Do you like films?",
+      "Do you like coffee?",
+      "Do you like dogs?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_dislike",
+    "title": "Say what you don’t like",
+    "instruction": "You don’t like this food. Tell your teacher, then ask what they don’t like",
+    "image": {
+      "src": "trial-a1-a2-choice-dislike",
+      "alt": "A person gently pushes away a plate with mushrooms."
+    },
+    "options": [
+      "I like mushrooms.",
+      "I don’t like mushrooms.",
+      "Do you like bananas?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_swim",
+    "title": "Ask a follow-up",
+    "instruction": "Your teacher says “I like swimming.” Keep the conversation going",
+    "image": {
+      "src": "trial-a1-a2-choice-swim",
+      "alt": "A person rests beside a swimming pool."
+    },
+    "options": [
+      "Where do you usually swim?",
+      "How do you spell your name?",
+      "What do you like eating?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_together",
+    "title": "Suggest something you both like",
+    "instruction": "You both like films. Suggest something to do, then ask your teacher what kind of film",
+    "image": {
+      "src": "trial-a1-a2-choice-together",
+      "alt": "Two adults hold popcorn outside a cinema."
+    },
+    "options": [
+      "Do you work at a cinema?",
+      "I don’t like films.",
+      "Let’s watch a film together."
+    ],
+    "correctIndex": 2
+  }
+]

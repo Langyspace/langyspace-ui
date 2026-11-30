@@ -326,6 +326,120 @@
       "note": "Let’s means let us. Keep the base verb after let’s and why don’t we; how about can take a noun or an -ing form."
     },
     {
+      "id": "s_choice_invite",
+      "kind": "image-choice",
+      "choiceGroup": "a2-12.classroom",
+      "title": "Suggest a shared activity",
+      "instruction": "Offer an idea for Friday, then ask your teacher what film they’d choose",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-12-choice-invite",
+        "alt": "An adult steps into a cinema lobby."
+      },
+      "options": [
+        "How about went to the cinema?",
+        "How about go to the cinema?",
+        "How about going to the cinema?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "a2-12.classroom",
+      "title": "Offer a different day",
+      "instruction": "Friday doesn’t work. Suggest Sunday, then agree on a time",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-12-choice-time",
+        "alt": "Someone points at a weekly planner."
+      },
+      "options": [
+        "Why don’t we met on Sunday?",
+        "Why don’t we meeting on Sunday?",
+        "Why don’t we meet on Sunday?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_offer",
+      "kind": "image-choice",
+      "choiceGroup": "a2-12.classroom",
+      "title": "Suggest a place where you can talk",
+      "instruction": "You want a quiet place to talk. Suggest what you see, then ask about another option",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-12-choice-offer",
+        "alt": "Two people walk past an empty café terrace."
+      },
+      "options": [
+        "Let’s try the café.",
+        "Let’s trying the café.",
+        "Let’s to try the café."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_include",
+      "kind": "image-choice",
+      "choiceGroup": "a2-12.classroom",
+      "title": "Make the plan easier to join",
+      "instruction": "A friend can’t go out. Suggest bringing dinner to her, then decide what to bring",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-12-choice-include",
+        "alt": "Two friends hold a takeaway box near a home."
+      },
+      "options": [
+        "Shall we bringing dinner to her place?",
+        "Shall we bring dinner to her place?",
+        "Shall we had dinner at her place?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_decline",
+      "kind": "image-choice",
+      "choiceGroup": "a2-12.classroom",
+      "title": "Decline and keep the invitation open",
+      "instruction": "You want to see your friend and avoid a crowd. Suggest a change they can accept",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-12-choice-decline",
+        "alt": "Two adults talk at the entrance to a busy concert."
+      },
+      "options": [
+        "Yes, I love crowded places.",
+        "I’d rather go somewhere quieter. Is that OK?",
+        "No, and I don’t want to see you."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_confirm",
+      "kind": "image-choice",
+      "choiceGroup": "a2-12.classroom",
+      "title": "Check the agreed time and place",
+      "instruction": "You agreed to meet Friday at 7 p.m. Confirm together, then switch one detail",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-12-choice-confirm",
+        "alt": "A person sends a message outside a café."
+      },
+      "options": [
+        "So, Friday at seven outside the café?",
+        "Did we meet yesterday?",
+        "Do you usually work on Fridays?"
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Plan the whole evening",

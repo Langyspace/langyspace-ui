@@ -24,144 +24,114 @@
       "id": "s_warmup_hotel",
       "kind": "image-choice",
       "choiceGroup": "a1-09.town-places",
-      "title": "What place is this?",
-      "instruction": "Look at the picture and choose the place",
+      "title": "Find a place to stay",
+      "instruction": "You need a room for the night. Ask your teacher about the right place",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Places in town",
       "image": {
-        "src": "a1-09-town-map152",
-        "alt": "A pink building with rows of windows and a curved awning over the entrance",
-        "region": {
-          "columns": 1536,
-          "rows": 1024,
-          "column": 20,
-          "row": 724,
-          "columnSpan": 450,
-          "rowSpan": 300,
-          "sourceAspectRatio": 1.5
-        }
+        "src": "a1-09-choice-hotel",
+        "alt": "A traveller pulls a suitcase through a building entrance below guest-room windows."
       },
-      "options": ["A hotel", "A café", "A bank"],
+      "options": [
+        "Is there a hotel near here?",
+        "Is there a bank near here?",
+        "Is there a café near here?"
+      ],
       "correctIndex": 0
     },
     {
       "id": "s_warmup_bank",
       "kind": "image-choice",
       "choiceGroup": "a1-09.town-places",
-      "title": "What place is this?",
-      "instruction": "Look at the picture and choose the place",
+      "title": "Find a place to exchange money",
+      "instruction": "You want local cash. Ask your teacher about the right place",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Places in town",
       "image": {
-        "src": "a1-09-town-map152",
-        "alt": "A building with tall columns and steps leading up to its front doors",
-        "region": {
-          "columns": 1536,
-          "rows": 1024,
-          "column": 48,
-          "row": 0,
-          "columnSpan": 405,
-          "rowSpan": 270,
-          "sourceAspectRatio": 1.5
-        }
+        "src": "a1-09-choice-bank",
+        "alt": "A person receives banknotes across a counter."
       },
-      "options": ["A market", "A pharmacy", "A bank"],
+      "options": [
+        "Is there a market near here?",
+        "Is there a pharmacy near here?",
+        "Is there a bank near here?"
+      ],
       "correctIndex": 2
     },
     {
       "id": "s_warmup_cafe",
       "kind": "image-choice",
       "choiceGroup": "a1-09.town-places",
-      "title": "What place is this?",
-      "instruction": "Look at the picture and choose the place",
+      "title": "Find a place for coffee",
+      "instruction": "Suggest a place for coffee. Then say where you usually meet a friend",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Places in town",
       "image": {
-        "src": "a1-09-town-map152",
-        "alt": "A shopfront with a red awning and two small outdoor tables with chairs",
-        "region": {
-          "columns": 1536,
-          "rows": 1024,
-          "column": 510,
-          "row": 724,
-          "columnSpan": 450,
-          "rowSpan": 300,
-          "sourceAspectRatio": 1.5
-        }
+        "src": "a1-09-choice-cafe",
+        "alt": "Someone sits at a small outdoor table with a coffee and a croissant."
       },
-      "options": ["A market", "A café", "A hotel"],
+      "options": [
+        "Let’s meet at the market.",
+        "Let’s meet at the café.",
+        "Let’s meet at the hotel."
+      ],
       "correctIndex": 1
     },
     {
       "id": "s_warmup_pharmacy",
       "kind": "image-choice",
       "choiceGroup": "a1-09.town-places",
-      "title": "What place is this?",
-      "instruction": "Look at the picture and choose the place",
+      "title": "Find a place to buy medicine",
+      "instruction": "You need medicine. Ask your teacher about the right place",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Places in town",
       "image": {
-        "src": "a1-09-town-map152",
-        "alt": "A shopfront with a green awning and rows of boxes and bottles in its windows",
-        "region": {
-          "columns": 1536,
-          "rows": 1024,
-          "column": 1017,
-          "row": 724,
-          "columnSpan": 465,
-          "rowSpan": 300,
-          "sourceAspectRatio": 1.5
-        }
+        "src": "a1-09-choice-pharmacy",
+        "alt": "Someone in a white coat hands a customer a bottle beside shelves of cartons."
       },
-      "options": ["A café", "A bank", "A pharmacy"],
+      "options": [
+        "Where’s the café?",
+        "Where’s the bank?",
+        "Where’s the pharmacy?"
+      ],
       "correctIndex": 2
     },
     {
       "id": "s_warmup_market",
       "kind": "image-choice",
       "choiceGroup": "a1-09.town-places",
-      "title": "What place is this?",
-      "instruction": "Look at the picture and choose the place",
+      "title": "Find a place to buy fruit",
+      "instruction": "You want fruit to take home. Ask about the right place, then say what fruit you like",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Places in town",
       "image": {
-        "src": "a1-09-town-map152",
-        "alt": "A brick shop with a striped awning and crates of fruit outside",
-        "region": {
-          "columns": 1536,
-          "rows": 1024,
-          "column": 513,
-          "row": 8,
-          "columnSpan": 435,
-          "rowSpan": 290,
-          "sourceAspectRatio": 1.5
-        }
+        "src": "a1-09-choice-market",
+        "alt": "A shopper selects an apple from an open-air stall."
       },
-      "options": ["A market", "A park", "A café"],
+      "options": [
+        "Is there a market near here?",
+        "Is there a park near here?",
+        "Is there a hotel near here?"
+      ],
       "correctIndex": 0
     },
     {
       "id": "s_warmup_park",
       "kind": "image-choice",
       "choiceGroup": "a1-09.town-places",
-      "title": "What place is this?",
-      "instruction": "Look at the picture and choose the place",
+      "title": "Find a place for a walk",
+      "instruction": "Suggest a place for a walk. Then ask your teacher where they like to walk",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Places in town",
       "image": {
-        "src": "a1-09-town-map152",
-        "alt": "A green space with trees, a curved walking path, and a wooden bench",
-        "region": {
-          "columns": 1536,
-          "rows": 1024,
-          "column": 979,
-          "row": 0,
-          "columnSpan": 557,
-          "rowSpan": 308,
-          "sourceAspectRatio": 1.5
-        }
+        "src": "a1-09-choice-park",
+        "alt": "Someone walks on a path by an open lawn and a bench."
       },
-      "options": ["A bank", "A park", "A hotel"],
+      "options": [
+        "Let’s go to the bank.",
+        "Let’s go to the park.",
+        "Let’s go to the hotel."
+      ],
       "correctIndex": 1
     },
     {

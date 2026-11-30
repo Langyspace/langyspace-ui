@@ -1,3 +1,9 @@
+import {
+  classroomChoiceSlides,
+  insertClassroomChoicesAfter,
+} from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
+import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
@@ -21,7 +27,17 @@ import { TestResults, ReviewRequests } from './ReviewEvidence'
 import cover from './assets/cover.webp'
 import data from './content.json'
 
-export const devChangeReviewPageIds = [
+const choiceImages = import.meta.glob(
+  './assets/extra-dev-change-review-choice-*.webp',
+  {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  },
+) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+
+const basePageIds = [
   'cover',
   'vocabulary',
   'brief',
@@ -35,6 +51,13 @@ export const devChangeReviewPageIds = [
   'free-conversation',
   'homework',
 ] as const
+export const devChangeReviewPageIds = insertClassroomChoicesAfter<string>(
+  basePageIds,
+  choicePages.map((page) => page.id),
+  'outcomes',
+  (id) => id,
+)
+
 export function DevChangeReviewLesson({
   initialPageId,
 }: {
@@ -224,7 +247,12 @@ export function DevChangeReviewLesson({
         label="B2 · Developer English · Reviewing changes together"
         pageId={pageId}
         onPageChange={setPageId}
-        pages={pages}
+        pages={insertClassroomChoicesAfter<SlideDeckPage>(
+          pages,
+          choicePages,
+          'outcomes',
+          (page) => page.id,
+        )}
         overlay={
           <LessonNotes
             storageKey={'langy-notes:' + data.key}

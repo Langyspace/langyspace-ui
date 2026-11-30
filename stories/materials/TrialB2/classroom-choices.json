@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_boundary",
+    "title": "State a boundary with a workable exception",
+    "instruction": "Protect your evening and leave a route for genuine emergencies. Explain what counts as urgent",
+    "image": {
+      "src": "trial-b2-choice-boundary",
+      "alt": "A worker closes a laptop after dark, with a phone nearby."
+    },
+    "options": [
+      "I’ll check routine messages in the morning. Call if it’s urgent.",
+      "I’ll respond whenever anyone sends a message.",
+      "I’d prefer the team to stop contacting me altogether."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_assumption",
+    "title": "Check a reading of someone’s behaviour",
+    "instruction": "A coworker missed one meeting. Open a conversation without presuming why",
+    "image": {
+      "src": "trial-b2-choice-assumption",
+      "alt": "Two colleagues look at an empty chair in a meeting."
+    },
+    "options": [
+      "Could something have prevented them from joining?",
+      "They clearly don’t care about the project.",
+      "We can assume they’ll be late every time."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_care",
+    "title": "Recognise both needs",
+    "instruction": "One teammate has a school drop-off. Another needs an early update. Suggest a way to meet both needs",
+    "image": {
+      "src": "trial-b2-choice-care",
+      "alt": "A parent balances a laptop and a school bag by the door."
+    },
+    "options": [
+      "Everyone should make the same hours work.",
+      "We can cancel all early meetings indefinitely.",
+      "Could we move the meeting later and share a short update first?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_rotating",
+    "title": "Negotiate a fair arrangement",
+    "instruction": "The team spans time zones and needs the call. Share the inconvenience fairly, then test how it would work",
+    "image": {
+      "src": "trial-b2-choice-rotating",
+      "alt": "Coworkers compare a calendar before a late call."
+    },
+    "options": [
+      "Can we cancel the only call everyone uses?",
+      "Could the person in the latest time zone always cover?",
+      "Could we rotate who takes the late call each week?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_urgency",
+    "title": "Match urgency to the situation",
+    "instruction": "The service is down and the other messages are routine. Explain your priorities and why",
+    "image": {
+      "src": "trial-b2-choice-urgency",
+      "alt": "A worker receives a phone notification at dinner."
+    },
+    "options": [
+      "Everything in the chat needs an answer tonight.",
+      "I’ll handle the outage now and reply to the other messages tomorrow.",
+      "I’ll mute all channels until the weekend."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_review",
+    "title": "Make an agreement you can test",
+    "instruction": "Both sides want evidence. Propose a reversible test and say how you’d review it",
+    "image": {
+      "src": "trial-b2-choice-review",
+      "alt": "Two colleagues discuss a flexible schedule."
+    },
+    "options": [
+      "Let’s keep the new hours permanently before we know their impact.",
+      "Let’s try it for a month and check coverage and workload.",
+      "Let’s drop flexible hours because one concern came up."
+    ],
+    "correctIndex": 1
+  }
+]

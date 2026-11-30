@@ -332,6 +332,120 @@
       "note": "I/you/we/they have; he/she/it has. Ask for a finished date with past simple: When did you go? — I went last year."
     },
     {
+      "id": "s_choice_lisbon",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Ask about a travel experience",
+      "instruction": "You don’t know if your teacher has visited. Ask, then ask about another city",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-lisbon",
+        "alt": "A traveller looks at a Lisbon tram."
+      },
+      "options": [
+        "Have you ever been to Lisbon?",
+        "Did you go to Lisbon tomorrow?",
+        "Do you live in Lisbon now?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_when",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Follow up on a yes",
+      "instruction": "Your teacher says “Yes, I have.” Ask for the date of the past trip",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-when",
+        "alt": "A traveller shows an old holiday photo."
+      },
+      "options": [
+        "When did you go?",
+        "Have you ever gone last year?",
+        "When are you going?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_never",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Follow up on a no",
+      "instruction": "Your teacher has never taken a ferry. Choose a question that fits, then ask why",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-never",
+        "alt": "An adult studies a ferry route in a waiting area."
+      },
+      "options": [
+        "What did you do on that trip?",
+        "Would you like to take it one day?",
+        "When did you take the ferry?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_food",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Share a first experience",
+      "instruction": "This is your first custard tart. Say so, then share another first experience",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-food",
+        "alt": "Someone tastes a small custard tart."
+      },
+      "options": [
+        "I take one every morning.",
+        "I’ve tried one yesterday.",
+        "This is the first time I’ve tried one."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_details",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Ask for a story",
+      "instruction": "Your teacher has tried paddleboarding. Ask what the experience was like",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-details",
+        "alt": "A person stands on a paddleboard on calm water."
+      },
+      "options": [
+        "Where will you use it?",
+        "Have you ever seen me?",
+        "What was it like?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_regret",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Respond when plans changed",
+      "instruction": "Your teacher planned a trip but never took it. Ask a question that fits, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-regret",
+        "alt": "A traveller looks at a packed suitcase by the door."
+      },
+      "options": [
+        "What was the hotel like?",
+        "Do you still want to go?",
+        "How long did you stay?"
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Recommend something I’ll enjoy",

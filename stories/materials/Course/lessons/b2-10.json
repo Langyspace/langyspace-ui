@@ -374,6 +374,120 @@
       "note": "Clefts change the focus, not the underlying facts. Match the tense in the clause; after emphatic did use a base verb, not a past form."
     },
     {
+      "id": "s_choice_quiet",
+      "kind": "image-choice",
+      "choiceGroup": "b2-10.classroom",
+      "title": "State the underlying need",
+      "instruction": "Your call is in twenty minutes and you can’t hear here. Explain the need, then discuss a solution",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-10-choice-quiet",
+        "alt": "An adult tries to join a call in a noisy room."
+      },
+      "options": [
+        "What I need is somewhere quiet for my call.",
+        "What I need is the biggest room available.",
+        "The thing I need is a room on the top floor."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_warmth",
+      "kind": "image-choice",
+      "choiceGroup": "b2-10.classroom",
+      "title": "Explain which feature matters most",
+      "instruction": "The room is cold and you only need working heat. Emphasise that before asking to move",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-10-choice-warmth",
+        "alt": "A guest holds a coat in a chilly room."
+      },
+      "options": [
+        "What matters is where the room is decorated.",
+        "What matters is how many keys I have.",
+        "What matters is that the heating works tonight."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_step",
+      "kind": "image-choice",
+      "choiceGroup": "b2-10.classroom",
+      "title": "Explain a non-negotiable requirement",
+      "instruction": "Explain the access requirement, then ask staff to describe the route",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-10-choice-step",
+        "alt": "A visitor using a wheelchair sees stairs at one entrance."
+      },
+      "options": [
+        "What I need is a room with a larger bed.",
+        "What I need is a step-free way into the room.",
+        "I just want a nicer view."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_internet",
+      "kind": "image-choice",
+      "choiceGroup": "b2-10.classroom",
+      "title": "Separate the impact from the object",
+      "instruction": "Web pages open and video calls drop. Make the specific impact clear and ask for a workaround",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-10-choice-internet",
+        "alt": "A laptop user speaks with a hotel employee."
+      },
+      "options": [
+        "What bothers me is the price of the café.",
+        "It’s the laptop bag that I’d like replaced.",
+        "It’s the connection during calls that’s the problem."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_now",
+      "kind": "image-choice",
+      "choiceGroup": "b2-10.classroom",
+      "title": "Clarify an urgent timeline",
+      "instruction": "The meeting starts at three and reception offers a repair tomorrow. Explain why that timeline matters",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-10-choice-now",
+        "alt": "Someone checks a clock while waiting at reception."
+      },
+      "options": [
+        "What I need is a solution before my meeting at three.",
+        "What I need is a discount next month.",
+        "It’s the décor that makes this urgent."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_confirm",
+      "kind": "image-choice",
+      "choiceGroup": "b2-10.classroom",
+      "title": "Check the solution fits",
+      "instruction": "The new space looks quiet. Confirm it is available long enough, then switch roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-10-choice-confirm",
+        "alt": "A staff member shows an alternative desk in an alcove."
+      },
+      "options": [
+        "Yes, the view from the desk is perfect.",
+        "Before I agree, could you confirm I can use it for the whole call?",
+        "Could you give me a larger desk after I leave?"
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Negotiate a room away from the lift",

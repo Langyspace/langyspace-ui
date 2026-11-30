@@ -315,6 +315,120 @@
       "note": "Active: Someone stole the bike. Passive: The bike was stolen. Add by + person only when the agent is known and relevant."
     },
     {
+      "id": "s_choice_empty",
+      "kind": "image-choice",
+      "choiceGroup": "b1-09.classroom",
+      "title": "Report what happened",
+      "instruction": "You have evidence it was taken. Give a short first report, then ask what detail is needed",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-09-choice-empty",
+        "alt": "A bike owner stands next to an empty rack."
+      },
+      "options": [
+        "My bike stole someone this morning.",
+        "My bike was stolen this morning.",
+        "Someone found my bike this morning."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_lock",
+      "kind": "image-choice",
+      "choiceGroup": "b1-09.classroom",
+      "title": "Describe a clue",
+      "instruction": "State what you can clearly see. Then suggest what to check next",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-09-choice-lock",
+        "alt": "A bicycle lock lies visibly cut on the ground."
+      },
+      "options": [
+        "The lock was cut.",
+        "The bicycle was cut.",
+        "The thief has been caught."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_serial",
+      "kind": "image-choice",
+      "choiceGroup": "b1-09.classroom",
+      "title": "Answer a question from the police",
+      "instruction": "You kept a clear photo of the frame number. Offer it and ask if anything else is needed",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-09-choice-serial",
+        "alt": "An owner points at where a serial number sits on a photo."
+      },
+      "options": [
+        "The bike was returned yesterday.",
+        "I’m sure who rode it away.",
+        "I can give you the serial number."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_unsure",
+      "kind": "image-choice",
+      "choiceGroup": "b1-09.classroom",
+      "title": "Avoid claiming recovery",
+      "instruction": "A witness saw a similar model. Report it accurately, then say how you would check",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-09-choice-unsure",
+        "alt": "Two similar bicycles are parked together."
+      },
+      "options": [
+        "My bike was found and returned.",
+        "A similar bike was seen nearby, but we haven’t checked it yet.",
+        "The other owner has stolen it."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_where",
+      "kind": "image-choice",
+      "choiceGroup": "b1-09.classroom",
+      "title": "Ask where it was last seen",
+      "instruction": "Ask for the location, then answer with a useful detail",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-09-choice-where",
+        "alt": "A person points at a bike parking area."
+      },
+      "options": [
+        "Where was it last seen?",
+        "Who was your bike?",
+        "Has your bike bought a lock?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_return",
+      "kind": "image-choice",
+      "choiceGroup": "b1-09.classroom",
+      "title": "Give a confirmed update",
+      "instruction": "The serial number matched and return is scheduled. Tell the owner, then switch roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-09-choice-return",
+        "alt": "A bike is checked against a photo at a desk."
+      },
+      "options": [
+        "The bike was never reported missing.",
+        "A similar bike might be somewhere else.",
+        "The bike has been identified and will be returned tomorrow."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Make a clear report",

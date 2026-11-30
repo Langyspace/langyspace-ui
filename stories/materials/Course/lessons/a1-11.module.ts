@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a1-11-choice-this.webp'
+import choiceImage1 from '../assets/a1-11-choice-that.webp'
+import choiceImage2 from '../assets/a1-11-choice-these.webp'
+import choiceImage3 from '../assets/a1-11-choice-those.webp'
+import choiceImage4 from '../assets/a1-11-choice-size.webp'
+import choiceImage5 from '../assets/a1-11-choice-alternative.webp'
 import data from './a1-11.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -53,6 +59,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a1-11-choice-this': choiceImage0,
+    'a1-11-choice-that': choiceImage1,
+    'a1-11-choice-these': choiceImage2,
+    'a1-11-choice-those': choiceImage3,
+    'a1-11-choice-size': choiceImage4,
+    'a1-11-choice-alternative': choiceImage5,
+
     'a1-11-gift-options123': evidence123,
     'a1-11-vocabulary81': i0,
     'a1-11-shopping-scene157': shoppingScene157,

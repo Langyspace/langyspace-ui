@@ -253,6 +253,120 @@
       "dialogueGroup": "c1-01.model"
     },
     {
+      "id": "s_choice_crowded",
+      "kind": "image-choice",
+      "choiceGroup": "c1-01.classroom",
+      "title": "Give feedback about the impact",
+      "instruction": "You noticed one hard-to-follow slide. Describe the impact and offer a specific revision",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-01-choice-crowded",
+        "alt": "A presenter stands beside a densely filled slide."
+      },
+      "options": [
+        "You weren’t prepared to present it.",
+        "The second slide was hard to follow because several ideas arrived at once.",
+        "Everyone found the whole presentation confusing."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_pace",
+      "kind": "image-choice",
+      "choiceGroup": "c1-01.classroom",
+      "title": "Soften a claim about a recurring pattern",
+      "instruction": "Name an observable pattern and its possible effect. Then suggest how to test your impression",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-01-choice-pace",
+        "alt": "One adult presents while another tries to take notes."
+      },
+      "options": [
+        "You make people uncomfortable every time.",
+        "Your audience never understands anything.",
+        "It tends to feel rushed when the slides change before people finish taking notes."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_intent",
+      "kind": "image-choice",
+      "choiceGroup": "c1-01.classroom",
+      "title": "Separate intention and reception",
+      "instruction": "The sender meant to be concise. Explain how it could land and suggest a short change",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-01-choice-intent",
+        "alt": "Two colleagues look at a draft message on a laptop."
+      },
+      "options": [
+        "It was rude, so it was meant to upset them.",
+        "I can see what you intended. It might come across as abrupt without a greeting.",
+        "It’s fine because you didn’t mean anything."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_fact",
+      "kind": "image-choice",
+      "choiceGroup": "c1-01.classroom",
+      "title": "Ask whether an impression is shared",
+      "instruction": "You’re uncertain whether others share your impression. Ask a question that allows disagreement",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-01-choice-fact",
+        "alt": "Two audience members leave a short presentation."
+      },
+      "options": [
+        "Did the timeline feel unclear to you too, or was it just me?",
+        "We all agree that the timeline was a failure, right?",
+        "Was the presenter deliberately keeping it vague?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_reply",
+      "kind": "image-choice",
+      "choiceGroup": "c1-01.classroom",
+      "title": "Respond to feedback without getting defensive",
+      "instruction": "A colleague says “The middle was hard to follow.” Ask for an example you can act on",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-01-choice-reply",
+        "alt": "Two colleagues review a presentation draft over coffee."
+      },
+      "options": [
+        "If you knew the project you’d be able to follow.",
+        "I’ll remove half the slides without looking at them.",
+        "Could you point out the first place where I lost you?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_next",
+      "kind": "image-choice",
+      "choiceGroup": "c1-01.classroom",
+      "title": "Agree on a concrete revision",
+      "instruction": "You’ve identified a confusing transition. Agree on one testable change, then say how you’ll judge it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-01-choice-next",
+        "alt": "A presenter compares a busy slide with a simpler one."
+      },
+      "options": [
+        "I’ll use one example for the key point and check if it makes the transition clearer.",
+        "I’ll present it exactly the same way next time.",
+        "Let’s redo everything immediately."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s63",
       "kind": "dialogue",
       "title": "Practise the conversation",

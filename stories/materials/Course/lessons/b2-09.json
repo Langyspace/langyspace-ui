@@ -374,6 +374,120 @@
       "note": "Remember doing looks back at an action; remember to do looks towards a task. I don’t remember locking it means the memory is uncertain, not proof that the door is unlocked."
     },
     {
+      "id": "s_choice_lock",
+      "kind": "image-choice",
+      "choiceGroup": "b2-09.classroom",
+      "title": "Report a memory",
+      "instruction": "You can picture turning the key. Assure a friend, then say what might still make you check",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-09-choice-lock",
+        "alt": "A hand turns a key in a front-door lock."
+      },
+      "options": [
+        "I remember to lock the door tomorrow.",
+        "I remembered to buy a door yesterday.",
+        "I remember locking the door."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_remind",
+      "kind": "image-choice",
+      "choiceGroup": "b2-09.classroom",
+      "title": "Give a reminder for later",
+      "instruction": "Your flatmate will be last out. Give a reminder, then ask them to confirm",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-09-choice-remind",
+        "alt": "A person prepares to leave with keys nearby."
+      },
+      "options": [
+        "I remember turning the handle earlier.",
+        "Remember to lock the door when you leave.",
+        "Remember locking the door before you leave."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_send",
+      "kind": "image-choice",
+      "choiceGroup": "b2-09.classroom",
+      "title": "Distinguish a vivid memory from a task still due",
+      "instruction": "The letter is still on your desk. Tell your teacher what you need to do before leaving",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-09-choice-send",
+        "alt": "Someone looks at an unsent letter on a desk."
+      },
+      "options": [
+        "I still need to remember to post it.",
+        "I remembered to post it, so it’s gone.",
+        "I remember posting it yesterday."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_lights",
+      "kind": "image-choice",
+      "choiceGroup": "b2-09.classroom",
+      "title": "Ask about a completed action",
+      "instruction": "You’re already outside. Ask whether your teacher recalls doing it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-09-choice-lights",
+        "alt": "A person looks back at a lit home window."
+      },
+      "options": [
+        "Did you switch them on next week?",
+        "Do you remember to switch them off tomorrow?",
+        "Do you remember switching the lights off?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_keys",
+      "kind": "image-choice",
+      "choiceGroup": "b2-09.classroom",
+      "title": "Describe doubt without making a claim",
+      "instruction": "The hook is empty and you can’t recall putting the keys anywhere. Say what you know",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-09-choice-keys",
+        "alt": "A person checks an empty hook beside a door."
+      },
+      "options": [
+        "I don’t remember putting them on the hook.",
+        "I definitely put them away; I can see them.",
+        "I remember to put them here later, so they’re here now."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_backup",
+      "kind": "image-choice",
+      "choiceGroup": "b2-09.classroom",
+      "title": "Set a useful reminder",
+      "instruction": "You want to complete the task later. Tell your flatmate your plan, then suggest another reliable reminder",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-09-choice-backup",
+        "alt": "Someone sets an alert on a phone before leaving with bins."
+      },
+      "options": [
+        "I remember taking the bin out next week.",
+        "I’ll set a reminder to take the bin out tonight.",
+        "I’ll assume somebody will remember it."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Ask your friend to check the flat",

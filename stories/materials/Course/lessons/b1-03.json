@@ -315,6 +315,120 @@
       "note": "Had is the same for every subject. Timeline: show started at 8 → we arrived at 8:20. Use past simple for the later event; had started looks back from it."
     },
     {
+      "id": "s_choice_show",
+      "kind": "image-choice",
+      "choiceGroup": "b1-03.classroom",
+      "title": "Say what happened before you arrived",
+      "instruction": "You arrived after the first scene. Explain the order, then ask your teacher about a time they arrived late",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-03-choice-show",
+        "alt": "A late guest peers into a dark theatre during the show."
+      },
+      "options": [
+        "The show had already started when we arrived.",
+        "The show started after we sat down.",
+        "We’d left before the show started."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_train",
+      "kind": "image-choice",
+      "choiceGroup": "b1-03.classroom",
+      "title": "Explain a missed connection",
+      "instruction": "You arrived too late. Explain what happened first, then say what you did next",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-03-choice-train",
+        "alt": "A traveller watches a departing train from the platform."
+      },
+      "options": [
+        "The train was still waiting when I arrived.",
+        "The train had left by the time I reached the platform.",
+        "I reached the platform before the train left."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_tickets",
+      "kind": "image-choice",
+      "choiceGroup": "b1-03.classroom",
+      "title": "Explain how you got in",
+      "instruction": "You paid that morning and entered quickly in the evening. Tell the story, then ask about a similar visit",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-03-choice-tickets",
+        "alt": "A person presents tickets at an event gate."
+      },
+      "options": [
+        "We had to buy the tickets the next day.",
+        "We’d bought the tickets online, so we went straight in.",
+        "We hadn’t bought the tickets when we went in."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_table",
+      "kind": "image-choice",
+      "choiceGroup": "b1-03.classroom",
+      "title": "Explain an unexpected wait",
+      "instruction": "Your reserved table was gone when you arrived. Explain, then say what you would do",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-03-choice-table",
+        "alt": "A couple wait while tables are full."
+      },
+      "options": [
+        "They’d given our table away before we got there.",
+        "They gave us our table as soon as we arrived.",
+        "We booked it while we were eating."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_wallet",
+      "kind": "image-choice",
+      "choiceGroup": "b1-03.classroom",
+      "title": "Explain why you went back",
+      "instruction": "You were on your way home when you noticed. Tell your teacher what happened first",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-03-choice-wallet",
+        "alt": "Someone looks at an empty pocket outside a café."
+      },
+      "options": [
+        "I’d paid with my wallet while walking home.",
+        "I’d found my wallet before I left the café.",
+        "I realised I’d left my wallet behind."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_food",
+      "kind": "image-choice",
+      "choiceGroup": "b1-03.classroom",
+      "title": "Put two events in order",
+      "instruction": "Dinner was over before the guest came. Explain, then decide what to offer the guest",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-03-choice-food",
+        "alt": "A guest arrives to an empty food table at a party."
+      },
+      "options": [
+        "We ate after she arrived.",
+        "She arrived while we were serving dinner.",
+        "We’d eaten by the time she arrived."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Use the information to respond",

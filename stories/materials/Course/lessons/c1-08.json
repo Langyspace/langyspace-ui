@@ -389,6 +389,120 @@
       "note": "However useful … means no matter how useful … . It is different from the sentence connector However, … . Keep the complete clause after although and much as."
     },
     {
+      "id": "s_choice_hours",
+      "kind": "image-choice",
+      "choiceGroup": "c1-08.classroom",
+      "title": "Accept the aim and name the limit",
+      "instruction": "You want to help and Saturday is unavailable. Offer a real alternative",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-08-choice-hours",
+        "alt": "Two colleagues review a proposed weekend schedule."
+      },
+      "options": [
+        "I can cover any weekend shift even though I’m away.",
+        "Saturday is irrelevant, so I won’t help at all.",
+        "Much as I’d like to help, I can’t cover Saturday. I can take Sunday."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_resources",
+      "kind": "image-choice",
+      "choiceGroup": "c1-08.classroom",
+      "title": "Recognise a benefit while narrowing scope",
+      "instruction": "You have budget for one change and the idea has merits. Propose a smaller first step",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-08-choice-resources",
+        "alt": "An adult points to several requests on a project board."
+      },
+      "options": [
+        "Much as I like the proposal, we can only fund one part this quarter.",
+        "The cost means the idea has no value.",
+        "I’d approve every request today regardless of the budget."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_exception",
+      "kind": "image-choice",
+      "choiceGroup": "c1-08.classroom",
+      "title": "Protect a firm condition",
+      "instruction": "You can help, and approval must come first. Explain the order and offer a practical next step",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-08-choice-exception",
+        "alt": "A visitor seeks access to a closed room."
+      },
+      "options": [
+        "We can always grant access and check permission later.",
+        "I can arrange access once the owner approves it.",
+        "No one should ever have access under any circumstances."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_priorities",
+      "kind": "image-choice",
+      "choiceGroup": "c1-08.classroom",
+      "title": "Ask which feature is essential",
+      "instruction": "The original room is unavailable. Find the essential requirement before offering a substitute",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-08-choice-priorities",
+        "alt": "A host looks at two different room setups."
+      },
+      "options": [
+        "Which part of the original plan would you most need us to keep?",
+        "Why did you make it so complicated?",
+        "Let’s cancel it because the first room is taken."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_deadline",
+      "kind": "image-choice",
+      "choiceGroup": "c1-08.classroom",
+      "title": "Offer a counterproposal with a clear limit",
+      "instruction": "You cannot finish everything today and the summary would help. State both commitments",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-08-choice-deadline",
+        "alt": "Two people weigh a rush request and a marked planner."
+      },
+      "options": [
+        "We can do it earlier without changing anything.",
+        "I can send the summary today and deliver the full report on Monday.",
+        "I’ll send all of it whenever it’s ready."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_confirm",
+      "kind": "image-choice",
+      "choiceGroup": "c1-08.classroom",
+      "title": "Check the revised terms together",
+      "instruction": "Confirm what both sides accepted, then ask what would justify expanding the work",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-08-choice-confirm",
+        "alt": "A colleague exchanges notes after an agreement."
+      },
+      "options": [
+        "I assume any changes you want are included.",
+        "We agreed the first plan despite what we discussed.",
+        "So we’ll start with the smaller review and revisit the scope next week?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_goal",
+    "title": "Explain what your project is for",
+    "instruction": "Explain what your app does for a learner. Then describe one project you’d like to build",
+    "image": {
+      "src": "extra-dev-study-choice-goal",
+      "alt": "Someone shows a simple study app on a laptop."
+    },
+    "options": [
+      "The app has lots of features, but I can’t name the users.",
+      "I changed several files. That’s the full story.",
+      "It helps learners practise words they forgot."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_try",
+    "title": "Say what you already tried",
+    "instruction": "Your app still won’t start. Give your teacher two useful details before asking for help",
+    "image": {
+      "src": "extra-dev-study-choice-try",
+      "alt": "A learner looks at a project that won’t start."
+    },
+    "options": [
+      "It doesn’t work. Fix it for me.",
+      "I checked the instructions and tried starting it again.",
+      "I’ll describe the issue after you fix it."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_narrow",
+    "title": "Ask a specific question",
+    "instruction": "You have two layouts and are unsure about one detail. Ask for focused feedback",
+    "image": {
+      "src": "extra-dev-study-choice-narrow",
+      "alt": "Someone compares two sketches of a login screen."
+    },
+    "options": [
+      "Can you explain all of programming today?",
+      "Could you help me work out where the error message should appear?",
+      "Which project should someone else finish for me?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_read",
+    "title": "Explain an example in plain English",
+    "instruction": "Describe what you changed yourself, then ask how your teacher would improve it",
+    "image": {
+      "src": "extra-dev-study-choice-read",
+      "alt": "A learner follows a tutorial on a screen and tries a small task."
+    },
+    "options": [
+      "I finished the tutorial, and nothing shows what I learned.",
+      "I used some technical tools, so that’s all I can say.",
+      "I followed the example and changed it to show my own list."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_check",
+    "title": "Confirm you understood someone’s advice",
+    "instruction": "Your teacher suggested checking the user’s experience first. Say it back as a question",
+    "image": {
+      "src": "extra-dev-study-choice-check",
+      "alt": "Two learners review a task together."
+    },
+    "options": [
+      "So I should check what the user sees before changing the layout?",
+      "I’ll skip the advice and start a different project.",
+      "Can you do the whole project for me?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_next",
+    "title": "Agree on a realistic next step",
+    "instruction": "Choose a next step you can finish and get feedback on, then say what your teacher could check",
+    "image": {
+      "src": "extra-dev-study-choice-next",
+      "alt": "Someone sets aside one small notebook for tomorrow’s work."
+    },
+    "options": [
+      "I’ll finish one screen tomorrow and ask for feedback on it.",
+      "I’ll wait until I know every tool.",
+      "I’ll finish the entire course tonight."
+    ],
+    "correctIndex": 0
+  }
+]

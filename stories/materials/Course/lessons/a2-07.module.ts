@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a2-07-choice-shoes.webp'
+import choiceImage1 from '../assets/a2-07-choice-dishes.webp'
+import choiceImage2 from '../assets/a2-07-choice-quiet.webp'
+import choiceImage3 from '../assets/a2-07-choice-guests.webp'
+import choiceImage4 from '../assets/a2-07-choice-bin.webp'
+import choiceImage5 from '../assets/a2-07-choice-repair.webp'
 import directNouns163 from '../assets/a2-07-vocabulary163.webp'
 import data from './a2-07.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -83,6 +89,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a2-07-choice-shoes': choiceImage0,
+    'a2-07-choice-dishes': choiceImage1,
+    'a2-07-choice-quiet': choiceImage2,
+    'a2-07-choice-guests': choiceImage3,
+    'a2-07-choice-bin': choiceImage4,
+    'a2-07-choice-repair': choiceImage5,
+
     'a2-07-scene163': scene163,
     'a2-07-vocabulary163': directNouns163,
     'a2-07-vocabulary81': i0,

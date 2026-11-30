@@ -98,27 +98,18 @@
       "id": "s4-warmup-mother",
       "kind": "image-choice",
       "choiceGroup": "family",
-      "title": "Who’s this woman?",
-      "instruction": "Choose the sentence that matches Ana’s photo",
+      "title": "Introduce Ana’s mother",
+      "instruction": "This is Ana’s mother. Speak as Ana, then introduce someone in your life",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Family and friends",
       "image": {
-        "src": "scene-ana-family",
-        "alt": "A woman with shoulder-length brown curls",
-        "region": {
-          "columns": 1280,
-          "rows": 720,
-          "column": 272,
-          "row": 42,
-          "columnSpan": 270,
-          "rowSpan": 180,
-          "sourceAspectRatio": 1.7777777777777777
-        }
+        "src": "a1-03-choice-mother",
+        "alt": "Ana leans her head on a woman’s shoulder."
       },
       "options": [
-        "She’s Ana’s sister.",
-        "She’s Ana’s mother.",
-        "She’s Ana’s friend."
+        "These are my mother.",
+        "This is my mother.",
+        "I’m your mother."
       ],
       "correctIndex": 1
     },
@@ -126,27 +117,18 @@
       "id": "s4-warmup-father",
       "kind": "image-choice",
       "choiceGroup": "family",
-      "title": "Who’s the man in the light blue shirt?",
-      "instruction": "Choose the sentence that matches Ana’s photo",
+      "title": "Introduce Ana’s father",
+      "instruction": "This is Ana’s father. Speak as Ana, then ask your teacher about their family",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Family and friends",
       "image": {
-        "src": "scene-ana-family",
-        "alt": "A man with dark hair in a light blue shirt",
-        "region": {
-          "columns": 1280,
-          "rows": 720,
-          "column": 510,
-          "row": 0,
-          "columnSpan": 330,
-          "rowSpan": 220,
-          "sourceAspectRatio": 1.7777777777777777
-        }
+        "src": "a1-03-choice-father",
+        "alt": "Ana sits beside a man in a light blue shirt."
       },
       "options": [
-        "He’s Ana’s father.",
-        "He’s Ana’s friend.",
-        "He’s Ana’s brother."
+        "This is my father.",
+        "This is my mother.",
+        "These are my parents."
       ],
       "correctIndex": 0
     },
@@ -154,27 +136,18 @@
       "id": "s4-warmup-parents",
       "kind": "image-choice",
       "choiceGroup": "family",
-      "title": "Who are these two people?",
-      "instruction": "Choose the sentence that matches Ana’s photo",
+      "title": "Introduce Ana’s parents",
+      "instruction": "These are Ana’s parents. Speak as Ana, then ask your teacher about their family",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Family and friends",
       "image": {
-        "src": "scene-ana-family",
-        "alt": "The woman in pink and the man in a light blue shirt, side by side",
-        "region": {
-          "columns": 1280,
-          "rows": 720,
-          "column": 290,
-          "row": 0,
-          "columnSpan": 450,
-          "rowSpan": 300,
-          "sourceAspectRatio": 1.7777777777777777
-        }
+        "src": "a1-03-choice-parents",
+        "alt": "A woman in a pink top and a man in a blue shirt sit together."
       },
       "options": [
-        "They’re Ana’s friends.",
-        "They’re Ana’s brother and sister.",
-        "They’re Ana’s parents."
+        "This is my mother.",
+        "This is my father.",
+        "These are my parents."
       ],
       "correctIndex": 2
     },
@@ -182,27 +155,18 @@
       "id": "s4-warmup-brother",
       "kind": "image-choice",
       "choiceGroup": "family",
-      "title": "Who’s Leo?",
-      "instruction": "Choose the sentence that matches Ana’s photo",
+      "title": "Introduce Leo",
+      "instruction": "Leo is Ana’s brother. You’re Ana. Introduce him, then say one thing about him",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Family and friends",
       "image": {
-        "src": "scene-ana-family",
-        "alt": "Leo, a young man with short brown curls",
-        "region": {
-          "columns": 1280,
-          "rows": 720,
-          "column": 26,
-          "row": 175,
-          "columnSpan": 318,
-          "rowSpan": 212,
-          "sourceAspectRatio": 1.7777777777777777
-        }
+        "src": "a1-03-choice-brother",
+        "alt": "Ana stands with Leo, a young man in a green shirt."
       },
       "options": [
-        "He’s Ana’s brother.",
-        "He’s Ana’s father.",
-        "He’s Ana’s friend."
+        "This is my brother, Leo.",
+        "These are my brothers.",
+        "His brother is Leo."
       ],
       "correctIndex": 0
     },
@@ -210,56 +174,30 @@
       "id": "s4-warmup-sister",
       "kind": "image-choice",
       "choiceGroup": "family",
-      "title": "Who’s Bia?",
-      "instruction": "Choose the sentence that matches Ana’s photo",
+      "title": "Ask about Bia",
+      "instruction": "You’re looking at Ana’s photo of her sister. Ask who Bia is, then answer as Ana",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Family and friends",
       "image": {
-        "src": "scene-ana-family",
-        "alt": "Bia, a young woman with long brown curls",
-        "region": {
-          "columns": 1280,
-          "rows": 720,
-          "column": 716,
-          "row": 222,
-          "columnSpan": 312,
-          "rowSpan": 208,
-          "sourceAspectRatio": 1.7777777777777777
-        }
+        "src": "a1-03-choice-sister",
+        "alt": "Ana sits next to a woman who is waving."
       },
-      "options": [
-        "She’s Ana’s mother.",
-        "She’s Ana’s friend.",
-        "She’s Ana’s sister."
-      ],
+      "options": ["Where’s Bia?", "What’s Bia’s job?", "Who’s Bia?"],
       "correctIndex": 2
     },
     {
       "id": "s4-warmup-friend",
       "kind": "image-choice",
       "choiceGroup": "family",
-      "title": "Who’s Kim?",
-      "instruction": "Choose the sentence that matches Ana’s photo",
+      "title": "Say how Ana knows Kim",
+      "instruction": "Kim and Ana are friends. You’re Ana. Answer “Who’s Kim?” Then introduce a friend",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Family and friends",
       "image": {
-        "src": "scene-ana-family",
-        "alt": "Kim, a woman with a short black bob and a black shirt",
-        "region": {
-          "columns": 1280,
-          "rows": 720,
-          "column": 977,
-          "row": 88,
-          "columnSpan": 303,
-          "rowSpan": 202,
-          "sourceAspectRatio": 1.7777777777777777
-        }
+        "src": "a1-03-choice-friend",
+        "alt": "Ana sits next to Kim, who has a short black bob, at a café table."
       },
-      "options": [
-        "She’s Ana’s sister.",
-        "She’s Ana’s friend.",
-        "She’s Ana’s mother."
-      ],
+      "options": ["She’s my sister.", "She’s my friend.", "She’s my mother."],
       "correctIndex": 1
     },
     {

@@ -374,6 +374,120 @@
       "note": "Use commas for extra information and do not use that in a non-defining clause. For a comment on the whole previous idea, use which."
     },
     {
+      "id": "s_choice_which",
+      "kind": "image-choice",
+      "choiceGroup": "b2-08.classroom",
+      "title": "Choose a detail that identifies the flat",
+      "instruction": "Your friend is choosing between two flats. Use the balcony to distinguish which one",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-08-choice-which",
+        "alt": "One of two flats has a balcony."
+      },
+      "options": [
+        "Both flats have a balcony and the same address.",
+        "The flat, which has a balcony, is on the second floor.",
+        "It’s the flat that has a balcony."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_add",
+      "kind": "image-choice",
+      "choiceGroup": "b2-08.classroom",
+      "title": "Add information about a known flat",
+      "instruction": "Your teacher already knows you mean Flat 6. Add the balcony as extra detail, then ask if it matters",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-08-choice-add",
+        "alt": "A person stands on the balcony of a known apartment."
+      },
+      "options": [
+        "The flat that has a balcony is the one I mean.",
+        "What time is the balcony opening today?",
+        "Flat 6, which has a balcony, is available on Friday."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_fee",
+      "kind": "image-choice",
+      "choiceGroup": "b2-08.classroom",
+      "title": "Clarify what changes the price",
+      "instruction": "The listing gives the basic rent only. Check the full cost before recommending it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-08-choice-fee",
+        "alt": "A tenant looks at a key and a separate receipt."
+      },
+      "options": [
+        "I’ll assume the advertised price covers everything.",
+        "Could you tell me whether the service charge is included?",
+        "Is the flat the one that’s painted blue?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_stairs",
+      "kind": "image-choice",
+      "choiceGroup": "b2-08.classroom",
+      "title": "Choose the relevant detail",
+      "instruction": "Your friend can’t use stairs. Recommend the flat that meets their requirement",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-08-choice-stairs",
+        "alt": "A resident stands beside stairs in an apartment hall."
+      },
+      "options": [
+        "Choose the flat that has lift access.",
+        "Choose the flat, which has a lovely blue door.",
+        "Both flats will probably be fine regardless."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_light",
+      "kind": "image-choice",
+      "choiceGroup": "b2-08.classroom",
+      "title": "Explain why the extra detail matters",
+      "instruction": "Your friend works near a window and prefers sun in the morning. Add that fact about Flat 4",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-08-choice-light",
+        "alt": "Sun enters through a large window into an empty flat."
+      },
+      "options": [
+        "The north window definitely means rent will go down.",
+        "Flat 4, which gets morning light, might suit you better.",
+        "The flat that has no windows is full of morning light."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_check",
+      "kind": "image-choice",
+      "choiceGroup": "b2-08.classroom",
+      "title": "Limit your recommendation to confirmed facts",
+      "instruction": "You know which flat it is. Recommend it with a useful check before your teacher decides",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-08-choice-check",
+        "alt": "A visitor sees disassembled furniture in a flat."
+      },
+      "options": [
+        "It’s the flat with the balcony. I’d check which furniture is included.",
+        "The unfurnished option is surely better for everyone.",
+        "Every piece of furniture is included, so you don’t need to ask."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Recommend an apartment to view",

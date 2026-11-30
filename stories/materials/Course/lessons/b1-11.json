@@ -315,6 +315,120 @@
       "note": "Defining clauses identify which person or thing you mean, so do not separate them with commas. Keep the verb in the relative clause matched to its subject."
     },
     {
+      "id": "s_choice_dancing",
+      "kind": "image-choice",
+      "choiceGroup": "b1-11.classroom",
+      "title": "Identify a person by their action",
+      "instruction": "Point out the person described. Then give your teacher another clue about someone in the scene",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-11-choice-dancing",
+        "alt": "A woman dances with Leo while another person sits near the door."
+      },
+      "options": [
+        "She’s the woman who’s sitting by the door.",
+        "She’s the woman who’s dancing with Leo.",
+        "She’s the woman who’s carrying a bag."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_jacket",
+      "kind": "image-choice",
+      "choiceGroup": "b1-11.classroom",
+      "title": "Identify a person by something they wear",
+      "instruction": "Your teacher wants to meet the person in blue. Identify him, then let them pick someone else",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-11-choice-jacket",
+        "alt": "Three people stand with different-coloured jackets."
+      },
+      "options": [
+        "He’s the one who’s wearing red.",
+        "He’s the one who’s carrying a suitcase.",
+        "He’s the one who’s wearing blue."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_bag",
+      "kind": "image-choice",
+      "choiceGroup": "b1-11.classroom",
+      "title": "Identify an object by where it is",
+      "instruction": "You need the bag beside the chair. Give a clear clue, then switch to the other bag",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-11-choice-bag",
+        "alt": "One bag is beside a chair and another is on a shelf."
+      },
+      "options": [
+        "I mean the bag that’s next to the chair.",
+        "I mean the bag that you’re wearing.",
+        "I mean the bag that’s on the shelf."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_call",
+      "kind": "image-choice",
+      "choiceGroup": "b1-11.classroom",
+      "title": "Clarify who you mean",
+      "instruction": "You want to speak with the caller. Identify them, then ask how long they’ll be",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-11-choice-call",
+        "alt": "One person is on a call and another types nearby."
+      },
+      "options": [
+        "I mean the colleague who just left.",
+        "I mean the colleague who’s typing.",
+        "I mean the colleague who’s on the phone."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_gift",
+      "kind": "image-choice",
+      "choiceGroup": "b1-11.classroom",
+      "title": "Explain which item you’d choose",
+      "instruction": "You want the striped cup. Ask for it, then ask which one your teacher prefers",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-11-choice-gift",
+        "alt": "Two cups on a counter have contrasting designs."
+      },
+      "options": [
+        "The one that’s all white, please.",
+        "The one that has blue stripes, please.",
+        "The one with the green dots, please."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_introduce",
+      "kind": "image-choice",
+      "choiceGroup": "b1-11.classroom",
+      "title": "Make an introduction from known facts",
+      "instruction": "You know Nora is the photographer. Introduce her, then tell your teacher how you know her",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-11-choice-introduce",
+        "alt": "A person stands beside a photograph they took."
+      },
+      "options": [
+        "This is Nora, who took this photo.",
+        "Here’s Nora, who bought the picture.",
+        "This is Nora, who arrived late to the room."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Find and introduce someone",

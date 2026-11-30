@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a2-08-choice-lisbon.webp'
+import choiceImage1 from '../assets/a2-08-choice-when.webp'
+import choiceImage2 from '../assets/a2-08-choice-never.webp'
+import choiceImage3 from '../assets/a2-08-choice-food.webp'
+import choiceImage4 from '../assets/a2-08-choice-details.webp'
+import choiceImage5 from '../assets/a2-08-choice-regret.webp'
 import contextual161 from '../assets/a2-08-vocabulary161.webp'
 import data from './a2-08.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -90,6 +96,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a2-08-choice-lisbon': choiceImage0,
+    'a2-08-choice-when': choiceImage1,
+    'a2-08-choice-never': choiceImage2,
+    'a2-08-choice-food': choiceImage3,
+    'a2-08-choice-details': choiceImage4,
+    'a2-08-choice-regret': choiceImage5,
+
     'a2-08-vocabulary161': contextual161,
     'a2-08-vocabulary81': i0,
   },

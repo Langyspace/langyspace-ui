@@ -326,6 +326,120 @@
       "note": "Use present simple after if for this future condition. You can reverse the clauses: We’ll go to the museum if it rains. Use a comma when the if-clause comes first."
     },
     {
+      "id": "s_choice_rain",
+      "kind": "image-choice",
+      "choiceGroup": "a2-11.classroom",
+      "title": "Plan for rain",
+      "instruction": "Make an indoor backup, then ask your teacher for a different plan",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-11-choice-rain",
+        "alt": "A family picnic spot is under dark clouds."
+      },
+      "options": [
+        "If it will rain, we eat outside.",
+        "If it rains, we’ll eat indoors.",
+        "If it rained yesterday, we’ll eat now."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_late",
+      "kind": "image-choice",
+      "choiceGroup": "a2-11.classroom",
+      "title": "Plan for a late bus",
+      "instruction": "You can take a taxi if the bus doesn’t arrive on time. State the plan, then agree how long to wait",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-11-choice-late",
+        "alt": "A commuter waits at an empty bus stop."
+      },
+      "options": [
+        "If it was late, we take a taxi yesterday.",
+        "If the bus is late, we’ll take a taxi.",
+        "If we’ll take a taxi, the bus was late."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_closed",
+      "kind": "image-choice",
+      "choiceGroup": "a2-11.classroom",
+      "title": "Plan for a closed museum",
+      "instruction": "Agree what to do if you cannot get in, then ask about opening hours",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-11-choice-closed",
+        "alt": "Someone looks at a museum door."
+      },
+      "options": [
+        "If the museum will close, we went home.",
+        "If the museum closes, it was open.",
+        "If the museum is closed, we’ll go to the market."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_heat",
+      "kind": "image-choice",
+      "choiceGroup": "a2-11.classroom",
+      "title": "Bring what you might need",
+      "instruction": "You’ll be walking in the sun. Make a useful plan and ask for another suggestion",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-11-choice-heat",
+        "alt": "An unshaded walking trail is in bright sunlight."
+      },
+      "options": [
+        "If it’s hot, we’ll bring extra water.",
+        "If it’s hot, we’ll leave our water at home.",
+        "If it will be hot, we brought water."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_cheap",
+      "kind": "image-choice",
+      "choiceGroup": "a2-11.classroom",
+      "title": "Set a condition for buying tickets",
+      "instruction": "€20 each is your limit. Explain when you’ll buy the tickets, then ask what your teacher would spend",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-11-choice-cheap",
+        "alt": "A person considers two event tickets at a booth."
+      },
+      "options": [
+        "If it costs more than €20, let’s buy two.",
+        "If the tickets are sold out, we’ll still get in.",
+        "If the tickets are under €20 each, we’ll buy them."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_confirm",
+      "kind": "image-choice",
+      "choiceGroup": "a2-11.classroom",
+      "title": "Make a plan both understand",
+      "instruction": "The later train works for both of you. Confirm the plan and decide where to meet",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-11-choice-confirm",
+        "alt": "Two travellers check a route map together."
+      },
+      "options": [
+        "If we miss the train, we’ll get the next one.",
+        "If we miss the train, you should have told me.",
+        "We’ll be there yesterday if you call."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Choose a plan for Sunday",

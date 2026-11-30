@@ -1,3 +1,9 @@
+import {
+  classroomChoiceSlides,
+  insertClassroomChoicesAfter,
+} from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
+import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
@@ -16,7 +22,17 @@ import { WorkSamples, FeedbackPractice } from './evidence'
 import cover from './assets/cover.webp'
 import data from './content.json'
 
-export const devOneOnOnePageIds = [
+const choiceImages = import.meta.glob(
+  './assets/extra-dev-one-on-one-choice-*.webp',
+  {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  },
+) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+
+const basePageIds = [
   'cover',
   'vocabulary',
   'listening',
@@ -30,6 +46,13 @@ export const devOneOnOnePageIds = [
   'free-conversation',
   'homework',
 ] as const
+export const devOneOnOnePageIds = insertClassroomChoicesAfter<string>(
+  basePageIds,
+  choicePages.map((page) => page.id),
+  'guided',
+  (id) => id,
+)
+
 export function DevOneOnOneLesson({
   initialPageId,
 }: {
@@ -78,11 +101,16 @@ export function DevOneOnOneLesson({
       <MaterialSlideDeck
         materialKey={materialKey}
         label={'DEV.06 · ' + data.pages[0]!.title}
-        pages={devOneOnOnePageIds.map((id, i) => ({
-          id,
-          label: data.pages[i]!.title,
-          content: content[i],
-        }))}
+        pages={insertClassroomChoicesAfter<SlideDeckPage>(
+          basePageIds.map((id, i) => ({
+            id,
+            label: data.pages[i]!.title,
+            content: content[i],
+          })),
+          choicePages,
+          'guided',
+          (page) => page.id,
+        )}
         pageId={pageId}
         onPageChange={setPageId}
         overlay={

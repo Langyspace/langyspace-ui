@@ -339,6 +339,120 @@
       "note": "In be/get used to, to is a preposition, so a following verb takes -ing. In used to for a past habit, use the base verb instead."
     },
     {
+      "id": "s_choice_cold",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Describe ongoing adaptation",
+      "instruction": "Winter still feels difficult, but it’s becoming easier. Give an update, then ask what your teacher is adapting to",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-cold",
+        "alt": "An adult puts on a winter coat by a snowy door."
+      },
+      "options": [
+        "I used to be cold all the time.",
+        "I’m getting used to the cold.",
+        "I’m completely used to hot weather."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_early",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Explain a habit that stopped",
+      "instruction": "You woke at six for years and now work later. Explain the old routine",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-early",
+        "alt": "A former commuter sees a train pass."
+      },
+      "options": [
+        "I used to get up at six.",
+        "I wake up at six every day now.",
+        "I’m getting used to getting up at six."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_dark",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Say what now feels normal",
+      "instruction": "Early sunsets no longer bother you. Say what feels normal and ask your teacher about their winters",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-dark",
+        "alt": "A person walks home in the dark after work."
+      },
+      "options": [
+        "I’ve never walked in the dark.",
+        "I used to go home before dark.",
+        "I’m used to walking home in the dark now."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_food",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Explain a change in preference",
+      "instruction": "You’re still adapting to the flavours. Tell your teacher, then ask about a food they grew to like",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-food",
+        "alt": "An adult tastes a bowl of soup with chilli."
+      },
+      "options": [
+        "I used to eat spicy food every day.",
+        "I’m getting used to spicy food.",
+        "I’m already used to every sort of food."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_noise",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Correct an inaccurate assumption",
+      "instruction": "The traffic used to bother you, and now it usually doesn’t. Reply to your teacher, then compare experiences",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-noise",
+        "alt": "A resident reads next to a busy street window."
+      },
+      "options": [
+        "I’m used to the traffic noise now.",
+        "I used to live on a quiet street, so I still can’t concentrate.",
+        "I’m getting more bothered by it every day."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_home",
+      "kind": "image-choice",
+      "choiceGroup": "b1-08.classroom",
+      "title": "Ask a friend about adaptation",
+      "instruction": "They moved in two weeks ago. Ask how it’s going, then say what you find hard when you move",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-08-choice-home",
+        "alt": "Someone unpacks a box in a small new home."
+      },
+      "options": [
+        "Did you use to live here ten years ago?",
+        "Are you moving out tomorrow?",
+        "Are you getting used to the new place?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Help someone settle in",

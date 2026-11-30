@@ -287,6 +287,120 @@
       "dialogueGroup": "c1-11.model"
     },
     {
+      "id": "s_choice_paraphrase",
+      "kind": "image-choice",
+      "choiceGroup": "c1-11.classroom",
+      "title": "Reframe a concern accurately",
+      "instruction": "Your colleague likes the idea and says Friday is too soon. Check what you heard",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-11-choice-paraphrase",
+        "alt": "Two coworkers discuss a proposal beside a task board."
+      },
+      "options": [
+        "So you oppose the idea completely?",
+        "So your concern is the timing, even though you support the idea itself?",
+        "So you think the whole team is doing a poor job?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_specific",
+      "kind": "image-choice",
+      "choiceGroup": "c1-11.classroom",
+      "title": "Give a concrete example",
+      "instruction": "Explain what “too late for handover” means using an example your colleague can test",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-11-choice-specific",
+        "alt": "An adult points to one crowded portion of a schedule."
+      },
+      "options": [
+        "I mean it’s always impossibly difficult.",
+        "I mean we need better communication as soon as possible.",
+        "To put it another way, if the update comes at five, the next team can’t act on it that day."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_interpret",
+      "kind": "image-choice",
+      "choiceGroup": "c1-11.classroom",
+      "title": "Offer a paraphrase the other person can correct",
+      "instruction": "They suggested written updates and you infer the reason. Check it as an interpretation",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-11-choice-interpret",
+        "alt": "Two people sketch a rough workflow."
+      },
+      "options": [
+        "Have I got this right? You’d prefer a written update so people can use it later?",
+        "There’s no need to check what you meant.",
+        "I know from your tone you don’t want to cooperate."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_revise",
+      "kind": "image-choice",
+      "choiceGroup": "c1-11.classroom",
+      "title": "Respond to a correction",
+      "instruction": "You assumed the colleague wanted a different format. They actually want shorter updates. Revise your summary",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-11-choice-revise",
+        "alt": "A colleague gently interrupts a discussion."
+      },
+      "options": [
+        "Thanks for clarifying. It’s the amount of detail, rather than the format, that concerns you.",
+        "We’ll keep calling it a format problem.",
+        "I don’t understand, so let’s forget it."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_common",
+      "kind": "image-choice",
+      "choiceGroup": "c1-11.classroom",
+      "title": "Say where you agree and differ",
+      "instruction": "Both want fewer meetings and disagree on how to keep the handover clear. Represent both views accurately",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-11-choice-common",
+        "alt": "Two colleagues compare overlapping notes."
+      },
+      "options": [
+        "We disagree about the whole project.",
+        "We both want fewer meetings. We’re weighing different ways to keep the handover clear.",
+        "We agree on everything, so let’s choose at random."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_test",
+      "kind": "image-choice",
+      "choiceGroup": "c1-11.classroom",
+      "title": "Check your interpretation with a case",
+      "instruction": "Test whether your understanding works with a particular handover issue, then invite another example",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-11-choice-test",
+        "alt": "Two workers look at an example from the next shift."
+      },
+      "options": [
+        "It’s obvious what applies in every possible case.",
+        "If we never share examples, we can avoid this discussion.",
+        "Would one line about a blocking issue be enough for the next shift?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_dialogue3",
       "kind": "dialogue",
       "title": "Practise the conversation",

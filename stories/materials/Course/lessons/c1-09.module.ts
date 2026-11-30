@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/c1-09-choice-trend.webp'
+import choiceImage1 from '../assets/c1-09-choice-full.webp'
+import choiceImage2 from '../assets/c1-09-choice-confound.webp'
+import choiceImage3 from '../assets/c1-09-choice-range.webp'
+import choiceImage4 from '../assets/c1-09-choice-update.webp'
+import choiceImage5 from '../assets/c1-09-choice-test.webp'
 import data from './c1-09.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -122,6 +128,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'c1-09-choice-trend': choiceImage0,
+    'c1-09-choice-full': choiceImage1,
+    'c1-09-choice-confound': choiceImage2,
+    'c1-09-choice-range': choiceImage3,
+    'c1-09-choice-update': choiceImage4,
+    'c1-09-choice-test': choiceImage5,
+
     'c1-09-scene162': scene162,
     'c1-09-vocabulary173': i0,
   },

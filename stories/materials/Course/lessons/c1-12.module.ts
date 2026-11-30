@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/c1-12-choice-tradeoff.webp'
+import choiceImage1 from '../assets/c1-12-choice-outage.webp'
+import choiceImage2 from '../assets/c1-12-choice-access.webp'
+import choiceImage3 from '../assets/c1-12-choice-security.webp'
+import choiceImage4 from '../assets/c1-12-choice-pilot.webp'
+import choiceImage5 from '../assets/c1-12-choice-condition.webp'
 import data from './c1-12.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -117,6 +123,15 @@ const prepared: PreparedCourseData = {
       src: a18,
     },
   ],
-  images: { 'c1-12-vocabulary173': i0, 'c1-12-scene160': scene160 },
+  images: {
+    'c1-12-choice-tradeoff': choiceImage0,
+    'c1-12-choice-outage': choiceImage1,
+    'c1-12-choice-access': choiceImage2,
+    'c1-12-choice-security': choiceImage3,
+    'c1-12-choice-pilot': choiceImage4,
+    'c1-12-choice-condition': choiceImage5,
+    'c1-12-vocabulary173': i0,
+    'c1-12-scene160': scene160,
+  },
 }
 export default prepared

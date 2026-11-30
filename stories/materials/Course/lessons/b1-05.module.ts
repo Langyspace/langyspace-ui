@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b1-05-choice-thursday.webp'
+import choiceImage1 from '../assets/b1-05-choice-door.webp'
+import choiceImage2 from '../assets/b1-05-choice-early.webp'
+import choiceImage3 from '../assets/b1-05-choice-wait.webp'
+import choiceImage4 from '../assets/b1-05-choice-price.webp'
+import choiceImage5 from '../assets/b1-05-choice-day.webp'
 import data from './b1-05.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -98,6 +104,14 @@ const prepared: PreparedCourseData = {
       src: a14,
     },
   ],
-  images: { 'b1-05-vocabulary173': i0 },
+  images: {
+    'b1-05-choice-thursday': choiceImage0,
+    'b1-05-choice-door': choiceImage1,
+    'b1-05-choice-early': choiceImage2,
+    'b1-05-choice-wait': choiceImage3,
+    'b1-05-choice-price': choiceImage4,
+    'b1-05-choice-day': choiceImage5,
+    'b1-05-vocabulary173': i0,
+  },
 }
 export default prepared

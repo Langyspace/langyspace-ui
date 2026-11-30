@@ -277,6 +277,120 @@
       "note": "Use don’t/doesn’t for routine negatives; use am not/isn’t/aren’t + -ing for actions now. Some verbs, such as know, normally use the simple form."
     },
     {
+      "id": "s_choice_office",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Talk about today",
+      "instruction": "She normally goes to the office. Explain where she is working today, then compare your routine",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-office",
+        "alt": "A woman is working from a kitchen table."
+      },
+      "options": [
+        "I’m working at home today.",
+        "I work at home every Tuesday.",
+        "I’m usually working at the office."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_cycle",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Describe a regular journey",
+      "instruction": "This is how they get to work most days. Tell your teacher how you usually travel",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-cycle",
+        "alt": "A person cycles past a bus stop."
+      },
+      "options": [
+        "I’m taking the bus every day.",
+        "I cycle to work most days.",
+        "I’m cycling home at the moment."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_cook",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Explain an exception",
+      "instruction": "You usually eat out on Fridays. Today is different. Say what is happening now",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-cook",
+        "alt": "Someone stirs a pot on a stove."
+      },
+      "options": [
+        "We always eat out.",
+        "We’re eating at the café now.",
+        "We’re cooking at home tonight."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_read",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Ask about what is happening",
+      "instruction": "Ask what he’s doing right now. Then ask your teacher about one of their habits",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-read",
+        "alt": "A man reads on a train."
+      },
+      "options": [
+        "What are you reading?",
+        "Where do you usually read?",
+        "How often do you take the train?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_meet",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Explain a short-term change",
+      "instruction": "You usually meet in person. Explain today’s change, then ask your teacher how they join calls",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-meet",
+        "alt": "A woman in a café uses a laptop and headphones."
+      },
+      "options": [
+        "I’m meeting him at his office now.",
+        "I’m joining the meeting from a café today.",
+        "I have all my meetings in this office."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_break",
+      "kind": "image-choice",
+      "choiceGroup": "a2-01.classroom",
+      "title": "Ask a routine follow-up",
+      "instruction": "Ask if this is a routine. Then answer the same question about your own day",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-01-choice-break",
+        "alt": "A worker eats fruit at a desk."
+      },
+      "options": [
+        "Are you having lunch now?",
+        "Do you work at this desk today?",
+        "Do you usually eat lunch at your desk?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_gap99",
       "kind": "dialogue",
       "title": "Complete the conversation",

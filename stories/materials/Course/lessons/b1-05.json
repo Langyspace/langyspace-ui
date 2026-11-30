@@ -315,6 +315,120 @@
       "note": "After a past reporting verb, will often changes to would and am/is to was. Tense changes depend on whether the information is still current. Told needs a listener; said does not."
     },
     {
+      "id": "s_choice_thursday",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Pass on a future plan",
+      "instruction": "Your colleague said “I’ll come on Thursday.” Pass it on, then check your teacher heard the day",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-thursday",
+        "alt": "A worker talks on a phone beside a planner."
+      },
+      "options": [
+        "He said he’d come on Thursday.",
+        "He asked me to come on Thursday.",
+        "He said he came on Thursday."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_door",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Report a request",
+      "instruction": "Your colleague said “Could you close the door?” Retell the request and say if you did it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-door",
+        "alt": "One person points toward a half-open door."
+      },
+      "options": [
+        "She asked me to close the door.",
+        "She said the door was closed.",
+        "She said she was closing the door."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_early",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Preserve the uncertainty",
+      "instruction": "Your colleague said “I might arrive early.” Pass this on without making a promise for him",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-early",
+        "alt": "A worker watches a clock before a meeting."
+      },
+      "options": [
+        "He promised to arrive early.",
+        "He said he might arrive early.",
+        "He said he had arrived early."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_wait",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Distinguish an instruction from news",
+      "instruction": "She said “Wait here, please.” Tell your teacher what the person asked you to do",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-wait",
+        "alt": "An adult gestures for a colleague to wait at reception."
+      },
+      "options": [
+        "She said she’d waited there.",
+        "She told me to wait there.",
+        "She asked if I’d waited there."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_price",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Clarify a misunderstood number",
+      "instruction": "The seller said “fifteen” and your teacher heard “fifty”. Correct them, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-price",
+        "alt": "A buyer checks a plain receipt at a counter."
+      },
+      "options": [
+        "He said it was fifteen, not fifty.",
+        "He asked me to pay fifty.",
+        "He agreed it was fifty."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_day",
+      "kind": "image-choice",
+      "choiceGroup": "b1-05.classroom",
+      "title": "Ask what someone actually said",
+      "instruction": "You hear two different days for the visit. Ask for clarification, then confirm what to pass on",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-05-choice-day",
+        "alt": "Two coworkers compare different plans."
+      },
+      "options": [
+        "Where are you having lunch today?",
+        "Did you tell him I was angry?",
+        "Did she say Tuesday or Thursday?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Use the information to respond",

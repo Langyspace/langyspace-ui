@@ -389,6 +389,120 @@
       "note": "Both halves need a comparative. The is part of this construction: the more, the less, the earlier. It does not mean that the relationship has been proved in every situation."
     },
     {
+      "id": "s_choice_commute",
+      "kind": "image-choice",
+      "choiceGroup": "c1-06.classroom",
+      "title": "Describe two changes that go together",
+      "instruction": "You’re comparing jobs with the same hours. Explain how the commute affects the rest of your day",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-06-choice-commute",
+        "alt": "A commuter walks a long route at dawn."
+      },
+      "options": [
+        "The longer the commute, the earlier I’ll get home under the same conditions.",
+        "The longer the commute, the less time I’ll have at home.",
+        "As the commute grew, I still gained an extra hour automatically."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_cost",
+      "kind": "image-choice",
+      "choiceGroup": "c1-06.classroom",
+      "title": "Name the priority behind a recommendation",
+      "instruction": "The rent is lower farther out and travel will cost more. Explain how you would compare the options",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-06-choice-cost",
+        "alt": "Someone compares a smaller flat with its longer travel route."
+      },
+      "options": [
+        "The more I add in travel costs, the less money the cheaper flat actually saves.",
+        "A cheaper rent is necessarily the lowest total cost.",
+        "The longer the route, the lower the transport cost must be."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_remote",
+      "kind": "image-choice",
+      "choiceGroup": "c1-06.classroom",
+      "title": "Say what could change your thinking",
+      "instruction": "The commute is your concern and remote work is uncertain. Give a concrete condition that could change your mind",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-06-choice-remote",
+        "alt": "Someone uses a laptop at home with a work bag nearby."
+      },
+      "options": [
+        "I’d stick to my choice even if all the conditions changed.",
+        "Remote work is the only thing anyone cares about.",
+        "If remote work were guaranteed twice a week, I’d reconsider the longer commute."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_detail",
+      "kind": "image-choice",
+      "choiceGroup": "c1-06.classroom",
+      "title": "Ask a question that could actually change the outcome",
+      "instruction": "Your choice hinges on travel time. Ask a question whose answer could change it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-06-choice-detail",
+        "alt": "Two people plan a daily journey using different routes."
+      },
+      "options": [
+        "Have you ever seen a map like this?",
+        "What colour is the station entrance?",
+        "How often would I have to travel at peak time?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_childcare",
+      "kind": "image-choice",
+      "choiceGroup": "c1-06.classroom",
+      "title": "Explain a non-financial constraint",
+      "instruction": "Pickup at six is a fixed commitment. Explain a condition your decision must meet",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-06-choice-childcare",
+        "alt": "A parent meets a learner outside a school gate."
+      },
+      "options": [
+        "The higher salary fixes any practical difficulties.",
+        "Even with higher pay, I’d need to be able to collect my child by six.",
+        "The higher the pay, the less important the pickup plan automatically becomes."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_summary",
+      "kind": "image-choice",
+      "choiceGroup": "c1-06.classroom",
+      "title": "Give a recommendation with limits",
+      "instruction": "The current priority is flexibility and the other offer might improve. Make your recommendation and put a review condition on it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-06-choice-summary",
+        "alt": "Two adults discuss options beside a large window."
+      },
+      "options": [
+        "I’d choose the closer job for now. I’d revisit it if the other role guaranteed flexibility.",
+        "We should always choose whichever option pays more.",
+        "There’s no point in considering new information."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",

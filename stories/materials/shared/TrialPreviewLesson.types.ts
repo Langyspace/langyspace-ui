@@ -1,3 +1,4 @@
+import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import type { ReactNode } from 'react'
 import type { SlidePageProps } from '../../../src/components/Slide/SlidePage.types'
 import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
@@ -29,6 +30,7 @@ export interface TrialPreviewLessonProps {
     render: (active: boolean) => ReactNode
   }
   dialogue: TrialPreviewDialogue
+  choicePages?: readonly SlideDeckPage[]
   recordings: readonly PreparedRecording[]
   speakingTask?: {
     id: string

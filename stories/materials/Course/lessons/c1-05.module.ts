@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/c1-05-choice-reveal.webp'
+import choiceImage1 from '../assets/c1-05-choice-never.webp'
+import choiceImage2 from '../assets/c1-05-choice-only.webp'
+import choiceImage3 from '../assets/c1-05-choice-order.webp'
+import choiceImage4 from '../assets/c1-05-choice-time.webp'
+import choiceImage5 from '../assets/c1-05-choice-payoff.webp'
 import data from './c1-05.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -122,6 +128,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'c1-05-choice-reveal': choiceImage0,
+    'c1-05-choice-never': choiceImage1,
+    'c1-05-choice-only': choiceImage2,
+    'c1-05-choice-order': choiceImage3,
+    'c1-05-choice-time': choiceImage4,
+    'c1-05-choice-payoff': choiceImage5,
+
     'c1-05-scarf-photo123': evidence123,
     'c1-05-vocabulary173': i0,
   },
