@@ -18,6 +18,7 @@ export function QuizSession({
 }: QuizSessionProps) {
   return (
     <S.Root
+      key={presentation === 'preview' ? question?.counter : undefined}
       {...props}
       $preview={presentation === 'preview'}
       data-ui-quiz-session="true"

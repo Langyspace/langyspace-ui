@@ -100,6 +100,53 @@ describe('QuizSession controlled Student surface', () => {
     expect(html).toContain('Had I known')
     expect(html).not.toContain('<audio')
   })
+  it('preserves the preview scroll during feedback and returns to the question start when advancing', () => {
+    const question = {
+      level: 'A2',
+      counter: '1/6',
+      detail: 'Gramática',
+      prompt: 'Choose the correct question',
+      options: [
+        { id: 'a', label: 'Do you going?' },
+        { id: 'b', label: 'Are you going?' },
+      ],
+      onSelect: vi.fn(),
+    }
+    const { container, rerender } = render(
+      <QuizSession
+        presentation="preview"
+        header={header}
+        question={question}
+      />,
+    )
+    const root = container.querySelector('[data-ui-quiz-session]')!
+    root.scrollTop = 90
+    rerender(
+      <QuizSession
+        presentation="preview"
+        header={header}
+        question={{
+          ...question,
+          feedback: { tone: 'correct', content: 'Use are antes de you.' },
+        }}
+      />,
+    )
+    expect(container.querySelector('[data-ui-quiz-session]')).toBe(root)
+    expect(root.scrollTop).toBe(90)
+    rerender(
+      <QuizSession
+        presentation="preview"
+        header={header}
+        question={{
+          ...question,
+          counter: '2/6',
+          prompt: 'Complete the sentence',
+        }}
+      />,
+    )
+    expect(container.querySelector('[data-ui-quiz-session]')!.scrollTop).toBe(0)
+    expect(screen.getByText('Complete the sentence')).toBeVisible()
+  })
   it.each(['correct', 'wrong'] as const)(
     'keeps the question and both choices available after a %s preview answer',
     (outcome) => {

@@ -11,7 +11,7 @@ import * as FeedbackStyles from './QuizFeedback.styles'
 /** Same session recipes as the Student quiz, now owned once by the UI Library. */
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-quiz-session',
-})<{ $preview?: boolean }>`
+})<{ $preview?: boolean; $reviewing?: boolean }>`
   --quiz-ink: ${theme.colors.palette.neutral[900]};
   --quiz-muted: ${theme.colors.palette.neutral[600]};
   --quiz-muted-2: ${theme.colors.palette.neutral[500]};
@@ -116,7 +116,7 @@ export const Action = styled.div`
   text-align: center;
   .hint {
     margin: 0;
-    color: var(--quiz-muted-2);
+    color: var(--quiz-muted);
     font-size: ${theme.typography.fontSize.xs};
   }
   .hint kbd {
