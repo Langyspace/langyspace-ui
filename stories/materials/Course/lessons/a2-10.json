@@ -302,6 +302,120 @@
       "note": "Enough follows an adjective but precedes a noun. Too describes a problem for a particular need; it does not just mean very."
     },
     {
+      "id": "s_choice_distance",
+      "kind": "image-choice",
+      "choiceGroup": "a2-10.classroom",
+      "title": "Make a comparison",
+      "instruction": "The library is five minutes away and the station is twenty. Compare them and say which you’d choose",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-10-choice-distance",
+        "alt": "A pedestrian reaches a fork with one path much longer."
+      },
+      "options": [
+        "The station is nearer than the library.",
+        "The library is nearer than the station.",
+        "Both are the same distance away."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_budget",
+      "kind": "image-choice",
+      "choiceGroup": "a2-10.classroom",
+      "title": "Explain a price limit",
+      "instruction": "Your budget is €20 and the room costs €45. Explain why it won't work, then ask for another option",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-10-choice-budget",
+        "alt": "A guest opens a nearly empty purse at a counter."
+      },
+      "options": [
+        "It’s too expensive for me.",
+        "It’s cheap enough for me.",
+        "It costs less than I have."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_room",
+      "kind": "image-choice",
+      "choiceGroup": "a2-10.classroom",
+      "title": "Check whether space is enough",
+      "instruction": "Three friends are coming. Explain why the table won’t work, then suggest another place",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-10-choice-room",
+        "alt": "Two people stand beside a small table with two chairs."
+      },
+      "options": [
+        "It’s too big for three people.",
+        "It’s cheaper than the terrace.",
+        "It’s not big enough for three people."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_steps",
+      "kind": "image-choice",
+      "choiceGroup": "a2-10.classroom",
+      "title": "Compare accessibility",
+      "instruction": "Choose a route that allows independent entry. Then ask what other detail you’d check",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-10-choice-steps",
+        "alt": "An adult uses a wheelchair near two different entrances."
+      },
+      "options": [
+        "The ramp is easier for me than the steps.",
+        "The steps are easier for me than the ramp.",
+        "Both entrances have steps."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_noise",
+      "kind": "image-choice",
+      "choiceGroup": "a2-10.classroom",
+      "title": "Explain which is quieter",
+      "instruction": "Traffic makes the roadside noisy. Suggest where to sit, then compare two places you know",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-10-choice-noise",
+        "alt": "Two people are talking by a road and a courtyard."
+      },
+      "options": [
+        "The courtyard is noisier than the road.",
+        "The courtyard is quieter than the road.",
+        "The road is too quiet to hear you."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_tradeoff",
+      "kind": "image-choice",
+      "choiceGroup": "a2-10.classroom",
+      "title": "Explain a compromise",
+      "instruction": "The cheaper option is farther away and there’s a direct bus. Make the case for it, then ask what matters most",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-10-choice-tradeoff",
+        "alt": "A traveller with a suitcase is about to board a bus, with a hotel in the distance."
+      },
+      "options": [
+        "It’s the nearest option, but it costs more.",
+        "It’s too far, so nobody can go.",
+        "It’s farther away, but we can get there by bus."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Choose a place for both friends",

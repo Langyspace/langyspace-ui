@@ -1,3 +1,8 @@
+import {
+  classroomChoiceSlides,
+  insertClassroomChoicesAfter,
+} from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
 import exerciseHeadings from '../shared/exerciseHeadings.json'
 import {
   withLessonOpeningPages,
@@ -22,6 +27,19 @@ import { GreetingSection, PictureTalkSection } from './TrialA1.sections'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
 import video from './TrialA1.video.json'
+const choiceImages = import.meta.glob('./assets/trial-a1-a2-choice-*.webp', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+
+const pagesWithChoices = insertClassroomChoicesAfter<string>(
+  order,
+  choicePages.map((page) => page.id),
+  's3',
+  (id) => id,
+)
 export function TrialA1Lesson({
   initialPageId,
   levelLabel = 'A1',
@@ -30,13 +48,15 @@ export function TrialA1Lesson({
     <MaterialTheme>
       <LessonShell
         materialKey="trial-a1-a2"
-        pageIds={withLessonOpeningPageIds(order)}
+        pageIds={withLessonOpeningPageIds(pagesWithChoices)}
         initialPageId={initialPageId}
         label={`${levelLabel} Trial · What do you like?`}
         pages={(_, activeId) =>
           withLessonOpeningPages(
             'trial-a1-a2',
-            order.map((id) => {
+            pagesWithChoices.map((id) => {
+              const choicePage = choicePages.find((page) => page.id === id)
+              if (choicePage) return choicePage
               if (id === 's1')
                 return {
                   id,
@@ -141,7 +161,11 @@ export function TrialA1Lesson({
                     <MaterialVideoPage
                       content={video}
                       active={activeId === id}
-                      preload={isUpcomingLessonPage(order, activeId, id)}
+                      preload={isUpcomingLessonPage(
+                        pagesWithChoices,
+                        activeId,
+                        id,
+                      )}
                     />
                   ),
                 }

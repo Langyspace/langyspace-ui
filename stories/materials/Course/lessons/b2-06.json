@@ -374,6 +374,120 @@
       "note": "The object goes before the participle: get my screen fixed. Compare I repaired it myself with I had it repaired: in the second, someone else did the repair."
     },
     {
+      "id": "s_choice_screen",
+      "kind": "image-choice",
+      "choiceGroup": "b2-06.classroom",
+      "title": "Arrange a repair",
+      "instruction": "You’re asking a professional to do the repair. Say what you need and check the cost",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-06-choice-screen",
+        "alt": "Someone shows a cracked phone screen to a shop worker."
+      },
+      "options": [
+        "I’m going to fix every phone here.",
+        "I need to get the screen fixed.",
+        "The screen was fixed before it cracked."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_ready",
+      "kind": "image-choice",
+      "choiceGroup": "b2-06.classroom",
+      "title": "Report work already completed",
+      "instruction": "The repair is complete. Report what was done, then ask how a friend’s repair went",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-06-choice-ready",
+        "alt": "A technician returns a phone with a clean screen."
+      },
+      "options": [
+        "I’ve had the screen replaced.",
+        "I need to have the screen fixed next week.",
+        "I’m waiting to get someone to look at it."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_shoes",
+      "kind": "image-choice",
+      "choiceGroup": "b2-06.classroom",
+      "title": "Ask whether the service is possible",
+      "instruction": "You’re checking whether the shop offers this service. Ask, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-06-choice-shoes",
+        "alt": "A customer shows a shoe with a loose sole."
+      },
+      "options": [
+        "Could you tell me who bought this shoe?",
+        "Have you already repaired this pair?",
+        "Can I get the soles repaired here?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_before",
+      "kind": "image-choice",
+      "choiceGroup": "b2-06.classroom",
+      "title": "Negotiate timing",
+      "instruction": "You travel on Thursday evening. State the repair deadline clearly, then discuss a fallback",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-06-choice-before",
+        "alt": "A customer with luggage checks the repair counter."
+      },
+      "options": [
+        "Could you get it ready after my flight leaves?",
+        "Could I bring it in for the first time next month?",
+        "Could I have it repaired by Thursday afternoon?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_inspect",
+      "kind": "image-choice",
+      "choiceGroup": "b2-06.classroom",
+      "title": "Distinguish diagnosis from work done",
+      "instruction": "The technician identified the fault but hasn’t repaired it. Explain the actual status",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-06-choice-inspect",
+        "alt": "Someone leans over a device with a magnifier."
+      },
+      "options": [
+        "I’ve had it repaired and tested.",
+        "They’ve checked it, but I still need to get it fixed.",
+        "I repaired something before I brought any device in."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_change",
+      "kind": "image-choice",
+      "choiceGroup": "b2-06.classroom",
+      "title": "Confirm extra work before approval",
+      "instruction": "Another part is damaged and its price isn’t known. Set a clear approval condition",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-06-choice-change",
+        "alt": "A shop worker shows a spare part beside a phone."
+      },
+      "options": [
+        "Can you let me know the new price before you replace the extra part?",
+        "I’ll collect it today without asking what was done.",
+        "Please replace every part before sending an estimate."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Get your phone ready for the trip",

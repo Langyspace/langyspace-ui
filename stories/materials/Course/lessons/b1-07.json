@@ -315,6 +315,120 @@
       "note": "These examples look back at decisions that cannot now be changed. Use the past participle after have: taken, chosen, booked. Could have can have other meanings in other contexts."
     },
     {
+      "id": "s_choice_direct",
+      "kind": "image-choice",
+      "choiceGroup": "b1-07.classroom",
+      "title": "Evaluate the first decision",
+      "instruction": "Your connection failed and there was a direct option. Say what you’d change, then ask for your teacher’s advice",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-07-choice-direct",
+        "alt": "A traveller studies a connection board at an airport."
+      },
+      "options": [
+        "I could have booked another connection at the same time.",
+        "I should take a direct flight this morning.",
+        "I should have taken the direct flight."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_insurance",
+      "kind": "image-choice",
+      "choiceGroup": "b1-07.classroom",
+      "title": "Suggest what might have helped",
+      "instruction": "You need proof to report a baggage problem. Say what you could have kept, then ask what else would help",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-07-choice-insurance",
+        "alt": "A passenger opens a bag with a broken handle."
+      },
+      "options": [
+        "I should have packed a heavier bag.",
+        "I could have kept the baggage receipt.",
+        "I should have left the airport now."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_check",
+      "kind": "image-choice",
+      "choiceGroup": "b1-07.classroom",
+      "title": "Explain what you missed",
+      "instruction": "The gate changed and you missed the announcement. Say what you should have done",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-07-choice-check",
+        "alt": "A traveller reaches a closed boarding gate."
+      },
+      "options": [
+        "I should have checked the gate earlier.",
+        "I should have waited until they called me again.",
+        "I should have left home later."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_phone",
+      "kind": "image-choice",
+      "choiceGroup": "b1-07.classroom",
+      "title": "Consider a backup",
+      "instruction": "Your phone died and you had a power bank at home. Suggest a missed option, then ask about a backup",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-07-choice-phone",
+        "alt": "A passenger looks for a charging socket."
+      },
+      "options": [
+        "I could have brought a power bank.",
+        "I should have brought another suitcase.",
+        "I could have paid for a ticket yesterday."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_next",
+      "kind": "image-choice",
+      "choiceGroup": "b1-07.classroom",
+      "title": "Give a practical next step",
+      "instruction": "Your flight has left. Ask for a useful next step, then answer as airline staff",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-07-choice-next",
+        "alt": "A passenger waits at an airline service desk."
+      },
+      "options": [
+        "I should have taken the direct flight last week.",
+        "Could you put me on the next available flight?",
+        "Could I change the seat on the flight I already missed?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_plan",
+      "kind": "image-choice",
+      "choiceGroup": "b1-07.classroom",
+      "title": "Apply the lesson to a future trip",
+      "instruction": "You’re planning another trip and want to avoid the same problem. Say what you’ll change",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-07-choice-plan",
+        "alt": "Two friends look at a map and packed bag."
+      },
+      "options": [
+        "I’ll always pick the cheapest connection.",
+        "I should have called you tomorrow.",
+        "Next time I’ll leave more time between flights."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Use the information to respond",

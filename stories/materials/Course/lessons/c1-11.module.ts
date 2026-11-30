@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/c1-11-choice-paraphrase.webp'
+import choiceImage1 from '../assets/c1-11-choice-specific.webp'
+import choiceImage2 from '../assets/c1-11-choice-interpret.webp'
+import choiceImage3 from '../assets/c1-11-choice-revise.webp'
+import choiceImage4 from '../assets/c1-11-choice-common.webp'
+import choiceImage5 from '../assets/c1-11-choice-test.webp'
 import contextual161 from '../assets/c1-11-vocabulary161.webp'
 import data from './c1-11.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -122,6 +128,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'c1-11-choice-paraphrase': choiceImage0,
+    'c1-11-choice-specific': choiceImage1,
+    'c1-11-choice-interpret': choiceImage2,
+    'c1-11-choice-revise': choiceImage3,
+    'c1-11-choice-common': choiceImage4,
+    'c1-11-choice-test': choiceImage5,
+
     'c1-11-vocabulary161': contextual161,
     'c1-11-vocabulary81': i0,
   },

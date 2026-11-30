@@ -214,6 +214,120 @@
       "dialogueGroup": "a1-07.model"
     },
     {
+      "id": "s_choice_passport",
+      "kind": "image-choice",
+      "choiceGroup": "a1-07.classroom",
+      "title": "Show your passport",
+      "instruction": "The officer asks for this document. Reply, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-07-choice-passport",
+        "alt": "A traveller holds a small travel document at a border desk."
+      },
+      "options": [
+        "Here’s my passport.",
+        "Here’s my room key.",
+        "Here’s my receipt."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_purpose",
+      "kind": "image-choice",
+      "choiceGroup": "a1-07.classroom",
+      "title": "Explain your visit",
+      "instruction": "You’re taking a holiday. Answer “Why are you here?” Then ask your teacher",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-07-choice-purpose",
+        "alt": "A traveller has a backpack and a folded sightseeing map."
+      },
+      "options": [
+        "I’m here to study English.",
+        "I’m here on holiday.",
+        "I’m here for work."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_stay",
+      "kind": "image-choice",
+      "choiceGroup": "a1-07.classroom",
+      "title": "Say how long you’re staying",
+      "instruction": "You arrive on Monday and leave next Monday. Tell the officer how long you’re staying",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-07-choice-stay",
+        "alt": "A traveller points to dates on a small planner."
+      },
+      "options": [
+        "I’m staying in a hotel.",
+        "I’m going to London.",
+        "I’m staying for a week."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_address",
+      "kind": "image-choice",
+      "choiceGroup": "a1-07.classroom",
+      "title": "Say where you’re staying",
+      "instruction": "Answer “Where are you staying?” Then ask your teacher the same question",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-07-choice-address",
+        "alt": "A traveller shows a hotel reservation on a phone at a desk."
+      },
+      "options": [
+        "I’m staying at a hotel.",
+        "I’ll be here for three days.",
+        "I’m here on business."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_gate",
+      "kind": "image-choice",
+      "choiceGroup": "a1-07.classroom",
+      "title": "Ask for the gate",
+      "instruction": "Your flight boards at gate five. Ask for directions, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-07-choice-gate",
+        "alt": "A traveller looks around a departures hall with a boarding pass."
+      },
+      "options": [
+        "How long is the flight?",
+        "Where’s gate five?",
+        "Where’s the hotel?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_taxi",
+      "kind": "image-choice",
+      "choiceGroup": "a1-07.classroom",
+      "title": "Ask about a taxi",
+      "instruction": "You’ve landed and need a ride to your hotel. Ask your teacher where to go",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-07-choice-taxi",
+        "alt": "A traveller with a suitcase stands near a row of taxis."
+      },
+      "options": [
+        "Where can I check in?",
+        "Where can I change my seat?",
+        "Where can I get a taxi?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_personal",
       "kind": "questions",
       "title": "Share your travel details",

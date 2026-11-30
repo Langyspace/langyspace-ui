@@ -389,6 +389,120 @@
       "note": "Invert the main clause, not the following reported idea. With did, use a base verb; with had, use a past participle. This creates emphasis, not a different sequence of events."
     },
     {
+      "id": "s_choice_reveal",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Hold back the reveal until it matters",
+      "instruction": "Your audience knows you were looking forward to the ferry. Introduce the unexpected fact after that setup",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-reveal",
+        "alt": "Someone arrives with a suitcase at a quiet ferry terminal."
+      },
+      "options": [
+        "Little did I know that the ferry had been cancelled hours earlier.",
+        "I knew it was cancelled and expected it all along.",
+        "I then explained what I knew to everybody in the queue."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_never",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Use inversion to signal a rare event",
+      "instruction": "The downpour was unlike anything you had seen. Emphasise the surprise, then describe a detail",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-never",
+        "alt": "A traveller stands in sudden heavy rain with a paper map."
+      },
+      "options": [
+        "Never I had seen rain like that.",
+        "I usually saw rain like that, as expected.",
+        "Never had I seen rain like that."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_only",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Make the moment of discovery clear",
+      "instruction": "You discovered the case mix-up when you opened it. Put that moment first, then show what happened next",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-only",
+        "alt": "Someone opens a suitcase with a distinctive scarf inside."
+      },
+      "options": [
+        "By the time I opened the case, I already knew everything.",
+        "Only when I opened it did I realise it wasn’t mine.",
+        "Only I had opened the case before anyone else."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_order",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Set up a plausible expectation",
+      "instruction": "Set up why you thought it was yours. Stop before the reveal and let your teacher guess",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-order",
+        "alt": "A traveller casually picks up a familiar-looking blue case."
+      },
+      "options": [
+        "I picked up what looked like my blue suitcase and headed out.",
+        "I’ll tell you which stranger owned it before anything happened.",
+        "I saw the ending coming and immediately solved it."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Make the near-immediate sequence clear",
+      "instruction": "The train moved almost as soon as you sat. Mark the quick sequence, then add your reaction",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-time",
+        "alt": "A passenger sits down as a train begins to move."
+      },
+      "options": [
+        "The train left much earlier than I expected and I stayed home.",
+        "No sooner had I sat down than the train pulled away.",
+        "No sooner I sat down when yesterday the train had left."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_payoff",
+      "kind": "image-choice",
+      "choiceGroup": "c1-05.classroom",
+      "title": "Resolve the story with a concrete detail",
+      "instruction": "End the story with the detail that explains the mix-up, then tell it from the other person’s perspective",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-05-choice-payoff",
+        "alt": "Two travellers reunite with matching bags at a desk."
+      },
+      "options": [
+        "Then a lot of other things happened somewhere.",
+        "That was when I bought a bag and forgot the story.",
+        "We met at lost property and discovered we’d each taken the other’s bag."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",

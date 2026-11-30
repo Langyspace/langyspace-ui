@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a1-07-choice-passport.webp'
+import choiceImage1 from '../assets/a1-07-choice-purpose.webp'
+import choiceImage2 from '../assets/a1-07-choice-stay.webp'
+import choiceImage3 from '../assets/a1-07-choice-address.webp'
+import choiceImage4 from '../assets/a1-07-choice-gate.webp'
+import choiceImage5 from '../assets/a1-07-choice-taxi.webp'
 import data from './a1-07.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -46,6 +52,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a1-07-choice-passport': choiceImage0,
+    'a1-07-choice-purpose': choiceImage1,
+    'a1-07-choice-stay': choiceImage2,
+    'a1-07-choice-address': choiceImage3,
+    'a1-07-choice-gate': choiceImage4,
+    'a1-07-choice-taxi': choiceImage5,
+
     'a1-07-cover81': i0,
     'a1-07-vocabulary81': i1,
   },

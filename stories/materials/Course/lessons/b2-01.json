@@ -399,6 +399,120 @@
       "note": "Tell the main sequence in past simple. Use past perfect forms to look back from that point; the continuous form highlights activity or duration, not a completed count."
     },
     {
+      "id": "s_choice_phone",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Set the scene before the turning point",
+      "instruction": "You relied on the phone for an hour and it died at the station. Begin the story, then say what you did",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-phone",
+        "alt": "A traveller holds up a phone on a railway platform."
+      },
+      "options": [
+        "I’d been using my phone for directions when it died.",
+        "My phone died before I started using it for directions.",
+        "I’d charged my phone just before it died."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_charge",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Explain the earlier mistake",
+      "instruction": "By the time the battery ran out, the charger was an hour away. Explain the sequence",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-charge",
+        "alt": "An unused charger lies on a kitchen counter."
+      },
+      "options": [
+        "I was leaving the charger there when my phone died.",
+        "I came home to leave the charger after my phone died.",
+        "I realised I’d left the charger at home."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_ask",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Move the story forward",
+      "instruction": "The phone is already dead in this part of the story. Say what you did next, then act out the exchange",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-ask",
+        "alt": "A traveller stops at a terminal information desk."
+      },
+      "options": [
+        "I asked at the desk if there was somewhere to charge it.",
+        "I’d been asking for help all night before I arrived.",
+        "I was thinking about asking for help when I got home."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_delay",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Explain duration before a new event",
+      "instruction": "The wait ended when the bus arrived. Describe it, then tell your teacher how you felt",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-delay",
+        "alt": "A passenger waits on a bench as a bus approaches."
+      },
+      "options": [
+        "I waited an hour after the bus picked me up.",
+        "I’d been waiting for almost an hour when a bus finally turned up.",
+        "The bus had been waiting forty minutes before I stopped."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_help",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Give the scene and then the event",
+      "instruction": "The other passenger helped. Tell the turning point and ask how your teacher would react",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-help",
+        "alt": "A passenger offers a spare cable to another."
+      },
+      "options": [
+        "I offered a cable after my phone had charged.",
+        "A passenger saw me looking for a socket and offered me a cable.",
+        "I’d offered a cable before I’d even noticed my phone was dead."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_end",
+      "kind": "image-choice",
+      "choiceGroup": "b2-01.classroom",
+      "title": "Connect the story to a lesson",
+      "instruction": "You arrived late and changed a habit. End the story, then ask about a habit learned the hard way",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-01-choice-end",
+        "alt": "A traveller arrives safely with a phone and suitcase."
+      },
+      "options": [
+        "I’d brought a spare cable, so I never had a problem.",
+        "I didn’t get there and decided to ignore the issue.",
+        "I got there in the end. Since then, I’ve carried a spare cable."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_gap99",
       "kind": "dialogue",
       "title": "Complete the conversation",

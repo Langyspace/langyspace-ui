@@ -326,6 +326,120 @@
       "note": "Common past forms: go → went, have → had, take → took. After did/didn’t, use the base verb. Be is different: I/he/she was; you/we/they were. Was it busy? — Yes, it was."
     },
     {
+      "id": "s_choice_walk",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "Ask about a completed trip",
+      "instruction": "Ask about the photo from last Saturday, then tell your teacher where you went",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-walk",
+        "alt": "A hiker stops at a lookout point."
+      },
+      "options": [
+        "Where did you go on Saturday?",
+        "Where do you usually go on Saturdays?",
+        "Where are you going on Saturday?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_meal",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "Tell what you did",
+      "instruction": "The photo is from last Friday. Describe it, then ask what your teacher ate that weekend",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-meal",
+        "alt": "Two friends have pizza at a table."
+      },
+      "options": [
+        "We go out for pizza every Friday.",
+        "We went out for pizza last Friday.",
+        "We’re going out for pizza next Friday."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_miss",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "React to disappointing news",
+      "instruction": "Your friend missed the last bus. React and ask for the next part of the story",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-miss",
+        "alt": "Someone watches a departing bus from the stop."
+      },
+      "options": [
+        "That sounds delicious.",
+        "What a good surprise!",
+        "Oh no. What did you do next?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_find",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "Ask a follow-up about good news",
+      "instruction": "Your friend won a race on Sunday. React and ask how they felt",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-find",
+        "alt": "A person holds a small trophy at a running event."
+      },
+      "options": [
+        "That’s great! How did you feel?",
+        "That’s awful. Did you miss it?",
+        "Do you win every day?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "Check an event time",
+      "instruction": "The show was yesterday. Ask when it started, then ask about a real event",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-time",
+        "alt": "A guest arrives outside a theatre after dark."
+      },
+      "options": [
+        "What time does it start tomorrow?",
+        "What time did the show start?",
+        "How often do you go to shows?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_stay",
+      "kind": "image-choice",
+      "choiceGroup": "a2-02.classroom",
+      "title": "Explain a quiet weekend",
+      "instruction": "Your teacher asks what you did when it rained. Reply, then ask back",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-02-choice-stay",
+        "alt": "A woman sits reading at home with rain outside."
+      },
+      "options": [
+        "I went out all weekend.",
+        "I visit friends every Saturday.",
+        "I stayed home and read."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Build your weekend story",

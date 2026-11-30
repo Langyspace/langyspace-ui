@@ -374,6 +374,120 @@
       "note": "Have + past participle points back to the event; the modal expresses your present judgement. A strong grammatical form still needs strong evidence."
     },
     {
+      "id": "s_choice_footprints",
+      "kind": "image-choice",
+      "choiceGroup": "b2-04.classroom",
+      "title": "State what the evidence supports",
+      "instruction": "There are fresh footprints and no camera. Give a strong deduction you can defend",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-04-choice-footprints",
+        "alt": "Wet footprints cross a clean floor."
+      },
+      "options": [
+        "Nobody could have come through here.",
+        "Someone must have entered at exactly eight.",
+        "Someone must have walked through here recently."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_window",
+      "kind": "image-choice",
+      "choiceGroup": "b2-04.classroom",
+      "title": "Suggest a plausible explanation",
+      "instruction": "The window is open and nothing else is disturbed. Suggest one possibility, then another",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-04-choice-window",
+        "alt": "A half-open window and papers scattered across a floor."
+      },
+      "options": [
+        "Someone must have searched my room.",
+        "The wind might have blown the papers off the desk.",
+        "The papers can’t have moved while I was out."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_sealed",
+      "kind": "image-choice",
+      "choiceGroup": "b2-04.classroom",
+      "title": "Rule out an explanation",
+      "instruction": "The original seal is intact and this is the only opening. What can you rule out?",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-04-choice-sealed",
+        "alt": "An adult examines an intact parcel seal."
+      },
+      "options": [
+        "The parcel can’t have been opened here without breaking this seal.",
+        "The parcel must have been opened after it was sealed.",
+        "The seal proves who delivered it."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_clock",
+      "kind": "image-choice",
+      "choiceGroup": "b2-04.classroom",
+      "title": "Ask for stronger evidence",
+      "instruction": "The mug suggests someone was recently there. Ask for a check that could confirm the time",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-04-choice-clock",
+        "alt": "Someone looks at a steaming mug beside a dark monitor."
+      },
+      "options": [
+        "Is there a record of when the room was unlocked?",
+        "Was the person definitely the manager?",
+        "Can you prove they were planning to leave?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_noise",
+      "kind": "image-choice",
+      "choiceGroup": "b2-04.classroom",
+      "title": "Distinguish sound from identification",
+      "instruction": "You heard a bang but didn’t see what caused it. Report it with suitable uncertainty",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-04-choice-noise",
+        "alt": "An adult pauses when a noise comes from a dark corridor."
+      },
+      "options": [
+        "That must have been Nina; I know for certain.",
+        "It could have been the door. I didn’t see what caused it.",
+        "Nobody could have made a sound at all."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_update",
+      "kind": "image-choice",
+      "choiceGroup": "b2-04.classroom",
+      "title": "Revise a theory when evidence changes",
+      "instruction": "The log confirms entry only. Update your teacher and name what’s still open",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-04-choice-update",
+        "alt": "A worker compares a badge entry record with a colleague."
+      },
+      "options": [
+        "We should stick to the first explanation.",
+        "The entry record confirms who moved the bag.",
+        "We know Lee entered. We still don’t know who moved the bag."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "What might have happened here?",

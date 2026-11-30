@@ -96,6 +96,7 @@ export function TrialPreviewLesson({
   introduction,
   vocabulary,
   dialogue,
+  choicePages = [],
   recordings,
   speakingTask,
   freeConversationInstruction,
@@ -141,6 +142,7 @@ export function TrialPreviewLesson({
     ...introductionPages.map((page) => page.id),
     's2',
     's3',
+    ...choicePages.map((page) => page.id),
     ...speakingTaskPages.map((page) => page.id),
     ...(video ? ['s_video_comedy'] : []),
     'free-conversation',
@@ -182,6 +184,7 @@ export function TrialPreviewLesson({
                 />
               ),
             },
+            ...choicePages,
             ...speakingTaskPages,
             ...(video
               ? [

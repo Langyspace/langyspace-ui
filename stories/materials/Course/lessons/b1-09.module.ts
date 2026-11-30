@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b1-09-choice-empty.webp'
+import choiceImage1 from '../assets/b1-09-choice-lock.webp'
+import choiceImage2 from '../assets/b1-09-choice-serial.webp'
+import choiceImage3 from '../assets/b1-09-choice-unsure.webp'
+import choiceImage4 from '../assets/b1-09-choice-where.webp'
+import choiceImage5 from '../assets/b1-09-choice-return.webp'
 import data from './b1-09.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -84,6 +90,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'b1-09-choice-empty': choiceImage0,
+    'b1-09-choice-lock': choiceImage1,
+    'b1-09-choice-serial': choiceImage2,
+    'b1-09-choice-unsure': choiceImage3,
+    'b1-09-choice-where': choiceImage4,
+    'b1-09-choice-return': choiceImage5,
+
     'b1-09-bike-detail163': possibleMatch,
     'b1-09-cover81': w141photo,
     'b1-09-bicycle123': evidence123,

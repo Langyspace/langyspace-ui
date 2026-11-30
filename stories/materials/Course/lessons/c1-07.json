@@ -389,6 +389,120 @@
       "note": "Both clauses refer to the same subject: Having checked the quote, we … = After we checked the quote, we …"
     },
     {
+      "id": "s_choice_team",
+      "kind": "image-choice",
+      "choiceGroup": "c1-07.classroom",
+      "title": "Explain which consultation came first",
+      "instruction": "You’ve finished consulting the team and are preparing to brief the director. Introduce your summary",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-07-choice-team",
+        "alt": "A lead leaves a meeting and prepares a short briefing."
+      },
+      "options": [
+        "Having made the decision, I’ll ask what they need before deciding.",
+        "Talking to the team tomorrow, I outlined their needs yesterday.",
+        "Having talked to the team, I can now outline what we need."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_client",
+      "kind": "image-choice",
+      "choiceGroup": "c1-07.classroom",
+      "title": "Lead with the outcome for the client",
+      "instruction": "The client needs to know whether delivery has changed. Give the relevant outcome first",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-07-choice-client",
+        "alt": "A customer reviews a delivery at a counter."
+      },
+      "options": [
+        "Having checked the shipment, we can confirm the delivery date stays the same.",
+        "The internal meeting took fifty minutes and we used three notebooks.",
+        "Having told the client nothing, we can ignore the delay."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_internal",
+      "kind": "image-choice",
+      "choiceGroup": "c1-07.classroom",
+      "title": "Give the team the next action",
+      "instruction": "The team needs an operational next step. Give it without changing the facts",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-07-choice-internal",
+        "alt": "Two teammates gather around a simple task board."
+      },
+      "options": [
+        "The client has received an email and that’s all you need to know.",
+        "Having found the missing item, we’ll update the stock record before packing.",
+        "Nothing needs checking and everyone can carry on."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_gap",
+      "kind": "image-choice",
+      "choiceGroup": "c1-07.classroom",
+      "title": "State what you are still checking",
+      "instruction": "Two reports disagree on one detail. Brief a colleague with the uncertainty intact",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-07-choice-gap",
+        "alt": "An analyst compares two incomplete charts."
+      },
+      "options": [
+        "The issue must have been caused by the newest employee.",
+        "The reports prove the number is always correct.",
+        "Having compared the reports, we still need to verify the number for May."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_audience",
+      "kind": "image-choice",
+      "choiceGroup": "c1-07.classroom",
+      "title": "Adapt detail while keeping the same fact",
+      "instruction": "The delay is one day. Describe how you’d brief the two audiences and why",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-07-choice-audience",
+        "alt": "An executive and a technician look at a timetable."
+      },
+      "options": [
+        "Tell both the new date; explain the dependency to the team that owns it.",
+        "We can give one audience a different date so it sounds better.",
+        "Read all the logs to everyone before sharing the date."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_decision",
+      "kind": "image-choice",
+      "choiceGroup": "c1-07.classroom",
+      "title": "Make clear where responsibility lies",
+      "instruction": "The team suggests a change and the sponsor decides. Say what happens next",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-07-choice-decision",
+        "alt": "A project lead passes a briefing note across a desk."
+      },
+      "options": [
+        "The team suggested a date, so everyone has approved it.",
+        "Having heard the team’s proposal, I’ll ask the sponsor to make the final decision.",
+        "Having talked to the team, the date definitely went ahead."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",

@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a2-01-choice-office.webp'
+import choiceImage1 from '../assets/a2-01-choice-cycle.webp'
+import choiceImage2 from '../assets/a2-01-choice-cook.webp'
+import choiceImage3 from '../assets/a2-01-choice-read.webp'
+import choiceImage4 from '../assets/a2-01-choice-meet.webp'
+import choiceImage5 from '../assets/a2-01-choice-break.webp'
 import data from './a2-01.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -77,6 +83,15 @@ const prepared: PreparedCourseData = {
       src: a12,
     },
   ],
-  images: { 'a2-01-usually-today81': i0, 'a2-01-vocabulary173': i1 },
+  images: {
+    'a2-01-choice-office': choiceImage0,
+    'a2-01-choice-cycle': choiceImage1,
+    'a2-01-choice-cook': choiceImage2,
+    'a2-01-choice-read': choiceImage3,
+    'a2-01-choice-meet': choiceImage4,
+    'a2-01-choice-break': choiceImage5,
+    'a2-01-usually-today81': i0,
+    'a2-01-vocabulary173': i1,
+  },
 }
 export default prepared

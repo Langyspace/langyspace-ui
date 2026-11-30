@@ -374,6 +374,120 @@
       "note": "At ten locates an activity; by ten sets a completion limit. Future promises may need a condition: I’ll have finished by Friday if the comments arrive on time."
     },
     {
+      "id": "s_choice_friday",
+      "kind": "image-choice",
+      "choiceGroup": "b2-02.classroom",
+      "title": "Say what will be finished by a date",
+      "instruction": "The completed layouts are due before Friday’s review. Make a commitment that gives the team time",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-02-choice-friday",
+        "alt": "A designer moves a task card on a board."
+      },
+      "options": [
+        "By Friday, I’ll have finished the layouts.",
+        "On Friday, I’ll be working on the layouts all day.",
+        "By Friday, I’ll be waiting for the layouts."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_during",
+      "kind": "image-choice",
+      "choiceGroup": "b2-02.classroom",
+      "title": "Say what will be in progress",
+      "instruction": "Testing runs from eleven to two. Tell your colleague what you’ll be doing at noon",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-02-choice-during",
+        "alt": "A tester works at one of several desks."
+      },
+      "options": [
+        "I’ll have finished testing before noon.",
+        "At noon, I’ll have sent the final report.",
+        "At noon, I’ll still be testing."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_depends",
+      "kind": "image-choice",
+      "choiceGroup": "b2-02.classroom",
+      "title": "Describe a dependency",
+      "instruction": "Confirm when you can finish if someone else provides the input, then ask about a fallback",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-02-choice-depends",
+        "alt": "Two coworkers discuss an unfinished board column."
+      },
+      "options": [
+        "I’ll have shipped it whether or not the tests pass.",
+        "The review will have finished before it starts.",
+        "If the test results arrive by Thursday, I’ll have the report ready by Friday."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_handoff",
+      "kind": "image-choice",
+      "choiceGroup": "b2-02.classroom",
+      "title": "Check whether a handover will work",
+      "instruction": "You need the check completed before your shift. Ask for a precise commitment",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-02-choice-handoff",
+        "alt": "A coworker waits with a folder for a shift handover."
+      },
+      "options": [
+        "Will you be checking it after I take over?",
+        "Will you have checked the document before I take over?",
+        "Did you send it to me last week?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_slip",
+      "kind": "image-choice",
+      "choiceGroup": "b2-02.classroom",
+      "title": "Flag a delay and offer a plan",
+      "instruction": "Friday is still the meeting date. Explain the impact and offer a useful partial result",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-02-choice-slip",
+        "alt": "A project worker reviews a timeline that has shifted."
+      },
+      "options": [
+        "I won’t have finished all the tests by Friday, but I can share the results we have.",
+        "I’ll have finished everything yesterday.",
+        "I’ll keep working and let you know eventually."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_avoid",
+      "kind": "image-choice",
+      "choiceGroup": "b2-02.classroom",
+      "title": "Agree on a concrete check-in",
+      "instruction": "Both teams need time to change plans if a dependency slips. Agree when to check and what to confirm",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-02-choice-avoid",
+        "alt": "Two colleagues talk beside a planner."
+      },
+      "options": [
+        "We should meet whenever we feel ready.",
+        "Let’s check in on Thursday to see whether Friday still works.",
+        "We’ll have held the meeting before deciding anything."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Agree on a realistic deadline",

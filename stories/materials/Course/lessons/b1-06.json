@@ -339,6 +339,120 @@
       "note": "The past form in the if-clause describes an imagined present or future, not necessarily a past event. Would usually belongs in the result clause, not the if-clause."
     },
     {
+      "id": "s_choice_commute",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Weigh a longer commute",
+      "instruction": "The new job adds an hour to your commute. Say what that would mean, then ask how long your teacher would travel",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-commute",
+        "alt": "A commuter waits at a train station early in the morning."
+      },
+      "options": [
+        "If the commute were shorter, I’d still spend more time travelling.",
+        "If I take the job yesterday, I would travel.",
+        "If I took the job, I’d spend more time travelling."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_rent",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Say what you would need",
+      "instruction": "The new job would require moving. Name one thing you’d need, then ask what matters to your teacher",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-rent",
+        "alt": "A job candidate looks at a small flat in a city."
+      },
+      "options": [
+        "I moved before I applied.",
+        "If I moved for work, I’d need an affordable flat.",
+        "If I had a flat yesterday, I’ll move."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_remote",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Ask about a hypothetical benefit",
+      "instruction": "Your friend’s new role might allow remote work. Ask what they’d do, then answer the same question",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-remote",
+        "alt": "A worker chooses between a laptop at home and a work bag."
+      },
+      "options": [
+        "What would you do if you could work from home twice a week?",
+        "Did you leave work yesterday?",
+        "Do you already work from home every day?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_offer",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Give advice without claiming the decision",
+      "instruction": "Your friend cares about learning and hasn’t decided. Give advice and ask what else they’d check",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-offer",
+        "alt": "A friend holds a job offer envelope."
+      },
+      "options": [
+        "You’ll definitely regret the offer.",
+        "You have already accepted the job.",
+        "If I were you, I’d ask about the training."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_growth",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Name a condition that would matter",
+      "instruction": "Training quality is your deciding factor. Explain your condition, then ask for your teacher’s",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-growth",
+        "alt": "An employee watches a colleague practise a skill."
+      },
+      "options": [
+        "I’d take it if it offered good training.",
+        "I accepted it before asking about training.",
+        "I’d take it because the training has finished."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_salary",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Consider a trade-off",
+      "instruction": "You’d accept less pay in exchange for better hours. Say so, then ask what your teacher would trade",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-salary",
+        "alt": "A worker looks at a simple pay envelope near a family photo."
+      },
+      "options": [
+        "If the hours were better, I’d consider a lower salary.",
+        "I’ve already decided I have to stay.",
+        "I’ll take any salary as long as I work all weekend."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Help me make a decision",

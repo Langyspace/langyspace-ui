@@ -214,6 +214,116 @@
       "dialogueGroup": "a1-12.model"
     },
     {
+      "id": "s_choice_weather",
+      "kind": "image-choice",
+      "choiceGroup": "a1-12.classroom",
+      "title": "Talk about the weather",
+      "instruction": "Describe the weather, then say if you’d still have the picnic",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-12-choice-weather",
+        "alt": "Rain falls over a picnic area."
+      },
+      "options": ["It’s raining.", "It’s sunny.", "It’s snowing."],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "a1-12.classroom",
+      "title": "Suggest a departure time",
+      "instruction": "You can leave at 9 a.m. Suggest a time to meet, then ask if it works",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-12-choice-time",
+        "alt": "Two friends meet by a bus in the morning."
+      },
+      "options": [
+        "Let’s meet by bus.",
+        "Let’s meet at nine.",
+        "Let’s meet last Saturday."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_museum",
+      "kind": "image-choice",
+      "choiceGroup": "a1-12.classroom",
+      "title": "Suggest an indoor plan",
+      "instruction": "It’s raining. Suggest this indoor place, then ask your teacher for another idea",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-12-choice-museum",
+        "alt": "A visitor steps into a gallery to get out of the rain."
+      },
+      "options": [
+        "Let’s have a picnic.",
+        "Let’s go to the beach.",
+        "Let’s go to the museum."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_train",
+      "kind": "image-choice",
+      "choiceGroup": "a1-12.classroom",
+      "title": "Ask about transport",
+      "instruction": "You want to catch this train. Ask when it leaves, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-12-choice-train",
+        "alt": "A passenger pulls a bag toward a train."
+      },
+      "options": [
+        "What time does the train leave?",
+        "Where can I park the car?",
+        "Is the museum free?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_picnic",
+      "kind": "image-choice",
+      "choiceGroup": "a1-12.classroom",
+      "title": "Make a lunch plan",
+      "instruction": "The sun is out. Suggest a plan for lunch, then say what you’d bring",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-12-choice-picnic",
+        "alt": "Someone opens a picnic basket on a blanket."
+      },
+      "options": [
+        "Let’s go home for lunch.",
+        "Let’s have a picnic.",
+        "Let’s have lunch on the bus."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_change",
+      "kind": "image-choice",
+      "choiceGroup": "a1-12.classroom",
+      "title": "Change the plan",
+      "instruction": "The park is closed. Suggest a change, then choose a new place together",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-12-choice-change",
+        "alt": "Someone with an umbrella looks at a closed gate."
+      },
+      "options": [
+        "Let’s wait inside the park.",
+        "Let’s go before it rains.",
+        "Let’s go somewhere else."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_personal",
       "kind": "questions",
       "title": "Make plans together",

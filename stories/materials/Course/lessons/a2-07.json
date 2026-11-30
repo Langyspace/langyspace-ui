@@ -302,6 +302,120 @@
       "note": "Don’t have to means it is optional; mustn’t means it is not allowed. Ask about obligation with Do you have to …? / Does she have to …?"
     },
     {
+      "id": "s_choice_shoes",
+      "kind": "image-choice",
+      "choiceGroup": "a2-07.classroom",
+      "title": "Explain a house rule",
+      "instruction": "The lease requires shoes off indoors. Explain the rule, then share one rule from home",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-07-choice-shoes",
+        "alt": "Wet shoes sit by the entrance."
+      },
+      "options": [
+        "You don’t have to take your shoes off.",
+        "You have to take your shoes off.",
+        "You mustn’t take your shoes off."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_dishes",
+      "kind": "image-choice",
+      "choiceGroup": "a2-07.classroom",
+      "title": "Explain a shared duty",
+      "instruction": "Everyone is responsible for their own dishes. Tell a new flatmate, then agree when to do them",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-07-choice-dishes",
+        "alt": "Someone washes a plate at a kitchen sink."
+      },
+      "options": [
+        "You mustn’t wash your dishes.",
+        "You don’t have to wash your dishes.",
+        "You have to wash your dishes."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_quiet",
+      "kind": "image-choice",
+      "choiceGroup": "a2-07.classroom",
+      "title": "Explain a prohibition",
+      "instruction": "Your flat has quiet hours after eleven. Explain the rule, then suggest a compromise",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-07-choice-quiet",
+        "alt": "A person turns up a speaker at night."
+      },
+      "options": [
+        "You mustn’t play loud music after eleven.",
+        "You don’t have to turn it down.",
+        "You have to play music after eleven."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_guests",
+      "kind": "image-choice",
+      "choiceGroup": "a2-07.classroom",
+      "title": "Explain what is optional",
+      "instruction": "A visitor for an hour is fine without asking. Explain, then decide how to handle overnight guests",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-07-choice-guests",
+        "alt": "A flatmate opens a door to one visitor."
+      },
+      "options": [
+        "You don’t have to ask every time.",
+        "You have to ask every time.",
+        "You mustn’t bring friends over."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_bin",
+      "kind": "image-choice",
+      "choiceGroup": "a2-07.classroom",
+      "title": "Make a realistic agreement",
+      "instruction": "Taking turns is fair to both flatmates. Propose the first turn, then make an agreement",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-07-choice-bin",
+        "alt": "A full rubbish bag is standing by the front door."
+      },
+      "options": [
+        "Let’s never take it out.",
+        "I’ll take this one out. Can you do it next time?",
+        "You have to do it every day."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_repair",
+      "kind": "image-choice",
+      "choiceGroup": "a2-07.classroom",
+      "title": "Set a boundary politely",
+      "instruction": "Ask for a small change that solves the problem. Then respond as the flatmate",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-07-choice-repair",
+        "alt": "A flatmate frowns at a greasy stove."
+      },
+      "options": [
+        "It was clean all day, so forget it.",
+        "You must buy a new stove.",
+        "Could you wipe the stove after you cook?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Plan a visit with your friends",

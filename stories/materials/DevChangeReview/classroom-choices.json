@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_compare",
+    "title": "Point out the material difference",
+    "instruction": "Name the change visible in the two examples, then ask what it means for users",
+    "image": {
+      "src": "extra-dev-change-review-choice-compare",
+      "alt": "A reviewer compares two sign-up layouts."
+    },
+    "options": [
+      "The new flow asks for fewer details before the account is created.",
+      "It looks different, and that’s all I checked.",
+      "I think the new version changed the password policy."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_ask",
+    "title": "Ask for an explanation without assuming intent",
+    "instruction": "You don’t know why the field is there. Ask a focused question, then answer as the author",
+    "image": {
+      "src": "extra-dev-change-review-choice-ask",
+      "alt": "Two teammates at a screen point to an extra input field."
+    },
+    "options": [
+      "What does the new field help the user do at this step?",
+      "Why did you add a useless field?",
+      "Can we remove the whole form on principle?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_specific",
+    "title": "Leave a review comment someone can act on",
+    "instruction": "Explain what should change and what problem it solves",
+    "image": {
+      "src": "extra-dev-change-review-choice-specific",
+      "alt": "An error indication sits low on a phone-size layout."
+    },
+    "options": [
+      "This doesn’t feel right.",
+      "Could we move the error above the button so it’s visible on small screens?",
+      "You need to make the whole thing better."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_reply",
+    "title": "Respond as the author with a plan",
+    "instruction": "You agree the message is easy to miss. Say what you’ll do and how you’ll verify it",
+    "image": {
+      "src": "extra-dev-change-review-choice-reply",
+      "alt": "A worker adjusts a detail in a product sketch."
+    },
+    "options": [
+      "I’ll rebuild everything before you can see it.",
+      "It looked fine for me, so I’ll close the comment.",
+      "I’ll move the message and retest at a smaller width."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_approve",
+    "title": "Distinguish a blocker from a preference",
+    "instruction": "One issue affects completion and one is aesthetic. Decide what needs to change first",
+    "image": {
+      "src": "extra-dev-change-review-choice-approve",
+      "alt": "Two coworkers discuss different-colour buttons and a missing cue."
+    },
+    "options": [
+      "We must block release because I dislike that shade.",
+      "We should approve because the new screen looks good overall.",
+      "The colour can wait. I’d hold approval until users can see the error."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_check",
+    "title": "Say what would support approval",
+    "instruction": "You need evidence that the previous issue is resolved. State the approval condition",
+    "image": {
+      "src": "extra-dev-change-review-choice-check",
+      "alt": "A reviewer checks a phone beside a laptop after a fix."
+    },
+    "options": [
+      "I’ll approve it if someone says they think it works.",
+      "I’ll approve it once the error stays visible on mobile and the form behaves as expected.",
+      "I won’t approve any future changes to this form."
+    ],
+    "correctIndex": 1
+  }
+]

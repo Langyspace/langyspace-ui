@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a2-10-choice-distance.webp'
+import choiceImage1 from '../assets/a2-10-choice-budget.webp'
+import choiceImage2 from '../assets/a2-10-choice-room.webp'
+import choiceImage3 from '../assets/a2-10-choice-steps.webp'
+import choiceImage4 from '../assets/a2-10-choice-noise.webp'
+import choiceImage5 from '../assets/a2-10-choice-tradeoff.webp'
 import contextual161 from '../assets/a2-10-vocabulary161.webp'
 import data from './a2-10.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -95,6 +101,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a2-10-choice-distance': choiceImage0,
+    'a2-10-choice-budget': choiceImage1,
+    'a2-10-choice-room': choiceImage2,
+    'a2-10-choice-steps': choiceImage3,
+    'a2-10-choice-noise': choiceImage4,
+    'a2-10-choice-tradeoff': choiceImage5,
+
     'a2-10-vocabulary161': contextual161,
     'a2-10-cover81': w141photo,
     'a2-10-vocabulary81': i0,

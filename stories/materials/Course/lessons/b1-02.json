@@ -339,6 +339,120 @@
       "note": "After did/didn’t, use use to without -d. Used to is about the past; it is different from be used to, meaning be accustomed to."
     },
     {
+      "id": "s_choice_cinema",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Compare past and present",
+      "instruction": "The café replaced a cinema. Tell your teacher what changed, then ask about a place they miss",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-cinema",
+        "alt": "A café stands behind an old movie ticket in someone’s hand."
+      },
+      "options": [
+        "There’s still a cinema here.",
+        "There’s going to be a cinema here.",
+        "There used to be a cinema here."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_walk",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Describe a past routine",
+      "instruction": "You walked here daily before moving away. Tell your teacher, then ask about an old routine",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-walk",
+        "alt": "A person stands next to an old route by a canal."
+      },
+      "options": [
+        "I’m getting used to walking here.",
+        "I used to walk here every day.",
+        "I walk here every day now."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_garden",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Describe what didn’t exist before",
+      "instruction": "This was a car park. Describe a change and say whether it improved the neighbourhood",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-garden",
+        "alt": "People sit in a newly created public garden."
+      },
+      "options": [
+        "There didn’t use to be a garden here.",
+        "There used to be a garden here.",
+        "It’s always had a garden."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_shop",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Ask someone about a habit",
+      "instruction": "You want to know whether they came regularly before moving. Ask, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-shop",
+        "alt": "A person holds a paper bread bag outside a bakery."
+      },
+      "options": [
+        "Did you use to shop here?",
+        "Did you used to shop here?",
+        "Did you shop here tomorrow?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_school",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Compare how you travelled",
+      "instruction": "The bus was your old routine. Explain what you do now, then ask about a change in travel",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-school",
+        "alt": "A cyclist passes a stopped bus near a school."
+      },
+      "options": [
+        "I’m used to taking the bus now.",
+        "I used to take the bus, but now I cycle.",
+        "I’ll take the bus for the first time."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_memories",
+      "kind": "image-choice",
+      "choiceGroup": "b1-02.classroom",
+      "title": "Make a follow-up about an old meeting place",
+      "instruction": "The café closed years ago. Ask about the past habit, then tell your teacher a memory",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-02-choice-memories",
+        "alt": "An adult shows a faded photo of friends near a café."
+      },
+      "options": [
+        "What time will you go there tomorrow?",
+        "How much is a coffee there today?",
+        "Who did you use to meet there?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Describe what changed",

@@ -326,6 +326,120 @@
       "note": "For introduces a length of time; since introduces its beginning. For a finished move, use past simple: I moved here in 2023."
     },
     {
+      "id": "s_choice_move",
+      "kind": "image-choice",
+      "choiceGroup": "a2-09.classroom",
+      "title": "Have lived somewhere for a duration",
+      "instruction": "The person still lives here. Say how long, then ask your teacher about their home",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-09-choice-move",
+        "alt": "A person puts a plant in a nearly furnished new flat."
+      },
+      "options": [
+        "I’ve lived here since two years.",
+        "I’ve lived here for two years.",
+        "I lived here two years ago and moved out."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_since",
+      "kind": "image-choice",
+      "choiceGroup": "a2-09.classroom",
+      "title": "Name a starting point",
+      "instruction": "March was the starting point and the job continues. Say when it started",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-09-choice-since",
+        "alt": "A worker steps into a new office."
+      },
+      "options": [
+        "I’ve worked here for March.",
+        "I work here since three years.",
+        "I’ve worked here since March."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_classes",
+      "kind": "image-choice",
+      "choiceGroup": "a2-09.classroom",
+      "title": "Explain what you started",
+      "instruction": "You still play and began last summer. Tell your teacher, then ask about a hobby",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-09-choice-classes",
+        "alt": "A person practices on a guitar."
+      },
+      "options": [
+        "I’ve played guitar since last summer.",
+        "I started today and stopped today.",
+        "I’ve played for last summer."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_seen",
+      "kind": "image-choice",
+      "choiceGroup": "a2-09.classroom",
+      "title": "Say how long you haven’t met",
+      "instruction": "Five years have passed since you last met. Greet your teacher using that time",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-09-choice-seen",
+        "alt": "Two adults greet warmly at a station."
+      },
+      "options": [
+        "We haven’t seen each other since five years.",
+        "We haven’t seen each other for five years.",
+        "We didn’t see each other next year."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_change",
+      "kind": "image-choice",
+      "choiceGroup": "a2-09.classroom",
+      "title": "Ask about something new",
+      "instruction": "Your teacher still has the new bike. Ask how long, then ask why they chose it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-09-choice-change",
+        "alt": "A friend gestures toward a new bicycle."
+      },
+      "options": [
+        "What did you change next year?",
+        "How long did you have it before you bought it?",
+        "How long have you had it?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_job",
+      "kind": "image-choice",
+      "choiceGroup": "a2-09.classroom",
+      "title": "Distinguish still true from finished",
+      "instruction": "The baker started three months ago and still works here. Give the update, then discuss a recent change",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-09-choice-job",
+        "alt": "A baker slides a loaf onto a counter."
+      },
+      "options": [
+        "I’ve worked here for three months.",
+        "I stopped baking three months ago.",
+        "I worked here until last Tuesday."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Tell the story",

@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b2-04-choice-footprints.webp'
+import choiceImage1 from '../assets/b2-04-choice-window.webp'
+import choiceImage2 from '../assets/b2-04-choice-sealed.webp'
+import choiceImage3 from '../assets/b2-04-choice-clock.webp'
+import choiceImage4 from '../assets/b2-04-choice-noise.webp'
+import choiceImage5 from '../assets/b2-04-choice-update.webp'
 import data from './b2-04.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -113,6 +119,15 @@ const prepared: PreparedCourseData = {
       src: a18,
     },
   ],
-  images: { 'b2-04-flat-evidence123': evidence123, 'b2-04-vocabulary173': i0 },
+  images: {
+    'b2-04-choice-footprints': choiceImage0,
+    'b2-04-choice-window': choiceImage1,
+    'b2-04-choice-sealed': choiceImage2,
+    'b2-04-choice-clock': choiceImage3,
+    'b2-04-choice-noise': choiceImage4,
+    'b2-04-choice-update': choiceImage5,
+    'b2-04-flat-evidence123': evidence123,
+    'b2-04-vocabulary173': i0,
+  },
 }
 export default prepared

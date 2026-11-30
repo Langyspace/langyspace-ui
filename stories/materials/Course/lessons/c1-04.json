@@ -389,6 +389,120 @@
       "note": "The past form after I’d rather you refers to a present/future preference here. Would rather is not followed by to. Explain the practical need instead of treating the form as automatically polite."
     },
     {
+      "id": "s_choice_call",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "State a specific boundary",
+      "instruction": "You need a quiet dinner and want to stay reachable in an emergency. State the boundary",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-call",
+        "alt": "Someone looks at a ringing phone over dinner."
+      },
+      "options": [
+        "I’d rather you never called me for any reason.",
+        "I’d rather you didn’t call me during dinner unless it’s urgent.",
+        "You should know when I don’t feel like a call."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_heat",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "Express a preference about someone else’s action",
+      "instruction": "The outside noise kept you awake. Ask your flatmate for a change and explain why",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-heat",
+        "alt": "A flatmate reaches for a window handle at night."
+      },
+      "options": [
+        "I’d rather you leave yesterday.",
+        "I’d rather you keeping it closed.",
+        "I’d rather you kept the window closed tonight."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_work",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "Address two incompatible habits",
+      "instruction": "You share the room and both needs are legitimate. Suggest how to make it work",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-work",
+        "alt": "Two adults share a kitchen table used as a workspace."
+      },
+      "options": [
+        "I’d rather we planned calls and cooking around each other.",
+        "I’d rather work in silence all week regardless.",
+        "I’d rather you never cooked again."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_reason",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "Give a neutral reason for a request",
+      "instruction": "The topic is personal and the café is busy. Make the request without judging the people nearby",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-reason",
+        "alt": "Someone handles papers at a busy café table."
+      },
+      "options": [
+        "I’d rather talk elsewhere because everyone is trying to listen.",
+        "I’d rather talk somewhere private. We’ll be discussing personal details.",
+        "I’d rather not tell you anything it’s important to know."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_response",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "Ask what arrangement would work for both",
+      "instruction": "One person needs fresh air and the other needs quiet overnight. Offer a compromise",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-response",
+        "alt": "Two flatmates discuss shared space near a window."
+      },
+      "options": [
+        "Would it help if we opened it before ten and closed it at bedtime?",
+        "I want my way, and we’ll discuss your concerns later.",
+        "It seems obvious what we should do."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_review",
+      "kind": "image-choice",
+      "choiceGroup": "c1-04.classroom",
+      "title": "Check that the agreement is understood",
+      "instruction": "You agreed to a weekday trial. Confirm the scope and review date, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-04-choice-review",
+        "alt": "Someone gestures at a simple weekly schedule."
+      },
+      "options": [
+        "We both agree that this can never change.",
+        "I’ll assume you’ll remember what I meant.",
+        "So we’ll use this arrangement on weekdays and revisit it on Sunday?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",

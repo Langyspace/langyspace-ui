@@ -1,3 +1,9 @@
+import {
+  classroomChoiceSlides,
+  insertClassroomChoicesAfter,
+} from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
+import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import exerciseHeadings from '../shared/exerciseHeadings.json'
 import { ThemeProvider } from 'styled-components'
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
@@ -27,7 +33,17 @@ import practice from './DevInterviews131.practice.json'
 import video from './DevInterviews131.video.json'
 import cover from './assets/cover131.webp'
 
-export const devInterviewPageIds = [
+const choiceImages = import.meta.glob(
+  './assets/extra-dev-interviews-choice-*.webp',
+  {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  },
+) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+
+const basePageIds = [
   'cover',
   'vocabulary',
   'guided',
@@ -43,6 +59,12 @@ export const devInterviewPageIds = [
   'free-conversation',
   'homework',
 ] as const
+export const devInterviewPageIds = insertClassroomChoicesAfter<string>(
+  basePageIds,
+  choicePages.map((page) => page.id),
+  'grammar',
+  (id) => id,
+)
 
 export function DevInterviews131Lesson({
   initialPageId,
@@ -270,7 +292,12 @@ export function DevInterviews131Lesson({
         label="B1 / B2 · Developer English · Interviews"
         pageId={pageId}
         onPageChange={setPageId}
-        pages={pages}
+        pages={insertClassroomChoicesAfter<SlideDeckPage>(
+          pages,
+          choicePages,
+          'grammar',
+          (page) => page.id,
+        )}
         overlay={
           <LessonNotes
             storageKey={'langy-notes:' + source.materialKey}

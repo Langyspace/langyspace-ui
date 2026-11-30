@@ -148,12 +148,12 @@
       "kind": "image-choice",
       "choiceGroup": "feelings",
       "title": "Choose how Tom feels",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Choose a sentence. Then ask your teacher if they’re tired today",
       "minutes": 0.5,
       "eyebrow": "Warm-up · How do you feel?",
       "image": {
-        "src": "scene-tired-tom",
-        "alt": "A tired person yawning"
+        "src": "a1-01-choice-tired",
+        "alt": "Tom yawns at a kitchen table."
       },
       "options": ["He’s tired.", "He’s cold.", "He’s happy."],
       "correctIndex": 0
@@ -163,12 +163,12 @@
       "kind": "image-choice",
       "choiceGroup": "feelings",
       "title": "Choose how Julia feels",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Choose a sentence. Then say how you feel on cold mornings",
       "minutes": 0.5,
       "eyebrow": "Warm-up · How do you feel?",
       "image": {
-        "src": "scene-cold-julia",
-        "alt": "Julia wearing warm clothes because she is cold"
+        "src": "a1-01-choice-cold",
+        "alt": "Julia hugs herself at a snowy bus stop."
       },
       "options": ["She’s hungry.", "She’s cold.", "She’s happy."],
       "correctIndex": 1
@@ -178,12 +178,12 @@
       "kind": "image-choice",
       "choiceGroup": "feelings",
       "title": "Choose how Josh feels",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Choose a sentence. Then ask Josh how he feels",
       "minutes": 0.5,
       "eyebrow": "Warm-up · How do you feel?",
       "image": {
-        "src": "scene-sad-josh",
-        "alt": "Josh looking sad"
+        "src": "a1-01-choice-sad",
+        "alt": "Josh sits with his shoulders down and a tear on his cheek."
       },
       "options": ["He’s happy.", "He’s tired.", "He’s sad."],
       "correctIndex": 2
@@ -193,12 +193,12 @@
       "kind": "image-choice",
       "choiceGroup": "feelings",
       "title": "Choose how Mia feels",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Choose a sentence. Then tell your teacher what makes you happy",
       "minutes": 0.5,
       "eyebrow": "Warm-up · How do you feel?",
       "image": {
-        "src": "scene-happy-mia",
-        "alt": "A smiling person celebrating"
+        "src": "a1-01-choice-happy",
+        "alt": "Mia smiles as she holds a small wrapped present."
       },
       "options": ["She’s happy.", "She’s cold.", "She’s tired."],
       "correctIndex": 0
@@ -208,12 +208,12 @@
       "kind": "image-choice",
       "choiceGroup": "feelings",
       "title": "Choose how Ana feels",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Choose a sentence. Then ask your teacher if they’re hungry",
       "minutes": 0.5,
       "eyebrow": "Warm-up · How do you feel?",
       "image": {
-        "src": "scene-hungry-ana",
-        "alt": "Ana looking at food because she is hungry"
+        "src": "a1-01-choice-hungry",
+        "alt": "Ana looks at a sandwich with a hand on her stomach."
       },
       "options": ["She’s cold.", "She’s hungry.", "She’s angry."],
       "correctIndex": 1
@@ -223,12 +223,12 @@
       "kind": "image-choice",
       "choiceGroup": "feelings",
       "title": "Choose how Leo feels",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Choose a sentence. Then tell your teacher what you do when you’re angry",
       "minutes": 0.5,
       "eyebrow": "Warm-up · How do you feel?",
       "image": {
-        "src": "scene-angry-leo",
-        "alt": "Leo looking angry"
+        "src": "a1-01-choice-angry",
+        "alt": "Leo frowns with folded arms beside a fallen ice cream cone."
       },
       "options": ["He’s hungry.", "He’s sad.", "He’s angry."],
       "correctIndex": 2
@@ -310,12 +310,12 @@
       "kind": "image-choice",
       "choiceGroup": "countries",
       "title": "Choose where Ana is from",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Use the flag to answer. Then ask your teacher where they’re from",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Where are you from?",
       "image": {
-        "src": "scene-brazil-ana107",
-        "alt": "Ana wearing a Brazilian football jersey"
+        "src": "a1-01-choice-brazil",
+        "alt": "Ana stands by a coastal bay with Sugarloaf Mountain behind her."
       },
       "imageBadge": {
         "src": "flag-br",
@@ -333,12 +333,12 @@
       "kind": "image-choice",
       "choiceGroup": "countries",
       "title": "Choose where Jiwoo is from",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Use the flag to answer. Then introduce Jiwoo to your teacher",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Where are you from?",
       "image": {
-        "src": "scene-korea-jiwoo",
-        "alt": "Jiwoo wearing a Korean hanbok"
+        "src": "a1-01-choice-korea",
+        "alt": "Jiwoo stands in front of a palace gate."
       },
       "imageBadge": {
         "src": "flag-kr",
@@ -356,12 +356,12 @@
       "kind": "image-choice",
       "choiceGroup": "countries",
       "title": "Choose where Hiro is from",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Use the flag to answer. Then ask Hiro where he’s from",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Where are you from?",
       "image": {
-        "src": "scene-japan-hiro",
-        "alt": "Hiro wearing a Japanese kimono and haori"
+        "src": "a1-01-choice-japan",
+        "alt": "Hiro stands on a path with Mount Fuji in the distance."
       },
       "imageBadge": {
         "src": "flag-jp",
@@ -379,12 +379,12 @@
       "kind": "image-choice",
       "choiceGroup": "countries",
       "title": "Choose where Lukas is from",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Use the flag to answer. Then introduce Lukas to your teacher",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Where are you from?",
       "image": {
-        "src": "scene-germany-lukas",
-        "alt": "Lukas wearing Bavarian traditional clothing"
+        "src": "a1-01-choice-germany",
+        "alt": "Lukas stands in a street with a half-timbered house behind him."
       },
       "imageBadge": {
         "src": "flag-de",
@@ -402,12 +402,12 @@
       "kind": "image-choice",
       "choiceGroup": "countries",
       "title": "Choose where Chloé is from",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Use the flag to answer. Then say where Chloé is from and where you’re from",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Where are you from?",
       "image": {
-        "src": "scene-france-chloe",
-        "alt": "Chloé wearing Breton stripes and a beret"
+        "src": "a1-01-choice-france",
+        "alt": "Chloé smiles with the Eiffel Tower in the distance."
       },
       "imageBadge": {
         "src": "flag-fr",
@@ -425,12 +425,12 @@
       "kind": "image-choice",
       "choiceGroup": "countries",
       "title": "Choose where Jake is from",
-      "instruction": "Look at the picture and choose the correct answer",
+      "instruction": "Use the flag to answer. Then say hello to Jake and introduce yourself",
       "minutes": 0.5,
       "eyebrow": "Warm-up · Where are you from?",
       "image": {
-        "src": "scene-usa-jake",
-        "alt": "Jake wearing Western clothing and a cowboy hat"
+        "src": "a1-01-choice-usa",
+        "alt": "Jake stands by a harbour with the Statue of Liberty behind him."
       },
       "imageBadge": {
         "src": "flag-us",

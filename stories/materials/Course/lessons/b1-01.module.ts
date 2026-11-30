@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b1-01-choice-bread.webp'
+import choiceImage1 from '../assets/b1-01-choice-shelves.webp'
+import choiceImage2 from '../assets/b1-01-choice-cycle.webp'
+import choiceImage3 from '../assets/b1-01-choice-book.webp'
+import choiceImage4 from '../assets/b1-01-choice-count.webp'
+import choiceImage5 from '../assets/b1-01-choice-question.webp'
 import data from './b1-01.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -109,6 +115,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'b1-01-choice-bread': choiceImage0,
+    'b1-01-choice-shelves': choiceImage1,
+    'b1-01-choice-cycle': choiceImage2,
+    'b1-01-choice-book': choiceImage3,
+    'b1-01-choice-count': choiceImage4,
+    'b1-01-choice-question': choiceImage5,
+
     'b1-01-vocabulary173': i0,
   },
 }

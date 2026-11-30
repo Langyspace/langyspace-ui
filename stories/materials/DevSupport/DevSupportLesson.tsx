@@ -1,3 +1,9 @@
+import {
+  classroomChoiceSlides,
+  insertClassroomChoicesAfter,
+} from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
+import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import { useEffect, type ReactNode } from 'react'
 import { ThemeProvider } from 'styled-components'
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
@@ -29,7 +35,17 @@ import source from './content.json'
 import cover from './assets/cover.webp'
 
 const key = 'extra-dev-support'
-export const devSupportPageIds = [
+const choiceImages = import.meta.glob(
+  './assets/extra-dev-support-choice-*.webp',
+  {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  },
+) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+
+const basePageIds = [
   'cover',
   'vocabulary',
   'triage',
@@ -44,6 +60,12 @@ export const devSupportPageIds = [
   'free-conversation',
   'homework',
 ] as const
+export const devSupportPageIds = insertClassroomChoicesAfter<string>(
+  basePageIds,
+  choicePages.map((page) => page.id),
+  'guided',
+  (id) => id,
+)
 
 function oral(
   title: string,
@@ -303,7 +325,12 @@ export function DevSupportLesson({
           speech.stop()
           setPageId(next)
         }}
-        pages={pages}
+        pages={insertClassroomChoicesAfter<SlideDeckPage>(
+          pages,
+          choicePages,
+          'guided',
+          (page) => page.id,
+        )}
         overlay={
           <LessonNotes
             storageKey={'langy-notes:' + key}

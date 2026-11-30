@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a2-12-choice-invite.webp'
+import choiceImage1 from '../assets/a2-12-choice-time.webp'
+import choiceImage2 from '../assets/a2-12-choice-offer.webp'
+import choiceImage3 from '../assets/a2-12-choice-include.webp'
+import choiceImage4 from '../assets/a2-12-choice-decline.webp'
+import choiceImage5 from '../assets/a2-12-choice-confirm.webp'
 import contextual161 from '../assets/a2-12-vocabulary161.webp'
 import data from './a2-12.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -98,6 +104,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a2-12-choice-invite': choiceImage0,
+    'a2-12-choice-time': choiceImage1,
+    'a2-12-choice-offer': choiceImage2,
+    'a2-12-choice-include': choiceImage3,
+    'a2-12-choice-decline': choiceImage4,
+    'a2-12-choice-confirm': choiceImage5,
+
     'a2-12-vocabulary161': contextual161,
     'a2-12-vocabulary81': i0,
   },

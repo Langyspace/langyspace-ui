@@ -76,7 +76,9 @@ it('restores six image checks with an image-only sequence and retry until the co
   const first = within(
     container.querySelector('[data-slide-id="s_visual1"]') as HTMLElement,
   )
-  expect(first.getByRole('img')).toHaveAccessibleName('A tired person yawning')
+  expect(first.getByRole('img')).toHaveAccessibleName(
+    'Tom yawns at a kitchen table.',
+  )
   expect(first.getByText('1/6')).toBeVisible()
   const wrong = first.getByRole('button', { name: /cold/ })
   fireEvent.click(wrong)

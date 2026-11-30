@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b1-11-choice-dancing.webp'
+import choiceImage1 from '../assets/b1-11-choice-jacket.webp'
+import choiceImage2 from '../assets/b1-11-choice-bag.webp'
+import choiceImage3 from '../assets/b1-11-choice-call.webp'
+import choiceImage4 from '../assets/b1-11-choice-gift.webp'
+import choiceImage5 from '../assets/b1-11-choice-introduce.webp'
 import contextual161 from '../assets/b1-11-vocabulary161.webp'
 import data from './b1-11.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -99,6 +105,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'b1-11-choice-dancing': choiceImage0,
+    'b1-11-choice-jacket': choiceImage1,
+    'b1-11-choice-bag': choiceImage2,
+    'b1-11-choice-call': choiceImage3,
+    'b1-11-choice-gift': choiceImage4,
+    'b1-11-choice-introduce': choiceImage5,
+
     'b1-11-vocabulary161': contextual161,
     'b1-11-vocabulary81': i0,
     'b1-11-scene160': scene160,

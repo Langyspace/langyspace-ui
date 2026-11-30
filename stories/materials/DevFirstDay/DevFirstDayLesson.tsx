@@ -1,3 +1,9 @@
+import {
+  classroomChoiceSlides,
+  insertClassroomChoicesAfter,
+} from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
+import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import exerciseHeadings from '../shared/exerciseHeadings.json'
 import { voiceMessageTranscriptLabels } from '../shared/voiceMessageLabels'
 import { ThemeProvider } from 'styled-components'
@@ -45,7 +51,17 @@ const voiceLabels = {
   questions: 'Your reply',
   conversation: 'Conversation with Kim',
 }
-export const devPageIds = [
+const choiceImages = import.meta.glob(
+  './assets/extra-dev-first-day-choice-*.webp',
+  {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  },
+) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+
+const basePageIds = [
   'cover',
   'toolkit',
   'team-call',
@@ -59,6 +75,13 @@ export const devPageIds = [
   'free-conversation',
   'homework',
 ] as const
+export const devPageIds = insertClassroomChoicesAfter<string>(
+  basePageIds,
+  choicePages.map((page) => page.id),
+  'team-call',
+  (id) => id,
+)
+
 export function DevFirstDayLesson({
   initialPageId,
 }: {
@@ -298,7 +321,12 @@ export function DevFirstDayLesson({
         label="B1 · Developer English · First day"
         pageId={pageId}
         onPageChange={setPageId}
-        pages={pages}
+        pages={insertClassroomChoicesAfter<SlideDeckPage>(
+          pages,
+          choicePages,
+          'team-call',
+          (page) => page.id,
+        )}
         overlay={
           <LessonNotes
             storageKey={'langy-notes:' + source.materialKey}

@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a1-08-choice-key.webp'
+import choiceImage1 from '../assets/a1-08-choice-shower.webp'
+import choiceImage2 from '../assets/a1-08-choice-towels.webp'
+import choiceImage3 from '../assets/a1-08-choice-noise.webp'
+import choiceImage4 from '../assets/a1-08-choice-checkout.webp'
+import choiceImage5 from '../assets/a1-08-choice-wifi.webp'
 import data from './a1-08.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -53,6 +59,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a1-08-choice-key': choiceImage0,
+    'a1-08-choice-shower': choiceImage1,
+    'a1-08-choice-towels': choiceImage2,
+    'a1-08-choice-noise': choiceImage3,
+    'a1-08-choice-checkout': choiceImage4,
+    'a1-08-choice-wifi': choiceImage5,
+
     'a1-08-scene161': scene161,
     'a1-08-hotel-problems123': evidence123,
     'a1-08-vocabulary173': i0,

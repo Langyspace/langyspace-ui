@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_breakdown",
+    "title": "React to a travel problem",
+    "instruction": "Your friend says the car broke down on the way. React and ask for the next part",
+    "image": {
+      "src": "trial-b1-choice-breakdown",
+      "alt": "Two travellers are parked beside a car with an open bonnet."
+    },
+    "options": [
+      "Was the beach crowded?",
+      "That’s great. When did you book it?",
+      "Oh no. What did you do next?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_wrong",
+    "title": "Ask about the turning point",
+    "instruction": "Your friend got on the wrong train. Ask how they found out, then share a story",
+    "image": {
+      "src": "trial-b1-choice-wrong",
+      "alt": "Someone looks at a train disappearing down the tracks."
+    },
+    "options": [
+      "When did you realise you were on the wrong train?",
+      "What will your next holiday be like?",
+      "Do you enjoy the journey every day?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_help",
+    "title": "Ask how someone helped",
+    "instruction": "Your friend says a stranger helped them. Ask how, then say what you’d have done",
+    "image": {
+      "src": "trial-b1-choice-help",
+      "alt": "A local points to a map with a traveller."
+    },
+    "options": [
+      "Which local shops did you avoid?",
+      "What did the person do to help you?",
+      "How long had you been at home?"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_rain",
+    "title": "Explain what you did instead",
+    "instruction": "You changed your plan when it rained. Say what you did and ask about a similar time",
+    "image": {
+      "src": "trial-b1-choice-rain",
+      "alt": "Rain falls outside a small café with a traveller inside."
+    },
+    "options": [
+      "It started raining after we’d been swimming all day.",
+      "It started raining, so we waited in a café.",
+      "It didn’t rain while we were away."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_lesson",
+    "title": "Ask what your friend learned",
+    "instruction": "Your friend missed a flight last year. Ask about next time, then offer your own advice",
+    "image": {
+      "src": "trial-b1-choice-lesson",
+      "alt": "A traveller checks their luggage before leaving home."
+    },
+    "options": [
+      "Did you leave work at six today?",
+      "Are you angry with me?",
+      "What would you do differently next time?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_memory",
+    "title": "Tell a short ending",
+    "instruction": "The journey was difficult and you loved the destination. Tell the ending, then swap stories",
+    "image": {
+      "src": "trial-b1-choice-memory",
+      "alt": "Two tired travellers smile beside a lake at sunset."
+    },
+    "options": [
+      "We arrived late, but the view made it worth it.",
+      "It turned out to be the worst part of the trip.",
+      "We got there before we left."
+    ],
+    "correctIndex": 0
+  }
+]

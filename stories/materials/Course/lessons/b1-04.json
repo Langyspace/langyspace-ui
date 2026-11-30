@@ -315,6 +315,120 @@
       "note": "These modals express deduction here, not obligation or permission. They have no -s ending and take a base verb without to."
     },
     {
+      "id": "s_choice_label",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Make a strong deduction",
+      "instruction": "The clipped ID belongs to Maya. Say whose bag it probably is, then decide how to check",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-label",
+        "alt": "An adult looks at an ID card clipped to a bag."
+      },
+      "options": [
+        "It must be Maya’s bag.",
+        "It can’t be Maya’s bag.",
+        "Maya must have bought it today."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_colour",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Leave room for uncertainty",
+      "instruction": "You know the colour but have no other clue. Explain what the evidence supports",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-colour",
+        "alt": "Two similar blue backpacks are side by side."
+      },
+      "options": [
+        "It might be his; his bag is blue.",
+        "It’s definitely his.",
+        "It can’t be his; it’s blue."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_key",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Rule out an option",
+      "instruction": "You always use a green tag. Explain why this one isn’t yours, then suggest another check",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-key",
+        "alt": "A soft bag by a desk has a bright red tag."
+      },
+      "options": [
+        "This must be my bag.",
+        "I bought this bag yesterday.",
+        "It can’t be mine; mine has a green tag."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_near",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Ask the owner a checking question",
+      "instruction": "You’re checking whether the coat is theirs. Ask without accusing anyone",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-near",
+        "alt": "A person is standing by an unattended coat."
+      },
+      "options": [
+        "Why did you take my coat?",
+        "Did you leave a grey coat by the door?",
+        "Are you sure it’s my coat?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_match",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Avoid assuming from location",
+      "instruction": "The chair is the only clue. Give a cautious deduction, then say what would make you more certain",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-match",
+        "alt": "An umbrella is leaning near a friend’s chair."
+      },
+      "options": [
+        "It must be theirs because I know the owner.",
+        "It can’t belong to anybody.",
+        "It could be theirs. It was by their chair."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_found",
+      "kind": "image-choice",
+      "choiceGroup": "b1-04.classroom",
+      "title": "Suggest the next check",
+      "instruction": "The two tags look different. Suggest a check that can confirm whose bag it is",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-04-choice-found",
+        "alt": "Someone compares two luggage tags on a counter."
+      },
+      "options": [
+        "Two tags prove that the bag is yours.",
+        "Shall we check the tag numbers with reception?",
+        "I’m sure I know who left them here."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Find the owner",

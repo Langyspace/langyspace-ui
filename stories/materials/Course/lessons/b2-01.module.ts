@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b2-01-choice-phone.webp'
+import choiceImage1 from '../assets/b2-01-choice-charge.webp'
+import choiceImage2 from '../assets/b2-01-choice-ask.webp'
+import choiceImage3 from '../assets/b2-01-choice-delay.webp'
+import choiceImage4 from '../assets/b2-01-choice-help.webp'
+import choiceImage5 from '../assets/b2-01-choice-end.webp'
 import contextual161 from '../assets/b2-01-vocabulary161.webp'
 import data from './b2-01.json'
 import type { PreparedCourseData } from '../Course.types'
@@ -104,6 +110,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'b2-01-choice-phone': choiceImage0,
+    'b2-01-choice-charge': choiceImage1,
+    'b2-01-choice-ask': choiceImage2,
+    'b2-01-choice-delay': choiceImage3,
+    'b2-01-choice-help': choiceImage4,
+    'b2-01-choice-end': choiceImage5,
+
     'b2-01-vocabulary161': contextual161,
     'b2-01-vocabulary81': i0,
   },

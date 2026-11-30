@@ -1,3 +1,5 @@
+import { classroomChoiceSlides } from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
 import { useEffect, useState } from 'react'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
@@ -8,6 +10,13 @@ import afterHoursImage from './assets/scene-after-hours163.png'
 import content from './TrialB2.content.json'
 import recordings from './TrialB2.recordings'
 import video from './TrialB2.video.json'
+
+const choiceImages = import.meta.glob('./assets/trial-b2-choice-*.webp', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
 
 const images = import.meta.glob('./assets/scene-*71.webp', {
   eager: true,
@@ -68,6 +77,7 @@ function Vocabulary({ active }: { active: boolean }) {
 export function TrialB2Lesson({ initialPageId }: TrialB2LessonProps) {
   return (
     <TrialPreviewLesson
+      choicePages={choicePages}
       initialPageId={initialPageId}
       materialKey="trial-b2"
       storageKey="Langy Trial B2 Work and life"

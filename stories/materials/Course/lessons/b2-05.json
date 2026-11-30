@@ -374,6 +374,120 @@
       "note": "Needn’t have tells us the action happened. Didn’t need to does not by itself say whether it happened: we can add but we did or so we waited."
     },
     {
+      "id": "s_choice_paid",
+      "kind": "image-choice",
+      "choiceGroup": "b2-05.classroom",
+      "title": "Describe an unnecessary payment",
+      "instruction": "You paid before learning entry was free. Explain what happened and why it mattered",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-05-choice-paid",
+        "alt": "A person holds a receipt beside an open museum entrance."
+      },
+      "options": [
+        "We needn’t have paid for entry.",
+        "We didn’t need to pay, so we didn’t.",
+        "We had to pay or we couldn’t enter."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_unpaid",
+      "kind": "image-choice",
+      "choiceGroup": "b2-05.classroom",
+      "title": "Describe an avoided cost",
+      "instruction": "You saw it was free before paying. Tell your teacher, then ask about a similar experience",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-05-choice-unpaid",
+        "alt": "A visitor puts their wallet away at an open gate."
+      },
+      "options": [
+        "I paid extra to be let in.",
+        "I didn’t need to buy a ticket, so I didn’t.",
+        "I needn’t have bought a ticket and I kept the receipt."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_duplicate",
+      "kind": "image-choice",
+      "choiceGroup": "b2-05.classroom",
+      "title": "Ask for a specific correction",
+      "instruction": "The first charge is valid and the second repeats it. Ask for a proportionate correction",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-05-choice-duplicate",
+        "alt": "A customer lays two matching receipts on a counter."
+      },
+      "options": [
+        "Could you cancel every charge I’ve ever made?",
+        "Could you explain why I haven’t paid yet?",
+        "Could you refund the duplicate charge, please?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_proof",
+      "kind": "image-choice",
+      "choiceGroup": "b2-05.classroom",
+      "title": "Ask for the right evidence",
+      "instruction": "You’re staff and need to confirm the duplicate. Ask for only what you need",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-05-choice-proof",
+        "alt": "A staff member examines a payment slip."
+      },
+      "options": [
+        "Could you give me a receipt for everything you bought this year?",
+        "Could you show me both payments so I can check the duplicate?",
+        "Could you confirm you never paid?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_inclusive",
+      "kind": "image-choice",
+      "choiceGroup": "b2-05.classroom",
+      "title": "Explain what you learned later",
+      "instruction": "You made a separate payment before seeing it was included. State the issue, then ask what the hotel can do",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-05-choice-inclusive",
+        "alt": "A guest points at breakfast and their payment receipt."
+      },
+      "options": [
+        "Breakfast was included. We needn’t have paid for it separately.",
+        "We never paid for breakfast at all.",
+        "Breakfast was compulsory and charged at every hotel."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_credit",
+      "kind": "image-choice",
+      "choiceGroup": "b2-05.classroom",
+      "title": "Negotiate a fallback",
+      "instruction": "The refund needs a day to process. Ask for something useful before you leave and check the timing",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-05-choice-credit",
+        "alt": "A customer talks to a worker across a counter."
+      },
+      "options": [
+        "If a card refund isn’t possible today, I need it paid in cash immediately.",
+        "I’ll ignore it even though I’m leaving today.",
+        "If you can’t refund it today, could you email me the refund confirmation?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Check what was included",

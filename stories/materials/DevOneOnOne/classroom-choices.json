@@ -1,0 +1,92 @@
+[
+  {
+    "id": "s_choice_progress",
+    "title": "Describe a concrete contribution",
+    "instruction": "Use one contribution and its effect to open the discussion",
+    "image": {
+      "src": "extra-dev-one-on-one-choice-progress",
+      "alt": "An employee points to an example they completed."
+    },
+    "options": [
+      "Nobody did anything except me.",
+      "I did a lot, but I won’t give an example.",
+      "I simplified the first step, so customers can now start the form with fewer fields."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_blocker",
+    "title": "Name support you actually need",
+    "instruction": "You’re blocked on review. Ask your manager for specific support with timing",
+    "image": {
+      "src": "extra-dev-one-on-one-choice-blocker",
+      "alt": "An employee and manager look at a stuck task on a board."
+    },
+    "options": [
+      "There’s nothing you can do, so let’s stop discussing it.",
+      "Could you take over all of my tasks indefinitely?",
+      "Could you help me get a reviewer for the first draft this week?"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "s_choice_feedback",
+    "title": "Ask for a useful example",
+    "instruction": "The feedback was “make updates clearer”. Ask for an example, then choose a small change",
+    "image": {
+      "src": "extra-dev-one-on-one-choice-feedback",
+      "alt": "A manager gives feedback across a small table."
+    },
+    "options": [
+      "Can you give me an example of an update that needed more detail?",
+      "Should I stop giving updates completely?",
+      "Could you just tell me that everything is fine?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_upward",
+    "title": "Give your manager feedback with a request",
+    "instruction": "Explain the impact and ask for a concrete change in how priorities are set",
+    "image": {
+      "src": "extra-dev-one-on-one-choice-upward",
+      "alt": "An employee looks at three competing items on a board."
+    },
+    "options": [
+      "You never manage anything well.",
+      "It’s hard to prioritise when tasks arrive together. Could we agree which one comes first?",
+      "I’ll work on all of them at once and hope it’s fine."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "s_choice_goal",
+    "title": "Choose a measurable next step",
+    "instruction": "Agree on a change you can check at the next one-on-one and say how you’ll judge it",
+    "image": {
+      "src": "extra-dev-one-on-one-choice-goal",
+      "alt": "A worker plans a first check-in with a manager."
+    },
+    "options": [
+      "I’ll send a short written update every Friday for the next month.",
+      "I’ll get better at communication somehow.",
+      "I’ll ask you to write all my updates."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "s_choice_recap",
+    "title": "Summarise both people’s commitments",
+    "instruction": "Each person agreed to do something. Confirm both actions, then say when to revisit them",
+    "image": {
+      "src": "extra-dev-one-on-one-choice-recap",
+      "alt": "Two coworkers close their notebooks after an agreement."
+    },
+    "options": [
+      "We’ve talked. There’s nothing to follow up.",
+      "I’ll send the Friday updates, and you’ll give feedback at our next check-in.",
+      "I’ll do my part, so you don’t need to remember yours."
+    ],
+    "correctIndex": 1
+  }
+]

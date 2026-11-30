@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/b2-09-choice-lock.webp'
+import choiceImage1 from '../assets/b2-09-choice-remind.webp'
+import choiceImage2 from '../assets/b2-09-choice-send.webp'
+import choiceImage3 from '../assets/b2-09-choice-lights.webp'
+import choiceImage4 from '../assets/b2-09-choice-keys.webp'
+import choiceImage5 from '../assets/b2-09-choice-backup.webp'
 import data from './b2-09.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -128,6 +134,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'b2-09-choice-lock': choiceImage0,
+    'b2-09-choice-remind': choiceImage1,
+    'b2-09-choice-send': choiceImage2,
+    'b2-09-choice-lights': choiceImage3,
+    'b2-09-choice-keys': choiceImage4,
+    'b2-09-choice-backup': choiceImage5,
+
     'b2-09-scene163': scene163,
     'b2-09-vocabulary173': i0,
   },

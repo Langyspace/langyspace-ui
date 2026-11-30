@@ -1,3 +1,9 @@
+import {
+  classroomChoiceSlides,
+  insertClassroomChoicesAfter,
+} from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
+import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import guidedInstructions from '../shared/guidedConversationInstructions.json'
 import exerciseHeadings from '../shared/exerciseHeadings.json'
 import { voiceMessageTranscriptLabels } from '../shared/voiceMessageLabels'
@@ -35,7 +41,17 @@ import type {
   DevStudyReferenceProps,
 } from './DevStudy131.types'
 
-export const devStudyPageIds = [
+const choiceImages = import.meta.glob(
+  './assets/extra-dev-study-choice-*.webp',
+  {
+    eager: true,
+    query: '?url',
+    import: 'default',
+  },
+) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+
+const basePageIds = [
   'cover',
   'vocabulary',
   'study-week',
@@ -51,6 +67,12 @@ export const devStudyPageIds = [
   'free-conversation',
   'homework',
 ] as const
+export const devStudyPageIds = insertClassroomChoicesAfter<string>(
+  basePageIds,
+  choicePages.map((page) => page.id),
+  'guided',
+  (id) => id,
+)
 
 export function DevStudy131Lesson({ initialPageId }: DevStudy131LessonProps) {
   const [pageId, setPageId] = useLessonPage(
@@ -263,7 +285,12 @@ export function DevStudy131Lesson({ initialPageId }: DevStudy131LessonProps) {
           speech.stop()
           setPageId(next)
         }}
-        pages={pages}
+        pages={insertClassroomChoicesAfter<SlideDeckPage>(
+          pages,
+          choicePages,
+          'guided',
+          (page) => page.id,
+        )}
         overlay={
           <LessonNotes
             storageKey={'langy-notes:' + source.materialKey}

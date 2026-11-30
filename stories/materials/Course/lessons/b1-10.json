@@ -339,6 +339,120 @@
       "note": "Inside the indirect clause, use statement order and do not add do/does. The opening phrase supplies the question structure."
     },
     {
+      "id": "s_choice_museum",
+      "kind": "image-choice",
+      "choiceGroup": "b1-10.classroom",
+      "title": "Ask politely about a location",
+      "instruction": "You’re new in town. Ask for the location, then ask a follow-up about the route",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-10-choice-museum",
+        "alt": "A visitor approaches an information desk."
+      },
+      "options": [
+        "Could you tell me what is the museum?",
+        "Could you tell me where is the museum?",
+        "Could you tell me where the museum is?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "b1-10.classroom",
+      "title": "Ask about opening hours",
+      "instruction": "The gallery is closed right now. Ask when you can get in, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-10-choice-time",
+        "alt": "Someone stands outside a closed gallery."
+      },
+      "options": [
+        "Do you know what time does it open?",
+        "Do you know what time is open?",
+        "Do you know what time it opens?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_cost",
+      "kind": "image-choice",
+      "choiceGroup": "b1-10.classroom",
+      "title": "Ask about a ticket price",
+      "instruction": "You’re checking the price before buying. Ask, then check what the ticket includes",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-10-choice-cost",
+        "alt": "A person takes out a purse at a ticket window."
+      },
+      "options": [
+        "Can you tell me how much a ticket is?",
+        "Can you tell me how many seats is it?",
+        "Can you tell me how much is a ticket?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_route",
+      "kind": "image-choice",
+      "choiceGroup": "b1-10.classroom",
+      "title": "Find out whether you can walk",
+      "instruction": "You might be able to go on foot. Ask about that possibility, then choose a route together",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-10-choice-route",
+        "alt": "Two routes are visible on a folded street map."
+      },
+      "options": [
+        "Do you know if we can walk there?",
+        "Do you know can we walk there?",
+        "Do you know where we walked yesterday?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_inside",
+      "kind": "image-choice",
+      "choiceGroup": "b1-10.classroom",
+      "title": "Find something in a building",
+      "instruction": "You can’t see the sign. Ask where the toilets are, then give directions in role",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-10-choice-inside",
+        "alt": "A visitor looks around a large lobby."
+      },
+      "options": [
+        "Do you know where are the toilets?",
+        "Do you know where the toilets are?",
+        "Do you know where the toilets do?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_booking",
+      "kind": "image-choice",
+      "choiceGroup": "b1-10.classroom",
+      "title": "Ask whether to book ahead",
+      "instruction": "Ask whether a reservation is required, then add one more practical question",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-10-choice-booking",
+        "alt": "A visitor is planning a boat trip."
+      },
+      "options": [
+        "Do you know must we book in advance?",
+        "Do you know whether we need to book in advance?",
+        "Do you know when we booked in advance?"
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Plan your visit",

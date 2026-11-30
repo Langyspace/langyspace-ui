@@ -389,6 +389,120 @@
       "note": "The meaning remains an unreal past condition. Inversion changes order and register; it does not prove what caused the actual delay."
     },
     {
+      "id": "s_choice_known",
+      "kind": "image-choice",
+      "choiceGroup": "c1-02.classroom",
+      "title": "Distinguish what was known at the time",
+      "instruction": "The notice arrived after you left. Explain the counterfactual while keeping the timing clear",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-02-choice-known",
+        "alt": "A closed bridge delays a traveller with luggage."
+      },
+      "options": [
+        "Had we known the bridge would close, we’d have picked another route.",
+        "We knew it was closed, so we chose it anyway.",
+        "The bridge closure proves nobody checked the route."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_warning",
+      "kind": "image-choice",
+      "choiceGroup": "c1-02.classroom",
+      "title": "Separate a warning from a result",
+      "instruction": "A general warning was sent and the room flooded. State what a different response might have changed",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-02-choice-warning",
+        "alt": "Two colleagues review damage after heavy rain."
+      },
+      "options": [
+        "We knew exactly how bad the flood would be.",
+        "Had we moved everything, we would definitely have prevented the rain.",
+        "Had we taken the flood warning seriously, we might have moved the stock in time."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_first",
+      "kind": "image-choice",
+      "choiceGroup": "c1-02.classroom",
+      "title": "Critique with the later evidence removed",
+      "instruction": "Evaluate what was reasonable then and name what changed, without assuming intent",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-02-choice-first",
+        "alt": "A staff member reviews an old checklist at a counter."
+      },
+      "options": [
+        "At the time the checklist covered the known risks. The later reports revealed a gap.",
+        "The checklist was useless because one unexpected problem happened.",
+        "We should have known every future result."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_cause",
+      "kind": "image-choice",
+      "choiceGroup": "c1-02.classroom",
+      "title": "Avoid claiming certainty about cause",
+      "instruction": "The order is known and causation is unclear. Give a fair summary and suggest a check",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-02-choice-cause",
+        "alt": "A planner compares delays marked on two timelines."
+      },
+      "options": [
+        "The supply change must have caused the delay because it happened first.",
+        "The delay followed the supply change. We still need evidence that it caused it.",
+        "The events happened together, so both are definitely irrelevant."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_should",
+      "kind": "image-choice",
+      "choiceGroup": "c1-02.classroom",
+      "title": "Acknowledge a preventable oversight",
+      "instruction": "The message arrived before you booked. Own what checking it could have prevented",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-02-choice-should",
+        "alt": "A teammate finds an unread message beside their desk."
+      },
+      "options": [
+        "Had we read the confirmation, we’d have noticed the date change.",
+        "Everyone knew the new date because the message existed.",
+        "Had we read the confirmation, the date change wouldn’t have happened."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_next",
+      "kind": "image-choice",
+      "choiceGroup": "c1-02.classroom",
+      "title": "Turn hindsight into a workable check",
+      "instruction": "The missed change was in one field. Propose a check that covers that risk and say who should do it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-02-choice-next",
+        "alt": "Two workers review a simple handover sheet."
+      },
+      "options": [
+        "Let’s inspect everyone’s past decisions every week.",
+        "Let’s add a final date check before confirming a booking.",
+        "Let’s rely on memory for next time."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Read and explain the evidence",

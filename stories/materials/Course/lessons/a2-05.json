@@ -326,6 +326,120 @@
       "note": "I will → I’ll; will not → won’t. Will has no -s ending and is followed by a base verb. Both forms can refer to the future; the speaker’s meaning guides the choice."
     },
     {
+      "id": "s_choice_bags",
+      "kind": "image-choice",
+      "choiceGroup": "a2-05.classroom",
+      "title": "Offer to carry something",
+      "instruction": "You’ve just noticed they need help. Make an offer, then answer as your friend",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-05-choice-bags",
+        "alt": "Someone looks overloaded with two shopping bags."
+      },
+      "options": [
+        "I’ll carry one of those.",
+        "I was going to buy a bag.",
+        "You’ll carry it for me."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_paint",
+      "kind": "image-choice",
+      "choiceGroup": "a2-05.classroom",
+      "title": "Describe an earlier plan",
+      "instruction": "You bought the paint yesterday for a weekend plan. Explain it, then ask about your teacher’s plans",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-05-choice-paint",
+        "alt": "A person puts paint rollers beside a wall."
+      },
+      "options": [
+        "I’ll find a paint roller right now.",
+        "I’m going to paint this room this weekend.",
+        "Someone painted this yesterday."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_door",
+      "kind": "image-choice",
+      "choiceGroup": "a2-05.classroom",
+      "title": "Offer immediate help",
+      "instruction": "Your friend has both hands full. Offer to help, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-05-choice-door",
+        "alt": "A person approaches a closed door with a large box."
+      },
+      "options": [
+        "I’m going to buy a new door tomorrow.",
+        "You opened it already.",
+        "I’ll get the door for you."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_flat",
+      "kind": "image-choice",
+      "choiceGroup": "a2-05.classroom",
+      "title": "Explain what you will do later",
+      "instruction": "You arranged to fix it after work. Explain your plan, then ask what your teacher would do",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-05-choice-flat",
+        "alt": "A cyclist examines a flat tyre beside a pump."
+      },
+      "options": [
+        "I’m going to fix the tyre after work.",
+        "I fixed it yesterday.",
+        "I’ll lend you my bike right now."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_umbrella",
+      "kind": "image-choice",
+      "choiceGroup": "a2-05.classroom",
+      "title": "Offer a solution to the rain",
+      "instruction": "You have one umbrella and your friend is getting wet. Offer help, then answer as your friend",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-05-choice-umbrella",
+        "alt": "Two adults are next to a shop window as rain begins."
+      },
+      "options": [
+        "I took my umbrella yesterday.",
+        "I’ll share my umbrella with you.",
+        "I’m going to buy a coat next week."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_lift",
+      "kind": "image-choice",
+      "choiceGroup": "a2-05.classroom",
+      "title": "Accept and confirm help",
+      "instruction": "Your friend offers a ride. Accept and say where you need to go, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-05-choice-lift",
+        "alt": "A driver rolls down the window next to a friend."
+      },
+      "options": [
+        "No, I drove home yesterday.",
+        "I’m going to take you to work.",
+        "Thanks. Can you drop me at the station?"
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Help us move in",

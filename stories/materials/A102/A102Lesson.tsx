@@ -13,6 +13,19 @@ import provenance from './audio-provenance.json'
 import additions from './audio-provenance80.json'
 import { call } from './A102.data'
 
+const choiceImages = import.meta.glob('./assets/a1-02-choice-*.webp', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>
+const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) => {
+  if (page.kind !== 'image-choice') return page
+  const src = choiceImages[`./assets/${page.image.src}.webp`]
+  if (!src)
+    throw new Error(`Missing A1.02 choice illustration: ${page.image.src}`)
+  return { ...page, image: { ...page.image, src } }
+})
+
 const audio = import.meta.glob('./assets/audio/*.mp3', {
   eager: true,
   query: '?url',
@@ -36,7 +49,7 @@ export function A102Lesson({ initialPageId, learnerName }: A102LessonProps) {
     <ReviewedLesson
       code={data.code}
       title={data.title}
-      pages={data.pages as readonly AuthoredLessonPage[]}
+      pages={pages}
       recordings={recordings}
       initialPageId={initialPageId}
       learnerName={learnerName}

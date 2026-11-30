@@ -1,3 +1,9 @@
+import choiceImage0 from '../assets/a2-05-choice-bags.webp'
+import choiceImage1 from '../assets/a2-05-choice-paint.webp'
+import choiceImage2 from '../assets/a2-05-choice-door.webp'
+import choiceImage3 from '../assets/a2-05-choice-flat.webp'
+import choiceImage4 from '../assets/a2-05-choice-umbrella.webp'
+import choiceImage5 from '../assets/a2-05-choice-lift.webp'
 import data from './a2-05.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -100,6 +106,13 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a2-05-choice-bags': choiceImage0,
+    'a2-05-choice-paint': choiceImage1,
+    'a2-05-choice-door': choiceImage2,
+    'a2-05-choice-flat': choiceImage3,
+    'a2-05-choice-umbrella': choiceImage4,
+    'a2-05-choice-lift': choiceImage5,
+
     'a2-05-scene162': scene162,
     'a2-05-vocabulary173': i0,
   },

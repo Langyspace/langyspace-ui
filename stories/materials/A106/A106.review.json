@@ -224,6 +224,112 @@
       ]
     },
     {
+      "id": "s_choice_dog",
+      "kind": "image-choice",
+      "choiceGroup": "a1-06.classroom",
+      "title": "Introduce your pet",
+      "instruction": "Introduce the pet. Then tell your teacher about your pet or a pet you’d like",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-06-choice-dog",
+        "alt": "A woman kneels next to a small dog."
+      },
+      "options": ["I have a dog.", "I have a cat.", "I have a fish."],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_under",
+      "kind": "image-choice",
+      "choiceGroup": "a1-06.classroom",
+      "title": "Find the cat",
+      "instruction": "Say where the cat is. Then ask your teacher where their bag is",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-06-choice-under",
+        "alt": "A cat lies under a chair."
+      },
+      "options": [
+        "The cat is on the chair.",
+        "The cat is under the chair.",
+        "The cat is next to the chair."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_next_to",
+      "kind": "image-choice",
+      "choiceGroup": "a1-06.classroom",
+      "title": "Find the water bowl",
+      "instruction": "Say where the bowl is. Then choose another thing and say where it is",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-06-choice-next-to",
+        "alt": "A blue bowl sits on the floor beside a pet bed."
+      },
+      "options": [
+        "It’s in the pet bed.",
+        "It’s under the pet bed.",
+        "It’s next to the pet bed."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_fish",
+      "kind": "image-choice",
+      "choiceGroup": "a1-06.classroom",
+      "title": "Say what he has",
+      "instruction": "Say what he has. Then tell your teacher what a friend has",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-06-choice-fish",
+        "alt": "A man looks at a small indoor aquarium."
+      },
+      "options": ["He has a fish.", "He have a fish.", "He has a rabbit."],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_on",
+      "kind": "image-choice",
+      "choiceGroup": "a1-06.classroom",
+      "title": "Find the keys",
+      "instruction": "Say where the keys are. Then ask your teacher where they keep theirs",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-06-choice-on",
+        "alt": "A set of keys lies on a sofa cushion."
+      },
+      "options": [
+        "They’re under the sofa.",
+        "They’re on the sofa.",
+        "They’re in my bag."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_inside",
+      "kind": "image-choice",
+      "choiceGroup": "a1-06.classroom",
+      "title": "Find the toy",
+      "instruction": "Say where the toy is. Then ask your teacher about another object at home",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a1-06-choice-inside",
+        "alt": "A rope toy sits inside an open basket."
+      },
+      "options": [
+        "It’s next to the basket.",
+        "It’s under the basket.",
+        "It’s in the basket."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s91",
       "kind": "questions",
       "title": "Describe an animal",

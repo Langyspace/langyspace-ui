@@ -374,6 +374,120 @@
       "note": "Make the time relationship clear with context or words such as now. Would states the imagined result; might/could make it less certain. These are hypothetical alternatives, not proven outcomes."
     },
     {
+      "id": "s_choice_trip",
+      "kind": "image-choice",
+      "choiceGroup": "b2-03.classroom",
+      "title": "Connect a past decision to the present",
+      "instruction": "You met Sam on that trip and are still friends. Link the trip to today, then tell your teacher about a chance meeting",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-03-choice-trip",
+        "alt": "Someone shows a friend a photo from Toronto."
+      },
+      "options": [
+        "If I didn’t know Sam, I wouldn’t have gone to Toronto yesterday.",
+        "If I hadn’t gone to Toronto, I wouldn’t know Sam now.",
+        "If I hadn’t gone to Toronto, I wouldn’t have stayed there that week."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_course",
+      "kind": "image-choice",
+      "choiceGroup": "b2-03.classroom",
+      "title": "Describe a change in present ability",
+      "instruction": "The course was a year ago. Say what you can do today because of it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-03-choice-course",
+        "alt": "A worker uses a camera they learned to handle in class."
+      },
+      "options": [
+        "If I take a class, I’d know how it worked yesterday.",
+        "If I hadn’t taken that class, I wouldn’t be able to use this camera confidently now.",
+        "If I hadn’t taken the class, I wouldn’t have spent the fee."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_job",
+      "kind": "image-choice",
+      "choiceGroup": "b2-03.classroom",
+      "title": "Connect a current trait to a past choice",
+      "instruction": "You generally enjoy travelling and took a job that required it. Explain your earlier decision",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-03-choice-job",
+        "alt": "An adult with a work bag waits on a railway platform."
+      },
+      "options": [
+        "If I minded travelling, I wouldn’t have accepted that job.",
+        "If I had taken the job, I would have travelled last year.",
+        "If I didn’t like travel, I wouldn’t commute today."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_skill",
+      "kind": "image-choice",
+      "choiceGroup": "b2-03.classroom",
+      "title": "Avoid overstating a counterfactual",
+      "instruction": "The help mattered and you can’t prove what would have happened. Thank her and describe its impact",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-03-choice-skill",
+        "alt": "Two colleagues work together at a new task."
+      },
+      "options": [
+        "If she hadn’t helped, I know I’d never have learned anything.",
+        "She showed me because I definitely couldn’t learn it alone.",
+        "If she hadn’t shown me, I might still be struggling with this."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_branch",
+      "kind": "image-choice",
+      "choiceGroup": "b2-03.classroom",
+      "title": "Ask a counterfactual question",
+      "instruction": "You’re asking about the present effect of a past move. Ask, then answer for yourself",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-03-choice-branch",
+        "alt": "Someone looks at an old house key and a current work bag."
+      },
+      "options": [
+        "What would your life look like now if you’d stayed there?",
+        "Would you have moved yesterday if you had that key now?",
+        "Where are you moving next month if you resign?"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_facts",
+      "kind": "image-choice",
+      "choiceGroup": "b2-03.classroom",
+      "title": "Keep fact and hypothesis clear",
+      "instruction": "Separate the actual move from the imagined commute. Then name what might change your next choice",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-03-choice-facts",
+        "alt": "A commuter uses a newly opened station."
+      },
+      "options": [
+        "I wouldn’t have moved here at all, so I don’t live here.",
+        "The old station is still closed and I never use it.",
+        "I chose this place before the station opened. Without it, I’d have a longer commute now."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_mission",
       "kind": "activity",
       "title": "Use the information to respond",

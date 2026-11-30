@@ -1,3 +1,5 @@
+import { classroomChoiceSlides } from '../shared/classroomChoiceSlides'
+import choiceData from './classroom-choices.json'
 import { useState } from 'react'
 import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
 import { TrialPreviewLesson } from '../shared/TrialPreviewLesson'
@@ -7,6 +9,13 @@ import source from './TrialB1.content.json'
 import sceneUrl from './assets/scene-roadside70.webp'
 import recordings from './TrialB1.recordings'
 import video from './TrialB1.video.json'
+
+const choiceImages = import.meta.glob('./assets/trial-b1-choice-*.webp', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>
+const choicePages = classroomChoiceSlides(choiceData, choiceImages)
 
 const content = source as TrialB1Content
 const sceneClips = Object.fromEntries(
@@ -50,6 +59,7 @@ function Vocabulary({ active }: { active: boolean }) {
 export function TrialB1Lesson({ initialPageId }: TrialB1LessonProps) {
   return (
     <TrialPreviewLesson
+      choicePages={choicePages}
       initialPageId={initialPageId}
       materialKey="trial-b1"
       storageKey="trial-b1-a-trip-to-remember"
