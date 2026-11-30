@@ -6,7 +6,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "My dad's wife. She is my ___."
+        "after": "This is my ___. (minha mãe)"
       }
     }
   },
@@ -17,7 +17,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "My mum's husband. He is my ___."
+        "after": "This is my ___. (meu pai)"
       }
     }
   },
@@ -2311,7 +2311,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "We negotiated for weeks. What was the final ___?"
+        "after": "We negotiated for weeks and finally reached ___. (um resultado)"
       }
     }
   },
@@ -2729,7 +2729,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "We negotiated for weeks. What was the final ___?"
+        "after": "We negotiated for weeks and finally reached ___. (um resultado)"
       }
     }
   },
@@ -2982,7 +2982,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "When should I reply? Let's make that ___ clear."
+        "after": "Our manager wants a reply within one day. She has set ___."
       }
     }
   },
@@ -3081,7 +3081,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "When should I reply? Let's make that ___ clear."
+        "after": "Our manager wants a reply within one day. She has set ___."
       }
     }
   },
@@ -3510,7 +3510,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "We negotiated for weeks. What was the final ___?"
+        "after": "We negotiated for weeks and finally reached ___. (um resultado)"
       }
     }
   },
@@ -3840,7 +3840,7 @@
     "edits": {
       "frontPrompt": {
         "before": null,
-        "after": "When should I reply? Let's make that ___ clear."
+        "after": "Our manager wants a reply within one day. She has set ___."
       }
     }
   },
@@ -5942,6 +5942,259 @@
       "frontPrompt": {
         "before": null,
         "after": "I need to report my stolen bike in person. I'll go to ___."
+      }
+    }
+  },
+  {
+    "lesson": "a1-04",
+    "id": "course-a1-04-go-to-the-gym",
+    "word": "go to the gym",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "After work, I ___ to lift weights. (ir à academia)"
+      }
+    }
+  },
+  {
+    "lesson": "a1-07",
+    "id": "deck-a2-travel-seat",
+    "word": "seat",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "My ___ was near the window. (assento)"
+      }
+    }
+  },
+  {
+    "lesson": "a1-07",
+    "id": "deck-a2-travel-luggage",
+    "word": "luggage",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "At the airport, the word for all my bags together is ___."
+      }
+    }
+  },
+  {
+    "lesson": "a1-07",
+    "id": "deck-a2-travel-baggage-claim",
+    "word": "baggage claim",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "I waited at ___. (esteira de bagagem)"
+      }
+    }
+  },
+  {
+    "lesson": "a1-07",
+    "id": "deck-a2-travel-aisle-seat",
+    "word": "aisle seat",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "I want to get up without climbing over anyone. Can I have an ___?"
+      }
+    }
+  },
+  {
+    "lesson": "a1-08",
+    "id": "course-a1-08-light",
+    "word": "light",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "It’s too dark to read. Please turn on the ___."
+      }
+    }
+  },
+  {
+    "lesson": "a1-08",
+    "id": "deck-a2-travel-single-room",
+    "word": "single room",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "Just one guest tonight. I’d like a ___, please."
+      }
+    }
+  },
+  {
+    "lesson": "a1-08",
+    "id": "deck-a2-travel-double-room",
+    "word": "double room",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "Two guests, one large bed. We’d like a ___, please."
+      }
+    }
+  },
+  {
+    "lesson": "a1-08",
+    "id": "deck-a2-travel-room-service",
+    "word": "room service",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "I ordered ___. (serviço de quarto)"
+      }
+    }
+  },
+  {
+    "lesson": "a1-10",
+    "id": "course-a1-10-juice",
+    "word": "juice",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "Apple, grape or orange? All three drinks are types of ___."
+      }
+    }
+  },
+  {
+    "lesson": "a1-10",
+    "id": "deck-a1-food-combinations-orange-juice",
+    "word": "orange juice",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "I squeezed three oranges to make some ___."
+      }
+    }
+  },
+  {
+    "lesson": "a1-11",
+    "id": "course-a1-11-shoes",
+    "word": "shoes",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "Sandals and sneakers are both kinds of ___."
+      }
+    }
+  },
+  {
+    "lesson": "a2-02",
+    "id": "course-a2-02-visited-a-museum",
+    "word": "visited a museum",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "I ___ on Sunday (visitou um museu)"
+      }
+    }
+  },
+  {
+    "lesson": "a2-02",
+    "id": "course-a2-02-went-to-a-market",
+    "word": "went to a market",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "We ___ in the morning (foi a um mercado)"
+      }
+    }
+  },
+  {
+    "lesson": "a2-02",
+    "id": "course-a2-02-had-coffee",
+    "word": "had coffee",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "I ___ with a friend (tomou café)"
+      }
+    }
+  },
+  {
+    "lesson": "a2-02",
+    "id": "course-a2-02-took-photos",
+    "word": "took photos",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "We ___ by the river (tirou fotos)"
+      }
+    }
+  },
+  {
+    "lesson": "a2-02",
+    "id": "course-a2-02-walked-on-the-beach",
+    "word": "walked on the beach",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "She ___ for an hour (caminhou na praia)"
+      }
+    }
+  },
+  {
+    "lesson": "a2-02",
+    "id": "course-a2-02-stayed-at-home",
+    "word": "stayed at home",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "I ___ and watched a film (ficou em casa)"
+      }
+    }
+  },
+  {
+    "lesson": "a2-11",
+    "id": "course-a2-11-hike",
+    "word": "a hike",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "A long walk in the countryside is ___."
+      }
+    }
+  },
+  {
+    "lesson": "b1-08",
+    "id": "course-b1-08-dress-in-layers",
+    "word": "dress in layers",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "A shirt, a sweater and a coat keep me warm. In winter, I ___."
+      }
+    }
+  },
+  {
+    "lesson": "b1-11",
+    "id": "deck-a1-verbs-tie",
+    "word": "tie",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "Before the party, I ___ my shoelaces. (amarrar)"
+      }
+    }
+  },
+  {
+    "lesson": "b1-11",
+    "id": "deck-a1-verbs-smile",
+    "word": "smile",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "The photographer says “Cheese!” and I ___."
+      }
+    }
+  },
+  {
+    "lesson": "b2-01",
+    "id": "deck-a2-travel-luggage",
+    "word": "luggage",
+    "edits": {
+      "frontPrompt": {
+        "before": null,
+        "after": "My ___ was heavy. (bagagem)"
       }
     }
   }
