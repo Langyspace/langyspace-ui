@@ -26,7 +26,8 @@
         "visualLabel": "a serial number",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/ba2fa6a1b5d92af9520a8e39bac8322cb923b2376c1e61b8ab752d522ed15025/image.webp",
         "audioId": "course-b1-09-serial-number.front",
-        "backAudioId": "course-b1-09-serial-number.back"
+        "backAudioId": "course-b1-09-serial-number.back",
+        "frontPrompt": "Every bike has its own identifying code on the frame. Look for ___."
       },
       {
         "id": "course-b1-09-helmet",
@@ -59,7 +60,8 @@
         "visualLabel": "a report",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/a60e5c87f9bead00c79428bca31843f649d54105f5d944b193eead4e9836a894/image.webp",
         "audioId": "course-b1-09-report.front",
-        "backAudioId": "course-b1-09-report.back"
+        "backAudioId": "course-b1-09-report.back",
+        "frontPrompt": "Please write down what happened and send the details to the police in ___."
       },
       {
         "id": "course-b1-09-lost-property",
@@ -70,7 +72,8 @@
         "visualLabel": "lost property",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/07874808a167b1fa47d37a254f8e4762b88f6e65a72de71942f036c64e795fe9/image.webp",
         "audioId": "course-b1-09-lost-property.front",
-        "backAudioId": "course-b1-09-lost-property.back"
+        "backAudioId": "course-b1-09-lost-property.back",
+        "frontPrompt": "I left my bag on the train. Where's the ___ office?"
       },
       {
         "example": "The theft was caught on camera.",
@@ -81,7 +84,8 @@
         "word": "theft",
         "imageSrc": "/flashcards-transparent/b2/legal-english/theft/image.webp",
         "audioId": "deck-b2-legal-english-theft.front",
-        "backAudioId": "deck-b2-legal-english-theft.front"
+        "backAudioId": "deck-b2-legal-english-theft.front",
+        "frontPrompt": "Someone took my locked bike without permission. I reported the ___."
       },
       {
         "example": "The crime was reported immediately.",
@@ -92,7 +96,8 @@
         "word": "crime",
         "imageSrc": "/flashcards-transparent/b2/legal-english/crime/image.webp",
         "audioId": "deck-b2-legal-english-crime.front",
-        "backAudioId": "deck-b2-legal-english-crime.front"
+        "backAudioId": "deck-b2-legal-english-crime.front",
+        "frontPrompt": "Stealing a bike is a ___."
       },
       {
         "example": "A witness confirmed the story.",
@@ -103,7 +108,8 @@
         "word": "witness",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/deba2bcf3883525db7c0617fb01621c646f0473cb01e15a4509f88d27ce01e7a/image.webp",
         "audioId": "deck-b2-legal-english-witness.front",
-        "backAudioId": "deck-b2-legal-english-witness.front"
+        "backAudioId": "deck-b2-legal-english-witness.front",
+        "frontPrompt": "She saw the bike being stolen. She's a ___."
       },
       {
         "example": "There isn't enough evidence to support this claim.",
@@ -114,7 +120,8 @@
         "word": "evidence",
         "imageSrc": "/flashcards-transparent/b2/academy/evidence/image.webp",
         "audioId": "deck-b2-academy-evidence.front",
-        "backAudioId": "deck-b2-academy-evidence.front"
+        "backAudioId": "deck-b2-academy-evidence.front",
+        "frontPrompt": "The camera footage could help prove what happened. It's ___."
       },
       {
         "example": "The document must be notarized.",
@@ -125,7 +132,8 @@
         "word": "document",
         "imageSrc": "/flashcards-transparent/b2/legal-english/document/image.webp",
         "audioId": "deck-b2-legal-english-document.front",
-        "backAudioId": "deck-b2-legal-english-document.front"
+        "backAudioId": "deck-b2-legal-english-document.front",
+        "frontPrompt": "Please bring a passport or another official ___ to prove who you are."
       },
       {
         "example": "The property was transferred legally.",
@@ -136,18 +144,20 @@
         "word": "property",
         "imageSrc": "/flashcards-transparent/b2/legal-english/property/image.webp",
         "audioId": "deck-b2-legal-english-property.front",
-        "backAudioId": "deck-b2-legal-english-property.front"
+        "backAudioId": "deck-b2-legal-english-property.front",
+        "frontPrompt": "The house belongs to Ana. It's her ___."
       },
       {
         "example": "Ownership passed to the buyer.",
         "exampleTranslation": "A propriedade passou para o comprador.",
         "id": "deck-b2-legal-english-ownership",
-        "translation": "propriedade",
+        "translation": "posse / direito de propriedade",
         "visualLabel": "O",
         "word": "ownership",
         "imageSrc": "/flashcards-transparent/b2/legal-english/ownership/image.webp",
         "audioId": "deck-b2-legal-english-ownership.front",
-        "backAudioId": "deck-b2-legal-english-ownership.front"
+        "backAudioId": "deck-b2-legal-english-ownership.front",
+        "frontPrompt": "How can I prove the bike belongs to me? I need proof of ___."
       },
       {
         "word": "a wheel",
@@ -158,7 +168,8 @@
         "audioId": "flashcard124-a-wheel.front",
         "backAudioId": "flashcard124-a-wheel.back",
         "visualLabel": "a wheel",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/2c50a8410a0eef737f91d5f5c3790aea0301ef4d56ebd7febbe7773d86152582/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/2c50a8410a0eef737f91d5f5c3790aea0301ef4d56ebd7febbe7773d86152582/image.webp",
+        "frontPrompt": "This round part turns and helps the bike move. It's ___."
       },
       {
         "word": "a handlebar",
@@ -169,7 +180,8 @@
         "audioId": "flashcard124-a-handlebar.front",
         "backAudioId": "flashcard124-a-handlebar.back",
         "visualLabel": "a handlebar",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/1cdf6294c7a506a573463ef33e74e392cb10200dd2323160e68dc23b837b8c08/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/1cdf6294c7a506a573463ef33e74e392cb10200dd2323160e68dc23b837b8c08/image.webp",
+        "frontPrompt": "I hold this part of the bike to steer it. It's ___."
       },
       {
         "word": "a frame",
@@ -180,7 +192,8 @@
         "audioId": "flashcard124-a-frame.front",
         "backAudioId": "flashcard124-a-frame.back",
         "visualLabel": "a frame",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/b83224ea6636ca76049a0e9e86dd7d9eb106e796f9bbb9d7b8ebd38d0d0acb85/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/b83224ea6636ca76049a0e9e86dd7d9eb106e796f9bbb9d7b8ebd38d0d0acb85/image.webp",
+        "frontPrompt": "The wheels and handlebars are attached to this main structure of the bike. It's ___."
       },
       {
         "word": "a security camera",
@@ -198,7 +211,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "The device above the door records what happens. It's ___."
       },
       {
         "word": "a police station",
@@ -216,7 +230,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I need to report my stolen bike in person. I'll go to ___."
       },
       {
         "word": "a description",
@@ -227,7 +242,8 @@
         "audioId": "flashcard124-a-description.front",
         "backAudioId": "flashcard124-a-description.back",
         "visualLabel": "a description",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/2cb100ad85fe3ad58e26b227bd34313d64e8ee3fab87369fdade4817e2a6317a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/2cb100ad85fe3ad58e26b227bd34313d64e8ee3fab87369fdade4817e2a6317a/image.webp",
+        "frontPrompt": "Tell me its colour, size and shape. Give me ___."
       },
       {
         "word": "an incident number",
@@ -245,7 +261,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "The police gave me a code to refer to my case. It's ___."
       }
     ]
   },
@@ -319,7 +336,10 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: report a missing bike precisely without claiming it has been found",
     "duration": "60–90 seconds",

@@ -8,42 +8,48 @@
       "word": "task",
       "translation": "tarefa",
       "example": "My first task is to build the login screen",
-      "exampleTranslation": "Minha primeira tarefa é criar a tela de login"
+      "exampleTranslation": "Minha primeira tarefa é criar a tela de login",
+      "frontPrompt": "What work do I need to do next? Which ___ should I start?"
     },
     {
       "id": "V.1",
       "word": "access",
       "translation": "acesso",
       "example": "I need access to the repository",
-      "exampleTranslation": "Preciso de acesso ao repositório"
+      "exampleTranslation": "Preciso de acesso ao repositório",
+      "frontPrompt": "I can't open the project. Could you give me ___?"
     },
     {
       "id": "V.2",
       "word": "blocker",
       "translation": "impedimento",
       "example": "Missing access is a blocker",
-      "exampleTranslation": "A falta de acesso é um impedimento"
+      "exampleTranslation": "A falta de acesso é um impedimento",
+      "frontPrompt": "I can't continue until this problem is solved. It's a ___."
     },
     {
       "id": "V.3",
       "word": "deadline",
       "translation": "prazo",
       "example": "The deadline is Friday",
-      "exampleTranslation": "O prazo é sexta-feira"
+      "exampleTranslation": "O prazo é sexta-feira",
+      "frontPrompt": "The work must be finished by Friday. That's the ___."
     },
     {
       "id": "V.4",
       "word": "update",
       "translation": "atualização de andamento",
       "example": "Here is a quick update",
-      "exampleTranslation": "Aqui vai uma atualização rápida"
+      "exampleTranslation": "Aqui vai uma atualização rápida",
+      "frontPrompt": "Has anything changed since yesterday? Could you give me an ___?"
     },
     {
       "id": "V.5",
       "word": "feedback",
       "translation": "comentários para melhorar o trabalho",
       "example": "Thanks for the feedback",
-      "exampleTranslation": "Obrigada pelos comentários"
+      "exampleTranslation": "Obrigada pelos comentários",
+      "frontPrompt": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
     }
   ],
   "call": [

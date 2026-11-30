@@ -15,7 +15,8 @@
         "visualLabel": "run out of battery",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/26ca927ae715da2a21d518e5b6c819d027f305783e452a1e2099b680cba1a359/image.webp",
         "audioId": "course-b2-01-run-out-of-battery.front",
-        "backAudioId": "course-b2-01-run-out-of-battery.back"
+        "backAudioId": "course-b2-01-run-out-of-battery.back",
+        "frontPrompt": "My phone is at 1%. It's about to ___."
       },
       {
         "id": "course-b2-01-get-lost",
@@ -26,7 +27,8 @@
         "visualLabel": "get lost",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/b8c5c510aaaa16d5d8982cc278afd344cc599ec90555ca5d4999a5233a05b9c7/image.webp",
         "audioId": "course-b2-01-get-lost.front",
-        "backAudioId": "course-b2-01-get-lost.back"
+        "backAudioId": "course-b2-01-get-lost.back",
+        "frontPrompt": "I don't recognise this street. I always ___ without a map."
       },
       {
         "id": "course-b2-01-borrow",
@@ -37,7 +39,8 @@
         "visualLabel": "borrow",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/a1c6513f8ee172e8ed18a04f98cb7432eb2b4093b7c1db22be8be77336fc7b1f/image.webp",
         "audioId": "course-b2-01-borrow.front",
-        "backAudioId": "course-b2-01-borrow.back"
+        "backAudioId": "course-b2-01-borrow.back",
+        "frontPrompt": "Can I ___ your charger? I'll give it back in an hour."
       },
       {
         "id": "course-b2-01-lend",
@@ -48,7 +51,8 @@
         "visualLabel": "lend",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/0e6389588093a9d4bd9577b53df81e79fc36c83874650a4fd00e7bd369605125/image.webp",
         "audioId": "course-b2-01-lend.front",
-        "backAudioId": "course-b2-01-lend.back"
+        "backAudioId": "course-b2-01-lend.back",
+        "frontPrompt": "Could you ___ me your charger? I'll return it tonight."
       },
       {
         "id": "course-b2-01-address",
@@ -59,7 +63,8 @@
         "visualLabel": "an address",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/4a72cbb70117b5bed6078ec782352aaeb8ffad3487ab3ede2fe72c9715f20a29/image.webp",
         "audioId": "course-b2-01-address.front",
-        "backAudioId": "course-b2-01-address.back"
+        "backAudioId": "course-b2-01-address.back",
+        "frontPrompt": "Where do you live? Can you give me ___ with the street and house number?"
       },
       {
         "id": "course-b2-01-by-then",
@@ -70,7 +75,8 @@
         "visualLabel": "by then",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/0efa820c48d49a1e9a58a40c9a23e015dee4dbf13a90a725149cc1666bf4f955/image.webp",
         "audioId": "course-b2-01-by-then.front",
-        "backAudioId": "course-b2-01-by-then.back"
+        "backAudioId": "course-b2-01-by-then.back",
+        "frontPrompt": "The flight leaves at six. I'll have charged my phone ___."
       },
       {
         "id": "course-b2-01-eventually",
@@ -81,7 +87,8 @@
         "visualLabel": "eventually",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/ad659a1202ecd7e967d9db6f5e9a28665fbc86fbebf73e3e427ad142b791a0ee/image.webp",
         "audioId": "course-b2-01-eventually.front",
-        "backAudioId": "course-b2-01-eventually.back"
+        "backAudioId": "course-b2-01-eventually.back",
+        "frontPrompt": "We tried three shops. ___, we found a charger in the fourth."
       },
       {
         "id": "course124-b104-v81-2",
@@ -158,7 +165,8 @@
         "word": "delay",
         "imageSrc": "/flashcards-transparent/a2/travel/delay/image.webp",
         "audioId": "deck-a2-travel-delay.front",
-        "backAudioId": "deck-a2-travel-delay.front"
+        "backAudioId": "deck-a2-travel-delay.front",
+        "frontPrompt": "The train should have left at six. It's seven now. There's a ___."
       },
       {
         "id": "course124-b206-v81-5",
@@ -169,7 +177,8 @@
         "visualLabel": "a collection date",
         "audioId": "B206-FS81.5",
         "backAudioId": "B206-FS81.5",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5308a750bc28098394b012d0f9330f98ab7eeac7539d0255909fe0d5d3b2a6e2/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5308a750bc28098394b012d0f9330f98ab7eeac7539d0255909fe0d5d3b2a6e2/image.webp",
+        "frontPrompt": "When can I pick up my bag? Have you agreed ___?"
       },
       {
         "example": "I arrived at the airport early.",
@@ -191,7 +200,8 @@
         "word": "flight",
         "imageSrc": "/flashcards-transparent/a2/travel/flight/image.webp",
         "audioId": "deck-a2-travel-flight.front",
-        "backAudioId": "deck-a2-travel-flight.front"
+        "backAudioId": "deck-a2-travel-flight.front",
+        "frontPrompt": "The journey by plane takes two hours. It's a short ___."
       },
       {
         "example": "I printed my boarding pass.",
@@ -202,7 +212,8 @@
         "word": "boarding pass",
         "imageSrc": "/flashcards-transparent/a2/travel/boarding-pass/image.webp",
         "audioId": "deck-a2-travel-boarding-pass.front",
-        "backAudioId": "deck-a2-travel-boarding-pass.front"
+        "backAudioId": "deck-a2-travel-boarding-pass.front",
+        "frontPrompt": "I have checked in. I show my ___ before I get on the plane."
       },
       {
         "example": "My luggage was heavy.",
@@ -213,7 +224,8 @@
         "word": "luggage",
         "imageSrc": "/flashcards-transparent/a2/travel/luggage/image.webp",
         "audioId": "deck-a2-travel-luggage.front",
-        "backAudioId": "deck-a2-travel-luggage.front"
+        "backAudioId": "deck-a2-travel-luggage.front",
+        "frontPrompt": "My ___ was heavy. (bagagem)"
       },
       {
         "example": "I waited at the station.",
@@ -322,11 +334,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: tell a travel story and connect background, earlier events and turning points",
     "duration": "90–120 seconds",
-    "starters": ["I was… when…", "I’d left…", "I’d been…"],
+    "starters": [
+      "I was… when…",
+      "I’d left…",
+      "I’d been…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

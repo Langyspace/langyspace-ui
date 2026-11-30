@@ -27,6 +27,24 @@ const base: FlashcardSessionProps = {
   ],
 }
 
+it('keeps the target and phonetic out of an authored retrieval cue until reveal', () => {
+  const card = {
+    ...base.card!,
+    phonetic: '/weɪk ʌp/',
+    frontPrompt: 'My alarm rings at seven. I ___ and open my eyes.',
+  }
+  const view = render(<FlashcardSession {...base} card={card} />)
+  expect(screen.getByText(card.frontPrompt)).toBeVisible()
+  expect(screen.queryByText('wake up')).not.toBeInTheDocument()
+  expect(screen.queryByText('/weɪk ʌp/')).not.toBeInTheDocument()
+  expect(screen.queryByText('I wake up early')).not.toBeInTheDocument()
+  expect(view.container.querySelector('img')).toBeNull()
+  view.rerender(<FlashcardSession {...base} card={card} flipped />)
+  expect(screen.getByText('wake up')).toBeVisible()
+  expect(screen.getByText('/weɪk ʌp/')).toBeVisible()
+  expect(screen.getByText('acordar')).toBeVisible()
+})
+
 it('delegates audio, flip, exit and rating without scheduling or duplicating calls', () => {
   const onFlip = vi.fn(),
     onRate = vi.fn(),
@@ -149,4 +167,13 @@ it('keeps atlas art and the full example through front/back interaction', () => 
   expect(screen.getByText('Eu acordo cedo')).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: /Easy/ }))
   expect(onRate).toHaveBeenCalledExactlyOnceWith('easy')
+})
+
+it('keeps an image retrieval target on the back when explicitly requested', () => {
+  const props = { ...base, card: { ...base.card!, hideFrontText: true } }
+  const { rerender } = render(<FlashcardSession {...props} />)
+  expect(screen.queryByText('wake up')).not.toBeInTheDocument()
+  expect(screen.queryByText('I wake up early')).not.toBeInTheDocument()
+  rerender(<FlashcardSession {...props} flipped />)
+  expect(screen.getByText('wake up')).toBeVisible()
 })

@@ -1,0 +1,229 @@
+{
+  "state": "candidate-only, no production changes",
+  "base": "work/candidate-activities.json before audio remediation 2026-11-30",
+  "apply": "key by activityId+cardId, and only accept old or new for each listed field. Preserve all other fields and IDs.",
+  "updates": [
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "cardId": "course-a1-04-cook-dinner",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/content-review20261129/cook/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/b517a73a1b151c8551281d6e1a9a298d4dbea255f802c2214be9b20b381c7f8d.mp3"
+        },
+        "backAudioSrc": {
+          "old": "/flashcards/content-review20261129/cook/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/4df38bdcda47f1616aef985f2f234a11b508e6e425d264eb9794e8e00e438181.mp3"
+        },
+        "example": {
+          "old": "I cook dinner.",
+          "new": "I usually cook dinner every evening."
+        },
+        "exampleTranslation": {
+          "old": "Eu preparo o jantar.",
+          "new": "Costumo preparar o jantar todas as noites."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-04-flashcards",
+      "cardId": "deck-a1-verbs-read",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/a1/verbs/read/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/20bf7d71b51399cb9d76a56c6ace811430853f1ae717d6d9090a92ce3af302e4.mp3"
+        },
+        "backAudioSrc": {
+          "old": "/flashcards/a1/verbs/read/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/e4c43173475ed570fb76a557e85a77ee2e589858cfcaf78be5f9c017f05891b7.mp3"
+        },
+        "example": {
+          "old": "I read a book.",
+          "new": "I usually read a book."
+        },
+        "exampleTranslation": {
+          "old": "Eu leio um livro.",
+          "new": "Geralmente, leio um livro."
+        }
+      }
+    },
+    {
+      "activityId": "deck-a1-verbs",
+      "cardId": "deck-a1-verbs-read",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/a1/verbs/read/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/20bf7d71b51399cb9d76a56c6ace811430853f1ae717d6d9090a92ce3af302e4.mp3"
+        },
+        "backAudioSrc": {
+          "old": null,
+          "new": "/flashcards/pronunciation-20261130/e4c43173475ed570fb76a557e85a77ee2e589858cfcaf78be5f9c017f05891b7.mp3"
+        },
+        "example": {
+          "old": "I read a book.",
+          "new": "I usually read a book."
+        },
+        "exampleTranslation": {
+          "old": "Eu li um livro.",
+          "new": "Geralmente, leio um livro."
+        }
+      }
+    },
+    {
+      "activityId": "deck-a2-simple-past-verbs",
+      "cardId": "deck-a2-simple-past-verbs-read",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/a2/simple-past-verbs/read/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/20bf7d71b51399cb9d76a56c6ace811430853f1ae717d6d9090a92ce3af302e4.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-06-flashcards",
+      "cardId": "course-a1-01-tired",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/a1-01/course-a1-01-tired/audio.mp3",
+          "new": "/flashcards/course-practice/a1-01/course-a1-01-tired/back-audio.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "deck-a2-countries",
+      "cardId": "deck-a2-countries-south-africa",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/a2/countries/south-africa/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/4abb28bfac228d0f772b6af7774e79a05ae70b8c4eed503991f70414d55235d6.mp3"
+        },
+        "backAudioSrc": {
+          "old": null,
+          "new": "/flashcards/pronunciation-20261130/195e2b52a0a62ef7b38fe2d976905f151ee792e0dd7028d4ebe846c3669ea8c5.mp3"
+        },
+        "example": {
+          "old": "Eleven official languages are spoken in South Africa.",
+          "new": "Where are you from? — South Africa."
+        },
+        "exampleTranslation": {
+          "old": "Onze idiomas oficiais são falados na África do Sul.",
+          "new": "De onde você é? — Da África do Sul."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "cardId": "course-tema-frontend-v1",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/tema-frontend/course-tema-frontend-v1/audio.mp3",
+          "new": "/flashcards/course-practice/extra-dev-first-day/bd4b7d1bcc78faab872be6be316edf143fdc80ad0569542854ac177bdfdd5839.mp3"
+        },
+        "example": {
+          "old": "I click the button",
+          "new": "Click the button to sign in"
+        },
+        "exampleTranslation": {
+          "old": "Clico no botão",
+          "new": "Clique no botão para entrar"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "cardId": "course-tema-frontend-v2",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/tema-frontend/course-tema-frontend-v2/audio.mp3",
+          "new": "/flashcards/course-practice/extra-dev-first-day/c9bf7b8d4a823317ac0599f6ba432465e3de381ab264bbb68129c4f900358798.mp3"
+        },
+        "example": {
+          "old": "I’ve filled in the form",
+          "new": "The form shows an error when a field is empty"
+        },
+        "exampleTranslation": {
+          "old": "Preenchi o formulário",
+          "new": "O formulário mostra um erro quando um campo está vazio"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "cardId": "course-tema-frontend-v3",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/tema-frontend/course-tema-frontend-v3/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/2db4e36d754ff70230a3f03ce31c1bba201bba213d11657ed22b5e8654f7ab16.mp3"
+        },
+        "example": {
+          "old": "The menu doesn’t open on mobile",
+          "new": "I’ve fixed the menu, but I haven’t deployed it yet."
+        },
+        "exampleTranslation": {
+          "old": "O menu não abre no celular",
+          "new": "Corrigi o menu, mas ainda não publiquei a mudança."
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "cardId": "course-tema-frontend-v5",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/tema-frontend/course-tema-frontend-v5/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/6748bc093fe806e69b2c7eadd39796e7f76f4ec26197fe02b41ed41456528b9d.mp3"
+        },
+        "example": {
+          "old": "The pop-up covers the button",
+          "new": "When the pop-up opens, it covers the button."
+        },
+        "exampleTranslation": {
+          "old": "A janela cobre o botão",
+          "new": "Quando a janela pop-up abre, ela cobre o botão."
+        }
+      }
+    }
+  ],
+  "media": [
+    {
+      "key": "flashcards/pronunciation-20261130/b517a73a1b151c8551281d6e1a9a298d4dbea255f802c2214be9b20b381c7f8d.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-20261130/cook-dinner-word.mp3",
+      "sha256": "b517a73a1b151c8551281d6e1a9a298d4dbea255f802c2214be9b20b381c7f8d"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/4df38bdcda47f1616aef985f2f234a11b508e6e425d264eb9794e8e00e438181.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-20261130/cook-dinner-example.mp3",
+      "sha256": "4df38bdcda47f1616aef985f2f234a11b508e6e425d264eb9794e8e00e438181"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/20bf7d71b51399cb9d76a56c6ace811430853f1ae717d6d9090a92ce3af302e4.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-20261130/read-present-infinitive.mp3",
+      "sha256": "20bf7d71b51399cb9d76a56c6ace811430853f1ae717d6d9090a92ce3af302e4"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/e4c43173475ed570fb76a557e85a77ee2e589858cfcaf78be5f9c017f05891b7.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-20261130/read-present-example.mp3",
+      "sha256": "e4c43173475ed570fb76a557e85a77ee2e589858cfcaf78be5f9c017f05891b7"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/4abb28bfac228d0f772b6af7774e79a05ae70b8c4eed503991f70414d55235d6.mp3",
+      "file": "stories/materials/Practice/assets/countries97/deck-a2-countries-south-africa.mp3",
+      "sha256": "4abb28bfac228d0f772b6af7774e79a05ae70b8c4eed503991f70414d55235d6"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/195e2b52a0a62ef7b38fe2d976905f151ee792e0dd7028d4ebe846c3669ea8c5.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-20261130/south-africa-conversation.mp3",
+      "sha256": "195e2b52a0a62ef7b38fe2d976905f151ee792e0dd7028d4ebe846c3669ea8c5"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/2db4e36d754ff70230a3f03ce31c1bba201bba213d11657ed22b5e8654f7ab16.mp3",
+      "file": "stories/materials/Frontend/assets/audio/W.2.mp3",
+      "sha256": "2db4e36d754ff70230a3f03ce31c1bba201bba213d11657ed22b5e8654f7ab16"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/6748bc093fe806e69b2c7eadd39796e7f76f4ec26197fe02b41ed41456528b9d.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-20261130/popup-example.mp3",
+      "sha256": "6748bc093fe806e69b2c7eadd39796e7f76f4ec26197fe02b41ed41456528b9d"
+    }
+  ]
+}

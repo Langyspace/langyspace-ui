@@ -50,7 +50,7 @@ import expanded124Asset14 from '../assets/flashcards124/d79cd56f2d835f51578a3951
 import expanded124Asset15 from '../assets/flashcards124/ecb85128d4dfeb38829d6f7d10aeb12056597911b69cb627d835eff50b6aff11.mp3'
 import expanded124Asset16 from '../assets/flashcards124/9ab2f1203a0d9a937c46214457bddcf470c8502be27c7524528adb05854a36ab.mp3'
 import expanded124Asset17 from '../assets/flashcards124/03246cd11413fba1328abaae0fb14b2cbddbba1754e346fc98ece87356887cfc.mp3'
-import expanded124Asset18 from '../assets/flashcards124/b81bf7dc7bd765ed092f99b2850062f2495cc72225a72ba92f3c48963df1a86c.mp3'
+import expanded124Asset18 from '../assets/pronunciation-followup-20261130/dry.mp3'
 import expanded124Asset19 from '../assets/flashcards124/b9f6b958a394a316761178d3f440e3957d016670265a6ce5b9978c82e118d684.mp3'
 import expanded124Asset20 from '../assets/flashcards124/d1d951fa6de4c717e086304769fcf7bfe95abc5c219c6617518b0a03c07ccf87.mp3'
 import expanded124Asset21 from '../assets/flashcards124/e50c5936fbcf999cd57420f3d17d20f619a4f75b38c302d92248ff97d482cd0d.mp3'

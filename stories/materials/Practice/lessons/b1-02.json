@@ -37,7 +37,8 @@
         "visualLabel": "a corner shop",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/80888edac3543e0259932374f7a3a56fbf3cac180d526795b498d066eac872a3/image.webp",
         "audioId": "course-b1-02-corner-shop.front",
-        "backAudioId": "course-b1-02-corner-shop.back"
+        "backAudioId": "course-b1-02-corner-shop.back",
+        "frontPrompt": "I just need milk. I'll get it at ___ near my house."
       },
       {
         "id": "course-b1-02-square",
@@ -48,7 +49,8 @@
         "visualLabel": "a square",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/71a6197a31daaf8648c65d8c25bd2c7e5894c9192d7f7790a1719e5fb5c0f39b/image.webp",
         "audioId": "course-b1-02-square.front",
-        "backAudioId": "course-b1-02-square.back"
+        "backAudioId": "course-b1-02-square.back",
+        "frontPrompt": "People meet in this open public space between buildings. It's ___."
       },
       {
         "id": "course-b1-02-factory",
@@ -81,7 +83,8 @@
         "audioId": "flashcard124-a-neighborhood.front",
         "backAudioId": "flashcard124-a-neighborhood.back",
         "visualLabel": "a neighborhood",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/aab7a0ab5ee7b08d74de67236ba5c627f565e28e45604a1cef795560db95abea/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/aab7a0ab5ee7b08d74de67236ba5c627f565e28e45604a1cef795560db95abea/image.webp",
+        "frontPrompt": "This is the part of town where I live. It's a friendly ___."
       },
       {
         "word": "a library",
@@ -99,7 +102,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I can borrow books here for free. It's ___."
       },
       {
         "word": "a post office",
@@ -117,7 +121,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where can I buy stamps and send a parcel? At ___."
       },
       {
         "word": "a town hall",
@@ -135,7 +140,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "The local council works in this building. It's ___."
       },
       {
         "example": "I waited at the bus stop.",
@@ -157,7 +163,8 @@
         "audioId": "flashcard124-a-pavement.front",
         "backAudioId": "flashcard124-a-pavement.back",
         "visualLabel": "a pavement",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/8d52a324e2fa71303712b9264e751dc86cc1cfa4cdee89258b4b97135682021d/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/8d52a324e2fa71303712b9264e751dc86cc1cfa4cdee89258b4b97135682021d/image.webp",
+        "frontPrompt": "Walk beside the road, away from the cars. Use ___."
       },
       {
         "word": "traffic lights",
@@ -175,7 +182,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Drivers stop at red and go at green. They watch the ___."
       },
       {
         "word": "a crossroads",
@@ -193,7 +201,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Two roads meet here. We have reached ___."
       },
       {
         "word": "a park",
@@ -204,7 +213,8 @@
         "audioId": "flashcard124-a-park.front",
         "backAudioId": "flashcard124-a-park.back",
         "visualLabel": "a park",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/0a6e19094b74a781de5610f97a4196090638fb07211e957935775fc2f20d5b76/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/0a6e19094b74a781de5610f97a4196090638fb07211e957935775fc2f20d5b76/image.webp",
+        "frontPrompt": "A public green place to walk, sit on the grass and relax. It's ___."
       },
       {
         "word": "a swimming pool",
@@ -222,7 +232,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "People can swim in this large artificial area of water. It's ___."
       },
       {
         "word": "a shopping center",
@@ -240,7 +251,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "There are many different shops inside one complex. It's ___."
       },
       {
         "word": "a supermarket",
@@ -258,7 +270,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I can buy food and household products in this large shop. It's ___."
       },
       {
         "word": "a warehouse",
@@ -276,7 +289,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Goods are stored here before going to shops. It's ___."
       },
       {
         "word": "green space",
@@ -287,7 +301,8 @@
         "audioId": "flashcard124-green-space.front",
         "backAudioId": "flashcard124-green-space.back",
         "visualLabel": "green space",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/ebeb1dae27e6450609adab5cdf32ca0b3eb3dbe4c168bd6496018d5dffb0ada9/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene161/ebeb1dae27e6450609adab5cdf32ca0b3eb3dbe4c168bd6496018d5dffb0ada9/image.webp",
+        "frontPrompt": "This part of the city has grass and trees rather than buildings. It's ___."
       }
     ]
   },

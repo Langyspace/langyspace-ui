@@ -1,3 +1,7 @@
+import cookTerm from '../assets/pronunciation-20261130/cook-dinner-word.mp3'
+import cookExample from '../assets/pronunciation-20261130/cook-dinner-example.mp3'
+import readTerm from '../assets/pronunciation-20261130/read-present-infinitive.mp3'
+import readExample from '../assets/pronunciation-20261130/read-present-example.mp3'
 import scene173_homework_hw173_012 from '../assets/native-scene173/b70af4db21e193addda814cb3a0489a4d804935849fb5aff0826efc5d623ac29.webp'
 import scene173_homework_hw173_013 from '../assets/native-scene173/8f4fbd75c1912f2a55e718de6288ccd54a2f7dcd9659c268633477c9886fe20a.webp'
 import scene173_homework_hw173_014 from '../assets/native-scene173/6f75c848559103014b24c871c57e40ab5455f976b013098b794cdfba67f2e140.webp'
@@ -46,7 +50,6 @@ import expanded124Asset0 from '../assets/flashcards124/a9c5985fd4ac48607643a556d
 import expanded124Asset1 from '../assets/flashcards124/64d681ce17260dd328c49198c2db3a29d907b95d0fce80130ac4703d47a00a15.mp3'
 import expanded124Asset2 from '../assets/flashcards124/a16efa5590db9c44372ec278614ba322053983fd963144d49d7de0d92883e0e4.mp3'
 import expanded124Asset3 from '../assets/flashcards124/31713b431d112299be9c33b85a0585c9a9a4dad2260c5e409dfd565782749542.mp3'
-import expanded124Asset4 from '../assets/flashcards124/6abd3498773e945fb40d51c394d327394178a7d64631db8b7fd5f3d4935f9b29.mp3'
 import expanded124Asset5 from '../assets/flashcards124/236b0d58f080b550d9345c81740f539c3dd296d8e6301aef6cf3b23afb82f942.mp3'
 import expanded124Asset6 from '../assets/flashcards124/28976bfb59fcae4bdc82a4fc1b1fc7bc3915d4897cbf41990e76e33f21ae3224.mp3'
 import expanded124Asset7 from '../assets/flashcards124/da9d14ff3db60a2020efaf3a07f5406d8a5cb47a09358f37f52205e01534d907.mp3'
@@ -59,6 +62,9 @@ import expanded124Asset21 from '../assets/flashcards124/a5550baa035bdc1060861025
 const prepared: PreparedPractice = {
   data: data as PreparedPractice['data'],
   recordings: [
+    { id: 'deck-a1-verbs-read.back', text: 'I usually read a book.', src: readExample },
+    { id: 'course-a1-04-cook-dinner.back', text: 'I usually cook dinner every evening.', src: cookExample },
+    { id: 'course-a1-04-cook-dinner.front', text: 'cook dinner', src: cookTerm },
     {
       id: 'deck-a1-verbs-brush.front',
       text: 'brush. I brush my teeth.',
@@ -79,11 +85,7 @@ const prepared: PreparedPractice = {
       text: 'drink. She drinks water.',
       src: expanded124Asset3,
     },
-    {
-      id: 'deck-a1-verbs-read.front',
-      text: 'read. I read a book.',
-      src: expanded124Asset4,
-    },
+    { id: 'deck-a1-verbs-read.front', text: 'read', src: readTerm },
     {
       id: 'deck-a1-verbs-watch.front',
       text: 'watch. She watches TV.',

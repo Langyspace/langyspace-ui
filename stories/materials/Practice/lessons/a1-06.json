@@ -114,7 +114,8 @@
         "visualLabel": "on",
         "imageSrc": "/flashcards-transparent/course-images/0d53bbfcff2999ecc75c407d381ad41130e2217b448464a4b7553174d23c3b0b/image.webp",
         "audioId": "course-a1-06-on.front",
-        "backAudioId": "course-a1-06-on.back"
+        "backAudioId": "course-a1-06-on.back",
+        "frontPrompt": "The book is resting ___ the table, not below it."
       },
       {
         "id": "course-a1-06-in",
@@ -125,7 +126,8 @@
         "visualLabel": "in",
         "imageSrc": "/flashcards-transparent/course-images/45782ad82ae1efcd84b96bf4e7d6a8fb5b332e1aeedf80a73aebd513d8fa496b/image.webp",
         "audioId": "course-a1-06-in.front",
-        "backAudioId": "course-a1-06-in.back"
+        "backAudioId": "course-a1-06-in.back",
+        "frontPrompt": "The cat is ___ the box. Only its head is outside."
       },
       {
         "id": "course-a1-06-under",
@@ -136,7 +138,8 @@
         "visualLabel": "under",
         "imageSrc": "/flashcards-transparent/course-images/52dad90b6dc77dd190675c92c04a56f0d92dd0d004c82354e1784bca49cb009e/image.webp",
         "audioId": "course-a1-06-under.front",
-        "backAudioId": "course-a1-06-under.back"
+        "backAudioId": "course-a1-06-under.back",
+        "frontPrompt": "The cat is ___ the bed. Look down to see it."
       },
       {
         "id": "course-a1-06-next-to",
@@ -147,7 +150,8 @@
         "visualLabel": "next to",
         "imageSrc": "/flashcards-transparent/course-images/13e0c1025430844fe2d8c11155fab20b59ed728b1c2bd28abab49652aa3d4ece/image.webp",
         "audioId": "course-a1-06-next-to.front",
-        "backAudioId": "course-a1-06-next-to.back"
+        "backAudioId": "course-a1-06-next-to.back",
+        "frontPrompt": "My chair is right ___ yours, side by side."
       },
       {
         "example": "The station is behind the hotel.",
@@ -158,7 +162,8 @@
         "word": "behind",
         "imageSrc": "/flashcards-transparent/a2/travel/behind/image.webp",
         "audioId": "deck-a2-travel-behind.front",
-        "backAudioId": "deck-a2-travel-behind.front"
+        "backAudioId": "deck-a2-travel-behind.front",
+        "frontPrompt": "The dog is ___ the door. Open it to see him."
       },
       {
         "example": "The taxi stopped in front of the hotel.",
@@ -169,7 +174,8 @@
         "word": "in front of",
         "imageSrc": "/flashcards-transparent/a2/travel/in-front-of/image.webp",
         "audioId": "deck-a2-travel-in-front-of.front",
-        "backAudioId": "deck-a2-travel-in-front-of.front"
+        "backAudioId": "deck-a2-travel-in-front-of.front",
+        "frontPrompt": "The taxi is ___ the hotel, by the main entrance."
       },
       {
         "example": "The café is between two shops.",
@@ -180,7 +186,8 @@
         "word": "between",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/d8d0ac56ad74ba1612e0cd9acc8db21a14e808f924a78cbc3ac40846f22cd51f/image.webp",
         "audioId": "deck-a2-travel-between.front",
-        "backAudioId": "deck-a2-travel-between.front"
+        "backAudioId": "deck-a2-travel-between.front",
+        "frontPrompt": "One shop is on the left and one on the right. The café is ___ them."
       },
       {
         "word": "a chair",
@@ -191,7 +198,8 @@
         "audioId": "flashcard124-a-chair.front",
         "backAudioId": "flashcard124-a-chair.back",
         "visualLabel": "a chair",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/47c5597773f0fad03568dd37a543644eccec4e2df529aab129a7701e8e401106/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/47c5597773f0fad03568dd37a543644eccec4e2df529aab129a7701e8e401106/image.webp",
+        "frontPrompt": "I need something to sit on. I need ___."
       },
       {
         "word": "a door",
@@ -202,7 +210,8 @@
         "audioId": "flashcard124-a-door.front",
         "backAudioId": "flashcard124-a-door.back",
         "visualLabel": "a door",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/d88ac761134375832ffc242a4e232c88731422d1da9f1322ea53dac57bef7488/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/d88ac761134375832ffc242a4e232c88731422d1da9f1322ea53dac57bef7488/image.webp",
+        "frontPrompt": "You open this to enter a room. It's ___."
       },
       {
         "word": "a window",
@@ -213,7 +222,8 @@
         "audioId": "flashcard124-a-window.front",
         "backAudioId": "flashcard124-a-window.back",
         "visualLabel": "a window",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/a94e952f68f045d0c82013c63c32f58ced53ee67b6069062ab9041b3d6cacf3c/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/a94e952f68f045d0c82013c63c32f58ced53ee67b6069062ab9041b3d6cacf3c/image.webp",
+        "frontPrompt": "You can look through this to see outside. It's ___."
       },
       {
         "word": "a desk",
@@ -224,7 +234,8 @@
         "audioId": "flashcard124-a-desk.front",
         "backAudioId": "flashcard124-a-desk.back",
         "visualLabel": "a desk",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/6b0d1ecb9497b50b510fd2b24a61212546de7e82b7da7a919a8e61f2ac8f5f15/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/6b0d1ecb9497b50b510fd2b24a61212546de7e82b7da7a919a8e61f2ac8f5f15/image.webp",
+        "frontPrompt": "I sit at this small table to work on my laptop. It's ___."
       }
     ]
   },
@@ -286,11 +297,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Tell me about a real or imaginary pet. Say its name and two things it has",
     "duration": "20–30 seconds",
-    "starters": ["I have a…", "My… has…", "Do you have…?"],
+    "starters": [
+      "I have a…",
+      "My… has…",
+      "Do you have…?"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

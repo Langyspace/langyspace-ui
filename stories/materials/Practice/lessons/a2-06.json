@@ -37,7 +37,8 @@
         "visualLabel": "a fever",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp",
         "audioId": "course-a2-06-fever.front",
-        "backAudioId": "course-a2-06-fever.back"
+        "backAudioId": "course-a2-06-fever.back",
+        "frontPrompt": "I feel very hot and my temperature is 39°C. I have ___."
       },
       {
         "id": "course-a2-06-cough",
@@ -48,7 +49,8 @@
         "visualLabel": "a cough",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/4a764da5a43df0579fe60e9266ccbd3de93a37cfb1a19d1478ebd36d5393b311/image.webp",
         "audioId": "course-a2-06-cough.front",
-        "backAudioId": "course-a2-06-cough.back"
+        "backAudioId": "course-a2-06-cough.back",
+        "frontPrompt": "I keep making a sudden sound from my throat. I have ___."
       },
       {
         "id": "course-a2-06-stomachache",
@@ -88,7 +90,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "My ear hurts. I have ___."
       },
       {
         "word": "a toothache",
@@ -106,7 +109,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "My tooth hurts. I have ___."
       },
       {
         "word": "a cold",
@@ -117,7 +121,8 @@
         "audioId": "flashcard124-a-cold.front",
         "backAudioId": "flashcard124-a-cold.back",
         "visualLabel": "a cold",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/4a764da5a43df0579fe60e9266ccbd3de93a37cfb1a19d1478ebd36d5393b311/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/4a764da5a43df0579fe60e9266ccbd3de93a37cfb1a19d1478ebd36d5393b311/image.webp",
+        "frontPrompt": "I'm sneezing and my nose is running. I think I have ___."
       },
       {
         "word": "dizzy",
@@ -135,7 +140,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "When I stand up, the room seems to spin. I feel ___."
       },
       {
         "word": "sick",
@@ -146,7 +152,8 @@
         "audioId": "flashcard124-sick.front",
         "backAudioId": "flashcard124-sick.back",
         "visualLabel": "sick",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp",
+        "frontPrompt": "I don't feel well today. I feel ___."
       },
       {
         "example": "I’m tired",
@@ -157,7 +164,8 @@
         "visualLabel": "tired",
         "word": "tired",
         "audioId": "course-a1-01-tired.front",
-        "backAudioId": "course-a1-01-tired.back"
+        "backAudioId": "course-a1-01-tired.back",
+        "frontPrompt": "I need to sleep. I'm very ___."
       },
       {
         "word": "a runny nose",
@@ -175,7 +183,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I keep needing tissues because I have ___."
       },
       {
         "word": "temperature",
@@ -186,7 +195,8 @@
         "audioId": "flashcard124-temperature.front",
         "backAudioId": "flashcard124-temperature.back",
         "visualLabel": "temperature",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp",
+        "frontPrompt": "I feel hot. Can you check my ___ with the thermometer?"
       },
       {
         "word": "medicine",
@@ -204,7 +214,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "This tablet may help when someone is ill. It's ___."
       },
       {
         "word": "rest",
@@ -215,7 +226,8 @@
         "audioId": "flashcard124-rest.front",
         "backAudioId": "flashcard124-rest.back",
         "visualLabel": "rest",
-        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp",
+        "frontPrompt": "You look tired. Sit down and get some ___."
       },
       {
         "word": "an appointment",
@@ -233,7 +245,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I want to see the doctor at three. Can I make ___?"
       },
       {
         "id": "course-a1-03-doctor",
@@ -262,7 +275,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where can I buy medicine? At ___."
       },
       {
         "word": "drink water",
@@ -347,11 +361,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: describe a fictional symptom and confirm appointment details",
     "duration": "45–60 seconds",
-    "starters": ["I have…", "It started…", "Could you confirm…?"],
+    "starters": [
+      "I have…",
+      "It started…",
+      "Could you confirm…?"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

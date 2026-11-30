@@ -15,7 +15,8 @@
         "visualLabel": "a hike",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/b5833e6452b4d26b0dcf19d7e031abb94fe366c61af76bb375018e250106bb45/image.webp",
         "audioId": "course-a2-11-hike.front",
-        "backAudioId": "course-a2-11-hike.back"
+        "backAudioId": "course-a2-11-hike.back",
+        "frontPrompt": "A long walk in the countryside is ___."
       },
       {
         "id": "course-a2-11-trail",
@@ -37,7 +38,8 @@
         "visualLabel": "a museum",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/210bc558bbcc5d2024f8aa293373ec3a463dedd82d4ba7c7f07491ecb69d994a/image.webp",
         "audioId": "course-a2-11-museum.front",
-        "backAudioId": "course-a2-11-museum.back"
+        "backAudioId": "course-a2-11-museum.back",
+        "frontPrompt": "We can see old objects and art here. Let's visit ___."
       },
       {
         "id": "course-a2-11-raincoat",
@@ -59,7 +61,8 @@
         "visualLabel": "a forecast",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/1df80b321f947385ac927281bec436442325176dd74186782b1fb0b2fcec000c/image.webp",
         "audioId": "course-a2-11-forecast.front",
-        "backAudioId": "course-a2-11-forecast.back"
+        "backAudioId": "course-a2-11-forecast.back",
+        "frontPrompt": "Will it rain tomorrow? Let's check ___."
       },
       {
         "id": "course-a2-11-backup-plan",
@@ -70,7 +73,8 @@
         "visualLabel": "a backup plan",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/53db67173eeb04a9c4ac2dc5e46fe97686829b6bdeaa3a243254914662ff6599/image.webp",
         "audioId": "course-a2-11-backup-plan.front",
-        "backAudioId": "course-a2-11-backup-plan.back"
+        "backAudioId": "course-a2-11-backup-plan.back",
+        "frontPrompt": "If the hike is cancelled, we'll visit a museum. That's ___."
       },
       {
         "word": "a storm",
@@ -88,7 +92,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "There is heavy rain, thunder and strong wind. There's ___."
       },
       {
         "word": "sunny",
@@ -99,7 +104,8 @@
         "audioId": "flashcard124-sunny.front",
         "backAudioId": "flashcard124-sunny.back",
         "visualLabel": "sunny",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/6b0d1ecb9497b50b510fd2b24a61212546de7e82b7da7a919a8e61f2ac8f5f15/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/6b0d1ecb9497b50b510fd2b24a61212546de7e82b7da7a919a8e61f2ac8f5f15/image.webp",
+        "frontPrompt": "There are no clouds and the sun is shining. It's ___ today."
       },
       {
         "word": "cloudy",
@@ -117,7 +123,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "The sky is full of clouds. It's ___ today."
       },
       {
         "word": "windy",
@@ -135,7 +142,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Hold on to your hat! It's very ___ today."
       },
       {
         "word": "an umbrella",
@@ -146,7 +154,8 @@
         "audioId": "flashcard124-an-umbrella.front",
         "backAudioId": "flashcard124-an-umbrella.back",
         "visualLabel": "an umbrella",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/c9a3807987a15b65f82d65cf552c2bd0f98dfd6f9317bbc12edf5a21c5a73149/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/c9a3807987a15b65f82d65cf552c2bd0f98dfd6f9317bbc12edf5a21c5a73149/image.webp",
+        "frontPrompt": "It's raining. I'll take ___ to keep the rain off me."
       },
       {
         "word": "a shelter",
@@ -164,7 +173,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "We need a covered place to wait out the rain. Let's find ___."
       },
       {
         "word": "cancel",
@@ -182,7 +192,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "The storm is too strong. We can't go. We need to ___ the trip."
       },
       {
         "word": "postpone",
@@ -193,7 +204,8 @@
         "audioId": "flashcard124-postpone.front",
         "backAudioId": "flashcard124-postpone.back",
         "visualLabel": "postpone",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/65c80284cb7b22c96f901bad950cc928f406b8d161dea34118798aef8cc0f966/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/65c80284cb7b22c96f901bad950cc928f406b8d161dea34118798aef8cc0f966/image.webp",
+        "frontPrompt": "Let's move the picnic from Saturday to Sunday. We'll ___ it."
       },
       {
         "word": "indoors",
@@ -204,7 +216,8 @@
         "audioId": "flashcard124-indoors.front",
         "backAudioId": "flashcard124-indoors.back",
         "visualLabel": "indoors",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/2399bfa682d8b665ba57203d4c293b2a21f6b4b82a3ef01b343fd6ca6fd12102/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/2399bfa682d8b665ba57203d4c293b2a21f6b4b82a3ef01b343fd6ca6fd12102/image.webp",
+        "frontPrompt": "It's raining. Let's stay ___, inside the house."
       },
       {
         "word": "dry",
@@ -222,7 +235,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "It hasn't rained. The path isn't wet; it's ___."
       },
       {
         "id": "course124-a204-v81-5",
@@ -259,14 +273,15 @@
       },
       {
         "example": "I bought a ticket online.",
-        "exampleTranslation": "Comprei um ingresso on-line.",
+        "exampleTranslation": "Comprei uma passagem on-line.",
         "id": "deck-a2-travel-ticket",
         "translation": "passagem",
         "visualLabel": "T",
         "word": "ticket",
         "imageSrc": "/flashcards-transparent/a2/travel/ticket/image.webp",
         "audioId": "deck-a2-travel-ticket.front",
-        "backAudioId": "deck-a2-travel-ticket.front"
+        "backAudioId": "deck-a2-travel-ticket.front",
+        "frontPrompt": "I pay for my trip and buy a ___."
       }
     ]
   },
@@ -340,11 +355,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: agree on a realistic backup plan for a day out",
     "duration": "45–60 seconds",
-    "starters": ["If it…, we’ll…", "We’ll… if…", "If…, we can…"],
+    "starters": [
+      "If it…, we’ll…",
+      "We’ll… if…",
+      "If…, we can…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

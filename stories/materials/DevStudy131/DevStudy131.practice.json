@@ -2,7 +2,9 @@
   "key": "extra-dev-study",
   "code": "DEV.01",
   "title": "Build your path into tech",
-  "publishedEnvironments": ["staging"],
+  "publishedEnvironments": [
+    "staging"
+  ],
   "homeworkCopy": {
     "title": "Meu caminho na tecnologia",
     "first": "Estudar o vocabulário de estudos e projetos nos flashcards",
@@ -29,7 +31,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "This step-by-step lesson shows me how to build a feature. It's ___."
       },
       {
         "id": "dev-study131.1",
@@ -47,7 +50,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where are the written instructions explaining how the tool works? Check the ___."
       },
       {
         "id": "dev-study131.2",
@@ -65,7 +69,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "The app tells me something went wrong. It displays ___."
       },
       {
         "id": "dev-study131.3",
@@ -83,7 +88,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I'm building a small app to learn, rather than for a client. It's ___."
       },
       {
         "id": "dev-study131.4",
@@ -101,7 +107,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Which topic will I learn each week? I need ___."
       },
       {
         "id": "dev-study131.5",
@@ -119,7 +126,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where can people see examples of my past work? In ___."
       },
       {
         "id": "dev-study131.6",
@@ -137,7 +145,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where do we store the project's code and change history? In ___."
       },
       {
         "id": "dev-study131.7",
@@ -155,7 +164,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I work on the part of the app users see and interact with: the ___."
       },
       {
         "id": "dev-study131.8",
@@ -173,7 +183,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "This part processes requests and talks to the database. It's the ___."
       },
       {
         "id": "dev-study131.9",
@@ -184,7 +195,8 @@
         "visualLabel": "a login screen",
         "audioId": "HW.9.front",
         "backAudioId": "HW.9.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d5300dab993c74871618ff662b74f988a8cbae98fd312ab7f93ebffb5a2e931/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d5300dab993c74871618ff662b74f988a8cbae98fd312ab7f93ebffb5a2e931/image.webp",
+        "frontPrompt": "Before entering the app, I type my email and password on ___."
       },
       {
         "id": "dev-study131.10",
@@ -195,7 +207,8 @@
         "visualLabel": "a form",
         "audioId": "HW.10.front",
         "backAudioId": "HW.10.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d5300dab993c74871618ff662b74f988a8cbae98fd312ab7f93ebffb5a2e931/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d5300dab993c74871618ff662b74f988a8cbae98fd312ab7f93ebffb5a2e931/image.webp",
+        "frontPrompt": "Fill in the boxes and submit your details. You need to complete ___."
       },
       {
         "id": "dev-study131.11",
@@ -206,7 +219,8 @@
         "visualLabel": "a password",
         "audioId": "HW.11.front",
         "backAudioId": "HW.11.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/e482baeb6853332459574a975008557cd6d4c9278f9b49b5f475688f3735f028/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/e482baeb6853332459574a975008557cd6d4c9278f9b49b5f475688f3735f028/image.webp",
+        "frontPrompt": "I use a secret word to sign in. It's ___."
       },
       {
         "id": "dev-study131.12",
@@ -224,7 +238,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where can I send you a message online? Can you give me ___?"
       },
       {
         "id": "dev-study131.13",
@@ -235,7 +250,8 @@
         "visualLabel": "a button",
         "audioId": "HW.13.front",
         "backAudioId": "HW.13.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/22d4ad9635452551662e6c97932980e492fa8f7a3b73a42aa0952118aa369e20/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/22d4ad9635452551662e6c97932980e492fa8f7a3b73a42aa0952118aa369e20/image.webp",
+        "frontPrompt": "Click this control to submit your details. It's ___."
       },
       {
         "id": "dev-study131.14",
@@ -253,7 +269,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I need to try the app without using a real customer's profile. I'll use ___."
       },
       {
         "id": "dev-study131.15",
@@ -264,7 +281,8 @@
         "visualLabel": "a layout",
         "audioId": "HW.15.front",
         "backAudioId": "HW.15.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d3038f82ff3a10e03d978419c7a3395801c55ddfd4d5bf42cdf3876a2189ccd/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d3038f82ff3a10e03d978419c7a3395801c55ddfd4d5bf42cdf3876a2189ccd/image.webp",
+        "frontPrompt": "Where should the buttons, images and text go? We need ___."
       },
       {
         "id": "dev-study131.16",
@@ -282,7 +300,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Our app needs to request data from another system. It communicates through ___."
       },
       {
         "id": "dev-study131.17",
@@ -293,7 +312,8 @@
         "visualLabel": "task",
         "audioId": "HW.17.front",
         "backAudioId": "HW.17.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d3038f82ff3a10e03d978419c7a3395801c55ddfd4d5bf42cdf3876a2189ccd/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d3038f82ff3a10e03d978419c7a3395801c55ddfd4d5bf42cdf3876a2189ccd/image.webp",
+        "frontPrompt": "What work do I need to do next? Which ___ should I start?"
       },
       {
         "id": "dev-study131.18",
@@ -304,7 +324,8 @@
         "visualLabel": "deadline",
         "audioId": "HW.18.front",
         "backAudioId": "HW.18.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/bd6d4d08ac9e42ad4a2d6a728fd5d026f5eab053a6afe618e526d6ecf15c6456/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/bd6d4d08ac9e42ad4a2d6a728fd5d026f5eab053a6afe618e526d6ecf15c6456/image.webp",
+        "frontPrompt": "The work must be finished by Friday. That's the ___."
       },
       {
         "id": "dev-study131.19",
@@ -315,7 +336,8 @@
         "visualLabel": "feedback",
         "audioId": "HW.19.front",
         "backAudioId": "HW.19.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/7c5ca63718143557b6f58265ac3675e690f37525470f3383778afdd1be9b9a1a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/7c5ca63718143557b6f58265ac3675e690f37525470f3383778afdd1be9b9a1a/image.webp",
+        "frontPrompt": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
       }
     ]
   },

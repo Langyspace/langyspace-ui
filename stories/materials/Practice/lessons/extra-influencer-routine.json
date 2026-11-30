@@ -19,7 +19,8 @@
         "imageSrc": "/flashcards-transparent/course-images/df5b73ccaf7d53cdb46512c3c8ea1f10380a3b4f84b4691d7d99323e0ab1ebb6/image.webp",
         "visualLabel": "wake up",
         "audioId": "course-extra-influencer-routine-v1.front",
-        "backAudioId": "course-extra-influencer-routine-v1.back"
+        "backAudioId": "course-extra-influencer-routine-v1.back",
+        "frontPrompt": "My alarm rings at seven. I ___ and open my eyes."
       },
       {
         "id": "course-extra-influencer-routine-v2",
@@ -30,7 +31,8 @@
         "imageSrc": "/flashcards-transparent/course-images/df5b73ccaf7d53cdb46512c3c8ea1f10380a3b4f84b4691d7d99323e0ab1ebb6/image.webp",
         "visualLabel": "get out of bed",
         "audioId": "course-extra-influencer-routine-v2.front",
-        "backAudioId": "course-extra-influencer-routine-v2.back"
+        "backAudioId": "course-extra-influencer-routine-v2.back",
+        "frontPrompt": "I'm awake, but still lying down. It's time to ___."
       },
       {
         "id": "course-extra-influencer-routine-v3",
@@ -41,7 +43,8 @@
         "imageSrc": "/flashcards-transparent/course-images/df5b73ccaf7d53cdb46512c3c8ea1f10380a3b4f84b4691d7d99323e0ab1ebb6/image.webp",
         "visualLabel": "open the curtains",
         "audioId": "course-extra-influencer-routine-v3.front",
-        "backAudioId": "course-extra-influencer-routine-v3.back"
+        "backAudioId": "course-extra-influencer-routine-v3.back",
+        "frontPrompt": "It's dark in my bedroom. I ___ to let the daylight in."
       },
       {
         "id": "course-extra-influencer-routine-v4",
@@ -52,7 +55,8 @@
         "imageSrc": "/flashcards-transparent/course-images/df5b73ccaf7d53cdb46512c3c8ea1f10380a3b4f84b4691d7d99323e0ab1ebb6/image.webp",
         "visualLabel": "make the bed",
         "audioId": "course-extra-influencer-routine-v4.front",
-        "backAudioId": "course-extra-influencer-routine-v4.back"
+        "backAudioId": "course-extra-influencer-routine-v4.back",
+        "frontPrompt": "I straighten the sheets and put the pillows in place. I ___."
       },
       {
         "id": "course-extra-influencer-routine-v5",
@@ -63,7 +67,8 @@
         "imageSrc": "/flashcards-transparent/course-images/df5b73ccaf7d53cdb46512c3c8ea1f10380a3b4f84b4691d7d99323e0ab1ebb6/image.webp",
         "visualLabel": "make coffee",
         "audioId": "course-extra-influencer-routine-v5.front",
-        "backAudioId": "course-extra-influencer-routine-v5.back"
+        "backAudioId": "course-extra-influencer-routine-v5.back",
+        "frontPrompt": "I put water and ground beans in the machine. I ___."
       },
       {
         "id": "course-extra-influencer-routine-v6",
@@ -74,7 +79,8 @@
         "imageSrc": "/flashcards-transparent/course-images/df5b73ccaf7d53cdb46512c3c8ea1f10380a3b4f84b4691d7d99323e0ab1ebb6/image.webp",
         "visualLabel": "have breakfast",
         "audioId": "course-extra-influencer-routine-v6.front",
-        "backAudioId": "course-extra-influencer-routine-v6.back"
+        "backAudioId": "course-extra-influencer-routine-v6.back",
+        "frontPrompt": "It's my first meal of the day. I ___ at eight."
       },
       {
         "id": "course-extra-influencer-routine-v7",
@@ -85,7 +91,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a5550baa035bdc106086102513e46f5f1cef456fc345ddb9fa4ca30d473bdd21/image.webp",
         "visualLabel": "choose an outfit",
         "audioId": "course-extra-influencer-routine-v7.front",
-        "backAudioId": "course-extra-influencer-routine-v7.back"
+        "backAudioId": "course-extra-influencer-routine-v7.back",
+        "frontPrompt": "A dress or jeans today? I need to ___."
       },
       {
         "id": "course-extra-influencer-routine-v8",
@@ -96,7 +103,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a5550baa035bdc106086102513e46f5f1cef456fc345ddb9fa4ca30d473bdd21/image.webp",
         "visualLabel": "get dressed",
         "audioId": "course-extra-influencer-routine-v8.front",
-        "backAudioId": "course-extra-influencer-routine-v8.back"
+        "backAudioId": "course-extra-influencer-routine-v8.back",
+        "frontPrompt": "I'm in my pajamas. I ___ before I go out."
       },
       {
         "id": "course-extra-influencer-routine-v9",
@@ -107,7 +115,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a5550baa035bdc106086102513e46f5f1cef456fc345ddb9fa4ca30d473bdd21/image.webp",
         "visualLabel": "put on sneakers",
         "audioId": "course-extra-influencer-routine-v9.front",
-        "backAudioId": "course-extra-influencer-routine-v9.back"
+        "backAudioId": "course-extra-influencer-routine-v9.back",
+        "frontPrompt": "I'm going to the gym. I ___, not sandals."
       },
       {
         "id": "course-extra-influencer-routine-v10",
@@ -118,7 +127,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a5550baa035bdc106086102513e46f5f1cef456fc345ddb9fa4ca30d473bdd21/image.webp",
         "visualLabel": "tie your hair up",
         "audioId": "course-extra-influencer-routine-v10.front",
-        "backAudioId": "course-extra-influencer-routine-v10.back"
+        "backAudioId": "course-extra-influencer-routine-v10.back",
+        "frontPrompt": "Your hair is in your face. You can ___ with a hairband."
       },
       {
         "id": "course-extra-influencer-routine-v11",
@@ -129,7 +139,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a5550baa035bdc106086102513e46f5f1cef456fc345ddb9fa4ca30d473bdd21/image.webp",
         "visualLabel": "put on makeup",
         "audioId": "course-extra-influencer-routine-v11.front",
-        "backAudioId": "course-extra-influencer-routine-v11.back"
+        "backAudioId": "course-extra-influencer-routine-v11.back",
+        "frontPrompt": "I use foundation and lipstick. I ___ before going out."
       },
       {
         "id": "course-extra-influencer-routine-v12",
@@ -140,7 +151,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a5550baa035bdc106086102513e46f5f1cef456fc345ddb9fa4ca30d473bdd21/image.webp",
         "visualLabel": "pack your gym bag",
         "audioId": "course-extra-influencer-routine-v12.front",
-        "backAudioId": "course-extra-influencer-routine-v12.back"
+        "backAudioId": "course-extra-influencer-routine-v12.back",
+        "frontPrompt": "Put your towel, trainers and water bottle together. Time to ___."
       },
       {
         "id": "course-extra-influencer-routine-v13",
@@ -151,7 +163,8 @@
         "imageSrc": "/flashcards-transparent/course-images/7a0f006aed43a41b68abd3bd1e97eec104624afb5e6a4f38a3c643b5ecc9ab56/image.webp",
         "visualLabel": "warm up",
         "audioId": "course-extra-influencer-routine-v13.front",
-        "backAudioId": "course-extra-influencer-routine-v13.back"
+        "backAudioId": "course-extra-influencer-routine-v13.back",
+        "frontPrompt": "Before exercising hard, I move gently to ___ my muscles."
       },
       {
         "id": "course-extra-influencer-routine-v14",
@@ -162,7 +175,8 @@
         "imageSrc": "/flashcards-transparent/course-images/7a0f006aed43a41b68abd3bd1e97eec104624afb5e6a4f38a3c643b5ecc9ab56/image.webp",
         "visualLabel": "lift weights",
         "audioId": "course-extra-influencer-routine-v14.front",
-        "backAudioId": "course-extra-influencer-routine-v14.back"
+        "backAudioId": "course-extra-influencer-routine-v14.back",
+        "frontPrompt": "I pick up dumbbells to make my muscles stronger. I ___."
       },
       {
         "id": "course-extra-influencer-routine-v15",
@@ -173,7 +187,8 @@
         "imageSrc": "/flashcards-transparent/course-images/7a0f006aed43a41b68abd3bd1e97eec104624afb5e6a4f38a3c643b5ecc9ab56/image.webp",
         "visualLabel": "use a machine",
         "audioId": "course-extra-influencer-routine-v15.front",
-        "backAudioId": "course-extra-influencer-routine-v15.back"
+        "backAudioId": "course-extra-influencer-routine-v15.back",
+        "frontPrompt": "At the gym, I sit on the equipment and follow the instructions. I ___."
       },
       {
         "id": "course-extra-influencer-routine-v16",
@@ -184,7 +199,8 @@
         "imageSrc": "/flashcards-transparent/course-images/7a0f006aed43a41b68abd3bd1e97eec104624afb5e6a4f38a3c643b5ecc9ab56/image.webp",
         "visualLabel": "take a break",
         "audioId": "course-extra-influencer-routine-v16.front",
-        "backAudioId": "course-extra-influencer-routine-v16.back"
+        "backAudioId": "course-extra-influencer-routine-v16.back",
+        "frontPrompt": "You've been exercising for an hour. Stop for a moment and ___."
       },
       {
         "id": "course-extra-influencer-routine-v17",
@@ -195,7 +211,8 @@
         "imageSrc": "/flashcards-transparent/course-images/7a0f006aed43a41b68abd3bd1e97eec104624afb5e6a4f38a3c643b5ecc9ab56/image.webp",
         "visualLabel": "drink water",
         "audioId": "course-extra-influencer-routine-v17.front",
-        "backAudioId": "course-extra-influencer-routine-v17.back"
+        "backAudioId": "course-extra-influencer-routine-v17.back",
+        "frontPrompt": "I'm thirsty after exercising. I ___ from my bottle."
       },
       {
         "id": "course-extra-influencer-routine-v18",
@@ -206,7 +223,8 @@
         "imageSrc": "/flashcards-transparent/course-images/7a0f006aed43a41b68abd3bd1e97eec104624afb5e6a4f38a3c643b5ecc9ab56/image.webp",
         "visualLabel": "stretch",
         "audioId": "course-extra-influencer-routine-v18.front",
-        "backAudioId": "course-extra-influencer-routine-v18.back"
+        "backAudioId": "course-extra-influencer-routine-v18.back",
+        "frontPrompt": "After exercising, I slowly lengthen my muscles. I ___."
       },
       {
         "id": "course-extra-influencer-routine-v19",
@@ -217,7 +235,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a1d9ebf8efbf001c094909967e2b8cef24c9a827293468f7da1e92f6e6e15bb0/image.webp",
         "visualLabel": "remove your makeup",
         "audioId": "course-extra-influencer-routine-v19.front",
-        "backAudioId": "course-extra-influencer-routine-v19.back"
+        "backAudioId": "course-extra-influencer-routine-v19.back",
+        "frontPrompt": "It's bedtime. You still have lipstick and foundation on. First, ___."
       },
       {
         "id": "course-extra-influencer-routine-v20",
@@ -228,7 +247,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a1d9ebf8efbf001c094909967e2b8cef24c9a827293468f7da1e92f6e6e15bb0/image.webp",
         "visualLabel": "wash your face",
         "audioId": "course-extra-influencer-routine-v20.front",
-        "backAudioId": "course-extra-influencer-routine-v20.back"
+        "backAudioId": "course-extra-influencer-routine-v20.back",
+        "frontPrompt": "Use water and a gentle cleanser on your cheeks and forehead. ___."
       },
       {
         "id": "course-extra-influencer-routine-v21",
@@ -239,7 +259,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a1d9ebf8efbf001c094909967e2b8cef24c9a827293468f7da1e92f6e6e15bb0/image.webp",
         "visualLabel": "put on moisturizer",
         "audioId": "course-extra-influencer-routine-v21.front",
-        "backAudioId": "course-extra-influencer-routine-v21.back"
+        "backAudioId": "course-extra-influencer-routine-v21.back",
+        "frontPrompt": "My skin feels dry after washing. I ___ to keep it soft."
       },
       {
         "id": "course-extra-influencer-routine-v22",
@@ -250,7 +271,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a1d9ebf8efbf001c094909967e2b8cef24c9a827293468f7da1e92f6e6e15bb0/image.webp",
         "visualLabel": "put on pajamas",
         "audioId": "course-extra-influencer-routine-v22.front",
-        "backAudioId": "course-extra-influencer-routine-v22.back"
+        "backAudioId": "course-extra-influencer-routine-v22.back",
+        "frontPrompt": "I take off my day clothes and ___ before bed."
       },
       {
         "id": "course-extra-influencer-routine-v23",
@@ -261,7 +283,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a1d9ebf8efbf001c094909967e2b8cef24c9a827293468f7da1e92f6e6e15bb0/image.webp",
         "visualLabel": "set an alarm",
         "audioId": "course-extra-influencer-routine-v23.front",
-        "backAudioId": "course-extra-influencer-routine-v23.back"
+        "backAudioId": "course-extra-influencer-routine-v23.back",
+        "frontPrompt": "I need to get up at seven tomorrow. I ___ on my phone."
       },
       {
         "id": "course-extra-influencer-routine-v24",
@@ -272,7 +295,8 @@
         "imageSrc": "/flashcards-transparent/course-images/a1d9ebf8efbf001c094909967e2b8cef24c9a827293468f7da1e92f6e6e15bb0/image.webp",
         "visualLabel": "go to bed",
         "audioId": "course-extra-influencer-routine-v24.front",
-        "backAudioId": "course-extra-influencer-routine-v24.back"
+        "backAudioId": "course-extra-influencer-routine-v24.back",
+        "frontPrompt": "It's late and I'm sleepy. I ___ at ten."
       }
     ]
   },

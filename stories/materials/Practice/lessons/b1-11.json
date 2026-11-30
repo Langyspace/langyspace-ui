@@ -15,7 +15,8 @@
         "visualLabel": "a guest",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/d4d0d21a391e5fb76de67eacda1b23b7b554733fdb7e3c7a104df46714c2c128/image.webp",
         "audioId": "course-b1-11-guest.front",
-        "backAudioId": "course-b1-11-guest.back"
+        "backAudioId": "course-b1-11-guest.back",
+        "frontPrompt": "I don't live here; I've been invited to the party. I'm ___."
       },
       {
         "id": "course-b1-11-host",
@@ -26,7 +27,8 @@
         "visualLabel": "a host",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/84bc70e5520aa29bae7365a1ca6177791bb7ee215c22ce373f3e7048b868a48c/image.webp",
         "audioId": "course-b1-11-host.front",
-        "backAudioId": "course-b1-11-host.back"
+        "backAudioId": "course-b1-11-host.back",
+        "frontPrompt": "It's my party. I welcome the people I've invited. I'm ___."
       },
       {
         "id": "course-b1-11-couple",
@@ -37,7 +39,8 @@
         "visualLabel": "a couple",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/6d112af8268d283a4fbbad612ab0e8474536ad756ecd3c8459f5332d2ff098dd/image.webp",
         "audioId": "course-b1-11-couple.front",
-        "backAudioId": "course-b1-11-couple.back"
+        "backAudioId": "course-b1-11-couple.back",
+        "frontPrompt": "They are in a relationship. They are ___."
       },
       {
         "id": "course-b1-11-speech",
@@ -48,7 +51,8 @@
         "visualLabel": "a speech",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/bdcfe2bf21927abb40ccc81365b53f1a78f1cf7f5b64999faaad2ed13399b344/image.webp",
         "audioId": "course-b1-11-speech.front",
-        "backAudioId": "course-b1-11-speech.back"
+        "backAudioId": "course-b1-11-speech.back",
+        "frontPrompt": "The host stands up and says a few words to everyone. He gives ___."
       },
       {
         "id": "course-b1-11-dance-floor",
@@ -59,7 +63,8 @@
         "visualLabel": "a dance floor",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/73973e6a5a9ccb109f32c4fad8acdc9bb083ff00fcba5a8f7f50fcdb6105eb1b/image.webp",
         "audioId": "course-b1-11-dance-floor.front",
-        "backAudioId": "course-b1-11-dance-floor.back"
+        "backAudioId": "course-b1-11-dance-floor.back",
+        "frontPrompt": "This area is where people stand up and move to the music. It's ___."
       },
       {
         "id": "course-b1-11-celebration",
@@ -70,7 +75,8 @@
         "visualLabel": "a celebration",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/635b5fd304668546441c0eb7497d3bc6535ab937fe379b57fbf56a725fe775ee/image.webp",
         "audioId": "course-b1-11-celebration.front",
-        "backAudioId": "course-b1-11-celebration.back"
+        "backAudioId": "course-b1-11-celebration.back",
+        "frontPrompt": "We're having a party because they've got married. It's ___."
       },
       {
         "example": "He wears a white shirt to work.",
@@ -114,7 +120,8 @@
         "word": "tie",
         "imageSrc": "/flashcards-transparent/a1/verbs/tie/image.webp",
         "audioId": "deck-a1-verbs-tie.front",
-        "backAudioId": "deck-a1-verbs-tie.front"
+        "backAudioId": "deck-a1-verbs-tie.front",
+        "frontPrompt": "Before the party, I ___ my shoelaces. (amarrar)"
       },
       {
         "example": "Wear a hat to protect yourself from the sun.",
@@ -213,7 +220,8 @@
         "word": "smile",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/20b810d603daf4e4c936be88a94da8b3320ee084dbe4830b73ab6d92f584f279/image.webp",
         "audioId": "deck-a1-verbs-smile.front",
-        "backAudioId": "deck-a1-verbs-smile.front"
+        "backAudioId": "deck-a1-verbs-smile.front",
+        "frontPrompt": "The photographer says “Cheese!” and I ___."
       },
       {
         "example": "They dance at home.",
@@ -298,11 +306,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: identify someone clearly and make an introduction using known facts",
     "duration": "60–90 seconds",
-    "starters": ["The person who…", "The… that…", "That’s where…"],
+    "starters": [
+      "The person who…",
+      "The… that…",
+      "That’s where…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

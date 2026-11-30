@@ -7,6 +7,7 @@ export interface PracticeCard {
   translation: string
   example: string
   exampleTranslation: string
+  frontPrompt?: string
   imageSrc?: string
   imageRegion?: PictureRegion
   visualLabel: string

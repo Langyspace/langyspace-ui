@@ -15,7 +15,8 @@
         "visualLabel": "a job offer",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/c28fd56cb3f35e812284dc91d2e17f98e7e2fca89cf5bd1118be9cb621b20c12/image.webp",
         "audioId": "course-b1-06-job-offer.front",
-        "backAudioId": "course-b1-06-job-offer.back"
+        "backAudioId": "course-b1-06-job-offer.back",
+        "frontPrompt": "The company wants to hire me. They've sent me ___."
       },
       {
         "id": "course-b1-06-salary",
@@ -26,7 +27,8 @@
         "visualLabel": "a salary",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/6b87504226aba5b164f0f7deb7ca6fe7f60eeec6f723377e9ba375a7b481bffc/image.webp",
         "audioId": "course-b1-06-salary.front",
-        "backAudioId": "course-b1-06-salary.back"
+        "backAudioId": "course-b1-06-salary.back",
+        "frontPrompt": "The job pays €3,000 a month. That's ___ of €36,000 a year."
       },
       {
         "id": "course-b1-06-commute",
@@ -37,7 +39,8 @@
         "visualLabel": "a commute",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/e397d74aa42e5f4e735c8f2e245c6941e7ded7b83d51ce82212cea5b3c97315a/image.webp",
         "audioId": "course-b1-06-commute.front",
-        "backAudioId": "course-b1-06-commute.back"
+        "backAudioId": "course-b1-06-commute.back",
+        "frontPrompt": "An hour from home to work every day? That's ___ I'd like to avoid."
       },
       {
         "id": "course-b1-06-working-hours",
@@ -48,7 +51,8 @@
         "visualLabel": "working hours",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/0837a7c49d6e8e514967804a1a6da42c925536ae869bdc3782ee1d27ad078339/image.webp",
         "audioId": "course-b1-06-working-hours.front",
-        "backAudioId": "course-b1-06-working-hours.back"
+        "backAudioId": "course-b1-06-working-hours.back",
+        "frontPrompt": "I start at nine and finish at five. Those are my ___."
       },
       {
         "id": "course-b1-06-relocate",
@@ -59,7 +63,8 @@
         "visualLabel": "relocate",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/84fe6bec28fed68e79a5a335adeafe2b0552b4029bb2efa44ceeb9e9f50d157f/image.webp",
         "audioId": "course-b1-06-relocate.front",
-        "backAudioId": "course-b1-06-relocate.back"
+        "backAudioId": "course-b1-06-relocate.back",
+        "frontPrompt": "The job is in another city, so I'd have to ___."
       },
       {
         "id": "course-b1-06-career-opportunity",
@@ -70,7 +75,8 @@
         "visualLabel": "a career opportunity",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/a72c8f139f4671eba407772d046e6749473c8cf4ff4b3917cb2035859633f1c7/image.webp",
         "audioId": "course-b1-06-career-opportunity.front",
-        "backAudioId": "course-b1-06-career-opportunity.back"
+        "backAudioId": "course-b1-06-career-opportunity.back",
+        "frontPrompt": "This role could help me grow professionally. It's ___."
       },
       {
         "example": "I need to review the contract.",
@@ -81,7 +87,8 @@
         "word": "contract",
         "imageSrc": "/flashcards-transparent/b2/business/contract/image.webp",
         "audioId": "deck-b2-business-contract.front",
-        "backAudioId": "deck-b2-business-contract.front"
+        "backAudioId": "deck-b2-business-contract.front",
+        "frontPrompt": "The written agreement sets out my pay and hours. I'll read the ___ before signing."
       },
       {
         "example": "The company offers good benefits.",
@@ -92,7 +99,8 @@
         "word": "benefits",
         "imageSrc": "/flashcards-transparent/b2/business/benefits/image.webp",
         "audioId": "deck-b2-business-benefits.front",
-        "backAudioId": "deck-b2-business-benefits.front"
+        "backAudioId": "deck-b2-business-benefits.front",
+        "frontPrompt": "The pay is good, and the job includes health insurance. What other ___ are there?"
       },
       {
         "example": "He took annual leave in July.",
@@ -103,7 +111,8 @@
         "word": "annual leave",
         "imageSrc": "/flashcards-transparent/b2/business/annual-leave/image.webp",
         "audioId": "deck-b2-business-annual-leave.front",
-        "backAudioId": "deck-b2-business-annual-leave.front"
+        "backAudioId": "deck-b2-business-annual-leave.front",
+        "frontPrompt": "I have twenty paid days off for holidays. That's my ___."
       },
       {
         "example": "Remote work is common in this company.",
@@ -114,7 +123,8 @@
         "word": "remote work",
         "imageSrc": "/flashcards-transparent/b2/business/remote-work/image.webp",
         "audioId": "deck-b2-business-remote-work.front",
-        "backAudioId": "deck-b2-business-remote-work.front"
+        "backAudioId": "deck-b2-business-remote-work.front",
+        "frontPrompt": "I do my job from home instead of the office. I prefer ___."
       },
       {
         "example": "We follow a hybrid work model.",
@@ -125,7 +135,8 @@
         "word": "hybrid work",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/2b1d5268a87af264cbadcc27ef433f7bdedd1f454c4a94de1e3a66bdcbb99781/image.webp",
         "audioId": "deck-b2-business-hybrid-work.front",
-        "backAudioId": "deck-b2-business-hybrid-work.front"
+        "backAudioId": "deck-b2-business-hybrid-work.front",
+        "frontPrompt": "I work at home three days and in the office two. It's ___."
       },
       {
         "example": "The workload is heavier than I expected.",
@@ -136,7 +147,8 @@
         "word": "workload",
         "imageSrc": "/flashcards-transparent/b2/academy/workload/image.webp",
         "audioId": "deck-b2-academy-workload.front",
-        "backAudioId": "deck-b2-academy-workload.front"
+        "backAudioId": "deck-b2-academy-workload.front",
+        "frontPrompt": "I have too many tasks this week. My ___ is too heavy."
       },
       {
         "example": "She got a promotion last month.",
@@ -147,7 +159,8 @@
         "word": "promotion",
         "imageSrc": "/flashcards-transparent/b2/business/promotion/image.webp",
         "audioId": "deck-b2-business-promotion.front",
-        "backAudioId": "deck-b2-business-promotion.front"
+        "backAudioId": "deck-b2-business-promotion.front",
+        "frontPrompt": "I'm moving to a more senior role at the same company. I've got a ___."
       },
       {
         "example": "The new employees need training.",
@@ -158,7 +171,8 @@
         "word": "training",
         "imageSrc": "/flashcards-transparent/b2/business/training/image.webp",
         "audioId": "deck-b2-business-training.front",
-        "backAudioId": "deck-b2-business-training.front"
+        "backAudioId": "deck-b2-business-training.front",
+        "frontPrompt": "I'm learning how to use the new system. The company provides ___."
       },
       {
         "example": "I need to request some time off.",
@@ -169,7 +183,8 @@
         "word": "time off",
         "imageSrc": "/flashcards-transparent/b2/business/time-off/image.webp",
         "audioId": "deck-b2-business-time-off.front",
-        "backAudioId": "deck-b2-business-time-off.front"
+        "backAudioId": "deck-b2-business-time-off.front",
+        "frontPrompt": "I need a few days away from work. Can I take some ___?"
       },
       {
         "example": "My study schedule includes breaks.",
@@ -180,7 +195,8 @@
         "word": "schedule",
         "imageSrc": "/flashcards-transparent/b2/academy/schedule/image.webp",
         "audioId": "deck-b2-academy-schedule.front",
-        "backAudioId": "deck-b2-academy-schedule.front"
+        "backAudioId": "deck-b2-academy-schedule.front",
+        "frontPrompt": "What time is each meeting? Let me check my ___."
       },
       {
         "example": "The budget is limited.",
@@ -191,7 +207,8 @@
         "word": "budget",
         "imageSrc": "/flashcards-transparent/b2/business/budget/image.webp",
         "audioId": "deck-b2-business-budget.front",
-        "backAudioId": "deck-b2-business-budget.front"
+        "backAudioId": "deck-b2-business-budget.front",
+        "frontPrompt": "We can spend €500, no more. That's our ___."
       },
       {
         "example": "This is part of my responsibility.",
@@ -202,7 +219,8 @@
         "word": "responsibility",
         "imageSrc": "/flashcards-transparent/b2/business/responsibility/image.webp",
         "audioId": "deck-b2-business-responsibility.front",
-        "backAudioId": "deck-b2-business-responsibility.front"
+        "backAudioId": "deck-b2-business-responsibility.front",
+        "frontPrompt": "It's my job to keep this information safe. That's my ___."
       },
       {
         "example": "Each team member has a clear role.",
@@ -213,7 +231,8 @@
         "word": "team member",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/08b2cdff770d6556d1599c7492da162f0e8d7bee4fb89e7ef0f349084d6c4d23/image.webp",
         "audioId": "deck-b2-business-team-member.front",
-        "backAudioId": "deck-b2-business-team-member.front"
+        "backAudioId": "deck-b2-business-team-member.front",
+        "frontPrompt": "Ana works with us on the same project. She's a ___."
       },
       {
         "example": "What is your role in the company?",
@@ -224,7 +243,8 @@
         "word": "role",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/d7bd627476c945c8a6c6d2fb10612e961a73e4b21c008058d8f52dd60aac2ddb/image.webp",
         "audioId": "deck-b2-business-role.front",
-        "backAudioId": "deck-b2-business-role.front"
+        "backAudioId": "deck-b2-business-role.front",
+        "frontPrompt": "What do you do in the company? What's your ___?"
       }
     ]
   },
@@ -298,7 +318,10 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note: explore a hypothetical choice before giving advice",
     "duration": "60–90 seconds",

@@ -1,0 +1,17 @@
+[
+  {
+    "lesson": "a1-04",
+    "card": {
+      "id": "course-a1-04-cook-dinner",
+      "word": "cook dinner",
+      "translation": "preparar o jantar",
+      "example": "I usually cook dinner every evening.",
+      "exampleTranslation": "Costumo preparar o jantar todas as noites.",
+      "frontPrompt": "I prepare the evening meal. I ___.",
+      "visualLabel": "💬",
+      "audioId": "course-a1-04-cook-dinner.front",
+      "backAudioId": "course-a1-04-cook-dinner.back"
+    },
+    "source": "Existing ElevenLabs recording of Lucas in A2.01; label and example clipped separately from the source recording. See pronunciation-20261130.json."
+  }
+]

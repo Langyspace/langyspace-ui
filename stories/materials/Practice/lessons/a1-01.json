@@ -21,9 +21,9 @@
         "backAudioId": "deck-a2-countries-mexico.front"
       },
       {
-        "audioSrc": "/flashcards/a2/countries/south-africa/audio.mp3",
-        "example": "Eleven official languages are spoken in South Africa.",
-        "exampleTranslation": "Onze idiomas oficiais são falados na África do Sul.",
+        "audioSrc": "/flashcards/pronunciation-20261130/4abb28bfac228d0f772b6af7774e79a05ae70b8c4eed503991f70414d55235d6.mp3",
+        "example": "Where are you from? — South Africa.",
+        "exampleTranslation": "De onde você é? — Da África do Sul.",
         "id": "deck-a2-countries-south-africa",
         "reviewIntervalDays": 0,
         "translation": "África do Sul",
@@ -31,7 +31,8 @@
         "word": "South Africa",
         "imageSrc": "/flashcards/a2/countries/south-africa/image.webp",
         "audioId": "deck-a2-countries-south-africa.front",
-        "backAudioId": "deck-a2-countries-south-africa.front"
+        "backAudioId": "deck-a2-countries-south-africa.back",
+        "backAudioSrc": "/flashcards/pronunciation-20261130/195e2b52a0a62ef7b38fe2d976905f151ee792e0dd7028d4ebe846c3669ea8c5.mp3"
       },
       {
         "audioSrc": "/flashcards/a2/countries/south-korea/audio.mp3",
@@ -691,11 +692,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Send me a voice note introducing yourself.",
     "duration": "20–30 seconds",
-    "starters": ["I’m…", "I’m from…", "My name is…"],
+    "starters": [
+      "I’m…",
+      "I’m from…",
+      "My name is…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

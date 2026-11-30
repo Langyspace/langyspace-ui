@@ -1,0 +1,78 @@
+{
+  "deleted": false,
+  "scope": "school",
+  "flashcards": {
+    "cards": [
+      {
+        "audioSrc": "/flashcards/course-practice/a1-01/course-a1-01-brazil/audio.mp3",
+        "backAudioSrc": "/flashcards/course-practice/a1-01/course-a1-01-brazil/back-audio.mp3",
+        "example": "I’m from Brazil",
+        "exampleTranslation": "Sou do Brasil",
+        "id": "course-a1-01-brazil",
+        "imageSrc": "/course-practice/flags/flag-br.svg",
+        "translation": "Brasil",
+        "visualLabel": "Brazil",
+        "word": "Brazil"
+      },
+      {
+        "audioSrc": "/flashcards/course-practice/a1-01/course-a1-01-south-korea/audio.mp3",
+        "backAudioSrc": "/flashcards/course-practice/a1-01/course-a1-01-south-korea/back-audio.mp3",
+        "example": "I’m from South Korea",
+        "exampleTranslation": "Sou da Coreia do Sul",
+        "id": "course-a1-01-south-korea",
+        "imageSrc": "/course-practice/flags/flag-kr.svg",
+        "translation": "Coreia do Sul",
+        "visualLabel": "South Korea",
+        "word": "South Korea"
+      },
+      {
+        "audioSrc": "/flashcards/course-practice/a1-01/course-a1-01-united-states/audio.mp3",
+        "backAudioSrc": "/flashcards/course-practice/a1-01/course-a1-01-united-states/back-audio.mp3",
+        "example": "I’m from the United States",
+        "exampleTranslation": "Sou dos Estados Unidos",
+        "id": "course-a1-01-united-states",
+        "imageSrc": "/course-practice/flags/flag-us.svg",
+        "translation": "Estados Unidos",
+        "visualLabel": "the United States",
+        "word": "the United States"
+      },
+      {
+        "audioSrc": "/flashcards/course-practice/a1-01/course-a1-01-happy/audio.mp3",
+        "backAudioSrc": "/flashcards/course-practice/a1-01/course-a1-01-happy/back-audio.mp3",
+        "example": "I’m happy",
+        "exampleTranslation": "Estou feliz",
+        "id": "course-a1-01-happy",
+        "imageSrc": "/flashcards-transparent/course-images/7ef12ef7b54dc40fa68f0b3d567e1b441f244a7186d1dd15d376791c184c12b9/image.webp",
+        "translation": "feliz",
+        "visualLabel": "happy",
+        "word": "happy"
+      },
+      {
+        "audioSrc": "/flashcards/course-practice/a1-01/course-a1-01-tired/audio.mp3",
+        "backAudioSrc": "/flashcards/course-practice/a1-01/course-a1-01-tired/back-audio.mp3",
+        "example": "I’m tired",
+        "exampleTranslation": "Estou cansado",
+        "id": "course-a1-01-tired",
+        "imageSrc": "/flashcards-transparent/course-images/65abc2f356592b9593cca24e0ffbd1ea7613e76bde300b9916b45143bd6126e6/image.webp",
+        "translation": "cansado(a)",
+        "visualLabel": "tired",
+        "word": "tired"
+      },
+      {
+        "audioSrc": "/flashcards/course-practice/a1-01/course-a1-01-hungry/audio.mp3",
+        "backAudioSrc": "/flashcards/course-practice/a1-01/course-a1-01-hungry/back-audio.mp3",
+        "example": "I’m hungry",
+        "exampleTranslation": "Estou com fome",
+        "id": "course-a1-01-hungry",
+        "imageSrc": "/flashcards-transparent/course-images/3fac180160396ac067cf36e4adaa70bd5e5c2d674f0ff19a3def4f946d62bab9/image.webp",
+        "translation": "com fome",
+        "visualLabel": "hungry",
+        "word": "hungry"
+      }
+    ]
+  },
+  "title": "A1.01 · Introduce yourself · Flashcards",
+  "type": "flashcards",
+  "status": "active",
+  "id": "course-practice-a1-01-flashcards"
+}

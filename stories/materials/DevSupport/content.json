@@ -171,7 +171,8 @@
       "exampleTranslation": "Vamos fazer a triagem dos novos chamados antes de ligar para alguém.",
       "visualLabel": "triage a ticket",
       "audioId": "HW.1.front",
-      "backAudioId": "HW.1.back"
+      "backAudioId": "HW.1.back",
+      "frontPrompt": "First, work out how urgent the support request is and who should handle it. ___ before investigating."
     },
     {
       "id": "support-card-2",
@@ -181,7 +182,8 @@
       "exampleTranslation": "Não consigo acessar o portal.",
       "visualLabel": "be locked out",
       "audioId": "HW.2.front",
-      "backAudioId": "HW.2.back"
+      "backAudioId": "HW.2.back",
+      "frontPrompt": "You can't sign in even though it's your account. You may ___."
     },
     {
       "id": "support-card-3",
@@ -191,7 +193,8 @@
       "exampleTranslation": "Preciso redefinir minha senha.",
       "visualLabel": "reset a password",
       "audioId": "HW.3.front",
-      "backAudioId": "HW.3.back"
+      "backAudioId": "HW.3.back",
+      "frontPrompt": "The user has forgotten their sign-in secret. They need to ___."
     },
     {
       "id": "support-card-4",
@@ -201,7 +204,8 @@
       "exampleTranslation": "Toque aqui para enviar um link de redefinição.",
       "visualLabel": "send a reset link",
       "audioId": "HW.4.front",
-      "backAudioId": "HW.4.back"
+      "backAudioId": "HW.4.back",
+      "frontPrompt": "Email the user a way to choose a new sign-in secret. Please ___."
     },
     {
       "id": "support-card-5",
@@ -211,7 +215,8 @@
       "exampleTranslation": "O título do painel está desalinhado.",
       "visualLabel": "a dashboard heading",
       "audioId": "HW.5.front",
-      "backAudioId": "HW.5.back"
+      "backAudioId": "HW.5.back",
+      "frontPrompt": "The words at the top tell the user what this overview screen is. They form ___."
     },
     {
       "id": "support-card-6",
@@ -221,7 +226,8 @@
       "exampleTranslation": "Qual é o impacto para a cliente se o botão de redefinição estiver escondido?",
       "visualLabel": "customer impact",
       "audioId": "HW.6.front",
-      "backAudioId": "HW.6.back"
+      "backAudioId": "HW.6.back",
+      "frontPrompt": "How does this problem affect the people using the service? We need to assess ___."
     },
     {
       "id": "support-card-7",
@@ -231,7 +237,8 @@
       "exampleTranslation": "Consigo reproduzir o problema no mesmo telefone.",
       "visualLabel": "reproduce the issue",
       "audioId": "HW.7.front",
-      "backAudioId": "HW.7.back"
+      "backAudioId": "HW.7.back",
+      "frontPrompt": "Can you make the same problem happen again by following the user's steps? Try to ___."
     },
     {
       "id": "support-card-8",
@@ -241,7 +248,8 @@
       "exampleTranslation": "Pode me orientar pelos passos no seu celular?",
       "visualLabel": "walk someone through the steps",
       "audioId": "HW.8.front",
-      "backAudioId": "HW.8.back"
+      "backAudioId": "HW.8.back",
+      "frontPrompt": "Explain exactly what to click, one action at a time. ___ until they can continue."
     },
     {
       "id": "support-card-9",
@@ -251,7 +259,8 @@
       "exampleTranslation": "Digite seu endereço no campo de e-mail.",
       "visualLabel": "the email field",
       "audioId": "HW.9.front",
-      "backAudioId": "HW.9.back"
+      "backAudioId": "HW.9.back",
+      "frontPrompt": "Enter your address in the box labelled Email. That's ___."
     },
     {
       "id": "support-card-10",
@@ -261,7 +270,8 @@
       "exampleTranslation": "O teclado na tela cobre o botão.",
       "visualLabel": "the on-screen keyboard",
       "audioId": "HW.10.front",
-      "backAudioId": "HW.10.back"
+      "backAudioId": "HW.10.back",
+      "frontPrompt": "Letters appear on the phone display when you tap the input. That's ___."
     },
     {
       "id": "support-card-11",
@@ -271,7 +281,8 @@
       "exampleTranslation": "Role para baixo até enxergar Send link.",
       "visualLabel": "scroll down",
       "audioId": "HW.11.front",
-      "backAudioId": "HW.11.back"
+      "backAudioId": "HW.11.back",
+      "frontPrompt": "The next part of the page is below the visible area. ___ to see it."
     },
     {
       "id": "support-card-12",
@@ -281,7 +292,8 @@
       "exampleTranslation": "Mantenha o teclado aberto durante o teste.",
       "visualLabel": "keep the keyboard open",
       "audioId": "HW.12.front",
-      "backAudioId": "HW.12.back"
+      "backAudioId": "HW.12.back",
+      "frontPrompt": "Don't dismiss the typing controls while testing the button. ___."
     },
     {
       "id": "support-card-13",
@@ -291,7 +303,8 @@
       "exampleTranslation": "O comportamento esperado é que o formulário role.",
       "visualLabel": "expected behaviour",
       "audioId": "HW.13.front",
-      "backAudioId": "HW.13.back"
+      "backAudioId": "HW.13.back",
+      "frontPrompt": "What should happen when the user presses Send? Describe the ___."
     },
     {
       "id": "support-card-14",
@@ -301,7 +314,8 @@
       "exampleTranslation": "O que ocorre na prática é que a página fica parada.",
       "visualLabel": "actual behaviour",
       "audioId": "HW.14.front",
-      "backAudioId": "HW.14.back"
+      "backAudioId": "HW.14.back",
+      "frontPrompt": "What really happened when you tried it? Describe the ___."
     },
     {
       "id": "support-card-15",
@@ -311,7 +325,8 @@
       "exampleTranslation": "Fechar o teclado é uma solução temporária.",
       "visualLabel": "a temporary workaround",
       "audioId": "HW.15.front",
-      "backAudioId": "HW.15.back"
+      "backAudioId": "HW.15.back",
+      "frontPrompt": "This doesn't solve the underlying bug, but it lets the user continue for now. It's ___."
     },
     {
       "id": "support-card-16",
@@ -321,7 +336,8 @@
       "exampleTranslation": "Você pode verificar a correção no mesmo telefone?",
       "visualLabel": "verify the fix",
       "audioId": "HW.16.front",
-      "backAudioId": "HW.16.back"
+      "backAudioId": "HW.16.back",
+      "frontPrompt": "The developer says it's corrected. Test the original steps again to ___."
     },
     {
       "id": "support-card-17",
@@ -331,7 +347,8 @@
       "exampleTranslation": "Uma mensagem de confirmação apareceu depois que toquei em Send link.",
       "visualLabel": "a confirmation message",
       "audioId": "HW.17.front",
-      "backAudioId": "HW.17.back"
+      "backAudioId": "HW.17.back",
+      "frontPrompt": "The app tells the user their email was sent successfully. It shows ___."
     },
     {
       "id": "support-card-18",
@@ -341,7 +358,8 @@
       "exampleTranslation": "Vou retomar o contato com a segunda cliente amanhã.",
       "visualLabel": "follow up with a customer",
       "audioId": "HW.18.front",
-      "backAudioId": "HW.18.back"
+      "backAudioId": "HW.18.back",
+      "frontPrompt": "Check with the user tomorrow to see whether the problem is resolved. ___."
     },
     {
       "id": "support-card-19",
@@ -351,7 +369,8 @@
       "exampleTranslation": "Vamos deixar esse chamado aberto até a cliente responder.",
       "visualLabel": "leave a ticket open",
       "audioId": "HW.19.front",
-      "backAudioId": "HW.19.back"
+      "backAudioId": "HW.19.back",
+      "frontPrompt": "We still need the user's reply, so don't close the case. ___."
     },
     {
       "id": "support-card-20",
@@ -361,7 +380,8 @@
       "exampleTranslation": "Vou passar o plantão para a equipe da noite.",
       "visualLabel": "hand over a shift",
       "audioId": "HW.20.front",
-      "backAudioId": "HW.20.back"
+      "backAudioId": "HW.20.back",
+      "frontPrompt": "Before your work period ends, brief the colleague taking over. You need to ___."
     }
   ],
   "phrases": [

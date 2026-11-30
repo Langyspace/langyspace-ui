@@ -6,7 +6,8 @@
     "example": "The project files are in the repository",
     "exampleTranslation": "Os arquivos do projeto estão no repositório",
     "audioId": "HW.6.front",
-    "backAudioId": "HW.6.back"
+    "backAudioId": "HW.6.back",
+    "frontPrompt": "Where do we store the project's code and change history? In ___."
   },
   {
     "id": "HW.7",
@@ -15,7 +16,8 @@
     "example": "I’m working on the frontend of the customer portal",
     "exampleTranslation": "Estou trabalhando na parte visual do portal do cliente",
     "audioId": "HW.7.front",
-    "backAudioId": "HW.7.back"
+    "backAudioId": "HW.7.back",
+    "frontPrompt": "I work on the part of the app users see and interact with: the ___."
   },
   {
     "id": "HW.8",
@@ -24,7 +26,8 @@
     "example": "Priya is connecting the login screen to the backend",
     "exampleTranslation": "Priya está conectando a tela de login ao backend",
     "audioId": "HW.8.front",
-    "backAudioId": "HW.8.back"
+    "backAudioId": "HW.8.back",
+    "frontPrompt": "This part processes requests and talks to the database. It's the ___."
   },
   {
     "id": "HW.9",
@@ -33,7 +36,8 @@
     "example": "The login screen has email and password fields",
     "exampleTranslation": "A tela de login tem campos de e-mail e senha",
     "audioId": "HW.9.front",
-    "backAudioId": "HW.9.back"
+    "backAudioId": "HW.9.back",
+    "frontPrompt": "Before entering the app, I type my email and password on ___."
   },
   {
     "id": "HW.10",
@@ -42,7 +46,8 @@
     "example": "The form shows an error when a field is empty",
     "exampleTranslation": "O formulário mostra um erro quando um campo está vazio",
     "audioId": "HW.10.front",
-    "backAudioId": "HW.10.back"
+    "backAudioId": "HW.10.back",
+    "frontPrompt": "Fill in the boxes and submit your details. You need to complete ___."
   },
   {
     "id": "HW.11",
@@ -51,7 +56,8 @@
     "example": "The password is incorrect — please try again",
     "exampleTranslation": "A senha está incorreta — tente novamente",
     "audioId": "HW.11.front",
-    "backAudioId": "HW.11.back"
+    "backAudioId": "HW.11.back",
+    "frontPrompt": "I use a secret word to sign in. It's ___."
   },
   {
     "id": "HW.12",
@@ -60,7 +66,8 @@
     "example": "Use your work email address to request access",
     "exampleTranslation": "Use seu e-mail de trabalho para pedir acesso",
     "audioId": "HW.12.front",
-    "backAudioId": "HW.12.back"
+    "backAudioId": "HW.12.back",
+    "frontPrompt": "Where can I send you a message online? Can you give me ___?"
   },
   {
     "id": "HW.13",
@@ -69,7 +76,8 @@
     "example": "Click the button to sign in",
     "exampleTranslation": "Clique no botão para entrar",
     "audioId": "HW.13.front",
-    "backAudioId": "HW.13.back"
+    "backAudioId": "HW.13.back",
+    "frontPrompt": "Click this control to submit your details. It's ___."
   },
   {
     "id": "HW.14",
@@ -78,7 +86,8 @@
     "example": "The error message explains what went wrong",
     "exampleTranslation": "A mensagem de erro explica o que deu errado",
     "audioId": "HW.14.front",
-    "backAudioId": "HW.14.back"
+    "backAudioId": "HW.14.back",
+    "frontPrompt": "The app tells me something went wrong. It displays ___."
   },
   {
     "id": "HW.15",
@@ -87,7 +96,8 @@
     "example": "The password reset helps users get back into their accounts",
     "exampleTranslation": "A redefinição de senha ajuda as pessoas a recuperar o acesso às suas contas",
     "audioId": "HW.15.front",
-    "backAudioId": "HW.15.back"
+    "backAudioId": "HW.15.back",
+    "frontPrompt": "I've forgotten my sign-in secret. I need ___."
   },
   {
     "id": "HW.16",
@@ -96,7 +106,8 @@
     "example": "I need an active test account for the demo",
     "exampleTranslation": "Preciso de uma conta de teste ativa para a demonstração",
     "audioId": "HW.16.front",
-    "backAudioId": "HW.16.back"
+    "backAudioId": "HW.16.back",
+    "frontPrompt": "I need to try the app without using a real customer's profile. I'll use ___."
   },
   {
     "id": "HW.17",
@@ -105,7 +116,8 @@
     "example": "The layout is ready, but the API connection is still missing",
     "exampleTranslation": "O layout está pronto, mas ainda falta a conexão com a API",
     "audioId": "HW.17.front",
-    "backAudioId": "HW.17.back"
+    "backAudioId": "HW.17.back",
+    "frontPrompt": "Where should the buttons, images and text go? We need ___."
   },
   {
     "id": "HW.18",
@@ -114,7 +126,8 @@
     "example": "The API checks the email address and password",
     "exampleTranslation": "A API verifica o endereço de e-mail e a senha",
     "audioId": "HW.18.front",
-    "backAudioId": "HW.18.back"
+    "backAudioId": "HW.18.back",
+    "frontPrompt": "Our app needs to request data from another system. It communicates through ___."
   },
   {
     "id": "HW.19",
@@ -123,6 +136,7 @@
     "example": "I’ll show the login screen during Friday’s demo",
     "exampleTranslation": "Vou mostrar a tela de login na demonstração de sexta-feira",
     "audioId": "HW.19.front",
-    "backAudioId": "HW.19.back"
+    "backAudioId": "HW.19.back",
+    "frontPrompt": "Let me show you how the feature works. I'll give you ___."
   }
 ]

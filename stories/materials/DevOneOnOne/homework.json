@@ -8,7 +8,8 @@
       "exampleTranslation": "Estou me ambientando e conhecendo o time",
       "visualLabel": "settle in",
       "audioId": "HW.1.front",
-      "backAudioId": "HW.1.back"
+      "backAudioId": "HW.1.back",
+      "frontPrompt": "I've just moved here. It'll take a few weeks to ___."
     },
     {
       "id": "one-on-one-2",
@@ -18,7 +19,8 @@
       "exampleTranslation": "Minha contribuição foi perceber que faltava um teste de nova tentativa",
       "visualLabel": "a contribution",
       "audioId": "HW.2.front",
-      "backAudioId": "HW.2.back"
+      "backAudioId": "HW.2.back",
+      "frontPrompt": "What did you personally add to this project? Tell me about ___."
     },
     {
       "id": "one-on-one-3",
@@ -28,7 +30,8 @@
       "exampleTranslation": "Gostaria de assumir a responsabilidade pela próxima revisão",
       "visualLabel": "take ownership",
       "audioId": "HW.3.front",
-      "backAudioId": "HW.3.back"
+      "backAudioId": "HW.3.back",
+      "frontPrompt": "I'll be responsible for this from start to finish. I'll ___."
     },
     {
       "id": "one-on-one-4",
@@ -38,7 +41,8 @@
       "exampleTranslation": "Minha carga de trabalho aumenta durante os plantões de suporte",
       "visualLabel": "workload",
       "audioId": "HW.4.front",
-      "backAudioId": "HW.4.back"
+      "backAudioId": "HW.4.back",
+      "frontPrompt": "I have too many tasks this week. My ___ is too heavy."
     },
     {
       "id": "one-on-one-5",
@@ -48,7 +52,8 @@
       "exampleTranslation": "Posso melhorar a forma como mantenho o suporte informado",
       "visualLabel": "room for improvement",
       "audioId": "HW.5.front",
-      "backAudioId": "HW.5.back"
+      "backAudioId": "HW.5.back",
+      "frontPrompt": "It's working, but it could be better. There's still ___."
     },
     {
       "id": "one-on-one-6",
@@ -58,7 +63,8 @@
       "exampleTranslation": "Podemos retomar essa conversa depois do próximo lançamento?",
       "visualLabel": "follow up",
       "audioId": "HW.6.front",
-      "backAudioId": "HW.6.back"
+      "backAudioId": "HW.6.back",
+      "frontPrompt": "We discussed the issue yesterday. I'll ___ next week to see how it's going."
     },
     {
       "id": "one-on-one-7",
@@ -68,7 +74,8 @@
       "exampleTranslation": "Trouxe dois assuntos para a nossa reunião individual",
       "visualLabel": "a one-on-one",
       "audioId": "HW.7.front",
-      "backAudioId": "HW.7.back"
+      "backAudioId": "HW.7.back",
+      "frontPrompt": "My manager and I are meeting privately to discuss my work. It's ___."
     },
     {
       "id": "one-on-one-8",
@@ -78,7 +85,8 @@
       "exampleTranslation": "Vamos ter uma conversa rápida de acompanhamento na sexta?",
       "visualLabel": "a check-in",
       "audioId": "HW.8.front",
-      "backAudioId": "HW.8.back"
+      "backAudioId": "HW.8.back",
+      "frontPrompt": "Let's have a short conversation to see how you're doing. We'll arrange ___."
     },
     {
       "id": "one-on-one-9",
@@ -88,7 +96,8 @@
       "exampleTranslation": "Transformar relatos de clientes em passos claros é um dos meus pontos fortes",
       "visualLabel": "a strength",
       "audioId": "HW.9.front",
-      "backAudioId": "HW.9.back"
+      "backAudioId": "HW.9.back",
+      "frontPrompt": "Explaining complex ideas clearly is something I do well. It's ___."
     },
     {
       "id": "one-on-one-10",
@@ -98,7 +107,8 @@
       "exampleTranslation": "Conduzir aquela revisão foi uma realização importante para mim",
       "visualLabel": "an achievement",
       "audioId": "HW.10.front",
-      "backAudioId": "HW.10.back"
+      "backAudioId": "HW.10.back",
+      "frontPrompt": "I completed a difficult project successfully. That's ___."
     },
     {
       "id": "one-on-one-11",
@@ -108,7 +118,8 @@
       "exampleTranslation": "Meu objetivo é conduzir uma revisão por conta própria",
       "visualLabel": "a development goal",
       "audioId": "HW.11.front",
-      "backAudioId": "HW.11.back"
+      "backAudioId": "HW.11.back",
+      "frontPrompt": "I want to become better at writing tests. That's ___ for the next three months."
     },
     {
       "id": "one-on-one-12",
@@ -118,7 +129,8 @@
       "exampleTranslation": "Qual chamado devo priorizar hoje?",
       "visualLabel": "a priority",
       "audioId": "HW.12.front",
-      "backAudioId": "HW.12.back"
+      "backAudioId": "HW.12.back",
+      "frontPrompt": "Several things need doing, but this comes first. It's ___."
     },
     {
       "id": "one-on-one-13",
@@ -128,7 +140,8 @@
       "exampleTranslation": "Podemos mudar o prazo se aparecer um chamado urgente?",
       "visualLabel": "a deadline",
       "audioId": "HW.13.front",
-      "backAudioId": "HW.13.back"
+      "backAudioId": "HW.13.back",
+      "frontPrompt": "By what date must it be finished? We need ___."
     },
     {
       "id": "one-on-one-14",
@@ -138,7 +151,8 @@
       "exampleTranslation": "Gostaria de pedir feedback sobre meu último plantão",
       "visualLabel": "ask for feedback",
       "audioId": "HW.14.front",
-      "backAudioId": "HW.14.back"
+      "backAudioId": "HW.14.back",
+      "frontPrompt": "I want to know how I could improve. I'll ___ from my manager."
     },
     {
       "id": "one-on-one-15",
@@ -148,7 +162,8 @@
       "exampleTranslation": "Você pode dar um exemplo de uma atualização que chegou tarde?",
       "visualLabel": "give an example",
       "audioId": "HW.15.front",
-      "backAudioId": "HW.15.back"
+      "backAudioId": "HW.15.back",
+      "frontPrompt": "Don't just say you're organised. Describe a time you showed it: ___."
     },
     {
       "id": "one-on-one-16",
@@ -158,7 +173,8 @@
       "exampleTranslation": "Gostaria de trazer uma preocupação sobre como as prioridades são definidas",
       "visualLabel": "raise a concern",
       "audioId": "HW.16.front",
-      "backAudioId": "HW.16.back"
+      "backAudioId": "HW.16.back",
+      "frontPrompt": "I'm worried about the workload. I'd like to ___ at our meeting."
     },
     {
       "id": "one-on-one-17",
@@ -168,7 +184,8 @@
       "exampleTranslation": "Quero pedir apoio antes de conduzir a minha primeira revisão",
       "visualLabel": "ask for support",
       "audioId": "HW.17.front",
-      "backAudioId": "HW.17.back"
+      "backAudioId": "HW.17.back",
+      "frontPrompt": "I can't finish this on my own. I need to ___."
     },
     {
       "id": "one-on-one-18",
@@ -178,7 +195,8 @@
       "exampleTranslation": "Podemos reservar um tempo para conversar sobre o meu progresso?",
       "visualLabel": "set aside time",
       "audioId": "HW.18.front",
-      "backAudioId": "HW.18.back"
+      "backAudioId": "HW.18.back",
+      "frontPrompt": "Our calendars are full. Let's ___ next week for this discussion."
     },
     {
       "id": "one-on-one-19",
@@ -188,7 +206,8 @@
       "exampleTranslation": "Vamos combinar o próximo passo antes de terminar",
       "visualLabel": "agree on a next step",
       "audioId": "HW.19.front",
-      "backAudioId": "HW.19.back"
+      "backAudioId": "HW.19.back",
+      "frontPrompt": "Before we finish, let's decide what happens after this meeting. We should ___."
     },
     {
       "id": "one-on-one-20",
@@ -198,7 +217,8 @@
       "exampleTranslation": "Vou manter o suporte a par enquanto o QA verifica a correção",
       "visualLabel": "keep someone in the loop",
       "audioId": "HW.20.front",
-      "backAudioId": "HW.20.back"
+      "backAudioId": "HW.20.back",
+      "frontPrompt": "Don't let your teammate miss important updates. Make sure you ___."
     }
   ],
   "phrases": [

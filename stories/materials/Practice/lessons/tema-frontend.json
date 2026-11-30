@@ -14,8 +14,8 @@
         "id": "course-tema-frontend-v1",
         "word": "a button",
         "translation": "botão",
-        "example": "I click the button",
-        "exampleTranslation": "Clico no botão",
+        "example": "Click the button to sign in",
+        "exampleTranslation": "Clique no botão para entrar",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/22d4ad9635452551662e6c97932980e492fa8f7a3b73a42aa0952118aa369e20/image.webp",
         "visualLabel": "a button",
         "audioId": "course-tema-frontend-v1.front",
@@ -25,8 +25,8 @@
         "id": "course-tema-frontend-v2",
         "word": "a form",
         "translation": "formulário",
-        "example": "I’ve filled in the form",
-        "exampleTranslation": "Preenchi o formulário",
+        "example": "The form shows an error when a field is empty",
+        "exampleTranslation": "O formulário mostra um erro quando um campo está vazio",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d5300dab993c74871618ff662b74f988a8cbae98fd312ab7f93ebffb5a2e931/image.webp",
         "visualLabel": "a form",
         "audioId": "course-tema-frontend-v2.front",
@@ -36,8 +36,8 @@
         "id": "course-tema-frontend-v3",
         "word": "a menu",
         "translation": "menu (o ≡)",
-        "example": "The menu doesn’t open on mobile",
-        "exampleTranslation": "O menu não abre no celular",
+        "example": "I’ve fixed the menu, but I haven’t deployed it yet.",
+        "exampleTranslation": "Corrigi o menu, mas ainda não publiquei a mudança.",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/f9de5e5974f29eefa43d151cda8521495d5090a9c8e841c4c1e9975451829b76/image.webp",
         "visualLabel": "a menu",
         "audioId": "course-tema-frontend-v3.front",
@@ -58,8 +58,8 @@
         "id": "course-tema-frontend-v5",
         "word": "a pop-up",
         "translation": "janela que abre por cima",
-        "example": "The pop-up covers the button",
-        "exampleTranslation": "A janela cobre o botão",
+        "example": "When the pop-up opens, it covers the button.",
+        "exampleTranslation": "Quando a janela pop-up abre, ela cobre o botão.",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/bee0448ffa641004692b79c4f6306ba0e0df80e54fdec6af2ba8178be70e8b75/image.webp",
         "visualLabel": "a pop-up",
         "audioId": "course-tema-frontend-v5.front",
@@ -96,7 +96,8 @@
         "visualLabel": "task",
         "audioId": "V.0.front",
         "backAudioId": "V.0.back",
-        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/b59848f48f439d607f1666e7af8dbb0731112b445f78362eb76c5459e9638d99/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/b59848f48f439d607f1666e7af8dbb0731112b445f78362eb76c5459e9638d99/image.webp",
+        "frontPrompt": "What work do I need to do next? Which ___ should I start?"
       },
       {
         "id": "V.1",
@@ -107,7 +108,8 @@
         "visualLabel": "access",
         "audioId": "V.1.front",
         "backAudioId": "V.1.back",
-        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/b40c2541cef37a4b712b8c08b79fb56cbcc1ed8030d27e7f233a9b74033e2a64/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/b40c2541cef37a4b712b8c08b79fb56cbcc1ed8030d27e7f233a9b74033e2a64/image.webp",
+        "frontPrompt": "I can't open the project. Could you give me ___?"
       },
       {
         "id": "V.2",
@@ -118,7 +120,8 @@
         "visualLabel": "blocker",
         "audioId": "V.2.front",
         "backAudioId": "V.2.back",
-        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/77ba3ace0dab35ce5083dad350ed8f769da9bf6ed757da72c20446f2b9755761/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/77ba3ace0dab35ce5083dad350ed8f769da9bf6ed757da72c20446f2b9755761/image.webp",
+        "frontPrompt": "I can't continue until this problem is solved. It's a ___."
       },
       {
         "id": "V.3",
@@ -129,7 +132,8 @@
         "visualLabel": "deadline",
         "audioId": "V.3.front",
         "backAudioId": "V.3.back",
-        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/42eacdcdab8cb8d9a9cef87034e28719103088e6c985d5c58e677846b5c0f46b/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/42eacdcdab8cb8d9a9cef87034e28719103088e6c985d5c58e677846b5c0f46b/image.webp",
+        "frontPrompt": "The work must be finished by Friday. That's the ___."
       },
       {
         "id": "V.4",
@@ -140,7 +144,8 @@
         "visualLabel": "update",
         "audioId": "V.4.front",
         "backAudioId": "V.4.back",
-        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/cf89864d0a3434bfb396540ccc426be95f3580f104fb480b015e0f65d0cbe01a/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/cf89864d0a3434bfb396540ccc426be95f3580f104fb480b015e0f65d0cbe01a/image.webp",
+        "frontPrompt": "Has anything changed since yesterday? Could you give me an ___?"
       },
       {
         "id": "V.5",
@@ -151,7 +156,8 @@
         "visualLabel": "feedback",
         "audioId": "V.5.front",
         "backAudioId": "V.5.back",
-        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/1ee5df05deec316f09b552f4b94c393a2aaf833b15a4b21bd899dae6d3fb4fdd/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/1ee5df05deec316f09b552f4b94c393a2aaf833b15a4b21bd899dae6d3fb4fdd/image.webp",
+        "frontPrompt": "Could you tell me what worked well and what I could improve? I'd appreciate your ___."
       },
       {
         "id": "HW.6",
@@ -169,7 +175,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where do we store the project's code and change history? In ___."
       },
       {
         "id": "HW.7",
@@ -187,7 +194,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I work on the part of the app users see and interact with: the ___."
       },
       {
         "id": "HW.8",
@@ -205,7 +213,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "This part processes requests and talks to the database. It's the ___."
       },
       {
         "id": "HW.9",
@@ -216,7 +225,8 @@
         "visualLabel": "a login screen",
         "audioId": "HW.9.front",
         "backAudioId": "HW.9.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d5300dab993c74871618ff662b74f988a8cbae98fd312ab7f93ebffb5a2e931/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/5d5300dab993c74871618ff662b74f988a8cbae98fd312ab7f93ebffb5a2e931/image.webp",
+        "frontPrompt": "Before entering the app, I type my email and password on ___."
       },
       {
         "id": "HW.11",
@@ -227,7 +237,8 @@
         "visualLabel": "a password",
         "audioId": "HW.11.front",
         "backAudioId": "HW.11.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/e482baeb6853332459574a975008557cd6d4c9278f9b49b5f475688f3735f028/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/e482baeb6853332459574a975008557cd6d4c9278f9b49b5f475688f3735f028/image.webp",
+        "frontPrompt": "I use a secret word to sign in. It's ___."
       },
       {
         "id": "HW.12",
@@ -245,7 +256,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Where can I send you a message online? Can you give me ___?"
       },
       {
         "id": "HW.14",
@@ -256,7 +268,8 @@
         "visualLabel": "an error message",
         "audioId": "HW.14.front",
         "backAudioId": "HW.14.back",
-        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/e482baeb6853332459574a975008557cd6d4c9278f9b49b5f475688f3735f028/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/homework-media131/e482baeb6853332459574a975008557cd6d4c9278f9b49b5f475688f3735f028/image.webp",
+        "frontPrompt": "The app tells me something went wrong. It displays ___."
       },
       {
         "id": "HW.15",
@@ -274,7 +287,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I've forgotten my sign-in secret. I need ___."
       },
       {
         "id": "HW.16",
@@ -292,7 +306,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I need to try the app without using a real customer's profile. I'll use ___."
       },
       {
         "id": "HW.17",
@@ -303,7 +318,8 @@
         "visualLabel": "a layout",
         "audioId": "HW.17.front",
         "backAudioId": "HW.17.back",
-        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/b59848f48f439d607f1666e7af8dbb0731112b445f78362eb76c5459e9638d99/image.webp"
+        "imageSrc": "/flashcards-transparent/course-practice/native-crop159/b59848f48f439d607f1666e7af8dbb0731112b445f78362eb76c5459e9638d99/image.webp",
+        "frontPrompt": "Where should the buttons, images and text go? We need ___."
       },
       {
         "id": "HW.18",
@@ -321,7 +337,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Our app needs to request data from another system. It communicates through ___."
       },
       {
         "id": "HW.19",
@@ -339,7 +356,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "Let me show you how the feature works. I'll give you ___."
       }
     ]
   },

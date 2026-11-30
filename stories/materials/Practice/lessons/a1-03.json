@@ -15,7 +15,8 @@
         "visualLabel": "mother",
         "imageSrc": "/flashcards-transparent/course-images/4e32abdc754e5a4a049b08d811bd363c96891d4a8423244c778dfade8212eb49/image.webp",
         "audioId": "course-a1-03-mother.front",
-        "backAudioId": "course-a1-03-mother.back"
+        "backAudioId": "course-a1-03-mother.back",
+        "frontPrompt": "This is my ___. (minha mãe)"
       },
       {
         "id": "course-a1-03-father",
@@ -26,7 +27,8 @@
         "visualLabel": "father",
         "imageSrc": "/flashcards-transparent/course-images/4e32abdc754e5a4a049b08d811bd363c96891d4a8423244c778dfade8212eb49/image.webp",
         "audioId": "course-a1-03-father.front",
-        "backAudioId": "course-a1-03-father.back"
+        "backAudioId": "course-a1-03-father.back",
+        "frontPrompt": "This is my ___. (meu pai)"
       },
       {
         "id": "course-a1-03-parents",
@@ -37,7 +39,8 @@
         "visualLabel": "parents",
         "imageSrc": "/flashcards-transparent/course-images/4e32abdc754e5a4a049b08d811bd363c96891d4a8423244c778dfade8212eb49/image.webp",
         "audioId": "course-a1-03-parents.front",
-        "backAudioId": "course-a1-03-parents.back"
+        "backAudioId": "course-a1-03-parents.back",
+        "frontPrompt": "My mum and dad are my ___."
       },
       {
         "id": "course-a1-03-brother",
@@ -48,7 +51,8 @@
         "visualLabel": "brother",
         "imageSrc": "/flashcards-transparent/course-images/4e32abdc754e5a4a049b08d811bd363c96891d4a8423244c778dfade8212eb49/image.webp",
         "audioId": "course-a1-03-brother.front",
-        "backAudioId": "course-a1-03-brother.back"
+        "backAudioId": "course-a1-03-brother.back",
+        "frontPrompt": "We have the same parents. He is my ___."
       },
       {
         "id": "course-a1-03-sister",
@@ -59,18 +63,20 @@
         "visualLabel": "sister",
         "imageSrc": "/flashcards-transparent/course-images/4e32abdc754e5a4a049b08d811bd363c96891d4a8423244c778dfade8212eb49/image.webp",
         "audioId": "course-a1-03-sister.front",
-        "backAudioId": "course-a1-03-sister.back"
+        "backAudioId": "course-a1-03-sister.back",
+        "frontPrompt": "We have the same parents. She is my ___."
       },
       {
         "id": "course-a1-03-friend",
         "word": "friend",
-        "translation": "amigo",
+        "translation": "amigo(a)",
         "example": "Kim is my friend",
         "exampleTranslation": "Kim é minha amiga",
         "visualLabel": "friend",
         "imageSrc": "/flashcards-transparent/course-images/4e32abdc754e5a4a049b08d811bd363c96891d4a8423244c778dfade8212eb49/image.webp",
         "audioId": "course-a1-03-friend.front",
-        "backAudioId": "course-a1-03-friend.back"
+        "backAudioId": "course-a1-03-friend.back",
+        "frontPrompt": "We aren't family, but we like spending time together. Kim is my ___."
       },
       {
         "id": "course-a1-03-student",
@@ -121,7 +127,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I am married to him. He is my ___."
       },
       {
         "word": "wife",
@@ -139,7 +146,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "I am married to her. She is my ___."
       },
       {
         "word": "son",
@@ -157,7 +165,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "He is my child. I am his mum. He is my ___."
       },
       {
         "word": "daughter",
@@ -175,7 +184,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "She is my child. I am her dad. She is my ___."
       },
       {
         "word": "grandmother",
@@ -193,7 +203,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "My mum's mum is my ___."
       },
       {
         "word": "grandfather",
@@ -211,7 +222,8 @@
           "column": 2,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "My dad's dad is my ___."
       },
       {
         "word": "aunt",
@@ -229,7 +241,8 @@
           "column": 0,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "My mum's sister is my ___."
       },
       {
         "word": "uncle",
@@ -247,7 +260,8 @@
           "column": 1,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "My dad's brother is my ___."
       },
       {
         "word": "cousin",
@@ -265,7 +279,8 @@
           "column": 2,
           "row": 0,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "My aunt's child is my ___."
       },
       {
         "word": "partner",
@@ -283,7 +298,8 @@
           "column": 0,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "We live together as a couple. This is my ___."
       },
       {
         "word": "neighbor",
@@ -301,7 +317,8 @@
           "column": 1,
           "row": 1,
           "sourceAspectRatio": 1.5
-        }
+        },
+        "frontPrompt": "She lives in the house next to mine. She is my ___."
       }
     ]
   },
@@ -363,11 +380,18 @@
       }
     ]
   },
-  "publishedEnvironments": ["staging", "production"],
+  "publishedEnvironments": [
+    "staging",
+    "production"
+  ],
   "voice": {
     "prompt": "Tell me about one person and two people from your family or friends. Add a job or a city you know",
     "duration": "20–30 seconds",
-    "starters": ["This is my…", "He’s / She’s a…", "They’re from…"],
+    "starters": [
+      "This is my…",
+      "He’s / She’s a…",
+      "They’re from…"
+    ],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

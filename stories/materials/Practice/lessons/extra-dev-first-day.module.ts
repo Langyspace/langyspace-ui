@@ -59,6 +59,7 @@ const prepared: PreparedPractice = {
           translation: item.translation,
           example: item.example,
           exampleTranslation: item.exampleTranslation,
+          frontPrompt: item.frontPrompt,
           visualLabel: item.word,
           ...homeworkCardMedia(source.materialKey, item.word),
           audioId: item.id,
