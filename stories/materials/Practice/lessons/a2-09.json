@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "2022 é o ponto em que a situação começou. Quando ela continua até agora, usamos since antes desse ponto de partida. Por isso: “I’ve lived here since 2022”"
+            "message": "Use since com o ponto de início: since 2022."
           },
           "wrong": {
-            "title": "2022 é o ponto em que a situação começou.",
-            "message": "Quando ela continua até agora, usamos since antes desse ponto de partida. Por isso: “I’ve lived here since 2022”"
+            "title": "Veja a regra.",
+            "message": "Use since com o ponto de início: since 2022."
           }
         },
         "context": "I’ve lived here ___ 2022"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Three years é uma duração, não uma data de início. Para esse período de tempo, usamos for. Por isso: “She’s worked here for three years”"
+            "message": "Use for com uma duração: for three years."
           },
           "wrong": {
-            "title": "Three years é uma duração, não uma data de início.",
-            "message": "Para esse período de tempo, usamos for. Por isso: “She’s worked here for three years”"
+            "title": "Veja a regra.",
+            "message": "Use for com uma duração: for three years."
           }
         },
         "context": "She’s worked here since three years"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na pergunta direta com present perfect, have vem antes de you. Depois, lived continua no particípio. Por isso: “How long have you lived here?”"
+            "message": "Na pergunta direta com present perfect, have vem antes de you."
           },
           "wrong": {
-            "title": "Na pergunta direta com present perfect, have vem antes de you.",
-            "message": "Depois, lived continua no particípio. Por isso: “How long have you lived here?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta direta com present perfect, have vem antes de you."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O did já mostra que a pergunta está no passado. O verbo seguinte fica move, sem o d do passado. Por isso: “When did you move here?”"
+            "message": "Depois de did, o verbo volta à forma básica: move."
           },
           "wrong": {
-            "title": "O did já mostra que a pergunta está no passado.",
-            "message": "O verbo seguinte fica move, sem o d do passado. Por isso: “When did you move here?”"
+            "title": "Veja a regra.",
+            "message": "Depois de did, o verbo volta à forma básica: move."
           }
         },
         "context": "When did you ___ here?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A frase situa a mudança em um ano passado já terminado. Com essa data definida, usamos moved no passado simples. Por isso: “I moved here in 2022”"
+            "message": "Um ano passado já terminado pede passado simples: moved."
           },
           "wrong": {
-            "title": "A frase situa a mudança em um ano passado já terminado.",
-            "message": "Com essa data definida, usamos moved no passado simples. Por isso: “I moved here in 2022”"
+            "title": "Veja a regra.",
+            "message": "Um ano passado já terminado pede passado simples: moved."
           }
         },
         "context": "I moved here in 2022"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Since May indica quando a situação começou. For acompanha uma duração, como for six months."
+            "message": "Since May indica quando a situação começou."
           },
           "wrong": {
-            "title": "Since May indica quando a situação começou.",
-            "message": "For acompanha uma duração, como for six months."
+            "title": "Veja a regra.",
+            "message": "Since May indica quando a situação começou."
           }
         },
         "context": "You moved next door to Kim in May and you still live there."

@@ -16,17 +16,10 @@ export function QuizSession({
   children,
   ...props
 }: QuizSessionProps) {
-  const reviewing = presentation === 'preview' && Boolean(question?.feedback)
-  const selectedOptions = question?.options.filter(
-    (option) => option.state === 'correct' || option.state === 'wrong',
-  )
-  const visibleOptions =
-    reviewing && selectedOptions?.length ? selectedOptions : question?.options
   return (
     <S.Root
       {...props}
       $preview={presentation === 'preview'}
-      $reviewing={reviewing}
       data-ui-quiz-session="true"
     >
       <QuizSessionHeader {...header} />
@@ -48,12 +41,10 @@ export function QuizSession({
             </QuizQuestion>
           </S.Prompt>
           <S.Options>
-            {visibleOptions?.map((option) => (
+            {question.options.map((option, index) => (
               <QuizOption
                 key={option.id}
-                letter={String.fromCharCode(
-                  65 + question.options.indexOf(option),
-                )}
+                letter={String.fromCharCode(65 + index)}
                 state={option.state}
                 feedbackOutcome={option.feedbackOutcome}
                 disabled={option.disabled}

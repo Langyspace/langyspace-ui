@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para avaliar uma decisão passada, usamos should have mais o particípio. Por isso a forma é booked, não book. A frase fica assim: “I should have booked earlier”"
+            "message": "Para avaliar uma decisão passada, usamos should have mais o particípio."
           },
           "wrong": {
-            "title": "Para avaliar uma decisão passada, usamos should have mais o particípio.",
-            "message": "Por isso a forma é booked, não book. A frase fica assim: “I should have booked earlier”"
+            "title": "Veja a regra.",
+            "message": "Para avaliar uma decisão passada, usamos should have mais o particípio."
           }
         },
         "context": "I should have ___ earlier"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O modal shouldn’t é seguido de have, não had. O tempo passado aparece no conjunto have chosen. Por isso: “We shouldn’t have chosen that connection”"
+            "message": "O modal shouldn’t é seguido de have, não had."
           },
           "wrong": {
-            "title": "O modal shouldn’t é seguido de have, não had.",
-            "message": "O tempo passado aparece no conjunto have chosen. Por isso: “We shouldn’t have chosen that connection”"
+            "title": "Veja a regra.",
+            "message": "O modal shouldn’t é seguido de have, não had."
           }
         },
         "context": "We shouldn’t have chosen that connection"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Took é passado simples; taken é o particípio. Depois de should have, precisamos de taken. Por isso: “She should have taken the direct flight”"
+            "message": "Depois de should have, use o particípio taken, não took."
           },
           "wrong": {
-            "title": "Took é passado simples; taken é o particípio.",
-            "message": "Depois de should have, precisamos de taken. Por isso: “She should have taken the direct flight”"
+            "title": "Veja a regra.",
+            "message": "Depois de should have, use o particípio taken, não took."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Uma alternativa possível no passado usa could have mais o particípio. Aqui a forma é allowed, não allowing. Por isso: “We could have allowed more time”"
+            "message": "Uma alternativa possível no passado usa could have mais o particípio."
           },
           "wrong": {
-            "title": "Uma alternativa possível no passado usa could have mais o particípio.",
-            "message": "Aqui a forma é allowed, não allowing. Por isso: “We could have allowed more time”"
+            "title": "Veja a regra.",
+            "message": "Uma alternativa possível no passado usa could have mais o particípio."
           }
         },
         "context": "We could have ___ more time"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na pergunta, a ordem é could, sujeito, have e particípio. Had não entra depois de could. Por isso: “What could we have done differently?”"
+            "message": "Na pergunta, a ordem é could, sujeito, have e particípio."
           },
           "wrong": {
-            "title": "Na pergunta, a ordem é could, sujeito, have e particípio.",
-            "message": "Had não entra depois de could. Por isso: “What could we have done differently?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta, a ordem é could, sujeito, have e particípio."
           }
         },
         "context": "What could we had done differently?"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Should have taken avalia como melhor uma opção que você deixou de escolher. Shouldn’t have taken expressaria arrependimento por ter pegado esse voo."
+            "message": "Should have taken avalia como melhor uma opção que você deixou de escolher."
           },
           "wrong": {
-            "title": "Should have taken avalia como melhor uma opção que você deixou de escolher.",
-            "message": "Shouldn’t have taken expressaria arrependimento por ter pegado esse voo."
+            "title": "Veja a regra.",
+            "message": "Should have taken avalia como melhor uma opção que você deixou de escolher."
           }
         },
         "context": "You missed your connection. The direct flight was available, but you didn’t choose it."

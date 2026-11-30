@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio. Por isso a forma aqui é paid. A frase fica assim: “We needn’t have paid twice”"
+            "message": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio."
           },
           "wrong": {
-            "title": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio.",
-            "message": "Por isso a forma aqui é paid. A frase fica assim: “We needn’t have paid twice”"
+            "title": "Veja a regra.",
+            "message": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio."
           }
         },
         "context": "We needn’t have ___ twice"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de didn’t need to, usamos o verbo básico book. Não colocamos booked depois desse to. Por isso: “We didn’t need to book in advance”"
+            "message": "Depois de didn’t need to, usamos o verbo básico book."
           },
           "wrong": {
-            "title": "Depois de didn’t need to, usamos o verbo básico book.",
-            "message": "Não colocamos booked depois desse to. Por isso: “We didn’t need to book in advance”"
+            "title": "Veja a regra.",
+            "message": "Depois de didn’t need to, usamos o verbo básico book."
           }
         },
         "context": "We didn’t need to booked in advance"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Didn’t need to informa que o pagamento era opcional. Needn’t have paid acrescentaria que ele aconteceu, algo que você desconhece."
+            "message": "Didn’t need to informa que o pagamento era opcional."
           },
           "wrong": {
-            "title": "Didn’t need to informa que o pagamento era opcional.",
-            "message": "Needn’t have paid acrescentaria que ele aconteceu, algo que você desconhece."
+            "title": "Veja a regra.",
+            "message": "Didn’t need to informa que o pagamento era opcional."
           }
         },
         "context": "There was no deposit requirement. You don’t know whether your colleague paid one anyway."
@@ -101,11 +101,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Buy tem bought como particípio. Como a construção é needn’t have, precisamos usar bought depois de have. Por isso: “I needn’t have bought breakfast”"
+            "message": "Depois de needn’t have, use o particípio bought, não buy."
           },
           "wrong": {
-            "title": "Buy tem bought como particípio.",
-            "message": "Como a construção é needn’t have, precisamos usar bought depois de have. Por isso: “I needn’t have bought breakfast”"
+            "title": "Veja a regra.",
+            "message": "Depois de needn’t have, use o particípio bought, não buy."
           }
         },
         "context": "I needn’t have ___ breakfast"
@@ -127,11 +127,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Didn’t need to diz que não havia obrigação; não diz, sozinho, se a ação aconteceu. Aqui ela aconteceu por escolha, e need fica sem ed depois de didn’t. Por isso: “We didn’t need to pay in advance, but we chose to”"
+            "message": "Didn’t need to indica ausência de obrigação, sem afirmar se a ação aconteceu."
           },
           "wrong": {
-            "title": "Didn’t need to diz que não havia obrigação; não diz, sozinho, se a ação aconteceu.",
-            "message": "Aqui ela aconteceu por escolha, e need fica sem ed depois de didn’t. Por isso: “We didn’t need to pay in advance, but we chose to”"
+            "title": "Veja a regra.",
+            "message": "Didn’t need to indica ausência de obrigação, sem afirmar se a ação aconteceu."
           }
         },
         "context": "We didn’t need to pay in advance, but we chose to"
@@ -153,11 +153,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na negativa com didn’t, o passado já está marcado no auxiliar. Por isso usamos need to pay, não needed to pay. A frase fica assim: “She didn’t need to pay twice”"
+            "message": "Depois de didn’t, use need na forma básica: didn’t need to pay."
           },
           "wrong": {
-            "title": "Na negativa com didn’t, o passado já está marcado no auxiliar.",
-            "message": "Por isso usamos need to pay, não needed to pay. A frase fica assim: “She didn’t need to pay twice”"
+            "title": "Veja a regra.",
+            "message": "Depois de didn’t, use need na forma básica: didn’t need to pay."
           }
         }
       }

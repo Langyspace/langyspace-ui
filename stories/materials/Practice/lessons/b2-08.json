@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A oração está identificando uma pessoa. Nesse caso usamos who; which é usado para coisas nessa construção. Por isso: “The person who lives here works from home”"
+            "message": "Para identificar uma pessoa na oração relativa, use who."
           },
           "wrong": {
-            "title": "A oração está identificando uma pessoa.",
-            "message": "Nesse caso usamos who; which é usado para coisas nessa construção. Por isso: “The person who lives here works from home”"
+            "title": "Veja a regra.",
+            "message": "Para identificar uma pessoa na oração relativa, use who."
           }
         },
         "context": "The person ___ lives here works from home"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O that já ocupa o lugar do sujeito dentro da oração. Acrescentar it faria esse sujeito aparecer duas vezes. Por isso: “The flat that has a balcony is available”"
+            "message": "O that já ocupa o lugar do sujeito dentro da oração."
           },
           "wrong": {
-            "title": "O that já ocupa o lugar do sujeito dentro da oração.",
-            "message": "Acrescentar it faria esse sujeito aparecer duas vezes. Por isso: “The flat that has a balcony is available”"
+            "title": "Veja a regra.",
+            "message": "O that já ocupa o lugar do sujeito dentro da oração."
           }
         },
         "context": "The flat that has a balcony is available"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "As vírgulas mostram que estamos acrescentando uma informação sobre o apartamento. Nessa oração usamos which, não that. Por isso: “Flat C, which has a balcony, is available”"
+            "message": "Em uma oração relativa entre vírgulas sobre uma coisa, use which, não that."
           },
           "wrong": {
-            "title": "As vírgulas mostram que estamos acrescentando uma informação sobre o apartamento.",
-            "message": "Nessa oração usamos which, não that. Por isso: “Flat C, which has a balcony, is available”"
+            "title": "Veja a regra.",
+            "message": "Em uma oração relativa entre vírgulas sobre uma coisa, use which, não that."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O verbo da oração se refere a flats, no plural. Por isso usamos have, não has. A frase fica assim: “The flats that have a study cost more”"
+            "message": "O verbo se refere a flats, no plural: use have."
           },
           "wrong": {
-            "title": "O verbo da oração se refere a flats, no plural.",
-            "message": "Por isso usamos have, não has. A frase fica assim: “The flats that have a study cost more”"
+            "title": "Veja a regra.",
+            "message": "O verbo se refere a flats, no plural: use have."
           }
         },
         "context": "The flats that ___ a study cost more"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aqui comentamos a ideia anterior inteira: ter um escritório facilita o trabalho. Para fazer essa ligação, usamos which, não what. Por isso: “The flat has a study, which makes working easier”"
+            "message": "Para comentar a ideia anterior inteira, use which, não what."
           },
           "wrong": {
-            "title": "Aqui comentamos a ideia anterior inteira: ter um escritório facilita o trabalho.",
-            "message": "Para fazer essa ligação, usamos which, não what. Por isso: “The flat has a study, which makes working easier”"
+            "title": "Veja a regra.",
+            "message": "Para comentar a ideia anterior inteira, use which, não what."
           }
         },
         "context": "The flat has a study, what makes working easier"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "As duas vírgulas separam um comentário sobre a irmã já identificada. Sem elas, who works from home ajudaria a identificar de qual irmã se fala."
+            "message": "As duas vírgulas separam um comentário sobre a irmã já identificada."
           },
           "wrong": {
-            "title": "As duas vírgulas separam um comentário sobre a irmã já identificada.",
-            "message": "Sem elas, who works from home ajudaria a identificar de qual irmã se fala."
+            "title": "Veja a regra.",
+            "message": "As duas vírgulas separam um comentário sobre a irmã já identificada."
           }
         },
         "context": "You have one sister. Readers already know who she is; working from home is an extra detail."

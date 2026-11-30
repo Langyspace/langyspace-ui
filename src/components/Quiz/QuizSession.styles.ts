@@ -1,7 +1,6 @@
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { alpha } from '../../foundations/theme/alpha'
-import { applicationPhone } from '../../foundations/layout/applicationPhone'
 import { Button } from '../Button/Button'
 import * as HeaderStyles from './QuizSessionHeader.styles'
 import * as PromptHeaderStyles from './QuizPromptHeader.styles'
@@ -12,7 +11,7 @@ import * as FeedbackStyles from './QuizFeedback.styles'
 /** Same session recipes as the Student quiz, now owned once by the UI Library. */
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-quiz-session',
-})<{ $preview?: boolean; $reviewing?: boolean }>`
+})<{ $preview?: boolean }>`
   --quiz-ink: ${theme.colors.palette.neutral[900]};
   --quiz-muted: ${theme.colors.palette.neutral[600]};
   --quiz-muted-2: ${theme.colors.palette.neutral[500]};
@@ -29,10 +28,13 @@ export const Root = styled.section.withConfig({
   gap: ${theme.spacing[3]};
   margin: 0 auto;
   color: var(--quiz-ink);
-  ${({ $preview, $reviewing }) =>
+  ${({ $preview }) =>
     $preview &&
     css`
       gap: ${theme.spacing[1]};
+      max-height: 100%;
+      overflow-y: auto;
+      overscroll-behavior: contain;
       ${HeaderStyles.Header} {
         padding: ${theme.spacing[1]};
         gap: ${theme.spacing[2]};
@@ -78,19 +80,6 @@ export const Root = styled.section.withConfig({
         .hint {
           display: none;
         }
-      }
-      ${
-        $reviewing &&
-        css`
-          ${PromptHeaderStyles.Root}, ${QuestionStyles.PromptLine} {
-            display: none;
-          }
-          @media (max-height: ${applicationPhone.compactScreenHeight}) {
-            ${Prompt}, ${Options} {
-              display: none;
-            }
-          }
-        `
       }
     `}
 `

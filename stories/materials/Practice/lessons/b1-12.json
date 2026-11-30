@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de because, podemos colocar uma oração completa, como it’s quiet. Because of pede uma expressão nominal, não essa oração. Por isso: “I stay home because it’s quiet”"
+            "message": "Depois de because, podemos colocar uma oração completa, como it’s quiet."
           },
           "wrong": {
-            "title": "Depois de because, podemos colocar uma oração completa, como it’s quiet.",
-            "message": "Because of pede uma expressão nominal, não essa oração. Por isso: “I stay home because it’s quiet”"
+            "title": "Veja a regra.",
+            "message": "Depois de because, podemos colocar uma oração completa, como it’s quiet."
           }
         },
         "context": "I stay home ___ it’s quiet"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "The traffic é uma expressão nominal. Para apresentar esse motivo, usamos because of; because sozinho precisaria de uma oração. Por isso: “I arrived late because of the traffic”"
+            "message": "Use because of antes de uma expressão nominal, como the traffic."
           },
           "wrong": {
-            "title": "The traffic é uma expressão nominal.",
-            "message": "Para apresentar esse motivo, usamos because of; because sozinho precisaria de uma oração. Por isso: “I arrived late because of the traffic”"
+            "title": "Veja a regra.",
+            "message": "Use because of antes de uma expressão nominal, como the traffic."
           }
         },
         "context": "I arrived late because the traffic"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Although já liga o contraste à oração I prefer home. Não colocamos of depois dele. Por isso: “Although I prefer home, I value team contact”"
+            "message": "Although já liga o contraste à oração I prefer home."
           },
           "wrong": {
-            "title": "Although já liga o contraste à oração I prefer home.",
-            "message": "Não colocamos of depois dele. Por isso: “Although I prefer home, I value team contact”"
+            "title": "Veja a regra.",
+            "message": "Although já liga o contraste à oração I prefer home."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "So apresenta o resultado de o trem ter atrasado. Não precisamos colocar because depois dele também. Por isso: “The train was late, so I missed the meeting”"
+            "message": "So apresenta o resultado de o trem ter atrasado."
           },
           "wrong": {
-            "title": "So apresenta o resultado de o trem ter atrasado.",
-            "message": "Não precisamos colocar because depois dele também. Por isso: “The train was late, so I missed the meeting”"
+            "title": "Veja a regra.",
+            "message": "So apresenta o resultado de o trem ter atrasado."
           }
         },
         "context": "The train was late, ___ I missed the meeting"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "However conecta a nova frase ao contraste com a anterior. Ele não funciona como uma preposição com of this. Por isso: “The office is busy. However, I work well there”"
+            "message": "However liga duas frases em contraste, sem of."
           },
           "wrong": {
-            "title": "However conecta a nova frase ao contraste com a anterior.",
-            "message": "Ele não funciona como uma preposição com of this. Por isso: “The office is busy. However, I work well there”"
+            "title": "Veja a regra.",
+            "message": "However liga duas frases em contraste, sem of."
           }
         },
         "context": "The office is busy. However, I work well there"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Because of apresenta o barulho como motivo. Despite trataria o barulho como uma circunstância que você superou para ficar em casa."
+            "message": "Because of apresenta o motivo; despite indicaria uma dificuldade superada."
           },
           "wrong": {
-            "title": "Because of apresenta o barulho como motivo.",
-            "message": "Despite trataria o barulho como uma circunstância que você superou para ficar em casa."
+            "title": "Veja a regra.",
+            "message": "Because of apresenta o motivo; despite indicaria uma dificuldade superada."
           }
         },
         "context": "The building work at your office was so loud that you decided to work from home."

@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A ação está acontecendo agora, então precisamos de duas partes: is e o verbo com ing. Só making, sem o is, deixa a frase incompleta. Por isso: “She’s making coffee”"
+            "message": "A ação está acontecendo agora, então precisamos de duas partes: is e o verbo com ing."
           },
           "wrong": {
-            "title": "A ação está acontecendo agora, então precisamos de duas partes: is e o verbo com ing.",
-            "message": "Só making, sem o is, deixa a frase incompleta. Por isso: “She’s making coffee”"
+            "title": "Veja a regra.",
+            "message": "A ação está acontecendo agora, então precisamos de duas partes: is e o verbo com ing."
           }
         },
         "context": "___ making coffee"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Estamos falando de um hábito de she. No presente simples, o verbo recebe s: she works. Por isso: “She usually works from home”"
+            "message": "Com she no presente simples, acrescente -s ao verbo: she works."
           },
           "wrong": {
-            "title": "Estamos falando de um hábito de she.",
-            "message": "No presente simples, o verbo recebe s: she works. Por isso: “She usually works from home”"
+            "title": "Veja a regra.",
+            "message": "Com she no presente simples, acrescente -s ao verbo: she works."
           }
         },
         "context": "She usually work from home"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Essa pergunta é sobre rotina. Usamos do com o verbo básico cook; are cook mistura duas estruturas diferentes. Por isso: “What do you usually cook?”"
+            "message": "Para perguntar sobre rotina, use do + sujeito + verbo básico."
           },
           "wrong": {
-            "title": "Essa pergunta é sobre rotina.",
-            "message": "Usamos do com o verbo básico cook; are cook mistura duas estruturas diferentes. Por isso: “What do you usually cook?”"
+            "title": "Veja a regra.",
+            "message": "Para perguntar sobre rotina, use do + sujeito + verbo básico."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Na pergunta direta sobre o que está acontecendo, are vem antes de you. Na resposta, a ordem volta a ser you are. Por isso: “What are you cooking?”"
+            "message": "Na pergunta direta sobre o que está acontecendo, are vem antes de you."
           },
           "wrong": {
-            "title": "Na pergunta direta sobre o que está acontecendo, are vem antes de you.",
-            "message": "Na resposta, a ordem volta a ser you are. Por isso: “What are you cooking?”"
+            "title": "Veja a regra.",
+            "message": "Na pergunta direta sobre o que está acontecendo, are vem antes de you."
           }
         },
         "context": "What ___ cooking?"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O doesn’t já marca a terceira pessoa na negativa. Por isso o verbo seguinte fica watch, sem outro s. A frase fica assim: “He doesn’t watch TV in the morning”"
+            "message": "Depois de doesn’t, use o verbo básico: watch, sem -s."
           },
           "wrong": {
-            "title": "O doesn’t já marca a terceira pessoa na negativa.",
-            "message": "Por isso o verbo seguinte fica watch, sem outro s. A frase fica assim: “He doesn’t watch TV in the morning”"
+            "title": "Veja a regra.",
+            "message": "Depois de doesn’t, use o verbo básico: watch, sem -s."
           }
         },
         "context": "He doesn’t watch TV in the morning"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Aren’t working this Monday descreve a folga nesta segunda. Don’t work on Mondays descreveria um hábito de toda segunda-feira."
+            "message": "Aren’t working this Monday descreve a folga nesta segunda."
           },
           "wrong": {
-            "title": "Aren’t working this Monday descreve a folga nesta segunda.",
-            "message": "Don’t work on Mondays descreveria um hábito de toda segunda-feira."
+            "title": "Veja a regra.",
+            "message": "Aren’t working this Monday descreve a folga nesta segunda."
           }
         },
         "context": "The staff normally work on Mondays. This Monday they have the day off."

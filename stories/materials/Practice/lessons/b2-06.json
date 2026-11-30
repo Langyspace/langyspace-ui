@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Você quer que alguém faça o conserto. A ordem é get, o objeto e o particípio: get my screen fixed. Por isso: “I need to get my screen fixed”"
+            "message": "Para pedir um serviço, use get + objeto + particípio: get my screen fixed."
           },
           "wrong": {
-            "title": "Você quer que alguém faça o conserto.",
-            "message": "A ordem é get, o objeto e o particípio: get my screen fixed. Por isso: “I need to get my screen fixed”"
+            "title": "Veja a regra.",
+            "message": "Para pedir um serviço, use get + objeto + particípio: get my screen fixed."
           }
         },
         "context": "I need to get my screen ___"
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para dizer que você contratou o serviço, colocamos o objeto entre had e repaired. Assim fica claro que outra pessoa fez o conserto. Por isso: “I had my phone repaired”"
+            "message": "Use had + objeto + particípio para indicar um serviço feito por outra pessoa."
           },
           "wrong": {
-            "title": "Para dizer que você contratou o serviço, colocamos o objeto entre had e repaired.",
-            "message": "Assim fica claro que outra pessoa fez o conserto. Por isso: “I had my phone repaired”"
+            "title": "Veja a regra.",
+            "message": "Use had + objeto + particípio para indicar um serviço feito por outra pessoa."
           }
         },
         "context": "I had repaired my phone by the technician"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O teste está acontecendo agora, e o celular recebe a ação. Usamos is being tested; been não indica esse processo em andamento. Por isso: “The phone is being tested”"
+            "message": "Uma ação passiva em andamento usa is being + particípio: is being tested."
           },
           "wrong": {
-            "title": "O teste está acontecendo agora, e o celular recebe a ação.",
-            "message": "Usamos is being tested; been não indica esse processo em andamento. Por isso: “The phone is being tested”"
+            "title": "Veja a regra.",
+            "message": "Uma ação passiva em andamento usa is being + particípio: is being tested."
           }
         }
       },
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Essa etapa já foi concluída. Por isso usamos has been fitted, com been, e não being. A frase fica assim: “The new screen has been fitted”"
+            "message": "Uma etapa passiva já concluída usa has been + particípio: has been fitted."
           },
           "wrong": {
-            "title": "Essa etapa já foi concluída.",
-            "message": "Por isso usamos has been fitted, com been, e não being. A frase fica assim: “The new screen has been fitted”"
+            "title": "Veja a regra.",
+            "message": "Uma etapa passiva já concluída usa has been + particípio: has been fitted."
           }
         },
         "context": "The new screen has ___ fitted"
@@ -126,11 +126,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O did já marca o passado da pergunta, então usamos get, não got. Depois do objeto, replaced mostra o serviço feito. Por isso: “Did you get the battery replaced?”"
+            "message": "O did já marca o passado da pergunta, então usamos get, não got."
           },
           "wrong": {
-            "title": "O did já marca o passado da pergunta, então usamos get, não got.",
-            "message": "Depois do objeto, replaced mostra o serviço feito. Por isso: “Did you get the battery replaced?”"
+            "title": "Veja a regra.",
+            "message": "O did já marca o passado da pergunta, então usamos get, não got."
           }
         },
         "context": "Did you get the battery replaced?"
@@ -152,11 +152,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço. Myself indicaria que você faz o conserto."
+            "message": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço."
           },
           "wrong": {
-            "title": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço.",
-            "message": "Myself indicaria que você faz o conserto."
+            "title": "Veja a regra.",
+            "message": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço."
           }
         },
         "context": "Your phone is at a repair shop. A technician is doing the work for you right now."

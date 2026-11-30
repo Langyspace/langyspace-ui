@@ -107,6 +107,17 @@ export function validateGrammarQuizSource(catalog) {
     const clips = readRecordings(stem + '.module.ts')
     for (const [index, question] of first.questions.entries()) {
       result.questions++
+      for (const outcome of ['correct', 'wrong']) {
+        const feedback = question.feedback?.[outcome]
+        assert(
+          feedback?.title?.trim() &&
+            feedback.title.length <= 32 &&
+            feedback?.message?.trim() &&
+            feedback.message.length <= 120,
+          question.id +
+            ': use a short Portuguese explanation without repeating the answer',
+        )
+      }
       const options = new Set(question.options.map((item) => item.id))
       assert.equal(options.size, 2, question.id)
       assert(options.has(question.correctOptionId), question.id)

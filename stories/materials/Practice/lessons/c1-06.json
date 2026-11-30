@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Quando ligamos duas comparações desse jeito, usamos the nas duas partes. Não é só a primeira que recebe essa marca. Por isso: “The more I read, the less certain I feel”"
+            "message": "Quando ligamos duas comparações desse jeito, usamos the nas duas partes."
           },
           "wrong": {
-            "title": "Quando ligamos duas comparações desse jeito, usamos the nas duas partes.",
-            "message": "Não é só a primeira que recebe essa marca. Por isso: “The more I read, the less certain I feel”"
+            "title": "Veja a regra.",
+            "message": "Quando ligamos duas comparações desse jeito, usamos the nas duas partes."
           }
         },
         "context": "The more I read, ___ certain I feel."
@@ -49,11 +49,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Cheaper já é o comparativo. Acrescentar more antes dele repetiria a comparação, enquanto more attractive está bem formado. Por isso: “The cheaper it is, the more attractive it seems”"
+            "message": "Cheaper já é comparativo; não acrescente more."
           },
           "wrong": {
-            "title": "Cheaper já é o comparativo.",
-            "message": "Acrescentar more antes dele repetiria a comparação, enquanto more attractive está bem formado. Por isso: “The cheaper it is, the more attractive it seems”"
+            "title": "Veja a regra.",
+            "message": "Cheaper já é comparativo; não acrescente more."
           }
         },
         "context": "The cheaper it is, the more attractive it seems"
@@ -75,11 +75,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "As duas formas contêm o comparativo more expensive. Slightly apresenta a diferença como pequena, enquanto considerably a caracterizaria como expressiva."
+            "message": "Uma diferença pequena pede slightly; considerably indicaria uma diferença grande."
           },
           "wrong": {
-            "title": "As duas formas contêm o comparativo more expensive.",
-            "message": "Slightly apresenta a diferença como pequena, enquanto considerably a caracterizaria como expressiva."
+            "title": "Veja a regra.",
+            "message": "Uma diferença pequena pede slightly; considerably indicaria uma diferença grande."
           }
         },
         "context": "Course A costs €300 and Course B costs €310. Present the difference as modest in a comparison for a client."
@@ -101,11 +101,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para intensificar esse comparativo, usamos much more. Very acompanha um adjetivo comum, mas não entra diretamente antes de more flexible. Por isso: “The timetable is much more flexible”"
+            "message": "Para intensificar esse comparativo, usamos much more."
           },
           "wrong": {
-            "title": "Para intensificar esse comparativo, usamos much more.",
-            "message": "Very acompanha um adjetivo comum, mas não entra diretamente antes de more flexible. Por isso: “The timetable is much more flexible”"
+            "title": "Veja a regra.",
+            "message": "Para intensificar esse comparativo, usamos much more."
           }
         },
         "context": "The timetable is ___ more flexible"
@@ -127,11 +127,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Easier já mostra a comparação na segunda parte. Por isso usamos the easier, sem acrescentar more. A frase fica assim: “The more flexible it is, the easier planning becomes”"
+            "message": "Easier já é comparativo: use the easier, sem more."
           },
           "wrong": {
-            "title": "Easier já mostra a comparação na segunda parte.",
-            "message": "Por isso usamos the easier, sem acrescentar more. A frase fica assim: “The more flexible it is, the easier planning becomes”"
+            "title": "Veja a regra.",
+            "message": "Easier já é comparativo: use the easier, sem more."
           }
         },
         "context": "The more flexible it is, the more easier planning becomes"
@@ -153,11 +153,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Você apresenta uma situação hipotética. Nessa condição, usamos conflicted depois de if e deixamos would no resultado: I’d reconsider. Por isso: “I’d reconsider if the session conflicted with work”"
+            "message": "Uma condição hipotética usa passado depois de if e would no resultado."
           },
           "wrong": {
-            "title": "Você apresenta uma situação hipotética.",
-            "message": "Nessa condição, usamos conflicted depois de if e deixamos would no resultado: I’d reconsider. Por isso: “I’d reconsider if the session conflicted with work”"
+            "title": "Veja a regra.",
+            "message": "Uma condição hipotética usa passado depois de if e would no resultado."
           }
         }
       }
