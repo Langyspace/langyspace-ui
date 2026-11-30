@@ -165,11 +165,6 @@ export const call = [
   { id: 'C.4', text: 'Your phone number is 984 221 517. Is that right?' },
 ] as const
 export const prompts = {
-  review: [
-    { id: 'review.1', prompt: 'What’s your name?', answer: 'My name is …' },
-    { id: 'review.2', prompt: 'How are you?', answer: 'I’m … What about you?' },
-    { id: 'review.3', prompt: 'Where are you from?', answer: 'I’m from …' },
-  ],
   comprehension: [
     {
       id: 'comprehension.1',

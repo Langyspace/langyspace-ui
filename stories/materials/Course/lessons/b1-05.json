@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Practise checking a detail rather than guessing",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "How can you check a day you may have misheard?",
-          "hint": "Did you say … or …?",
-          "cue": "Check the day you heard"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How can you confirm the time?",
-          "hint": "So that’s … at …, right?",
-          "cue": "Confirm the time"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How can you ask someone to repeat a request?",
-          "hint": "Could you repeat what you need us to …?",
-          "cue": "Ask me to repeat the request"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

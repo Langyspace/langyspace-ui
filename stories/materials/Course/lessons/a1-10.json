@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Imagine there’s a café near the hotel. Help me find it",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "I’m looking for a café. Is there one near the hotel?",
-          "hint": "Yes, there’s one near here",
-          "cue": "Say there’s one nearby"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How do I get there?",
-          "hint": "Go straight and turn left",
-          "cue": "Give one or two directions"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What is next to it?",
-          "hint": "It’s next to the park",
-          "cue": "Choose a place next to the café"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

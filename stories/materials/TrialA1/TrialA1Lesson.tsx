@@ -30,7 +30,7 @@ export function TrialA1Lesson({
     <MaterialTheme>
       <LessonShell
         materialKey="trial-a1-a2"
-        pageIds={withLessonOpeningPageIds('trial-a1-a2', order)}
+        pageIds={withLessonOpeningPageIds(order)}
         initialPageId={initialPageId}
         label={`${levelLabel} Trial · What do you like?`}
         pages={(_, activeId) =>

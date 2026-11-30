@@ -23,7 +23,7 @@ Registro canônico: `stories/materials/shared/exerciseHeadings.json`. Composiç�
 | Consultar fatos de uma situação                         | Read the situation        |
 | Comparar significado, forma e exemplos de gramática     | Compare the examples      |
 | Assistir a um trecho e responder suas perguntas         | Watch and answer          |
-| Retomar a aula anterior                                 | Review the last lesson    |
+| Retomar o dever da aula anterior                        | Review your homework    |
 | Conversar livremente sobre o tema no final              | Have a free conversation  |
 
 ## Variantes com finalidade diferente

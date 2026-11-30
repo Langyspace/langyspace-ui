@@ -156,6 +156,7 @@ function PreparedHomework({
           example: card.example,
           frontPrompt: card.frontPrompt,
           hideFrontText: true,
+          symbol: /^\d+$/.test(card.visualLabel) ? card.visualLabel : undefined,
           backExample: (
             <>
               {card.example}

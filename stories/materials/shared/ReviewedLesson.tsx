@@ -2,12 +2,11 @@ import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
 import {
   withLessonOpeningPages,
   withLessonOpeningPageIds,
-  hasLessonOpeningReview,
 } from './lessonOpeningPolicy'
 import { LessonHomeworkClosing } from './LessonHomeworkClosing'
 import { hasLessonHomework } from './LessonHomeworkGallery'
 import { getExposureMission } from './exposureMissions'
-import { LessonOpening, LessonPracticePlan } from './LessonBookends'
+import { LessonPracticePlan } from './LessonBookends'
 import { KeyValueList } from '../../../src/components/Details/KeyValueList'
 import { RevealCard } from '../../../src/components/Exercise/RevealCard'
 import {
@@ -555,10 +554,12 @@ export function ReviewedLesson({
   freeConversationInstruction,
 }: ReviewedLessonProps) {
   const materialKey = code.toLowerCase().replace('.', '-')
+  const coverId =
+    authoredPages[0]?.kind === 'cover' ? authoredPages[0].id : 'cover'
   const mergedQuestionIds = new Set<string>()
   const pages: readonly ReviewedPage[] = authoredPages.flatMap(
     (page, index) => {
-      if (mergedQuestionIds.has(page.id)) return []
+      if (page.kind === 'cover' || mergedQuestionIds.has(page.id)) return []
       const next = authoredPages[index + 1]
       if (
         page.kind === 'dialogue' &&
@@ -581,8 +582,8 @@ export function ReviewedLesson({
     initialPageId,
     code.toLowerCase().replace('.', '-'),
     withLessonOpeningPageIds(
-      materialKey,
       pages.map((x) => x.id),
+      coverId,
     ),
   )
   const speech = useRecordedAudio(
@@ -621,29 +622,6 @@ export function ReviewedLesson({
               const imageChoiceCounter = imageChoices.length
                 ? `${imageChoices.findIndex((item) => item.id === page.id) + 1}/${imageChoices.length}`
                 : undefined
-              if (index === 0 && hasLessonOpeningReview(materialKey))
-                return {
-                  id: page.id,
-                  label: `${code} · ${title}`,
-                  content: (
-                    <LessonOpening
-                      materialKey={materialKey}
-                      review={{
-                        title: page.title,
-                        instruction: page.instruction,
-                        content: (
-                          <PageContent
-                            page={page}
-                            speech={speech}
-                            active={pageId === page.id}
-                            recordings={recordings}
-                            activity={activityFor(page.id)}
-                          />
-                        ),
-                      }}
-                    />
-                  ),
-                }
               if (
                 page.kind === 'homework' &&
                 (getExposureMission(materialKey) ||
@@ -796,6 +774,7 @@ export function ReviewedLesson({
                   ]
                 : [page],
             ),
+          coverId,
         )}
         overlay={
           <LessonNotes

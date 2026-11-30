@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { useState } from 'react'
 import { Button } from '../../../src/components/Button/Button'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
@@ -394,6 +395,7 @@ export function PetNotes() {
                   <label key={field}>
                     {label} · {field}
                     <input
+                      {...materialInputAttributes}
                       aria-label={`${pet}: ${label}`}
                       value={notes[`${pet}-${field}`] ?? ''}
                       onChange={(event) =>
@@ -402,8 +404,6 @@ export function PetNotes() {
                           [`${pet}-${field}`]: event.target.value,
                         }))
                       }
-                      autoComplete="off"
-                      spellCheck={false}
                     />
                   </label>
                 ))}
@@ -427,6 +427,7 @@ export function PetNotes() {
           {steps.map((step, index) => (
             <label key={step}>
               <input
+                {...materialInputAttributes}
                 type="checkbox"
                 checked={completed.includes(index)}
                 onChange={() =>

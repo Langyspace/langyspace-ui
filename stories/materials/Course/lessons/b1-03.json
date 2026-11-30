@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Remember a situation interrupted by an unexpected event",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What were you doing when something interrupted you?",
-          "hint": "I was … when …",
-          "cue": "Set the scene and interruption"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What happened next?",
-          "hint": "After that, I …",
-          "cue": "Continue the story"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How did the situation end?",
-          "hint": "Eventually, …",
-          "cue": "Explain the outcome"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

@@ -51,22 +51,12 @@ it('allows a header to own board instructions without empty text or dangling ARI
   ).not.toBeInTheDocument()
 })
 
-it('places opening-review instructions in the header while leaving the review content beside the cover', () => {
-  render(
-    <LessonOpening
-      materialKey="a1-11"
-      review={{
-        title: 'Polite requests',
-        instruction: 'Recall a polite request and ask the price',
-        content: <div>Earlier conversation</div>,
-      }}
-    />,
+it('keeps the lesson objective beside its title on the opening screen', () => {
+  render(<LessonOpening materialKey="a1-02" />)
+  const objective = screen.getByText(
+    'Share, spell and check names and phone numbers',
   )
-  const subtitle = screen.getByText('Recall a polite request and ask the price')
-  expect(document.querySelector('[data-slide-introduction]')).toContainElement(
-    subtitle,
-  )
-  expect(
-    screen.getByText('Earlier conversation').parentElement,
-  ).not.toContainElement(subtitle)
+  const title = screen.getByRole('heading', { name: 'Your name and number' })
+  expect(title.closest('header')).toContainElement(objective)
+  expect(screen.queryByRole('list')).not.toBeInTheDocument()
 })

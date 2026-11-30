@@ -7,7 +7,7 @@ const device = (props: Parameters<typeof resolveTheme>[0]) =>
   resolveTheme(props).voiceMessage ?? theme.voiceMessage
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-call-simulation',
-})`
+})<{ $compactSupport?: boolean }>`
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -15,9 +15,19 @@ export const Root = styled.section.withConfig({
   gap: ${theme.spacing[6]};
   font-family: ${theme.typography.fontFamily.sans};
   min-width: 0;
+  ${(p) =>
+    p.$compactSupport &&
+    css`
+      width: min(100%, ${device(p).contentWidth});
+      margin-inline: auto;
+    `}
   color: ${(p) => Common.recipe(p).foreground};
 `
-export const Phone = styled.div<{ $video?: boolean; $compact?: boolean }>`
+export const Phone = styled.div<{
+  $video?: boolean
+  $compact?: boolean
+  $compactSupport?: boolean
+}>`
   width: 280px;
   max-width: 100%;
   min-height: 540px;
@@ -52,6 +62,14 @@ export const Phone = styled.div<{ $video?: boolean; $compact?: boolean }>`
           gap: ${theme.spacing[2]};
         `
       : undefined}
+  ${(p) =>
+    p.$compactSupport &&
+    css`
+      @container (max-width: ${theme.breakpoints.sm}) {
+        width: min(${device(p).phoneWidth}, 36cqw);
+        min-height: min(${device(p).phoneHeight}, 72cqw);
+      }
+    `}
   h3 {
     font-family: ${theme.typography.fontFamily.sans};
     font-size: 22px;

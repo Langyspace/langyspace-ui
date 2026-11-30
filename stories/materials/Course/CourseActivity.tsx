@@ -69,10 +69,8 @@ export function CourseActivity({
               region: option.image
                 ? undefined
                 : region(option.pictures?.[0]?.index ?? 0),
-              caption: [
-                option.title,
-                ...option.facts.map((fact) => `${fact.label}: ${fact.value}`),
-              ].join('\n'),
+              caption: option.title,
+              facts: option.facts,
             },
           ]
         })}
@@ -105,14 +103,14 @@ export function CourseActivity({
             hotspot.summary !== undefined ? (
               <Common.Stack as="span">
                 <span>{hotspot.example}</span>
-                {sceneSupport ? (
-                  <span>
-                    {sceneSupport === 1 ? hotspot.hint : hotspot.answer}
-                  </span>
+                {sceneSupport === 1 ? (
+                  <Common.SpokenPrompt>{hotspot.hint}</Common.SpokenPrompt>
+                ) : sceneSupport === 2 ? (
+                  <span>{hotspot.answer}</span>
                 ) : null}
               </Common.Stack>
             ) : sceneSupport === 1 ? (
-              hotspot.hint
+              <Common.SpokenPrompt>{hotspot.hint}</Common.SpokenPrompt>
             ) : sceneSupport === 2 ? (
               hotspot.answer
             ) : undefined,
@@ -414,21 +412,11 @@ export function CourseActivity({
                 {selected?.title ?? activity.referenceLabel}
               </Common.Heading>
             ) : null}
-            <KeyValueList
-              tone="material"
-              density="compact"
-              layout="stacked"
-              items={facts}
-            />
+            <KeyValueList tone="material" density="compact" items={facts} />
           </Common.Surface>
         ) : null}
         {activity.type !== 'comparison' && pictures && image && facts.length ? (
-          <KeyValueList
-            tone="material"
-            density="compact"
-            layout="stacked"
-            items={facts}
-          />
+          <KeyValueList tone="material" density="compact" items={facts} />
         ) : null}
       </Common.Stack>
     </RolePlayExercise>

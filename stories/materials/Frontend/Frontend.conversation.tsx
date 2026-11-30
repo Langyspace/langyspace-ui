@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { voiceMessageTranscriptLabels } from '../shared/voiceMessageLabels'
 import { ana, kim, leo } from '../shared/characterPortraits'
 import { useRef, useState } from 'react'
@@ -268,9 +269,9 @@ export function Interview({ media }: AudioProps) {
             <label key={label}>
               {label}
               <TextInput
+                {...materialInputAttributes}
                 size="sm"
                 ref={i === 0 ? first : undefined}
-                autoComplete="off"
                 value={notes[label] ?? ''}
                 onChange={(event) =>
                   updateNotes({ ...notes, [label]: event.target.value })

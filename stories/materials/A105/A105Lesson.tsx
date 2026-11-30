@@ -1,6 +1,6 @@
 import { ReviewedLesson } from '../shared/ReviewedLesson'
 import { prepareMaterialRecordings } from '../shared/prepareMaterialRecordings'
-import type { ReviewedPage } from '../shared/ReviewedLesson.types'
+import type { AuthoredLessonPage } from '../shared/ReviewedLesson.types'
 import data from './A105.review.json'
 import provenance from './audio-provenance.json'
 import additions from './audio-provenance81.json'
@@ -16,7 +16,7 @@ const recordings = prepareMaterialRecordings(
   [...provenance.items, ...additions.items],
   assets,
 )
-const pages = (data.pages as readonly ReviewedPage[]).map((page) =>
+const pages = (data.pages as readonly AuthoredLessonPage[]).map((page) =>
   page.kind === 'vocabulary'
     ? {
         ...page,

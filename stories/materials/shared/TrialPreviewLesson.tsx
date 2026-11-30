@@ -152,7 +152,7 @@ export function TrialPreviewLesson({
         initialPageId={initialPageId}
         materialKey={storageKey ?? materialKey}
         label={`${level} Trial · ${title}`}
-        pageIds={withLessonOpeningPageIds(materialKey, pageIds)}
+        pageIds={withLessonOpeningPageIds(pageIds)}
         pages={(_, activeId) =>
           withLessonOpeningPages(materialKey, [
             ...introductionPages,

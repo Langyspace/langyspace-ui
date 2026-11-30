@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Think of an old habit that has changed",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What did you use to do differently?",
-          "hint": "I used to …",
-          "cue": "Describe a former habit"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What is your routine now?",
-          "hint": "Now I …",
-          "cue": "Compare your current routine"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What helped you make the change?",
-          "hint": "… helped me …",
-          "cue": "Explain what helped you change"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

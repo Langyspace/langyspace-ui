@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall an opinion with a counterpoint",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What change would you support in a group routine?",
-          "hint": "I’d support … because …",
-          "cue": "Propose a useful change"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What is the strongest concern about it?",
-          "hint": "A reasonable concern is …",
-          "cue": "Acknowledge the strongest concern"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How would you address that concern without losing the benefit?",
-          "hint": "Having said that, we could …",
-          "cue": "Offer a practical adjustment"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

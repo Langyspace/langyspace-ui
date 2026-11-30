@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../internal/materialInputAttributes'
 import * as Common from './Material.shared.styles'
 import * as Styled from './OralReviewResult.styles'
 import type { OralReviewResultProps } from './OralReviewResult.types'
@@ -59,6 +60,7 @@ export function OralReviewResult({
         <label>
           {text.student}
           <input
+            {...materialInputAttributes}
             value={studentName}
             onChange={(e) => {
               onFieldChange('studentName', e.currentTarget.value)
@@ -68,6 +70,7 @@ export function OralReviewResult({
         <label>
           {text.teacher}
           <input
+            {...materialInputAttributes}
             value={teacherName}
             onChange={(e) => {
               onFieldChange('teacherName', e.currentTarget.value)
@@ -77,6 +80,7 @@ export function OralReviewResult({
         <label>
           {text.date}
           <input
+            {...materialInputAttributes}
             type="date"
             value={date}
             onChange={(e) => {
@@ -87,6 +91,7 @@ export function OralReviewResult({
         <label>
           {text.notes}
           <textarea
+            {...materialInputAttributes}
             value={notes}
             rows={3}
             onChange={(e) => {

@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall how feedback separates an observation from an inferred attitude",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "How would you describe the impact of a shared-space problem?",
-          "hint": "When …, I find it difficult to …",
-          "cue": "Describe impact without assigning motives"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What competing need should be acknowledged?",
-          "hint": "I understand that you need …",
-          "cue": "Acknowledge the competing need"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What specific boundary could protect both needs?",
-          "hint": "Would you mind …, with … if …?",
-          "cue": "Propose a specific boundary"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Offer help, talk about your plans and check a time you didn’t hear",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What help can you offer someone who is busy?",
-          "hint": "I’ll …",
-          "cue": "Offer practical help"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What are you going to do later?",
-          "hint": "I’m going to …",
-          "cue": "Describe a later plan"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How can you check a time you didn’t hear?",
-          "hint": "Could you repeat …, please?",
-          "cue": "Ask me to repeat the time"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

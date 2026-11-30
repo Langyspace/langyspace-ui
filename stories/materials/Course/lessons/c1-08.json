@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall negotiating a boundary without personal judgement",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What shared purpose could help a negotiation?",
-          "hint": "We both want …, although …",
-          "cue": "Find the shared purpose"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "Which condition is a genuine limit rather than a preference?",
-          "hint": "I can compromise on …, but I need …",
-          "cue": "Distinguish a limit from a preference"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How would you offer a concession without implying full acceptance?",
-          "hint": "Much as I’d like to …, I could agree to … provided …",
-          "cue": "Offer a bounded concession"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

@@ -146,7 +146,12 @@ export function SlideDeck({
         ) : null}
       </Styled.Navigation>
       {pages.length > 0 ? (
-        <Styled.Progress aria-label={label} max={100} value={progress} />
+        <Styled.Progress
+          aria-label={label}
+          aria-valuetext={`${index + 1}/${pages.length}`}
+          max={100}
+          value={progress}
+        />
       ) : null}
       <Styled.Viewport
         $continuous={navigationMode === 'continuous'}
@@ -173,32 +178,39 @@ export function SlideDeck({
           </Styled.Page>
         ))}
       </Styled.Viewport>
-      {pages.length > 1 ? (
-        <Styled.FirstPageButton
-          variant="neutral"
-          shape="circle"
-          size="lg"
-          aria-label={firstPageLabel}
-          title={firstPageLabel}
-          onClick={() => {
-            goToIndex(0)
-            viewportRef.current?.focus({ preventScroll: true })
-          }}
-        >
-          <svg
-            aria-hidden="true"
-            width="20"
-            height="20"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M12 19V5m-7 7 7-7 7 7" />
-          </svg>
-        </Styled.FirstPageButton>
+      {pages.length > 0 ? (
+        <Styled.PageNavigation>
+          {pages.length > 1 ? (
+            <Styled.FirstPageButton
+              variant="neutral"
+              shape="circle"
+              size="lg"
+              aria-label={firstPageLabel}
+              title={firstPageLabel}
+              onClick={() => {
+                goToIndex(0)
+                viewportRef.current?.focus({ preventScroll: true })
+              }}
+            >
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M12 19V5m-7 7 7-7 7 7" />
+              </svg>
+            </Styled.FirstPageButton>
+          ) : null}
+          <Styled.PageCount aria-hidden="true">
+            {index + 1}/{pages.length}
+          </Styled.PageCount>
+        </Styled.PageNavigation>
       ) : null}
       {overlay}
     </Styled.Root>

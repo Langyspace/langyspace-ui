@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall how to preserve a proposal’s purpose when adapting it",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What specific problem should a rule address?",
-          "hint": "The concern is …, rather than …",
-          "cue": "Name the problem to address"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What useful behaviour might a broad ban prevent?",
-          "hint": "A ban could also prevent …",
-          "cue": "Consider a legitimate use"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "How could an exception work fairly?",
-          "hint": "A workable exception would …",
-          "cue": "Design a workable exception"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

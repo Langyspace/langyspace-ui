@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { bindStudentDestinations } from './studentDestinations'
 import { useEffect, useRef, useState } from 'react'
 import { Button } from '../../../src/components/Button/Button'
@@ -70,6 +71,7 @@ export function LessonHomework({
             Copie os links abaixo ou tente Copy links novamente.
           </S.Hint>
           <TextareaInput
+            {...materialInputAttributes}
             ref={input}
             aria-label="Homework links"
             readOnly

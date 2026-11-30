@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../internal/materialInputAttributes'
 import { styled } from 'styled-components'
 import { Button } from '../Button/Button'
 import { TextareaInput } from '../Form/TextareaInput'
@@ -78,7 +79,7 @@ export const Action = styled(Button)`
     box-shadow: none;
   }
 `
-export const Editor = styled(TextareaInput)`
+export const Editor = styled(TextareaInput).attrs(materialInputAttributes)`
   flex: 1;
   transition: none;
   resize: none;

@@ -14,11 +14,13 @@ Cada aula tem um arquivo curto com a ordem dos exercícios, o que aparece na tel
 
 ## Percurso da aula
 
+A capa apresenta o tema e o objetivo. Para as fichas de novembro que ainda indicam “capa e revisão”, use a sequência atual da tabela abaixo.
+
 O percurso abaixo organiza a experiência; não determina o mesmo número de páginas para todos os temas. Se uma conversa longa precisa de duas páginas, dividir sem perder a continuidade. Não acrescentar páginas só para completar um molde.
 
 | Ordem | Exercício | O que aparece | Interação principal |
 | --- | --- | --- | --- |
-| 1 | Capa ou capa + revisão | Título e subtítulo acima de uma capa própria; revisão apenas de conteúdo já trabalhado | Retomar brevemente uma troca anterior, sem antecipar a atividade seguinte |
+| 1 | Capa | Título e objetivo acima da ilustração da aula | Apresentar o tema da aula |
 | 2 | Revisão do dever anterior, quando houver | Mesma galeria do portal ou mesma missão de imersão que encerrou a aula anterior | A aluna conta o que tentou e como foi |
 | 3 | Vocabulário visual | Pelo menos seis itens úteis, em cena, vinhetas ou objetos isolados conforme o significado | Tentar falar primeiro; clicar para conferir e ouvir palavra/expressão e exemplo |
 | 4 | Conversa guiada | Retratos e nomes canônicos, pelo menos seis falas que avançam a troca, com profundidade adequada ao nível; partes curtas e compreensão na coluna ao lado | Ouvir, acompanhar a fala destacada e responder em balões; todas as respostas factuais vêm da conversa |

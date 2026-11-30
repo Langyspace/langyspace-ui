@@ -72,7 +72,7 @@ export function FluencyTimer({
       {round?.audience ? <Common.Hint>{round.audience}</Common.Hint> : null}
       <Common.Row>
         {support.map((line) => (
-          <Common.Chip key={line}>{line}</Common.Chip>
+          <Common.SpokenPrompt key={line}>{line}</Common.SpokenPrompt>
         ))}
       </Common.Row>
       <Common.Action

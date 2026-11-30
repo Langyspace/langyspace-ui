@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../internal/materialInputAttributes'
 import { EMPTY_LIST } from './Material.constants'
 import { useEffect, useRef } from 'react'
 import * as Common from './Material.shared.styles'
@@ -74,6 +75,7 @@ export function BranchingConversation({
           {mode === 'free' ? (
             <>
               <input
+                {...materialInputAttributes}
                 value={draft}
                 onChange={(event) => onDraftChange?.(event.currentTarget.value)}
                 aria-label={text.message}

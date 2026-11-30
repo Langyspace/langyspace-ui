@@ -5,11 +5,15 @@ export function KeyValueList({
   items,
   tone = 'default',
   density = 'regular',
-  layout = 'inline',
+  layout = tone === 'material' ? 'reference' : 'inline',
   ...props
 }: KeyValueListProps) {
   return (
-    <Styled.Root {...props} $compact={density === 'compact'}>
+    <Styled.Root
+      {...props}
+      $compact={density === 'compact'}
+      $reference={layout === 'reference'}
+    >
       {items.map((item) => (
         <Styled.Row
           key={item.id}

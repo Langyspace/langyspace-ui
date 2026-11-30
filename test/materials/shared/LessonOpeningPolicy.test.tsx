@@ -4,57 +4,93 @@ import catalog from '../../../stories/materials/Standalone/catalog.json'
 import {
   withLessonOpeningPages,
   withLessonOpeningPageIds,
-  hasLessonOpeningReview,
 } from '../../../stories/materials/shared/lessonOpeningPolicy'
 import {
   withFreeConversationEnding,
   withFreeConversationPageIds,
 } from '../../../stories/materials/shared/freeConversationEnding'
+import {
+  withHomeworkReviewPageIds,
+  withHomeworkReviewPages,
+} from '../../../stories/materials/shared/homeworkReview'
+import { getPreviousHomeworkLesson } from '../../../stories/materials/shared/previousHomework'
 import { useLessonPage } from '../../../stories/materials/shared/useLessonPage'
 
-it.each(catalog.map((entry) => entry.key))(
-  'keeps the cover policy, authored activity and ending consistent for %s',
-  (key) => {
-    const warmup = {
-      id: 's1',
-      label: 'Original activity',
-      content: <p>Original activity content</p>,
+const courseFiles = import.meta.glob<{
+  code: string
+  pages: { id: string; kind: string; title?: string }[]
+}>(
+  [
+    '../../../stories/materials/Course/lessons/*.json',
+    '../../../stories/materials/*/*.review.json',
+  ],
+  { eager: true, import: 'default' },
+)
+const courseByCode = new Map(
+  Object.values(courseFiles).map((lesson) => [lesson.code, lesson]),
+)
+
+it.each(catalog)(
+  'keeps one cover, the previous homework if assigned and the original lesson IDs for $key',
+  (entry) => {
+    const course = courseByCode.get(entry.code)
+    if (entry.kind === 'course') expect(course).toBeDefined()
+    const authored = course?.pages ?? [
+      { id: 's1', kind: 'activity' },
+      { id: 'homework', kind: 'homework' },
+    ]
+    const coverId = authored[0]?.kind === 'cover' ? authored[0].id : 'cover'
+    if (course && entry.key !== 'a1-01') {
+      expect(authored[0]).toMatchObject({ id: 's1', kind: 'cover' })
+      expect(authored[0]).not.toHaveProperty('items')
     }
-    const ending = {
-      id: 'homework',
-      label: 'Original ending',
-      content: <p>Original ending content</p>,
-    }
-    const authored = [warmup, ending]
-    const opened = withLessonOpeningPages(key, authored)
+    expect(
+      authored.some((page) => page.title === 'Review the last lesson'),
+    ).toBe(false)
+    const activities = authored
+      .filter((page) => page.kind !== 'cover')
+      .map((page) => ({
+        id: page.id,
+        label: page.kind,
+        content: <p>{page.kind}</p>,
+      }))
+    const opened = withLessonOpeningPages(entry.key, activities, coverId)
     const ids = withLessonOpeningPageIds(
-      key,
-      authored.map((page) => page.id),
+      activities.map((page) => page.id),
+      coverId,
     )
     expect(opened.map((page) => page.id)).toEqual(ids)
-    expect(opened[hasLessonOpeningReview(key) ? 0 : 1]).toBe(warmup)
-    expect(ids.filter((id) => id === 'cover')).toHaveLength(
-      hasLessonOpeningReview(key) ? 0 : 1,
+    expect(opened.slice(1)).toEqual(activities)
+    expect(withLessonOpeningPageIds(ids, coverId)).toEqual(ids)
+    expect(withLessonOpeningPages(entry.key, opened, coverId)).toEqual(opened)
+    const pages = withHomeworkReviewPages(
+      entry.key,
+      withFreeConversationEnding(opened),
     )
-    expect(withLessonOpeningPages(key, opened).map((page) => page.id)).toEqual(
-      ids,
-    )
-    expect(withLessonOpeningPageIds(key, ids)).toEqual(ids)
-    const ended = withFreeConversationEnding(opened)
-    expect(ended.map((page) => page.id)).toEqual(
+    const navigation = withHomeworkReviewPageIds(
+      entry.key,
       withFreeConversationPageIds(ids),
     )
-    expect(ended.at(-1)).toBe(ending)
-    expect(ended.at(-2)?.id).toBe('free-conversation')
+    expect(pages.map((page) => page.id)).toEqual(navigation)
+    expect(navigation[0]).toBe(coverId)
+    expect(new Set(navigation).size).toBe(navigation.length)
+    const previous = getPreviousHomeworkLesson(entry.key)
+    if (previous) {
+      expect(navigation.slice(1, 3)).toEqual([
+        'homework-review',
+        activities[0]!.id,
+      ])
+    } else {
+      expect(navigation[1]).toBe(activities[0]!.id)
+      expect(navigation).not.toContain('homework-review')
+    }
+    expect(pages.at(-2)?.id).toBe('free-conversation')
+    expect(pages.at(-1)).toBe(activities.at(-1))
   },
 )
 
 it('starts a cover-only lesson on its cover and still accepts the original activity and free conversation IDs', () => {
-  const ids = withLessonOpeningPageIds('trial-a1-a2', [
-    's1',
-    's2',
-    'next-steps',
-  ])
+  const ids = withLessonOpeningPageIds(['s1', 's2', 'next-steps'])
   const { result } = renderHook(() =>
     useLessonPage(undefined, 'opening69-test', ids),
   )

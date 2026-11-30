@@ -7,12 +7,14 @@ it('uses the new spoken update to distinguish an achieved result from an ongoing
   )
   expect(
     lesson.pages.some((p) =>
-      /running or been running|pronunciation/i.test(p.title),
+      /running or been running|pronunciation/i.test(p.title ?? ''),
     ),
   ).toBe(false)
   const dialogue = lesson.pages.flatMap((p) =>
     'lines' in p ? (p.lines ?? []) : [],
   )
   expect(dialogue.length).toBeGreaterThanOrEqual(6)
-  expect(lesson.freeConversationInstruction).toContain('follow-up')
+  expect(lesson.freeConversationInstruction).toMatch(
+    /still doing.*just finished/i,
+  )
 })

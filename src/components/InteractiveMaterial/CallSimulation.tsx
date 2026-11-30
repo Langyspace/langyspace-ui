@@ -50,6 +50,7 @@ export function CallSimulation({
     ...labels,
   }
   const waiting = state === 'idle' || state === 'ringing'
+  const compactSupport = density === 'compact' && Boolean(children)
   const ringtone = useCallRingtone({
     src: ringtoneSrc,
     volume: ringtoneVolume,
@@ -60,10 +61,11 @@ export function CallSimulation({
     state === 'ended' ||
     (direction === 'incoming' && state === 'ringing')
   return (
-    <Styled.Root as="section" {...props}>
+    <Styled.Root as="section" $compactSupport={compactSupport} {...props}>
       <Styled.Phone
         $video={presentation === 'video'}
         $compact={density === 'compact'}
+        $compactSupport={compactSupport}
       >
         {state !== 'menu' ? (
           <Styled.Avatar

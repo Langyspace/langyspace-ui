@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall an arrangement and an intention",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What are you doing this weekend?",
-          "hint": "I’m … on …",
-          "cue": "Describe a weekend plan"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "What are you planning to do at home?",
-          "hint": "I’m going to …",
-          "cue": "Explain your plan at home"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "Would you like any help?",
-          "hint": "Could you help me …? / No, thank you",
-          "cue": "Accept help or politely decline"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

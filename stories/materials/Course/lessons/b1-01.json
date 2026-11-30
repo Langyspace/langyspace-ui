@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall a recent result and an experience from A2",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What have you done recently?",
-          "hint": "I’ve … recently",
-          "cue": "Describe a recent result"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "When did you do it?",
-          "hint": "I … last …",
-          "cue": "Add a finished past time"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What experience would you like to ask me about?",
-          "hint": "Have you ever …? What was it like?",
-          "cue": "Ask me about an experience"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

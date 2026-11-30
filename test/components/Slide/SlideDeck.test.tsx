@@ -188,10 +188,16 @@ describe('SlideDeck', () => {
     const onPageChange = vi.fn()
     render(<SlideDeck label="Aula" pages={pages} onPageChange={onPageChange} />)
     const input = screen.getByRole('textbox')
+    expect(screen.getByText('1/3')).toBeVisible()
     fireEvent.change(input, { target: { value: 'Minha resposta' } })
     const { scroll } = geometry()
     scroll(500)
     expect(onPageChange).toHaveBeenLastCalledWith('two')
+    expect(screen.getByText('2/3')).toBeVisible()
+    expect(screen.getByRole('progressbar')).toHaveAttribute(
+      'aria-valuetext',
+      '2/3',
+    )
     expect(screen.getByRole('progressbar')).toHaveAttribute('value', '50')
     scroll(0)
     expect(screen.getByRole('textbox')).toHaveValue('Minha resposta')

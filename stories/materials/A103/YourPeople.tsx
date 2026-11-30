@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { useState } from 'react'
 import { Button } from '../../../src/components/Button/Button'
 import { TextInput } from '../../../src/components/Form/TextInput'
@@ -57,9 +58,9 @@ export function YourPeople() {
                   <span aria-label={`${label}: escondido`}>•••</span>
                 ) : (
                   <TextInput
+                    {...materialInputAttributes}
                     size="sm"
                     aria-label={`Pessoa ${person + 1}: ${label}`}
-                    autoComplete="off"
                     value={values[`${person}-${field}`] ?? ''}
                     onChange={(event) =>
                       update({

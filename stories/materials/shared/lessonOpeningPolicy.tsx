@@ -1,28 +1,25 @@
 import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
 import { LessonOpening } from './LessonBookends'
-import { hasLessonOpeningReview } from './lessonOpeningPolicy.data'
-export { hasLessonOpeningReview } from './lessonOpeningPolicy.data'
 
-/** Keep the authored activity and its ID; add a separate cover only when no review exists. */
 export function withLessonOpeningPageIds(
-  materialKey: string,
   ids: readonly string[],
+  coverId = 'cover',
 ): string[] {
-  if (hasLessonOpeningReview(materialKey) || ids[0] === 'cover') return [...ids]
-  return ['cover', ...ids.filter((id) => id !== 'cover')]
+  return [coverId, ...ids.filter((id) => id !== coverId)]
 }
+
 export function withLessonOpeningPages(
   materialKey: string,
   pages: readonly SlideDeckPage[],
+  coverId = 'cover',
 ): readonly SlideDeckPage[] {
-  if (hasLessonOpeningReview(materialKey) || pages[0]?.id === 'cover')
-    return pages
+  if (pages[0]?.id === coverId) return pages
   return [
     {
-      id: 'cover',
+      id: coverId,
       label: 'Lesson cover',
       content: <LessonOpening materialKey={materialKey} />,
     },
-    ...pages.filter((page) => page.id !== 'cover'),
+    ...pages.filter((page) => page.id !== coverId),
   ]
 }

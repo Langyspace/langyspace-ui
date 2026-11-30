@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Find out about a hobby. Talk about something you’ve tried or would like to try",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "Have you ever tried a new hobby?",
-          "hint": "I’ve tried painting / Not yet, but I’d like to try it",
-          "cue": "Say which hobby you’ve tried or would like to try"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "When did you start, or when would you like to try it?",
-          "hint": "I started last year / I’d like to try it this weekend",
-          "cue": "Give a past time or a possible date"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "Would you like to do it with someone?",
-          "hint": "I’d go with a friend / I’d like to try it on my own",
-          "cue": "Say who you’d go with, or say you’d do it alone"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

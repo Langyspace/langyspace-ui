@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall a clear request passed to another person",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What information makes a practical request clear?",
-          "hint": "I’d include … so the person can …",
-          "cue": "Give actionable information"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How would you distinguish a memory from a confirmed check?",
-          "hint": "I remember …, but I haven’t confirmed …",
-          "cue": "Separate memory from verification"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What would you ask someone to report back?",
-          "hint": "Please tell me whether … and what …",
-          "cue": "Request a specific update"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

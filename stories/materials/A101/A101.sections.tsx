@@ -1,3 +1,4 @@
+import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { LessonPracticePlan } from '../shared/LessonBookends'
 import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
 import { VocabularyControls } from '../shared/VocabularyControls'
@@ -488,11 +489,11 @@ export function MatchingSection() {
 export function GuessWho() {
   return (
     <Styled.Stack>
-      <Styled.Prompts>
-        <b>Are you …?</b>
-        <b>Are you from …?</b>
-        <b>Are you tired?</b>
-      </Styled.Prompts>
+      <Common.Row $justify="center">
+        {['Are you …?', 'Are you from …?', 'Are you tired?'].map((line) => (
+          <Common.SpokenPrompt key={line}>{line}</Common.SpokenPrompt>
+        ))}
+      </Common.Row>
       <Styled.ThreeColumns>
         {lesson.GUESTS.map(([name, country, feeling]) => (
           <Styled.Guest key={name}>

@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { bindStudentDestinations } from './studentDestinations'
 import { GrammarTable } from '../../../src/components/InteractiveMaterial/GrammarTable'
 import { PromptExercise } from './LessonExercises'
@@ -171,6 +172,7 @@ export function HomeworkActivity({
         <label>
           O navegador não deixou copiar. Copie os links abaixo.
           <Styled.CopyText
+            {...materialInputAttributes}
             readOnly
             value={message}
             onFocus={(event) => event.currentTarget.select()}

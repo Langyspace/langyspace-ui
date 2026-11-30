@@ -9,32 +9,8 @@
   "pages": [
     {
       "id": "s1",
-      "kind": "questions",
-      "title": "Review the last lesson",
-      "instruction": "Recall explaining a service problem politely",
-      "minutes": 2,
-      "eyebrow": "Review",
-      "items": [
-        {
-          "id": "review",
-          "prompt": "What repair or service might you need?",
-          "hint": "I need to get …",
-          "cue": "Describe a service you need"
-        },
-        {
-          "id": "s1.q98.2",
-          "prompt": "How would you check whether a deadline is confirmed?",
-          "hint": "Is … confirmed, or …?",
-          "cue": "Distinguish an estimate from confirmation"
-        },
-        {
-          "id": "s1.q98.3",
-          "prompt": "What temporary solution could you ask about?",
-          "hint": "Would it be possible to … while …?",
-          "cue": "Request a temporary alternative"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "kind": "cover",
+      "minutes": 2
     },
     {
       "id": "s2",

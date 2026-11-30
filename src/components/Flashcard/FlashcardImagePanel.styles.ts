@@ -29,6 +29,11 @@ export const Root = styled.div.withConfig({
     align-self: start;
   }
 
+  &[data-visual-only] {
+    margin-block: auto;
+    grid-column: 1 / -1;
+  }
+
   &::after {
     position: absolute;
     inset: 0;

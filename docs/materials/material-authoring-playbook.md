@@ -10,6 +10,8 @@ Na trilha dev, nomear o produto e o trabalho de cada pessoa antes de pedir uma a
 
 A aluna acompanha a tela compartilhada da professora. Durante a aula, ela fala, escuta, explica, pede ações e negocia. A professora opera os exemplos visuais; não planejar uma tarefa que dependa de a aluna digitar no computador compartilhado.
 
+Campos de resposta usam `materialInputAttributes` para desativar o preenchimento automático e a correção do teclado. O `SlideDeck` mostra a posição da página com base na sequência final da aula, já com a revisão e a conversa livre. Flashcards que pedem a leitura de um número usam o próprio algarismo como pista visual, sobre o degradê do card.
+
 Antes de aprovar o roteiro, [ensaie a conversa com duas respostas diferentes](content-planning-guidelines.md#revisar-a-conversa-com-a-tela-compartilhada), incluindo uma negativa. Confira se a professora consegue continuar a partir do que vê naquela página.
 
 ## 2. Escrever um plano que dê para imaginar
