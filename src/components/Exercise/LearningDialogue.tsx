@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../internal/materialInputAttributes'
 import { Avatar } from '../Avatar/Avatar'
 import { VocabularyControls } from './VocabularyControls'
 import { Fragment, useState } from 'react'
@@ -168,6 +169,7 @@ export function LearningDialogue({
                 <Fragment key={index}>{part}</Fragment>
               ) : part.kind === 'open' ? (
                 <Gap.DialogueOpenGap
+                  {...materialInputAttributes}
                   key={part.id}
                   size="sm"
                   type="text"
@@ -177,8 +179,6 @@ export function LearningDialogue({
                     Math.min(24, (gapValues?.[part.id]?.length ?? 0) + 2),
                   )}
                   aria-label={`${speaker}: ${part.label}`}
-                  autoComplete="off"
-                  spellCheck={false}
                   readOnly={!onGapChange}
                   onChange={(event) =>
                     onGapChange?.(part.id, event.target.value, line.id)

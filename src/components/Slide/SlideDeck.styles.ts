@@ -15,11 +15,30 @@ export const HeaderIconButton = styled(IconButton)`
   }
 `
 
-export const FirstPageButton = styled(IconButton)`
+export const PageNavigation = styled.div`
   position: absolute;
   right: max(${theme.spacing[4]}, env(safe-area-inset-right, 0px));
   bottom: max(${theme.spacing[4]}, env(safe-area-inset-bottom, 0px));
   z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: ${theme.spacing[2]};
+  pointer-events: none;
+`
+
+export const PageCount = styled.span`
+  padding: ${theme.spacing[1]} ${theme.spacing[2]};
+  border-radius: ${theme.radius.pill};
+  background: ${(p) => recipe(p).surface};
+  color: ${(p) => recipe(p).foreground};
+  font-size: ${theme.typography.fontSize.sm};
+  font-weight: ${theme.typography.fontWeight.medium};
+  font-variant-numeric: tabular-nums;
+  line-height: 1.25;
+`
+
+export const FirstPageButton = styled(IconButton)`
+  pointer-events: auto;
   border: 1px solid ${(p) => recipe(p).border};
   background: ${(p) => recipe(p).surface};
   color: ${(p) => recipe(p).foreground};

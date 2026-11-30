@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { useState } from 'react'
 import { ThemeProvider } from 'styled-components'
 import { theme } from '../../../src/foundations/theme/theme'
@@ -64,11 +65,11 @@ function DemoField({
   return (
     <FieldRoot label={label}>
       <TextInput
+        {...materialInputAttributes}
         size={compact ? 'sm' : 'md'}
         value={value}
         readOnly
         type={password ? 'password' : 'text'}
-        autoComplete="off"
       />
     </FieldRoot>
   )

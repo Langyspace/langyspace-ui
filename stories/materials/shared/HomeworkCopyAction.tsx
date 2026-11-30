@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { useEffect, useRef, useState } from 'react'
 import { Button } from '../../../src/components/Button/Button'
 import { Dialog } from '../../../src/components/Dialog/Dialog'
@@ -87,6 +88,7 @@ export function HomeworkCopyAction({
         size="md"
       >
         <TextareaInput
+          {...materialInputAttributes}
           ref={field}
           aria-label="Texto do dever de casa para WhatsApp"
           value={message ?? ''}

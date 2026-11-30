@@ -54,6 +54,15 @@ export const BackButton = styled(Pressable)`
     background: ${theme.colors.palette.neutral[200]};
   }
 `
+export const CardSymbol = styled.span`
+  z-index: 1;
+  font-size: min(5rem, 64cqh, 60cqw);
+  font-weight: ${theme.typography.fontWeight.bold};
+  font-variant-numeric: lining-nums tabular-nums;
+  line-height: 1;
+  color: ${theme.colors.palette.accent.pink};
+`
+
 export const Picture = styled.img`
   position: relative;
   z-index: 1;

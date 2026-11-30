@@ -1,5 +1,5 @@
 import { createRef } from 'react'
-import { fireEvent, render, screen } from '@testing-library/react'
+import { fireEvent, render, screen, within } from '@testing-library/react'
 import { expect, it, vi } from 'vitest'
 import { FlashcardSession } from '../../../src/components/Flashcard/FlashcardSession'
 import type { FlashcardSessionProps } from '../../../src/components/Flashcard/FlashcardSession.types'
@@ -26,6 +26,25 @@ const base: FlashcardSessionProps = {
     { grade: 'easy', label: 'Easy', interval: '4 days' },
   ],
 }
+
+it('displays each digit directly on the card even when old image artwork exists', () => {
+  const { rerender, container } = render(<FlashcardSession {...base} />)
+  for (const symbol of '0123456789') {
+    rerender(
+      <FlashcardSession
+        {...base}
+        card={{ ...base.card!, symbol, hideFrontText: true }}
+      />,
+    )
+    const front = container.querySelector<HTMLElement>(
+      '[data-ui-flashcard-face="front"]',
+    )!
+    expect(within(front).getByText(symbol, { exact: true })).toBeVisible()
+    expect(front.querySelector('.lsui-sc-flashcardword-rule')).toBeNull()
+    expect(container.querySelector('img')).toBeNull()
+    expect(screen.queryByText('💬')).toBeNull()
+  }
+})
 
 it('keeps the target and phonetic out of an authored retrieval cue until reveal', () => {
   const card = {

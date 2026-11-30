@@ -17,6 +17,8 @@ export interface FlashcardSessionCard {
   /** Keep the term and examples on the back when an image or symbol is the retrieval cue. */
   hideFrontText?: boolean
   image?: { src: string; alt?: string; region?: PictureRegion }
+  /** A literal symbol to identify aloud, for example a digit. */
+  symbol?: string
   emoji?: ReactNode
 }
 

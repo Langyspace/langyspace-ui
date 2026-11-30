@@ -44,7 +44,13 @@ export function FlashcardSession({
   const [failedImage, setFailedImage] = useState<string>()
   const imageKey = card?.image ? `${card.id}:${card.image.src}` : undefined
   const hasPrompt = card?.frontPrompt != null
-  const showImage = !hasPrompt && card?.image && failedImage !== imageKey
+  const symbol = hasPrompt ? undefined : card?.symbol
+  const showImage =
+    !hasPrompt && !symbol && card?.image && failedImage !== imageKey
+  const visualOnly =
+    !hasPrompt &&
+    card?.hideFrontText &&
+    Boolean(showImage || symbol || card.emoji)
   return (
     <S.Root {...props} layout="session" data-ui-flashcard-session="true">
       <S.Header>
@@ -86,8 +92,14 @@ export function FlashcardSession({
                         disabled={disabled}
                       />
                       <FlashcardImagePanel
-                        emoji={!showImage ? (card.emoji ?? '💬') : undefined}
+                        data-visual-only={visualOnly || undefined}
+                        emoji={
+                          !showImage && !symbol
+                            ? (card.emoji ?? '💬')
+                            : undefined
+                        }
                       >
+                        {symbol && <S.CardSymbol>{symbol}</S.CardSymbol>}
                         {showImage &&
                           (card.image!.region ? (
                             <S.RegionPicture>
@@ -120,9 +132,7 @@ export function FlashcardSession({
                             {card.frontPrompt}
                           </S.PromptBubble>
                         </S.PromptZone>
-                      ) : card.hideFrontText && (showImage || card.emoji) ? (
-                        <FlashcardWord aria-hidden="true">{null}</FlashcardWord>
-                      ) : (
+                      ) : visualOnly ? null : (
                         <FlashcardWord
                           phonetic={card.phonetic}
                           example={card.example}
