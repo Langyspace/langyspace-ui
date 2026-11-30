@@ -1,4 +1,5 @@
 import { isStudentMaterialView } from '../shared/materialAudience'
+import { recoverMaterialHost } from './recoverMaterialHost'
 import { studentMaterialHostTarget } from './destinations'
 import { MaterialLearnerProvider } from '../shared/MaterialLearnerContext'
 import { MaterialStudentSelectionProvider } from '../shared/MaterialStudentSelection'
@@ -57,7 +58,14 @@ function Ready({ materialKey }: MaterialReadyProps) {
         : window.location.origin,
     )
     if (window.parent === window) focusMaterial()
-    return () => window.removeEventListener('message', focusRequest)
+    const stopRecovery = recoverMaterialHost(
+      materialKey,
+      __MATERIAL_SOURCE_COMMIT__,
+    )
+    return () => {
+      stopRecovery?.()
+      window.removeEventListener('message', focusRequest)
+    }
   }, [materialKey])
   return null
 }
