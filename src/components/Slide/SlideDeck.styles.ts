@@ -26,8 +26,11 @@ export const PageNavigation = styled.div`
   pointer-events: none;
 
   @media (max-width: ${(p) => recipe(p).compactBreakpoint}) {
-    flex-direction: column-reverse;
-    gap: ${theme.spacing[1]};
+    position: static;
+    flex: 0 0 auto;
+    justify-content: flex-end;
+    padding: 0 max(${theme.spacing[3]}, env(safe-area-inset-right, 0px))
+      max(${theme.spacing[1]}, env(safe-area-inset-bottom, 0px));
   }
 `
 
