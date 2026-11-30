@@ -15,7 +15,8 @@ export const useNotesCapability = () => useContext(Context)
 const compactNotesQuery =
   '(max-width: 700px), (pointer: coarse) and (max-height: 600px)'
 function subscribeViewport(notify: () => void) {
-  const match = window.matchMedia(compactNotesQuery)
+  const match = window.matchMedia?.(compactNotesQuery)
+  if (!match) return () => {}
   match.addEventListener('change', notify)
   return () => match.removeEventListener('change', notify)
 }
@@ -23,7 +24,7 @@ export function useInlineNotesAvailable() {
   const capability = useNotesCapability()
   const compact = useSyncExternalStore(
     subscribeViewport,
-    () => window.matchMedia(compactNotesQuery).matches,
+    () => window.matchMedia?.(compactNotesQuery).matches ?? false,
     () => false,
   )
   return (
