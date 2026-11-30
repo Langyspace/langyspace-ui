@@ -143,7 +143,7 @@ export function VideoExerciseYouTube({
   }, [active])
   return (
     <Common.Stack>
-      <Styled.PlayerHost ref={host} aria-label={title} />
+      <Styled.PlayerHost ref={host} />
       {!valid || status === 'error' ? (
         <Common.Hint role="alert">{labels.unavailable}</Common.Hint>
       ) : active && status === 'loading' ? (
