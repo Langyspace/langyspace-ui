@@ -1,0 +1,246 @@
+[
+  {
+    "cardId": "course-a1-02-letter-e",
+    "source": "stories/materials/A102/assets/audio/A.E.mp3",
+    "contentLength": 10074,
+    "sha256": "2b2cdc30e902965c45d5349515d333824df360321a87e9845ae1175368c7f758",
+    "origin": "existing-canonical-A102",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "<phoneme alphabet=\"cmu-arpabet\" ph=\"IY1\">E</phoneme>.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "FBBDP4AExA3cXsEwo4dJ",
+    "scribe": "E"
+  },
+  {
+    "cardId": "course-a1-02-letter-g",
+    "source": "stories/materials/A102/assets/audio/A.G.mp3",
+    "contentLength": 9238,
+    "sha256": "1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f",
+    "origin": "existing-canonical-A102",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "<phoneme alphabet=\"cmu-arpabet\" ph=\"JH IY1\">G</phoneme>.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "fvuGX1dTHC99D2aQDH5g",
+    "scribe": "G"
+  },
+  {
+    "cardId": "course-a1-02-letter-o",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/letter-o.mp3",
+    "contentLength": 8402,
+    "sha256": "f8cd04490ca896a8e24d622f2567e11427fcf57192486e7afc202ce98be6a50a",
+    "origin": "ElevenLabs generation",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "<phoneme alphabet=\"cmu-arpabet\" ph=\"OW1\">O</phoneme>.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "DfcmTRJAUVXBkMiqcn1p",
+    "scribe": "Oh"
+  },
+  {
+    "cardId": "deck-a2-simple-past-verbs-eat",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/ate-back.mp3",
+    "contentLength": 39749,
+    "sha256": "48d5a2635750bba9adbadaef085cb6675d8c7aee0131a4276d51810d3bc0cc1d",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "<phoneme alphabet=\"cmu-arpabet\" ph=\"EY1 T\">Ate</phoneme>. I ate pizza last night.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "JnrLCzlbVlJkcUWMSwey",
+    "scribe": "Eight. I ate pizza last night"
+  },
+  {
+    "cardId": "dev-interviews-word-16",
+    "source": "stories/materials/DevInterviews131/assets/audio/HW.15.back.mp3",
+    "contentLength": 45600,
+    "sha256": "eb3dbe76a40073bf9fb4500584ff342a173f02147a75e3adb554fbf6e9064a71",
+    "origin": "ElevenLabs generation",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "<phoneme alphabet=\"cmu-arpabet\" ph=\"DH IH1 S\">This</phoneme> solution is simpler, but it needs another test.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "hG466VQkCRjSsVGmgh7B",
+    "scribe": "This solution is simpler, but it needs another test"
+  },
+  {
+    "cardId": "course-tema-frontend-v4",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/frontend-v4-back.mp3",
+    "contentLength": 30136,
+    "sha256": "8c334eb8efe742ae78fb9fb972f71f4d4cbf0a2d1f6a24e01d03206188eafe62",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_multilingual_v2",
+    "synthesisInput": "I can’t see the search bar.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true,
+      "speed": 0.92
+    },
+    "requestId": "hgu2yNatLyK4Go9OMbOi",
+    "scribe": "I can't see the search bar"
+  },
+  {
+    "cardId": "course-tema-frontend-v6",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/frontend-v6-back.mp3",
+    "contentLength": 43510,
+    "sha256": "f0fd2c192ade8627d2d41da08982e0548c6c171155115911515787d06fee6371",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_multilingual_v2",
+    "synthesisInput": "Tick the checkbox before continuing.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true,
+      "speed": 0.92
+    },
+    "requestId": "KG57LsHtgEHavY4yqVWB",
+    "scribe": "Tick the checkbox before continuing"
+  },
+  {
+    "cardId": "course-tema-frontend-v7",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/frontend-v7-back.mp3",
+    "contentLength": 44346,
+    "sha256": "07177403e96c2ee35efbb5eb1b5532c687d1df8b096d3013db3f6bd15aef2d20",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_multilingual_v2",
+    "synthesisInput": "Choose an option from the dropdown.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true,
+      "speed": 0.92
+    },
+    "requestId": "mRs0IbS0ZdH4YM2BuRty",
+    "scribe": "Choose an option from the dropdown"
+  },
+  {
+    "cardId": "deck-a2-travel-cross-the-street",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/cross-the-street-yesterday.mp3",
+    "contentLength": 64826,
+    "sha256": "41a3ff42e3ea3e2514b9cc4f1b2502bd8df10af755f9cdbd4ea4078825969b5a",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "Cross the street. <break time=\"0.55s\" /> Yesterday, I <phoneme alphabet=\"cmu-arpabet\" ph=\"K R AO1 S T\">crossed</phoneme> the street.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "3lHZFQxdKZ25BQ7GA2cD",
+    "scribe": "Cross the street. Yesterday, I crossed the street"
+  },
+  {
+    "cardId": "deck-a2-travel-reception",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/reception.mp3",
+    "contentLength": 49362,
+    "sha256": "2b872a4149c0b9b5e3f03175dc5c20b838560ee145fd0f796d507041d32ed8cc",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "Reception. <break time=\"0.55s\" /> I <phoneme alphabet=\"cmu-arpabet\" ph=\"T AO1 K T\">talked</phoneme> to reception.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "ujYMNvihrpEHxqIJ68k0",
+    "scribe": "Reception. I talked to reception"
+  },
+  {
+    "cardId": "deck-a2-travel-ticket-machine",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/ticket-machine.mp3",
+    "contentLength": 57721,
+    "sha256": "41685d1c495d39d09c0ce8e467a23a66b48de4db5352e5a509d29e7505f91395",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "Ticket machine. <break time=\"0.55s\" /> I <phoneme alphabet=\"cmu-arpabet\" ph=\"Y UW1 Z D\">used</phoneme> the ticket machine.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "GsLAmRPdarNeH7Lrm0OM",
+    "scribe": "Ticket machine. I used the ticket machine"
+  },
+  {
+    "cardId": "deck-b2-academy-analyze",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/analyze.mp3",
+    "contentLength": 61065,
+    "sha256": "b39e77f8bcbbf74f998210f1c7881436ff0326d59d10c101ed10beb3144bce32",
+    "origin": "ElevenLabs generation",
+    "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "Analyze. <break time=\"0.55s\" /> We <phoneme alphabet=\"cmu-arpabet\" ph=\"AE1 N AH0 L AY2 Z D\">analyzed</phoneme> the survey results.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "igLS6swg4gMsxH8GkjuX",
+    "scribe": "Analyze. We analyzed the survey results."
+  },
+  {
+    "cardId": "course-a1-11-bag",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/bag.mp3",
+    "contentLength": 12163,
+    "sha256": "839c60d31ae8b1612ca76b498624a78da5aeef84e65b9c707ee581284f4f3de1",
+    "origin": "ElevenLabs generation",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "<phoneme alphabet=\"cmu-arpabet\" ph=\"B AE1 G\">bag</phoneme>.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "exqF3Qg3yqMVl0y6KU1V",
+    "scribe": "Bag"
+  },
+  {
+    "cardId": "flashcard124-dry",
+    "source": "stories/materials/Practice/assets/pronunciation-followup-20261130/dry.mp3",
+    "contentLength": 11327,
+    "sha256": "7a0c5ffc00234fffcb3278767d22e9e3461d9f1c90a1b2e957a2e75ae0e88042",
+    "origin": "ElevenLabs generation",
+    "voiceId": "cgSgspJ2msm6clMCkdW9",
+    "modelId": "eleven_flash_v2",
+    "synthesisInput": "<phoneme alphabet=\"cmu-arpabet\" ph=\"D R AY1\">dry</phoneme>.",
+    "voiceSettings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "speed": 0.92
+    },
+    "requestId": "gpUv3fAjDP9H5V66UsAs",
+    "scribe": "Dry"
+  }
+]

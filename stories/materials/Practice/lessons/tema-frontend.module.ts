@@ -1,3 +1,6 @@
+import exampleAudio832 from '../assets/pronunciation-followup-20261130/frontend-v7-back.mp3'
+import exampleAudio831 from '../assets/pronunciation-followup-20261130/frontend-v6-back.mp3'
+import exampleAudio829 from '../assets/pronunciation-followup-20261130/frontend-v4-back.mp3'
 import buttonExample from '../assets/flashcards124/bd4b7d1bcc78faab872be6be316edf143fdc80ad0569542854ac177bdfdd5839.mp3'
 import formExample from '../assets/flashcards124/c9bf7b8d4a823317ac0599f6ba432465e3de381ab264bbb68129c4f900358798.mp3'
 import menuExample from '../../Frontend/assets/audio/W.2.mp3'
@@ -189,8 +192,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-tema-frontend-v4.back',
-      text: 'a search bar',
-      src: extraAsset3,
+      text: 'I can’t see the search bar',
+      src: exampleAudio829,
     },
     { id: 'course-tema-frontend-v5.front', text: 'a pop-up', src: extraAsset4 },
     { id: 'course-tema-frontend-v5.back', text: 'When the pop-up opens, it covers the button.', src: popupExample },
@@ -201,8 +204,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-tema-frontend-v6.back',
-      text: 'a checkbox',
-      src: extraAsset5,
+      text: 'Tick the checkbox before continuing',
+      src: exampleAudio831,
     },
     {
       id: 'course-tema-frontend-v7.front',
@@ -211,8 +214,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-tema-frontend-v7.back',
-      text: 'a dropdown',
-      src: extraAsset6,
+      text: 'Choose an option from the dropdown',
+      src: exampleAudio832,
     },
     {
       id: 'tema-frontend.shadowing.01',

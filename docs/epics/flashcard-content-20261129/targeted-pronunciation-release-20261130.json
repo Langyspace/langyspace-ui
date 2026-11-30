@@ -1,0 +1,265 @@
+{
+  "baseSha256": "a80b24ccbc2ccfa712a65b18164075faa2835e50aecce04212036330099644c0",
+  "updates": [
+    {
+      "activityId": "course-practice-a1-02-flashcards",
+      "cardId": "course-a1-02-letter-e",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/course-practice/expanded124/6a643dd1267061687f1ebef1264807b553b06078a020191d5628f17aaa9da5fc.mp3",
+          "new": "/flashcards/pronunciation-20261130/2b2cdc30e902965c45d5349515d333824df360321a87e9845ae1175368c7f758.mp3"
+        },
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/expanded124/6a643dd1267061687f1ebef1264807b553b06078a020191d5628f17aaa9da5fc.mp3",
+          "new": "/flashcards/pronunciation-20261130/2b2cdc30e902965c45d5349515d333824df360321a87e9845ae1175368c7f758.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-02-flashcards",
+      "cardId": "course-a1-02-letter-g",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/course-practice/expanded124/7dd608f576f9fde1e3340f6f9bfd173f5601a1667ac440244ebd0cbb404d65c5.mp3",
+          "new": "/flashcards/pronunciation-20261130/1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f.mp3"
+        },
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/expanded124/7dd608f576f9fde1e3340f6f9bfd173f5601a1667ac440244ebd0cbb404d65c5.mp3",
+          "new": "/flashcards/pronunciation-20261130/1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-02-flashcards",
+      "cardId": "course-a1-02-letter-o",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/course-practice/expanded124/be129e03f0bb404be5668a01b75000d5391839679462e9320023cd89cb8c5cef.mp3",
+          "new": "/flashcards/pronunciation-20261130/f8cd04490ca896a8e24d622f2567e11427fcf57192486e7afc202ce98be6a50a.mp3"
+        },
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/expanded124/be129e03f0bb404be5668a01b75000d5391839679462e9320023cd89cb8c5cef.mp3",
+          "new": "/flashcards/pronunciation-20261130/f8cd04490ca896a8e24d622f2567e11427fcf57192486e7afc202ce98be6a50a.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "deck-a2-simple-past-verbs",
+      "cardId": "deck-a2-simple-past-verbs-eat",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/a2/simple-past-verbs/eat/back-audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/48d5a2635750bba9adbadaef085cb6675d8c7aee0131a4276d51810d3bc0cc1d.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "dev-interviews-flashcards",
+      "cardId": "dev-interviews-word-16",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/dev-track131/1db640383ed0ea76ef288b1c040fa3219da95c4dc480a2cbd416fbdf11419218/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/eb3dbe76a40073bf9fb4500584ff342a173f02147a75e3adb554fbf6e9064a71.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "cardId": "course-tema-frontend-v4",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/tema-frontend/course-tema-frontend-v4/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/8c334eb8efe742ae78fb9fb972f71f4d4cbf0a2d1f6a24e01d03206188eafe62.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "cardId": "course-tema-frontend-v6",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/tema-frontend/course-tema-frontend-v6/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/f0fd2c192ade8627d2d41da08982e0548c6c171155115911515787d06fee6371.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-tema-frontend-flashcards",
+      "cardId": "course-tema-frontend-v7",
+      "fields": {
+        "backAudioSrc": {
+          "old": "/flashcards/course-practice/tema-frontend/course-tema-frontend-v7/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/07177403e96c2ee35efbb5eb1b5532c687d1df8b096d3013db3f6bd15aef2d20.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "deck-a2-travel",
+      "cardId": "deck-a2-travel-cross-the-street",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/a2/travel/cross-the-street/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/41a3ff42e3ea3e2514b9cc4f1b2502bd8df10af755f9cdbd4ea4078825969b5a.mp3"
+        },
+        "example": {
+          "old": "I crossed the street.",
+          "new": "Yesterday, I crossed the street."
+        },
+        "exampleTranslation": {
+          "old": "Atravessei a rua.",
+          "new": "Ontem, atravessei a rua."
+        }
+      }
+    },
+    {
+      "activityId": "deck-a2-travel",
+      "cardId": "deck-a2-travel-reception",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/a2/travel/reception/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/2b872a4149c0b9b5e3f03175dc5c20b838560ee145fd0f796d507041d32ed8cc.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "deck-a2-travel",
+      "cardId": "deck-a2-travel-ticket-machine",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/a2/travel/ticket-machine/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/41685d1c495d39d09c0ce8e467a23a66b48de4db5352e5a509d29e7505f91395.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "deck-b2-academy",
+      "cardId": "deck-b2-academy-analyze",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/b2/academy/analyze/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/b39e77f8bcbbf74f998210f1c7881436ff0326d59d10c101ed10beb3144bce32.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a1-11-flashcards",
+      "cardId": "course-a1-11-bag",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/course-practice/a1-11/course-a1-11-bag/audio.mp3",
+          "new": "/flashcards/pronunciation-20261130/839c60d31ae8b1612ca76b498624a78da5aeef84e65b9c707ee581284f4f3de1.mp3"
+        }
+      }
+    },
+    {
+      "activityId": "course-practice-a2-11-flashcards",
+      "cardId": "flashcard124-dry",
+      "fields": {
+        "audioSrc": {
+          "old": "/flashcards/course-practice/expanded124/b81bf7dc7bd765ed092f99b2850062f2495cc72225a72ba92f3c48963df1a86c.mp3",
+          "new": "/flashcards/pronunciation-20261130/7a0c5ffc00234fffcb3278767d22e9e3461d9f1c90a1b2e957a2e75ae0e88042.mp3"
+        }
+      }
+    }
+  ],
+  "media": [
+    {
+      "key": "flashcards/pronunciation-20261130/2b2cdc30e902965c45d5349515d333824df360321a87e9845ae1175368c7f758.mp3",
+      "file": "stories/materials/A102/assets/audio/A.E.mp3",
+      "sha256": "2b2cdc30e902965c45d5349515d333824df360321a87e9845ae1175368c7f758",
+      "bytes": 10074,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f.mp3",
+      "file": "stories/materials/A102/assets/audio/A.G.mp3",
+      "sha256": "1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f",
+      "bytes": 9238,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/f8cd04490ca896a8e24d622f2567e11427fcf57192486e7afc202ce98be6a50a.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/letter-o.mp3",
+      "sha256": "f8cd04490ca896a8e24d622f2567e11427fcf57192486e7afc202ce98be6a50a",
+      "bytes": 8402,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/48d5a2635750bba9adbadaef085cb6675d8c7aee0131a4276d51810d3bc0cc1d.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/ate-back.mp3",
+      "sha256": "48d5a2635750bba9adbadaef085cb6675d8c7aee0131a4276d51810d3bc0cc1d",
+      "bytes": 39749,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/eb3dbe76a40073bf9fb4500584ff342a173f02147a75e3adb554fbf6e9064a71.mp3",
+      "file": "stories/materials/DevInterviews131/assets/audio/HW.15.back.mp3",
+      "sha256": "eb3dbe76a40073bf9fb4500584ff342a173f02147a75e3adb554fbf6e9064a71",
+      "bytes": 45600,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/8c334eb8efe742ae78fb9fb972f71f4d4cbf0a2d1f6a24e01d03206188eafe62.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/frontend-v4-back.mp3",
+      "sha256": "8c334eb8efe742ae78fb9fb972f71f4d4cbf0a2d1f6a24e01d03206188eafe62",
+      "bytes": 30136,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/f0fd2c192ade8627d2d41da08982e0548c6c171155115911515787d06fee6371.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/frontend-v6-back.mp3",
+      "sha256": "f0fd2c192ade8627d2d41da08982e0548c6c171155115911515787d06fee6371",
+      "bytes": 43510,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/07177403e96c2ee35efbb5eb1b5532c687d1df8b096d3013db3f6bd15aef2d20.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/frontend-v7-back.mp3",
+      "sha256": "07177403e96c2ee35efbb5eb1b5532c687d1df8b096d3013db3f6bd15aef2d20",
+      "bytes": 44346,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/41a3ff42e3ea3e2514b9cc4f1b2502bd8df10af755f9cdbd4ea4078825969b5a.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/cross-the-street-yesterday.mp3",
+      "sha256": "41a3ff42e3ea3e2514b9cc4f1b2502bd8df10af755f9cdbd4ea4078825969b5a",
+      "bytes": 64826,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/2b872a4149c0b9b5e3f03175dc5c20b838560ee145fd0f796d507041d32ed8cc.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/reception.mp3",
+      "sha256": "2b872a4149c0b9b5e3f03175dc5c20b838560ee145fd0f796d507041d32ed8cc",
+      "bytes": 49362,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/41685d1c495d39d09c0ce8e467a23a66b48de4db5352e5a509d29e7505f91395.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/ticket-machine.mp3",
+      "sha256": "41685d1c495d39d09c0ce8e467a23a66b48de4db5352e5a509d29e7505f91395",
+      "bytes": 57721,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/b39e77f8bcbbf74f998210f1c7881436ff0326d59d10c101ed10beb3144bce32.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/analyze.mp3",
+      "sha256": "b39e77f8bcbbf74f998210f1c7881436ff0326d59d10c101ed10beb3144bce32",
+      "bytes": 61065,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/839c60d31ae8b1612ca76b498624a78da5aeef84e65b9c707ee581284f4f3de1.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/bag.mp3",
+      "sha256": "839c60d31ae8b1612ca76b498624a78da5aeef84e65b9c707ee581284f4f3de1",
+      "bytes": 12163,
+      "contentType": "audio/mpeg"
+    },
+    {
+      "key": "flashcards/pronunciation-20261130/7a0c5ffc00234fffcb3278767d22e9e3461d9f1c90a1b2e957a2e75ae0e88042.mp3",
+      "file": "stories/materials/Practice/assets/pronunciation-followup-20261130/dry.mp3",
+      "sha256": "7a0c5ffc00234fffcb3278767d22e9e3461d9f1c90a1b2e957a2e75ae0e88042",
+      "bytes": 11327,
+      "contentType": "audio/mpeg"
+    }
+  ]
+}
