@@ -16,6 +16,8 @@ export interface RolePlayExerciseProps extends ComponentPropsWithRef<'section'> 
   onStepToggle: (id: string) => void
   /** Consumer-owned summary or task information before the checklist. */
   tracker?: ReactNode
+  /** Labels for a reference and its oral task when a paged slide has one narrow column. */
+  compactView?: { reference: string; task: string }
   density?: 'regular' | 'compact'
   /** Split references keep two usable columns whenever both fit, independent of viewport breakpoints. */
   layout?: 'split' | 'stacked'

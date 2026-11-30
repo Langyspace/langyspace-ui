@@ -80,7 +80,8 @@
         "visualLabel": "have breakfast",
         "audioId": "course-extra-influencer-routine-v6.front",
         "backAudioId": "course-extra-influencer-routine-v6.back",
-        "frontPrompt": "It's my first meal of the day. I ___ at eight."
+        "frontPrompt": "It's my first meal of the day. I ___ at eight.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-extra-influencer-routine-v7",
@@ -92,7 +93,8 @@
         "visualLabel": "choose an outfit",
         "audioId": "course-extra-influencer-routine-v7.front",
         "backAudioId": "course-extra-influencer-routine-v7.back",
-        "frontPrompt": "A dress or jeans today? I need to ___."
+        "frontPrompt": "A dress or jeans today? I need to ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-extra-influencer-routine-v8",
@@ -176,7 +178,8 @@
         "visualLabel": "lift weights",
         "audioId": "course-extra-influencer-routine-v14.front",
         "backAudioId": "course-extra-influencer-routine-v14.back",
-        "frontPrompt": "I pick up dumbbells to make my muscles stronger. I ___."
+        "frontPrompt": "I pick up dumbbells to make my muscles stronger. I ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-extra-influencer-routine-v15",
@@ -260,7 +263,8 @@
         "visualLabel": "put on moisturizer",
         "audioId": "course-extra-influencer-routine-v21.front",
         "backAudioId": "course-extra-influencer-routine-v21.back",
-        "frontPrompt": "My skin feels dry after washing. I ___ to keep it soft."
+        "frontPrompt": "My skin feels dry after washing. I ___ to keep it soft.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-extra-influencer-routine-v22",

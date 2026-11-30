@@ -1,3 +1,4 @@
+import { compactQuestionPanels } from '../Slide/CompactQuestionView.styles'
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
@@ -52,6 +53,7 @@ export const Layout = styled.div<{
     grid-template-columns: minmax(0, 1fr);
     gap: ${theme.spacing[6]};
   }
+  ${compactQuestionPanels}
 `
 
 export const Phone = styled.div`

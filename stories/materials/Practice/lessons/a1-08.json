@@ -49,7 +49,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/9a2ead116afaa5a66fa45486bface29e8880eac22f0bcdfdd9487086e612195a/image.webp",
         "audioId": "course-a1-08-light.front",
         "backAudioId": "course-a1-08-light.back",
-        "frontPrompt": "It’s too dark to read. Please turn on the ___."
+        "frontPrompt": "It’s too dark to read. Please turn on the ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-08-towel",
@@ -72,7 +73,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/ea6452c5a08f4e8c6f902b31ee8e5a50fc055dd264e1cd81af0c09f5e96bbd23/image.webp",
         "audioId": "course-a1-08-reception.front",
         "backAudioId": "course-a1-08-reception.back",
-        "frontPrompt": "I need help with my hotel room. I'll call ___."
+        "frontPrompt": "I need help with my hotel room. I'll call ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I made a reservation.",
@@ -96,7 +98,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/single-room/image.webp",
         "audioId": "deck-a2-travel-single-room.front",
         "backAudioId": "deck-a2-travel-single-room.front",
-        "frontPrompt": "Just one guest tonight. I’d like a ___, please."
+        "frontPrompt": "Just one guest tonight. I’d like a ___, please.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "We booked a double room.",
@@ -108,7 +111,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/double-room/image.webp",
         "audioId": "deck-a2-travel-double-room.front",
         "backAudioId": "deck-a2-travel-double-room.front",
-        "frontPrompt": "Two guests, one large bed. We’d like a ___, please."
+        "frontPrompt": "Two guests, one large bed. We’d like a ___, please.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I checked in at three.",
@@ -144,7 +148,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/breakfast-included/image.webp",
         "audioId": "deck-a2-travel-breakfast-included.front",
         "backAudioId": "deck-a2-travel-breakfast-included.front",
-        "frontPrompt": "Do I pay extra for food in the morning, or is ___?"
+        "frontPrompt": "Do I pay extra for food in the morning, or is ___?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I ordered room service.",
@@ -156,7 +161,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/room-service/image.webp",
         "audioId": "deck-a2-travel-room-service.front",
         "backAudioId": "deck-a2-travel-room-service.front",
-        "frontPrompt": "I ordered ___. (serviço de quarto)"
+        "frontPrompt": "I ordered ___. (serviço de quarto)",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-06-bed",
@@ -202,7 +208,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/wifi-password/image.webp",
         "audioId": "deck-a2-travel-wifi-password.front",
         "backAudioId": "deck-a2-travel-wifi-password.front",
-        "frontPrompt": "I want to use the hotel's internet. What's the ___?"
+        "frontPrompt": "I want to use the hotel's internet. What's the ___?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "The receptionist was helpful.",

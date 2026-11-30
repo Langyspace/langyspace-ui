@@ -43,32 +43,26 @@ export const FlashcardSessionPreview = styled(FlashcardSession)`
     }
 
     ${Front.Root}:has(${Session.PromptZone}) ${ImagePanel.Root} {
-      height: clamp(3.625rem, 17svh, 5.5rem);
-      min-height: 3.625rem;
+      height: clamp(7rem, 42svh, 13rem);
+      min-height: 5rem;
 
-      ${ImagePanel.Emoji} {
-        font-size: ${theme.typography.fontSize['4xl']};
+      ${Session.Picture}, ${Session.RegionPicture} {
+        width: 100%;
+        height: 100%;
+      }
+
+      &::after {
+        opacity: 0;
       }
     }
 
-    ${Session.PromptBubble} > div {
-      padding: ${theme.spacing[2]};
-      color: var(--fc-ink);
-      background: ${theme.colors.surface.canvas};
-
-      > div {
-        font-size: clamp(
-          ${theme.typography.fontSize.lg},
-          8vw,
-          ${theme.typography.fontSize.xl}
-        );
-        font-weight: ${theme.typography.fontWeight.semibold};
-        line-height: ${theme.typography.lineHeight.snug};
-      }
-
-      > footer {
-        display: none;
-      }
+    ${Session.PromptText} {
+      padding-inline: ${theme.spacing[1]};
+      font-size: clamp(
+        ${theme.typography.fontSize.lg},
+        8vw,
+        ${theme.typography.fontSize.xl}
+      );
     }
 
     ${Back.Root} {
@@ -101,7 +95,7 @@ export const FlashcardSessionPreview = styled(FlashcardSession)`
       padding: ${theme.spacing[1]} 0;
     }
 
-    @media (max-width: 12.5rem) {
+    @media (max-width: ${theme.breakpoints.phonePreview}) {
       --fc-stage-padding-block: 0 ${theme.spacing[1]};
       --fc-front-padding: ${theme.spacing[1]};
       --fc-back-padding: ${theme.spacing[1]};
@@ -110,14 +104,6 @@ export const FlashcardSessionPreview = styled(FlashcardSession)`
 
       ${Session.Header} {
         padding-block: 0;
-      }
-
-      ${Front.Root}:has(${Session.PromptZone}) ${ImagePanel.Emoji} {
-        margin-inline-end: ${theme.spacing[8]};
-      }
-
-      ${Session.PromptBubble} > div {
-        padding-inline: ${theme.spacing[1]};
       }
 
       ${Back.Root} {

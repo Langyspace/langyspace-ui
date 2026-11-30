@@ -59,6 +59,7 @@ export function VocabularyGrid({
     <Styled.VocabularySection>
       <Styled.Vocabulary
         {...props}
+        $count={items.length}
         $native={items.some((item) => item.visual !== undefined)}
         $columns={columns}
         $reference={layout === 'reference'}
@@ -213,7 +214,9 @@ export function VocabularyGrid({
                   {!sharedExample && revealed && item.example ? (
                     <Styled.WordExample>{item.example}</Styled.WordExample>
                   ) : null}
-                  <small>{item.translation}</small>
+                  {revealed && item.translation ? (
+                    <small>{item.translation}</small>
+                  ) : null}
                 </Styled.WordLabel>
               ) : null}
             </Styled.Word>

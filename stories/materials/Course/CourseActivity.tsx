@@ -215,6 +215,18 @@ export function CourseActivity({
   return (
     <RolePlayExercise
       density="compact"
+      compactView={
+        activity.questions.length &&
+        (image || facts.length || map || activity.chart || menu.length)
+          ? {
+              reference: 'Reference',
+              task:
+                activity.questionPurpose === 'conversation'
+                  ? 'Conversation'
+                  : 'Questions',
+            }
+          : undefined
+      }
       layout={activity.type === 'map' ? 'split' : undefined}
       presentation="instructions"
       situation=""

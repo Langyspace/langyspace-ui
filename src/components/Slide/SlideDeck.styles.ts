@@ -222,7 +222,7 @@ export const Page = styled.section<{ $paged?: boolean }>`
   scroll-snap-stop: always;
 `
 
-export const FitContent = styled.div<{ $scale: number }>`
+export const FitContent = styled.div<{ $scale: number; $answerSpace: number }>`
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
@@ -230,4 +230,12 @@ export const FitContent = styled.div<{ $scale: number }>`
   width: 100%;
   transform: scale(${(p) => p.$scale});
   transform-origin: top center;
+  --slide-answer-space: ${(p) => p.$answerSpace}px;
+  /* Short phones need enough line length before fitting questions to a single page. */
+  @container (max-width: ${theme.breakpoints.xs}) and (max-height: ${theme.viewportHeights.sm}) {
+    &:has([data-question-view]) {
+      width: 130%;
+      align-self: center;
+    }
+  }
 `

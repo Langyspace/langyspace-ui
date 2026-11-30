@@ -441,6 +441,8 @@ Regra atual de compreensão substitui expressamente os trechos anteriores de pá
 
 ## Revisão por nível e informação disponível — feedback44 B2.01/C1.01
 
+Em grades de vocabulário, manter o mesmo tamanho de card e centralizar a última fileira quando sobram itens, inclusive na largura de celular. Sete termos em quatro colunas usam quatro cards na primeira fileira e três centralizados na segunda.
+
 - Rever a sequência inteira, não só o CSS citado. Identificar a tarefa, a fonte da resposta, o estado aberto e a função de cada página; preservar IDs e mídia válidos. Linguagem simples de instrução não significa reduzir a exigência cognitiva de B2/C1.
 - Não copiar o mesmo tipo de exercício para todos os níveis. Uma diferença óbvia entre palavra e frase não justifica pronunciation; comparar a intenção de duas versões das mesmas palavras pode ser útil no C1. Sem escuta validada, não atribuir automaticamente soft/harsh nem tratar entonação como gabarito universal.
 - Alternativas avançadas devem ser plausíveis e exigir uma decisão sobre evidência, intenção ou restrição do contexto. Evitar distractors de outro assunto ou elogio tão vago que apague a mensagem. Pedir uma informação ainda não dada, não repetir uma duração que o interlocutor acabou de informar.
@@ -695,13 +697,20 @@ O modelo visual e o payload publicado não são intercambiáveis: PictureRegion 
 
 Não resolver a legibilidade de um Quiz encolhendo todo o documento com transform. Usar o modo application-responsive de MobileFrame e a apresentação preview de QuizSession: mesma superfície canônica, menos espaçamento/chrome auxiliar, texto sem escala. A sessão normal do Student mantém seu comportamento. Após responder, preservar o enunciado, o contexto e as duas alternativas na mesma ordem, incluindo a marca de acerto/erro. Não retirar título ou opções para abrir espaço para o feedback. A explicação em português deve ser uma frase curta com a regra necessária, sem repetir a frase correta já visível nem concatenar justificativas. Se a altura útil for pequena, permitir rolagem vertical no próprio quiz; nunca ocultar conteúdo por altura de tela. Esta correção de30/11/2026 substitui a orientação anterior de resumir a opção selecionada.
 
-A prévia de flashcards no dever e na retomada precisa permitir ler a pista na frente e a palavra, o exemplo e a tradução no verso, no tamanho final do celular compartilhado. Conferir um cartão longo e um visual, além dos controles de áudio, virada e classificação. O shadowing mantém seu viewport próprio.
+A prévia de flashcards no dever e na retomada precisa permitir ler a pista na frente e a palavra, o exemplo e a tradução no verso, no tamanho final do celular compartilhado. Conferir um cartão longo e um visual, além dos controles de áudio, virada e classificação. O shadowing mantém seu viewport próprio. Em cartões com pista, uma imagem contextual pode acompanhar o texto se tiver sido conferida para aquela expressão. Na ausência de uma imagem que ajude a pensar, a própria pista ocupa a frente. No B2.01, a bateria a 1% ajuda a entender o contexto de “run out of battery”; uma ilustração genérica de pensamento acrescenta pouco a uma expressão como “by then”.
+
+Quando a frente contém uma pista escrita, conferir a imagem no tamanho do telefone. Se a imagem ajuda a recuperar o termo sem exibir a resposta, registrar `imageSupportsPrompt` nesse cartão para mostrar as duas pistas juntas. Para expressões abstratas, exibir a frase e o áudio diretamente. Na B2.01, a bateria quase descarregada dá contexto a “run out of battery”; “by then” se pratica com a sequência de acontecimentos da frase.
+
 
 **Protótipo A1.08 — legenda compartilhada de vocabulário:** quando a frase no card encobrir a ilustração ou aumentar duas fileiras, usar a variação opcional `examplePlacement="footer"` do VocabularyGrid: etiqueta curta com a palavra na imagem e uma única faixa com palavra/exemplo ao lado dos controles. A faixa acompanha a seleção e mantém os mesmos seis quadros; não criar uma legenda alta por card nem reduzir a frase a texto ilegível. Validar este protótipo antes de adotar em outros materiais.
 
 ## Fundos das cenas de vocabulário — revisão160
 
 Objetos isolados podem ter fundo transparente. Cenas que ensinam ações ou situações preservam um fundo contextual completo e opaco; não usar recortes esfumados, halos ou transparência gradual ao redor da cena. O cenário deve ser simples e legível. Arredondar os cantos no componente canônico de cena/card, sem pintar molduras ou máscaras arredondadas no bitmap. Ao mudar o acabamento, preservar as ações, a ordem dos itens e os vínculos de áudio; manter o prompt de estilo canônico intacto. Validar primeiro uma página local antes de estender uma nova direção visual às demais aulas.
+
+Nas grades de vocabulário, centralizar os itens da última linha quando a quantidade de imagens não preencher todas as colunas. Manter o tamanho e a ordem das imagens nas duas linhas.
+
+Ao revelar uma dica ou resposta, verificar a aula em tela compartilhada e no celular. O título e a referência devem permanecer no mesmo lugar e com o mesmo tamanho de fonte. Conferir o estado inicial, uma e todas as respostas e o retorno, inclusive com uma resposta que ocupa várias linhas. A aluna precisa conseguir ler o texto até o fim.
 
 ## Referências precisas e compreensão verificável — revisão170
 

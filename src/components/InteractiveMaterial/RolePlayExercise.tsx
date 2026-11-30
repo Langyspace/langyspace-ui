@@ -1,4 +1,6 @@
 import { EMPTY_LIST } from './Material.constants'
+import { CompactQuestionView } from '../Slide/CompactQuestionView'
+import { useQuestionView } from '../Slide/useQuestionView'
 import { useId } from 'react'
 import * as Common from './Material.shared.styles'
 import * as Styled from './RolePlayExercise.styles'
@@ -15,6 +17,7 @@ export function RolePlayExercise({
   completedIds,
   onStepToggle,
   tracker,
+  compactView,
   density = 'regular',
   layout,
   presentation = 'default',
@@ -23,6 +26,7 @@ export function RolePlayExercise({
   ...props
 }: RolePlayExerciseProps) {
   const id = useId()
+  const panels = useQuestionView()
   const text = {
     show: 'Mostrar apoio',
     hide: 'Esconder apoio',
@@ -36,8 +40,21 @@ export function RolePlayExercise({
   const guided = presentation === 'tracker'
   if (presentation === 'instructions')
     return (
-      <Styled.Root as="section" $layout={layout} {...props}>
+      <Styled.Root
+        as="section"
+        $layout={layout}
+        {...props}
+        data-question-view={compactView ? panels.view : undefined}
+      >
+        {compactView && (
+          <CompactQuestionView
+            {...panels}
+            reference={compactView.reference}
+            question={compactView.task}
+          />
+        )}
         <Styled.Scene
+          data-reference-panel=""
           $plain
           $imageFit={imageFit}
           $compact={density === 'compact'}
@@ -53,7 +70,7 @@ export function RolePlayExercise({
           ) : null}
           {children}
         </Styled.Scene>
-        <Common.Stack>
+        <Common.Stack data-question-panel="">
           {tracker}
           {steps.length ? (
             <Styled.Instructions>

@@ -1,3 +1,4 @@
+import { compactQuestionPanels } from './CompactQuestionView.styles'
 import { styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { presentationMedia } from '../../foundations/layout/presentationMedia'
@@ -49,6 +50,11 @@ export const Root = styled.div.withConfig({
   /* The deck reserves the fixed navigation bar outside the fitted content. */
   :where([data-slide-fit]) && {
     padding-block-start: ${theme.spacing[2]};
+  }
+  @container (max-width: ${theme.breakpoints.sm}) {
+    [data-slide-fit] &:has([data-question-view]) {
+      justify-content: flex-start;
+    }
   }
 `
 
@@ -212,6 +218,12 @@ export const Tools = styled.div`
 export const Body = styled.div<{ $columns?: SlidePageProps['columns'] }>`
   display: grid;
   grid-template-columns: repeat(${(p) => p.$columns ?? 1}, minmax(0, 1fr));
+  /* Only the outer exercise reserves the expanded footprint. Its cards still fit their content. */
+  min-block-size: var(--slide-answer-space, 0px);
+  align-content: start;
+  [data-measuring-answers] & {
+    min-block-size: 0;
+  }
   min-width: 0;
   overflow-wrap: anywhere;
 `
@@ -236,6 +248,7 @@ export const Conversation = styled.div<{
     grid-template-columns: minmax(0, 1fr);
     gap: ${theme.spacing[5]};
   }
+  ${compactQuestionPanels}
 `
 export const ConversationText = styled.div`
   min-width: 0;

@@ -169,6 +169,10 @@ export function SlideDeck({
             data-current={pageIndex === index ? 'true' : undefined}
             aria-label={page.label}
             aria-roledescription="slide"
+            aria-hidden={
+              navigationMode === 'pages' && pageIndex !== index ? true : undefined
+            }
+            inert={navigationMode === 'pages' && pageIndex !== index}
           >
             {navigationMode === 'pages' ? (
               <SlidePageFit>{page.content}</SlidePageFit>

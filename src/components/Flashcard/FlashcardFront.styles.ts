@@ -22,6 +22,10 @@ export const Root = styled.div.withConfig({
     align-content: safe center;
     gap: var(--fc-word-zone-gap);
 
+    &[data-prompt-only] {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
     > [data-ui-flashcard-flip-hint] {
       grid-column: 1 / -1;
     }

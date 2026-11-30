@@ -71,7 +71,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-crop159/d4ed472d41256418aa902f06ea8565c4c87ea24ce52d3c594c95da4b84fa8eb2/image.webp",
         "audioId": "course-a1-07-gate.front",
         "backAudioId": "course-a1-07-gate.back",
-        "frontPrompt": "Our plane leaves from this part of the airport. Which ___ do we need?"
+        "frontPrompt": "Our plane leaves from this part of the airport. Which ___ do we need?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I printed my boarding pass.",
@@ -95,7 +96,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/ticket/image.webp",
         "audioId": "deck-a2-travel-ticket.front",
         "backAudioId": "deck-a2-travel-ticket.front",
-        "frontPrompt": "I pay for my trip and buy a ___."
+        "frontPrompt": "I pay for my trip and buy a ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "The departure was at nine.",
@@ -107,7 +109,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/departure/image.webp",
         "audioId": "deck-a2-travel-departure.front",
         "backAudioId": "deck-a2-travel-departure.front",
-        "frontPrompt": "The plane leaves at nine. The ___ is at nine."
+        "frontPrompt": "The plane leaves at nine. The ___ is at nine.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "The arrival was late.",
@@ -142,7 +145,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/seat/image.webp",
         "audioId": "deck-a2-travel-seat.front",
         "backAudioId": "deck-a2-travel-seat.front",
-        "frontPrompt": "My ___ was near the window. (assento)"
+        "frontPrompt": "My ___ was near the window. (assento)",
+        "imageSupportsPrompt": true
       },
       {
         "example": "My luggage was heavy.",
@@ -154,7 +158,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/luggage/image.webp",
         "audioId": "deck-a2-travel-luggage.front",
         "backAudioId": "deck-a2-travel-luggage.front",
-        "frontPrompt": "At the airport, the word for all my bags together is ___."
+        "frontPrompt": "At the airport, the word for all my bags together is ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "My flight was late.",
@@ -166,7 +171,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/flight/image.webp",
         "audioId": "deck-a2-travel-flight.front",
         "backAudioId": "deck-a2-travel-flight.front",
-        "frontPrompt": "The journey by plane takes two hours. It's a short ___."
+        "frontPrompt": "The journey by plane takes two hours. It's a short ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I waited at baggage claim.",
@@ -178,7 +184,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/baggage-claim/image.webp",
         "audioId": "deck-a2-travel-baggage-claim.front",
         "backAudioId": "deck-a2-travel-baggage-claim.front",
-        "frontPrompt": "I waited at ___. (esteira de bagagem)"
+        "frontPrompt": "I waited at ___. (esteira de bagagem)",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I arrived at the airport early.",
@@ -212,7 +219,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/aisle-seat/image.webp",
         "audioId": "deck-a2-travel-aisle-seat.front",
         "backAudioId": "deck-a2-travel-aisle-seat.front",
-        "frontPrompt": "I want to get up without climbing over anyone. Can I have an ___?"
+        "frontPrompt": "I want to get up without climbing over anyone. Can I have an ___?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I passed the security check.",

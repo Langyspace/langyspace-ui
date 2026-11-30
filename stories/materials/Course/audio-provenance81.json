@@ -24121,7 +24121,7 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "rNIqOSfSIxM7ciUwKHKg",
+      "requestId": "fE5Wd4OdKy1yBECpn9kG",
       "synthesisInput": "It could, if we agree on the office days. Otherwise we might all come in separately.",
       "requestBody": {
         "text": "It could, if we agree on the office days. Otherwise we might all come in separately.",
@@ -24132,18 +24132,20 @@
           "style": 0.1,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "previous_text": "Would a hybrid routine solve that?",
+        "seed": 634201
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset",
       "providerHeaders": {
-        "request-id": "rNIqOSfSIxM7ciUwKHKg",
+        "request-id": "fE5Wd4OdKy1yBECpn9kG",
         "character-cost": "34",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "d365cade1d7a6270b177fa066c3b1ad99d2b17f6552ebfca566d6b46c3390e8c",
-      "bytes": 79037,
-      "durationSeconds": 4.87619
+      "sha256": "cb0ea027860d2a2b6273d744ef272c64b1245a3cba81ebc7422ce9f8d588f856",
+      "bytes": 84470,
+      "durationSeconds": 5.20127
     },
     {
       "material": "Course",

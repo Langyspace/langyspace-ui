@@ -158,6 +158,7 @@ function PreparedHomework({
           translation: card.translation,
           example: card.example,
           frontPrompt: card.frontPrompt,
+          imageSupportsPrompt: card.imageSupportsPrompt,
           hideFrontText: true,
           symbol: /^\d+$/.test(card.visualLabel) ? card.visualLabel : undefined,
           backExample: (

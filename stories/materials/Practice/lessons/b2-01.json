@@ -16,7 +16,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/26ca927ae715da2a21d518e5b6c819d027f305783e452a1e2099b680cba1a359/image.webp",
         "audioId": "course-b2-01-run-out-of-battery.front",
         "backAudioId": "course-b2-01-run-out-of-battery.back",
-        "frontPrompt": "My phone is at 1%. It's about to ___."
+        "frontPrompt": "My phone is at 1%. It's about to ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b2-01-get-lost",
@@ -28,7 +29,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/b8c5c510aaaa16d5d8982cc278afd344cc599ec90555ca5d4999a5233a05b9c7/image.webp",
         "audioId": "course-b2-01-get-lost.front",
         "backAudioId": "course-b2-01-get-lost.back",
-        "frontPrompt": "I don't recognise this street. I always ___ without a map."
+        "frontPrompt": "I don't recognise this street. I always ___ without a map.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b2-01-borrow",
@@ -40,7 +42,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/a1c6513f8ee172e8ed18a04f98cb7432eb2b4093b7c1db22be8be77336fc7b1f/image.webp",
         "audioId": "course-b2-01-borrow.front",
         "backAudioId": "course-b2-01-borrow.back",
-        "frontPrompt": "Can I ___ your charger? I'll give it back in an hour."
+        "frontPrompt": "Can I ___ your charger? I'll give it back in an hour.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b2-01-lend",
@@ -52,7 +55,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/0e6389588093a9d4bd9577b53df81e79fc36c83874650a4fd00e7bd369605125/image.webp",
         "audioId": "course-b2-01-lend.front",
         "backAudioId": "course-b2-01-lend.back",
-        "frontPrompt": "Could you ___ me your charger? I'll return it tonight."
+        "frontPrompt": "Could you ___ me your charger? I'll return it tonight.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b2-01-address",
@@ -201,7 +205,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/flight/image.webp",
         "audioId": "deck-a2-travel-flight.front",
         "backAudioId": "deck-a2-travel-flight.front",
-        "frontPrompt": "The journey by plane takes two hours. It's a short ___."
+        "frontPrompt": "The journey by plane takes two hours. It's a short ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I printed my boarding pass.",
@@ -225,7 +230,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/luggage/image.webp",
         "audioId": "deck-a2-travel-luggage.front",
         "backAudioId": "deck-a2-travel-luggage.front",
-        "frontPrompt": "My ___ was heavy. (bagagem)"
+        "frontPrompt": "My ___ was heavy. (bagagem)",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I waited at the station.",

@@ -263,35 +263,68 @@
       "kind": "grammar",
       "eyebrow": "Grammar",
       "title": "Compare with than, too and enough",
-      "instruction": "Make a comparison, then say whether an option meets a need",
+      "instruction": "Compare the apartments for two friends. Each needs a bed. Their budget is $70 a night",
       "minutes": 3,
       "layout": "patterns",
       "columns": {
-        "subject": "Meaning",
+        "subject": "Use",
         "verb": "Form",
         "example": "Pattern and examples"
       },
       "rows": [
         {
           "id": "0",
-          "subject": "Compare two things",
-          "verb": "adjective-er / more + adjective + than",
+          "subject": "Prices",
+          "verb": "cheap → cheaper than · expensive → more expensive than",
           "example": "B is cheaper than A. A is more expensive than B"
         },
         {
           "id": "1",
-          "subject": "More than is suitable",
+          "subject": "Budget",
           "verb": "too + adjective",
-          "example": "The apartment is too far from the centre"
+          "example": "A is too expensive for our $70 budget"
         },
         {
           "id": "2",
-          "subject": "Sufficient for the need",
-          "verb": "adjective + enough / enough + noun",
-          "example": "It’s quiet enough. There are enough beds"
+          "subject": "Beds",
+          "verb": "adjective + enough · enough + noun",
+          "example": "B is cheap enough, but only A has enough beds"
         }
       ],
-      "note": "Enough follows an adjective but precedes a noun. Too describes a problem for a particular need; it does not just mean very."
+      "image": {
+        "src": "a2-10-vocabulary161",
+        "alt": "Two apartments for a trip"
+      },
+      "examples": [
+        {
+          "id": "apartment-a",
+          "caption": "Apartment A · $80 a night · 2 beds",
+          "alt": "Two narrow beds side by side",
+          "region": {
+            "columns": 1536,
+            "rows": 1024,
+            "column": 1,
+            "row": 513,
+            "columnSpan": 510,
+            "rowSpan": 510,
+            "sourceAspectRatio": 1.5
+          }
+        },
+        {
+          "id": "apartment-b",
+          "caption": "Apartment B · $65 a night · 1 bed",
+          "alt": "One bed beside the window",
+          "region": {
+            "columns": 1536,
+            "rows": 1024,
+            "column": 1,
+            "row": 1,
+            "columnSpan": 510,
+            "rowSpan": 510,
+            "sourceAspectRatio": 1.5
+          }
+        }
+      ]
     },
     {
       "id": "s_choice_distance",

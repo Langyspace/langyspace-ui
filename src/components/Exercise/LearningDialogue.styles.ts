@@ -137,6 +137,10 @@ export const RichTranslate = styled.div`
   ${textAction}
 `
 export const Translation = styled.div`
+  [data-measuring-answers] &[hidden] {
+    display: block;
+    visibility: hidden;
+  }
   ${revealContentMotion}
   grid-column: 1;
   grid-row: 2;
@@ -168,6 +172,9 @@ export const GuidedLayer = styled.span<{
   min-width: 0;
   visibility: ${(p) => (p.$visible ? 'visible' : 'hidden')};
   pointer-events: ${(p) => (p.$visible ? 'auto' : 'none')};
+  [data-measuring-answers] & {
+    display: block;
+  }
   /* The first layer is the initial cue; only hints and answers enter on reveal. */
   &:not(:first-child) {
     ${(p) => p.$visible && revealContentMotion}

@@ -155,7 +155,9 @@ export function LearningDialogue({
           : line.avatarUrl
         const content =
           (levelGuidance || sequential) && (line.cue || line.hint) ? (
-            <Styled.GuidedText>
+            <Styled.GuidedText
+              data-progressive-support={sequential ? true : undefined}
+            >
               {(['cue', 'hint', 'full'] as const).map((layer) => (
                 <Styled.GuidedLayer
                   key={layer}
@@ -273,8 +275,14 @@ export function LearningDialogue({
                   <div>{content}</div>
                 )}
               </Styled.Message>
-              {(translatedIds?.includes(line.id) ?? false) ? (
-                <Styled.Translation>{line.translation}</Styled.Translation>
+              {line.translation &&
+              (onTranslate || translatedIds?.includes(line.id)) ? (
+                <Styled.Translation
+                  data-progressive-support=""
+                  hidden={!translatedIds?.includes(line.id)}
+                >
+                  {line.translation}
+                </Styled.Translation>
               ) : null}
               {inlineGuidance && levelGuidance ? (
                 <Styled.LineControls

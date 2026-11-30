@@ -115,7 +115,8 @@
         "imageSrc": "/flashcards-transparent/course-images/0d53bbfcff2999ecc75c407d381ad41130e2217b448464a4b7553174d23c3b0b/image.webp",
         "audioId": "course-a1-06-on.front",
         "backAudioId": "course-a1-06-on.back",
-        "frontPrompt": "The book is resting ___ the table, not below it."
+        "frontPrompt": "The book is resting ___ the table, not below it.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-06-in",
@@ -127,7 +128,8 @@
         "imageSrc": "/flashcards-transparent/course-images/45782ad82ae1efcd84b96bf4e7d6a8fb5b332e1aeedf80a73aebd513d8fa496b/image.webp",
         "audioId": "course-a1-06-in.front",
         "backAudioId": "course-a1-06-in.back",
-        "frontPrompt": "The cat is ___ the box. Only its head is outside."
+        "frontPrompt": "The cat is ___ the box. Only its head is outside.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-06-under",
@@ -139,7 +141,8 @@
         "imageSrc": "/flashcards-transparent/course-images/52dad90b6dc77dd190675c92c04a56f0d92dd0d004c82354e1784bca49cb009e/image.webp",
         "audioId": "course-a1-06-under.front",
         "backAudioId": "course-a1-06-under.back",
-        "frontPrompt": "The cat is ___ the bed. Look down to see it."
+        "frontPrompt": "The cat is ___ the bed. Look down to see it.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-06-next-to",
@@ -151,7 +154,8 @@
         "imageSrc": "/flashcards-transparent/course-images/13e0c1025430844fe2d8c11155fab20b59ed728b1c2bd28abab49652aa3d4ece/image.webp",
         "audioId": "course-a1-06-next-to.front",
         "backAudioId": "course-a1-06-next-to.back",
-        "frontPrompt": "My chair is right ___ yours, side by side."
+        "frontPrompt": "My chair is right ___ yours, side by side.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "The station is behind the hotel.",
@@ -163,7 +167,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/behind/image.webp",
         "audioId": "deck-a2-travel-behind.front",
         "backAudioId": "deck-a2-travel-behind.front",
-        "frontPrompt": "The dog is ___ the door. Open it to see him."
+        "frontPrompt": "The dog is ___ the door. Open it to see him.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "The taxi stopped in front of the hotel.",
@@ -199,7 +204,8 @@
         "backAudioId": "flashcard124-a-chair.back",
         "visualLabel": "a chair",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/47c5597773f0fad03568dd37a543644eccec4e2df529aab129a7701e8e401106/image.webp",
-        "frontPrompt": "I need something to sit on. I need ___."
+        "frontPrompt": "I need something to sit on. I need ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a door",
@@ -211,7 +217,8 @@
         "backAudioId": "flashcard124-a-door.back",
         "visualLabel": "a door",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/d88ac761134375832ffc242a4e232c88731422d1da9f1322ea53dac57bef7488/image.webp",
-        "frontPrompt": "You open this to enter a room. It's ___."
+        "frontPrompt": "You open this to enter a room. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a window",
@@ -223,7 +230,8 @@
         "backAudioId": "flashcard124-a-window.back",
         "visualLabel": "a window",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/a94e952f68f045d0c82013c63c32f58ced53ee67b6069062ab9041b3d6cacf3c/image.webp",
-        "frontPrompt": "You can look through this to see outside. It's ___."
+        "frontPrompt": "You can look through this to see outside. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a desk",

@@ -130,7 +130,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/665a9812abeb5c1c5414c6076057d4dced0093e6a0547953d5536ae64f50b645/image.webp",
         "audioId": "deck-b1-conversation-starters-it-was-too-crowded.front",
         "backAudioId": "deck-b1-conversation-starters-it-was-too-crowded.front",
-        "frontPrompt": "A: Did you enjoy the market? B: No. ___ We could hardly move."
+        "frontPrompt": "A: Did you enjoy the market? B: No. ___ We could hardly move.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "The trip was expensive, but it was worth it.",
@@ -226,7 +227,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/39b028b9ea46c8caae8062c2ebc10ceffc79f4f80129672be4fd77fb2f868caf/image.webp",
         "audioId": "deck-a2-travel-how-do-i-get-there.front",
         "backAudioId": "deck-a2-travel-how-do-i-get-there.front",
-        "frontPrompt": "A: The hotel is near the park. B: ___ from the station?"
+        "frontPrompt": "A: The hotel is near the park. B: ___ from the station?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "A: Can you help me? B: Of course.",

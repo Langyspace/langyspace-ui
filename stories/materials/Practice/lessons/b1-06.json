@@ -40,7 +40,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/e397d74aa42e5f4e735c8f2e245c6941e7ded7b83d51ce82212cea5b3c97315a/image.webp",
         "audioId": "course-b1-06-commute.front",
         "backAudioId": "course-b1-06-commute.back",
-        "frontPrompt": "An hour from home to work every day? That's ___ I'd like to avoid."
+        "frontPrompt": "An hour from home to work every day? That's ___ I'd like to avoid.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-06-working-hours",
@@ -64,7 +65,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/84fe6bec28fed68e79a5a335adeafe2b0552b4029bb2efa44ceeb9e9f50d157f/image.webp",
         "audioId": "course-b1-06-relocate.front",
         "backAudioId": "course-b1-06-relocate.back",
-        "frontPrompt": "The job is in another city, so I'd have to ___."
+        "frontPrompt": "The job is in another city, so I'd have to ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-06-career-opportunity",
@@ -88,7 +90,8 @@
         "imageSrc": "/flashcards-transparent/b2/business/contract/image.webp",
         "audioId": "deck-b2-business-contract.front",
         "backAudioId": "deck-b2-business-contract.front",
-        "frontPrompt": "The written agreement sets out my pay and hours. I'll read the ___ before signing."
+        "frontPrompt": "The written agreement sets out my pay and hours. I'll read the ___ before signing.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "The company offers good benefits.",
@@ -124,7 +127,8 @@
         "imageSrc": "/flashcards-transparent/b2/business/remote-work/image.webp",
         "audioId": "deck-b2-business-remote-work.front",
         "backAudioId": "deck-b2-business-remote-work.front",
-        "frontPrompt": "I do my job from home instead of the office. I prefer ___."
+        "frontPrompt": "I do my job from home instead of the office. I prefer ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "We follow a hybrid work model.",
@@ -172,7 +176,8 @@
         "imageSrc": "/flashcards-transparent/b2/business/training/image.webp",
         "audioId": "deck-b2-business-training.front",
         "backAudioId": "deck-b2-business-training.front",
-        "frontPrompt": "I'm learning how to use the new system. The company provides ___."
+        "frontPrompt": "I'm learning how to use the new system. The company provides ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I need to request some time off.",

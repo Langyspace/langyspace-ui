@@ -1,3 +1,4 @@
+import { compactQuestionPanels } from '../Slide/CompactQuestionView.styles'
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
@@ -24,6 +25,7 @@ export const Root = styled(Common.Columns).withConfig({
   @media (max-width: ${theme.breakpoints.md}) {
     ${(p) => (p.$layout === 'split' ? splitTracks : null)}
   }
+  ${compactQuestionPanels}
 `
 export const Scene = styled(Common.Surface)<{
   $plain?: boolean
