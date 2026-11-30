@@ -11,23 +11,23 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "go"
-          },
-          {
             "id": "b",
             "text": "going"
+          },
+          {
+            "id": "a",
+            "text": "go"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para sugerir algo com let’s, coloque o verbo na forma básica logo depois. Por isso usamos go, não going. Por isso: “Let’s go to the park”"
+            "message": "Para sugerir algo com let’s, coloque o verbo na forma básica logo depois. Por isso usamos go, não going. A frase fica assim: “Let’s go to the park”"
           },
           "wrong": {
             "title": "Para sugerir algo com let’s, coloque o verbo na forma básica logo depois.",
-            "message": "Por isso usamos go, não going. Por isso: “Let’s go to the park”"
+            "message": "Por isso usamos go, não going. A frase fica assim: “Let’s go to the park”"
           }
         },
         "context": "Let’s ___ to the park"
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "b",
-            "text": "Let’s to meet at ten"
-          },
-          {
             "id": "a",
             "text": "Let’s meet at ten"
+          },
+          {
+            "id": "b",
+            "text": "Let’s to meet at ten"
           }
         ],
         "correctOptionId": "a",
@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "at"
-          },
-          {
             "id": "a",
             "text": "on"
+          },
+          {
+            "id": "b",
+            "text": "at"
           }
         ],
         "correctOptionId": "b",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-a1-12-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "How do you describe the weather?",
         "options": [
           {
             "id": "b",
-            "text": "It’s rainy today"
+            "text": "It’s rainy today."
           },
           {
             "id": "a",
-            "text": "It’s rain today"
+            "text": "It’s rain today."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para descrever como o dia está, usamos o adjetivo rainy. Rain é chuva ou chover; rainy é chuvoso. Por isso: “It’s rainy today”"
+            "message": "Depois de it’s, use o adjetivo rainy para descrever o tempo. Com o verbo rain, outra forma possível seria it’s raining."
           },
           "wrong": {
-            "title": "Para descrever como o dia está, usamos o adjetivo rainy.",
-            "message": "Rain é chuva ou chover; rainy é chuvoso. Por isso: “It’s rainy today”"
+            "title": "Depois de it’s, use o adjetivo rainy para descrever o tempo.",
+            "message": "Com o verbo rain, outra forma possível seria it’s raining."
           }
-        }
+        },
+        "context": "Your friend asks about the weather for your day trip. Rain is falling outside."
       }
     ]
   },
@@ -220,18 +221,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: make a day-trip plan and change it when the weather changes",
     "duration": "20–30 seconds",
-    "starters": [
-      "Let’s…",
-      "It’s…",
-      "Let’s meet at…"
-    ],
+    "starters": ["Let’s…", "It’s…", "Let’s meet at…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

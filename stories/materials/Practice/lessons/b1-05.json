@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b1-05-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "How do you report the news?",
         "options": [
           {
             "id": "b",
-            "text": "Kim told Ana that she needed a key"
+            "text": "Kim told Ana that the key was ready."
           },
           {
             "id": "a",
-            "text": "Kim told that she needed a key"
+            "text": "Kim said Ana that the key was ready."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Quando usamos told para transmitir informação, precisamos dizer a quem: told Ana. Sem essa pessoa, a construção fica incompleta. Por isso: “Kim told Ana that she needed a key”"
+            "message": "Tell recebe a pessoa diretamente, por isso a forma é told Ana. Para usar said e mencionar quem ouviu, seria said to Ana."
           },
           "wrong": {
-            "title": "Quando usamos told para transmitir informação, precisamos dizer a quem: told Ana.",
-            "message": "Sem essa pessoa, a construção fica incompleta. Por isso: “Kim told Ana that she needed a key”"
+            "title": "Tell recebe a pessoa diretamente, por isso a forma é told Ana.",
+            "message": "Para usar said e mencionar quem ouviu, seria said to Ana."
           }
-        }
+        },
+        "context": "Ana didn’t know whether the key was ready. Kim gave her the good news."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: pass on a request accurately and repair a misunderstanding",
     "duration": "60–90 seconds",
-    "starters": [
-      "He said that…",
-      "He told me that…",
-      "He asked us to…"
-    ],
+    "starters": ["He said that…", "He told me that…", "He asked us to…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

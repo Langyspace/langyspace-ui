@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "remember"
-          },
-          {
             "id": "b",
             "text": "remember to"
+          },
+          {
+            "id": "a",
+            "text": "remember"
           }
         ],
         "correctOptionId": "a",
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "shutting"
-          },
-          {
             "id": "b",
             "text": "shut"
+          },
+          {
+            "id": "a",
+            "text": "shutting"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b2-09-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which question asks about that memory?",
         "options": [
           {
             "id": "b",
-            "text": "Don’t forget to take your keys"
+            "text": "Do you remember locking the door?"
           },
           {
             "id": "a",
-            "text": "Don’t forget to taking your keys"
+            "text": "Did you remember to lock the door?"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O lembrete é para pegar as chaves. Depois de don’t forget to, usamos take na forma básica, sem ing. Por isso: “Don’t forget to take your keys”"
+            "message": "Remember locking pergunta pela lembrança de uma ação passada. Remember to lock pergunta se a pessoa lembrou de realizar a tarefa."
           },
           "wrong": {
-            "title": "O lembrete é para pegar as chaves.",
-            "message": "Depois de don’t forget to, usamos take na forma básica, sem ing. Por isso: “Don’t forget to take your keys”"
+            "title": "Remember locking pergunta pela lembrança de uma ação passada.",
+            "message": "Remember to lock pergunta se a pessoa lembrou de realizar a tarefa."
           }
-        }
+        },
+        "context": "Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task."
       }
     ]
   },
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: distinguish a remembered action from an uncompleted task and give clear instructions",
     "duration": "90–120 seconds",
-    "starters": [
-      "I remember…",
-      "Did you remember to…?",
-      "I forgot to…"
-    ],
+    "starters": ["I remember…", "Did you remember to…?", "I forgot to…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

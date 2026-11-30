@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "b",
-            "text": "You mustn’t to use the pool at night"
-          },
-          {
             "id": "a",
             "text": "You mustn’t use the pool at night"
+          },
+          {
+            "id": "b",
+            "text": "You mustn’t to use the pool at night"
           }
         ],
         "correctOptionId": "a",
@@ -88,23 +88,23 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "have"
-          },
-          {
             "id": "a",
             "text": "has"
+          },
+          {
+            "id": "b",
+            "text": "have"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O does já carrega a marca de she na pergunta. Por isso usamos have, não has, logo depois. Por isso: “Does she have to book it?”"
+            "message": "O does já carrega a marca de she na pergunta. Por isso usamos have, não has, logo depois. A frase fica assim: “Does she have to book it?”"
           },
           "wrong": {
             "title": "O does já carrega a marca de she na pergunta.",
-            "message": "Por isso usamos have, não has, logo depois. Por isso: “Does she have to book it?”"
+            "message": "Por isso usamos have, não has, logo depois. A frase fica assim: “Does she have to book it?”"
           }
         },
         "context": "Does she ___ to book it?"
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-a2-07-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence gives the rule?",
         "options": [
           {
-            "id": "b",
-            "text": "He doesn’t have to clean the pool"
+            "id": "a",
+            "text": "He mustn’t clean the pool."
           },
           {
-            "id": "a",
-            "text": "He doesn’t has to clean the pool"
+            "id": "b",
+            "text": "He doesn’t have to clean the pool."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de doesn’t, o verbo volta para have. Não precisamos marcar a terceira pessoa de novo com has. Por isso: “He doesn’t have to clean the pool”"
+            "message": "Doesn’t have to indica que a tarefa é opcional. Mustn’t seria uma proibição."
           },
           "wrong": {
-            "title": "Depois de doesn’t, o verbo volta para have.",
-            "message": "Não precisamos marcar a terceira pessoa de novo com has. Por isso: “He doesn’t have to clean the pool”"
+            "title": "Doesn’t have to indica que a tarefa é opcional.",
+            "message": "Mustn’t seria uma proibição."
           }
-        }
+        },
+        "context": "Cleaning the pool is optional for Ben. He can help if he wants."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: explain shared-space rules and negotiate a workable plan",
     "duration": "45–60 seconds",
-    "starters": [
-      "You have to…",
-      "You don’t have to…",
-      "You mustn’t…"
-    ],
+    "starters": ["You have to…", "You don’t have to…", "You mustn’t…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

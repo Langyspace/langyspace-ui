@@ -60,28 +60,29 @@
       },
       {
         "id": "course-c1-03-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence meets those requirements?",
         "options": [
           {
             "id": "a",
-            "text": "It reported that the dining area will close"
+            "text": "It reported that the dining area will close."
           },
           {
             "id": "b",
-            "text": "It is reported that the dining area will close"
+            "text": "It is reported that the dining area will close."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Essa forma de relato é passiva: it is reported that. Sem o is, falta o auxiliar da construção. Por isso: “It is reported that the dining area will close”"
+            "message": "It is reported that introduz o relato impessoal na voz passiva. It reported seria uma ativa e precisaria de um referente para it, como um jornal citado antes."
           },
           "wrong": {
-            "title": "Essa forma de relato é passiva: it is reported that.",
-            "message": "Sem o is, falta o auxiliar da construção. Por isso: “It is reported that the dining area will close”"
+            "title": "It is reported that introduz o relato impessoal na voz passiva.",
+            "message": "It reported seria uma ativa e precisaria de um referente para it, como um jornal citado antes."
           }
-        }
+        },
+        "context": "Several outlets say the dining area will close. Name no specific reporter; present the news as an impersonal passive report."
       },
       {
         "id": "course-c1-03-q04",
@@ -114,23 +115,23 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O relato fala de uma venda anterior em que o prédio recebeu a ação. Por isso usamos to have been sold, com been, não being. Por isso: “The building is reported to have been sold”"
+            "message": "O relato fala de uma venda anterior em que o prédio recebeu a ação. Por isso usamos to have been sold, com been, não being. A frase fica assim: “The building is reported to have been sold”"
           },
           "wrong": {
             "title": "O relato fala de uma venda anterior em que o prédio recebeu a ação.",
-            "message": "Por isso usamos to have been sold, com been, não being. Por isso: “The building is reported to have been sold”"
+            "message": "Por isso usamos to have been sold, com been, não being. A frase fica assim: “The building is reported to have been sold”"
           }
         },
         "context": "The building is reported to have been sold"
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: attribute a claim responsibly and revise it when the source changes",
     "duration": "90–120 seconds",
-    "starters": [
-      "According to…",
-      "It is said to…",
-      "It was reported to have…"
-    ],
+    "starters": ["According to…", "It is said to…", "It was reported to have…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

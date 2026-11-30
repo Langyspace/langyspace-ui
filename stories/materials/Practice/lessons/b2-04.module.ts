@@ -1,11 +1,12 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/003e7bb0874532d7ca73f4509bfb42eb78bf43167d12dfb25984405426eb2d93.mp3'
+import quizEditorial20261129_06 from '../assets/quiz-audio/8cf88edd10a0f411ed261f5ecc877dec7f3c7d33873f8b726ce8e894ab9ed06f.mp3'
+import quiz01Prompt from '../assets/quiz-audio/28cbe7791cf970862c7e6f3a8bf740c7966984ab2f189a26c15c6d363bcab7ce.mp3'
+import quiz03Completion from '../assets/quiz-audio/62451342f2346d8632832f338d01b13ebb497b952e0f973def785cc34e236b0f.mp3'
+import quiz04Prompt from '../assets/quiz-audio/d3779902f0e026bb659c3459f9875132fc4b111550bc065d6bcab64a080c2a9d.mp3'
 import quiz92_course_b2_04_q05 from '../assets/quiz-audio/0c3173cbe4a07efbc75c3f7e8c5fef91317f2ad435169b1b57f7497092aa667a.mp3'
-import quiz92_course_b2_04_q04 from '../assets/quiz-audio/009644f5054e0ee5f028a7d46facd5068b24ba815ccf933f71505b6325370e7c.mp3'
 import quiz92_course_b2_04_q02 from '../assets/quiz-audio/3f1a5a1c062460135fe91cf06d33b247d62ca04bba83718d01a070ccb4f1f16b.mp3'
-import quiz92_course_b2_04_q01 from '../assets/quiz-audio/ce7b5699072623bea84bd4e19c8af7f989fb33c0016d2866ce5d944f8d886973.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/72aff75c0192b2377c212c674d4f86e7497a755452f650aaa5fbed7d923bd7b8.mp3'
 import quizNarration2 from '../assets/quiz-audio/75149d627d955328bf34d2c8b1fc9b36bbbc784355a76e1bdbf5de05f5f81ed7.mp3'
-import quizNarration3 from '../assets/quiz-audio/e0ff11d0077f6f7503b88136db69fb3d3e509e67a90f66edbd93abca4165df6f.mp3'
 import quizNarration4 from '../assets/quiz-audio/f8cf51f70522c11ff75c327317e6cfe8ea4b42580a21985dd67cde952d590d63.mp3'
 import quizNarration6 from '../assets/quiz-audio/5d9234c9695edeb31f535744d63edf3060e0ce2072261edd07429f7a41aa0a73.mp3'
 import quizNarration7 from '../assets/quiz-audio/d686f7c5bcb56b6a18599d97a6e6762695ed3ddd80478c72637f0071b8d76a0d.mp3'
@@ -30,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-04-q01.prompt',
-      text: 'Complete the sentence. Someone must have blank it',
-      src: quiz92_course_b2_04_q01,
+      text: 'Complete the sentence. Someone must have ___ it',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b2-04-q01.completion',
@@ -50,18 +51,18 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-04-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'What follows about the old key. The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today. Option one: She might have used that key today. Option two: She can’t have used that key today.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-04-q03.completion',
-      text: 'She can’t have used that key',
-      src: quizNarration3,
+      text: 'She can’t have used that key today.',
+      src: quiz03Completion,
     },
     {
       id: 'course-b2-04-q04.prompt',
-      text: 'Complete the sentence. They might have blank the spare key',
-      src: quiz92_course_b2_04_q04,
+      text: 'Complete the sentence. They might have ___ the spare key',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b2-04-q04.completion',
@@ -80,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-04-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: The door must have been open. Option two: The door must have be open.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-04-q06.completion',

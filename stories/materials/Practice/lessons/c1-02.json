@@ -12,11 +12,11 @@
         "options": [
           {
             "id": "a",
-            "text": "known,"
+            "text": "known"
           },
           {
             "id": "b",
-            "text": "knew,"
+            "text": "knew"
           }
         ],
         "correctOptionId": "a",
@@ -30,19 +30,19 @@
             "message": "Known funciona aqui; knew é o passado simples. Por isso: “Had we known, we could have waited”"
           }
         },
-        "context": "Had we ___ we could have waited"
+        "context": "Had we ___, we could have waited."
       },
       {
         "id": "course-c1-02-q02",
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "If we had knew, we could have waited"
-          },
-          {
             "id": "b",
             "text": "If we had known, we could have waited"
+          },
+          {
+            "id": "a",
+            "text": "If we had knew, we could have waited"
           }
         ],
         "correctOptionId": "b",
@@ -88,23 +88,23 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "ignored"
-          },
-          {
             "id": "a",
             "text": "ignore"
+          },
+          {
+            "id": "b",
+            "text": "ignored"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Mesmo com not, o verbo depois de had precisa estar no particípio. Por isso usamos ignored, não ignore. Por isso: “Had we not ignored the warning, we could have acted”"
+            "message": "Mesmo com not, o verbo depois de had precisa estar no particípio. Por isso usamos ignored, não ignore. A frase fica assim: “Had we not ignored the warning, we could have acted”"
           },
           "wrong": {
             "title": "Mesmo com not, o verbo depois de had precisa estar no particípio.",
-            "message": "Por isso usamos ignored, não ignore. Por isso: “Had we not ignored the warning, we could have acted”"
+            "message": "Por isso usamos ignored, não ignore. A frase fica assim: “Had we not ignored the warning, we could have acted”"
           }
         },
         "context": "Had we not ___ the warning, we could have acted"
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-c1-02-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence fits the report?",
         "options": [
           {
-            "id": "b",
-            "text": "Had the test been completed, we could have opened"
+            "id": "a",
+            "text": "Should the test be completed, we may be able to open."
           },
           {
-            "id": "a",
-            "text": "Had the test being completed, we could have opened"
+            "id": "b",
+            "text": "Had the test been completed, we could have opened."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "A condição fala de um teste que teria sido concluído. Essa forma passiva precisa de had, sujeito, been e o particípio completed. Por isso: “Had the test been completed, we could have opened”"
+            "message": "Had the test been completed imagina um passado que não aconteceu. Should the test be completed deixaria aberta a possibilidade futura de abrir."
           },
           "wrong": {
-            "title": "A condição fala de um teste que teria sido concluído.",
-            "message": "Essa forma passiva precisa de had, sujeito, been e o particípio completed. Por isso: “Had the test been completed, we could have opened”"
+            "title": "Had the test been completed imagina um passado que não aconteceu.",
+            "message": "Should the test be completed deixaria aberta a possibilidade futura de abrir."
           }
-        }
+        },
+        "context": "The safety test was never completed, so opening was impossible. Express the unreal past condition without if."
       }
     ]
   },
@@ -256,10 +257,7 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: review an outcome without confusing hindsight, warnings and established causes",
     "duration": "90–120 seconds",

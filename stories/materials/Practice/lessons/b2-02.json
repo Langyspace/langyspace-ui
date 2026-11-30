@@ -60,40 +60,41 @@
       },
       {
         "id": "course-b2-02-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which update matches the schedule?",
         "options": [
           {
-            "id": "b",
-            "text": "We won’t had completed it by noon"
+            "id": "a",
+            "text": "At noon, we’ll still be printing the packs."
           },
           {
-            "id": "a",
-            "text": "We won’t have completed it by noon"
+            "id": "b",
+            "text": "By noon, we’ll have printed the packs."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de won’t, mantemos have na forma básica. A construção completa do futuro perfeito é won’t have completed. Por isso: “We won’t have completed it by noon”"
+            "message": "Will still be printing situa a impressão em andamento ao meio-dia. Will have printed indicaria que ela já estaria concluída naquele horário."
           },
           "wrong": {
-            "title": "Depois de won’t, mantemos have na forma básica.",
-            "message": "A construção completa do futuro perfeito é won’t have completed. Por isso: “We won’t have completed it by noon”"
+            "title": "Will still be printing situa a impressão em andamento ao meio-dia.",
+            "message": "Will have printed indicaria que ela já estaria concluída naquele horário."
           }
-        }
+        },
+        "context": "Printing runs from eleven until two. The client has asked what to expect at noon."
       },
       {
         "id": "course-b2-02-q04",
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "you have"
-          },
-          {
             "id": "a",
             "text": "have you"
+          },
+          {
+            "id": "b",
+            "text": "you have"
           }
         ],
         "correctOptionId": "b",
@@ -114,23 +115,23 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Provided introduz uma condição com sujeito e verbo. Por isso usamos the brief stays, não the brief to stay. Por isso: “We’ll finish provided the brief stays the same”"
+            "message": "Provided introduz uma condição com sujeito e verbo. Por isso usamos the brief stays, não the brief to stay. A frase fica assim: “We’ll finish provided the brief stays the same”"
           },
           "wrong": {
             "title": "Provided introduz uma condição com sujeito e verbo.",
-            "message": "Por isso usamos the brief stays, não the brief to stay. Por isso: “We’ll finish provided the brief stays the same”"
+            "message": "Por isso usamos the brief stays, não the brief to stay. A frase fica assim: “We’ll finish provided the brief stays the same”"
           }
         },
         "context": "We’ll finish provided the brief stays the same"
@@ -256,10 +257,7 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: negotiate a deadline using dependencies and realistic commitments",
     "duration": "90–120 seconds",

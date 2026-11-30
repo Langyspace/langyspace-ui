@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Provided that apresenta uma condição com sujeito e verbo. Por isso usamos cash remains, não cash to remain. Por isso: “We can support it provided that cash remains an option”"
+            "message": "Provided that apresenta uma condição com sujeito e verbo. Por isso usamos cash remains, não cash to remain. A frase fica assim: “We can support it provided that cash remains an option”"
           },
           "wrong": {
             "title": "Provided that apresenta uma condição com sujeito e verbo.",
-            "message": "Por isso usamos cash remains, não cash to remain. Por isso: “We can support it provided that cash remains an option”"
+            "message": "Por isso usamos cash remains, não cash to remain. A frase fica assim: “We can support it provided that cash remains an option”"
           }
         },
         "context": "We can support it provided that cash ___ an option"
@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-c1-12-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which statement accurately describes your position?",
         "options": [
           {
-            "id": "b",
-            "text": "I’d revise this if the fees excluded more people"
+            "id": "a",
+            "text": "I revised my position because the fees excluded more people."
           },
           {
-            "id": "a",
-            "text": "I’d revise this if the fees would excluded more people"
+            "id": "b",
+            "text": "I’d revise my position if the fees excluded more people."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para dizer em que hipótese você revisaria a posição, usamos o passado excluded na parte com if. Would fica no resultado: I’d revise. Por isso: “I’d revise this if the fees excluded more people”"
+            "message": "I’d revise mais a oração com if apresenta uma condição hipotética. I revised … because relata uma decisão já tomada por uma causa real."
           },
           "wrong": {
-            "title": "Para dizer em que hipótese você revisaria a posição, usamos o passado excluded na parte com if.",
-            "message": "Would fica no resultado: I’d revise. Por isso: “I’d revise this if the fees excluded more people”"
+            "title": "I’d revise mais a oração com if apresenta uma condição hipotética.",
+            "message": "I revised … because relata uma decisão já tomada por uma causa real."
           }
-        }
+        },
+        "context": "You currently support digital payments. Higher fees might exclude people in future. That would make you reconsider, but it hasn’t happened yet."
       }
     ]
   },
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: synthesize two perspectives and recommend a workable policy with conditions",
     "duration": "90–120 seconds",
-    "starters": [
-      "The manager expects…",
-      "Although…",
-      "In other words,…"
-    ],
+    "starters": ["The manager expects…", "Although…", "In other words,…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

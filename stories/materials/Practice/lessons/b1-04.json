@@ -37,23 +37,23 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O might já funciona como auxiliar. Por isso belong fica sem s, mesmo com um sujeito singular. Por isso: “The pass might belong to Leo”"
+            "message": "O might já funciona como auxiliar. Por isso belong fica sem s, mesmo com um sujeito singular. A frase fica assim: “The pass might belong to Leo”"
           },
           "wrong": {
             "title": "O might já funciona como auxiliar.",
-            "message": "Por isso belong fica sem s, mesmo com um sujeito singular. Por isso: “The pass might belong to Leo”"
+            "message": "Por isso belong fica sem s, mesmo com um sujeito singular. A frase fica assim: “The pass might belong to Leo”"
           }
         },
         "context": "The pass might belong to Leo"
@@ -63,12 +63,12 @@
         "prompt": "Choose the correct sentence",
         "options": [
           {
-            "id": "a",
-            "text": "It can’t is the bag she described"
-          },
-          {
             "id": "b",
             "text": "It can’t be the bag she described"
+          },
+          {
+            "id": "a",
+            "text": "It can’t is the bag she described"
           }
         ],
         "correctOptionId": "b",
@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "be"
-          },
-          {
             "id": "b",
             "text": "is"
+          },
+          {
+            "id": "a",
+            "text": "be"
           }
         ],
         "correctOptionId": "a",
@@ -126,39 +126,40 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O sujeito phone é singular, mas o must já vem antes do verbo. Por isso usamos need, sem acrescentar s. Por isso: “The phone must need charging”"
+            "message": "O sujeito phone é singular, mas o must já vem antes do verbo. Por isso usamos need, sem acrescentar s. A frase fica assim: “The phone must need charging”"
           },
           "wrong": {
             "title": "O sujeito phone é singular, mas o must já vem antes do verbo.",
-            "message": "Por isso usamos need, sem acrescentar s. Por isso: “The phone must need charging”"
+            "message": "Por isso usamos need, sem acrescentar s. A frase fica assim: “The phone must need charging”"
           }
         },
         "context": "The phone must needs charging"
       },
       {
         "id": "course-b1-04-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "How do you suggest a possibility without claiming strong evidence?",
         "options": [
           {
             "id": "a",
-            "text": "The owner might be travelling"
+            "text": "The owner might be travelling."
           },
           {
             "id": "b",
-            "text": "The owner might travelling"
+            "text": "The owner must be travelling."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para falar de uma possível ação em andamento, precisamos de might be mais o verbo com ing. Sem be, falta uma parte. Por isso: “The owner might be travelling”"
+            "message": "Might apresenta uma possibilidade em aberto. Must apresentaria uma conclusão forte, e o cartão sozinho não sustenta essa certeza."
           },
           "wrong": {
-            "title": "Para falar de uma possível ação em andamento, precisamos de might be mais o verbo com ing.",
-            "message": "Sem be, falta uma parte. Por isso: “The owner might be travelling”"
+            "title": "Might apresenta uma possibilidade em aberto.",
+            "message": "Must apresentaria uma conclusão forte, e o cartão sozinho não sustenta essa certeza."
           }
-        }
+        },
+        "context": "You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: separate clues from proof and ask a useful checking question",
     "duration": "60–90 seconds",
-    "starters": [
-      "It must be…",
-      "It might be…",
-      "It can’t be…"
-    ],
+    "starters": ["It must be…", "It might be…", "It can’t be…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

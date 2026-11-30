@@ -88,12 +88,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "are you"
-          },
-          {
             "id": "b",
             "text": "you are"
+          },
+          {
+            "id": "a",
+            "text": "are you"
           }
         ],
         "correctOptionId": "a",
@@ -114,51 +114,52 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O doesn’t já marca a terceira pessoa na negativa. Por isso o verbo seguinte fica watch, sem outro s. Por isso: “He doesn’t watch TV in the morning”"
+            "message": "O doesn’t já marca a terceira pessoa na negativa. Por isso o verbo seguinte fica watch, sem outro s. A frase fica assim: “He doesn’t watch TV in the morning”"
           },
           "wrong": {
             "title": "O doesn’t já marca a terceira pessoa na negativa.",
-            "message": "Por isso o verbo seguinte fica watch, sem outro s. Por isso: “He doesn’t watch TV in the morning”"
+            "message": "Por isso o verbo seguinte fica watch, sem outro s. A frase fica assim: “He doesn’t watch TV in the morning”"
           }
         },
         "context": "He doesn’t watch TV in the morning"
       },
       {
         "id": "course-a2-01-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Which sentence describes this temporary change?",
         "options": [
           {
             "id": "a",
-            "text": "They aren’t working today"
+            "text": "They aren’t working this Monday."
           },
           {
             "id": "b",
-            "text": "They don’t working today"
+            "text": "They don’t work on Mondays."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Para negar uma ação em andamento, usamos aren’t antes do verbo com ing. Don’t não acompanha working desse jeito. Por isso: “They aren’t working today”"
+            "message": "Aren’t working this Monday descreve a folga nesta segunda. Don’t work on Mondays descreveria um hábito de toda segunda-feira."
           },
           "wrong": {
-            "title": "Para negar uma ação em andamento, usamos aren’t antes do verbo com ing.",
-            "message": "Don’t não acompanha working desse jeito. Por isso: “They aren’t working today”"
+            "title": "Aren’t working this Monday descreve a folga nesta segunda.",
+            "message": "Don’t work on Mondays descreveria um hábito de toda segunda-feira."
           }
-        }
+        },
+        "context": "The staff normally work on Mondays. This Monday they have the day off."
       }
     ]
   },
@@ -220,18 +221,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: compare your usual routine with what is happening today",
     "duration": "45–60 seconds",
-    "starters": [
-      "I usually…",
-      "Today I’m…",
-      "I usually…, but today…"
-    ],
+    "starters": ["I usually…", "Today I’m…", "I usually…, but today…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

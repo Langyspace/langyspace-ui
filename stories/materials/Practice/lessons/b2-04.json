@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "moved"
-          },
-          {
             "id": "b",
             "text": "move"
+          },
+          {
+            "id": "a",
+            "text": "moved"
           }
         ],
         "correctOptionId": "a",
@@ -37,12 +37,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -60,40 +60,41 @@
       },
       {
         "id": "course-b2-04-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "What follows about the old key?",
         "options": [
           {
             "id": "b",
-            "text": "She can’t has used that key"
+            "text": "She might have used that key today."
           },
           {
             "id": "a",
-            "text": "She can’t have used that key"
+            "text": "She can’t have used that key today."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Can’t é seguido de have, sem concordar com she. Não trocamos esse have por has depois de um modal. Por isso: “She can’t have used that key”"
+            "message": "Can’t have used exclui uma hipótese passada incompatível com a troca da fechadura. Might have used deixaria a hipótese em aberto."
           },
           "wrong": {
-            "title": "Can’t é seguido de have, sem concordar com she.",
-            "message": "Não trocamos esse have por has depois de um modal. Por isso: “She can’t have used that key”"
+            "title": "Can’t have used exclui uma hipótese passada incompatível com a troca da fechadura.",
+            "message": "Might have used deixaria a hipótese em aberto."
           }
-        }
+        },
+        "context": "The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today."
       },
       {
         "id": "course-b2-04-q04",
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "b",
-            "text": "taken"
-          },
-          {
             "id": "a",
             "text": "took"
+          },
+          {
+            "id": "b",
+            "text": "taken"
           }
         ],
         "correctOptionId": "b",
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: test explanations about a past event using evidence and uncertainty",
     "duration": "90–120 seconds",
-    "starters": [
-      "Someone must have…",
-      "It might have been…",
-      "It can’t have…"
-    ],
+    "starters": ["Someone must have…", "It might have been…", "It can’t have…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

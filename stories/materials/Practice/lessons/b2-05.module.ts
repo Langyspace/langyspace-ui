@@ -1,12 +1,12 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/edfffb40a6c9dd069452e605104f36346c017bc5c38621a017d8cd508617831d.mp3'
+import quizEditorial20261129_06 from '../assets/quiz-audio/a7d373033ab8c0a84e479a2988a9d77378d64ed686c943f6222de56c0193055d.mp3'
+import quiz01Prompt from '../assets/quiz-audio/93dfcfaab74071b2eeb7fa2fbc92d3d55bc6220d4f34e1e58e8f8021bd5b5de7.mp3'
+import quiz03Completion from '../assets/quiz-audio/d23da48e912cff816b461089a01dc028d8cacabfb10a642e000b645438a3b812.mp3'
+import quiz04Prompt from '../assets/quiz-audio/ce9c94329fffcd16e767a2078dacc0b5e9783942a7b09e838854829de947901d.mp3'
 import quiz92_course_b2_05_q05 from '../assets/quiz-audio/90bb4ca1b5de672e00f954de6054fc625c428cc99961b1152d0e839348e1c6fa.mp3'
-import quiz92_course_b2_05_q04 from '../assets/quiz-audio/699c52db880c2a96f9df33f78c5d8d220a53754c862e8ec95c897d09ed639a18.mp3'
 import quiz92_course_b2_05_q02 from '../assets/quiz-audio/8818f64d481c030b1e8f7b5a61f3d246d5003d7b1bc9bce4b6abed88e676730f.mp3'
-import quiz92_course_b2_05_q01 from '../assets/quiz-audio/8e380d22496e1fa151f3f9551a954730c2b9f08d974e4998423dd615ab5396a3.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/bcad9ca2352548e9c4b4e0fa4c42404b4abfc16dd1ec1873dd80698e5a09e20b.mp3'
 import quizNarration2 from '../assets/quiz-audio/b6ab0d208bb97144b94b71fcac3485b7ed383423530ad49c428c753d18b8989f.mp3'
-import quizNarration3 from '../assets/quiz-audio/2aa0e2b73dca4c6bca62131e7263dfdb4b8565f268b01ad00e2e0e20037efe5a.mp3'
-import quizNarration4 from '../assets/quiz-audio/324a516efd2d34c7c03d5e71e46eac4032850aa389a8be115c71b7b815e58634.mp3'
 import quizNarration5 from '../assets/quiz-audio/6fc1f545721cd4b2224543104a5dbb11d2b355733c1ec018cacd458aea402704.mp3'
 import quizNarration6 from '../assets/quiz-audio/2e99a254ae70e1cd95fbadb320c6939c2afa385af2a536f05e1c763c46a2631a.mp3'
 import quizNarration7 from '../assets/quiz-audio/bf52685822ed07b13358b5c20db56c1c923477bb26e53a3748e84fc07faa51e9.mp3'
@@ -31,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-05-q01.prompt',
-      text: 'Complete the sentence. We needn’t have blank twice',
-      src: quiz92_course_b2_05_q01,
+      text: 'Complete the sentence. We needn’t have ___ twice',
+      src: quiz01Prompt,
     },
     {
       id: 'course-b2-05-q01.completion',
@@ -51,18 +51,18 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-05-q03.prompt',
-      text: 'Choose the correct question',
-      src: quizNarration3,
+      text: 'Which sentence sticks to the known facts. There was no deposit requirement. You don’t know whether your colleague paid one anyway. Option one: My colleague didn’t need to pay a deposit. Option two: My colleague needn’t have paid a deposit.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-b2-05-q03.completion',
-      text: 'Did you need to pay a deposit?',
-      src: quizNarration4,
+      text: 'My colleague didn’t need to pay a deposit.',
+      src: quiz03Completion,
     },
     {
       id: 'course-b2-05-q04.prompt',
-      text: 'Complete the sentence. I needn’t have blank breakfast',
-      src: quiz92_course_b2_05_q04,
+      text: 'Complete the sentence. I needn’t have ___ breakfast',
+      src: quiz04Prompt,
     },
     {
       id: 'course-b2-05-q04.completion',
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-b2-05-q06.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Choose the correct sentence. Option one: She didn’t needed to pay twice. Option two: She didn’t need to pay twice.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-b2-05-q06.completion',

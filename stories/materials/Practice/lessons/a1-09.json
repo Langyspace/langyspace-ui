@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-a1-09-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "What do you tell your friend?",
         "options": [
           {
-            "id": "b",
-            "text": "There’s a park near the hotel"
+            "id": "a",
+            "text": "There are a park near the hotel."
           },
           {
-            "id": "a",
-            "text": "There a park near the hotel"
+            "id": "b",
+            "text": "There’s a park near the hotel."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "There’s é a forma curta de there is. Esse is precisa aparecer: ele completa a ideia de que existe um parque ali. Por isso: “There’s a park near the hotel”"
+            "message": "Use there’s, a forma curta de there is, para dizer que existe um parque. There are acompanha um plural, como two parks."
           },
           "wrong": {
-            "title": "There’s é a forma curta de there is.",
-            "message": "Esse is precisa aparecer: ele completa a ideia de que existe um parque ali. Por isso: “There’s a park near the hotel”"
+            "title": "Use there’s, a forma curta de there is, para dizer que existe um parque.",
+            "message": "There are acompanha um plural, como two parks."
           }
-        }
+        },
+        "context": "Your friend is at the hotel and wants a place to walk. The map shows one park nearby."
       }
     ]
   },
@@ -220,18 +221,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: ask about places and give a short route",
     "duration": "20–30 seconds",
-    "starters": [
-      "There’s a…",
-      "There are…",
-      "Go straight and…"
-    ],
+    "starters": ["There’s a…", "There are…", "Go straight and…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

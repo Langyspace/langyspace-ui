@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "fixed"
-          },
-          {
             "id": "b",
             "text": "fix"
+          },
+          {
+            "id": "a",
+            "text": "fixed"
           }
         ],
         "correctOptionId": "a",
@@ -100,11 +100,11 @@
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Essa etapa já foi concluída. Por isso usamos has been fitted, com been, e não being. Por isso: “The new screen has been fitted”"
+            "message": "Essa etapa já foi concluída. Por isso usamos has been fitted, com been, e não being. A frase fica assim: “The new screen has been fitted”"
           },
           "wrong": {
             "title": "Essa etapa já foi concluída.",
-            "message": "Por isso usamos has been fitted, com been, e não being. Por isso: “The new screen has been fitted”"
+            "message": "Por isso usamos has been fitted, com been, e não being. A frase fica assim: “The new screen has been fitted”"
           }
         },
         "context": "The new screen has ___ fitted"
@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-b2-06-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "How do you describe the arrangement?",
         "options": [
           {
-            "id": "a",
-            "text": "I’m getting my phone repaired"
+            "id": "b",
+            "text": "I’m repairing my phone myself."
           },
           {
-            "id": "b",
-            "text": "I’m getting repaired my phone"
+            "id": "a",
+            "text": "I’m getting my phone repaired."
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "O objeto que recebe o serviço fica entre getting e repaired. Primeiro dizemos getting my phone e depois repaired. Por isso: “I’m getting my phone repaired”"
+            "message": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço. Myself indicaria que você faz o conserto."
           },
           "wrong": {
-            "title": "O objeto que recebe o serviço fica entre getting e repaired.",
-            "message": "Primeiro dizemos getting my phone e depois repaired. Por isso: “I’m getting my phone repaired”"
+            "title": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço.",
+            "message": "Myself indicaria que você faz o conserto."
           }
-        }
+        },
+        "context": "Your phone is at a repair shop. A technician is doing the work for you right now."
       }
     ]
   },
@@ -256,18 +257,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: arrange a service and negotiate a deadline based on its actual status",
     "duration": "90–120 seconds",
-    "starters": [
-      "I need to get… fixed",
-      "The… is being…",
-      "It has been…"
-    ],
+    "starters": ["I need to get… fixed", "The… is being…", "It has been…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

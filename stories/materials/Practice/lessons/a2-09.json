@@ -11,12 +11,12 @@
         "prompt": "Complete the sentence",
         "options": [
           {
-            "id": "a",
-            "text": "since"
-          },
-          {
             "id": "b",
             "text": "for"
+          },
+          {
+            "id": "a",
+            "text": "since"
           }
         ],
         "correctOptionId": "a",
@@ -114,12 +114,12 @@
         "prompt": "Is this sentence correct?",
         "options": [
           {
-            "id": "b",
-            "text": "No, it needs a change"
-          },
-          {
             "id": "a",
             "text": "Yes, it’s correct"
+          },
+          {
+            "id": "b",
+            "text": "No, it needs a change"
           }
         ],
         "correctOptionId": "a",
@@ -137,28 +137,29 @@
       },
       {
         "id": "course-a2-09-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "How do you describe how long you’ve been neighbours?",
         "options": [
           {
             "id": "b",
-            "text": "We have been neighbours since May"
+            "text": "We’ve been neighbours since May."
           },
           {
             "id": "a",
-            "text": "We have be neighbours since May"
+            "text": "We’ve been neighbours for May."
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
             "title": "Isso mesmo!",
-            "message": "Depois de have, precisamos do particípio de be: been. A forma básica be não completa o present perfect. Por isso: “We have been neighbours since May”"
+            "message": "Since May indica quando a situação começou. For acompanha uma duração, como for six months."
           },
           "wrong": {
-            "title": "Depois de have, precisamos do particípio de be: been.",
-            "message": "A forma básica be não completa o present perfect. Por isso: “We have been neighbours since May”"
+            "title": "Since May indica quando a situação começou.",
+            "message": "For acompanha uma duração, como for six months."
           }
-        }
+        },
+        "context": "You moved next door to Kim in May and you still live there."
       }
     ]
   },
@@ -232,18 +233,11 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
     "prompt": "Send me a voice note: talk about changes using a starting point or duration",
     "duration": "45–60 seconds",
-    "starters": [
-      "I’ve lived… for…",
-      "I’ve… since…",
-      "I moved… in…"
-    ],
+    "starters": ["I’ve lived… for…", "I’ve… since…", "I moved… in…"],
     "closing": "Finish with one question for your teacher"
   },
   "homeworkCopy": {

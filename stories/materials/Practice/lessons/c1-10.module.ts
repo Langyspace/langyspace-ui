@@ -1,14 +1,14 @@
+import quizEditorial20261129_03 from '../assets/quiz-audio/832166c2daa8602edb622946bbcf8b38c89d0638ee886e14698589d1d74eb225.mp3'
+import quizEditorial20261129_06 from '../assets/quiz-audio/b4a925082f089ac2804bfaffee701110cb6b282465770d1e77d024c4952eaccc.mp3'
+import quiz01Prompt from '../assets/quiz-audio/ac5af7afe993d740e97444dba41196370c561c0142b85f92d4f8023b16ef8a54.mp3'
+import quiz04Prompt from '../assets/quiz-audio/2f635703a966af42d9ccce968c8965d745c5b03be341f5063adccb7c7969f2fa.mp3'
 import quiz92_course_c1_10_q05 from '../assets/quiz-audio/33293103f65e06ce894c89a13ba76d9b06eff15ea18fb9dbfe8dfcd2d40e13bd.mp3'
-import quiz92_course_c1_10_q04 from '../assets/quiz-audio/ea2b1b8ad36d6326e38051862cd2da1e0cf060f49469d8d27121a701450a0e20.mp3'
 import quiz92_course_c1_10_q02 from '../assets/quiz-audio/d8193b003e83c26eefa4bf13ce786a83d70b7da5e134a1f60ae303d1b36f32c8.mp3'
-import quiz92_course_c1_10_q01 from '../assets/quiz-audio/41cb1679f5f3511da89c32ce8906513084da67ecd512e86031122675c4162573.mp3'
-import quizNarration0 from '../assets/quiz-audio/3e3ed981c802330ac617bcbbcef7bec970758577c2be17cf5da06bdbbaa7c1bd.mp3'
 import quizNarration1 from '../assets/quiz-audio/2a71bbbf100d2999aa66af3ab1c78a0befa5e112b67c5ad1e0bd8473d9d77821.mp3'
 import quizNarration2 from '../assets/quiz-audio/10970b9ef3d160d743caab3366735ff59ad8f0f51b7bff32302fabbb0f0c41ad.mp3'
 import quizNarration3 from '../assets/quiz-audio/5a9b5ffdd8975d416a4ea50ec61e2b7a00bddcd7560d85f00e34a646b8ad92ca.mp3'
 import quizNarration4 from '../assets/quiz-audio/743cf5c549ccb2daa130ac3f911de3ecadafd2d04849511c18f7edb017b94836.mp3'
 import quizNarration5 from '../assets/quiz-audio/a40dd35cd40e8a293c662052a389dcc04477c5ec4dd128c259d878b45bcb7c58.mp3'
-import quizNarration6 from '../assets/quiz-audio/a38be33bb53939af1e4b2bf8f024859044b9495f276f3906ccc448650ae6acbc.mp3'
 import quizNarration7 from '../assets/quiz-audio/7bf44384b7d5b13dc37ab3c72f0ee8723321f67f6d02dd3bd0ccc45463db2d73.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './c1-10.json'
@@ -31,8 +31,8 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-c1-10-q01.prompt',
-      text: 'Complete the sentence. I’m writing to blank you know',
-      src: quiz92_course_c1_10_q01,
+      text: 'Complete the sentence. I’m writing to ___ you know',
+      src: quiz01Prompt,
     },
     {
       id: 'course-c1-10-q01.completion',
@@ -51,8 +51,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-10-q03.prompt',
-      text: 'Choose the correct sentence',
-      src: quizNarration0,
+      text: 'Which request fits. You’re writing to a client who may or may not attend. Ask for a reply either way without assuming attendance. Option one: Please confirm whether you can attend. Option two: Please confirm that you can attend.',
+      src: quizEditorial20261129_03,
     },
     {
       id: 'course-c1-10-q03.completion',
@@ -61,8 +61,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-10-q04.prompt',
-      text: 'Complete the sentence. I’m writing to let blank know about the change',
-      src: quiz92_course_c1_10_q04,
+      text: 'Complete the sentence. I’m writing to let ___ know about the change',
+      src: quiz04Prompt,
     },
     {
       id: 'course-c1-10-q04.completion',
@@ -81,8 +81,8 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-c1-10-q06.prompt',
-      text: 'You need one confirmation no later than Friday. Choose the form for a reply deadline',
-      src: quizNarration6,
+      text: 'Choose the form for a reply deadline. You need one confirmation no later than Friday Option one: Please confirm by Friday. Option two: Please confirm until Friday.',
+      src: quizEditorial20261129_06,
     },
     {
       id: 'course-c1-10-q06.completion',
