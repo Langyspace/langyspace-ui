@@ -143,14 +143,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 1,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "If I took the job",
+      "subject": "Two offers, one afternoon class",
       "paragraphs": [
-        "Two fictional offers, same salary and training: A has a ten-minute commute and fixed 9–5 hours. B has a one-hour commute on three office days, two remote days and advertised flexible hours. The exact afternoon arrangement is not confirmed."
+        "The first job would be ten minutes from home. I’d start at nine and finish at five every weekday. The other company offers the same salary and training. Three days a week I’d travel an hour to its office, and for the other two days I could work from home.",
+        "I take a course one afternoon a week. The second company says its hours are flexible, but it hasn’t told me whether I could finish early on that particular day. Two days at home would save me a journey; they wouldn’t automatically give me the afternoon off."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "Which two things are the same in both offers?",
+          "hint": "Look beyond travel time",
+          "answer": "The salary and the training are the same."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "How often would the writer travel to the second office?",
+          "hint": "Separate office days from days at home",
+          "answer": "The writer would travel to the office three days a week."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "What does the writer still need to ask the second company?",
+          "hint": "Think about the course rather than the commute",
+          "answer": "The writer needs to ask whether they can finish early on the day of the course."
+        }
       ]
     },
     {
@@ -272,38 +293,6 @@
       "dialogueGroup": "b1-06.model"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Decide whether to take the job",
-      "instruction": "The job offers two days at home and a longer commute on office days. Compare what matters to each of you",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What would change if you took this job?",
-          "cue": "Think about travel, free time or your mornings",
-          "hint": "If I took it, I’d save time on two days, but I’d get home later on office days",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Which part of that change matters most to you?",
-          "cue": "Name your priority and find out whether mine is different",
-          "hint": "I’d care most about getting home early. What would matter most to you?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "For me, it’s the travel time. Would you take the job?",
-          "cue": "Give your decision or name the detail you still need",
-          "hint": "I’d take it if I could choose my days at home. Could I check that first?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -377,6 +366,38 @@
       "correctIndex": 1
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Decide whether to take the job",
+      "instruction": "The job offers two days at home and a longer commute on office days. Compare what matters to each of you",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "What would change if you took this job?",
+          "cue": "Think about travel, free time or your mornings",
+          "hint": "If I took it, I’d save time on two days, but I’d get home later on office days",
+          "answer": "One possible response"
+        },
+        {
+          "id": "1",
+          "prompt": "Which part of that change matters most to you?",
+          "cue": "Name your priority and find out whether mine is different",
+          "hint": "I’d care most about getting home early. What would matter most to you?",
+          "answer": "One possible response"
+        },
+        {
+          "id": "personal.follow-up94",
+          "prompt": "For me, it’s the travel time. Would you take the job?",
+          "cue": "Give your decision or name the detail you still need",
+          "hint": "I’d take it if I could choose my days at home. Could I check that first?",
+          "answer": "One possible response"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_remote",
       "kind": "image-choice",
       "choiceGroup": "b1-06.classroom",
@@ -413,44 +434,6 @@
         "If I were you, I’d ask about the training."
       ],
       "correctIndex": 2
-    },
-    {
-      "id": "s_choice_growth",
-      "kind": "image-choice",
-      "choiceGroup": "b1-06.classroom",
-      "title": "Name a condition that would matter",
-      "instruction": "Training quality is your deciding factor. Explain your condition, then ask for your teacher’s",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-06-choice-growth",
-        "alt": "An employee watches a colleague practise a skill."
-      },
-      "options": [
-        "I’d take it if it offered good training.",
-        "I accepted it before asking about training.",
-        "I’d take it because the training has finished."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_salary",
-      "kind": "image-choice",
-      "choiceGroup": "b1-06.classroom",
-      "title": "Consider a trade-off",
-      "instruction": "You’d accept less pay in exchange for better hours. Say so, then ask what your teacher would trade",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-06-choice-salary",
-        "alt": "A worker looks at a simple pay envelope near a family photo."
-      },
-      "options": [
-        "If the hours were better, I’d consider a lower salary.",
-        "I’ve already decided I have to stay.",
-        "I’ll take any salary as long as I work all weekend."
-      ],
-      "correctIndex": 0
     },
     {
       "id": "s_mission",
@@ -504,6 +487,44 @@
       "instruction": "Ask before recommending. Use the message to update your response and agree on the next step",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_growth",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Name a condition that would matter",
+      "instruction": "Training quality is your deciding factor. Explain your condition, then ask for your teacher’s",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-growth",
+        "alt": "An employee watches a colleague practise a skill."
+      },
+      "options": [
+        "I’d take it if it offered good training.",
+        "I accepted it before asking about training.",
+        "I’d take it because the training has finished."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_salary",
+      "kind": "image-choice",
+      "choiceGroup": "b1-06.classroom",
+      "title": "Consider a trade-off",
+      "instruction": "You’d accept less pay in exchange for better hours. Say so, then ask what your teacher would trade",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-06-choice-salary",
+        "alt": "A worker looks at a simple pay envelope near a family photo."
+      },
+      "options": [
+        "If the hours were better, I’d consider a lower salary.",
+        "I’ve already decided I have to stay.",
+        "I’ll take any salary as long as I work all weekend."
+      ],
+      "correctIndex": 0
     },
     {
       "id": "s_video102",

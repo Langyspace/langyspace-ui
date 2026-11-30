@@ -49,7 +49,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-crop159/81f1fde2dd1eae0eee6d5d1b06a514528f5928cad019b9f320a7d34f7ca12b87/image.webp",
         "audioId": "course-a1-10-juice.front",
         "backAudioId": "course-a1-10-juice.back",
-        "frontPrompt": "Apple, grape or orange? All three drinks are types of ___."
+        "frontPrompt": "Apple, grape or orange? All three drinks are types of ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-10-sandwich",
@@ -116,7 +117,8 @@
         "imageSrc": "/flashcards-transparent/a1/food-combinations/fruit-bowl/image.webp",
         "audioId": "deck-a1-food-combinations-fruit-bowl.front",
         "backAudioId": "deck-a1-food-combinations-fruit-bowl.front",
-        "frontPrompt": "Whole fruit is on the table in a ___."
+        "frontPrompt": "Whole fruit is on the table in a ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I put fruit jam on bread.",
@@ -139,7 +141,8 @@
         "imageSrc": "/flashcards-transparent/a1/food-combinations/fruit-salad/image.webp",
         "audioId": "deck-a1-food-combinations-fruit-salad.front",
         "backAudioId": "deck-a1-food-combinations-fruit-salad.front",
-        "frontPrompt": "Different fruits are cut up and mixed together. I'd like some ___."
+        "frontPrompt": "Different fruits are cut up and mixed together. I'd like some ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I eat grilled vegetables with fish.",
@@ -173,7 +176,8 @@
         "imageSrc": "/flashcards-transparent/a1/food-combinations/orange-juice/image.webp",
         "audioId": "deck-a1-food-combinations-orange-juice.front",
         "backAudioId": "deck-a1-food-combinations-orange-juice.front",
-        "frontPrompt": "I squeezed three oranges to make some ___."
+        "frontPrompt": "I squeezed three oranges to make some ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I drink a smoothie in the morning.",

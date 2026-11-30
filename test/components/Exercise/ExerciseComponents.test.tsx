@@ -89,7 +89,7 @@ describe('shared exercise contracts', () => {
     expect(onTranslate).toHaveBeenCalledWith('kim')
     fireEvent.click(screen.getByRole('button', { name: 'Ouvir Kim' }))
     expect(onPlay).toHaveBeenCalledWith('kim')
-    expect(screen.queryByText('Oi!')).toBeNull()
+    expect(screen.getByText('Oi!')).not.toBeVisible()
     rerender(<LearningDialogue lines={lines} translatedIds={['kim']} />)
     expect(screen.getByText('Oi!')).toBeVisible()
   })

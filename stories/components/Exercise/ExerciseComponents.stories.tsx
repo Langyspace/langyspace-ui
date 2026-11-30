@@ -421,6 +421,7 @@ export const InlineDialogueAnswers: Story = {
 const briefQuestion = 'What time?'
 const wrappedReply =
   'Around seven. I get out of bed, open the curtains and make my bed'
+const nextQuestion = 'And after that?'
 
 export const RecordedDialogueSpacing: Story = {
   tags: ['layout-boundary', 'visual-review'],
@@ -449,27 +450,41 @@ export const RecordedDialogueSpacing: Story = {
                 'Por volta das sete. Eu levanto, abro as cortinas e arrumo a cama',
               audioLabel: 'Listen to Ana',
             },
+            {
+              id: 'follow-up',
+              speaker: 'Kim',
+              side: 'start',
+              content: nextQuestion,
+              translation: 'E depois?',
+              audioLabel: 'Listen to the follow-up',
+            },
           ]}
         />
       </Styled.Narrow>
     </Styled.Preview>
   ),
   play: async ({ canvas }) => {
-    const measure = (text: string, speaker: string) => {
+    const measure = (text: string, audioLabel: string) => {
       const message = canvas
         .getByRole('button', { name: text })
         .getBoundingClientRect()
-      const audio = canvas.getByRole('button', { name: `Listen to ${speaker}` })
+      const audio = canvas.getByRole('button', { name: audioLabel })
       const bubble = audio.parentElement!.getBoundingClientRect()
       return {
+        bubble,
         top: message.top - bubble.top,
         bottom: bubble.bottom - message.bottom,
         textHeight: message.height,
         audioHeight: audio.getBoundingClientRect().height,
       }
     }
-    const question = measure(briefQuestion, 'Kim')
-    const reply = measure(wrappedReply, 'Ana')
+    const question = measure(briefQuestion, 'Listen to Kim')
+    const reply = measure(wrappedReply, 'Listen to Ana')
+    const followUp = measure(nextQuestion, 'Listen to the follow-up')
+    const afterShortLine = reply.bubble.top - question.bubble.bottom
+    const afterWrappedLine = followUp.bubble.top - reply.bubble.bottom
+    await expect(afterShortLine).toBeGreaterThan(0)
+    await expect(Math.abs(afterShortLine - afterWrappedLine)).toBeLessThan(1)
     await expect(reply.textHeight).toBeGreaterThan(question.textHeight)
     await expect(Math.abs(question.top - question.bottom)).toBeLessThan(1)
     await expect(Math.abs(question.bottom - reply.bottom)).toBeLessThan(1)

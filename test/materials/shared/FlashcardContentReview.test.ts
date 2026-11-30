@@ -57,6 +57,27 @@ describe('reviewed retrieval cues', () => {
     }
   })
 
+  it('binds every approved supporting picture and distinguishes battery from abstract time expressions', () => {
+    for (const { default: practice } of Object.values(modules)) {
+      if (practice.data.first.kind !== 'flashcards') continue
+      for (const card of practice.data.first.cards) {
+        if (!card.imageSupportsPrompt) continue
+        expect(card.frontPrompt, card.id).toBeTruthy()
+        expect(practice.images[card.imageSrc!], card.id).toBeTruthy()
+      }
+    }
+    const first = lessons.find((lesson) => lesson.key === 'b2-01')!.first
+    if (first.kind !== 'flashcards')
+      throw new Error('Expected B2.01 flashcards')
+    expect(
+      first.cards.find((c) => c.word === 'run out of battery')
+        ?.imageSupportsPrompt,
+    ).toBe(true)
+    expect(
+      first.cards.find((c) => c.word === 'by then')?.imageSupportsPrompt,
+    ).toBeFalsy()
+  })
+
   it('adds the missing cooking verb as a separate identity without replacing the existing occupation', () => {
     const first = lessons.find((lesson) => lesson.key === 'a1-04')!.first
     expect(first.kind).toBe('flashcards')

@@ -27,7 +27,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-crop159/344a6c6912212c241123aeec72bc075f29bf23a31e8a01197a4bb9b12271d5f0/image.webp",
         "audioId": "course-a1-11-shoes.front",
         "backAudioId": "course-a1-11-shoes.back",
-        "frontPrompt": "Sandals and sneakers are both kinds of ___."
+        "frontPrompt": "Sandals and sneakers are both kinds of ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-11-jacket",
@@ -83,7 +84,8 @@
         "imageSrc": "/flashcards/a2/clothing-essentials/jeans/image.webp",
         "audioId": "deck-a2-clothing-essentials-jeans.front",
         "backAudioId": "deck-a2-clothing-essentials-jeans.front",
-        "frontPrompt": "These long trousers are made of denim. I wear ___ with a T-shirt."
+        "frontPrompt": "These long trousers are made of denim. I wear ___ with a T-shirt.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "This skirt has two large pockets.",
@@ -194,7 +196,8 @@
         "imageSrc": "/flashcards/a2/clothing-essentials/size/image.webp",
         "audioId": "deck-a2-clothing-essentials-size.front",
         "backAudioId": "deck-a2-clothing-essentials-size.front",
-        "frontPrompt": "This shirt is too small. Do you have it in a bigger ___?"
+        "frontPrompt": "This shirt is too small. Do you have it in a bigger ___?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "Can I take these pants to the fitting room?",
@@ -206,7 +209,8 @@
         "imageSrc": "/flashcards/a2/clothing-essentials/fitting-room/image.webp",
         "audioId": "deck-a2-clothing-essentials-fitting-room.front",
         "backAudioId": "deck-a2-clothing-essentials-fitting-room.front",
-        "frontPrompt": "Can I try these clothes on? Where is the ___?"
+        "frontPrompt": "Can I try these clothes on? Where is the ___?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I would like to try on this jacket.",

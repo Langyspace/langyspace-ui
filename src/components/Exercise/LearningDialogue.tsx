@@ -116,9 +116,18 @@ export function LearningDialogue({
     : visibleHints
       ? 'Hide tips'
       : 'Models are already shown'
+  const usesTurnGrid =
+    presentation === 'dialogue' &&
+    density === 'compact' &&
+    speakerLabels === 'visible' &&
+    lines.some((line) => line.side !== lines[0]?.side)
+  const DialogueLayout = usesTurnGrid
+    ? Styled.AlternatingDialogue
+    : Styled.Dialogue
   const dialogue = (
-    <Styled.Dialogue {...props} $paired={presentation === 'paired'}>
+    <DialogueLayout {...props} $paired={presentation === 'paired'}>
       {lines.map((line, index) => {
+        const nextLine = lines[index + 1]
         const hasSupport = Boolean(
           (levelGuidance || sequential) && (line.cue || line.hint),
         )
@@ -146,7 +155,9 @@ export function LearningDialogue({
           : line.avatarUrl
         const content =
           (levelGuidance || sequential) && (line.cue || line.hint) ? (
-            <Styled.GuidedText>
+            <Styled.GuidedText
+              data-progressive-support={sequential ? true : undefined}
+            >
               {(['cue', 'hint', 'full'] as const).map((layer) => (
                 <Styled.GuidedLayer
                   key={layer}
@@ -210,6 +221,10 @@ export function LearningDialogue({
             key={line.id}
             $side={line.side}
             $fill={bubbleWidth === 'fill'}
+            $turn={usesTurnGrid ? index + 1 : undefined}
+            $continuesOnOtherSide={
+              nextLine != null && nextLine.side !== line.side
+            }
             $exchangeStart={
               presentation === 'paired' && index > 0 && index % 2 === 0
             }
@@ -260,8 +275,14 @@ export function LearningDialogue({
                   <div>{content}</div>
                 )}
               </Styled.Message>
-              {(translatedIds?.includes(line.id) ?? false) ? (
-                <Styled.Translation>{line.translation}</Styled.Translation>
+              {line.translation &&
+              (onTranslate || translatedIds?.includes(line.id)) ? (
+                <Styled.Translation
+                  data-progressive-support=""
+                  hidden={!translatedIds?.includes(line.id)}
+                >
+                  {line.translation}
+                </Styled.Translation>
               ) : null}
               {inlineGuidance && levelGuidance ? (
                 <Styled.LineControls
@@ -326,7 +347,7 @@ export function LearningDialogue({
           {footerAction}
         </Styled.FooterAction>
       ) : null}
-    </Styled.Dialogue>
+    </DialogueLayout>
   )
   if (sequential && supportedLines.length)
     return (

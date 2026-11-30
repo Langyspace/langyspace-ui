@@ -82,7 +82,8 @@
         "imageSrc": "/flashcards-transparent/a1/verbs/help/image.webp",
         "audioId": "deck-a1-verbs-help.front",
         "backAudioId": "deck-a1-verbs-help.front",
-        "frontPrompt": "This box is too heavy. Can you ___ me?"
+        "frontPrompt": "This box is too heavy. Can you ___ me?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "She brings a bag.",
@@ -94,7 +95,8 @@
         "imageSrc": "/flashcards-transparent/a1/verbs/bring/image.webp",
         "audioId": "deck-a1-verbs-bring.front",
         "backAudioId": "deck-a1-verbs-bring.front",
-        "frontPrompt": "I'm at home. Can you ___ my bag here when you come?"
+        "frontPrompt": "I'm at home. Can you ___ my bag here when you come?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "I put the book on the table.",
@@ -106,7 +108,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/555bb1d26f08f4838745527a960b0abbab1612d06443d1bc3949e0dcc88fc96d/image.webp",
         "audioId": "deck-a1-verbs-put.front",
         "backAudioId": "deck-a1-verbs-put.front",
-        "frontPrompt": "Please ___ the bag on the table."
+        "frontPrompt": "Please ___ the bag on the table.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "He pushes the box.",
@@ -140,7 +143,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/ff3a24a624adf860206627fb3f70b7ad6d1a3c5a010e788cced5380c07e634ec/image.webp",
         "audioId": "deck-a1-verbs-give.front",
         "backAudioId": "deck-a1-verbs-give.front",
-        "frontPrompt": "I need that pen. Could you ___ it to me?"
+        "frontPrompt": "I need that pen. Could you ___ it to me?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "He fixes a toy.",
@@ -152,7 +156,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/f412021f76f1464e74087afccc8652d3a644178f95a2b02fb59069689451b141/image.webp",
         "audioId": "deck-a1-verbs-fix.front",
         "backAudioId": "deck-a1-verbs-fix.front",
-        "frontPrompt": "My bike is broken. Can you ___ it?"
+        "frontPrompt": "My bike is broken. Can you ___ it?",
+        "imageSupportsPrompt": true
       },
       {
         "example": "She cleans the room.",
@@ -164,7 +169,8 @@
         "imageSrc": "/flashcards-transparent/a1/verbs/clean/image.webp",
         "audioId": "deck-a1-verbs-clean.front",
         "backAudioId": "deck-a1-verbs-clean.front",
-        "frontPrompt": "The kitchen is dirty. Let's ___ it."
+        "frontPrompt": "The kitchen is dirty. Let's ___ it.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "They build a house.",
@@ -233,7 +239,8 @@
         "backAudioId": "flashcard124-a-window.back",
         "visualLabel": "a window",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/a94e952f68f045d0c82013c63c32f58ced53ee67b6069062ab9041b3d6cacf3c/image.webp",
-        "frontPrompt": "You can look through this to see outside. It's ___."
+        "frontPrompt": "You can look through this to see outside. It's ___.",
+        "imageSupportsPrompt": true
       }
     ]
   },

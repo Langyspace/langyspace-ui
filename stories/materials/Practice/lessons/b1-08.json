@@ -28,7 +28,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/33b0a62e9c4fc7e181d1bd5d704070acd776a70110f57dfaa6cc5f2227ea45bb/image.webp",
         "audioId": "course-b1-08-commute.front",
         "backAudioId": "course-b1-08-commute.back",
-        "frontPrompt": "How long is your daily ___ to work?"
+        "frontPrompt": "How long is your daily ___ to work?",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-08-dress-in-layers",
@@ -40,7 +41,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/793600a3258e27b1c0822ae32b8d9ffcce6e0d915612b1078ea0a0a04f0b3f74/image.webp",
         "audioId": "course-b1-08-dress-in-layers.front",
         "backAudioId": "course-b1-08-dress-in-layers.back",
-        "frontPrompt": "A shirt, a sweater and a coat keep me warm. In winter, I ___."
+        "frontPrompt": "A shirt, a sweater and a coat keep me warm. In winter, I ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-08-feel-homesick",
@@ -119,7 +121,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "It's noon here but 8 a.m. at home. There's ___."
+        "frontPrompt": "It's noon here but 8 a.m. at home. There's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "culture shock",
@@ -181,7 +184,8 @@
         "backAudioId": "flashcard124-keep-in-touch.back",
         "visualLabel": "keep in touch",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/840f67aa39aa1bf1ffbc3e87779b81b482542e79c4b992c6e2a5cd9d93e42c49/image.webp",
-        "frontPrompt": "Let's message each other after I move. I'd love to ___."
+        "frontPrompt": "Let's message each other after I move. I'd love to ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "belong",
@@ -243,7 +247,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "I can cook, manage money and fix a bike. These are useful ___."
+        "frontPrompt": "I can cook, manage money and fix a bike. These are useful ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a language barrier",

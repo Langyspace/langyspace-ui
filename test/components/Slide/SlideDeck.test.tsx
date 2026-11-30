@@ -87,6 +87,23 @@ function geometry() {
 }
 
 describe('SlideDeck', () => {
+  it('exposes only the visible page in a paged presentation and every page in continuous reading', () => {
+    const { container, rerender } = render(
+      <SlideDeck label="Aula" pages={pages} />,
+    )
+    const exposedPages = () =>
+      [...container.querySelectorAll('[data-slide-id]:not([inert])')].map(
+        (page) => page.getAttribute('data-slide-id'),
+      )
+    expect(exposedPages()).toEqual([pages[0]!.id])
+    geometry().scroll(500)
+    expect(exposedPages()).toEqual([pages[1]!.id])
+    rerender(
+      <SlideDeck label="Aula" pages={pages} navigationMode="continuous" />,
+    )
+    expect(exposedPages()).toEqual(pages.map((page) => page.id))
+  })
+
   it('keeps the product Back action visible on the first, middle and last page without stepping back', () => {
     const onBack = vi.fn()
     const onPageChange = vi.fn()

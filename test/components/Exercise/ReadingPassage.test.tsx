@@ -11,6 +11,7 @@ import { afterEach, beforeEach, expect, it, vi } from 'vitest'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { ReviewedLesson } from '../../../stories/materials/shared/ReviewedLesson'
 import type { ReviewedPage } from '../../../stories/materials/shared/ReviewedLesson.types'
+import lostProperty from '../../../stories/materials/Course/lessons/b1-04.json'
 import prepared from '../../../stories/materials/Course/lessons/b1-01.module'
 
 const page = prepared.data.pages.find(
@@ -175,4 +176,37 @@ it('preserves From/Subject for actual authored message sources', () => {
   expect(screen.getByText('From')).toBeVisible()
   expect(screen.getByText('Subject')).toBeVisible()
   expect(screen.getByText('Laura')).toBeVisible()
+})
+
+it('lets the learner use the B1.04 reception story to answer a checking question', () => {
+  const reading = lostProperty.pages.find(
+    (item) => item.kind === 'source',
+  ) as ReviewedPage
+  const view = render(
+    <ReviewedLesson
+      code="B1.04"
+      title={lostProperty.title}
+      pages={[reading]}
+      recordings={[]}
+      initialPageId={reading.id}
+    />,
+  )
+  const slide = within(
+    view.container.querySelector('[data-slide-id="s_source0"]') as HTMLElement,
+  )
+  expect(
+    slide.getByRole('article', { name: 'A backpack by the café table' }),
+  ).toHaveTextContent('Several bags at the desk had chargers.')
+  fireEvent.click(
+    slide.getByRole('button', {
+      name: 'Why wasn’t the charger enough to identify the bag?',
+    }),
+  )
+  expect(
+    slide.getByText('Several bags at the desk had chargers inside.'),
+  ).toBeVisible()
+  fireEvent.click(slide.getByRole('button', { name: 'Show next hint' }))
+  expect(
+    slide.getByText('Think about what they could see on the boarding pass'),
+  ).toBeVisible()
 })

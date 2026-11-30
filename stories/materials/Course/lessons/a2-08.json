@@ -259,77 +259,33 @@
       "dialogueGroup": "a2-08.model"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Talk about yourself",
-      "instruction": "Choose an activity you’ve tried or would like to try, on a trip or near home",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Have you ever taken a tram or visited a castle?",
-          "cue": "Choose one. Say if you’ve tried it",
-          "hint": "Yes, I’ve taken a tram / No, I haven’t visited a castle",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What did you like, or what would you like to do there?",
-          "cue": "Give a detail from your visit or imagine one",
-          "hint": "I liked the view / I’d like to take photos",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What would you like to know about my trips?",
-          "cue": "Ask if I’ve tried an activity you chose",
-          "hint": "Have you ever taken a tram?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
-      "title": "Ask about experience with the present perfect",
-      "instruction": "Use have or has plus a past participle for experience without a finished past date",
+      "title": "Ask if someone has tried something",
+      "instruction": "Ask about an experience. If the answer is yes, ask when it happened",
       "minutes": 3,
       "layout": "patterns",
       "columns": {
-        "subject": "Meaning",
-        "verb": "Form",
-        "example": "Pattern and examples"
+        "subject": "What you want to know",
+        "verb": "Ask",
+        "example": "Answer"
       },
       "rows": [
         {
-          "id": "0",
-          "subject": "Experience",
-          "verb": "subject + have / has + past participle",
-          "example": "I’ve been to Lisbon. She has taken a tram"
+          "id": "experience",
+          "subject": "At any time in your life",
+          "verb": "Have you ever visited a castle?",
+          "example": "Yes, I have. / No, I haven’t."
         },
         {
-          "id": "1",
-          "subject": "Negative experience",
-          "verb": "haven’t / hasn’t + participle / have / has never + participle",
-          "example": "I haven’t visited the aquarium yet. I’ve never been there"
-        },
-        {
-          "id": "2",
-          "subject": "Questions and short answers",
-          "verb": "Have / Has + subject + ever + past participle?",
-          "example": "Have you ever taken a tram? — Yes, I have / No, I haven’t"
-        },
-        {
-          "id": "participle",
-          "subject": "The past participle",
-          "verb": "regular: verb-ed / irregular: learn the form",
-          "example": "visit → visited; be → been; go → gone; take → taken"
+          "id": "detail",
+          "subject": "One finished visit",
+          "verb": "When did you go?",
+          "example": "I went last year."
         }
       ],
-      "note": "I/you/we/they have; he/she/it has. Ask for a finished date with past simple: When did you go? — I went last year."
+      "note": "For an experience, use Have you ever + past participle: visit → visited, be → been. For a finished trip, say when: I went last year."
     },
     {
       "id": "s_choice_lisbon",
@@ -345,7 +301,7 @@
       },
       "options": [
         "Have you ever been to Lisbon?",
-        "Did you go to Lisbon tomorrow?",
+        "Are you going to Lisbon tomorrow?",
         "Do you live in Lisbon now?"
       ],
       "correctIndex": 0
@@ -364,10 +320,39 @@
       },
       "options": [
         "When did you go?",
-        "Have you ever gone last year?",
+        "Do you go every summer?",
         "When are you going?"
       ],
       "correctIndex": 0
+    },
+    {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Talk about yourself",
+      "instruction": "Choose an activity you’ve tried or would like to try, on a trip or near home",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "Have you ever visited a castle?",
+          "cue": "Say yes or no. Then ask me",
+          "hint": "Yes, I have. / No, I haven’t. Have you?"
+        },
+        {
+          "id": "1",
+          "prompt": "When did you go, or would you like to go one day?",
+          "cue": "Give a past detail or say what you’d like to do",
+          "hint": "I went last year. / I’d like to go one day."
+        },
+        {
+          "id": "personal.follow-up94",
+          "prompt": "What place or activity would you like to ask me about?",
+          "cue": "Ask if I’ve tried an activity you chose",
+          "hint": "Have you ever taken a tram?"
+        }
+      ],
+      "questionPurpose": "conversation"
     },
     {
       "id": "s_choice_never",
@@ -392,8 +377,8 @@
       "id": "s_choice_food",
       "kind": "image-choice",
       "choiceGroup": "a2-08.classroom",
-      "title": "Share a first experience",
-      "instruction": "This is your first custard tart. Say so, then share another first experience",
+      "title": "Ask about a local food",
+      "instruction": "You and Teacher see custard tarts in a café. Find out if Teacher has tried one before",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -401,49 +386,11 @@
         "alt": "Someone tastes a small custard tart."
       },
       "options": [
-        "I take one every morning.",
-        "I’ve tried one yesterday.",
-        "This is the first time I’ve tried one."
+        "When are you making one?",
+        "How many do you want?",
+        "Have you ever tried one?"
       ],
       "correctIndex": 2
-    },
-    {
-      "id": "s_choice_details",
-      "kind": "image-choice",
-      "choiceGroup": "a2-08.classroom",
-      "title": "Ask for a story",
-      "instruction": "Your teacher has tried paddleboarding. Ask what the experience was like",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-08-choice-details",
-        "alt": "A person stands on a paddleboard on calm water."
-      },
-      "options": [
-        "Where will you use it?",
-        "Have you ever seen me?",
-        "What was it like?"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_regret",
-      "kind": "image-choice",
-      "choiceGroup": "a2-08.classroom",
-      "title": "Respond when plans changed",
-      "instruction": "Your teacher planned a trip but never took it. Ask a question that fits, then swap roles",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-08-choice-regret",
-        "alt": "A traveller looks at a packed suitcase by the door."
-      },
-      "options": [
-        "What was the hotel like?",
-        "Do you still want to go?",
-        "How long did you stay?"
-      ],
-      "correctIndex": 1
     },
     {
       "id": "s_mission",
@@ -497,6 +444,44 @@
       "instruction": "Give a useful recommendation. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_details",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Ask for a story",
+      "instruction": "Your teacher has tried paddleboarding. Ask what the experience was like",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-details",
+        "alt": "A person stands on a paddleboard on calm water."
+      },
+      "options": [
+        "Where will you use it?",
+        "Have you ever seen me?",
+        "What was it like?"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_regret",
+      "kind": "image-choice",
+      "choiceGroup": "a2-08.classroom",
+      "title": "Respond when plans changed",
+      "instruction": "Your teacher planned a trip but never took it. Ask a question that fits, then swap roles",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-08-choice-regret",
+        "alt": "A traveller looks at a packed suitcase by the door."
+      },
+      "options": [
+        "What was the hotel like?",
+        "Do you still want to go?",
+        "How long did you stay?"
+      ],
+      "correctIndex": 1
     },
     {
       "id": "s_video102",

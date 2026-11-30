@@ -71,6 +71,7 @@ Os exemplos orientam a autoria. Na tela da aluna entram apenas a situação e a 
 
 ## Continuidade de voz em nomes próprios — revisão151
 
+- Se o início soa estranho, ouvir a fala isolada e logo depois da pergunta anterior. Comparar o primeiro clique com a repetição para distinguir um defeito na gravação de uma falha do player. Em respostas curtas como “Yes” ou “Not yet”, conferir a ligação com a frase seguinte e comparar com outras respostas da mesma personagem. Uma transcrição correta ou uma pausa mais curta pode esconder uma mudança brusca de voz.
 - Uma frase em inglês com cidade ou nome brasileiro precisa soar como uma única pessoa falando. Priorizar uma geração contínua da frase completa, com controle de pronúncia do nome compatível com o modelo. Preservar o texto de exibição e registrar separadamente o input fonético.
 - O mesmo voiceId não garante continuidade perceptiva quando trechos são sintetizados em modelos ou idiomas distintos e depois unidos. Não apresentar essa montagem como voz contínua apenas porque os IDs coincidem. A correção de Recife substitui essa montagem nos quatro bindings afetados, preservando as gravações válidas das demais falas.
 - Guardar modelo, voz, input, request-id e bytes reais. Validar inglês, pronúncia local e continuidade por escuta antes de tratar o resultado como aprovado. Uma transcrição correta ou HTTP200 não comprovam timbre e naturalidade. Pausas pedagógicas entre palavra e exemplo são diferentes de uma emenda no meio da frase.
@@ -227,6 +228,8 @@ O pedido de 23/11/2026 manteve as 12 aulas por nível e definiu os balões com i
 **Mínimo obrigatório: três perguntas por bloco.** Toda atividade apresentada como um bloco de perguntas deve conter pelo menos três perguntas pertinentes, ancoradas no diálogo, áudio, imagem ou objetivo pessoal. Não completar a quantidade com perguntas redundantes ou fatos ausentes. “Questions” reutiliza o rótulo com estrela de “Guided conversation”. Dica e resposta alternam no mesmo lugar e com a mesma tipografia; a área só ocupa altura quando há conteúdo visível. Um comando isolado de uma tarefa não deve ser disfarçado como bloco completo de perguntas.
 
 Todos os materiais ativos têm pelo menos seis perguntas ilustradas de múltipla escolha para a aula ao vivo. Cada pergunta usa uma ilustração gerada para aquele enunciado, com o quadro inteiro e proveniência registrada. Escolher a posição conforme o que a aluna precisa ver primeiro, como uma cena, um diálogo ou uma estrutura. Depois da escolha, convidar a aluna a responder em voz alta, perguntar à professora ou explicar a escolha. Preservar a quantidade dos blocos que já cumprem o mínimo.
+
+Em aulas com seis situações ilustradas independentes, distribuir as escolhas ao longo da prática. Na A2.10, por exemplo, a aluna pratica duas comparações, conversa sobre onde prefere se hospedar e volta às imagens com uma nova decisão. Manter juntas as partes de um mesmo diálogo e a mensagem de voz com a oportunidade de responder. Nos warm-ups de reconhecimento, manter a sequência quando cada imagem retoma uma palavra que a aluna acabou de aprender.
 
 **Revisão99 — escolher pela função da atividade.** Uma revisão pessoal e uma réplica oral ao áudio são conversas ao vivo: usar os balões de Teacher/You do `MaterialQuestions`, com intenção da aluna inicialmente visível e uma lâmpada inferior que mostra o apoio completo da próxima resposta já no primeiro clique. Não converter toda tela com perguntas em `QuestionList`. A lista é para compreensão/análise de um estímulo consultável, não para a professora conversar com a aluna numa página vazia. Revisão continua sendo a etapa da aula, mesmo quando sua apresentação é conversação. Não colocar voz gravada nas falas reais da aluna.
 
@@ -438,6 +441,8 @@ Regra atual de compreensão substitui expressamente os trechos anteriores de pá
 
 ## Revisão por nível e informação disponível — feedback44 B2.01/C1.01
 
+Em grades de vocabulário, manter o mesmo tamanho de card e centralizar a última fileira quando sobram itens, inclusive na largura de celular. Sete termos em quatro colunas usam quatro cards na primeira fileira e três centralizados na segunda.
+
 - Rever a sequência inteira, não só o CSS citado. Identificar a tarefa, a fonte da resposta, o estado aberto e a função de cada página; preservar IDs e mídia válidos. Linguagem simples de instrução não significa reduzir a exigência cognitiva de B2/C1.
 - Não copiar o mesmo tipo de exercício para todos os níveis. Uma diferença óbvia entre palavra e frase não justifica pronunciation; comparar a intenção de duas versões das mesmas palavras pode ser útil no C1. Sem escuta validada, não atribuir automaticamente soft/harsh nem tratar entonação como gabarito universal.
 - Alternativas avançadas devem ser plausíveis e exigir uma decisão sobre evidência, intenção ou restrição do contexto. Evitar distractors de outro assunto ou elogio tão vago que apague a mensagem. Pedir uma informação ainda não dada, não repetir uma duração que o interlocutor acabou de informar.
@@ -465,6 +470,7 @@ Regra atual de compreensão substitui expressamente os trechos anteriores de pá
 ## Composição de apresentações pessoais — feedback47
 
 - Conversas de apresentação ficam numa coluna centralizada, com professora e aluna em lados opostos. Usar o espaçamento compacto padrão entre as falas, conforme a referência da conversa guiada; não adicionar painéis decorativos nem formulários para uma tarefa oral.
+- No diálogo guiado, medir o intervalo entre as bordas dos balões. Uma fala de uma linha e outra de duas ou mais linhas devem ter o mesmo intervalo até a próxima fala. O nome continua abaixo da foto na lateral; abrir a tradução deve ampliar só a fala correspondente.
 - Lâmpada e olho junto à resposta oferecem dica e modelo de linguagem. Uma ajuda por vez, com botão contextual à pergunta, estado pressionado e texto oculto inacessível. Na ajuda sequencial, cue/dica/modelo ocultos não reservam dimensões no balão.
 - Usar o LearningDialogue compacto padrão; paired e guidance.placement=line ficam disponíveis para composições que os solicitem explicitamente. A identidade é o Avatar compartilhado e continua a seguir o contexto de professora/aluna e o fallback You já definidos.
 
@@ -691,7 +697,10 @@ O modelo visual e o payload publicado não são intercambiáveis: PictureRegion 
 
 Não resolver a legibilidade de um Quiz encolhendo todo o documento com transform. Usar o modo application-responsive de MobileFrame e a apresentação preview de QuizSession: mesma superfície canônica, menos espaçamento/chrome auxiliar, texto sem escala. A sessão normal do Student mantém seu comportamento. Após responder, preservar o enunciado, o contexto e as duas alternativas na mesma ordem, incluindo a marca de acerto/erro. Não retirar título ou opções para abrir espaço para o feedback. A explicação em português deve ser uma frase curta com a regra necessária, sem repetir a frase correta já visível nem concatenar justificativas. Se a altura útil for pequena, permitir rolagem vertical no próprio quiz; nunca ocultar conteúdo por altura de tela. Esta correção de30/11/2026 substitui a orientação anterior de resumir a opção selecionada.
 
-Flashcards e Shadowing mantêm application até sua adaptação específica: trocar o viewport global pode cortar os controles. Uma mudança de preview não comprova adoção do renderer pelo Student implantado. Conferir o estado inicial e o de correção, sem afirmar encaixe universal sem revisão visual.
+A prévia de flashcards no dever e na retomada precisa permitir ler a pista na frente e a palavra, o exemplo e a tradução no verso, no tamanho final do celular compartilhado. Conferir um cartão longo e um visual, além dos controles de áudio, virada e classificação. O shadowing mantém seu viewport próprio. Em cartões com pista, uma imagem contextual pode acompanhar o texto se tiver sido conferida para aquela expressão. Na ausência de uma imagem que ajude a pensar, a própria pista ocupa a frente. No B2.01, a bateria a 1% ajuda a entender o contexto de “run out of battery”; uma ilustração genérica de pensamento acrescenta pouco a uma expressão como “by then”.
+
+Quando a frente contém uma pista escrita, conferir a imagem no tamanho do telefone. Se a imagem ajuda a recuperar o termo sem exibir a resposta, registrar `imageSupportsPrompt` nesse cartão para mostrar as duas pistas juntas. Para expressões abstratas, exibir a frase e o áudio diretamente. Na B2.01, a bateria quase descarregada dá contexto a “run out of battery”; “by then” se pratica com a sequência de acontecimentos da frase.
+
 
 **Protótipo A1.08 — legenda compartilhada de vocabulário:** quando a frase no card encobrir a ilustração ou aumentar duas fileiras, usar a variação opcional `examplePlacement="footer"` do VocabularyGrid: etiqueta curta com a palavra na imagem e uma única faixa com palavra/exemplo ao lado dos controles. A faixa acompanha a seleção e mantém os mesmos seis quadros; não criar uma legenda alta por card nem reduzir a frase a texto ilegível. Validar este protótipo antes de adotar em outros materiais.
 
@@ -699,7 +708,13 @@ Flashcards e Shadowing mantêm application até sua adaptação específica: tro
 
 Objetos isolados podem ter fundo transparente. Cenas que ensinam ações ou situações preservam um fundo contextual completo e opaco; não usar recortes esfumados, halos ou transparência gradual ao redor da cena. O cenário deve ser simples e legível. Arredondar os cantos no componente canônico de cena/card, sem pintar molduras ou máscaras arredondadas no bitmap. Ao mudar o acabamento, preservar as ações, a ordem dos itens e os vínculos de áudio; manter o prompt de estilo canônico intacto. Validar primeiro uma página local antes de estender uma nova direção visual às demais aulas.
 
+Nas grades de vocabulário, centralizar os itens da última linha quando a quantidade de imagens não preencher todas as colunas. Manter o tamanho e a ordem das imagens nas duas linhas.
+
+Ao revelar uma dica ou resposta, verificar a aula em tela compartilhada e no celular. O título e a referência devem permanecer no mesmo lugar e com o mesmo tamanho de fonte. Conferir o estado inicial, uma e todas as respostas e o retorno, inclusive com uma resposta que ocupa várias linhas. A aluna precisa conseguir ler o texto até o fim.
+
 ## Referências precisas e compreensão verificável — revisão170
+
+Antes de publicar uma página de leitura, ler o texto como aluna. Deve ser possível dizer quem escreveu ou viveu a situação, o que aconteceu e qual detalhe merece atenção. Escolher o formato que faria sentido fora da aula, como um relato, um aviso ou uma mensagem. Na B1.04, a diferença entre o carregador comum e a marca no caderno dá à aluna um motivo para reler e explicar qual pista ajuda a identificar a mochila. Uma leitura usada como referência para outra tarefa pode conduzir diretamente a essa tarefa.
 
 - Uma referência de leitura é um texto de verdade: título curto e parágrafos coesos, com sequência, interlocutores e relações explícitas. Usar ficha ou tabela apenas quando os dados forem naturalmente estruturados. Não misturar bullets, fragmentos, pontos médios e comentários sobre “o que a aluna deve fazer” no mesmo texto. Instruções ficam no título/subtítulo; notas de autoria não aparecem como parte da situação.
 - Cada pergunta de compreensão tem um significado de resposta determinado pela fonte disponível na mesma tela. Escrever a resposta completa e registrar, na revisão de conteúdo, o trecho exato que a sustenta. São aceitas paráfrases do mesmo fato; opiniões diferentes não são um gabarito. Uma operação simples sobre dados explícitos também é válida, desde que as unidades e valores estejam claros.

@@ -143,14 +143,35 @@
     {
       "id": "s_source0",
       "kind": "source",
-      "title": "Read the situation",
-      "instruction": "Read for the facts and the different priorities",
-      "minutes": 2,
+      "title": "Read and answer",
+      "instruction": "Read the text and use its details to answer the questions",
+      "minutes": 4,
       "eyebrow": "Reading",
-      "author": "Scenario briefing · fictional",
-      "subject": "Having said that",
+      "subject": "A shorter meeting for our study group?",
       "paragraphs": [
-        "Fictional study group: current weekly meeting includes 60 minutes of spoken updates. Proposal: short written update plus a 10-minute live question slot. Benefits are possible, not measured outcomes. Concerns: reading, late questions and response responsibility. A trial needs an agreed review criterion."
+        "At the moment, everyone gives a spoken update at our weekly meeting. That usually takes an hour. Several members have suggested sending a short written update first and spending ten minutes together on questions. That could free up time, provided people actually read the updates.",
+        "One member often thinks of questions after the meeting has finished. She wants a place to post them and someone responsible for replies. Before adopting the plan permanently, the group could try it and check whether those questions get answered. A shorter meeting by itself wouldn’t show whether members got the help they needed."
+      ],
+      "presentation": "article",
+      "questions": [
+        {
+          "id": "reading.1",
+          "prompt": "What would replace the hour of spoken updates?",
+          "hint": "Name both parts of the proposed system",
+          "answer": "Members would send short written updates and meet for ten minutes of questions."
+        },
+        {
+          "id": "reading.2",
+          "prompt": "Why is a place for later questions needed?",
+          "hint": "Think about when one member’s questions arise",
+          "answer": "One member often thinks of questions after the meeting ends."
+        },
+        {
+          "id": "reading.3",
+          "prompt": "What would show the trial helped members beyond saving time?",
+          "hint": "Look at the proposed check",
+          "answer": "The group could check whether members’ later questions actually received answers."
+        }
       ]
     },
     {
@@ -272,120 +293,6 @@
       "dialogueGroup": "b2-11.model"
     },
     {
-      "id": "s_choice_acknowledge",
-      "kind": "image-choice",
-      "choiceGroup": "b2-11.classroom",
-      "title": "Acknowledge a drawback while proposing a change",
-      "instruction": "Your teammate worries about time this week. Keep the benefit in view while recognising the cost",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-11-choice-acknowledge",
-        "alt": "Two teammates compare plans for a busy period."
-      },
-      "options": [
-        "There’s no reason to change anything.",
-        "Your workload is irrelevant. We should do it now.",
-        "I see the extra workload. Having said that, sharing the draft early could save time later."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_concession",
-      "kind": "image-choice",
-      "choiceGroup": "b2-11.classroom",
-      "title": "Make an objection specific",
-      "instruction": "You support the change and have a Friday deadline. Say what needs solving, then ask for a narrower proposal",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-11-choice-concession",
-        "alt": "An adult gestures to a crowded calendar."
-      },
-      "options": [
-        "I don’t want any new ideas.",
-        "We can have everything in place immediately.",
-        "I like the idea. My concern is where it fits before Friday."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_purpose",
-      "kind": "image-choice",
-      "choiceGroup": "b2-11.classroom",
-      "title": "Keep the aim when you change the method",
-      "instruction": "The aim is a daily update and the meeting takes too long. Suggest another way to meet the aim",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-11-choice-purpose",
-        "alt": "Two coworkers choose between a meeting and a written update."
-      },
-      "options": [
-        "Cancel both ways of sharing the update.",
-        "Could we keep the daily update and send it in writing?",
-        "Keep the daily meeting even if it delays everyone."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_pilot",
-      "kind": "image-choice",
-      "choiceGroup": "b2-11.classroom",
-      "title": "Agree a test that answers the objection",
-      "instruction": "Both sides disagree about time savings. Propose a small test and say what you would measure",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-11-choice-pilot",
-        "alt": "A colleague puts a marker on a two-week planner."
-      },
-      "options": [
-        "Let’s trial it for two weeks and compare how long the handovers take.",
-        "Let’s roll it out permanently now.",
-        "Let’s wait until everyone agrees it will work."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_scope",
-      "kind": "image-choice",
-      "choiceGroup": "b2-11.classroom",
-      "title": "Offer a narrower first step",
-      "instruction": "The concern is scale. Start in a way the team can reverse, then decide what success means",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-11-choice-scope",
-        "alt": "A worker moves one card forward on a project board."
-      },
-      "options": [
-        "Let’s use it for this one handover and review it together.",
-        "Try it for every task at once.",
-        "Drop the change whenever it comes up."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_recap",
-      "kind": "image-choice",
-      "choiceGroup": "b2-11.classroom",
-      "title": "Make the agreed boundary explicit",
-      "instruction": "The deadline remains fixed and only the check-in is changing. Summarise, then ask for confirmation",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b2-11-choice-recap",
-        "alt": "Two colleagues leave a meeting with notes."
-      },
-      "options": [
-        "We’ll see who remembers the decision.",
-        "So the deadline stays Friday, and we’ll only shorten the check-in.",
-        "We’ve agreed to change everything today."
-      ],
-      "correctIndex": 1
-    },
-    {
       "id": "s_dialogue3",
       "kind": "dialogue",
       "title": "Practise the conversation",
@@ -445,12 +352,88 @@
       "dialogueGroup": "b2-11.model"
     },
     {
+      "id": "s_choice_acknowledge",
+      "kind": "image-choice",
+      "choiceGroup": "b2-11.classroom",
+      "title": "Acknowledge a drawback while proposing a change",
+      "instruction": "Your teammate worries about time this week. Keep the benefit in view while recognising the cost",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-11-choice-acknowledge",
+        "alt": "Two teammates compare plans for a busy period."
+      },
+      "options": [
+        "There’s no reason to change anything.",
+        "Your workload is irrelevant. We should do it now.",
+        "I see the extra workload. Having said that, sharing the draft early could save time later."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_concession",
+      "kind": "image-choice",
+      "choiceGroup": "b2-11.classroom",
+      "title": "Make an objection specific",
+      "instruction": "You support the change and have a Friday deadline. Say what needs solving, then ask for a narrower proposal",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-11-choice-concession",
+        "alt": "An adult gestures to a crowded calendar."
+      },
+      "options": [
+        "I don’t want any new ideas.",
+        "We can have everything in place immediately.",
+        "I like the idea. My concern is where it fits before Friday."
+      ],
+      "correctIndex": 2
+    },
+    {
       "id": "s_personal",
       "kind": "activity",
       "title": "Propose a workable change",
       "instruction": "You propose changing the study-group meeting. Teacher is another member. Discuss the change and their concerns",
       "minutes": 2,
       "eyebrow": "Discuss the situation"
+    },
+    {
+      "id": "s_choice_purpose",
+      "kind": "image-choice",
+      "choiceGroup": "b2-11.classroom",
+      "title": "Keep the aim when you change the method",
+      "instruction": "The aim is a daily update and the meeting takes too long. Suggest another way to meet the aim",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-11-choice-purpose",
+        "alt": "Two coworkers choose between a meeting and a written update."
+      },
+      "options": [
+        "Cancel both ways of sharing the update.",
+        "Could we keep the daily update and send it in writing?",
+        "Keep the daily meeting even if it delays everyone."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_pilot",
+      "kind": "image-choice",
+      "choiceGroup": "b2-11.classroom",
+      "title": "Agree a test that answers the objection",
+      "instruction": "Both sides disagree about time savings. Propose a small test and say what you would measure",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-11-choice-pilot",
+        "alt": "A colleague puts a marker on a two-week planner."
+      },
+      "options": [
+        "Let’s trial it for two weeks and compare how long the handovers take.",
+        "Let’s roll it out permanently now.",
+        "Let’s wait until everyone agrees it will work."
+      ],
+      "correctIndex": 0
     },
     {
       "id": "s_mission",
@@ -504,6 +487,44 @@
       "instruction": "Revise the proposal and its review. Keep the purpose, adjust the mechanism and agree how to review the change",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_scope",
+      "kind": "image-choice",
+      "choiceGroup": "b2-11.classroom",
+      "title": "Offer a narrower first step",
+      "instruction": "The concern is scale. Start in a way the team can reverse, then decide what success means",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-11-choice-scope",
+        "alt": "A worker moves one card forward on a project board."
+      },
+      "options": [
+        "Let’s use it for this one handover and review it together.",
+        "Try it for every task at once.",
+        "Drop the change whenever it comes up."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_recap",
+      "kind": "image-choice",
+      "choiceGroup": "b2-11.classroom",
+      "title": "Make the agreed boundary explicit",
+      "instruction": "The deadline remains fixed and only the check-in is changing. Summarise, then ask for confirmation",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b2-11-choice-recap",
+        "alt": "Two colleagues leave a meeting with notes."
+      },
+      "options": [
+        "We’ll see who remembers the decision.",
+        "So the deadline stays Friday, and we’ll only shorten the check-in.",
+        "We’ve agreed to change everything today."
+      ],
+      "correctIndex": 1
     },
     {
       "id": "s_video102",

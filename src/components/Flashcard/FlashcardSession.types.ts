@@ -14,6 +14,8 @@ export interface FlashcardSessionCard {
   backExample?: ReactNode
   /** A retrieval cue shown instead of the term, phonetic and revealing example on the front. */
   frontPrompt?: ReactNode
+  /** Explicitly reviewed picture that supports a retrieval sentence without spelling out its answer. */
+  imageSupportsPrompt?: boolean
   /** Keep the term and examples on the back when an image or symbol is the retrieval cue. */
   hideFrontText?: boolean
   image?: { src: string; alt?: string; region?: PictureRegion }

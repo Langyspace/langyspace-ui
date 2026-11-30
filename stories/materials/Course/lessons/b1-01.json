@@ -352,35 +352,6 @@
       "dialogueGroup": "welcome-back"
     },
     {
-      "id": "s_personal",
-      "kind": "questions",
-      "title": "Catch up on your week",
-      "instruction": "Compare your week with your teacher’s. Ask about something they have been doing",
-      "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What have you been busy with this week?",
-          "cue": "Tell me about work, study or something you do at home, then ask me",
-          "hint": "I’ve been cooking more this week. What have you been doing?"
-        },
-        {
-          "id": "1",
-          "prompt": "Have you finished anything, or are you still working on it?",
-          "cue": "Give me one result or tell me what you still need to do",
-          "hint": "I haven’t finished my book yet. I’ve still got two chapters to read"
-        },
-        {
-          "id": "recent.questions.3",
-          "prompt": "Have you had the kind of week you wanted?",
-          "cue": "Say what you would keep or change. Ask about one thing I mentioned",
-          "hint": "I’d like more time to read. How did you find time for your hobby?"
-        }
-      ],
-      "questionPurpose": "conversation"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -454,6 +425,35 @@
       "correctIndex": 2
     },
     {
+      "id": "s_personal",
+      "kind": "questions",
+      "title": "Catch up on your week",
+      "instruction": "Compare your week with your teacher’s. Ask about something they have been doing",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "items": [
+        {
+          "id": "0",
+          "prompt": "What have you been busy with this week?",
+          "cue": "Tell me about work, study or something you do at home, then ask me",
+          "hint": "I’ve been cooking more this week. What have you been doing?"
+        },
+        {
+          "id": "1",
+          "prompt": "Have you finished anything, or are you still working on it?",
+          "cue": "Give me one result or tell me what you still need to do",
+          "hint": "I haven’t finished my book yet. I’ve still got two chapters to read"
+        },
+        {
+          "id": "recent.questions.3",
+          "prompt": "Have you had the kind of week you wanted?",
+          "cue": "Say what you would keep or change. Ask about one thing I mentioned",
+          "hint": "I’d like more time to read. How did you find time for your hobby?"
+        }
+      ],
+      "questionPurpose": "conversation"
+    },
+    {
       "id": "s_choice_cycle",
       "kind": "image-choice",
       "choiceGroup": "b1-01.classroom",
@@ -490,44 +490,6 @@
         "I’ve been reading it this week."
       ],
       "correctIndex": 2
-    },
-    {
-      "id": "s_choice_count",
-      "kind": "image-choice",
-      "choiceGroup": "b1-01.classroom",
-      "title": "Give a useful count",
-      "instruction": "The listener needs to know how many are ready. Choose a reply, then say what is still left",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-01-choice-count",
-        "alt": "A person sets the third packed box beside two others."
-      },
-      "options": [
-        "I’ve been moving house all year.",
-        "I’ve packed three boxes so far.",
-        "I’m going to pack three next week."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_question",
-      "kind": "image-choice",
-      "choiceGroup": "b1-01.classroom",
-      "title": "Ask about an unfinished project",
-      "instruction": "Ask about the effort so far, then describe an unfinished project of your own",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-01-choice-question",
-        "alt": "A friend is painting half of a wall."
-      },
-      "options": [
-        "How long have you been working on it?",
-        "What have you bought for breakfast?",
-        "When did you finish it?"
-      ],
-      "correctIndex": 0
     },
     {
       "id": "s_gap99",
@@ -682,6 +644,44 @@
       "instruction": "Help Leo with the decision. Use the message to update your response and agree on the next step",
       "minutes": 2,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_count",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Give a useful count",
+      "instruction": "The listener needs to know how many are ready. Choose a reply, then say what is still left",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-count",
+        "alt": "A person sets the third packed box beside two others."
+      },
+      "options": [
+        "I’ve been moving house all year.",
+        "I’ve packed three boxes so far.",
+        "I’m going to pack three next week."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_question",
+      "kind": "image-choice",
+      "choiceGroup": "b1-01.classroom",
+      "title": "Ask about an unfinished project",
+      "instruction": "Ask about the effort so far, then describe an unfinished project of your own",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "b1-01-choice-question",
+        "alt": "A friend is painting half of a wall."
+      },
+      "options": [
+        "How long have you been working on it?",
+        "What have you bought for breakfast?",
+        "When did you finish it?"
+      ],
+      "correctIndex": 0
     },
     {
       "id": "s_video102",

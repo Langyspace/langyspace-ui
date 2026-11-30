@@ -1,3 +1,4 @@
+import { ArticleReadingSlide } from './ArticleReadingSlide'
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
 import {
   withLessonOpeningPages,
@@ -17,6 +18,7 @@ import type { RevealGuidanceLevel } from '../../../src/components/Exercise/Revea
 import { useState } from 'react'
 import { ThemeProvider } from 'styled-components'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
+import { PictureStrip } from '../../../src/components/Exercise/PictureStrip'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { VideoExercise } from '../../../src/components/InteractiveMaterial/VideoExercise'
 import { MaterialLearningDialogue as LearningDialogue } from './MaterialLearningDialogue'
@@ -372,6 +374,16 @@ function PageContent({
   if (page.kind === 'grammar')
     return (
       <Common.Stack>
+        {page.image && page.examples?.length ? (
+          <PictureStrip
+            density="compact"
+            aria-label={page.image.alt}
+            items={page.examples.map((item) => ({
+              ...item,
+              src: page.image!.src,
+            }))}
+          />
+        ) : null}
         <GrammarTable
           title={page.title}
           captionVisibility="screen-reader"
@@ -644,11 +656,30 @@ export function ReviewedLesson({
                   ? page.lines.map(recordingLine)
                   : page.titleAudio
               const playing = lines?.some((x) => x.id === speech.playingId)
+              const pairedReading =
+                /^B[12]\./.test(code) &&
+                page.kind === 'source' &&
+                page.presentation === 'article' &&
+                Boolean(page.questions?.length)
+              const Page = pairedReading ? ArticleReadingSlide : SlidePage
               return {
                 id: page.id,
                 label: `${page.eyebrow} · ${page.title}`,
                 content: (
-                  <SlidePage
+                  <Page
+                    {...(pairedReading
+                      ? { readingActive: pageId === page.id }
+                      : {
+                          compactReference: {
+                            label:
+                              page.kind === 'dialogue'
+                                ? 'Dialogue'
+                                : page.kind === 'video'
+                                  ? 'Video'
+                                  : 'Text',
+                            active: pageId === page.id,
+                          },
+                        })}
                     layout={page.kind === 'homework' ? 'split' : 'stacked'}
                     title={page.title}
                     questions={
@@ -754,7 +785,7 @@ export function ReviewedLesson({
                           : undefined
                       }
                     />
-                  </SlidePage>
+                  </Page>
                 ),
               }
             })

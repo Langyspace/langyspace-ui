@@ -3,18 +3,21 @@ import { theme } from '../../foundations/theme/theme'
 import { alpha } from '../../foundations/theme/alpha'
 import { Pressable } from '../Pressable'
 import { FlashcardFrame } from './FlashcardFrame'
-import { MessageBubble } from '../Message/MessageBubble'
 import { flashcardWordLayout } from '../../internal/flashcardWordLayout'
 
 export const PromptZone = styled.div`
   ${flashcardWordLayout}
-  text-align: left;
+  justify-content: safe center;
+  gap: ${theme.spacing[3]};
 `
-export const PromptBubble = styled(MessageBubble)`
-  justify-content: center;
-  > div {
-    max-width: 100%;
-  }
+export const PromptText = styled.p`
+  margin: 0;
+  color: var(--fc-ink);
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+  font-size: ${theme.typography.fontSize.xl};
+  font-weight: ${theme.typography.fontWeight.semibold};
+  line-height: ${theme.typography.lineHeight.snug};
 `
 
 export const Root = styled(FlashcardFrame).withConfig({

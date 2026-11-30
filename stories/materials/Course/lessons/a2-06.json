@@ -200,116 +200,6 @@
       "dialogueGroup": "a2-06.model"
     },
     {
-      "id": "s_choice_back",
-      "kind": "image-choice",
-      "choiceGroup": "a2-06.classroom",
-      "title": "Describe where it hurts",
-      "instruction": "You’re a fictional patient. Say where it hurts, then swap roles with the receptionist",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-06-choice-back",
-        "alt": "A person touches their lower back."
-      },
-      "options": ["My lower back hurts.", "My head hurts.", "My ankle hurts."],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_since",
-      "kind": "image-choice",
-      "choiceGroup": "a2-06.classroom",
-      "title": "Say when it started",
-      "instruction": "You’re asked when the pain started. Give a time, then take the receptionist’s role",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-06-choice-since",
-        "alt": "Someone speaks to a receptionist and points at an empty planner."
-      },
-      "options": [
-        "It feels worse when I walk.",
-        "It started yesterday afternoon.",
-        "The appointment is tomorrow."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_movement",
-      "kind": "image-choice",
-      "choiceGroup": "a2-06.classroom",
-      "title": "Describe what makes it worse",
-      "instruction": "Say what makes the fictional symptom worse. Then ask one more question about it",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-06-choice-movement",
-        "alt": "A person pauses halfway up a short staircase."
-      },
-      "options": [
-        "It started two days ago.",
-        "I take the stairs every day.",
-        "It hurts more when I go upstairs."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_book",
-      "kind": "image-choice",
-      "choiceGroup": "a2-06.classroom",
-      "title": "Ask for an appointment",
-      "instruction": "You want an appointment this afternoon. Make a request, then answer as reception",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-06-choice-book",
-        "alt": "Someone calls while looking at a free slot on their calendar."
-      },
-      "options": [
-        "Do you have an appointment this afternoon?",
-        "What time did I leave yesterday?",
-        "Can you call my friend instead?"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_time",
-      "kind": "image-choice",
-      "choiceGroup": "a2-06.classroom",
-      "title": "Check the appointment details",
-      "instruction": "You heard “tomorrow at ten”. Repeat it to confirm, then have your teacher change the time",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-06-choice-time",
-        "alt": "A receptionist shows a calendar slot to a patient."
-      },
-      "options": [
-        "How long does it hurt?",
-        "So that’s tomorrow at ten, right?",
-        "Can I come in yesterday?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_alternate",
-      "kind": "image-choice",
-      "choiceGroup": "a2-06.classroom",
-      "title": "Ask for a new time",
-      "instruction": "Your teacher offers 2 p.m. and you have work. Decline and ask for another time",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "a2-06-choice-alternate",
-        "alt": "Someone on a call looks at a busy schedule."
-      },
-      "options": [
-        "Yes, I’m free at two.",
-        "Can I pay for yesterday?",
-        "Two doesn’t work for me. Is there a later time?"
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": "s_dialogue2",
       "kind": "dialogue",
       "title": "Practise the conversation",
@@ -369,6 +259,44 @@
       "dialogueGroup": "a2-06.model"
     },
     {
+      "id": "s_choice_back",
+      "kind": "image-choice",
+      "choiceGroup": "a2-06.classroom",
+      "title": "Describe where it hurts",
+      "instruction": "You’re a fictional patient. Say where it hurts, then swap roles with the receptionist",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-06-choice-back",
+        "alt": "A person touches their lower back."
+      },
+      "options": [
+        "My lower back hurts.",
+        "My head hurts.",
+        "My ankle hurts."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_since",
+      "kind": "image-choice",
+      "choiceGroup": "a2-06.classroom",
+      "title": "Say when it started",
+      "instruction": "You’re asked when the pain started. Give a time, then take the receptionist’s role",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-06-choice-since",
+        "alt": "Someone speaks to a receptionist and points at an empty planner."
+      },
+      "options": [
+        "It feels worse when I walk.",
+        "It started yesterday afternoon.",
+        "The appointment is tomorrow."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_personal",
       "kind": "questions",
       "title": "Describe your symptoms",
@@ -399,6 +327,44 @@
         }
       ],
       "questionPurpose": "conversation"
+    },
+    {
+      "id": "s_choice_movement",
+      "kind": "image-choice",
+      "choiceGroup": "a2-06.classroom",
+      "title": "Describe what makes it worse",
+      "instruction": "Say what makes the fictional symptom worse. Then ask one more question about it",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-06-choice-movement",
+        "alt": "A person pauses halfway up a short staircase."
+      },
+      "options": [
+        "It started two days ago.",
+        "I take the stairs every day.",
+        "It hurts more when I go upstairs."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_choice_book",
+      "kind": "image-choice",
+      "choiceGroup": "a2-06.classroom",
+      "title": "Ask for an appointment",
+      "instruction": "You want an appointment this afternoon. Make a request, then answer as reception",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-06-choice-book",
+        "alt": "Someone calls while looking at a free slot on their calendar."
+      },
+      "options": [
+        "Do you have an appointment this afternoon?",
+        "What time did I leave yesterday?",
+        "Can you call my friend instead?"
+      ],
+      "correctIndex": 0
     },
     {
       "id": "s_mission",
@@ -452,6 +418,44 @@
       "instruction": "Check the updated appointment. Use the message to update your response and agree on the next step",
       "minutes": 3,
       "eyebrow": "Your turn"
+    },
+    {
+      "id": "s_choice_time",
+      "kind": "image-choice",
+      "choiceGroup": "a2-06.classroom",
+      "title": "Check the appointment details",
+      "instruction": "You heard “tomorrow at ten”. Repeat it to confirm, then have your teacher change the time",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-06-choice-time",
+        "alt": "A receptionist shows a calendar slot to a patient."
+      },
+      "options": [
+        "How long does it hurt?",
+        "So that’s tomorrow at ten, right?",
+        "Can I come in yesterday?"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_alternate",
+      "kind": "image-choice",
+      "choiceGroup": "a2-06.classroom",
+      "title": "Ask for a new time",
+      "instruction": "Your teacher offers 2 p.m. and you have work. Decline and ask for another time",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "a2-06-choice-alternate",
+        "alt": "Someone on a call looks at a busy schedule."
+      },
+      "options": [
+        "Yes, I’m free at two.",
+        "Can I pay for yesterday?",
+        "Two doesn’t work for me. Is there a later time?"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

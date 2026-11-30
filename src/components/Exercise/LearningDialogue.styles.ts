@@ -26,7 +26,18 @@ export const DialogueLine = styled.div<{
   $side: 'start' | 'end'
   $exchangeStart?: boolean
   $fill?: boolean
+  $turn?: number
+  $continuesOnOtherSide?: boolean
 }>`
+  ${(p) =>
+    p.$turn &&
+    css`
+      --turn-row: ${p.$turn};
+      --portrait-column: ${p.$side === 'start' ? 1 : 3};
+      --portrait-rows: ${p.$continuesOnOtherSide ? 2 : 1};
+      --bubble-align: ${p.$fill ? 'stretch' : p.$side};
+      --bubble-limit: ${p.$fill ? '100%' : `calc(100% - ${theme.spacing[6]})`};
+    `}
   margin-block-start: ${(p) => (p.$exchangeStart ? theme.spacing[4] : undefined)};
   display: flex;
   flex-direction: ${(p) => (p.$side === 'start' ? 'row' : 'row-reverse')};
@@ -126,6 +137,10 @@ export const RichTranslate = styled.div`
   ${textAction}
 `
 export const Translation = styled.div`
+  [data-measuring-answers] &[hidden] {
+    display: block;
+    visibility: hidden;
+  }
   ${revealContentMotion}
   grid-column: 1;
   grid-row: 2;
@@ -157,6 +172,9 @@ export const GuidedLayer = styled.span<{
   min-width: 0;
   visibility: ${(p) => (p.$visible ? 'visible' : 'hidden')};
   pointer-events: ${(p) => (p.$visible ? 'auto' : 'none')};
+  [data-measuring-answers] & {
+    display: block;
+  }
   /* The first layer is the initial cue; only hints and answers enter on reveal. */
   &:not(:first-child) {
     ${(p) => p.$visible && revealContentMotion}
@@ -180,4 +198,39 @@ export const FooterAction = styled.div`
   margin-block-start: auto;
   padding-block-start: ${theme.spacing[3]};
   min-width: 0;
+`
+
+// Keep the two portrait gutters clear. A name can occupy the next turn's
+// unused gutter without adding its height to the gap between speech bubbles.
+export const AlternatingDialogue = styled(Dialogue)`
+  display: grid;
+  grid-template-columns: fit-content(22%) minmax(0, 1fr) fit-content(22%);
+  column-gap: ${theme.spacing[3]};
+  > ${DialogueLine} {
+    display: contents;
+    > :first-child {
+      grid-column: var(--portrait-column);
+      grid-row: var(--turn-row) / span var(--portrait-rows);
+      align-self: start;
+      justify-self: center;
+      min-width: 0;
+      max-width: 100%;
+    }
+    > ${Speech} {
+      grid-column: 2;
+      grid-row: var(--turn-row);
+      justify-self: var(--bubble-align);
+      align-self: start;
+      max-width: var(--bubble-limit);
+    }
+  }
+  > ${FooterAction} {
+    grid-column: 1 / -1;
+  }
+  @container (max-width: ${theme.breakpoints.md}) {
+    column-gap: ${theme.spacing[2]};
+    > ${DialogueLine} > ${Speech} {
+      max-width: 100%;
+    }
+  }
 `

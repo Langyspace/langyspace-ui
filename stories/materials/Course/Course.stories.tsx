@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
+import { expect, userEvent, within } from 'storybook/test'
 import { CourseLesson } from './CourseLesson'
 import goals from './course-goals81.json'
 const meta = {
@@ -38,4 +39,49 @@ export const Listening: Story = {
 export const FreeConversation: Story = {
   args: { materialKey: 'b2-12', initialPageId: 'free-conversation' },
   tags: ['visual-review'],
+}
+
+/** Open one answer, open all, then close all in the real second half of the hybrid-work dialogue. */
+export const StableQuestionReveals: Story = {
+  args: { materialKey: 'b1-12', initialPageId: 's_dialogue2' },
+  tags: ['interaction-regression', 'layout-boundary'],
+  play: async ({ canvasElement }) => {
+    const slide = await within(canvasElement).findByRole('region', {
+      name: 'Guided conversation · 2/2 · Practise the conversation',
+    })
+    const canvas = within(slide)
+    const page = canvas.getByRole('heading', {
+      name: /^Practise the conversation/,
+    })
+    await canvasElement.ownerDocument.fonts.ready
+    const toggle = canvas.queryByRole('button', {
+      name: 'Questions',
+    })
+    if (toggle) await userEvent.click(toggle)
+    const first = canvas.getByRole('button', {
+      name: /What needs to be agreed/,
+    })
+    const second = canvas.getByRole('button', {
+      name: /How many shared team days/,
+    })
+    const third = canvas.getByRole('button', { name: /What should they check/ })
+    const fit = slide.querySelector<HTMLElement>('[data-slide-fit]')!
+    const nextLayout = () =>
+      new Promise<void>((resolve) => {
+        requestAnimationFrame(() => requestAnimationFrame(() => resolve()))
+      })
+    await nextLayout()
+    const titleY = page.getBoundingClientRect().top
+    const transform = getComputedStyle(fit).transform
+    for (const button of [first, second, third, third, second, first]) {
+      const wasOpen = button.getAttribute('aria-expanded') === 'true'
+      await userEvent.click(button)
+      await nextLayout()
+      await expect(button).toHaveAttribute('aria-expanded', String(!wasOpen))
+      await expect(getComputedStyle(fit).transform).toBe(transform)
+      await expect(
+        Math.abs(page.getBoundingClientRect().top - titleY),
+      ).toBeLessThan(1)
+    }
+  },
 }

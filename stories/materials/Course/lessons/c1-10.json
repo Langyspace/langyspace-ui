@@ -287,120 +287,6 @@
       "dialogueGroup": "c1-10.model"
     },
     {
-      "id": "s_choice_opening",
-      "kind": "image-choice",
-      "choiceGroup": "c1-10.classroom",
-      "title": "Match the opening to the recipient",
-      "instruction": "Tell a customer what changed and on which day. Then give an opening you’d use with a colleague",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-10-choice-opening",
-        "alt": "An adult starts an email at a desk."
-      },
-      "options": [
-        "Just thought I’d mention we’ve changed something about your booking.",
-        "I’m writing to let you know that your appointment has moved to Friday.",
-        "Your attendance is a major issue and you need to sort it out."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_ask",
-      "kind": "image-choice",
-      "choiceGroup": "c1-10.classroom",
-      "title": "Make the recipient’s action clear",
-      "instruction": "The booking needs confirmation by Thursday. Give one precise action, then check if a reply route is needed",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-10-choice-ask",
-        "alt": "A worker considers an appointment schedule on paper."
-      },
-      "options": [
-        "Please confirm by Thursday whether the new time works for you.",
-        "Please deal with this as soon as possible.",
-        "I wanted to mention that the dates have changed."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_tone",
-      "kind": "image-choice",
-      "choiceGroup": "c1-10.classroom",
-      "title": "Apologise without inventing a cause",
-      "instruction": "The reason is unclear and you can offer choices. Write the next line",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-10-choice-tone",
-        "alt": "A guest receives a call about a change."
-      },
-      "options": [
-        "I’m sorry for the change. I can offer another time if Friday doesn’t work.",
-        "We didn’t do anything wrong so there’s no point explaining.",
-        "We moved it because another customer was more important."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_facts",
-      "kind": "image-choice",
-      "choiceGroup": "c1-10.classroom",
-      "title": "Shorten a message without dropping the facts",
-      "instruction": "Preserve the new day, time and reply deadline. Give a concise update, then adapt the greeting",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-10-choice-facts",
-        "alt": "Two coworkers compare long and short notes."
-      },
-      "options": [
-        "Thursday at ten might still be possible.",
-        "Your appointment changed. Please reply when you can.",
-        "The appointment is now Friday at ten. Please confirm by Thursday."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_formality",
-      "kind": "image-choice",
-      "choiceGroup": "c1-10.classroom",
-      "title": "Choose suitable warmth for an internal note",
-      "instruction": "You know the colleague well and still need a clear reply. State the change naturally",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-10-choice-formality",
-        "alt": "A colleague sends a message in a team space."
-      },
-      "options": [
-        "To whom it may concern, I hereby inform you of an unspecified amendment.",
-        "Quick update: the meeting is now at ten on Friday. Can you still join?",
-        "Hey. It’s changed. Work it out."
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_choice_clarify",
-      "kind": "image-choice",
-      "choiceGroup": "c1-10.classroom",
-      "title": "Follow up when a reply is partial",
-      "instruction": "The recipient confirmed Friday but didn’t pick ten or eleven. Ask only for what’s missing",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "c1-10-choice-clarify",
-        "alt": "A person reads a reply while checking a clock."
-      },
-      "options": [
-        "Thanks for confirming everything.",
-        "I’ll assume either time is fine.",
-        "Thanks. Could you confirm whether ten or eleven works better for you?"
-      ],
-      "correctIndex": 2
-    },
-    {
       "id": "s_dialogue3",
       "kind": "dialogue",
       "title": "Practise the conversation",
@@ -460,12 +346,88 @@
       "dialogueGroup": "c1-10.model"
     },
     {
+      "id": "s_choice_opening",
+      "kind": "image-choice",
+      "choiceGroup": "c1-10.classroom",
+      "title": "Match the opening to the recipient",
+      "instruction": "Tell a customer what changed and on which day. Then give an opening you’d use with a colleague",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-10-choice-opening",
+        "alt": "An adult starts an email at a desk."
+      },
+      "options": [
+        "Just thought I’d mention we’ve changed something about your booking.",
+        "I’m writing to let you know that your appointment has moved to Friday.",
+        "Your attendance is a major issue and you need to sort it out."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_ask",
+      "kind": "image-choice",
+      "choiceGroup": "c1-10.classroom",
+      "title": "Make the recipient’s action clear",
+      "instruction": "The booking needs confirmation by Thursday. Give one precise action, then check if a reply route is needed",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-10-choice-ask",
+        "alt": "A worker considers an appointment schedule on paper."
+      },
+      "options": [
+        "Please confirm by Thursday whether the new time works for you.",
+        "Please deal with this as soon as possible.",
+        "I wanted to mention that the dates have changed."
+      ],
+      "correctIndex": 0
+    },
+    {
       "id": "s_personal",
       "kind": "activity",
       "title": "Adapt the message to its reader",
       "instruction": "Your teacher plays two recipients. Give each the same event update, then check what reply you need",
       "minutes": 2,
       "eyebrow": "Discuss the situation"
+    },
+    {
+      "id": "s_choice_tone",
+      "kind": "image-choice",
+      "choiceGroup": "c1-10.classroom",
+      "title": "Apologise without inventing a cause",
+      "instruction": "The reason is unclear and you can offer choices. Write the next line",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-10-choice-tone",
+        "alt": "A guest receives a call about a change."
+      },
+      "options": [
+        "I’m sorry for the change. I can offer another time if Friday doesn’t work.",
+        "We didn’t do anything wrong so there’s no point explaining.",
+        "We moved it because another customer was more important."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_choice_facts",
+      "kind": "image-choice",
+      "choiceGroup": "c1-10.classroom",
+      "title": "Shorten a message without dropping the facts",
+      "instruction": "Preserve the new day, time and reply deadline. Give a concise update, then adapt the greeting",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-10-choice-facts",
+        "alt": "Two coworkers compare long and short notes."
+      },
+      "options": [
+        "Thursday at ten might still be possible.",
+        "Your appointment changed. Please reply when you can.",
+        "The appointment is now Friday at ten. Please confirm by Thursday."
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_mission",
@@ -519,6 +481,44 @@
       "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
       "minutes": 4,
       "eyebrow": "Reading comprehension"
+    },
+    {
+      "id": "s_choice_formality",
+      "kind": "image-choice",
+      "choiceGroup": "c1-10.classroom",
+      "title": "Choose suitable warmth for an internal note",
+      "instruction": "You know the colleague well and still need a clear reply. State the change naturally",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-10-choice-formality",
+        "alt": "A colleague sends a message in a team space."
+      },
+      "options": [
+        "To whom it may concern, I hereby inform you of an unspecified amendment.",
+        "Quick update: the meeting is now at ten on Friday. Can you still join?",
+        "Hey. It’s changed. Work it out."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_choice_clarify",
+      "kind": "image-choice",
+      "choiceGroup": "c1-10.classroom",
+      "title": "Follow up when a reply is partial",
+      "instruction": "The recipient confirmed Friday but didn’t pick ten or eleven. Ask only for what’s missing",
+      "minutes": 0.5,
+      "eyebrow": "Speaking practice",
+      "image": {
+        "src": "c1-10-choice-clarify",
+        "alt": "A person reads a reply while checking a clock."
+      },
+      "options": [
+        "Thanks for confirming everything.",
+        "I’ll assume either time is fine.",
+        "Thanks. Could you confirm whether ten or eleven works better for you?"
+      ],
+      "correctIndex": 2
     },
     {
       "id": "s_video102",

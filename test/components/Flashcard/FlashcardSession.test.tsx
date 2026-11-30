@@ -64,6 +64,31 @@ it('keeps the target and phonetic out of an authored retrieval cue until reveal'
   expect(screen.getByText('acordar')).toBeVisible()
 })
 
+it('pairs reviewed art with a cue and keeps text and audio if the picture fails', () => {
+  const play = vi.fn()
+  const card = {
+    ...base.card!,
+    frontPrompt: 'My phone is at 1%. It is about to ___.',
+    imageSupportsPrompt: true,
+  }
+  const view = render(
+    <FlashcardSession
+      {...base}
+      card={card}
+      audio={{ label: 'Listen', onFrontPlay: play, onBackPlay: vi.fn() }}
+    />,
+  )
+  expect(screen.getByText(card.frontPrompt)).toBeVisible()
+  const picture = view.container.querySelector('img')
+  expect(picture).toHaveAttribute('src', card.image!.src)
+  fireEvent.error(picture!)
+  expect(view.container.querySelector('img')).toBeNull()
+  expect(screen.queryByText('💬')).not.toBeInTheDocument()
+  expect(screen.getByText(card.frontPrompt)).toBeVisible()
+  fireEvent.click(screen.getByRole('button', { name: 'Listen' }))
+  expect(play).toHaveBeenCalledOnce()
+})
+
 it('delegates audio, flip, exit and rating without scheduling or duplicating calls', () => {
   const onFlip = vi.fn(),
     onRate = vi.fn(),

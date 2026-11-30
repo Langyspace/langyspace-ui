@@ -1,4 +1,6 @@
 import { useId, useRef, useState } from 'react'
+import { CompactQuestionView } from '../Slide/CompactQuestionView'
+import { useQuestionView } from '../Slide/useQuestionView'
 import { Avatar } from '../Avatar/Avatar'
 import { MessagePhoneFrame } from '../Device/MessagePhoneFrame'
 import { Button } from '../Button/Button'
@@ -34,6 +36,8 @@ function VoiceMessageContent({
   ...props
 }: VoiceMessageExerciseProps) {
   const [followUpStarted, setFollowUpStarted] = useState(false)
+  const panels = useQuestionView(active)
+  const hasQuestions = Boolean(questions.length || footer)
   const id = useId()
   const conversationRef = useRef<HTMLDivElement>(null)
   const media = useVoiceMessageAudio(active)
@@ -89,10 +93,13 @@ function VoiceMessageContent({
       data-listens={media.playCount}
     >
       <Styled.Layout
+        data-question-view={hasQuestions ? panels.view : undefined}
         $balanced={layout === 'balanced'}
         $alignment={columnAlignment}
       >
+        {hasQuestions && <CompactQuestionView {...panels} reference="Audio" />}
         <MessagePhoneFrame
+          data-reference-panel=""
           aria-label={undefined}
           contact={
             <Avatar
@@ -208,6 +215,7 @@ function VoiceMessageContent({
           ))}
         </MessagePhoneFrame>
         <Styled.Side
+          data-question-panel=""
           $stretch={columnAlignment === 'stretch'}
           role="group"
           aria-label={labels.questions}

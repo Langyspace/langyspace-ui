@@ -204,7 +204,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "My mum's mum is my ___."
+        "frontPrompt": "My mum's mum is my ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "grandfather",
@@ -223,7 +224,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "My dad's dad is my ___."
+        "frontPrompt": "My dad's dad is my ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "aunt",

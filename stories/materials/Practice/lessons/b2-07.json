@@ -160,7 +160,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/a60e5c87f9bead00c79428bca31843f649d54105f5d944b193eead4e9836a894/image.webp",
         "audioId": "course-b1-09-report.front",
         "backAudioId": "course-b1-09-report.back",
-        "frontPrompt": "Please write down what happened and send the details to the police in ___."
+        "frontPrompt": "Please write down what happened and send the details to the police in ___.",
+        "imageSupportsPrompt": true
       },
       {
         "example": "Can you confirm the meeting time?",

@@ -7,19 +7,36 @@ import { regularVocabularyMaxWidth } from '../../foundations/layout/vocabularyGr
 /** Shared by the scene grid and an introduction aligned to that same grid. */
 export { regularVocabularyMaxWidth } from '../../foundations/layout/vocabularyGrid'
 
+// Two tracks per card let an incomplete row start on a half-column.
+function centeredRows(columns: number, count: number) {
+  const remainder = count % columns
+  return css`
+    grid-template-columns: repeat(${2 * columns}, minmax(0, 1fr));
+    > * {
+      grid-column: auto / span 2;
+    }
+    ${
+      remainder > 0 &&
+      css`
+        > :where(:nth-last-child(${remainder})) {
+          grid-column-start: ${columns - remainder + 1};
+        }
+      `
+    }
+  `
+}
+
 export const Vocabulary = styled.div.withConfig({
   componentId: 'lsui-sc-vocabulary-grid',
 })<{
+  $count: number
   $columns?: 2 | 3 | 4
   $native?: boolean
   $regularScene?: boolean
   $reference?: boolean
 }>`
   display: grid;
-  grid-template-columns: repeat(
-    ${(p) => (p.$reference ? 7 : (p.$columns ?? 3))},
-    minmax(0, 1fr)
-  );
+  ${(p) => centeredRows(p.$reference ? 7 : (p.$columns ?? 3), p.$count)}
   gap: ${(p) => (p.$reference ? theme.spacing[2] : theme.spacing[3])};
   ${(p) =>
     p.$regularScene
@@ -30,10 +47,7 @@ export const Vocabulary = styled.div.withConfig({
         `
       : undefined}
   @container (max-width: ${theme.breakpoints.sm}) {
-    grid-template-columns: repeat(
-      ${(p) => (p.$reference ? 4 : p.$native || p.$columns === 4 ? 2 : (p.$columns ?? 2))},
-      minmax(0, 1fr)
-    );
+    ${(p) => centeredRows(p.$reference ? 4 : p.$native || p.$columns === 4 ? 2 : (p.$columns ?? 2), p.$count)}
   }
 `
 export const Word = styled(Pressable)<{
@@ -219,7 +233,9 @@ export const WordLabel = styled.span<{
     color: ${theme.colors.palette.extended.ink};
   }
   small {
-    display: none;
+    display: block;
+    font-size: ${theme.typography.fontSize.xs};
+    line-height: ${theme.typography.lineHeight.snug};
   }
   @media (max-width: 600px) {
     b {

@@ -52,7 +52,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/bdcfe2bf21927abb40ccc81365b53f1a78f1cf7f5b64999faaad2ed13399b344/image.webp",
         "audioId": "course-b1-11-speech.front",
         "backAudioId": "course-b1-11-speech.back",
-        "frontPrompt": "The host stands up and says a few words to everyone. He gives ___."
+        "frontPrompt": "The host stands up and says a few words to everyone. He gives ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-11-dance-floor",
@@ -64,7 +65,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/73973e6a5a9ccb109f32c4fad8acdc9bb083ff00fcba5a8f7f50fcdb6105eb1b/image.webp",
         "audioId": "course-b1-11-dance-floor.front",
         "backAudioId": "course-b1-11-dance-floor.back",
-        "frontPrompt": "This area is where people stand up and move to the music. It's ___."
+        "frontPrompt": "This area is where people stand up and move to the music. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-11-celebration",

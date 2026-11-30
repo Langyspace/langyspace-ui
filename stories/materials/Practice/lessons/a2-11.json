@@ -16,7 +16,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/b5833e6452b4d26b0dcf19d7e031abb94fe366c61af76bb375018e250106bb45/image.webp",
         "audioId": "course-a2-11-hike.front",
         "backAudioId": "course-a2-11-hike.back",
-        "frontPrompt": "A long walk in the countryside is ___."
+        "frontPrompt": "A long walk in the countryside is ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a2-11-trail",
@@ -39,7 +40,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/210bc558bbcc5d2024f8aa293373ec3a463dedd82d4ba7c7f07491ecb69d994a/image.webp",
         "audioId": "course-a2-11-museum.front",
         "backAudioId": "course-a2-11-museum.back",
-        "frontPrompt": "We can see old objects and art here. Let's visit ___."
+        "frontPrompt": "We can see old objects and art here. Let's visit ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a2-11-raincoat",
@@ -93,7 +95,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "There is heavy rain, thunder and strong wind. There's ___."
+        "frontPrompt": "There is heavy rain, thunder and strong wind. There's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "sunny",
@@ -124,7 +127,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "The sky is full of clouds. It's ___ today."
+        "frontPrompt": "The sky is full of clouds. It's ___ today.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "windy",
@@ -143,7 +147,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "Hold on to your hat! It's very ___ today."
+        "frontPrompt": "Hold on to your hat! It's very ___ today.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "an umbrella",
@@ -155,7 +160,8 @@
         "backAudioId": "flashcard124-an-umbrella.back",
         "visualLabel": "an umbrella",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/c9a3807987a15b65f82d65cf552c2bd0f98dfd6f9317bbc12edf5a21c5a73149/image.webp",
-        "frontPrompt": "It's raining. I'll take ___ to keep the rain off me."
+        "frontPrompt": "It's raining. I'll take ___ to keep the rain off me.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a shelter",
@@ -174,7 +180,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "We need a covered place to wait out the rain. Let's find ___."
+        "frontPrompt": "We need a covered place to wait out the rain. Let's find ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "cancel",
@@ -236,7 +243,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "It hasn't rained. The path isn't wet; it's ___."
+        "frontPrompt": "It hasn't rained. The path isn't wet; it's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course124-a204-v81-5",
@@ -281,7 +289,8 @@
         "imageSrc": "/flashcards-transparent/a2/travel/ticket/image.webp",
         "audioId": "deck-a2-travel-ticket.front",
         "backAudioId": "deck-a2-travel-ticket.front",
-        "frontPrompt": "I pay for my trip and buy a ___."
+        "frontPrompt": "I pay for my trip and buy a ___.",
+        "imageSupportsPrompt": true
       }
     ]
   },

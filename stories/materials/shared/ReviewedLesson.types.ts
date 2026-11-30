@@ -82,6 +82,14 @@ export type ReviewedPage = PageBase &
       }
     | {
         kind: 'grammar'
+        /** Comparison pictures share a single authored atlas. */
+        image?: Pick<PictureImageProps, 'src' | 'alt'>
+        examples?: readonly {
+          id: string
+          caption: string
+          alt: string
+          region: NonNullable<PictureImageProps['region']>
+        }[]
         layout?: GrammarTableProps['layout']
         rows: GrammarTableProps['rows']
         columns?: GrammarTableProps['columns']

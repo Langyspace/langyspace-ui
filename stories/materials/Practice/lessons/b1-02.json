@@ -38,7 +38,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/80888edac3543e0259932374f7a3a56fbf3cac180d526795b498d066eac872a3/image.webp",
         "audioId": "course-b1-02-corner-shop.front",
         "backAudioId": "course-b1-02-corner-shop.back",
-        "frontPrompt": "I just need milk. I'll get it at ___ near my house."
+        "frontPrompt": "I just need milk. I'll get it at ___ near my house.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-02-square",
@@ -50,7 +51,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/71a6197a31daaf8648c65d8c25bd2c7e5894c9192d7f7790a1719e5fb5c0f39b/image.webp",
         "audioId": "course-b1-02-square.front",
         "backAudioId": "course-b1-02-square.back",
-        "frontPrompt": "People meet in this open public space between buildings. It's ___."
+        "frontPrompt": "People meet in this open public space between buildings. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-b1-02-factory",
@@ -103,7 +105,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "I can borrow books here for free. It's ___."
+        "frontPrompt": "I can borrow books here for free. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a post office",
@@ -122,7 +125,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "Where can I buy stamps and send a parcel? At ___."
+        "frontPrompt": "Where can I buy stamps and send a parcel? At ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a town hall",
@@ -183,7 +187,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "Drivers stop at red and go at green. They watch the ___."
+        "frontPrompt": "Drivers stop at red and go at green. They watch the ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a crossroads",
@@ -202,7 +207,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "Two roads meet here. We have reached ___."
+        "frontPrompt": "Two roads meet here. We have reached ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a park",
@@ -214,7 +220,8 @@
         "backAudioId": "flashcard124-a-park.back",
         "visualLabel": "a park",
         "imageSrc": "/flashcards-transparent/course-practice/homework-media131/0a6e19094b74a781de5610f97a4196090638fb07211e957935775fc2f20d5b76/image.webp",
-        "frontPrompt": "A public green place to walk, sit on the grass and relax. It's ___."
+        "frontPrompt": "A public green place to walk, sit on the grass and relax. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a swimming pool",
@@ -233,7 +240,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "People can swim in this large artificial area of water. It's ___."
+        "frontPrompt": "People can swim in this large artificial area of water. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a shopping center",
@@ -252,7 +260,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "There are many different shops inside one complex. It's ___."
+        "frontPrompt": "There are many different shops inside one complex. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a supermarket",
@@ -271,7 +280,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "I can buy food and household products in this large shop. It's ___."
+        "frontPrompt": "I can buy food and household products in this large shop. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a warehouse",
@@ -290,7 +300,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "Goods are stored here before going to shops. It's ___."
+        "frontPrompt": "Goods are stored here before going to shops. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "green space",
@@ -302,7 +313,8 @@
         "backAudioId": "flashcard124-green-space.back",
         "visualLabel": "green space",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene161/ebeb1dae27e6450609adab5cdf32ca0b3eb3dbe4c168bd6496018d5dffb0ada9/image.webp",
-        "frontPrompt": "This part of the city has grass and trees rather than buildings. It's ___."
+        "frontPrompt": "This part of the city has grass and trees rather than buildings. It's ___.",
+        "imageSupportsPrompt": true
       }
     ]
   },

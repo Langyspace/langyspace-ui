@@ -15712,10 +15712,10 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "DOiWoPxi5CLk8mJ9IyIJ",
-      "synthesisInput": "the queue",
+      "requestId": "Ling6HsJQGWsr0ZZEWOp",
+      "synthesisInput": "The queue.",
       "requestBody": {
-        "text": "the queue",
+        "text": "The queue.",
         "model_id": "eleven_multilingual_v2",
         "voice_settings": {
           "stability": 0.5,
@@ -15725,16 +15725,16 @@
           "speed": 0.92
         }
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset",
       "providerHeaders": {
-        "request-id": "DOiWoPxi5CLk8mJ9IyIJ",
+        "request-id": "Ling6HsJQGWsr0ZZEWOp",
         "character-cost": "4",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "7db15e349215ddb7e3844874d2f2d94d227f37044bfb206fab46434b900bbea0",
-      "bytes": 33061,
-      "durationSeconds": 1.996916
+      "sha256": "787bfe8218d91f8be4f159984c7bbd0505e71568eb2c38d6b961f768dbe38902",
+      "bytes": 21776,
+      "durationSeconds": 1.300317
     },
     {
       "material": "Course",
@@ -17770,10 +17770,10 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "OBhd9lpZz0Y2ZJ4DoQ6m",
-      "synthesisInput": "Yes. He said he'd come on Thursday at ten.",
+      "requestId": "Ml9srryfnSdt3Xqm1DQB",
+      "synthesisInput": "Yes, he said he’d come on Thursday at ten.",
       "requestBody": {
-        "text": "Yes. He said he'd come on Thursday at ten.",
+        "text": "Yes, he said he’d come on Thursday at ten.",
         "model_id": "eleven_multilingual_v2",
         "voice_settings": {
           "stability": 0.5,
@@ -17781,18 +17781,42 @@
           "style": 0.1,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 782415,
+        "previous_text": "Did the repair person call about the leak?",
+        "next_text": "Friday at ten? I’ll tell the building manager."
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset_with_silence_edit",
       "providerHeaders": {
-        "request-id": "OBhd9lpZz0Y2ZJ4DoQ6m",
+        "request-id": "Ml9srryfnSdt3Xqm1DQB",
         "character-cost": "17",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "38a18265fc657d8506192e7b484e0dd2a26cb3c0b74b38a4dad9dfa2006511aa",
-      "bytes": 39749,
-      "durationSeconds": 2.414875
+      "sha256": "4f7cb4c9af3a3d1692bc267b73015469b3d2eb2cd36fb4399605089cfc688a0e",
+      "bytes": 44764,
+      "durationSeconds": 2.72,
+      "processing": {
+        "inputEncoding": "provider MP3, mono 44.1 kHz",
+        "decodedSampleRate": 44100,
+        "inputSha256": "8cfb8a84d3fb5096fe8db1e684bf69c2fc69e08156a314fed1d131fdd3ceb7d1",
+        "removedQuietIntervals": [
+          {
+            "fromSample": 29547,
+            "toSampleExclusive": 42777,
+            "durationMs": 300.0,
+            "maxRemovedSample16bit": 10
+          },
+          {
+            "fromSample": 133182,
+            "toSampleExclusive": 180224,
+            "durationMs": 1066.712,
+            "maxRemovedSample16bit": 6
+          }
+        ],
+        "speechSamplesEdited": false,
+        "outputEncoding": "MP3 44.1 kHz mono 128 kbps"
+      }
     },
     {
       "material": "Course",
@@ -21550,7 +21574,7 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "mnESyudrg7xaqEtHSQ2i",
+      "requestId": "sOLtInBnmdPerXYZahkQ",
       "synthesisInput": "Not yet. A similar bike was seen nearby, but nobody has checked the number.",
       "requestBody": {
         "text": "Not yet. A similar bike was seen nearby, but nobody has checked the number.",
@@ -21561,18 +21585,20 @@
           "style": 0.1,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 782415,
+        "previous_text": "Has anything been found yet?"
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset",
       "providerHeaders": {
-        "request-id": "mnESyudrg7xaqEtHSQ2i",
+        "request-id": "sOLtInBnmdPerXYZahkQ",
         "character-cost": "30",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "07530e13cd8faebca89d7b5cbe985c20d08f28522b51d90fd1d7f860724a69ab",
-      "bytes": 77783,
-      "durationSeconds": 4.783311
+      "sha256": "5fb6e27f946604e90e68f7560aeb05adbab53c51e4a2e6792a17be3dca8a0365",
+      "bytes": 71096,
+      "durationSeconds": 4.365351
     },
     {
       "material": "Course",
@@ -24095,7 +24121,7 @@
         "speed": 0.92
       },
       "status": "ready",
-      "requestId": "rNIqOSfSIxM7ciUwKHKg",
+      "requestId": "fE5Wd4OdKy1yBECpn9kG",
       "synthesisInput": "It could, if we agree on the office days. Otherwise we might all come in separately.",
       "requestBody": {
         "text": "It could, if we agree on the office days. Otherwise we might all come in separately.",
@@ -24106,18 +24132,20 @@
           "style": 0.1,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "previous_text": "Would a hybrid routine solve that?",
+        "seed": 634201
       },
-      "disposition": "generated_missing",
+      "disposition": "regenerated_reported_onset",
       "providerHeaders": {
-        "request-id": "rNIqOSfSIxM7ciUwKHKg",
+        "request-id": "fE5Wd4OdKy1yBECpn9kG",
         "character-cost": "34",
         "content-type": "audio/mpeg"
       },
       "httpStatus": 200,
-      "sha256": "d365cade1d7a6270b177fa066c3b1ad99d2b17f6552ebfca566d6b46c3390e8c",
-      "bytes": 79037,
-      "durationSeconds": 4.87619
+      "sha256": "cb0ea027860d2a2b6273d744ef272c64b1245a3cba81ebc7422ce9f8d588f856",
+      "bytes": 84470,
+      "durationSeconds": 5.20127
     },
     {
       "material": "Course",
@@ -52658,29 +52686,29 @@
       "provider": "elevenlabs",
       "voiceId": "Nhs7eitvQWFTQBsf0yiT",
       "requestId": null,
-      "sourceRequestIds": ["DOiWoPxi5CLk8mJ9IyIJ", "P0MZsUE8GmefkmZmaVsr"],
+      "sourceRequestIds": ["Ling6HsJQGWsr0ZZEWOp", "P0MZsUE8GmefkmZmaVsr"],
       "sources": [
         {
-          "leadingQuietFrames": 0,
+          "leadingQuietFrames": 441,
           "trailingQuietFrames": 2646,
           "trimStartFrames": 0,
-          "trimEndFrames": 5778,
-          "sourceSha256": "7db15e349215ddb7e3844874d2f2d94d227f37044bfb206fab46434b900bbea0"
+          "trimEndFrames": 12803,
+          "sourceSha256": "787bfe8218d91f8be4f159984c7bbd0505e71568eb2c38d6b961f768dbe38902"
         },
         {
-          "leadingQuietFrames": 1540,
+          "leadingQuietFrames": 2205,
           "trailingQuietFrames": 2646,
           "trimStartFrames": 0,
-          "trimEndFrames": 10774,
+          "trimEndFrames": 11651,
           "sourceSha256": "7f6660d8b046e24d5917a5cfada0b43b0dcd22c031d71be600a40f1f656afcb9"
         }
       ],
-      "insertedSilenceFrames": 11249,
+      "insertedSilenceFrames": 10584,
       "boundaryQuietMilliseconds": 350.0,
       "phonemeInteriorsModified": false,
-      "sha256": "2265d3f55af750788f794eb88370813513f07c835bea219560675f19d02adafa",
-      "bytes": 71932,
-      "durationSeconds": 4.430862
+      "sha256": "28642c604d59bea0e166f75548a3de41de50662aa04ad34552bfd0990ab2b089",
+      "bytes": 57721,
+      "durationSeconds": 3.54
     },
     {
       "material": "Course",

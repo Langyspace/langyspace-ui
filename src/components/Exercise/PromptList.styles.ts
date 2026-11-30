@@ -61,6 +61,20 @@ export const Prompt = styled.li<{ $numbered?: boolean; $compact: boolean }>`
   ${GuidanceContent}:not(:has([aria-hidden='false'])) {
     display: none;
   }
+  @container (max-width: ${theme.breakpoints.xs}) and (max-height: ${theme.viewportHeights.sm}) {
+    [data-question-panel] & {
+      padding: ${theme.spacing[1]} ${theme.spacing[2]};
+      ${PromptAnswer} {
+        margin-inline-start: 0;
+      }
+    }
+  }
+  [data-measuring-answers] & {
+    ${GuidanceContent}:not(:has([aria-hidden='false'])),
+    ${PromptAnswer}[aria-hidden='true'] {
+      display: grid;
+    }
+  }
 `
 
 export const Number = styled.span`

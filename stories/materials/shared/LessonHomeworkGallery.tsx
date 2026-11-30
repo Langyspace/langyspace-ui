@@ -4,7 +4,7 @@ import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import { Fragment } from 'react'
 import { DeviceGallery } from '../../../src/components/Device/DeviceGallery'
 import { MobileFrame } from '../../../src/components/Device/MobileFrame'
-import { FlashcardSession } from '../../../src/components/Flashcard/FlashcardSession'
+import { FlashcardSessionPreview } from '../../../src/components/Flashcard/FlashcardSessionPreview.styles'
 import { ShadowingSession } from '../../../src/components/Shadowing/ShadowingSession'
 import { ShadowingWord } from '../../../src/components/Shadowing/ShadowingWord'
 import { QuizSession } from '../../../src/components/Quiz/QuizSession'
@@ -143,7 +143,7 @@ function PreparedHomework({
   )
   const firstView =
     first.kind === 'flashcards' && card ? (
-      <FlashcardSession
+      <FlashcardSessionPreview
         aria-label={'Flashcards: ' + firstTitle}
         backAction={{ label: 'Recomeçar os flashcards', onClick: resetFirst }}
         progress={{
@@ -158,6 +158,7 @@ function PreparedHomework({
           translation: card.translation,
           example: card.example,
           frontPrompt: card.frontPrompt,
+          imageSupportsPrompt: card.imageSupportsPrompt,
           hideFrontText: true,
           symbol: /^\d+$/.test(card.visualLabel) ? card.visualLabel : undefined,
           backExample: (
@@ -201,7 +202,7 @@ function PreparedHomework({
       >
         {audio.errorId === (flipped ? card.backAudioId : card.audioId) &&
           audioError}
-      </FlashcardSession>
+      </FlashcardSessionPreview>
     ) : first.kind === 'quiz' && question ? (
       <QuizSession
         presentation="preview"
@@ -326,11 +327,7 @@ function PreparedHomework({
             content: (
               <S.Item>
                 <MobileFrame
-                  screenMode={
-                    first.kind === 'quiz'
-                      ? 'application-responsive'
-                      : 'application'
-                  }
+                  screenMode="application-responsive"
                   aria-label={
                     (first.kind === 'flashcards' ? 'Flashcards' : 'Quiz') +
                     ' — ' +

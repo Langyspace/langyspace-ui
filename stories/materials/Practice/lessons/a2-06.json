@@ -38,7 +38,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/5f9450804efe78a9830d05ae22c02f701f598dd5f9f3c8f03b7a63c52e2aef9a/image.webp",
         "audioId": "course-a2-06-fever.front",
         "backAudioId": "course-a2-06-fever.back",
-        "frontPrompt": "I feel very hot and my temperature is 39°C. I have ___."
+        "frontPrompt": "I feel very hot and my temperature is 39°C. I have ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a2-06-cough",
@@ -50,7 +51,8 @@
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/4a764da5a43df0579fe60e9266ccbd3de93a37cfb1a19d1478ebd36d5393b311/image.webp",
         "audioId": "course-a2-06-cough.front",
         "backAudioId": "course-a2-06-cough.back",
-        "frontPrompt": "I keep making a sudden sound from my throat. I have ___."
+        "frontPrompt": "I keep making a sudden sound from my throat. I have ___.",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a2-06-stomachache",
@@ -91,7 +93,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "My ear hurts. I have ___."
+        "frontPrompt": "My ear hurts. I have ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a toothache",
@@ -110,7 +113,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "My tooth hurts. I have ___."
+        "frontPrompt": "My tooth hurts. I have ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a cold",
@@ -141,7 +145,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "When I stand up, the room seems to spin. I feel ___."
+        "frontPrompt": "When I stand up, the room seems to spin. I feel ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "sick",
@@ -165,7 +170,8 @@
         "word": "tired",
         "audioId": "course-a1-01-tired.front",
         "backAudioId": "course-a1-01-tired.back",
-        "frontPrompt": "I need to sleep. I'm very ___."
+        "frontPrompt": "I need to sleep. I'm very ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "a runny nose",
@@ -184,7 +190,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "I keep needing tissues because I have ___."
+        "frontPrompt": "I keep needing tissues because I have ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "temperature",
@@ -215,7 +222,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "This tablet may help when someone is ill. It's ___."
+        "frontPrompt": "This tablet may help when someone is ill. It's ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "rest",
@@ -246,7 +254,8 @@
           "row": 1,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "I want to see the doctor at three. Can I make ___?"
+        "frontPrompt": "I want to see the doctor at three. Can I make ___?",
+        "imageSupportsPrompt": true
       },
       {
         "id": "course-a1-03-doctor",
@@ -276,7 +285,8 @@
           "row": 0,
           "sourceAspectRatio": 1.5
         },
-        "frontPrompt": "Where can I buy medicine? At ___."
+        "frontPrompt": "Where can I buy medicine? At ___.",
+        "imageSupportsPrompt": true
       },
       {
         "word": "drink water",

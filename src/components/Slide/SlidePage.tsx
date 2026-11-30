@@ -1,3 +1,5 @@
+import { CompactQuestionView } from './CompactQuestionView'
+import { useQuestionView } from './useQuestionView'
 import { SlideTitle } from './SlideTitle'
 import { SlideAudioAction } from './SlideAudioAction'
 import * as Styled from './SlidePage.styles'
@@ -11,6 +13,7 @@ export function SlidePage({
   tools,
   questions,
   questionsTitle = 'Questions',
+  compactReference,
   columnAlignment = 'start',
   lead,
   cover,
@@ -23,6 +26,7 @@ export function SlidePage({
   children,
   ...props
 }: SlidePageProps) {
+  const panels = useQuestionView(compactReference?.active)
   const contentColumns = questions ? 2 : columns
   const coverImage = cover ? (
     <Styled.Cover
@@ -79,14 +83,22 @@ export function SlidePage({
         ) : (
           introduction
         )}
-        <Styled.Body $columns={contentColumns}>
+        <Styled.Body $columns={contentColumns} data-slide-body="">
           {questions ? (
             <Styled.Conversation
               $alignment={columnAlignment}
               data-guided-conversation="true"
+              data-question-view={panels.view}
             >
-              <Styled.ConversationText>{children}</Styled.ConversationText>
+              <CompactQuestionView
+                {...panels}
+                reference={compactReference?.label ?? 'Activity'}
+              />
+              <Styled.ConversationText data-reference-panel="">
+                {children}
+              </Styled.ConversationText>
               <Styled.Questions
+                data-question-panel=""
                 aria-label={
                   typeof questionsTitle === 'string'
                     ? questionsTitle
@@ -94,7 +106,11 @@ export function SlidePage({
                 }
               >
                 {questionsTitle ? (
-                  <Styled.QuestionsTitle>
+                  <Styled.QuestionsTitle
+                    data-section-label={
+                      questionsTitle === 'Questions' ? true : undefined
+                    }
+                  >
                     {questionsTitle}
                   </Styled.QuestionsTitle>
                 ) : null}

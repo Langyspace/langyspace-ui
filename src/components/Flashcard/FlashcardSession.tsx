@@ -45,12 +45,27 @@ export function FlashcardSession({
   const imageKey = card?.image ? `${card.id}:${card.image.src}` : undefined
   const hasPrompt = card?.frontPrompt != null
   const symbol = hasPrompt ? undefined : card?.symbol
-  const showImage =
-    !hasPrompt && !symbol && card?.image && failedImage !== imageKey
+  const frontImage =
+    card?.image &&
+    (!hasPrompt || card.imageSupportsPrompt) &&
+    !symbol &&
+    failedImage !== imageKey
+      ? card.image
+      : undefined
   const visualOnly =
     !hasPrompt &&
     card?.hideFrontText &&
-    Boolean(showImage || symbol || card.emoji)
+    Boolean(frontImage || symbol || card.emoji)
+  const promptOnly = hasPrompt && !frontImage
+  const frontAudio = audio && (
+    <FlashcardAudioButton
+      placement={promptOnly ? 'term' : 'image'}
+      label={audio.label}
+      playing={audio.playing}
+      onClick={audio.onFrontPlay}
+      disabled={disabled}
+    />
+  )
   return (
     <S.Root {...props} layout="session" data-ui-flashcard-session="true">
       <S.Header>
@@ -84,53 +99,49 @@ export function FlashcardSession({
               >
                 <FlashcardFlip flipped={flipped}>
                   <FlashcardFace side="front">
-                    <FlashcardFront>
+                    <FlashcardFront data-prompt-only={promptOnly || undefined}>
                       <FlashcardFlipButton
                         ref={flipButtonRef}
                         label={labels.flip}
                         onClick={onFlip}
                         disabled={disabled}
                       />
-                      <FlashcardImagePanel
-                        data-visual-only={visualOnly || undefined}
-                        emoji={
-                          !showImage && !symbol
-                            ? (card.emoji ?? '💬')
-                            : undefined
-                        }
-                      >
-                        {symbol && <S.CardSymbol>{symbol}</S.CardSymbol>}
-                        {showImage &&
-                          (card.image!.region ? (
-                            <S.RegionPicture>
-                              <PictureImage
-                                src={card.image!.src}
-                                alt={card.image!.alt ?? ''}
-                                region={card.image!.region}
+                      {!promptOnly && (
+                        <FlashcardImagePanel
+                          data-visual-only={visualOnly || undefined}
+                          emoji={
+                            !frontImage && !symbol
+                              ? (card.emoji ?? '💬')
+                              : undefined
+                          }
+                        >
+                          {symbol && <S.CardSymbol>{symbol}</S.CardSymbol>}
+                          {frontImage &&
+                            (frontImage.region ? (
+                              <S.RegionPicture>
+                                <PictureImage
+                                  src={frontImage.src}
+                                  alt={frontImage.alt ?? ''}
+                                  region={frontImage.region}
+                                />
+                              </S.RegionPicture>
+                            ) : (
+                              <S.Picture
+                                src={frontImage.src}
+                                alt={frontImage.alt ?? ''}
+                                aria-hidden={!frontImage.alt || undefined}
+                                onError={() => {
+                                  setFailedImage(imageKey)
+                                }}
                               />
-                            </S.RegionPicture>
-                          ) : (
-                            <S.Picture
-                              src={card.image!.src}
-                              alt={card.image!.alt ?? ''}
-                              aria-hidden={!card.image!.alt || undefined}
-                              onError={() => setFailedImage(imageKey)}
-                            />
-                          ))}
-                        {audio && (
-                          <FlashcardAudioButton
-                            label={audio.label}
-                            playing={audio.playing}
-                            onClick={audio.onFrontPlay}
-                            disabled={disabled}
-                          />
-                        )}
-                      </FlashcardImagePanel>
+                            ))}
+                          {frontAudio}
+                        </FlashcardImagePanel>
+                      )}
                       {hasPrompt ? (
                         <S.PromptZone>
-                          <S.PromptBubble timestamp="">
-                            {card.frontPrompt}
-                          </S.PromptBubble>
+                          <S.PromptText>{card.frontPrompt}</S.PromptText>
+                          {promptOnly && frontAudio}
                         </S.PromptZone>
                       ) : visualOnly ? null : (
                         <FlashcardWord
