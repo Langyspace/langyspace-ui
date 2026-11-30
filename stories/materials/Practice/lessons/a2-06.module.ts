@@ -103,12 +103,12 @@ const prepared: PreparedPractice = {
     },
     {
       id: 'course-a1-01-tired.front',
-      text: 'tired. I’m tired',
+      text: 'tired',
       src: expanded124Asset10,
     },
     {
       id: 'course-a1-01-tired.back',
-      text: 'cansado(a). Estou cansado',
+      text: 'I’m tired',
       src: expanded124Asset11,
     },
     {

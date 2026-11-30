@@ -1,3 +1,4 @@
+import southAfricaConversation from '../assets/pronunciation-20261130/south-africa-conversation.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a1-01.json'
 import asset0 from '../../A101/assets/audio/R.T1.mp3'
@@ -23,6 +24,7 @@ const media = (id: string, extension: 'mp3' | 'webp') => {
 const prepared: PreparedPractice = {
   data: data as PreparedPractice['data'],
   recordings: [
+    { id: 'deck-a2-countries-south-africa.back', text: 'Where are you from? — South Africa.', src: southAfricaConversation },
     {
       id: 'a1-01.shadowing.01',
       text: 'Hi! I’m Kim. I’m from Korea.',

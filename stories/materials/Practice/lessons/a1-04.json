@@ -156,15 +156,15 @@
         "backAudioId": "deck-a1-verbs-drink.front"
       },
       {
-        "example": "I read a book.",
-        "exampleTranslation": "Eu leio um livro.",
+        "example": "I usually read a book.",
+        "exampleTranslation": "Geralmente, leio um livro.",
         "id": "deck-a1-verbs-read",
         "translation": "ler",
         "visualLabel": "R",
         "word": "read",
         "imageSrc": "/flashcards-transparent/course-practice/native-scene173/c03f5486856c993c9af0f5df36323e19de253a1b07b0ae64f77b54524909bc90/image.webp",
         "audioId": "deck-a1-verbs-read.front",
-        "backAudioId": "deck-a1-verbs-read.front"
+        "backAudioId": "deck-a1-verbs-read.back"
       },
       {
         "example": "She watches TV.",
@@ -238,12 +238,12 @@
         "id": "course-a1-04-cook-dinner",
         "word": "cook dinner",
         "translation": "preparar o jantar",
-        "example": "I cook dinner.",
-        "exampleTranslation": "Eu preparo o jantar.",
+        "example": "I usually cook dinner every evening.",
+        "exampleTranslation": "Costumo preparar o jantar todas as noites.",
         "frontPrompt": "I prepare the evening meal. I ___.",
         "visualLabel": "💬",
         "audioId": "course-a1-04-cook-dinner.front",
-        "backAudioId": "course-a1-04-cook-dinner.front"
+        "backAudioId": "course-a1-04-cook-dinner.back"
       }
     ]
   },

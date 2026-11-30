@@ -941,10 +941,6 @@
     "id": "course-a1-01-tired",
     "word": "tired",
     "edits": {
-      "backAudioId": {
-        "before": "course-a1-01-tired.back",
-        "after": "course-a1-01-tired.front"
-      },
       "frontPrompt": {
         "before": null,
         "after": "I need to sleep. I'm very ___."
