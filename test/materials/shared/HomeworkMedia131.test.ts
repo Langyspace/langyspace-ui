@@ -14,6 +14,7 @@ import baseline from '../../../docs/epics/homework-media131/exercise-content.bas
 import type { PreparedPractice } from '../../../stories/materials/Practice/Practice.types'
 import { resolvePracticeImage } from '../../../stories/materials/Practice/resolvePracticeImage'
 import additions from '../../../docs/epics/flashcard-content-20261129/additions.json'
+import reviewedQuizContent from '../../../docs/epics/quiz-editorial-complete/reviewed-homework-content.json'
 import { withPreReviewContent } from './flashcardContentReview'
 
 const modules = import.meta.glob<{ default: PreparedPractice }>(
@@ -87,6 +88,13 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
     ].includes(material.key)
     const { data, images } = practice
     const expected = (baseline as Record<string, string>)[data.key]
+    const quizUpdates: Record<string, { original: string; reviewed: string }> =
+      reviewedQuizContent.lessons
+    const reviewedQuiz = quizUpdates[data.key]
+    if (reviewedQuiz) {
+      expect(data.first.kind).toBe('quiz')
+      expect(expected).toBe(reviewedQuiz.original)
+    }
     if (expected)
       expect(
         createHash('sha256')
@@ -98,7 +106,7 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
           )
           .digest('hex'),
         data.key,
-      ).toBe(expected)
+      ).toBe(reviewedQuiz?.reviewed ?? expected)
     const cards = data.first.kind === 'flashcards' ? data.first.cards : []
     let imageCount = 0,
       visualLabelCount = 0
