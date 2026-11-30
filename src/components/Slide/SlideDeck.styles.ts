@@ -36,6 +36,12 @@ export const PageNavigation = styled.div`
   }
 `
 
+export const PageActions = styled.div`
+  display: flex;
+  align-items: center;
+  gap: ${theme.spacing[2]};
+`
+
 export const PageCount = styled.span`
   padding: ${theme.spacing[1]} ${theme.spacing[2]};
   border-radius: ${theme.radius.pill};
@@ -100,6 +106,11 @@ export const Navigation = styled.nav`
     padding-inline: max(${theme.spacing[4]}, env(safe-area-inset-left, 0px))
       max(${theme.spacing[4]}, env(safe-area-inset-right, 0px));
   }
+  @media (max-width: ${theme.breakpoints.xs}) {
+    gap: ${theme.spacing[1]};
+    padding-inline: max(${theme.spacing[1]}, env(safe-area-inset-left, 0px))
+      max(${theme.spacing[1]}, env(safe-area-inset-right, 0px));
+  }
 `
 
 export const BackButton = styled(Button)`
@@ -145,6 +156,9 @@ export const Actions = styled.div`
   justify-content: flex-end;
   gap: ${theme.spacing[2]};
   min-width: 0;
+  @media (max-width: ${theme.breakpoints.xs}) {
+    gap: ${theme.spacing[1]};
+  }
 `
 
 export const Progress = styled.progress`
@@ -233,7 +247,9 @@ export const FitContent = styled.div<{ $scale: number; $answerSpace: number }>`
   --slide-answer-space: ${(p) => p.$answerSpace}px;
   /* Short phones need enough line length before fitting questions to a single page. */
   @container (max-width: ${theme.breakpoints.xs}) and (max-height: ${theme.viewportHeights.sm}) {
-    &:has([data-question-view]) {
+    &:has([data-question-view]):not(
+        :has([data-question-view='reference'] [data-inline-video])
+      ) {
       width: 130%;
       align-self: center;
     }

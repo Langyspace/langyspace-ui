@@ -8,6 +8,7 @@ export interface VocabularyControlsProps {
     showAll: string
     hideAll: string
     reset: string
+    hideLast: string
   }>
   showInitial: boolean
   showAll?: boolean
@@ -16,4 +17,6 @@ export interface VocabularyControlsProps {
   onToggleAll?: () => void
   /** Restore the activity's hidden words/hints and stop its current playback. */
   onReset?: () => void
+  /** Undo the most recently revealed word while preserving prior answers. */
+  onHideLast?: () => void
 }

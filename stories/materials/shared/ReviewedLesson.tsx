@@ -1,3 +1,4 @@
+import { cumulativeWordControls } from './lessonState'
 import { ArticleReadingSlide } from './ArticleReadingSlide'
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
 import {
@@ -260,9 +261,15 @@ function PageContent({
         showAll={all}
         showInitial={initial}
         controls={{
-          showAll: all,
+          ...cumulativeWordControls(
+            page.items.map((item) => item.id),
+            revealed,
+            all,
+            setRevealed,
+            setAll,
+            speech.stop,
+          ),
           showInitial: initial,
-          onToggleAll: () => setAll(!all),
           onToggleInitial: () => setInitial(!initial),
           onReset: () => {
             setRevealed([])

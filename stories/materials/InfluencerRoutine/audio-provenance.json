@@ -403,26 +403,91 @@
       "provider": "elevenlabs",
       "modelId": "eleven_multilingual_v2",
       "voiceSettings": {
-        "stability": 0.5,
+        "stability": 0.76,
         "similarity_boost": 0.75,
-        "style": 0.1,
+        "style": 0,
         "use_speaker_boost": true,
         "speed": 0.92
       },
       "playbackRate": 1,
-      "synthesisInput": "get dressed. I get dressed after breakfast",
       "file": "assets/audio/V.2.2.mp3",
-      "disposition": "generated_missing",
-      "providerHeaders": {
-        "request-id": "Kai6h5HrDIB4vYsHmlh1",
-        "character-cost": "17",
-        "content-type": "audio/mpeg"
+      "sha256": "ba383b24a8b6948a8cdfd615f25329e1142bdac61a7bb0655983f5ba8fdb47c1",
+      "bytes": 45182,
+      "durationSeconds": 2.76367,
+      "replacesSha256": "43c431d508d8fc278ad59161c6e0cf8204d1e8a13be8489d8c3f52725afa3272",
+      "sampleRate": 44100,
+      "channels": 1,
+      "kind": "derived-speech",
+      "isDerived": true,
+      "requestId": null,
+      "disposition": "complete_label_and_example",
+      "derivation": {
+        "sampleRate": 44100,
+        "preRollSamples": 882,
+        "interSegmentPaddingSamples": [0],
+        "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3.",
+        "quietCutBetweenWords": {
+          "afterWords": 2,
+          "startSample": 41836,
+          "removedSamples": 26460,
+          "maxRemovedAbsoluteSample16bit": 31,
+          "originalSelectedFileSha256": "332d05e6b14c8d62123d2e20284f8244c0616ccd8e3f478b7295b29124c302cb"
+        },
+        "sources": [
+          {
+            "sha256": "6597fd5ea3dba807c8dff219763006d9c193fa5b0d63968b3bc5146a8c380b7d",
+            "requestBody": {
+              "model_id": "eleven_multilingual_v2",
+              "language_code": "en",
+              "voice_settings": {
+                "stability": 0.76,
+                "similarity_boost": 0.75,
+                "style": 0,
+                "use_speaker_boost": true,
+                "speed": 0.92
+              },
+              "seed": 723429,
+              "text": "Get dressed.",
+              "previous_text": "What do you do after breakfast?",
+              "next_text": "I get dressed after breakfast."
+            },
+            "providerHeaders": {
+              "request-id": "jSezYBZyYWk8nhvRlXSw",
+              "history-item-id": "52UHH7p7A2ivsQehKvOd",
+              "character-cost": "5",
+              "content-type": "audio/mpeg"
+            }
+          },
+          {
+            "sha256": "b3558ac4421ab2f3a358214bfd8a5ed94184d6258bd67e0350fc3862a4a6b924",
+            "requestBody": {
+              "model_id": "eleven_multilingual_v2",
+              "language_code": "en",
+              "voice_settings": {
+                "stability": 0.63,
+                "similarity_boost": 0.75,
+                "style": 0,
+                "use_speaker_boost": true,
+                "speed": 0.92
+              },
+              "seed": 537290,
+              "text": "I get dressed after breakfast."
+            },
+            "providerHeaders": {
+              "request-id": "dXJAJhGkUPhUUT2lyNKj",
+              "history-item-id": "fOgfKYwyIAAO6SHlfOdJ",
+              "character-cost": "12",
+              "content-type": "audio/mpeg"
+            }
+          }
+        ]
       },
-      "requestId": "Kai6h5HrDIB4vYsHmlh1",
-      "generationAttempts": 1,
-      "sha256": "43c431d508d8fc278ad59161c6e0cf8204d1e8a13be8489d8c3f52725afa3272",
-      "bytes": 48526,
-      "durationSeconds": 2.972154
+      "sourceRequestIds": ["jSezYBZyYWk8nhvRlXSw", "dXJAJhGkUPhUUT2lyNKj"],
+      "verification": {
+        "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+        "transcript": "Get dressed. I get dressed after breakfast",
+        "humanListeningReview": "pending"
+      }
     },
     {
       "id": "V.2.3",

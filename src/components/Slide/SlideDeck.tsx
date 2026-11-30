@@ -117,9 +117,9 @@ export function SlideDeck({
                 aria-label={feedbackSoundsLabel}
                 title={feedbackSoundsLabel}
                 aria-pressed={sound.enabled}
-                onClick={() =>
+                onClick={() => {
                   setFeedbackSoundsEnabledFromControl(!sound.enabled)
-                }
+                }}
               >
                 <svg
                   aria-hidden="true"
@@ -170,7 +170,9 @@ export function SlideDeck({
             aria-label={page.label}
             aria-roledescription="slide"
             aria-hidden={
-              navigationMode === 'pages' && pageIndex !== index ? true : undefined
+              navigationMode === 'pages' && pageIndex !== index
+                ? true
+                : undefined
             }
             inert={navigationMode === 'pages' && pageIndex !== index}
           >
@@ -187,33 +189,80 @@ export function SlideDeck({
           <Styled.PageCount aria-hidden="true">
             {index + 1}/{pages.length}
           </Styled.PageCount>
-          {pages.length > 1 ? (
-            <Styled.FirstPageButton
-              variant="neutral"
-              shape="circle"
-              size="lg"
-              aria-label={firstPageLabel}
-              title={firstPageLabel}
-              onClick={() => {
-                goToIndex(0)
-                viewportRef.current?.focus({ preventScroll: true })
-              }}
-            >
-              <svg
-                aria-hidden="true"
-                width="20"
-                height="20"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+          <Styled.PageActions>
+            {navigationMode === 'pages' &&
+              [
+                {
+                  direction: -1 as const,
+                  visible: index > 0,
+                  label: 'Página anterior',
+                  icon: 'm6 15 6-6 6 6',
+                },
+                {
+                  direction: 1 as const,
+                  visible: index < pages.length - 1,
+                  label: 'Próxima página',
+                  icon: 'm6 9 6 6 6-6',
+                },
+              ]
+                .filter((action) => action.visible)
+                .map((action) => (
+                  <Styled.FirstPageButton
+                    key={action.direction}
+                    variant="neutral"
+                    shape="circle"
+                    size="md"
+                    aria-label={action.label}
+                    title={action.label}
+                    onClick={() => {
+                      step(action.direction)
+                      viewportRef.current?.focus({ preventScroll: true })
+                    }}
+                  >
+                    <svg
+                      aria-hidden="true"
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
+                      <path d={action.icon} />
+                    </svg>
+                  </Styled.FirstPageButton>
+                ))}
+            {pages.length > 1 &&
+            (navigationMode === 'continuous' || index > 0) ? (
+              <Styled.FirstPageButton
+                variant="neutral"
+                shape="circle"
+                size="md"
+                aria-label={firstPageLabel}
+                title={firstPageLabel}
+                onClick={() => {
+                  goToIndex(0)
+                  viewportRef.current?.focus({ preventScroll: true })
+                }}
               >
-                <path d="M12 19V5m-7 7 7-7 7 7" />
-              </svg>
-            </Styled.FirstPageButton>
-          ) : null}
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M5 4h14M12 20V8m-6 6 6-6 6 6" />
+                </svg>
+              </Styled.FirstPageButton>
+            ) : null}
+          </Styled.PageActions>
         </Styled.PageNavigation>
       ) : null}
       {overlay}

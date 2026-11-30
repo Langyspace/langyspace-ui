@@ -28,12 +28,18 @@ export function useRecordedAudio(
   const [error, setError] = useState('')
   const version = useRef(0)
   const current = useRef<HTMLAudioElement | null>(null)
+  const sequencePlayer = useRef<HTMLAudioElement | null>(null)
   const pending = useRef<readonly RecordedAudioLine[] | undefined>(undefined)
   const stop = useCallback(() => {
     version.current++
     pending.current = undefined
     if (current.current) resetPreparedAudio(current.current)
     current.current = null
+    if (sequencePlayer.current) {
+      sequencePlayer.current.removeAttribute('src')
+      sequencePlayer.current.load()
+      sequencePlayer.current = null
+    }
     setPlayingId(undefined)
     setPaused(false)
     setError('')
@@ -56,8 +62,10 @@ export function useRecordedAudio(
       stop()
       pending.current = lines
       const request = version.current
+      let activeTurn = 0
       const run = (index: number) => {
         if (request !== version.current) return
+        activeTurn = index
         const line = lines[index]
         if (!line) {
           current.current = null
@@ -73,16 +81,32 @@ export function useRecordedAudio(
           return
         }
         if (current.current) resetPreparedAudio(current.current)
-        const audio = preparedAudio(src)
+        // Some browsers grant gesture playback to an individual element. Keep that
+        // element for every turn, including those started asynchronously by `ended`.
+        const audio =
+          lines.length > 1
+            ? (sequencePlayer.current ??= new Audio())
+            : preparedAudio(src)
+        if (
+          audio === sequencePlayer.current &&
+          (audio.getAttribute('src') !== src || audio.error)
+        ) {
+          audio.src = src
+          audio.load()
+        }
         current.current = audio
+        const owns = () =>
+          request === version.current &&
+          activeTurn === index &&
+          current.current === audio
         const fail = () => {
-          if (request !== version.current || current.current !== audio) return
+          if (!owns()) return
           pending.current = undefined
           setPlayingId(undefined)
           setError('Audio could not play. Please try again.')
         }
         audio.onplaying = () => {
-          if (request !== version.current || current.current !== audio) return
+          if (!owns()) return
           pending.current = undefined
           setPlayingId(line.id)
           setPaused(false)
@@ -90,10 +114,11 @@ export function useRecordedAudio(
           const nextSrc = next && findRecording(next)
           if (nextSrc) preparedAudio(nextSrc)
         }
-        audio.onended = () => run(index + 1)
+        audio.onended = () => {
+          if (owns() && audio.ended !== false) run(index + 1)
+        }
         playPreparedAudio(audio, {
-          isCurrent: () =>
-            request === version.current && current.current === audio,
+          isCurrent: owns,
           onFailure: fail,
         })
       }

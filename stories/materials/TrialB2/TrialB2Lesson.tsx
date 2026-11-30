@@ -45,7 +45,7 @@ function Vocabulary({ active }: { active: boolean }) {
       <VocabularyGrid
         items={items}
         imageVariant="scene"
-        imageFit="contain"
+        imageFit="cover"
         imageAspectRatio={1}
         density="regular"
         revealVariant="tooltip"

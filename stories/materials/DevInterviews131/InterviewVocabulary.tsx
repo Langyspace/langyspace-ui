@@ -1,3 +1,4 @@
+import { cumulativeWordControls } from '../shared/lessonState'
 import { useState } from 'react'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
@@ -48,9 +49,21 @@ export function InterviewVocabulary({ active }: { active: boolean }) {
         showAll={all}
         showInitial={hints}
         controls={{
-          showAll: all,
+          ...cumulativeWordControls(
+            source.vocabulary.map((item) => item.id),
+            revealed,
+            all,
+            setRevealed,
+            showAll,
+            audio.stop,
+          ),
           showInitial: hints,
-          onToggleAll: () => showAll(!all),
+          onReset: () => {
+            setRevealed([])
+            showAll(false)
+            showHints(false)
+            audio.stop()
+          },
           onToggleInitial: () => showHints(!hints),
         }}
       />

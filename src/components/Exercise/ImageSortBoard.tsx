@@ -22,26 +22,29 @@ export function ImageSortBoard({
   ...props
 }: ImageSortBoardProps) {
   const id = useId()
-  const itemRefs = useRef(new Map<string, HTMLButtonElement>())
-  const pendingFocus = useRef<string | undefined>(undefined)
+  const itemElementsRef = useRef(new Map<string, HTMLButtonElement>())
+  const pendingFocusRef = useRef<string | undefined>(undefined)
   const [dragTarget, setDragTarget] = useState<string>()
   const selected = items.find((item) => item.id === selectedId)
   const categoryIds = new Set(categories.map((category) => category.id))
   useLayoutEffect(() => {
-    const target = pendingFocus.current
+    const target = pendingFocusRef.current
     if (target) {
-      itemRefs.current.get(target)?.focus({ preventScroll: true })
-      pendingFocus.current = undefined
+      itemElementsRef.current.get(target)?.focus({ preventScroll: true })
+      pendingFocusRef.current = undefined
     }
   }, [assignments])
   const move = (itemId: string, categoryId: string | undefined) => {
     setDragTarget(undefined)
     if (!items.some((item) => item.id === itemId)) return
-    pendingFocus.current = itemId
+    pendingFocusRef.current = itemId
     onSelect(itemId)
     onAssign(itemId, categoryId)
   }
-  const groups = [{ id: undefined, label: unassignedLabel }, ...categories]
+  const groups = [
+    { id: undefined, label: unassignedLabel, preference: undefined },
+    ...categories,
+  ]
   return (
     <S.Root
       {...props}
@@ -59,7 +62,8 @@ export function ImageSortBoard({
       ) : null}
       <S.Board>
         {groups.map((group, index) => {
-          const groupKey = group.id ?? 'pictures'
+          const groupKey =
+            group.id === undefined ? 'pictures' : `category-${group.id}`
           const groupItems = items.filter((item) =>
             group.id
               ? assignments[item.id] === group.id
@@ -67,7 +71,8 @@ export function ImageSortBoard({
           )
           return (
             <S.Column
-              key={index}
+              key={groupKey}
+              data-preference={group.preference}
               $bank={!group.id}
               $target={dragTarget === groupKey}
               aria-label={group.label}
@@ -90,13 +95,22 @@ export function ImageSortBoard({
               <S.GroupButton
                 id={`${id}-group-${index}`}
                 variant="secondary"
+                iconStart={
+                  group.preference ? (
+                    <span aria-hidden="true">
+                      {group.preference === 'positive' ? '+' : '−'}
+                    </span>
+                  ) : undefined
+                }
                 disabled={!selected}
                 aria-label={
                   selected
                     ? `Move ${selected.label} to ${group.label}`
                     : `Choose a picture for ${group.label}`
                 }
-                onClick={() => selected && move(selected.id, group.id)}
+                onClick={() => {
+                  if (selected) move(selected.id, group.id)
+                }}
               >
                 {group.label}
               </S.GroupButton>
@@ -108,8 +122,8 @@ export function ImageSortBoard({
                     aria-label={item.label}
                     aria-pressed={item.id === selectedId}
                     ref={(element) => {
-                      if (element) itemRefs.current.set(item.id, element)
-                      else itemRefs.current.delete(item.id)
+                      if (element) itemElementsRef.current.set(item.id, element)
+                      else itemElementsRef.current.delete(item.id)
                     }}
                     draggable
                     onDragStart={(event) => {
@@ -117,8 +131,12 @@ export function ImageSortBoard({
                       event.dataTransfer.setData(dragType, item.id)
                       event.dataTransfer.effectAllowed = 'move'
                     }}
-                    onDragEnd={() => setDragTarget(undefined)}
-                    onClick={() => onSelect(item.id)}
+                    onDragEnd={() => {
+                      setDragTarget(undefined)
+                    }}
+                    onClick={() => {
+                      onSelect(item.id)
+                    }}
                   >
                     <PictureImage
                       src={item.imageUrl}

@@ -83,6 +83,13 @@ export const Column = styled.section<{ $bank: boolean; $target: boolean }>`
   border-radius: ${theme.radius.xl};
   background: ${(p) => resolveSlideTheme(p).surface};
   @container (max-width: ${theme.breakpoints.md}) {
+    &[data-preference] {
+      min-height: 0;
+      padding: ${theme.spacing[2]};
+      > div {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
     grid-column: ${(p) => (p.$bank ? '1 / -1' : 'auto')};
     min-height: ${(p) => (p.$bank ? '0' : undefined)};
   }
@@ -94,6 +101,18 @@ export const GroupButton = styled(Button)`
   color: ${(p) => resolveSlideTheme(p).foreground};
   border-color: ${(p) => resolveSlideTheme(p).border};
   background: ${(p) => resolveSlideTheme(p).canvas};
+  [data-preference='negative'] &&,
+  [data-preference='negative'] &&:hover:not(:disabled) {
+    background: ${theme.semantic.status.danger.background};
+    border-color: ${theme.semantic.status.danger.foreground};
+    color: ${theme.semantic.status.danger.foreground};
+  }
+  [data-preference='positive'] &&,
+  [data-preference='positive'] &&:hover:not(:disabled) {
+    background: ${theme.semantic.status.success.background};
+    border-color: ${theme.semantic.status.success.foreground};
+    color: ${theme.semantic.status.success.foreground};
+  }
   &:disabled {
     opacity: 1;
   }
@@ -115,6 +134,11 @@ export const Picture = styled(ChoiceCard)`
   min-height: 0;
   text-align: center;
   cursor: grab;
+  [data-preference='negative'] &&[aria-pressed='true'] {
+    background: ${theme.semantic.status.danger.foreground};
+    border-color: ${theme.semantic.status.danger.foreground};
+    color: ${theme.colors.palette.white};
+  }
   img {
     display: block;
     width: 100%;

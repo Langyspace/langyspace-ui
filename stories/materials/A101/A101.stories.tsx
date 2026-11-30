@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
+import { expect, userEvent, within } from 'storybook/test'
 import fluentLicense from './assets/FLUENT-EMOJI-LICENSE.txt?raw'
 import flagsLicense from './assets/FLAG-ICONS-LICENSE.txt?raw'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
@@ -29,6 +30,26 @@ export const CompleteLesson: Story = { tags: ['visual-review'] }
 export const Greetings: Story = {
   args: { initialPageId: 's_greetings' },
   tags: ['visual-review', 'audio-review'],
+}
+export const UndoGreeting: Story = {
+  ...Greetings,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  play: async ({ canvasElement }) => {
+    const slide = within(
+      canvasElement.querySelector<HTMLElement>(
+        '[data-slide-id="s_greetings"]',
+      )!,
+    )
+    await userEvent.click(
+      slide.getByRole('button', { name: /as Ana goes to bed/ }),
+    )
+    await userEvent.click(
+      slide.getByRole('button', { name: /shaking right hands/ }),
+    )
+    await userEvent.click(slide.getByRole('button', { name: 'Hide last word' }))
+    await expect(slide.getByText('Good night!')).toBeVisible()
+    await expect(slide.queryByText('Nice to meet you!')).toBeNull()
+  },
 }
 export const Countries: Story = { args: { initialPageId: 's1' } }
 export const Feelings: Story = { args: { initialPageId: 's4' } }

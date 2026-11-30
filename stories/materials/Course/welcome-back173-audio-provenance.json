@@ -5,92 +5,80 @@
   "text": "Welcome back! Yeah, I’ve been painting all week.",
   "pages": ["s_dialogue1", "s_gap99"],
   "file": "assets/audio/B101-welcome-back173.mp3",
-  "sha256": "12798756b8e23065fdc474ab586e12ffb70f624a387fc79c4e5063bb9fb7a847",
-  "durationSeconds": 2.557234,
-  "bytes": 41838,
   "sampleRate": 44100,
   "channels": 1,
   "provider": "ElevenLabs",
   "voiceName": "Jessica",
   "voiceId": "cgSgspJ2msm6clMCkdW9",
-  "sourceRequestId": "a6o8nU05hPK2IWuHB6Nw",
-  "generatedAt": "2026-11-28T15:51:17.712959+00:00",
   "outputFormat": "mp3_44100_128",
-  "synthesis": {
-    "text": "Welcome back! Yeah, I've been painting all week.",
+  "sha256": "5f5d906068eec1ec29de3a749514eb5490aa6f344a0116f8266182a09f50eba9",
+  "bytes": 48526,
+  "durationSeconds": 2.97095,
+  "replacesSha256": "12798756b8e23065fdc474ab586e12ffb70f624a387fc79c4e5063bb9fb7a847",
+  "sourceSha256": "03575c31ca987c5aa6ceaec2e8bb946d007cd232f90e9c1e1a73b7a311ac602d",
+  "sourceRequestId": "RPQgTCDvLlgKck7Fik72",
+  "voiceSettings": {
+    "stability": 0.63,
+    "similarity_boost": 0.75,
+    "style": 0,
+    "use_speaker_boost": true,
+    "speed": 0.92
+  },
+  "synthesisInput": "Welcome back. Yeah, I've been painting all week.",
+  "requestBody": {
     "model_id": "eleven_multilingual_v2",
+    "language_code": "en",
     "voice_settings": {
-      "stability": 0.5,
+      "stability": 0.63,
       "similarity_boost": 0.75,
-      "style": 0.1,
+      "style": 0,
       "use_speaker_boost": true,
       "speed": 0.92
     },
-    "previous_text": "Hi, Ana! I'm back! Wow... your living room is blue!",
+    "seed": 537290,
+    "text": "Welcome back. Yeah, I've been painting all week.",
+    "previous_text": "Hi, Ana! I'm back! Wow… your living room is blue!",
     "next_text": "It's great! Have you finished?"
   },
-  "sourceSha256": "29aee1280b848f83dd63a74cbcabfc4bebfcee20a86d151b8ad1af70b6e163d7",
-  "replacesSha256": "b80a9f6fc00fae5c409dbcb24a3c7d723b1f6f0c25a82cc4291108bf646c1a86",
+  "requestId": "RPQgTCDvLlgKck7Fik72",
+  "providerHeaders": {
+    "request-id": "RPQgTCDvLlgKck7Fik72",
+    "history-item-id": "UdPO9HWZTfNA6Ofv4Ok6",
+    "character-cost": "19",
+    "content-type": "audio/mpeg"
+  },
+  "synthesis": {
+    "model_id": "eleven_multilingual_v2",
+    "language_code": "en",
+    "voice_settings": {
+      "stability": 0.63,
+      "similarity_boost": 0.75,
+      "style": 0,
+      "use_speaker_boost": true,
+      "speed": 0.92
+    },
+    "seed": 537290,
+    "text": "Welcome back. Yeah, I've been painting all week.",
+    "previous_text": "Hi, Ana! I'm back! Wow… your living room is blue!",
+    "next_text": "It's great! Have you finished?"
+  },
+  "generatedAt": "2026-11-30T18:24:03.129535+00:00",
   "processing": {
-    "cutFromSample": 40131,
-    "cutUntilSampleExclusive": 72765,
-    "maxRemovedSample16bit": 7,
-    "cutDurationSeconds": 0.74,
-    "processing": "Removed 740 ms of measured silence between “back” and “Yeah” from a single continuous take, then encoded to 128 kbps MP3. No gain, pitch, tempo or speech editing."
+    "sampleRate": 44100,
+    "preRollSamples": 441,
+    "interSegmentPaddingSamples": [],
+    "method": "Keep whole speech, prepend quiet to the first voiced onset when necessary, and encode to mono MP3.",
+    "quietCutBetweenWords": {
+      "afterWords": 2,
+      "startSample": 39197,
+      "removedSamples": 41454,
+      "maxRemovedAbsoluteSample16bit": 4,
+      "originalSelectedFileSha256": "5ee290abc99f60e7fc0764a3fa486cf98c3b72dec33beb4e5c62aace0cf458a2"
+    }
   },
   "verification": {
-    "transcriber": "ElevenLabs Scribe v2",
-    "languageHint": "en",
-    "promptOrKeyterms": false,
-    "independentTranscript": "Welcome back. Yeah, I've been painting all week",
-    "wordTimings": [
-      {
-        "text": "Welcome",
-        "start": 0.1,
-        "end": 0.34
-      },
-      {
-        "text": "back.",
-        "start": 0.4,
-        "end": 0.72
-      },
-      {
-        "text": "Yeah,",
-        "start": 1.16,
-        "end": 1.32
-      },
-      {
-        "text": "I've",
-        "start": 1.54,
-        "end": 1.62
-      },
-      {
-        "text": "been",
-        "start": 1.64,
-        "end": 1.74
-      },
-      {
-        "text": "painting",
-        "start": 1.8,
-        "end": 2.06
-      },
-      {
-        "text": "all",
-        "start": 2.1,
-        "end": 2.2
-      },
-      {
-        "text": "week",
-        "start": 2.26,
-        "end": 2.5
-      }
-    ],
-    "previousTranscript": "Welcome back. Yeah, I've been painting all week",
-    "audioFormat": "mono MP3 44.1 kHz, 128 kbps",
-    "integratedLoudnessLUFS": -20.4,
-    "truePeakDBTP": -2.6,
-    "originalGapAfterBackSeconds": 1.26,
-    "finalGapAfterBackSeconds": 0.44,
+    "transcriber": "ElevenLabs Scribe v2, English language hint, no supplied words or transcript",
+    "transcript": "Welcome back. Yeah, I've been painting all week",
     "humanListeningReview": "pending"
   }
 }
