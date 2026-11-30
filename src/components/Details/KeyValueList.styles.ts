@@ -1,14 +1,7 @@
-import { styled } from 'styled-components'
+import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import { alpha } from '../../foundations/theme/alpha'
-
-export const Root = styled.div.withConfig({
-  componentId: 'lsui-sc-key-value-list',
-})<{ $compact?: boolean }>`
-  display: grid;
-  gap: ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[3])};
-`
 
 export const Row = styled.div<{
   $material?: boolean
@@ -48,4 +41,49 @@ export const Value = styled.strong.withConfig({
   overflow-wrap: ${(p) => (p.$stacked ? 'anywhere' : undefined)};
   color: ${(p) => (p.$material ? resolveSlideTheme(p).foreground : 'inherit')};
   font-size: ${(p) => (p.$compact ? theme.typography.fontSize.md : theme.typography.fontSize.xl)};
+`
+
+export const Root = styled.div.withConfig({
+  componentId: 'lsui-sc-key-value-list',
+})<{ $compact?: boolean; $reference?: boolean }>`
+  display: grid;
+  gap: ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[3])};
+  ${(p) =>
+    p.$reference &&
+    css`
+      grid-template-columns: fit-content(45%) minmax(0, 1fr);
+      column-gap: ${theme.spacing[4]};
+
+      ${Row} {
+        display: grid;
+        grid-column: 1 / -1;
+        grid-template-columns: subgrid;
+        column-gap: inherit;
+        align-items: baseline;
+      }
+
+      ${Label} {
+        font-size: ${theme.typography.fontSize.lg};
+      }
+
+      ${Value} {
+        font-size: ${theme.typography.fontSize['2xl']};
+        line-height: ${theme.typography.lineHeight.snug};
+        overflow-wrap: anywhere;
+      }
+
+      @container (max-width: 16rem) {
+        grid-template-columns: minmax(0, 1fr);
+        ${Row} {
+          align-content: start;
+          row-gap: ${theme.spacing[1]};
+        }
+        ${Label} {
+          font-size: ${theme.typography.fontSize.md};
+        }
+        ${Value} {
+          font-size: ${theme.typography.fontSize.lg};
+        }
+      }
+    `}
 `

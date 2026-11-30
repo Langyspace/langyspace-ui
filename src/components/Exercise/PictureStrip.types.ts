@@ -1,4 +1,5 @@
 import type { ComponentPropsWithRef } from 'react'
+import type { KeyValueListProps } from '../Details/KeyValueList.types'
 import type { PictureRegion } from '../../internal/PictureImage.types'
 
 export interface PictureStripItem {
@@ -6,6 +7,8 @@ export interface PictureStripItem {
   src: string
   alt: string
   caption: string
+  /** Structured evidence shown alongside a comparison picture. */
+  facts?: KeyValueListProps['items']
   region?: PictureRegion
   /** Contextual image evidence, such as an official flag, over the picture. */
   imageBadge?: { src: string; alt: string }

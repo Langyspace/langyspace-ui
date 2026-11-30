@@ -1,3 +1,4 @@
+import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { LessonPracticePlan } from '../shared/LessonBookends'
 import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
 import { useEffect, useRef, useState } from 'react'
@@ -272,10 +273,9 @@ export function ContactPractice() {
       ).map((field) => (
         <FieldRoot key={field.id} label={field.label}>
           <TextInput
+            {...materialInputAttributes}
             size="md"
             type={field.id === 'phone' ? 'tel' : 'text'}
-            autoComplete="off"
-            spellCheck={false}
             value={fields[field.id]}
             onChange={(event) =>
               setFields((old) => ({ ...old, [field.id]: event.target.value }))
@@ -367,11 +367,16 @@ export function CallPractice({
       >
         <Common.Surface>
           <Common.Heading>Ana’s contact</Common.Heading>
-          <KeyValueList tone="material" density="compact" items={anaContact} />
+          <KeyValueList
+            tone="material"
+            density="compact"
+            layout="reference"
+            items={anaContact}
+          />
         </Common.Surface>
         <Common.Row>
-          <Common.Chip>Yes, that’s right</Common.Chip>
-          <Common.Chip>No, sorry. It’s …</Common.Chip>
+          <Common.SpokenPrompt>Yes, that’s right</Common.SpokenPrompt>
+          <Common.SpokenPrompt>No, sorry. It’s …</Common.SpokenPrompt>
         </Common.Row>
       </CallSimulation>
     </ThemeProvider>

@@ -66,7 +66,11 @@ export function RolePlayExercise({
             </Styled.Instructions>
           ) : null}
           {support.length ? (
-            <Common.Hint>{support.join(' · ')}</Common.Hint>
+            <Common.Row>
+              {support.map((line) => (
+                <Common.SpokenPrompt key={line}>{line}</Common.SpokenPrompt>
+              ))}
+            </Common.Row>
           ) : null}
         </Common.Stack>
       </Styled.Root>
@@ -90,7 +94,7 @@ export function RolePlayExercise({
   const supportContent = supportVisible ? (
     <Support id={id}>
       {support.map((line) => (
-        <Common.Chip key={line}>{line}</Common.Chip>
+        <Common.SpokenPrompt key={line}>{line}</Common.SpokenPrompt>
       ))}
     </Support>
   ) : null

@@ -453,19 +453,6 @@ export const ThreeColumns = styled.div`
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 `
-export const Prompts = styled.div`
-  display: flex;
-  justify-content: center;
-  gap: ${theme.spacing[2]};
-  flex-wrap: wrap;
-  b {
-    background: ${(p) => recipe(p).foreground};
-    color: ${(p) => recipe(p).canvas};
-    border-radius: ${theme.radius.pill};
-    padding: ${theme.spacing[2]} ${theme.spacing[5]};
-    font-size: ${theme.typography.fontSize.lg};
-  }
-`
 export const TalkGrid = styled(ThreeColumns)`
   @container (max-width: ${theme.breakpoints.mobileShell}) {
     grid-template-columns: repeat(2, minmax(0, 1fr));

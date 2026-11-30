@@ -12,7 +12,8 @@ export const Root = styled.section.withConfig({
   color: ${(p) => resolveSlideTheme(p).foreground};
   font-family: ${theme.typography.fontFamily.sans};
 `
-export const Figure = styled.figure`
+export const Figure = styled.figure<{ $withFacts?: boolean }>`
+  container-type: ${(p) => (p.$withFacts ? 'inline-size' : undefined)};
   display: grid;
   align-content: start;
   min-width: 0;

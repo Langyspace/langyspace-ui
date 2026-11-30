@@ -10,7 +10,7 @@ import type { GuidedScenarioProps } from './GuidedScenario.types'
 export function GuidedScenario({
   cases,
   selectionLabel,
-  factLayout = 'inline',
+  factLayout,
 }: GuidedScenarioProps) {
   const [index, setIndex] = useState(0)
   const [level, setLevel] = useState<'cue' | 'hint' | 'full'>('cue')

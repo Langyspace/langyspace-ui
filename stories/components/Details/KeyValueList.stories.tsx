@@ -68,6 +68,8 @@ export const CompactFacts: Story = {
 export const MaterialContact: Story = {
   args: {
     tone: 'material',
+    layout: 'reference',
+    density: 'compact',
     items: [
       { id: 'first', label: 'First name', value: 'Ana' },
       { id: 'last', label: 'Last name', value: 'Souza' },

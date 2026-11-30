@@ -6,7 +6,7 @@ export interface KeyValueListProps extends Omit<
 > {
   tone?: 'default' | 'material'
   density?: 'regular' | 'compact'
-  /** Stack descriptive values beneath their labels instead of squeezing them into one row. */
-  layout?: 'inline' | 'stacked'
+  /** Use stacked for long descriptions or reference for adjacent, large screen-share details. */
+  layout?: 'inline' | 'stacked' | 'reference'
   items: readonly { id: string; label: ReactNode; value: ReactNode }[]
 }
