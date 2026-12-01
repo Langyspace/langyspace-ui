@@ -73,7 +73,36 @@ try {
             ),
           ),
       )
-      const image = await picture.boundingBox()
+      const image = await picture.evaluate((img) => {
+        const { x, y, width, height } = img.getBoundingClientRect()
+        const style = globalThis.getComputedStyle(img)
+        // The visible artwork is fitted inside the content box. Its border box
+        // alone can match every option even when half of it is empty.
+        const insetWidth = [
+          'paddingLeft',
+          'paddingRight',
+          'borderLeftWidth',
+          'borderRightWidth',
+        ].reduce((sum, key) => sum + parseFloat(style[key]), 0)
+        const insetHeight = [
+          'paddingTop',
+          'paddingBottom',
+          'borderTopWidth',
+          'borderBottomWidth',
+        ].reduce((sum, key) => sum + parseFloat(style[key]), 0)
+        const contentWidth = width - (insetWidth * width) / img.offsetWidth
+        const contentHeight = height - (insetHeight * height) / img.offsetHeight
+        const paintedWidth = Math.min(
+          contentWidth,
+          (contentHeight * img.naturalWidth) / img.naturalHeight,
+        )
+        return { x, y, width, height, paintedWidth, fit: style.objectFit }
+      })
+      assert.equal(
+        image.fit,
+        'contain',
+        `${lesson} ${id}: show the complete illustration`,
+      )
       const heading = await slide
         .getByRole('heading', { level: 2 })
         .boundingBox()
@@ -151,8 +180,8 @@ try {
         const label = `${lesson} ${width}×${height}`
         const sideBySide = lesson === 'a1-02' && width >= 768
         assert.ok(
-          Math.abs(image.width - bounds.width) <= 2,
-          `${label}: artwork and answers must have the same width`,
+          Math.abs(image.paintedWidth - bounds.width) <= 2,
+          `${label}: painted artwork ${image.paintedWidth.toFixed(2)}px (box ${image.width.toFixed(2)}px) and answer ${bounds.width.toFixed(2)}px must have the same width`,
         )
         if (sideBySide) {
           assert.ok(
