@@ -1,83 +1,91 @@
 [
   {
     "id": "s_choice_access",
-    "title": "Ask for permission to open a project",
-    "instruction": "You can’t open the project. What completes “Could you give me ___?”",
+    "title": "What does the laptop tell her?",
+    "instruction": "Ask the learner to point to a clue before choosing",
     "image": {
       "src": "extra-dev-first-day-choice-access",
       "alt": "A new developer faces her laptop and sees a padlock on the screen."
     },
-    "options": ["an update", "feedback", "access"],
+    "options": [
+      "The project is ready for review.",
+      "Her work has been saved.",
+      "She needs access to open the project."
+    ],
     "correctIndex": 2
   },
   {
     "id": "s_choice_task",
-    "title": "Recognize a new task",
-    "instruction": "Kim says, “Please build the login screen first.” What is she giving you?",
+    "title": "What is her task?",
+    "instruction": "Ask which detail supports the choice",
     "image": {
       "src": "extra-dev-first-day-choice-task",
       "alt": "A newcomer compares a task checklist with a sign-in sketch on her desk."
     },
-    "options": ["A task to do", "A deadline to meet", "Feedback on your work"],
+    "options": [
+      "Design the sign-in screen.",
+      "Write a progress message.",
+      "Review a teammate’s comments."
+    ],
     "correctIndex": 0
   },
   {
     "id": "s_choice_update",
-    "title": "Give a quick progress update",
-    "instruction": "Your teammate asks how the login screen is going. What can you say?",
+    "title": "Which update matches the message?",
+    "instruction": "Give the learner a moment to inspect the screen",
     "image": {
-      "src": "extra-dev-first-day-choice-update",
-      "alt": "A developer moves one card and points to another."
+      "src": "extra-dev-first-day-choice-progress-message",
+      "alt": "A chat message on a phone shows two green check marks and one empty circle in three rows."
     },
     "options": [
-      "Could you give me access to the project?",
-      "Here’s a quick update. The login screen is ready to review.",
-      "Thanks for the feedback on the login screen."
+      "All three steps are finished.",
+      "Two steps are done. One is still open.",
+      "Only one step is finished."
     ],
     "correctIndex": 1
   },
   {
     "id": "s_choice_review",
-    "title": "Understand when work is due",
-    "instruction": "Kim says, “The deadline is Friday.” What does she mean?",
+    "title": "Which project detail is highlighted?",
+    "instruction": "Ask the learner to explain what the mark means",
     "image": {
       "src": "extra-dev-first-day-choice-deadline",
       "alt": "A desk calendar with one date marked by a pink flag."
     },
     "options": [
-      "The work starts on Friday.",
-      "The team gives feedback on Friday.",
-      "The work must be ready by Friday."
+      "The progress made so far.",
+      "The feedback from a teammate.",
+      "The deadline for the work."
     ],
     "correctIndex": 2
   },
   {
     "id": "s_choice_receive",
-    "title": "Respond to a teammate’s feedback",
-    "instruction": "Kim says, “The button is hard to spot. Could you make it clearer?” How do you respond?",
+    "title": "What is she giving her teammate?",
+    "instruction": "Ask the learner to use a detail from the scene",
     "image": {
-      "src": "extra-dev-first-day-choice-receive",
-      "alt": "A teammate points to a crowded sign-in panel."
+      "src": "extra-dev-first-day-choice-review",
+      "alt": "Two teammates look at a sign-in screen. The woman points to a field next to a pink warning symbol."
     },
     "options": [
-      "Thanks for the feedback. I’ll make the button easier to see.",
-      "Thanks for the update. When will the work be ready?",
-      "Could you give me access to the project?"
+      "Feedback on the sign-in screen.",
+      "An update on how much is done.",
+      "Access to a private project."
     ],
     "correctIndex": 0
   },
   {
     "id": "s_choice_demo",
-    "title": "Say what is stopping the work",
-    "instruction": "You can’t continue until you can open the project. Which message explains why?",
+    "title": "What is happening to the work?",
+    "instruction": "Ask the learner to explain the clue in their own words",
     "image": {
       "src": "extra-dev-first-day-choice-blocker",
       "alt": "A stop sign blocks the path from a completed step to the next step on a laptop screen."
     },
     "options": [
-      "The project is open. I can finish my task.",
-      "I’ve started the task, but missing access is a blocker.",
-      "The deadline is Friday. I’ll share my work then."
+      "The next step is ready to start.",
+      "A blocker is stopping the next step.",
+      "The team has completed every step."
     ],
     "correctIndex": 1
   }

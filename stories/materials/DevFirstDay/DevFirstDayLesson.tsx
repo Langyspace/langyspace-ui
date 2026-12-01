@@ -64,9 +64,10 @@ const choicePages = classroomChoiceSlides(choiceData, choiceImages, {
   eyebrow: 'Vocabulary practice',
 })
 
+const vocabularyPageId = 'toolkit'
 const basePageIds = [
   'cover',
-  'toolkit',
+  vocabularyPageId,
   'team-call',
   'access',
   'planning',
@@ -81,7 +82,7 @@ const basePageIds = [
 export const devPageIds = insertClassroomChoicesAfter<string>(
   basePageIds,
   choicePages.map((page) => page.id),
-  'team-call',
+  vocabularyPageId,
   (id) => id,
 )
 
@@ -116,7 +117,7 @@ export function DevFirstDayLesson({
       ),
     },
     {
-      id: 'toolkit',
+      id: vocabularyPageId,
       label: exerciseHeadings.sceneVocabulary,
       content: (
         <SlidePage
@@ -125,7 +126,7 @@ export function DevFirstDayLesson({
           instruction="Explore your desk. Tap a word to hear it in a sentence, then say the sentence aloud"
           width={{ mediaAspectRatio: 1672 / 941 }}
         >
-          <DevToolkit active={pageId === 'toolkit'} />
+          <DevToolkit active={pageId === vocabularyPageId} />
         </SlidePage>
       ),
     },
@@ -327,7 +328,7 @@ export function DevFirstDayLesson({
         pages={insertClassroomChoicesAfter<SlideDeckPage>(
           pages,
           choicePages,
-          'team-call',
+          vocabularyPageId,
           (page) => page.id,
         )}
         overlay={

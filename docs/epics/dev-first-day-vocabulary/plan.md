@@ -7,18 +7,20 @@ Pedido da Margarida em 1º de dezembro de 2026. Impacto renderizado direto. Base
 3. Aplicar palavras visíveis na cena da DEV.01 e reformular as seis perguntas para avaliar o inglês das situações apresentadas. Preservar os IDs e usar a mesma largura para o título e a área da escolha.
 4. Conferir os seis pares termo/exemplo/áudio, a resposta de cada questão, a largura do título, a geometria dos rótulos e as capturas comparáveis. Abrir PR visual para revisão humana.
 
-A terceira página é a cena na apresentação da professora, que inclui a retomada do dever. A mesma cena ocupa a segunda página na apresentação que abre diretamente após a capa. A sequência é identificada pelos IDs `toolkit` e `s_choice_*` em ambos os modos.
+Na apresentação da professora, a cena fica na página 3, as seis escolhas nas páginas 4–9 e a primeira conversa na página 10. As escolhas entram imediatamente após a atividade de vocabulário. A mesma cena ocupa a segunda página na apresentação que abre diretamente após a capa. A sequência é identificada pelos IDs `toolkit` e `s_choice_*` em ambos os modos.
 
 ## Gabarito e vínculo com a cena
 
-| Página | Termo    | Habilidade                            | Evidência que decide a resposta                                                                                            |
-| ------ | -------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| 5      | access   | Completar um pedido de permissão      | A pessoa não consegue abrir o projeto. _Access_ completa o pedido e nomeia a permissão representada pelo cadeado aberto.   |
-| 6      | task     | Identificar uma instrução de trabalho | Kim pede que a pessoa prepare a tela de login primeiro. É uma tarefa atribuída, como o cartão na cena.                     |
-| 7      | update   | Escolher como informar andamento      | A pessoa precisa informar o status da tela de login. Dizer que ela está pronta para revisão responde à pergunta.           |
-| 8      | deadline | Interpretar um prazo                  | _The deadline is Friday_ estipula quando o trabalho precisa estar pronto, assim como a data marcada na cena.               |
-| 9      | feedback | Responder a uma sugestão              | Kim pede um botão mais fácil de encontrar. A resposta agradece e diz o que vai mudar, como nos comentários sobre o esboço. |
-| 10     | blocker  | Explicar o que impede o progresso     | O trabalho depende de poder abrir o projeto. A resposta menciona essa condição e a descreve como impedimento.              |
+Cada pergunta aparece no título branco. O subtítulo orienta a professora a buscar evidência na imagem. As alternativas vêm abaixo da ilustração.
+
+| Página | Termo    | Pista que decide a resposta                                                                     | Gabarito                                 |
+| ------ | -------- | ----------------------------------------------------------------------------------------------- | ---------------------------------------- |
+| 4      | access   | O cadeado está fechado na tela do projeto.                                                      | _She needs access to open the project._  |
+| 5      | task     | A checklist está ao lado do esboço de login, que a desenvolvedora aponta.                       | _Design the sign-in screen._             |
+| 6      | update   | Duas marcações de conclusão e uma etapa em aberto aparecem na mensagem.                         | _Two steps are done. One is still open._ |
+| 7      | deadline | Uma bandeira marca uma única data do calendário, repetindo a referência da cena de vocabulário. | _The deadline for the work._             |
+| 8      | feedback | A colega aponta o campo ao lado do aviso de revisão na tela.                                    | _Feedback on the sign-in screen._        |
+| 9      | blocker  | O sinal de parada separa a primeira etapa concluída da seguinte.                                | _A blocker is stopping the next step._   |
 
 ## Ilustrações
 
@@ -26,7 +28,7 @@ Cena gerada pelo ImageGen integrado a partir do [prompt da mesa](scene-prompt.tx
 
 ## Verificação e estado da entrega
 
-- Comparativos do leitor em 1366 × 768 e 390 × 844 na pasta `.github/evidence/dev-first-day-vocabulary`. Incluem a página 3 fechada e com exemplo, as páginas 5–10 e a página 5 após responder. A largura renderizada do cabeçalho da página 5 passou de 460 para 636 px a 1366 px, com uma linha no estado final. Os cabeçalhos, as imagens e as alternativas compartilham a coluna.
+- Comparativos do leitor em 1366 × 768 e 390 × 844 na pasta `.github/evidence/dev-first-day-vocabulary`. Incluem a página 3 fechada e com exemplo, as seis escolhas e a primeira conversa, além da primeira escolha após responder. No leitor, avançar da cena abre as seis escolhas nas páginas 4–9 antes da primeira conversa na 10. As seis perguntas ficam em uma linha a 1366 px e se distinguem do subtítulo menor e cinza nas duas larguras. Título, imagem e alternativas compartilham a coluna.
 - O Chromium iniciou e repetiu os seis MP3 existentes nas duas larguras. Conferiu rótulos em uma linha, cena estável, foco devolvido à palavra ao fechar e tentativa incorreta seguida de acerto em cada exercício. Na revisão do balão, verificou que a seta aponta para cada rótulo, com o enunciado e as outras palavras visíveis nas duas larguras. Storybook confirmou a persistência visual do ponto e o retorno de foco por teclado nas duas larguras.
-- Quatro testes focados passaram, incluindo a associação de palavra, exemplo e gravação, a descoberta por ponto e o contrato das imagens das escolhas. Declarações TypeScript e `check:api` passaram. Sete falhas em verificações antigas de geometria ou autoplay também se reproduziram na `main` da baseline.
+- Quatro testes focados passaram, incluindo a associação de palavra, exemplo e gravação, a descoberta por ponto e o contrato das imagens das escolhas. Declarações TypeScript e `check:api` passaram. Sete falhas em verificações antigas de geometria ou autoplay também se reproduziram na `main` da baseline. Na revisão das perguntas, passaram os dois testes do catálogo, incluindo a verificação de título interrogativo, instrução separada e ausência de lacunas.
 - Entrega preparada para revisão visual humana. As gravações foram verificadas por reprodução no navegador. A escuta humana e a publicação nos portais ficam pendentes.
