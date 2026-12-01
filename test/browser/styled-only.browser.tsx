@@ -12,6 +12,8 @@ import { Dialog } from '../../src/components/Dialog/Dialog'
 import { Drawer } from '../../src/components/Drawer/Drawer'
 import * as Composition from './styled-only.styles'
 import { WeekView } from '../../src/components/Calendar/WeekView'
+import { LearningDialogue } from '../../src/components/Exercise/LearningDialogue'
+import { Speech } from '../../src/components/Exercise/LearningDialogue.styles'
 import { modalScrollLockAttribute } from '../../src/internal/ModalLayer/stack'
 
 export default function DialogHarness({
@@ -431,3 +433,62 @@ it('preserves finite chart, progress, calendar and Swiper measures under consume
     ),
   ).toBe('1px')
 })
+
+for (const withFooter of [false, true]) {
+  it(`keeps compact turns at their natural spacing in a stretched column ${withFooter ? 'with' : 'without'} support`, () => {
+    const question = 'What did you try?'
+    const answer =
+      'I tested the registration form on a smaller screen and checked that every field still had enough room for its explanatory text.'
+    const followUp = 'What did you find?'
+    const dialogue = (stretched: boolean) => (
+      <Composition.DialogueColumn $stretched={stretched}>
+        <LearningDialogue
+          density="compact"
+          lines={[
+            {
+              id: 'question',
+              speaker: 'Teacher',
+              side: 'start',
+              content: question,
+            },
+            { id: 'answer', speaker: 'You', side: 'end', content: answer },
+            {
+              id: 'follow-up',
+              speaker: 'Teacher',
+              side: 'start',
+              content: followUp,
+            },
+          ]}
+          footerAction={withFooter ? <Button>Show hint</Button> : undefined}
+        />
+      </Composition.DialogueColumn>
+    )
+    const { container, rerender } = render(dialogue(false))
+    const measure = () => {
+      const [first, second, third] = [question, answer, followUp].map((line) =>
+        screen.getByText(line).closest(String(Speech))!.getBoundingClientRect(),
+      )
+      return [second!.top - first!.bottom, third!.top - second!.bottom]
+    }
+    const naturalGaps = measure()
+    const naturalHeight =
+      container.firstElementChild!.getBoundingClientRect().height
+
+    rerender(dialogue(true))
+
+    const stretchedBottom =
+      container.firstElementChild!.getBoundingClientRect().bottom
+    expect(
+      container.firstElementChild!.getBoundingClientRect().height,
+    ).toBeGreaterThan(naturalHeight + 100)
+    expect(measure()).toEqual(naturalGaps)
+    if (withFooter) {
+      const support = screen.getByRole('group', {
+        name: 'Conversation support',
+      })
+      expect(support.getBoundingClientRect().bottom).toBeCloseTo(
+        stretchedBottom,
+      )
+    }
+  })
+}

@@ -202,9 +202,12 @@ export const FooterAction = styled.div`
 
 // Keep the two portrait gutters clear. A name can occupy the next turn's
 // unused gutter without adding its height to the gap between speech bubbles.
-export const AlternatingDialogue = styled(Dialogue)`
+export const AlternatingDialogue = styled(Dialogue)<{ $turnCount: number }>`
   display: grid;
   grid-template-columns: fit-content(22%) minmax(0, 1fr) fit-content(22%);
+  /* Keep turns content-sized; only the optional support row takes spare height. */
+  grid-template-rows: repeat(${(p) => p.$turnCount}, max-content);
+  grid-auto-rows: 1fr;
   column-gap: ${theme.spacing[3]};
   > ${DialogueLine} {
     display: contents;

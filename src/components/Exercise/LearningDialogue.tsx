@@ -125,7 +125,11 @@ export function LearningDialogue({
     ? Styled.AlternatingDialogue
     : Styled.Dialogue
   const dialogue = (
-    <DialogueLayout {...props} $paired={presentation === 'paired'}>
+    <DialogueLayout
+      {...props}
+      $paired={presentation === 'paired'}
+      $turnCount={lines.length}
+    >
       {lines.map((line, index) => {
         const nextLine = lines[index + 1]
         const hasSupport = Boolean(

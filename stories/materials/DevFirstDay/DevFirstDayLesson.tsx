@@ -48,7 +48,7 @@ const voiceLabels = {
   retry: 'Retry audio',
   correct: 'Correct',
   incorrect: 'Try again',
-  questions: 'Your reply',
+  questions: 'Questions',
   conversation: 'Conversation with Kim',
 }
 const choiceImages = import.meta.glob(
