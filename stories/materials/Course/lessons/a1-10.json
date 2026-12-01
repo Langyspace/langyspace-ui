@@ -471,9 +471,9 @@
         },
         {
           "id": "a1-10.video102.q2",
-          "prompt": "Will the customer eat there or take the food away?",
-          "hint": "Listen to the answer after eating in",
-          "answer": "The customer will take the food away"
+          "prompt": "Is the order to eat in or to take away?",
+          "hint": "Listen for one of the two options",
+          "answer": "It’s to take away"
         },
         {
           "id": "a1-10.video102.q3",
@@ -483,8 +483,8 @@
         },
         {
           "id": "a1-10.video102.q4",
-          "prompt": "What would you order at a café?",
-          "hint": "Use Can I have and one useful detail",
+          "prompt": "Can I take your order?",
+          "hint": "Start with Can I have …, please?",
           "answer": "Example: Can I have a coffee with milk to take away, please?"
         }
       ]

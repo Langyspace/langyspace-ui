@@ -20,23 +20,37 @@ it('supports an oral shopping choice with optional help that resets for a new it
   expect(blue).toHaveAttribute('aria-expanded', 'true')
   expect(within(card).getByText('L · $12')).toBeVisible()
   fireEvent.click(within(card).getByRole('button', { name: 'Show a hint' }))
-  expect(within(card).getByText(/I’d like this …/)).toBeVisible()
+  expect(within(card).getByText(/This …, please/)).toBeVisible()
   fireEvent.click(within(card).getByRole('button', { name: 'Show an example' }))
   expect(
-    within(card).getByText(
-      'I’d like this blue T-shirt, please. Do you have it in large? How much is it?',
-    ),
+    within(card).getByText('This blue T-shirt, please. How much is it?'),
   ).toBeVisible()
-  expect(within(card).queryByText(/I’d like this …/)).toBeNull()
+  expect(within(card).queryByText(/This …, please/)).toBeNull()
   fireEvent.click(screen.getByRole('button', { name: 'Green T-shirt' }))
   const green = screen.getByRole('region', { name: 'Green T-shirt' })
   expect(within(green).getByText('M · $12')).toBeVisible()
   expect(
     within(green).getByRole('button', { name: 'Show a hint' }),
   ).toBeVisible()
-  expect(screen.queryByText(/I’d like this blue T-shirt, please/)).toBeNull()
+  expect(screen.queryByText(/This blue T-shirt, please/)).toBeNull()
   fireEvent.click(
     within(green).getByRole('button', { name: 'Close: Green T-shirt' }),
   )
   expect(screen.queryByRole('region')).toBeNull()
+})
+
+it('models the near-item request and price question for every item, including plural glasses', () => {
+  for (const item of shop.activities.s_personal.scene.hotspots) {
+    const plural = ['glasses', 'shoes'].includes(item.id)
+    expect(item.hint).toBe(
+      plural
+        ? 'These …, please. How much are they?'
+        : 'This …, please. How much is it?',
+    )
+    expect(item.answer).toMatch(
+      plural
+        ? /^These .+please\. How much are they\?$/
+        : /^This .+please\. How much is it\?$/,
+    )
+  }
 })

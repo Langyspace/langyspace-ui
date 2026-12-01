@@ -48,7 +48,7 @@ export function A105Lesson({ initialPageId, learnerName }: A105LessonProps) {
       initialPageId={initialPageId}
       learnerName={learnerName}
       activities={{ s11: <MarketCase />, s91: <MarketCase request /> }}
-      freeConversationInstruction="What do you like to eat for lunch? Talk about your favourite foods and what you could buy at the market"
+      freeConversationInstruction="What do you like to eat for lunch? Name two foods you like. Take turns buying one at the market"
     />
   )
 }

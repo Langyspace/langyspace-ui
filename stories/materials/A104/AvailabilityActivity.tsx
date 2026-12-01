@@ -29,7 +29,7 @@ export function AvailabilityActivity() {
             },
             {
               id: 'arrange',
-              question: 'What day and time shall we meet?',
+              question: 'What day is good for you? What time?',
               cue: 'Suggest a time and ask me',
               hint: 'Are you free on … at …?',
             },

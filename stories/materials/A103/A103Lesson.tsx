@@ -41,7 +41,7 @@ export function A103Lesson({ initialPageId, learnerName }: A103LessonProps) {
       recordings={recordings}
       initialPageId={initialPageId}
       learnerName={learnerName}
-      freeConversationInstruction="Who would you like me to meet? Tell each other about someone you know or someone in Ana’s family"
+      freeConversationInstruction="Who is this? Introduce a friend or someone in Ana’s family. Ask about one person too"
     />
   )
 }

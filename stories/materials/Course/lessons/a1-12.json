@@ -4,7 +4,7 @@
   "key": "a1-12",
   "title": "A day trip",
   "goal": "Make a day-trip plan and change it when the weather changes",
-  "freeConversationInstruction": "Where can we go for a day out? Plan a day you’d both enjoy, even if it rains",
+  "freeConversationInstruction": "Where can we go for a day out? Choose a place and a time. Make a new plan if it rains",
   "freeConversationMinutes": 12,
   "pages": [
     {
@@ -218,7 +218,7 @@
       "kind": "image-choice",
       "choiceGroup": "a1-12.classroom",
       "title": "Talk about the weather",
-      "instruction": "Describe the weather, then say if you’d still have the picnic",
+      "instruction": "Describe the weather. Is it a good day for a picnic?",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -290,7 +290,7 @@
       "kind": "image-choice",
       "choiceGroup": "a1-12.classroom",
       "title": "Make a lunch plan",
-      "instruction": "The sun is out. Suggest a plan for lunch, then say what you’d bring",
+      "instruction": "The sun is out. Make a lunch plan and name one food for the picnic",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -333,9 +333,9 @@
       "items": [
         {
           "id": "0",
-          "prompt": "Where would you like to go?",
+          "prompt": "The park or the museum?",
           "cue": "Choose a place. Ask me",
-          "hint": "Let’s go to … What do you think?",
+          "hint": "Let’s go to … Is that OK?",
           "answer": "One possible response"
         },
         {
@@ -349,7 +349,7 @@
           "id": "personal.follow-up94",
           "prompt": "What can we do there?",
           "cue": "Suggest an activity, then ask me",
-          "hint": "We can … What would you like to do?",
+          "hint": "We can … What about you?",
           "answer": "One possible response"
         }
       ],
@@ -359,7 +359,7 @@
       "id": "s_mission",
       "kind": "activity",
       "title": "Plan our day out",
-      "instruction": "Choose a place and agree on a plan for our day out",
+      "instruction": "It’s sunny. Choose a picture and make a plan together. Start with “Let’s go to …”",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -373,7 +373,7 @@
       "message": "Hi, Ana! It’s raining near the park now. Let’s go to the museum today. Meet me at the museum entrance at ten, not at the station. We can take the bus. Bring your ticket. There’s a café inside. See you at ten!",
       "audioText": "Hi, Ana! It’s raining near the park now. Let’s go to the museum today. Meet me at the museum entrance at ten, not at the station. We can take the bus. Bring your ticket. There’s a café inside. See you at ten!",
       "audioId": "A112-L81.1",
-      "greeting": "It’s raining — shall we change our plan?",
+      "greeting": "It’s raining. Can we change our plan?",
       "items": [
         {
           "id": "listen",
@@ -383,9 +383,9 @@
         },
         {
           "id": "s_listening.q98.2",
-          "prompt": "What caused the change of plan?",
-          "hint": "It’s … near the park",
-          "answer": "They changed the plan because it’s raining near the park"
+          "prompt": "What’s the weather like near the park?",
+          "hint": "It’s …",
+          "answer": "It’s raining near the park"
         },
         {
           "id": "s_listening.q98.3",
@@ -413,7 +413,7 @@
       "kind": "video",
       "eyebrow": "Watch and talk",
       "title": "Watch and answer",
-      "instruction": "Watch the friends finish their plan, then make a simple plan together",
+      "instruction": "“When shall we go?” asks for a day or time. Listen for the friends’ day, place and time",
       "minutes": 4,
       "video": {
         "videoId": "E8FM5igDBDI",
@@ -425,27 +425,27 @@
       "items": [
         {
           "id": "a1-12.video102.q1",
-          "prompt": "What day do they choose?",
-          "hint": "Listen for the day before afternoon",
-          "answer": "They choose Saturday"
+          "prompt": "What day are they going bowling?",
+          "hint": "Listen for a day of the week",
+          "answer": "They’re going on Saturday afternoon"
         },
         {
           "id": "a1-12.video102.q2",
-          "prompt": "Where will they meet?",
-          "hint": "Listen for in front of",
-          "answer": "They’ll meet in front of the bowling place at the shopping centre"
+          "prompt": "Where do they meet?",
+          "hint": "Listen for the place at the shopping centre",
+          "answer": "They meet in front of the bowling place at the shopping centre"
         },
         {
           "id": "a1-12.video102.q3",
-          "prompt": "What time do they choose?",
-          "hint": "Listen for the time near the end",
-          "answer": "They choose three o’clock"
+          "prompt": "What time do they meet?",
+          "hint": "Listen for a number before o’clock",
+          "answer": "They meet at three o’clock"
         },
         {
           "id": "a1-12.video102.q4",
-          "prompt": "Where and when can you meet your teacher for a day out?",
-          "hint": "Suggest a day, a time and a place",
-          "answer": "Example: Let’s meet on Sunday at ten, in front of the café"
+          "prompt": "Your turn. Where and when can we meet?",
+          "hint": "Let’s meet at … on … at …",
+          "answer": "Example: Let’s meet at the park on Sunday at ten"
         }
       ]
     },
@@ -470,18 +470,13 @@
   ],
   "activities": {
     "s_mission": {
-      "type": "choices",
+      "type": "comparison",
       "title": "Day-out options",
       "options": [
         {
           "id": "park",
-          "title": "Park · outdoors",
+          "title": "Park",
           "facts": [
-            {
-              "id": "0",
-              "label": "Weather now",
-              "value": "Sunny"
-            },
             {
               "id": "1",
               "label": "Meet",
@@ -490,19 +485,15 @@
             {
               "id": "2",
               "label": "Travel",
-              "value": "Train · bring a ticket"
+              "value": "Train"
             }
-          ]
+          ],
+          "image": "a1-09-choice-park"
         },
         {
           "id": "museum",
-          "title": "Museum · indoors",
+          "title": "Museum",
           "facts": [
-            {
-              "id": "0",
-              "label": "Weather now",
-              "value": "Sunny"
-            },
             {
               "id": "1",
               "label": "Meet",
@@ -511,26 +502,27 @@
             {
               "id": "2",
               "label": "Travel",
-              "value": "Bus · bring a ticket"
+              "value": "Bus"
             }
-          ]
+          ],
+          "image": "a1-12-choice-museum"
         }
       ],
       "questions": [
         {
           "id": "plan",
-          "prompt": "Where would you like to go?",
-          "hint": "Let’s go to …"
+          "prompt": "Where can we go?",
+          "hint": "Let’s go to the …"
         },
         {
           "id": "@s_mission.q98.2",
-          "prompt": "Where and when can we meet?",
-          "hint": "Let’s meet at … near …"
+          "prompt": "Where and what time can we meet?",
+          "hint": "Let’s meet at the … at …"
         },
         {
           "id": "@s_mission.q98.3",
-          "prompt": "How will we get there?",
-          "hint": "We can take the … Bring your …"
+          "prompt": "Can we take the train or the bus?",
+          "hint": "We can take the …"
         }
       ],
       "questionPurpose": "response"
@@ -568,8 +560,8 @@
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What transport will we use?",
-          "hint": "We can take the … Don’t forget your …"
+          "prompt": "Can we take the train or the bus now?",
+          "hint": "We can take the … Bring your …"
         }
       ],
       "questionPurpose": "response",

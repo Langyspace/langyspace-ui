@@ -295,17 +295,14 @@
       }
     ]
   },
-  "publishedEnvironments": [
-    "staging",
-    "production"
-  ],
+  "publishedEnvironments": ["staging", "production"],
   "voice": {
-    "prompt": "Send me a voice note: ask for a gift and choose an available alternative",
+    "prompt": "Ask for a blue T-shirt in medium. We have blue in large or green in medium. Choose one and ask the price",
     "duration": "20–30 seconds",
     "starters": [
-      "This… is…",
-      "These… are…",
-      "How much is…?"
+      "This blue T-shirt, please. In medium.",
+      "… in large / … in medium, please.",
+      "How much is it?"
     ],
     "closing": "Finish with one question for your teacher"
   },
@@ -313,6 +310,6 @@
     "title": "Fazendo compras",
     "first": "Estudar as roupas e os acessórios nos flashcards",
     "shadowing": "Ouvir e repetir as frases para escolher e comprar um produto",
-    "voice": "Mandar um áudio em inglês para a teacher pedindo um presente e escolhendo outra opção caso o primeiro produto não esteja disponível. Termine com uma pergunta"
+    "voice": "Mandar um áudio em inglês para a teacher pedindo uma camiseta azul tamanho M. A loja só tem azul G ou verde M. Escolha uma e pergunte o preço."
   }
 }
