@@ -42,3 +42,8 @@ export const DialogueColumn = styled.div<{ $stretched: boolean }>`
     flex: 1;
   }
 `
+
+export const LaptopBoardHost = styled.div<{ $width: number }>`
+  inline-size: ${(p) => p.$width}px;
+  max-inline-size: 100%;
+`

@@ -17,6 +17,8 @@ import { Speech } from '../../src/components/Exercise/LearningDialogue.styles'
 import { SlidePage } from '../../src/components/Slide/SlidePage'
 import { VoiceMessageExercise } from '../../src/components/VoiceMessage/VoiceMessageExercise'
 import { MaterialTheme } from '../../stories/materials/shared/MaterialTheme'
+import { ExercisePanel } from '../../src/components/Exercise/ExercisePanel'
+import { TaskBoard } from '../../src/components/TaskBoard/TaskBoard'
 import { modalScrollLockAttribute } from '../../src/internal/ModalLayer/stack'
 
 export default function DialogHarness({
@@ -589,4 +591,59 @@ it('renders the shared SlidePage question heading in the material accent', () =>
   expect(getComputedStyle(heading).color).toBe(
     getComputedStyle(screen.getByText('Reading')).color,
   )
+})
+
+it('keeps both status columns in the same laptop row while resizing', () => {
+  const board = (width: number) => (
+    <Composition.LaptopBoardHost $width={width}>
+      <ExercisePanel variant="monitor" title="Friday demo">
+        <TaskBoard
+          aria-label="Friday demo readiness"
+          columns={[
+            {
+              id: 'ready',
+              title: 'Ready',
+              cards: [{ id: 'login', title: 'Login screen' }],
+            },
+            {
+              id: 'blocked',
+              title: 'Blocked',
+              cards: [
+                {
+                  id: 'account',
+                  title: 'Activate test account',
+                  assignee: { name: 'Priya' },
+                },
+              ],
+            },
+          ]}
+        />
+      </ExercisePanel>
+    </Composition.LaptopBoardHost>
+  )
+  const { rerender } = render(board(512))
+  const panel = screen.getByRole('region', { name: 'Friday demo readiness' })
+  const laptop = panel.closest('[data-device-frame="laptop"]')!
+  const measure = (width: number) => {
+    rerender(board(width))
+    const ready = screen
+      .getByRole('region', { name: 'Ready' })
+      .getBoundingClientRect()
+    const blocked = screen
+      .getByRole('region', { name: 'Blocked' })
+      .getBoundingClientRect()
+    expect(blocked.top).toBeCloseTo(ready.top)
+    expect(blocked.left).toBeGreaterThan(ready.right)
+    expect(panel.scrollWidth).toBeLessThanOrEqual(panel.clientWidth + 1)
+    return laptop.getBoundingClientRect().height
+  }
+  for (const [wide, narrow] of [
+    [512, 480],
+    [352, 336],
+  ] as const) {
+    const wideHeight = measure(wide)
+    const narrowHeight = measure(narrow)
+    expect(Math.abs(wideHeight - narrowHeight)).toBeLessThan(48)
+    expect(measure(wide)).toBeCloseTo(wideHeight)
+  }
 })

@@ -28,6 +28,7 @@ export const Feedback: Story = {
 }
 export const IndependentRolePlay: Story = {
   args: { initialPageId: 'new-situation' },
+  tags: ['layout-boundary', 'visual-review'],
 }
 export const Homework: Story = { args: { initialPageId: 'homework' } }
 export const NarrowCall: Story = {

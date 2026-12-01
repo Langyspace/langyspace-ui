@@ -20,3 +20,5 @@ posição do botão no fim da coluna. A verificação das declarações do pacot
 passou. [Medições](measurements.json)
 
 A revisão de cor e responsividade tem [comparativos próprios](responsive/README.md).
+
+O quadro **Ready / Blocked** da página 16 tem [comparativos de redimensionamento](laptop-board/README.md).
