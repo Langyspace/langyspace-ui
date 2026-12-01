@@ -37,7 +37,6 @@ try {
     await current.waitFor()
     return current
   }
-  const zoomFailures = []
   const cases = [
     ['a1-01', 's_visual1'],
     ['a1-02', 's_choice_firstname'],
@@ -84,67 +83,51 @@ try {
         const spokenText = slide.locator(
           'header h2, header h2 + div, [data-ui-quiz-option] span:nth-child(2)',
         )
-        const measure = () => spokenText.evaluateAll((nodes) =>
-          nodes.map((node) => {
-            const scale =
-              node.getBoundingClientRect().height / node.offsetHeight
-            const range = node.ownerDocument.createRange()
-            range.selectNodeContents(node)
-            const { right, bottom } = range.getBoundingClientRect()
-            return {
-              text: node.textContent,
-              font:
-                parseFloat(globalThis.getComputedStyle(node).fontSize) * scale,
-              right,
-              bottom,
-            }
-          }),
-        )
-        const initial = await measure()
-        // Selected and on-screen are distinct during scroll/resize. Wait for the
-        // physical slide and the loaded fonts before sampling the receiving area.
-        await page.waitForFunction((wanted) => {
-          const selected = document.querySelector('[data-slide-id][data-current="true"]')
-          return selected?.getAttribute('data-slide-id') === wanted &&
-            Math.abs(selected.getBoundingClientRect().top - selected.parentElement.getBoundingClientRect().top) < 1 &&
-            document.fonts.status === 'loaded'
-        }, id, { polling: 'raf' })
-        const png = await page.screenshot({ animations: 'disabled' })
-        const reading = await measure()
-        const ink = await spokenText.evaluateAll(async (nodes, png) => {
-          const image = new Image()
-          image.src = 'data:image/png;base64,' + png
-          await image.decode()
-          const canvas = document.createElement('canvas')
-          canvas.width = image.width
-          canvas.height = image.height
-          const ctx = canvas.getContext('2d')
-          ctx.drawImage(image, 0, 0)
-          const { data } = ctx.getImageData(0, 0, image.width, image.height)
-          return nodes.map((node) => {
-            const range = document.createRange()
-            range.selectNodeContents(node)
-            const color = getComputedStyle(node).color.match(/[0-9.]+/g).slice(0,3).map(Number)
-            let right = -1, bottom = -1, marked = 0
-            for (const rect of range.getClientRects()) {
-              for (let y = Math.max(0, Math.floor(rect.top)); y < Math.min(image.height, Math.ceil(rect.bottom)); y++) {
-                for (let x = Math.max(0, Math.floor(rect.left)); x < Math.min(image.width, Math.ceil(rect.right)); x++) {
-                  const i = (y * image.width + x) * 4
-                  if (color.every((channel, c) => Math.abs(data[i+c] - channel) <= 35)) {
-                    marked++
-                    right = Math.max(right, x+1)
-                    bottom = Math.max(bottom, y+1)
-                  }
-                }
+        const reading = await spokenText.evaluateAll(async (nodes) => {
+          // A slide can be selected before the scroll anchor and fit transform
+          // finish resizing. Sample the geometry the pupil actually receives.
+          const slide = nodes[0]?.closest('[data-slide-id]')
+          if (!slide) throw new Error('Missing spoken text')
+          await slide.ownerDocument.fonts.ready
+          const deadline = performance.now() + 5000
+          let previous,
+            stableFrames = 0
+          while (performance.now() < deadline) {
+            await new Promise((resolve) =>
+              globalThis.requestAnimationFrame(resolve),
+            )
+            const fields = nodes.map((node) => {
+              const range = node.ownerDocument.createRange()
+              range.selectNodeContents(node)
+              const { left, top, right, bottom } = range.getBoundingClientRect()
+              const scale =
+                node.getBoundingClientRect().height / node.offsetHeight
+              return {
+                text: node.textContent,
+                left,
+                top,
+                right,
+                bottom,
+                font:
+                  parseFloat(globalThis.getComputedStyle(node).fontSize) *
+                  scale,
               }
-            }
-            return { right, bottom, marked }
-          })
-        }, png.toString('base64'))
-        console.log('ZOOM', id, JSON.stringify(reading.map((field, index) => ({
-          text: field.text, before: [initial[index].right,initial[index].bottom],
-          after: [field.right,field.bottom], ink: ink[index],
-        }))))
+            })
+            const current = JSON.stringify(fields)
+            const aligned =
+              Math.abs(
+                slide.getBoundingClientRect().top -
+                  slide.parentElement.getBoundingClientRect().top,
+              ) < 1
+            stableFrames =
+              aligned && current === previous ? stableFrames + 1 : 0
+            if (stableFrames >= 2) return fields
+            previous = current
+          }
+          throw new Error(
+            `Unstable text geometry in ${slide.dataset.slideId}: ${previous}`,
+          )
+        })
         assert.equal(reading.length, 5)
         for (const text of reading) {
           assert.ok(
@@ -152,9 +135,15 @@ try {
             `${id}: shared instructions and replies must remain readable at 390px`,
           )
           // The upper-left 80% remains visible at 125% zoom in the tested call.
-          if (text.right > width / 1.25 + 1 || text.bottom > height / 1.25 + 1) {
-            zoomFailures.push({ id, ...text })
-          }
+          const rightLimit = width / 1.25
+          const bottomLimit = height / 1.25
+          assert.ok(
+            text.left >= -1 &&
+              text.top >= -1 &&
+              text.right <= rightLimit + 1 &&
+              text.bottom <= bottomLimit + 1,
+            `${id}: receiver zoom clips “${text.text}” in ${JSON.stringify(text)}; visible area (0, 0)–(${rightLimit}, ${bottomLimit})`,
+          )
         }
       }
       for (const choice of await options.all()) {
@@ -218,7 +207,6 @@ try {
       .click()
     await slide.waitFor()
   }
-  assert.deepEqual(zoomFailures, [], 'receiver zoom clips the oral task or an answer')
   // The phone preview shares QuizOption, but has its own typography and measurements.
   await page.setViewportSize({ width: 1366, height: 768 })
   const homework = await openSlide('a2-05', 'homework-review')
