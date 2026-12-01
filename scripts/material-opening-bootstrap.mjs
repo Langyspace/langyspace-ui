@@ -1,13 +1,16 @@
-import { createHash } from 'node:crypto'
 import { createElement, Fragment } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { createGlobalStyle, ServerStyleSheet } from 'styled-components'
 import { MaterialOpening } from '../packages/material-opening/index.mjs'
+import catalog from '../stories/materials/Standalone/catalog.json' with { type: 'json' }
 
-// Scope the standalone viewport reset to the short interval before React mounts.
+// The route lives in the URL fragment. Native fragment targeting selects lessons
+// before scripts arrive, while the catalog, notes and unknown keys stay unmarked.
 const OpeningViewport = createGlobalStyle`
-  body:has(> #material-root > .langy-material-loading) { margin: 0; }
-  #material-root:has(> .langy-material-loading) {
+  #material-root > [data-opening-key] ~ .langy-material-loading { display: none; }
+  #material-root > [data-opening-key]:target ~ .langy-material-loading { display: flex; }
+  body:has(> #material-root > [data-opening-key]:target) { margin: 0; }
+  #material-root:has(> [data-opening-key]:target) {
     height: 100vh;
     height: 100dvh;
   }
@@ -23,6 +26,9 @@ export function materialOpeningBootstrap() {
           Fragment,
           null,
           createElement(OpeningViewport),
+          catalog.map(({ key }) =>
+            createElement('template', { key, id: key, 'data-opening-key': '' }),
+          ),
           createElement(MaterialOpening),
         ),
       ),
@@ -31,32 +37,17 @@ export function materialOpeningBootstrap() {
   } finally {
     sheet.seal()
   }
-  // All HTML is static, rendered above from the shared component, not from URL values.
-  const source = `if(location.hash.length>1&&!new URLSearchParams(location.search).has("view")){document.head.insertAdjacentHTML("beforeend",${JSON.stringify(styles)});document.getElementById("material-root").insertAdjacentHTML("afterbegin",${JSON.stringify(markup)});}`
-  const hash = createHash('sha256').update(source).digest('hex').slice(0, 16)
-  const fileName = `assets/material-opening-${hash}.js`
   const root = '<div id="material-root"></div>'
   return {
     name: 'standalone-material-opening',
-    configureServer(server) {
-      server.middlewares.use((req, res, next) => {
-        if (req.url?.split('?')[0]?.endsWith('/' + fileName)) {
-          res.setHeader('Content-Type', 'text/javascript; charset=utf-8')
-          res.end(source)
-        } else next()
-      })
-    },
     transformIndexHtml: {
       order: 'post',
       handler(html) {
-        return html.replace(
-          root,
-          root + `\n    <script src="./${fileName}"></script>`,
-        )
+        if (!html.includes(root)) return html
+        return html
+          .replace('</head>', styles + '\n  </head>')
+          .replace(root, '<div id="material-root">' + markup + '</div>')
       },
-    },
-    generateBundle() {
-      this.emitFile({ type: 'asset', fileName, source })
     },
   }
 }
