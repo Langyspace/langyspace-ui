@@ -2,6 +2,42 @@ import { useLayoutEffect, useRef, useState } from 'react'
 import * as Styled from './SlideDeck.styles'
 import type { SlidePageFitProps } from './SlidePageFit.types'
 
+function measureExpandedContent(
+  element: HTMLElement,
+  body: HTMLElement | null,
+) {
+  if (!body?.querySelector('[data-question-list], [data-progressive-support]'))
+    return { height: element.scrollHeight, answerSpace: 0 }
+
+  // Measure each hidden hint and answer at its real width, then reserve only one per list.
+  element.setAttribute('data-measuring-answers', 'all')
+  const longestSupports: HTMLElement[] = []
+  for (const list of body.querySelectorAll('[data-question-list]')) {
+    let longest: HTMLElement | undefined
+    let maxHeight = 0
+    for (const support of list.querySelectorAll<HTMLElement>(
+      '[data-question-support]',
+    )) {
+      const { height } = support.getBoundingClientRect()
+      if (height <= maxHeight) continue
+      longest = support
+      maxHeight = height
+    }
+    if (longest) longestSupports.push(longest)
+  }
+  for (const support of longestSupports)
+    support.setAttribute('data-measure-support', '')
+  element.setAttribute('data-measuring-answers', '')
+  const answerSpace = Math.ceil(
+    parseFloat(getComputedStyle(body).height) || body.offsetHeight,
+  )
+  const height = element.scrollHeight
+  element.removeAttribute('data-measuring-answers')
+  for (const support of longestSupports)
+    support.removeAttribute('data-measure-support')
+  return { height, answerSpace }
+}
+
 /** Measure support before it is opened so only the question cards change during the activity. */
 export function SlidePageFit({ children }: SlidePageFitProps) {
   const contentRef = useRef<HTMLDivElement>(null)
@@ -20,18 +56,7 @@ export function SlidePageFit({ children }: SlidePageFitProps) {
         if (child) observer.observe(child)
         observedContent = child
       }
-      const reserve = body?.querySelector(
-        '[data-question-list], [data-progressive-support]',
-      )
-      if (reserve) element.setAttribute('data-measuring-answers', '')
-      const answerSpace =
-        reserve && body
-          ? Math.ceil(
-              parseFloat(getComputedStyle(body).height) || body.offsetHeight,
-            )
-          : 0
-      const height = element.scrollHeight
-      if (reserve) element.removeAttribute('data-measuring-answers')
+      const { height, answerSpace } = measureExpandedContent(element, body)
       const frameStyle = getComputedStyle(frame)
       const available =
         frame.clientHeight -

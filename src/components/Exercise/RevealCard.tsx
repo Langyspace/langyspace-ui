@@ -96,7 +96,11 @@ export function RevealCard({
           <span>{children}</span>
         </Styled.PromptTrigger>
         {guidance ? (
-          <Styled.GuidanceContent id={answerId} aria-live="polite">
+          <Styled.GuidanceContent
+            id={answerId}
+            aria-live="polite"
+            data-question-support=""
+          >
             <Styled.PromptAnswer
               $revealed={guidance.level === 'hint'}
               $minLines={answerMinLines}

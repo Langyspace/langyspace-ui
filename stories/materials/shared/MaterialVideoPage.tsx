@@ -12,18 +12,11 @@ export function MaterialVideoPage({
   return (
     <SlidePage
       density="compact"
-      columnAlignment="center"
       compactReference={{ label: 'Video', active }}
       eyebrow="Watch and talk"
       title={content.title}
       instruction={content.instruction}
-      questions={
-        <PromptExercise
-          density="compact"
-          items={content.items}
-          data-slide-native-scroll="true"
-        />
-      }
+      questions={<PromptExercise density="compact" items={content.items} />}
     >
       <VideoExercise
         title={null}

@@ -1,4 +1,4 @@
-import { fireEvent, render, screen, within } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { renderToString } from 'react-dom/server'
 import { expect, it } from 'vitest'
@@ -56,39 +56,51 @@ it('keeps all prompts visible in individual list items with one hint control dir
   expect(screen.queryByRole('button', { name: items[2]!.prompt })).toBeNull()
 })
 
-it('opens answers independently by keyboard while the lower hint control progresses and resets', async () => {
+it('opens one answer at a time by keyboard and keeps the closed answer inert', async () => {
   const user = userEvent.setup()
   render(<QuestionList items={items} />)
   const first = screen.getByRole('button', { name: items[0]!.prompt })
+  const second = screen.getByRole('button', { name: items[1]!.prompt })
   first.focus()
   await user.keyboard('{Enter}')
   expect(first).toHaveAttribute('aria-expanded', 'true')
-  expect(
-    document.getElementById(first.getAttribute('aria-controls')!),
-  ).not.toHaveAttribute('inert')
-  fireEvent.click(screen.getByRole('button', { name: 'Show next hint' }))
+  const answer = screen.getByText(items[0]!.answer!).closest('[aria-hidden]')
+  expect(answer).not.toHaveAttribute('inert')
+  await user.tab()
+  expect(second).toHaveFocus()
+  await user.keyboard(' ')
+  expect(first).toHaveAttribute('aria-expanded', 'false')
+  expect(answer).toHaveAttribute('inert')
+  expect(second).toHaveAttribute('aria-expanded', 'true')
+  await user.keyboard('{Enter}')
+  expect(second).toHaveAttribute('aria-expanded', 'false')
+})
+
+it('keeps hints sequential while replacing the previous hint or answer', async () => {
+  const user = userEvent.setup()
+  render(<QuestionList items={items} />)
+  const first = screen.getByRole('button', { name: items[0]!.prompt })
+  const second = screen.getByRole('button', { name: items[1]!.prompt })
+  const nextHint = () => screen.getByRole('button', { name: 'Show next hint' })
+  await user.click(nextHint())
   expect(screen.getByText(items[0]!.hint!)).toBeVisible()
-  expect(
-    screen.getByText(items[0]!.answer!).closest('[aria-hidden]'),
-  ).toHaveAttribute('aria-hidden', 'true')
   await user.click(first)
-  expect(
-    screen.getByText(items[0]!.answer!).closest('[aria-hidden]'),
-  ).toHaveAttribute('aria-hidden', 'false')
-  expect(
-    screen.getByText(items[1]!.hint!).closest('[aria-hidden]'),
-  ).toHaveAttribute('aria-hidden', 'true')
-  fireEvent.click(screen.getByRole('button', { name: 'Show next hint' }))
+  expect(screen.getByText(items[0]!.answer!)).toBeVisible()
+  expect(screen.getByText(items[0]!.hint!)).not.toBeVisible()
+  await user.click(nextHint())
+  expect(first).toHaveAttribute('aria-expanded', 'false')
   expect(screen.getByText(items[1]!.hint!)).toBeVisible()
-  fireEvent.click(screen.getByRole('button', { name: 'Hide hints' }))
-  expect(
-    screen.getByText(items[0]!.hint!).closest('[aria-hidden]'),
-  ).toHaveAttribute('aria-hidden', 'true')
-  expect(first).toHaveAttribute('aria-expanded', 'true')
-  await user.click(first)
-  expect(
-    screen.getByText(items[0]!.answer!).closest('[aria-hidden]'),
-  ).toHaveAttribute('inert')
+  await user.click(screen.getByRole('button', { name: 'Hide hint' }))
+  expect(second).toHaveAttribute('aria-expanded', 'false')
+  await user.click(nextHint())
+  expect(screen.getByText(items[0]!.hint!)).toBeVisible()
+  await user.click(nextHint())
+  expect(first).toHaveAttribute('aria-expanded', 'false')
+  await user.click(second)
+  expect(screen.getByText(items[1]!.answer!)).toBeVisible()
+  await user.click(nextHint())
+  expect(second).toHaveAttribute('aria-expanded', 'false')
+  expect(screen.getByText(items[0]!.hint!)).toBeVisible()
 })
 
 it('keeps at least three grounded questions and full-sentence answers in the A101 pilot', () => {

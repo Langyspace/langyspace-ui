@@ -83,7 +83,7 @@ describe('authored material question purpose', () => {
     expect(slide.getByText('Where are you from?')).toBeVisible()
     expect(slide.getByText('How are you today?')).toBeVisible()
   })
-  it('reveals hints in order without opening the answer, then allows independent answer checks', () => {
+  it('keeps one question open as hints and answers are revealed', () => {
     render(
       <MaterialTheme>
         <PromptExercise
@@ -113,13 +113,11 @@ describe('authored material question purpose', () => {
     expect(first).toHaveAttribute('aria-expanded', 'true')
     fireEvent.click(screen.getByRole('button', { name: 'Show next hint' }))
     expect(screen.getByText('Listen for a place')).toBeVisible()
+    expect(first).toHaveAttribute('aria-expanded', 'false')
     fireEvent.click(first)
     expect(first).toHaveAttribute('aria-expanded', 'true')
-    fireEvent.click(screen.getByRole('button', { name: 'Hide hints' }))
-    expect(
-      screen.getByText('Listen to the greeting').closest('[aria-hidden]'),
-    ).toHaveAttribute('aria-hidden', 'true')
-    expect(first).toHaveAttribute('aria-expanded', 'true')
+    expect(screen.getByText('Kim')).toBeVisible()
+    expect(screen.getByText('Listen for a place')).not.toBeVisible()
   })
   it('keeps an open mission actionable without presenting its placeholder as an answer', () => {
     render(

@@ -70,10 +70,20 @@ export const Prompt = styled.li<{ $numbered?: boolean; $compact: boolean }>`
     }
   }
   [data-measuring-answers] & {
-    ${GuidanceContent}:not(:has([aria-hidden='false'])),
+    ${GuidanceContent} {
+      display: none;
+    }
     ${PromptAnswer}[aria-hidden='true'] {
       display: grid;
     }
+  }
+  [data-measuring-answers='all']
+    &
+    ${GuidanceContent},
+    [data-measuring-answers]
+    &
+    ${GuidanceContent}[data-measure-support] {
+    display: grid;
   }
 `
 
