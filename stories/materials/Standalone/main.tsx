@@ -26,8 +26,9 @@ const localMaterials = catalog.map((entry) => {
     href: href.href,
   }
 })
-const root = document.getElementById('material-root')
-if (root)
+function mount() {
+  const root = document.getElementById('material-root')
+  if (!root) return
   createRoot(root).render(
     <>
       <GlobalStyles />
@@ -54,3 +55,10 @@ if (root)
       )}
     </>,
   )
+}
+
+// An async entry lets the browser match the lesson fragment and paint the
+// opening while modules download. A warm cache can deliver it before the root.
+if (document.readyState === 'loading')
+  document.addEventListener('DOMContentLoaded', mount, { once: true })
+else mount()
