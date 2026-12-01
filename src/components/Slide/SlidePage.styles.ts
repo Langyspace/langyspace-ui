@@ -287,4 +287,7 @@ export const QuestionsTitle = styled(Eyebrow).attrs({
   $tone: 'default' as const,
 })`
   margin: 0;
+  && {
+    color: ${(p) => recipe(p).accent};
+  }
 `

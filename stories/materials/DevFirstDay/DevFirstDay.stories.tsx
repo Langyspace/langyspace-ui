@@ -22,9 +22,13 @@ export const Access: Story = { args: { initialPageId: 'access' } }
 export const Planning: Story = { args: { initialPageId: 'planning' } }
 export const Daily: Story = { args: { initialPageId: 'daily' } }
 export const Demo: Story = { args: { initialPageId: 'demo' } }
-export const Feedback: Story = { args: { initialPageId: 'feedback' } }
+export const Feedback: Story = {
+  args: { initialPageId: 'feedback' },
+  tags: ['layout-boundary', 'visual-review'],
+}
 export const IndependentRolePlay: Story = {
   args: { initialPageId: 'new-situation' },
+  tags: ['layout-boundary', 'visual-review'],
 }
 export const Homework: Story = { args: { initialPageId: 'homework' } }
 export const NarrowCall: Story = {

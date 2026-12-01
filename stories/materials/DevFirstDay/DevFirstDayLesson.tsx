@@ -48,7 +48,7 @@ const voiceLabels = {
   retry: 'Retry audio',
   correct: 'Correct',
   incorrect: 'Try again',
-  questions: 'Your reply',
+  questions: 'Questions',
   conversation: 'Conversation with Kim',
 }
 const choiceImages = import.meta.glob(
@@ -223,7 +223,7 @@ export function DevFirstDayLesson({
           <ThemeProvider theme={lessonVoiceMessageTheme}>
             <VoiceMessageExercise
               labels={voiceLabels}
-              layout="balanced"
+              layout="side-by-side"
               columnAlignment="stretch"
               active={pageId === 'feedback'}
               contact={{

@@ -1,6 +1,8 @@
-import { styled } from 'styled-components'
+import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
+
+const columnMinHeight = `calc(${theme.spacing[24]} * 2)`
 
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-task-board',
@@ -21,13 +23,34 @@ export const Columns = styled.div<{ $count: number }>`
   @container (max-width: ${theme.breakpoints.xs}) {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  ${(p) =>
+    p.$count === 2 &&
+    css`
+      [data-device-frame='laptop'] & {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(${theme.spacing[1]}, 3cqw, ${theme.spacing[3]});
+        > ${Column} {
+          min-height: min(${columnMinHeight}, 50cqw);
+          gap: clamp(${theme.spacing[1]}, 3cqw, ${theme.spacing[3]});
+          padding: clamp(${theme.spacing[2]}, 3cqw, ${theme.spacing[3]});
+        }
+        ${Heading} {
+          overflow-wrap: anywhere;
+        }
+        ${Card} {
+          padding: clamp(${theme.spacing[1]}, 3cqw, ${theme.spacing[3]});
+          gap: clamp(${theme.spacing[1]}, 4cqw, ${theme.spacing[4]});
+        }
+      }
+    `}
 `
 export const Column = styled.section`
   display: flex;
   flex-direction: column;
   gap: ${theme.spacing[3]};
   min-width: 0;
-  min-height: calc(${theme.spacing[24]} * 2);
+  min-height: ${columnMinHeight};
   padding: ${theme.spacing[3]};
   border: 1px solid ${(p) => resolveSlideTheme(p).border};
   border-radius: ${theme.radius.lg};

@@ -27,6 +27,7 @@ export const compactQuestionPanels = css`
       gap: ${theme.spacing[3]};
       > ${Switch} {
         display: inline-flex;
+        justify-self: center;
       }
     }
     [data-slide-fit]
