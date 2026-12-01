@@ -83,21 +83,51 @@ try {
         const spokenText = slide.locator(
           'header h2, header h2 + div, [data-ui-quiz-option] span:nth-child(2)',
         )
-        const reading = await spokenText.evaluateAll((nodes) =>
-          nodes.map((node) => {
-            const scale =
-              node.getBoundingClientRect().height / node.offsetHeight
-            const range = node.ownerDocument.createRange()
-            range.selectNodeContents(node)
-            const { right, bottom } = range.getBoundingClientRect()
-            return {
-              font:
-                parseFloat(globalThis.getComputedStyle(node).fontSize) * scale,
-              right,
-              bottom,
-            }
-          }),
-        )
+        const reading = await spokenText.evaluateAll(async (nodes) => {
+          // A slide can be selected before the scroll anchor and fit transform
+          // finish resizing. Sample the geometry the pupil actually receives.
+          const slide = nodes[0]?.closest('[data-slide-id]')
+          if (!slide) throw new Error('Missing spoken text')
+          await slide.ownerDocument.fonts.ready
+          const deadline = performance.now() + 5000
+          let previous,
+            stableFrames = 0
+          while (performance.now() < deadline) {
+            await new Promise((resolve) =>
+              globalThis.requestAnimationFrame(resolve),
+            )
+            const fields = nodes.map((node) => {
+              const range = node.ownerDocument.createRange()
+              range.selectNodeContents(node)
+              const { left, top, right, bottom } = range.getBoundingClientRect()
+              const scale =
+                node.getBoundingClientRect().height / node.offsetHeight
+              return {
+                text: node.textContent,
+                left,
+                top,
+                right,
+                bottom,
+                font:
+                  parseFloat(globalThis.getComputedStyle(node).fontSize) *
+                  scale,
+              }
+            })
+            const current = JSON.stringify(fields)
+            const aligned =
+              Math.abs(
+                slide.getBoundingClientRect().top -
+                  slide.parentElement.getBoundingClientRect().top,
+              ) < 1
+            stableFrames =
+              aligned && current === previous ? stableFrames + 1 : 0
+            if (stableFrames >= 2) return fields
+            previous = current
+          }
+          throw new Error(
+            `Unstable text geometry in ${slide.dataset.slideId}: ${previous}`,
+          )
+        })
         assert.equal(reading.length, 5)
         for (const text of reading) {
           assert.ok(
@@ -105,9 +135,14 @@ try {
             `${id}: shared instructions and replies must remain readable at 390px`,
           )
           // The upper-left 80% remains visible at 125% zoom in the tested call.
+          const rightLimit = width / 1.25
+          const bottomLimit = height / 1.25
           assert.ok(
-            text.right <= width / 1.25 + 1 && text.bottom <= height / 1.25 + 1,
-            `${id}: receiver zoom clips the oral task or an answer`,
+            text.left >= -1 &&
+              text.top >= -1 &&
+              text.right <= rightLimit + 1 &&
+              text.bottom <= bottomLimit + 1,
+            `${id}: receiver zoom clips “${text.text}” in ${JSON.stringify(text)}; visible area (0, 0)–(${rightLimit}, ${bottomLimit})`,
           )
         }
       }
