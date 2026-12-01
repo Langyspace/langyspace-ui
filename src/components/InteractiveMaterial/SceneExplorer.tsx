@@ -38,6 +38,7 @@ export function SceneExplorer(options: SceneExplorerProps) {
     onPlayHotspot,
     playingId,
     presentation = 'explore',
+    vocabularyTrigger,
     labelVisibility = 'responsive',
     answerVisible = false,
     onAnswerToggle,
@@ -56,6 +57,9 @@ export function SceneExplorer(options: SceneExplorerProps) {
   const [frameWidth, setFrameWidth] = useState(0)
   const [localSelectedId, setLocalSelectedId] = useState<string>()
   const controlledSelection = Object.hasOwn(options, 'selectedId')
+  const vocabulary = presentation === 'vocabulary'
+  const vocabularyLabels = vocabulary && vocabularyTrigger === 'label'
+  const revealOnVisit = vocabulary && !vocabularyTrigger
   const compactLabels =
     presentation === 'labels' &&
     labelVisibility === 'responsive' &&
@@ -117,7 +121,7 @@ export function SceneExplorer(options: SceneExplorerProps) {
     setImageBounds((old) =>
       JSON.stringify(old) === JSON.stringify(visible) ? old : visible,
     )
-    if (!selected || !calloutRef.current) return
+    if (!selected || !calloutRef.current || vocabularyLabels) return
     const point = scenePoint(next, selected.xPercent, selected.yPercent)
     const target = selected.targetBounds
     const start = target
@@ -194,7 +198,7 @@ export function SceneExplorer(options: SceneExplorerProps) {
     setLayout((old) =>
       JSON.stringify(old) === JSON.stringify(nextLayout) ? old : nextLayout,
     )
-  }, [selected, hotspots, hotspotInteraction])
+  }, [selected, hotspots, hotspotInteraction, vocabularyLabels])
   useLayoutEffect(measure, [measure, answerVisible, imageUrl, compactLabels])
   useEffect(() => {
     if (typeof ResizeObserver === 'undefined') return
@@ -207,6 +211,109 @@ export function SceneExplorer(options: SceneExplorerProps) {
     }
   }, [measure, compactLabels])
   const Frame = presentation !== 'explore' ? Styled.LabelScene : Styled.Scene
+  const callout =
+    showCallout && selected ? (
+      <Styled.Callout
+        ref={calloutRef}
+        id={id}
+        role="region"
+        aria-label={selected.label}
+        aria-live="polite"
+        data-scene-callout={selected.id}
+        data-scene-vocabulary-trigger={
+          vocabulary ? vocabularyTrigger : undefined
+        }
+        $left={layout?.left ?? 8}
+        $top={layout?.top ?? 8}
+        $placement={layout?.placement ?? 'above'}
+        $arrow={layout?.arrow ?? 24}
+        $imageWidth={imageBounds?.width}
+        $imageHeight={imageBounds?.height}
+        $area={hotspotInteraction === 'area'}
+        $bottom={layout?.bottom}
+      >
+        <Styled.CalloutHeading>
+          <Styled.CalloutTitle>
+            <Common.Heading>{selected.label}</Common.Heading>
+            {selected.summary ? (
+              <Styled.CalloutSummary>{selected.summary}</Styled.CalloutSummary>
+            ) : null}
+          </Styled.CalloutTitle>
+          <Styled.CalloutActions>
+            {selected.actions}
+            {onPlayHotspot ? (
+              <IconButton
+                variant="brand"
+                size="md"
+                aria-label={`${text.play}: ${selected.label}`}
+                aria-busy={playingId === selected.id || undefined}
+                onClick={() => {
+                  onPlayHotspot(selected.id)
+                }}
+              >
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path d="M11 5 6 9H3v6h3l5 4zM15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14" />
+                </svg>
+              </IconButton>
+            ) : null}
+            {onDismiss ? (
+              <IconButton
+                variant="subtle"
+                size="sm"
+                aria-label={`Close: ${selected.label}`}
+                onClick={() => {
+                  frameRef.current
+                    ?.querySelector<HTMLButtonElement>(
+                      `button[aria-controls="${id}"]`,
+                    )
+                    ?.focus({ preventScroll: true })
+                  if (!controlledSelection) setLocalSelectedId(undefined)
+                  onDismiss()
+                }}
+              >
+                <svg
+                  aria-hidden="true"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path d="m6 6 12 12M18 6 6 18" />
+                </svg>
+              </IconButton>
+            ) : null}
+          </Styled.CalloutActions>
+        </Styled.CalloutHeading>
+        {selected.example ? (
+          <Styled.CalloutExample>{selected.example}</Styled.CalloutExample>
+        ) : null}
+        {practice ? selected.prompt : null}
+        {practice ? (
+          <Common.Action
+            type="button"
+            variant="secondary"
+            aria-expanded={answerVisible}
+            onClick={() => {
+              onAnswerToggle?.()
+              playFeedbackSound('question')
+            }}
+          >
+            {answerVisible ? text.hide : text.show}
+          </Common.Action>
+        ) : null}
+        {practice && answerVisible ? selected.answer : null}
+      </Styled.Callout>
+    ) : null
   return (
     <Styled.Root as="section" {...props}>
       {presentation === 'explore' && !selected && text.initial ? (
@@ -216,7 +323,11 @@ export function SceneExplorer(options: SceneExplorerProps) {
         ref={frameRef}
         $bounded={imageSizing === 'presentation'}
         $area={hotspotInteraction === 'area'}
-        $gutter={selected && showCallout ? (layout?.gutter ?? 0) : 0}
+        $gutter={
+          selected && showCallout && !vocabularyLabels
+            ? (layout?.gutter ?? 0)
+            : 0
+        }
       >
         <img ref={imageRef} src={imageUrl} alt={imageAlt} onLoad={measure} />
         {geometry && connections.length ? (
@@ -247,14 +358,16 @@ export function SceneExplorer(options: SceneExplorerProps) {
           const area =
             hotspotInteraction === 'area' ? h.targetBounds : undefined
           const vocabularyLabel =
-            presentation === 'vocabulary' && visitedIds.includes(h.id)
+            vocabularyLabels || (revealOnVisit && visitedIds.includes(h.id))
           const Marker = area
             ? Styled.AreaHotspot
-            : presentation === 'vocabulary'
-              ? Styled.VocabularyHotspot
-              : presentation === 'labels'
-                ? Styled.LabelHotspot
-                : Styled.DotHotspot
+            : vocabularyLabels
+              ? Styled.VocabularyLabelHotspot
+              : revealOnVisit
+                ? Styled.VocabularyHotspot
+                : presentation === 'labels'
+                  ? Styled.LabelHotspot
+                  : Styled.DotHotspot
           const x = area ? area.xPercent + area.widthPercent / 2 : h.xPercent
           const y = area ? area.yPercent + area.heightPercent / 2 : h.yPercent
           const point = geometry ? scenePoint(geometry, x, y) : undefined
@@ -304,7 +417,9 @@ export function SceneExplorer(options: SceneExplorerProps) {
               onClick={() => {
                 if (!controlledSelection)
                   setLocalSelectedId((old) =>
-                    !labelButtons && old === h.id ? undefined : h.id,
+                    !labelButtons && !vocabularyLabels && old === h.id
+                      ? undefined
+                      : h.id,
                   )
                 onSelect(h.id)
                 onPlayHotspot?.(h.id)
@@ -314,107 +429,11 @@ export function SceneExplorer(options: SceneExplorerProps) {
             </Marker>
           )
         })}
-        {showCallout && selected ? (
-          <Styled.Callout
-            ref={calloutRef}
-            id={id}
-            role="region"
-            aria-label={selected.label}
-            aria-live="polite"
-            data-scene-callout={selected.id}
-            $left={layout?.left ?? 8}
-            $top={layout?.top ?? 8}
-            $placement={layout?.placement ?? 'above'}
-            $arrow={layout?.arrow ?? 24}
-            $imageWidth={imageBounds?.width}
-            $imageHeight={imageBounds?.height}
-            $area={hotspotInteraction === 'area'}
-            $bottom={layout?.bottom}
-          >
-            <Styled.CalloutHeading>
-              <Styled.CalloutTitle>
-                <Common.Heading>{selected.label}</Common.Heading>
-                {selected.summary ? (
-                  <Styled.CalloutSummary>
-                    {selected.summary}
-                  </Styled.CalloutSummary>
-                ) : null}
-              </Styled.CalloutTitle>
-              <Styled.CalloutActions>
-                {selected.actions}
-                {onPlayHotspot ? (
-                  <IconButton
-                    variant="brand"
-                    size="md"
-                    aria-label={`${text.play}: ${selected.label}`}
-                    aria-busy={playingId === selected.id || undefined}
-                    onClick={() => {
-                      onPlayHotspot(selected.id)
-                    }}
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path d="M11 5 6 9H3v6h3l5 4zM15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14" />
-                    </svg>
-                  </IconButton>
-                ) : null}
-                {onDismiss ? (
-                  <IconButton
-                    variant="subtle"
-                    size="sm"
-                    aria-label={`Close: ${selected.label}`}
-                    onClick={() => {
-                      frameRef.current
-                        ?.querySelector<HTMLButtonElement>(
-                          `button[aria-controls="${id}"]`,
-                        )
-                        ?.focus({ preventScroll: true })
-                      if (!controlledSelection) setLocalSelectedId(undefined)
-                      onDismiss()
-                    }}
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path d="m6 6 12 12M18 6 6 18" />
-                    </svg>
-                  </IconButton>
-                ) : null}
-              </Styled.CalloutActions>
-            </Styled.CalloutHeading>
-            {selected.example ? (
-              <Styled.CalloutExample>{selected.example}</Styled.CalloutExample>
-            ) : null}
-            {practice ? selected.prompt : null}
-            {practice ? (
-              <Common.Action
-                type="button"
-                variant="secondary"
-                aria-expanded={answerVisible}
-                onClick={() => {
-                  onAnswerToggle?.()
-                  playFeedbackSound('question')
-                }}
-              >
-                {answerVisible ? text.hide : text.show}
-              </Common.Action>
-            ) : null}
-            {practice && answerVisible ? selected.answer : null}
-          </Styled.Callout>
-        ) : null}
+        {vocabularyLabels ? (
+          <Styled.VocabularyDetails>{callout}</Styled.VocabularyDetails>
+        ) : (
+          callout
+        )}
       </Frame>
     </Styled.Root>
   )

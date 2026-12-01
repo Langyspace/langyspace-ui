@@ -1,92 +1,84 @@
 [
   {
     "id": "s_choice_access",
-    "title": "Turn an access issue into a clear request",
-    "instruction": "Ask the teammate who can help and specify which account needs access",
+    "title": "Ask for permission to open a project",
+    "instruction": "You can’t open the project. What completes “Could you give me ___?”",
     "image": {
       "src": "extra-dev-first-day-choice-access",
       "alt": "A new developer faces her laptop and sees a padlock on the screen."
     },
-    "options": [
-      "I’ll try again tomorrow without telling anyone.",
-      "The whole project is broken and I need everyone to stop.",
-      "I can’t open the project. Could you grant access to my work account?"
-    ],
+    "options": ["an update", "feedback", "access"],
     "correctIndex": 2
   },
   {
     "id": "s_choice_task",
-    "title": "Confirm what is in scope",
-    "instruction": "The first task says “Login”. Ask where its boundaries are before starting",
+    "title": "Recognize a new task",
+    "instruction": "Kim says, “Please build the login screen first.” What is she giving you?",
     "image": {
       "src": "extra-dev-first-day-choice-task",
       "alt": "A newcomer compares a task checklist with a sign-in sketch on her desk."
     },
-    "options": [
-      "Am I working on sign-in only, or does this include password reset?",
-      "I’ll change every part of the portal before asking.",
-      "Which project did you work on five years ago?"
-    ],
+    "options": ["A task to do", "A deadline to meet", "Feedback on your work"],
     "correctIndex": 0
   },
   {
     "id": "s_choice_update",
-    "title": "Give a useful daily update",
-    "instruction": "Give progress, next step and the one thing you still need",
+    "title": "Give a quick progress update",
+    "instruction": "Your teammate asks how the login screen is going. What can you say?",
     "image": {
       "src": "extra-dev-first-day-choice-update",
       "alt": "A developer moves one card and points to another."
     },
     "options": [
-      "I’ve been working. That’s all.",
-      "I’ve built the form. I’ll connect it today once I get API access.",
-      "I’m blocked, so I stopped communicating."
+      "Could you give me access to the project?",
+      "Here’s a quick update. The login screen is ready to review.",
+      "Thanks for the feedback on the login screen."
     ],
     "correctIndex": 1
   },
   {
     "id": "s_choice_review",
-    "title": "Ask for feedback on one thing",
-    "instruction": "You want a useful review of the form’s feedback. Ask something the teammate can check",
+    "title": "Understand when work is due",
+    "instruction": "Kim says, “The deadline is Friday.” What does she mean?",
     "image": {
-      "src": "extra-dev-first-day-choice-review",
-      "alt": "A developer points out a form error on the laptop screen she and her teammate can both see."
+      "src": "extra-dev-first-day-choice-deadline",
+      "alt": "A desk calendar with one date marked by a pink flag."
     },
     "options": [
-      "Could you redo the whole screen and tell me later?",
-      "Do you like all the work I’ve ever made?",
-      "Could you check whether the error message is easy to spot?"
+      "The work starts on Friday.",
+      "The team gives feedback on Friday.",
+      "The work must be ready by Friday."
     ],
     "correctIndex": 2
   },
   {
     "id": "s_choice_receive",
-    "title": "Turn feedback into an action",
-    "instruction": "The feedback is that mobile users miss the message. Say what you’ll change and how you’ll check it",
+    "title": "Respond to a teammate’s feedback",
+    "instruction": "Kim says, “The button is hard to spot. Could you make it clearer?” How do you respond?",
     "image": {
       "src": "extra-dev-first-day-choice-receive",
       "alt": "A teammate points to a crowded sign-in panel."
     },
     "options": [
-      "We can leave it because I’ve already finished.",
-      "I’ll move the message above the button and check it on mobile.",
-      "I’ll replace the whole portal without asking."
+      "Thanks for the feedback. I’ll make the button easier to see.",
+      "Thanks for the update. When will the work be ready?",
+      "Could you give me access to the project?"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "s_choice_demo",
-    "title": "Signal a blocker early",
-    "instruction": "A dependency is unavailable before the demo. Share status and suggest a realistic fallback",
+    "title": "Say what is stopping the work",
+    "instruction": "You can’t continue until you can open the project. Which message explains why?",
     "image": {
-      "src": "extra-dev-first-day-choice-demo",
-      "alt": "A developer prepares to show work while a connection is unavailable."
+      "src": "extra-dev-first-day-choice-blocker",
+      "alt": "A stop sign blocks the path from a completed step to the next step on a laptop screen."
     },
     "options": [
-      "The form is ready, but I can’t show live sign-in yet. Could we use a test account for the demo?",
-      "I’ll tell everyone the full flow works anyway.",
-      "I’ll wait for the demo to mention the issue."
+      "The project is open. I can finish my task.",
+      "I’ve started the task, but missing access is a blocker.",
+      "The deadline is Friday. I’ll share my work then."
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   }
 ]

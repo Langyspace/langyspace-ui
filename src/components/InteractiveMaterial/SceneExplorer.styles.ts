@@ -163,8 +163,34 @@ export const VocabularyHotspot = styled(LabelHotspot)`
     `}
 `
 
+export const VocabularyLabelHotspot = styled(VocabularyHotspot)`
+  width: max-content;
+  &[aria-expanded='true']:not(:focus-visible) {
+    outline: none;
+  }
+  &:hover span,
+  &[aria-expanded='true'] span {
+    background: ${theme.semantic.status.brand.foreground};
+    color: ${theme.colors.palette.white};
+  }
+`
+
 export const Instruction = styled(Common.Hint)`
   margin: 0;
+`
+export const VocabularyDetails = styled.div`
+  min-block-size: ${theme.spacing[32]};
+  padding-top: ${theme.spacing[3]};
+  box-sizing: border-box;
+`
+const inlineCallout = css`
+  position: relative;
+  inset: auto;
+  width: 100%;
+  max-width: none;
+  &::after {
+    display: none;
+  }
 `
 export const Callout = styled(Common.Surface)<{
   $left: number
@@ -207,6 +233,15 @@ export const Callout = styled(Common.Surface)<{
       p.$placement === 'above' || p.$placement === 'below'
         ? `left: ${p.$arrow - 4}px; ${p.$placement === 'above' ? 'bottom: -5px;' : 'top: -5px;'}`
         : `top: ${p.$arrow - 4}px; ${p.$placement === 'left' ? 'right: -5px;' : 'left: -5px;'}`}
+  }
+  &[data-scene-vocabulary-trigger='label'] {
+    ${inlineCallout}
+  }
+  @container (max-width: ${theme.breakpoints.sm}) {
+    &[data-scene-vocabulary-trigger='dot'] {
+      ${inlineCallout}
+      margin-top: ${theme.spacing[3]};
+    }
   }
   ${(p) =>
     p.$area

@@ -42,9 +42,10 @@ export interface SceneExplorerProps extends Omit<
   /** Consumer owns playback and recording selection. No speech synthesis fallback. */
   onPlayHotspot?: (id: string) => void
   playingId?: string
-  /** Labeled audio targets over a scene, without the exploration answer panel. */
-  /** Vocabulary keeps each revealed label visible while its example remains in the selected callout. */
+  /** Audio-only labels, vocabulary callouts, or the default exploration with optional answers. */
   presentation?: 'explore' | 'labels' | 'vocabulary'
+  /** In vocabulary scenes, keep dots visible or show word buttons from the start. Omit for reveal-on-visit. */
+  vocabularyTrigger?: 'dot' | 'label'
   /** Keep named scene targets visible on compact frames when the activity depends on their names. */
   labelVisibility?: 'responsive' | 'always'
   answerVisible?: boolean

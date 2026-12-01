@@ -25,6 +25,11 @@ it('explores all six work situations and plays each existing word-plus-example r
     ['feedback', 'VS.5', 'Thanks for the feedback'],
   ] as const
   expect(screen.getAllByRole('img')).toHaveLength(1)
+  for (const [word] of targets) {
+    expect(screen.getByRole('button', { name: word })).toHaveTextContent(word)
+  }
+  expect(screen.queryByRole('region')).toBeNull()
+  expect(media.play).not.toHaveBeenCalled()
   for (const [word, recordingId, example] of targets) {
     fireEvent.click(screen.getByRole('button', { name: word }))
     expect(screen.getByRole('region', { name: word })).toBeVisible()

@@ -59,7 +59,10 @@ const choiceImages = import.meta.glob(
     import: 'default',
   },
 ) as Record<string, string>
-const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+const choicePages = classroomChoiceSlides(choiceData, choiceImages, {
+  width: 'standard',
+  eyebrow: 'Vocabulary practice',
+})
 
 const basePageIds = [
   'cover',
@@ -119,8 +122,8 @@ export function DevFirstDayLesson({
         <SlidePage
           eyebrow="Vocabulary"
           title={exerciseHeadings.sceneVocabulary}
-          instruction="Explore your desk. Click each dot to hear a work word and its example, then use it with your teacher"
-          width={{ mediaAspectRatio: 16 / 9 }}
+          instruction="Explore your desk. Tap a word to hear it in a sentence, then say the sentence aloud"
+          width={{ mediaAspectRatio: 1672 / 941 }}
         >
           <DevToolkit active={pageId === 'toolkit'} />
         </SlidePage>

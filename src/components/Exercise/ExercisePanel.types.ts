@@ -26,6 +26,8 @@ export interface ExercisePanelProps extends Omit<
   screenTextAlign?: 'start' | 'center'
   /** Bound a warm-up illustration to the presentation media scale; natural preserves its full-width framing. */
   warmupMediaSizing?: 'natural' | 'presentation'
+  /** Match the external slide heading and the warm-up column when they use a wider presentation. */
+  warmupWidth?: 'focused' | 'standard'
   /** Reading aloud places the scene beside equally wide answers on a wide slide. */
   warmupChoiceLayout?: 'stacked' | 'read-aloud'
   variant?: 'default' | 'warmup' | 'workstation' | 'monitor' | 'reading'
