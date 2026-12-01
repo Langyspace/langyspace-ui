@@ -298,7 +298,7 @@
       "kind": "image-choice",
       "choiceGroup": "a2-05.classroom",
       "title": "Offer to carry something",
-      "instruction": "You’ve just noticed they need help. Make an offer, then answer as your friend",
+      "instruction": "Your friend is carrying heavy bags. Offer to help, then answer as your friend",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -355,9 +355,9 @@
         },
         {
           "id": "personal.follow-up94",
-          "prompt": "What would make the move easier?",
+          "prompt": "What else can you do to help?",
           "cue": "Offer one practical action and check whether it helps",
-          "hint": "I can … Would that help?",
+          "hint": "I can … Do you need that?",
           "answer": "One possible response"
         }
       ],
@@ -387,7 +387,7 @@
       "kind": "image-choice",
       "choiceGroup": "a2-05.classroom",
       "title": "Explain what you will do later",
-      "instruction": "You arranged to fix it after work. Explain your plan, then ask what your teacher would do",
+      "instruction": "You already planned to fix it after work. Explain your plan and ask your teacher about theirs",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -419,7 +419,7 @@
       "message": "Hi, Ana! A quick update about the move: the lift isn’t working this afternoon. We have to take the stairs. The heavy box can stay downstairs for now, but I need help carrying the small bags. Could you come at three? I’m still going to paint tomorrow, so there’s no need to bring paint today. Thank you!",
       "audioText": "Hi, Ana! A quick update about the move: the lift isn’t working this afternoon. We have to take the stairs. The heavy box can stay downstairs for now, but I need help carrying the small bags. Could you come at three? I’m still going to paint tomorrow, so there’s no need to bring paint today. Thank you!",
       "audioId": "A205-W141.1",
-      "greeting": "One thing has changed for the move",
+      "greeting": "There’s a problem with the move",
       "items": [
         {
           "id": "listen",
@@ -450,7 +450,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Agree on the help. Use the message to update your response and agree on the next step",
+      "instruction": "Tell Owen which bags you can carry and what time you can come",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
