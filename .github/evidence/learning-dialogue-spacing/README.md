@@ -1,8 +1,8 @@
 # Espaçamento dos balões de diálogo
 
 Comparação em Chromium no Storybook. A referência anterior é o commit
-`4b8b78194f5aa657c397ab0bf6894335f772963b`. As capturas posteriores correspondem
-à revisão que inclui este registro. O tema é o mesmo em cada par. A janela tem
+`4b8b78194f5aa657c397ab0bf6894335f772963b`. As capturas posteriores deste
+primeiro conjunto correspondem à revisão `cb2fd4ed5e8ad95f4492098c5486bd1a2f851fd8`. O tema é o mesmo em cada par. A janela tem
 1280 × 900 ou 390 × 844. Em 390 px, o slide 15 foi aberto na aba **Questions**.
 Capturas idênticas usam o mesmo arquivo nas duas colunas do PR.
 
@@ -18,3 +18,5 @@ antes e depois de esticar a coluna. As duas variantes falhavam na referência
 anterior e passam com a correção. A variante com ajuda também verifica a
 posição do botão no fim da coluna. A verificação das declarações do pacote
 passou. [Medições](measurements.json)
+
+A revisão de cor e responsividade tem [comparativos próprios](responsive/README.md).

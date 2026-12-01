@@ -37,7 +37,8 @@ function VoiceMessageContent({
 }: VoiceMessageExerciseProps) {
   const [followUpStarted, setFollowUpStarted] = useState(false)
   const panels = useQuestionView(active)
-  const hasQuestions = Boolean(questions.length || footer)
+  const switchesPanels =
+    layout !== 'side-by-side' && Boolean(questions.length || footer)
   const id = useId()
   const conversationRef = useRef<HTMLDivElement>(null)
   const media = useVoiceMessageAudio(active)
@@ -93,11 +94,13 @@ function VoiceMessageContent({
       data-listens={media.playCount}
     >
       <Styled.Layout
-        data-question-view={hasQuestions ? panels.view : undefined}
-        $balanced={layout === 'balanced'}
+        data-question-view={switchesPanels ? panels.view : undefined}
+        $layout={layout}
         $alignment={columnAlignment}
       >
-        {hasQuestions && <CompactQuestionView {...panels} reference="Audio" />}
+        {switchesPanels && (
+          <CompactQuestionView {...panels} reference="Audio" />
+        )}
         <MessagePhoneFrame
           data-reference-panel=""
           aria-label={undefined}

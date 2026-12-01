@@ -223,7 +223,7 @@ export function DevFirstDayLesson({
           <ThemeProvider theme={lessonVoiceMessageTheme}>
             <VoiceMessageExercise
               labels={voiceLabels}
-              layout="balanced"
+              layout="side-by-side"
               columnAlignment="stretch"
               active={pageId === 'feedback'}
               contact={{

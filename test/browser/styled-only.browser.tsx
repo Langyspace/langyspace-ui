@@ -14,6 +14,9 @@ import * as Composition from './styled-only.styles'
 import { WeekView } from '../../src/components/Calendar/WeekView'
 import { LearningDialogue } from '../../src/components/Exercise/LearningDialogue'
 import { Speech } from '../../src/components/Exercise/LearningDialogue.styles'
+import { SlidePage } from '../../src/components/Slide/SlidePage'
+import { VoiceMessageExercise } from '../../src/components/VoiceMessage/VoiceMessageExercise'
+import { MaterialTheme } from '../../stories/materials/shared/MaterialTheme'
 import { modalScrollLockAttribute } from '../../src/internal/ModalLayer/stack'
 
 export default function DialogHarness({
@@ -492,3 +495,98 @@ for (const withFooter of [false, true]) {
     }
   })
 }
+
+it('keeps paired listening and questions visible in a narrow material', async () => {
+  const user = userEvent.setup()
+  render(
+    <MaterialTheme>
+      <Composition.DialogueColumn $stretched={false} data-slide-fit="">
+        <SlidePage title="Listen and respond" eyebrow="Listening">
+          <VoiceMessageExercise
+            layout="side-by-side"
+            columnAlignment="stretch"
+            contact={{ name: 'Kim' }}
+            greeting={{ text: 'Here is my feedback', timestamp: '14:09' }}
+            audio={{
+              id: 'feedback',
+              transcript: 'Try a narrower screen.',
+              timestamp: '14:10',
+            }}
+            labels={{ questions: 'Questions' }}
+            questions={[]}
+            onAnswer={() => undefined}
+            footer={
+              <LearningDialogue
+                density="compact"
+                lines={[
+                  {
+                    id: 'question',
+                    speaker: 'Teacher',
+                    side: 'start',
+                    content: 'What did Kim suggest, and how would you respond?',
+                  },
+                  {
+                    id: 'reply',
+                    speaker: 'You',
+                    side: 'end',
+                    content:
+                      'Acknowledge the feedback and suggest a next step.',
+                  },
+                ]}
+              />
+            }
+          />
+        </SlidePage>
+      </Composition.DialogueColumn>
+    </MaterialTheme>,
+  )
+
+  const panel = screen.getByRole('group', { name: 'Questions' })
+  const heading = screen.getByRole('heading', { name: /Questions/ })
+  const phone = screen
+    .getByRole('region', { name: /Conversa: Kim/ })
+    .closest('[data-device-frame]')!
+  const sectionEyebrow = screen.getByText('Listening')
+  const teacherName = screen.getByText('Teacher')
+  expect(teacherName.getBoundingClientRect().height).toBeCloseTo(
+    Number.parseFloat(getComputedStyle(teacherName).lineHeight),
+    0,
+  )
+  expect(getComputedStyle(heading).color).toBe(
+    getComputedStyle(sectionEyebrow).color,
+  )
+  expect(
+    screen.queryByRole('group', { name: 'Exercise view' }),
+  ).not.toBeInTheDocument()
+  expect(panel.getBoundingClientRect().left).toBeGreaterThan(
+    phone.getBoundingClientRect().right,
+  )
+  expect(panel.getBoundingClientRect().top).toBeCloseTo(
+    phone.getBoundingClientRect().top,
+  )
+
+  await user.click(screen.getByRole('button', { name: 'Mostrar transcrição' }))
+  expect(screen.getByRole('region', { name: 'Transcrição' })).toHaveTextContent(
+    'Try a narrower screen.',
+  )
+  expect(panel).toBeVisible()
+  expect(panel.scrollWidth).toBeLessThanOrEqual(panel.clientWidth + 1)
+})
+
+it('renders the shared SlidePage question heading in the material accent', () => {
+  render(
+    <MaterialTheme>
+      <SlidePage
+        title="Read the dialogue"
+        eyebrow="Reading"
+        questions={<p>What happened?</p>}
+      >
+        <p>They tried the new website.</p>
+      </SlidePage>
+    </MaterialTheme>,
+  )
+  const heading = screen.getByRole('heading', { name: /Questions/ })
+  expect(getComputedStyle(heading).color).toBe(
+    getComputedStyle(screen.getByText('Reading')).color,
+  )
+})

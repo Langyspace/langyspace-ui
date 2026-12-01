@@ -34,6 +34,7 @@ export const DialogueLine = styled.div<{
     css`
       --turn-row: ${p.$turn};
       --portrait-column: ${p.$side === 'start' ? 1 : 3};
+      --compact-bubble-start: ${p.$side === 'start' ? 2 : 1};
       --portrait-rows: ${p.$continuesOnOtherSide ? 2 : 1};
       --bubble-align: ${p.$fill ? 'stretch' : p.$side};
       --bubble-limit: ${p.$fill ? '100%' : `calc(100% - ${theme.spacing[6]})`};
@@ -234,6 +235,19 @@ export const AlternatingDialogue = styled(Dialogue)<{ $turnCount: number }>`
     column-gap: ${theme.spacing[2]};
     > ${DialogueLine} > ${Speech} {
       max-width: 100%;
+    }
+  }
+  @container (max-width: ${theme.breakpoints.phonePreview}) {
+    grid-template-columns: fit-content(35%) minmax(0, 1fr) fit-content(35%);
+    column-gap: ${theme.spacing[1]};
+    > ${DialogueLine} {
+      > :first-child {
+        grid-row: var(--turn-row);
+      }
+      > ${Speech} {
+        grid-column: var(--compact-bubble-start) / span 2;
+        padding-inline: ${theme.spacing[1]};
+      }
     }
   }
 `
