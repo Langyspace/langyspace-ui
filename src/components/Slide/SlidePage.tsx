@@ -26,7 +26,8 @@ export function SlidePage({
   children,
   ...props
 }: SlidePageProps) {
-  const panels = useQuestionView(compactReference?.active)
+  const localPanels = useQuestionView(compactReference?.active)
+  const panels = compactReference?.selection ?? localPanels
   const contentColumns = questions ? 2 : columns
   const coverImage = cover ? (
     <Styled.Cover

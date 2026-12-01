@@ -36,7 +36,7 @@ export const PromptList = styled.ol`
 export const Prompt = styled.li<{
   $numbered?: boolean
   $compact: boolean
-  $hasHint?: boolean
+  $hasAction?: boolean
 }>`
   display: grid;
   box-sizing: border-box;
@@ -49,7 +49,7 @@ export const Prompt = styled.li<{
   border-radius: ${theme.radius.lg};
   background: ${(p) => recipe(p).surface};
   ${(p) =>
-    p.$hasHint &&
+    p.$hasAction &&
     css`
       grid-template-columns: minmax(0, 1fr) auto;
       row-gap: ${theme.spacing[1]};
@@ -135,14 +135,19 @@ export const Guidance = styled.p<{ $numbered: boolean }>`
   }
 `
 
+export const PromptActions = styled.div`
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  display: flex;
+  gap: ${theme.spacing[1]};
+`
+
 export const HintButton = styled(IconButton).attrs({
   variant: 'neutral',
   size: 'sm',
   feedbackSound: 'hint',
 })`
-  grid-column: 2;
-  grid-row: 1;
-  align-self: center;
   &[aria-expanded='true'] {
     color: ${(p) => recipe(p).accent};
     border-color: ${(p) => recipe(p).accent};

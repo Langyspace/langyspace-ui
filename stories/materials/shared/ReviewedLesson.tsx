@@ -22,7 +22,7 @@ import { ThemeProvider } from 'styled-components'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { PictureStrip } from '../../../src/components/Exercise/PictureStrip'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
-import { VideoExercise } from '../../../src/components/InteractiveMaterial/VideoExercise'
+import { MaterialVideoPage } from './MaterialVideoPage'
 import { MaterialLearningDialogue as LearningDialogue } from './MaterialLearningDialogue'
 import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
 import { Avatar } from '../../../src/components/Avatar/Avatar'
@@ -176,7 +176,6 @@ function PageContent({
   recordings,
   activity,
   imageChoiceCounter,
-  preloadVideo,
   sharedVideo,
 }: ReviewedPageContentProps) {
   const [revealed, setRevealed] = useState<string[]>([])
@@ -187,18 +186,6 @@ function PageContent({
   if (page.kind === 'prompts' || page.kind === 'questions')
     return <Questions items={page.items} purpose={page.questionPurpose} />
   if (page.kind === 'activity') return activity
-  if (page.kind === 'video')
-    return (
-      <VideoExercise
-        title={null}
-        presentation="inline"
-        playbackControls="replay-only"
-        labels={{ replay: 'Recomeçar' }}
-        youtube={page.video}
-        active={active}
-        preload={preloadVideo}
-      />
-    )
   if (page.kind === 'image-choice')
     return (
       <ChoiceExercise
@@ -657,6 +644,18 @@ export function ReviewedLesson({
                     />
                   ),
                 }
+              if (page.kind === 'video')
+                return {
+                  id: page.id,
+                  label: `${page.eyebrow} · ${page.title}`,
+                  content: (
+                    <MaterialVideoPage
+                      content={page}
+                      active={pageId === page.id}
+                      preload={pages[index - 1]?.id === pageId}
+                    />
+                  ),
+                }
               const lines =
                 page.kind === 'dialogue'
                   ? page.lines.map(recordingLine)
@@ -683,11 +682,7 @@ export function ReviewedLesson({
                       : {
                           compactReference: {
                             label:
-                              page.kind === 'dialogue'
-                                ? 'Dialogue'
-                                : page.kind === 'video'
-                                  ? 'Video'
-                                  : 'Text',
+                              page.kind === 'dialogue' ? 'Dialogue' : 'Text',
                             active: pageId === page.id,
                           },
                         })}
@@ -700,19 +695,12 @@ export function ReviewedLesson({
                           items={page.questions}
                           purpose="comprehension"
                         />
-                      ) : page.kind === 'video' ? (
-                        <Questions
-                          items={page.items}
-                          purpose="comprehension"
-                          density="compact"
-                        />
                       ) : undefined
                     }
                     eyebrow={page.eyebrow}
                     instruction={page.instruction}
                     density={
                       page.kind === 'dialogue' ||
-                      page.kind === 'video' ||
                       (page.kind === 'source' && page.questions)
                         ? 'compact'
                         : 'regular'
@@ -777,7 +765,6 @@ export function ReviewedLesson({
                       recordings={recordings}
                       activity={activityFor(page.id)}
                       imageChoiceCounter={imageChoiceCounter}
-                      preloadVideo={pages[index - 1]?.id === pageId}
                       sharedVideo={
                         page.kind === 'listening' && page.videoPageId
                           ? (() => {

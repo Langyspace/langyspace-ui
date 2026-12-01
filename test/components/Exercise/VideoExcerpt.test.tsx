@@ -13,11 +13,10 @@ import type {
   YouTubeApi,
   YouTubePlayer,
 } from '../../../src/internal/youtubeApi.types'
-import { ReviewedLesson } from '../../../stories/materials/shared/ReviewedLesson'
 import { MaterialVideoPage } from '../../../stories/materials/shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../../../stories/materials/shared/isUpcomingLessonPage'
-import type { ReviewedPage } from '../../../stories/materials/shared/ReviewedLesson.types'
 import source from '../../../stories/materials/A101/A101.review.json'
+import firstDay from '../../../stories/materials/DevFirstDay/DevFirstDay.video.json'
 
 vi.mock('../../../src/internal/loadYouTubeApi', () => ({
   loadYouTubeApi: vi.fn(),
@@ -208,40 +207,58 @@ it('ignores late API resolution after the owning page unmounts', async () => {
   expect(construct).not.toHaveBeenCalled()
 })
 
-it('adopts the standard Questions column with four authored items, per-question hints and the authored bounded excerpt', () => {
-  const page = source.pages.find(
-    (p) => p.id === 's_video_intro',
-  ) as ReviewedPage
-  const { container } = render(
-    <ReviewedLesson
-      code="A1.01"
-      title={source.title}
-      pages={[page]}
-      recordings={[]}
-      initialPageId={page.id}
-    />,
-  )
-  const slide = within(
-    container.querySelector('[data-slide-id="s_video_intro"]') as HTMLElement,
-  )
-  expect(slide.getByRole('heading', { name: /Questions/i })).toBeVisible()
-  expect(slide.getByRole('button', { name: 'Recomeçar' })).toBeInTheDocument()
-  expect(slide.queryByRole('button', { name: /loop/i })).toBeNull()
-  const list = container.querySelector('[data-question-list]')!
-  expect(within(list as HTMLElement).getAllByRole('listitem')).toHaveLength(4)
-  expect(slide.getAllByRole('button', { name: /^Show hint: / })).toHaveLength(4)
-  fireEvent.click(
-    slide.getByRole('button', { name: 'Show hint: What’s the man’s name?' }),
-  )
+it('keeps the authored video questions and answers while withholding written hints', async () => {
+  const page = source.pages.find((entry) => entry.id === 's_video_intro')
+  if (page?.kind !== 'video') throw new Error('Expected the authored video')
+  render(<MaterialVideoPage content={page} active />)
+  const questions = screen.getByRole('complementary', { name: 'Questions' })
+  expect(within(questions).getAllByRole('listitem')).toHaveLength(4)
   expect(
-    slide.getByText('Listen for “I’m…” after Vanya asks about Paul'),
-  ).toBeVisible()
-  fireEvent.click(slide.getByRole('button', { name: 'What’s the man’s name?' }))
-  expect(slide.getByText('His name is Emir')).toBeVisible()
-  expect(page.kind === 'video' && page.video).toMatchObject({
+    within(questions).queryByRole('button', { name: /^Show hint: / }),
+  ).toBeNull()
+  expect(
+    within(questions).queryByRole('button', { name: /^Play from / }),
+  ).toBeNull()
+  fireEvent.click(
+    within(questions).getByRole('button', { name: 'What’s the man’s name?' }),
+  )
+  expect(within(questions).getByText('His name is Emir')).toBeVisible()
+  await ready()
+  expect(player.cueVideoById).toHaveBeenLastCalledWith({
     videoId: clip.videoId,
     startSeconds: 59,
     endSeconds: 93,
+  })
+  expect(screen.getByRole('button', { name: 'Recomeçar' })).toBeEnabled()
+  expect(screen.queryByRole('button', { name: /loop/i })).toBeNull()
+})
+
+it('plays only verified question moments and returns to the player from the compact questions view', async () => {
+  const { container } = render(<MaterialVideoPage content={firstDay} active />)
+  const questions = screen.getByRole('complementary', { name: 'Questions' })
+  const moments = within(questions).getAllByRole('button', {
+    name: /^Play from /,
+  })
+  expect(moments).toHaveLength(3)
+  expect(moments[0]).toBeDisabled()
+  await ready()
+  expect(player.loadVideoById).not.toHaveBeenCalled()
+  const view = container.querySelector('[aria-label="Exercise view"]')!
+  const [videoTab, questionsTab] = view.querySelectorAll('button')
+  fireEvent.click(questionsTab!)
+  expect(questionsTab).toHaveAttribute('aria-pressed', 'true')
+  fireEvent.click(moments[2]!)
+  expect(player.loadVideoById).toHaveBeenLastCalledWith({
+    videoId: firstDay.video.videoId,
+    startSeconds: 85,
+    endSeconds: 107,
+  })
+  expect(videoTab).toHaveAttribute('aria-pressed', 'true')
+  act(() => options.events.onStateChange({ data: 0, target: player }))
+  expect(player.cueVideoById).toHaveBeenLastCalledWith({
+    videoId: firstDay.video.videoId,
+    startSeconds: 49,
+    endSeconds: 107,
   })
 })
 

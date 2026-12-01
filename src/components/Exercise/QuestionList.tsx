@@ -34,6 +34,7 @@ export function QuestionList({
           const level = open?.id === item.id ? open.level : 'cue'
           const answerLevel = item.answer ? 'full' : 'hint'
           const supportId = `${listId}-${index}`
+          const hasAction = Boolean(item.hint || item.action)
           const hintLabel =
             level === 'hint'
               ? (labels?.hideHints ?? 'Hide hint')
@@ -43,7 +44,7 @@ export function QuestionList({
               key={item.id}
               $numbered={numbered}
               $compact={density === 'compact'}
-              $hasHint={Boolean(item.hint)}
+              $hasAction={hasAction}
             >
               {item.answer || item.hint ? (
                 <RevealCard
@@ -70,16 +71,21 @@ export function QuestionList({
                   <p>{item.prompt}</p>
                 </S.PromptQuestion>
               )}
-              {item.hint ? (
-                <S.HintButton
-                  aria-label={`${hintLabel}: ${item.prompt}`}
-                  aria-controls={`${supportId}-hint`}
-                  aria-expanded={level === 'hint'}
-                  title={hintLabel}
-                  onClick={() => toggle(item.id, 'hint')}
-                >
-                  <HintIcon />
-                </S.HintButton>
+              {hasAction ? (
+                <S.PromptActions>
+                  {item.hint ? (
+                    <S.HintButton
+                      aria-label={`${hintLabel}: ${item.prompt}`}
+                      aria-controls={`${supportId}-hint`}
+                      aria-expanded={level === 'hint'}
+                      title={hintLabel}
+                      onClick={() => toggle(item.id, 'hint')}
+                    >
+                      <HintIcon />
+                    </S.HintButton>
+                  ) : null}
+                  {item.action}
+                </S.PromptActions>
               ) : null}
               {item.cue ? (
                 <S.Guidance $numbered={numbered}>{item.cue}</S.Guidance>
