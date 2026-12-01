@@ -1,3 +1,4 @@
+import { MeetingPortrait } from './MeetingPortrait'
 import { useState } from 'react'
 import { Avatar } from '../Avatar/Avatar'
 import { SimulationIcon } from '../InteractiveMaterial/SimulationIcon'
@@ -7,6 +8,7 @@ import type { MeetingFrameProps } from './MeetingFrame.types'
 /** Static meeting illustration; decorative chrome never accesses devices or simulates a live connection. */
 export function MeetingFrame({
   main,
+  controls,
   inset,
   layout = 'spotlight',
   stageTone = 'dark',
@@ -74,15 +76,15 @@ export function MeetingFrame({
               >
                 {person.imageUrl &&
                 !failedParticipantImages.includes(person.imageUrl) ? (
-                  <img
+                  <MeetingPortrait
+                    frame={person.imageFrame}
                     src={person.imageUrl}
                     alt={person.imageAlt ?? person.name}
-                    onError={() =>
-                      setFailedParticipantImages((images) => [
-                        ...images,
-                        person.imageUrl!,
-                      ])
-                    }
+                    onError={() => {
+                      const url = person.imageUrl
+                      if (url)
+                        setFailedParticipantImages((images) => [...images, url])
+                    }}
                   />
                 ) : (
                   <Avatar
@@ -121,13 +123,16 @@ export function MeetingFrame({
               {person.imageUrl &&
               person.imageUrl !==
                 (position === 'main' ? failedMainImage : failedInsetImage) ? (
-                <img
+                <MeetingPortrait
+                  frame={person.imageFrame}
                   src={person.imageUrl}
                   alt={person.imageAlt ?? person.name}
                   onError={() => {
-                    if (position === 'main') setFailedMainImage(person.imageUrl)
-                    else setFailedInsetImage(person.imageUrl)
-                    onParticipantImageError?.(position, person.imageUrl!)
+                    const url = person.imageUrl
+                    if (!url) return
+                    if (position === 'main') setFailedMainImage(url)
+                    else setFailedInsetImage(url)
+                    onParticipantImageError?.(position, url)
                   }}
                 />
               ) : (
@@ -140,12 +145,15 @@ export function MeetingFrame({
       ) : (
         <S.Stage $tone={stageTone} $fit={imageFit}>
           {main.imageUrl && main.imageUrl !== failedMainImage ? (
-            <img
+            <MeetingPortrait
+              frame={main.imageFrame}
               src={main.imageUrl}
               alt={main.imageAlt ?? main.name}
               onError={() => {
-                setFailedMainImage(main.imageUrl)
-                onParticipantImageError?.('main', main.imageUrl!)
+                const url = main.imageUrl
+                if (!url) return
+                setFailedMainImage(url)
+                onParticipantImageError?.('main', url)
               }}
             />
           ) : (
@@ -177,12 +185,15 @@ export function MeetingFrame({
             {insetPresentation === 'video' &&
             inset.imageUrl &&
             inset.imageUrl !== failedInsetImage ? (
-              <img
+              <MeetingPortrait
+                frame={inset.imageFrame}
                 src={inset.imageUrl}
                 alt={inset.imageAlt ?? inset.name}
                 onError={() => {
-                  setFailedInsetImage(inset.imageUrl)
-                  onParticipantImageError?.('inset', inset.imageUrl!)
+                  const url = inset.imageUrl
+                  if (!url) return
+                  setFailedInsetImage(url)
+                  onParticipantImageError?.('inset', url)
                 }}
               />
             ) : (
@@ -209,16 +220,20 @@ export function MeetingFrame({
           ) : null}
         </>
       ) : null}
-      <S.Controls aria-hidden="true">
-        <S.Control as="span">
-          <SimulationIcon name="mic" />
-        </S.Control>
-        <S.Control as="span">
-          <SimulationIcon name="camera" />
-        </S.Control>
-        <S.Control as="span" $end>
-          <SimulationIcon name="hangup" />
-        </S.Control>
+      <S.Controls aria-hidden={controls == null ? true : undefined}>
+        {controls ?? (
+          <>
+            <S.Control as="span">
+              <SimulationIcon name="mic" />
+            </S.Control>
+            <S.Control as="span">
+              <SimulationIcon name="camera" />
+            </S.Control>
+            <S.Control as="span" $end>
+              <SimulationIcon name="hangup" />
+            </S.Control>
+          </>
+        )}
       </S.Controls>
     </S.Root>
   )

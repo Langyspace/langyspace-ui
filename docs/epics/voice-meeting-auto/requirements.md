@@ -1,0 +1,3 @@
+# requirements
+
+Reutilizar o MeetingFrame; imagem gerada consistente com estados de boca e piscar. Sincronizar animação com reprodução, pausa e fim do áudio, respeitando movimento reduzido. Iniciar automaticamente e usar VAD local para segmentar fala, com permissão de microfone e recuperação de autoplay bloqueado. Não enviar silêncio, não captar a própria resposta da IA, não manter microfone após sair/encerrar, não duplicar sessão/gasto em StrictMode/reload. Manter cotas do servidor, retry explícito, contexto e transcrição. Testar desktop/mobile, sessão automática, áudio bloqueado, permissão negada, silêncio, fala e encerramento.

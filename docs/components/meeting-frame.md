@@ -9,3 +9,5 @@ All material free-conversation pages use the spotlight frame with insetPresentat
 Stories cover spotlight initials/photos, side-by-side illustrations, failed-photo fallback, long names and a narrow container. Focused tests cover rendering, photo errors and noninteractive semantics. Human visual review remains pending.
 
 `insetPresentation` defaults to avatar for compatibility. The video variation displays the entire inset illustration with contain fitting and an independent image-error fallback; the main scene stays intact.
+
+The optional participant `imageFrame` renders a registered image atlas (columns, rows, index and aspectRatio). Consumers own timing and reduced-motion choices; no device access or playback is added to the library. `controls` optionally replaces the decorative bar with consumer-owned accessible controls. Omitting both retains the static materials contract. The VoicePortrait story demonstrates this composition.

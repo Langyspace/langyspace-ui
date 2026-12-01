@@ -230,3 +230,10 @@ export const LearnerCaption = styled(Caption)`
   max-width: 75%;
   margin-left: auto;
 `
+
+export const Portrait = styled.svg`
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+`
