@@ -41,6 +41,8 @@ try {
     ['a1-01', 's_visual1'],
     ['a1-02', 's_choice_firstname'],
     ['a1-02', 's_choice_surname'],
+    ['extra-influencer-routine', 'morning-warmup-V.1.1'],
+    ['trial-b2', 's_choice_boundary'],
   ]
   for (const [lesson, id] of cases) {
     const slide = await openSlide(lesson, id)
@@ -136,6 +138,17 @@ try {
         }
       }
     }
+    const firstOption = slide.locator('[data-ui-quiz-option]').first()
+    await firstOption.click()
+    assert.equal(await firstOption.getAttribute('aria-pressed'), 'true')
+    await page
+      .getByRole('button', { name: 'Próxima página', exact: true })
+      .click()
+    await slide.waitFor({ state: 'hidden' })
+    await page
+      .getByRole('button', { name: 'Página anterior', exact: true })
+      .click()
+    await slide.waitFor()
   }
   // The phone preview shares QuizOption, but has its own typography and measurements.
   await page.setViewportSize({ width: 1366, height: 768 })
