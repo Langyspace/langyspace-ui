@@ -196,6 +196,41 @@
       ]
     },
     {
+      "id": "s7",
+      "kind": "grammar",
+      "eyebrow": "Grammar",
+      "title": "Use like and likes in the simple present",
+      "instruction": "Say what you like. Ask “Do you like …?” and “Does Kim like …?”",
+      "minutes": 3,
+      "layout": "patterns",
+      "columns": {
+        "subject": "Meaning",
+        "verb": "Form",
+        "example": "Pattern and examples"
+      },
+      "rows": [
+        {
+          "id": "0",
+          "subject": "Affirmative",
+          "verb": "I / you / we / they like; he / she / it likes",
+          "example": "I like mangoes. She likes mangoes"
+        },
+        {
+          "id": "1",
+          "subject": "Negative",
+          "verb": "don’t / doesn’t + like",
+          "example": "I don’t like onions. She doesn’t like onions"
+        },
+        {
+          "id": "2",
+          "subject": "Question",
+          "verb": "Do / Does + subject + like + noun?",
+          "example": "Do you like apples? Does she like apples?"
+        }
+      ],
+      "note": "After does/doesn’t, use like without -s. Short answers use do/does: Yes, I do; No, she doesn’t. She likes → she doesn’t like."
+    },
+    {
       "id": "s_choice_apple",
       "kind": "image-choice",
       "choiceGroup": "a1-05.classroom",
@@ -215,7 +250,7 @@
       "kind": "image-choice",
       "choiceGroup": "a1-05.classroom",
       "title": "Ask about bananas",
-      "instruction": "Ask your teacher if they like this fruit. Then ask why",
+      "instruction": "Ask if your teacher likes this fruit. Swap roles and give your answer",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -290,8 +325,8 @@
       "id": "s_choice_alternative",
       "kind": "image-choice",
       "choiceGroup": "a1-05.classroom",
-      "title": "Offer a different fruit",
-      "instruction": "The apples are sold out. Offer what you can see, then ask your teacher what they’d choose",
+      "title": "Ask about another fruit",
+      "instruction": "There are no apples. Ask if your customer likes the fruit in the picture",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -301,7 +336,7 @@
       "options": [
         "These apples are fresh.",
         "I don’t have any oranges.",
-        "Would you like an orange?"
+        "Do you like oranges?"
       ],
       "correctIndex": 2
     },
@@ -336,41 +371,6 @@
         }
       ],
       "questionPurpose": "conversation"
-    },
-    {
-      "id": "s7",
-      "kind": "grammar",
-      "eyebrow": "Grammar",
-      "title": "Use like and likes in the simple present",
-      "instruction": "Choose the subject’s form and use do or does for negatives and questions",
-      "minutes": 3,
-      "layout": "patterns",
-      "columns": {
-        "subject": "Meaning",
-        "verb": "Form",
-        "example": "Pattern and examples"
-      },
-      "rows": [
-        {
-          "id": "0",
-          "subject": "Affirmative",
-          "verb": "I / you / we / they like; he / she / it likes",
-          "example": "I like mangoes. She likes mangoes"
-        },
-        {
-          "id": "1",
-          "subject": "Negative",
-          "verb": "don’t / doesn’t + like",
-          "example": "I don’t like onions. She doesn’t like onions"
-        },
-        {
-          "id": "2",
-          "subject": "Question",
-          "verb": "Do / Does + subject + like + noun?",
-          "example": "Do you like apples? Does she like apples?"
-        }
-      ],
-      "note": "After does/doesn’t, use like without -s. Short answers use do/does: Yes, I do; No, she doesn’t. She likes → she doesn’t like."
     },
     {
       "id": "s8",
@@ -488,8 +488,8 @@
     {
       "id": "s11",
       "kind": "activity",
-      "title": "Role-play the situation",
-      "instruction": "Let’s buy some fruit. Choose two fruits and ask me the price",
+      "title": "Buy fruit at the market",
+      "instruction": "Try “Two apples, please.” Choose your fruit, then ask “How much are they?”",
       "minutes": 4,
       "eyebrow": "Speaking task"
     },
@@ -528,7 +528,7 @@
       "id": "s91",
       "kind": "activity",
       "title": "Place Kim’s order",
-      "instruction": "Use the voice note to ask for Kim’s fruit and check the price",
+      "instruction": "You are buying fruit for Kim. Tell the seller what Kim wants, order the fruit and ask the price",
       "minutes": 2,
       "eyebrow": "Your turn"
     },

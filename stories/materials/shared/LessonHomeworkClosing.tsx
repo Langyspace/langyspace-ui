@@ -29,6 +29,9 @@ export function LessonHomeworkClosing({
   }, [review, active, materialKey])
   const showActivity = !review || active || visitedMaterial === materialKey
   const eyebrow = review ? previousLessonTitle || 'Last lesson' : 'After class'
+  const reviewInstruction = materialKey.startsWith('a1-')
+    ? 'Choose one activity. Show me a question or say one word from it'
+    : 'Which activities did you try? Share one thing you learned or found difficult'
   const mission = getExposureMission(materialKey)
   if (mission) {
     return (
@@ -70,11 +73,7 @@ export function LessonHomeworkClosing({
       density="compact"
       eyebrow={eyebrow}
       title={review ? 'Homework review' : title}
-      instruction={
-        review
-          ? 'Which activities did you try? Share one thing you learned or found difficult'
-          : instruction
-      }
+      instruction={review ? reviewInstruction : instruction}
     >
       {showActivity && (
         <LessonHomeworkGallery

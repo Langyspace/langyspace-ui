@@ -10,3 +10,8 @@ export interface SymbolItem extends RecordedAudioLine {
   symbol: string
   word: string
 }
+
+export interface ContactCheck extends RecordedAudioLine {
+  field?: 'first' | 'last' | 'phone'
+  reply?: string
+}

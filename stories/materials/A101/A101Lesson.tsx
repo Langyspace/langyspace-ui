@@ -1,5 +1,6 @@
 import { ReviewedLesson } from '../shared/ReviewedLesson'
 import type { ReviewedPage } from '../shared/ReviewedLesson.types'
+import { PictureStrip } from '../../../src/components/Exercise/PictureStrip'
 import { CountryFeelingRoleplay } from './CountryFeelingRoleplay'
 import { MaterialPersonalDialogue } from '../shared/MaterialPersonalDialogue'
 import type { MaterialPersonalDialogueTurn } from '../shared/MaterialPersonalDialogue.types'
@@ -60,6 +61,15 @@ const pages = (data.pages as readonly ReviewedPage[]).map((page) =>
         }
       : page,
 )
+const greetingTimes = [
+  { id: 'morning', caption: '7:00 a.m.', alt: 'Ana waves hello at sunrise.' },
+  { id: 'evening', caption: '6:00 p.m.', alt: 'Ana greets Kim at dusk.' },
+  {
+    id: 'night',
+    caption: '10:00 p.m.',
+    alt: 'Kim says goodbye as Ana goes to bed.',
+  },
+].map((item) => ({ ...item, src: preparedImage(`greeting-${item.id}107`) }))
 export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
   return (
     <ReviewedLesson
@@ -86,11 +96,18 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
           />
         ),
         s10: <CountryFeelingRoleplay />,
+        s_greeting_visits: (
+          <PictureStrip
+            items={greetingTimes}
+            density="compact"
+            aria-label="Three times to meet or say goodbye"
+          />
+        ),
         s_roleplay_challenge110: ({ active }) => (
           <CountryFeelingRoleplay challenge active={active} />
         ),
       }}
-      freeConversationInstruction="What’s your name? Say hello to each other and talk about where you’re from and how you feel today"
+      freeConversationInstruction="Say hello and meet Teacher. Ask about names, countries and feelings. Then introduce Teacher to a friend"
     />
   )
 }

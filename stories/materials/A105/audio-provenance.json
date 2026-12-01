@@ -131,9 +131,25 @@
       "voiceName": "Jessica - Playful, Bright, Warm",
       "provider": "elevenlabs",
       "modelId": "eleven_multilingual_v2",
-      "durationSeconds": 0.928798,
-      "sha256": "c38f57a416ee842409b3a8eb29f8614e7c5b212d701a4eb42cd469d742e70706",
-      "file": "assets/audio/vocab.lettuce.mp3"
+      "durationSeconds": 0.835918,
+      "sha256": "ebdc7f33d104b0c76f9f8a2c80c1210dda5ddf595144780b693a5df5b22364da",
+      "file": "assets/audio/vocab.lettuce.mp3",
+      "requestId": "8qAFM6uBELDr8bE5SiHf",
+      "requestBody": {
+        "text": "Lettuce.",
+        "model_id": "eleven_multilingual_v2",
+        "language_code": "en",
+        "seed": 26101,
+        "previous_text": "A carrot. An onion.",
+        "next_text": "Corn. A potato.",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.78,
+          "style": 0,
+          "use_speaker_boost": true,
+          "speed": 0.94
+        }
+      }
     },
     {
       "id": "vocab.corn",

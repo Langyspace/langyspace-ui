@@ -494,11 +494,18 @@ function PageContent({
         onStepToggle={() => undefined}
         tracker={
           choice ? (
-            <Common.Stack>
+            <Common.Surface>
+              <Common.Heading>{choice.label}</Common.Heading>
+              <KeyValueList
+                tone="material"
+                items={choice.facts.map((fact, index) => ({
+                  ...fact,
+                  id: String(index),
+                }))}
+              />
               <RevealCard
                 presentation="prompt"
                 revealed={helpLevel === 'full'}
-                answerMinLines={3}
                 answer={`${choice.introduction} ${choice.detail}`}
                 guidance={{
                   level: helpLevel,
@@ -508,17 +515,7 @@ function PageContent({
               >
                 Speaking support
               </RevealCard>
-              <Common.Surface>
-                <Common.Heading>{choice.label}</Common.Heading>
-                <KeyValueList
-                  tone="material"
-                  items={choice.facts.map((fact, index) => ({
-                    ...fact,
-                    id: String(index),
-                  }))}
-                />
-              </Common.Surface>
-            </Common.Stack>
+            </Common.Surface>
           ) : undefined
         }
       >

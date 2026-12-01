@@ -46,6 +46,9 @@ export const Panel = styled.section.withConfig({
     css`
       width: 100%;
       max-width: ${warmupMaxWidth};
+      &[data-classroom-choice] {
+        max-width: 100%;
+      }
       margin-inline: auto;
       padding: 0;
       border: 0;
@@ -131,13 +134,27 @@ export const Warmup = styled.div`
   width: 100%;
   min-width: 0;
 `
-export const WarmupMedia = styled.div<{ $presentation?: boolean }>`
+export const WarmupMedia = styled.div`
+  width: 100%;
+  min-width: 0;
+`
+export const WarmupPicture = styled.div<{ $presentation?: boolean }>`
   position: relative;
   display: grid;
   gap: ${theme.spacing[3]};
   width: 100%;
   min-width: 0;
   margin-inline: ${(p) => (p.$presentation ? 'auto' : undefined)};
+  ${(p) =>
+    p.$presentation &&
+    css`
+      @container (min-width: ${theme.breakpoints.md}) {
+        max-width: clamp(7.5rem, 49.5cqh, 34.5rem);
+      }
+      @container (max-height: 28rem) and (orientation: landscape) {
+        max-width: 34.5cqh;
+      }
+    `}
   /* Scene at the slot root or in a simple stack; nested speaker avatars retain their sizes. */
   > img:not([data-exercise-media-badge]),
   > div > img:first-child {

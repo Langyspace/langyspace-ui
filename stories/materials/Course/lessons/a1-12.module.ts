@@ -1,3 +1,4 @@
+import park from '../assets/a1-09-choice-park.webp'
 import choiceImage0 from '../assets/a1-12-choice-weather.webp'
 import choiceImage1 from '../assets/a1-12-choice-time.webp'
 import choiceImage2 from '../assets/a1-12-choice-museum.webp'
@@ -60,6 +61,7 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a1-09-choice-park': park,
     'a1-12-choice-weather': choiceImage0,
     'a1-12-choice-time': choiceImage1,
     'a1-12-choice-museum': choiceImage2,

@@ -158,12 +158,18 @@ export const gaps = [
     parts: ['Yes, ', { id: 'g6', answer: 'that’s right' }, '.'],
   },
 ] as const
-export const call = [
-  { id: 'C.1', text: 'Hi, Ana! It’s Kim. I’m checking your contact details.' },
-  { id: 'C.2', text: 'Your first name is E-N-A. Is that right?' },
-  { id: 'C.3', text: 'Your last name is S-O-U-Z-A. Is that right?' },
-  { id: 'C.4', text: 'Your phone number is 984 221 517. Is that right?' },
+// The displayed reference gives Ana's real answer; Kim's recordings include deliberate mistakes.
+export const callChecks = [
+  { id: 'C.1' },
+  { id: 'C.2', field: 'first', reply: 'No, sorry. It’s A-N-A.' },
+  { id: 'C.3', field: 'last', reply: 'Yes, that’s right. S-O-U-Z-A.' },
+  { id: 'C80.4', field: 'phone', reply: 'No, sorry. Five zero seven.' },
 ] as const
+export const contactOptions = [
+  { id: 'ana-lima', label: 'Ana Lima', value: '555 0126' },
+  { id: 'bia-lima', label: 'Bia Lima', value: '555 0128' },
+  { id: 'ana-lira', label: 'Ana Lira', value: '555 0128' },
+]
 export const prompts = {
   comprehension: [
     {
@@ -205,23 +211,3 @@ export const anaContact = [
   { id: 'last', label: 'Last name', value: 'Souza' },
   { id: 'phone', label: 'Phone number', value: '984 221 507' },
 ]
-export const pageOrder = [
-  's1',
-  's2',
-  's3',
-  's4',
-  's5',
-  's6',
-  's7',
-  's8',
-  's10',
-  's11',
-  's14',
-  's13',
-  's15',
-  's16',
-  's17',
-] as const
-export const pageMinutes = [
-  2, 3, 3, 3, 3, 4, 2, 7, 3, 5, 5, 4, 3, 2, 1,
-] as const

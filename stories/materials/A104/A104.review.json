@@ -167,9 +167,9 @@
       "questions": [
         {
           "id": "d1",
-          "prompt": "When will they go to the gym?",
-          "hint": "They’ll go on … at …",
-          "answer": "They’ll go on Tuesday at seven in the evening"
+          "prompt": "What day and time does Kim go to the gym?",
+          "hint": "On … at …",
+          "answer": "Kim goes on Tuesday at seven in the evening"
         },
         {
           "id": "s6.q98.2",
@@ -541,9 +541,9 @@
         },
         {
           "id": "s9.q98.3",
-          "prompt": "Where does Kim suggest meeting?",
-          "hint": "She suggests meeting at …",
-          "answer": "Kim suggests meeting at the gym"
+          "prompt": "Where does Kim want to meet?",
+          "hint": "At the …",
+          "answer": "Kim wants to meet at the gym"
         }
       ]
     },
@@ -569,9 +569,9 @@
         },
         {
           "id": "s91.q98.3",
-          "prompt": "Shall we meet at the gym?",
+          "prompt": "Can we meet at the gym?",
           "cue": "Confirm the place or suggest another one",
-          "hint": "Yes, let’s meet at the gym / Can we meet at … instead?"
+          "hint": "Yes, at the gym. / Can we meet at …?"
         }
       ],
       "questionPurpose": "conversation"

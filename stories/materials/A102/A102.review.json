@@ -13,7 +13,7 @@
       "id": "s2",
       "kind": "activity",
       "title": "Say the numbers",
-      "instruction": "Digits for your number. Say the digits, then click to check and listen",
+      "instruction": "Say each digit. Tap to hear and see the word. Tap again to hide it",
       "minutes": 3,
       "eyebrow": "Vocabulary"
     },
@@ -21,8 +21,8 @@
       "id": "s6",
       "kind": "activity",
       "title": "Say the letters",
-      "instruction": "The alphabet. Use this chart when you need a letter. Click to listen",
-      "minutes": 4,
+      "instruction": "Spell your name. Tap any letter you need to hear again",
+      "minutes": 2,
       "eyebrow": "Reference"
     },
     {
@@ -226,7 +226,7 @@
       "kind": "image-choice",
       "choiceGroup": "a1-02.classroom",
       "title": "Give your last name",
-      "instruction": "Your teacher asks for your surname. Choose a reply, then make up and spell another surname",
+      "instruction": "What’s your last name? Choose a reply, then spell a name",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -257,9 +257,9 @@
         },
         {
           "id": "ask",
-          "prompt": "Would you like my number?",
-          "cue": "Ask for my phone number",
-          "hint": "Yes, please. What’s your number?",
+          "prompt": "Your turn. I’m a new student.",
+          "cue": "Ask for my number",
+          "hint": "What’s your phone number?",
           "answer": "One possible response"
         },
         {
@@ -278,7 +278,7 @@
       "eyebrow": "Grammar",
       "title": "Use my and your before a noun",
       "instruction": "Choose a possessive adjective to show whose name or number you mean",
-      "minutes": 3,
+      "minutes": 2,
       "layout": "patterns",
       "columns": {
         "subject": "Meaning",
@@ -312,7 +312,7 @@
       "kind": "dialogue",
       "title": "Complete the conversation",
       "instruction": "You are Ana and Teacher is Kim. Say the missing words as you practise, then swap roles",
-      "minutes": 2,
+      "minutes": 3,
       "eyebrow": "Complete the conversation",
       "dialogueGroup": "A1.02.practice99",
       "lines": [
@@ -398,17 +398,25 @@
       "id": "s13",
       "kind": "activity",
       "title": "Share and spell your details",
-      "instruction": "Save my contact. Give your details and check what I type",
-      "minutes": 6,
+      "instruction": "Give a made-up name and number. Ask Teacher to read them back. Correct one detail together",
+      "minutes": 5,
       "eyebrow": "Speaking task"
     },
     {
       "id": "s14",
       "kind": "activity",
       "title": "Listen and respond",
-      "instruction": "Kim checks the contact. Answer as Ana. Confirm what is right and correct the number",
+      "instruction": "Answer as Ana. Say yes or no, then spell the name or say the last three digits on her card",
       "minutes": 4,
       "eyebrow": "Listening"
+    },
+    {
+      "id": "s_find_contact",
+      "kind": "activity",
+      "title": "Find the right contact",
+      "instruction": "Teacher picks a contact. Ask for the last name and number. Say who it is, then swap roles",
+      "eyebrow": "Roleplay",
+      "minutes": 4
     },
     {
       "id": "s_video102",
@@ -416,7 +424,7 @@
       "eyebrow": "Watch and talk",
       "title": "Watch and answer",
       "instruction": "Watch how Paul asks Bob to repeat, then practise checking a name",
-      "minutes": 4,
+      "minutes": 3,
       "video": {
         "videoId": "K5GJt-CRiFk",
         "startSeconds": 50,
