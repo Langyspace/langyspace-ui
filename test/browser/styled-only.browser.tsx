@@ -647,3 +647,25 @@ it('keeps both status columns in the same laptop row while resizing', () => {
     expect(measure(wide)).toBeCloseTo(wideHeight)
   }
 })
+
+it('centers the compact slide switch in both views', async () => {
+  const user = userEvent.setup()
+  render(
+    <Composition.DialogueColumn $stretched={false} data-slide-fit="">
+      <SlidePage title="Discuss the demo" questions={<p>What is blocked?</p>}>
+        <p>Friday demo</p>
+      </SlidePage>
+    </Composition.DialogueColumn>,
+  )
+  const tabs = screen.getByRole('group', { name: 'Exercise view' })
+  const center = (node: Element) => {
+    const { left, width } = node.getBoundingClientRect()
+    return left + width / 2
+  }
+  const distanceFromCenter = () => center(tabs) - center(tabs.parentElement!)
+
+  expect(distanceFromCenter()).toBeCloseTo(0, 0)
+  await user.click(screen.getByRole('button', { name: 'Questions' }))
+  expect(screen.getByText('What is blocked?')).toBeVisible()
+  expect(distanceFromCenter()).toBeCloseTo(0, 0)
+})

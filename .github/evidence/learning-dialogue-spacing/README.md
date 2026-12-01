@@ -22,3 +22,5 @@ passou. [Medições](measurements.json)
 A revisão de cor e responsividade tem [comparativos próprios](responsive/README.md).
 
 O quadro **Ready / Blocked** da página 16 tem [comparativos de redimensionamento](laptop-board/README.md).
+
+A revisão do seletor compacto tem [comparativos de alinhamento das abas](centered-tabs/README.md).
