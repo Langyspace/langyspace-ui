@@ -1,15 +1,26 @@
 import type { ComponentPropsWithRef, ReactNode } from 'react'
 
+export interface MeetingImageFrame {
+  columns: number
+  rows: number
+  index: number
+  aspectRatio?: number
+}
+
 export interface MeetingParticipant {
   id?: string
   name: string
   imageUrl?: string
   imageAlt?: string
+  /** Optional registered image-atlas frame; consumer owns playback timing. */
+  imageFrame?: MeetingImageFrame
 }
 export interface MeetingFrameProps extends Omit<
   ComponentPropsWithRef<'figure'>,
   'children'
 > {
+  /** Omit to keep the original decorative controls used by lesson illustrations. */
+  controls?: ReactNode
   main: MeetingParticipant
   inset: MeetingParticipant
   /** Equal video tiles for a shared conversation; spotlight preserves the original inset frame. */

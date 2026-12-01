@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
+import portraitAtlas from './assets/evelyn-atlas-v1.webp'
 import { MeetingFrame } from '../../../src/components/Device/MeetingFrame'
 import { MaterialTheme } from '../../materials/shared/MaterialTheme'
 import teacherScene from '../../materials/shared/assets/free-conversation-teacher63.webp'
@@ -148,4 +149,19 @@ export const SharedApplicationCaptionsNarrow: Story = {
   ...SharedApplicationCaptions,
   globals: { viewport: { value: 'mobile1', isRotated: false } },
   tags: ['layout-boundary', 'visual-review'],
+}
+
+export const VoicePortrait: Story = {
+  args: {
+    main: {
+      name: 'Evelyn · AI teacher',
+      imageUrl: portraitAtlas,
+      imageAlt: 'Evelyn in the Langy illustrated character style',
+      imageFrame: { columns: 2, rows: 4, index: 1, aspectRatio: 1.5 },
+    },
+    inset: { name: 'You' },
+    caption: "Hi! I'm Evelyn. Me conta, how's your day going?",
+    controls: <Button onClick={() => undefined}>Mute microphone</Button>,
+  },
+  tags: ['visual-review'],
 }

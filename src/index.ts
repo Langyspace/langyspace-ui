@@ -527,6 +527,7 @@ export { ComicRolePlay } from './components/Exercise/ComicRolePlay'
 export { MeetingFrame } from './components/Device/MeetingFrame'
 export type {
   MeetingFrameProps,
+  MeetingImageFrame,
   MeetingParticipant,
 } from './components/Device/MeetingFrame.types'
 export type {

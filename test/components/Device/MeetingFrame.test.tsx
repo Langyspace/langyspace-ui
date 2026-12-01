@@ -34,7 +34,7 @@ it('renders supplied participant photos and falls back safely after either photo
 it('shows an illustrated teacher and learner enjoying a free conversation with generic role labels', () => {
   const { container } = render(<FreeConversationPage />)
   expect(
-    screen.getByRole('heading', { name: 'Free conversation' }),
+    screen.getByRole('heading', { name: 'Have a free conversation' }),
   ).toBeVisible()
   expect(screen.getByText(/Choose any topic/)).toBeVisible()
   expect(screen.getByText('Teacher')).toBeVisible()
@@ -122,4 +122,42 @@ it('renders a full scene in the small video inset and keeps its failure separate
   expect(main).toBeVisible()
   expect(screen.queryByRole('img', { name: 'Student' })).not.toBeInTheDocument()
   expect(screen.getByText('Student')).toBeVisible()
+})
+
+it('renders a registered portrait frame and real controls only when explicitly supplied', () => {
+  const action = vi.fn()
+  const { container, rerender } = render(
+    <MeetingFrame
+      main={{
+        name: 'AI teacher',
+        imageUrl: '/portrait.webp',
+        imageFrame: { columns: 2, rows: 3, index: 2 },
+      }}
+      inset={{ name: 'You' }}
+      controls={<button onClick={action}>Mute microphone</button>}
+    />,
+  )
+  const face = screen.getByRole('img', { name: 'AI teacher' })
+  expect(face).toHaveAttribute('data-frame-index', '2')
+  expect(container.querySelector('image')).toHaveAttribute('y', '-1')
+  fireEvent.click(screen.getByRole('button', { name: 'Mute microphone' }))
+  expect(action).toHaveBeenCalledOnce()
+  rerender(
+    <MeetingFrame
+      main={{
+        name: 'AI teacher',
+        imageUrl: '/portrait.webp',
+        imageFrame: { columns: 2, rows: 3, index: 999 },
+      }}
+      inset={{ name: 'You' }}
+    />,
+  )
+  expect(screen.getByRole('img', { name: 'AI teacher' })).toHaveAttribute(
+    'data-frame-index',
+    '5',
+  )
+  fireEvent.error(container.querySelector('image')!)
+  expect(
+    screen.queryByRole('img', { name: 'AI teacher' }),
+  ).not.toBeInTheDocument()
 })

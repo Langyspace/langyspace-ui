@@ -1,0 +1,35 @@
+{
+  "character": "evelyn-carter",
+  "mode": "built-in image_gen, text only",
+  "canonicalSource": "Langyspace/langyspace-ui@dc7e289c3a257ec47be4a507ad1096e7c6bdb8d3",
+  "canonicalStyle": "docs/materials/prompts/langy-illustration-v1.8.txt",
+  "stylePrefixSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489",
+  "promptSha256": "f3b65e00f49ce8e410ace06260bfbcede25f9b6c5d4a3d13961db73e16a896e1",
+  "original": "/Users/margaridamartins/.codex/generated_images/01a18928-88bb-75e2-a951-8cff6e3ea6d8/exec-b1c0bbbb-6242-49c6-ab0d-02e08ecc8fc9.png",
+  "assetSha256": "32ae1817e69b8cd02fe64ec93683fa63a4ba4cd62dae0be87887643b7c9b3d67",
+  "columns": 2,
+  "rows": 4,
+  "aspectRatio": 1.5,
+  "frames": [
+    "rest",
+    "small-open",
+    "ah",
+    "oh-oo",
+    "ee",
+    "fv",
+    "blink",
+    "ltd"
+  ],
+  "voice": {
+    "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+    "sourceName": "Alice - Clear, Engaging Educator",
+    "model": "eleven_v4_turbo",
+    "format": "mp3_44100_64",
+    "settings": {
+      "stability": 0.45,
+      "similarity_boost": 0.75
+    }
+  },
+  "greeting": "Hi! I'm Evelyn. Me conta, how's your day going?",
+  "biographyChanged": false
+}
