@@ -40,6 +40,10 @@ try {
   const cases = [
     ['a1-01', 's_visual1'],
     ['a1-02', 's_choice_firstname'],
+    ['a1-02', 's_choice_spelling'],
+    ['a1-02', 's_choice_number'],
+    ['a1-02', 's_choice_repeat'],
+    ['a1-02', 's_choice_confirm'],
     ['a1-02', 's_choice_surname'],
     ['extra-influencer-routine', 'morning-warmup-V.1.1'],
     ['trial-b2', 's_choice_boundary'],
@@ -50,7 +54,7 @@ try {
     await picture.waitFor({ state: 'visible' })
     await picture.evaluate(async (img) => {
       await img.decode()
-      await document.fonts.ready
+      await img.ownerDocument.fonts.ready
     })
     for (const [width, height] of [
       [1366, 768],
@@ -64,7 +68,9 @@ try {
       await slide.evaluate(
         () =>
           new Promise((resolve) =>
-            requestAnimationFrame(() => requestAnimationFrame(resolve)),
+            globalThis.requestAnimationFrame(() =>
+              globalThis.requestAnimationFrame(resolve),
+            ),
           ),
       )
       const image = await picture.boundingBox()
@@ -73,21 +79,37 @@ try {
         .boundingBox()
       const options = slide.locator('[data-ui-quiz-option]')
       assert.equal(await options.count(), 3)
-      if (id === 's_choice_surname' && width === 1366) {
-        const fontAtReceiver = await options
-          .first()
-          .locator('span')
-          .nth(1)
-          .evaluate((el) => {
-            const scale = el.getBoundingClientRect().height / el.offsetHeight
-            return (
-              (parseFloat(getComputedStyle(el).fontSize) * scale * 390) / 1366
-            )
-          })
-        assert.ok(
-          fontAtReceiver >= 12.6,
-          'The shared 1366px screen must keep contact answers readable at 390px',
+      if (lesson === 'a1-02' && width === 1366) {
+        const spokenText = slide.locator(
+          'header h2, header h2 + div, [data-ui-quiz-option] span:nth-child(2)',
         )
+        const reading = await spokenText.evaluateAll((nodes) =>
+          nodes.map((node) => {
+            const scale =
+              node.getBoundingClientRect().height / node.offsetHeight
+            const range = node.ownerDocument.createRange()
+            range.selectNodeContents(node)
+            const { right, bottom } = range.getBoundingClientRect()
+            return {
+              font:
+                parseFloat(globalThis.getComputedStyle(node).fontSize) * scale,
+              right,
+              bottom,
+            }
+          }),
+        )
+        assert.equal(reading.length, 5)
+        for (const text of reading) {
+          assert.ok(
+            (text.font * 390) / width >= 12.6,
+            `${id}: shared instructions and replies must remain readable at 390px`,
+          )
+          // The upper-left 80% remains visible at 125% zoom in the tested call.
+          assert.ok(
+            text.right <= width / 1.25 + 1 && text.bottom <= height / 1.25 + 1,
+            `${id}: receiver zoom clips the oral task or an answer`,
+          )
+        }
       }
       for (const choice of await options.all()) {
         const bounds = await choice.boundingBox()
@@ -99,11 +121,11 @@ try {
         )
         if (sideBySide) {
           assert.ok(
-            image.x + image.width <= bounds.x,
+            bounds.x + bounds.width <= image.x,
             `${label}: reading columns overlap`,
           )
           assert.ok(
-            Math.abs(heading.x - image.x) <= 2,
+            Math.abs(heading.x - bounds.x) <= 2,
             `${label}: reading header alignment`,
           )
         } else {
@@ -162,7 +184,8 @@ try {
     await compactQuiz
       .first()
       .evaluate((el) =>
-        getComputedStyle(el)
+        globalThis
+          .getComputedStyle(el)
           .getPropertyValue('--illustrated-option-type')
           .trim(),
       ),

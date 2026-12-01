@@ -1,6 +1,7 @@
 import { css, styled } from 'styled-components'
 import laptopArtwork from '../../assets/device/silver-laptop.webp?no-inline'
 import { theme } from '../../foundations/theme/theme'
+import { readAloudPresentationType } from '../../foundations/layout/presentationMedia'
 import { alpha } from '../../foundations/theme/alpha'
 import { recipe, Stack as SharedStack } from './Exercise.shared.styles'
 
@@ -65,7 +66,10 @@ export const Panel = styled.section.withConfig({
     css`
       @container (min-width: ${theme.breakpoints.md}) {
         max-width: 100%;
-        --illustrated-option-type: clamp(1.625rem, 3.3cqw, 3rem);
+        --illustrated-option-type: ${readAloudPresentationType};
+        [data-ui-quiz-option] {
+          line-height: 1.15;
+        }
       }
       @container (min-width: ${theme.breakpoints.md}) and (max-height: 28rem) {
         /* This space scales with the slide, while the page controls stay at 40px. */
@@ -155,6 +159,13 @@ export const Warmup = styled.div<{ $readAloud?: boolean }>`
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: ${theme.spacing[5]};
         align-items: center;
+        grid-auto-flow: dense;
+        > [data-exercise-media] {
+          grid-column: 2;
+        }
+        > ${Stack} {
+          grid-column: 1;
+        }
         > ${PanelHeading} {
           grid-column: 1 / -1;
         }

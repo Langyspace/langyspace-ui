@@ -132,8 +132,8 @@
       "kind": "image-choice",
       "choiceGroup": "a1-02.classroom",
       "choiceLayout": "read-aloud",
-      "title": "Ask for a first name",
-      "instruction": "You’re the receptionist. Ask for a first name, then swap roles",
+      "title": "Ask for a first name, then swap roles",
+      "instruction": "You’re the receptionist",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -152,8 +152,8 @@
       "kind": "image-choice",
       "choiceGroup": "a1-02.classroom",
       "choiceLayout": "read-aloud",
-      "title": "Ask how to spell a name",
-      "instruction": "The barista hears “Bia”. Choose a question, then spell a name for your teacher",
+      "title": "Ask for the spelling, then spell a name",
+      "instruction": "You’re the barista. You hear “Bia”",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -172,8 +172,8 @@
       "kind": "image-choice",
       "choiceGroup": "a1-02.classroom",
       "choiceLayout": "read-aloud",
-      "title": "Ask for a phone number",
-      "instruction": "You’re the receptionist. Ask for a phone number, then say it back",
+      "title": "Ask for a phone number, then repeat it",
+      "instruction": "You’re the receptionist",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -193,7 +193,7 @@
       "choiceGroup": "a1-02.classroom",
       "choiceLayout": "read-aloud",
       "title": "Ask someone to say it again",
-      "instruction": "You only heard the first three digits. Choose a reply, then practise repeating a number",
+      "instruction": "You heard three digits. Say it back",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -212,8 +212,8 @@
       "kind": "image-choice",
       "choiceGroup": "a1-02.classroom",
       "choiceLayout": "read-aloud",
-      "title": "Check what you heard",
-      "instruction": "You think you heard 555 0126. Check the number, then swap roles",
+      "title": "Check the number, then swap roles",
+      "instruction": "You think you heard 555 0126",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -232,8 +232,8 @@
       "kind": "image-choice",
       "choiceGroup": "a1-02.classroom",
       "choiceLayout": "read-aloud",
-      "title": "Give your last name",
-      "instruction": "What’s your last name? Choose a reply, then spell a name",
+      "title": "Choose a reply, then spell the name",
+      "instruction": "“What’s your last name?”",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
