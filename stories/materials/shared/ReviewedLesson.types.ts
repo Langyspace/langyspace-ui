@@ -135,6 +135,7 @@ export type ReviewedPage = PageBase &
     | {
         kind: 'image-choice'
         choiceGroup: string
+        choiceLayout?: 'stacked' | 'read-aloud'
         image: PictureImageProps
         imageBadge?: { src: string; alt: string }
         options: readonly string[]

@@ -31,7 +31,7 @@ export const Navigation = styled.nav`
 `
 export const Panel = styled.section.withConfig({
   componentId: 'lsui-sc-exercise-panel',
-})<{ $warmup?: boolean }>`
+})<{ $warmup?: boolean; $illustrated?: boolean; $readAloud?: boolean }>`
   min-width: 0;
   padding: ${theme.spacing[3]} ${theme.spacing[4]};
   border: 1px solid ${(p) => recipe(p).border};
@@ -46,15 +46,30 @@ export const Panel = styled.section.withConfig({
     css`
       width: 100%;
       max-width: ${warmupMaxWidth};
-      &[data-classroom-choice] {
-        max-width: 100%;
-      }
       margin-inline: auto;
       padding: 0;
       border: 0;
       background: transparent;
       @container (max-width: ${theme.breakpoints.md}) {
         padding: 0;
+      }
+    `}
+  ${(p) =>
+    p.$illustrated &&
+    css`
+      /* The artwork and answer rows share the same column at every width. */
+      --illustrated-option-type: clamp(1.25rem, 3.8cqh, 1.875rem);
+    `}
+  ${(p) =>
+    p.$readAloud &&
+    css`
+      @container (min-width: ${theme.breakpoints.md}) {
+        max-width: 100%;
+        --illustrated-option-type: clamp(1.625rem, 3.3cqw, 3rem);
+      }
+      @container (min-width: ${theme.breakpoints.md}) and (max-height: 28rem) {
+        /* This space scales with the slide, while the page controls stay at 40px. */
+        padding-bottom: ${theme.spacing[24]};
       }
     `}
 `
@@ -127,34 +142,32 @@ export const Media = styled.div`
   }
 `
 
-export const Warmup = styled.div`
+export const Warmup = styled.div<{ $readAloud?: boolean }>`
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: ${theme.spacing[3]};
   width: 100%;
   min-width: 0;
+  ${(p) =>
+    p.$readAloud &&
+    css`
+      @container (min-width: ${theme.breakpoints.md}) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: ${theme.spacing[5]};
+        align-items: center;
+        > ${PanelHeading} {
+          grid-column: 1 / -1;
+        }
+      }
+    `}
 `
-export const WarmupMedia = styled.div`
-  width: 100%;
-  min-width: 0;
-`
-export const WarmupPicture = styled.div<{ $presentation?: boolean }>`
+export const WarmupMedia = styled.div<{ $presentation?: boolean }>`
   position: relative;
   display: grid;
   gap: ${theme.spacing[3]};
   width: 100%;
   min-width: 0;
   margin-inline: ${(p) => (p.$presentation ? 'auto' : undefined)};
-  ${(p) =>
-    p.$presentation &&
-    css`
-      @container (min-width: ${theme.breakpoints.md}) {
-        max-width: clamp(7.5rem, 49.5cqh, 34.5rem);
-      }
-      @container (max-height: 28rem) and (orientation: landscape) {
-        max-width: 34.5cqh;
-      }
-    `}
   /* Scene at the slot root or in a simple stack; nested speaker avatars retain their sizes. */
   > img:not([data-exercise-media-badge]),
   > div > img:first-child {
