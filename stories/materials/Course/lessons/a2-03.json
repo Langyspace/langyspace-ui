@@ -322,30 +322,30 @@
     {
       "id": "s_personal",
       "kind": "questions",
-      "title": "Describe what happened",
-      "instruction": "Imagine you’re late to meet me. It started raining on the way",
+      "title": "Talk about yesterday morning",
+      "instruction": "Imagine a friend came to see you yesterday. Take turns telling the story",
       "minutes": 3,
       "eyebrow": "Your turn",
       "items": [
         {
           "id": "0",
-          "prompt": "What were you doing when it started to rain?",
-          "cue": "Say what you were doing when the rain started",
-          "hint": "I was walking to the bus stop when it started to rain",
+          "prompt": "Where were you yesterday morning?",
+          "cue": "Choose a place where a friend can visit you",
+          "hint": "I was at home. / I was at a café.",
           "answer": "One possible response"
         },
         {
           "id": "1",
-          "prompt": "Why were you late?",
-          "cue": "Apologise and explain the delay",
-          "hint": "Sorry I’m late. I missed the bus",
+          "prompt": "What were you doing when your friend arrived?",
+          "cue": "Put the activity and your friend’s arrival together",
+          "hint": "I was having breakfast when my friend arrived.",
           "answer": "One possible response"
         },
         {
           "id": "personal.follow-up94",
-          "prompt": "What happened next?",
-          "cue": "Finish your story and ask about my trip here",
-          "hint": "I took the next bus. How did you get here?",
+          "prompt": "What did you do together?",
+          "cue": "Finish your story. Then ask your teacher about theirs",
+          "hint": "We had coffee. What did you do?",
           "answer": "One possible response"
         }
       ],
@@ -375,7 +375,7 @@
       "kind": "image-choice",
       "choiceGroup": "a2-03.classroom",
       "title": "Apologise and explain the delay",
-      "instruction": "Your teacher has been waiting. Apologise and give the reason, then swap roles",
+      "instruction": "You’re late because the station was closed. Apologise to your teacher and explain why, then swap roles",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -392,30 +392,22 @@
     {
       "id": "s_mission",
       "kind": "activity",
-      "title": "Tell a story about a delay",
-      "instruction": "Use the three pictures to tell a short story. Say what was happening when things changed",
-      "minutes": 2,
+      "title": "Explain why you’re late",
+      "instruction": "You arrive at the café at 12:40. Apologise to your friend and use the three pictures to explain the delay. Then swap roles",
+      "minutes": 5,
       "eyebrow": "Speaking task"
-    },
-    {
-      "id": "s_mission_story",
-      "kind": "activity",
-      "title": "Tell the story",
-      "instruction": "Explain the delay. Use the three time anchors to explain what happened",
-      "minutes": 3,
-      "eyebrow": "Your story"
     },
     {
       "id": "s_listening",
       "kind": "listening",
       "title": "Listen and answer",
-      "instruction": "Leo is delayed too. Listen for the new information and decide how to respond",
+      "instruction": "Listen to Kim’s message about Leo. Find out why he’s late and what he wants you to do",
       "minutes": 5,
       "eyebrow": "Listening",
       "message": "Hi, Ana. Leo just called me. He was driving to the café when he got stuck in traffic. There’s a lot of traffic near the station, so he’s running late too. He thinks he can be here at one thirty. He’s fine, and he says we should order our food now. Shall we get a table?",
       "audioText": "Hi, Ana. Leo just called me. He was driving to the café when he got stuck in traffic. There’s a lot of traffic near the station, so he’s running late too. He thinks he can be here at one thirty. He’s fine, and he says we should order our food now. Shall we get a table?",
       "audioId": "A203-L81.1",
-      "greeting": "I’ve heard from Leo about the traffic",
+      "greeting": "Leo just called me",
       "items": [
         {
           "id": "listen",
@@ -425,15 +417,15 @@
         },
         {
           "id": "s_listening.q98.2",
-          "prompt": "What time does Leo expect to arrive?",
-          "hint": "He expects to arrive at …",
-          "answer": "Leo expects to arrive at one thirty"
+          "prompt": "What time does Leo think he can get to the café?",
+          "hint": "At …",
+          "answer": "At one thirty"
         },
         {
           "id": "s_listening.q98.3",
-          "prompt": "What does Leo suggest they do while waiting?",
-          "hint": "He suggests they …",
-          "answer": "Leo suggests that they order their food now"
+          "prompt": "Does Leo want them to wait or order food now?",
+          "hint": "Order …",
+          "answer": "Order their food now"
         }
       ],
       "greetingTimestamp": "10:00",
@@ -446,7 +438,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Update the lunch plan. Use the message to update your response and agree on the next step",
+      "instruction": "Kim asks, “Shall we get a table?” Answer her and decide what to tell Leo",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -474,7 +466,7 @@
       "kind": "image-choice",
       "choiceGroup": "a2-03.classroom",
       "title": "Give an arrival update",
-      "instruction": "You’ve caught the bus. Give your teacher a useful update, then answer as the person waiting",
+      "instruction": "You’re on the bus now. Tell your teacher when you can get there, then swap roles",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -517,14 +509,14 @@
         },
         {
           "id": "a2-03.video102.q3",
-          "prompt": "How does the traveller avoid blaming the employee?",
-          "hint": "Listen to the reply after the apology",
-          "answer": "The traveller says it isn’t the employee’s fault"
+          "prompt": "Is it the employee’s fault, according to the traveller?",
+          "hint": "No, the traveller says …",
+          "answer": "No. The traveller says it isn’t the employee’s fault"
         },
         {
           "id": "a2-03.video102.q4",
           "prompt": "You arrived late because your train stopped. What can you say?",
-          "hint": "Apologise, then explain what happened",
+          "hint": "Sorry I’m late. I was … when …",
           "answer": "Example: Sorry I’m late. My train stopped and I had to wait"
         }
       ]
@@ -551,48 +543,53 @@
   "activities": {
     "s_mission": {
       "type": "comparison",
-      "title": "Three illustrated prompts for a story about a delay",
-      "image": "a2-03-vocabulary81",
+      "title": "The journey to the café",
+      "image": "a2-03-bus-story",
       "options": [
         {
           "id": "waiting",
-          "title": "Waiting for the bus",
+          "title": "12:00 · At the bus stop",
           "facts": [],
           "pictures": [
             {
               "id": "waiting",
-              "label": "Waiting for the bus",
+              "label": "12:00 · At the bus stop",
               "index": 0
             }
           ]
         },
         {
           "id": "rain",
-          "title": "Rain starts",
+          "title": "12:05 · Into a shop",
           "facts": [],
           "pictures": [
             {
               "id": "rain",
-              "label": "Rain starts",
-              "index": 4
+              "label": "12:05 · Into a shop",
+              "index": 1
             }
           ]
         },
         {
           "id": "missed",
-          "title": "The bus leaves",
+          "title": "A few minutes later · The bus leaves",
           "facts": [],
           "pictures": [
             {
               "id": "missed",
-              "label": "The bus leaves",
-              "index": 1
+              "label": "A few minutes later · The bus leaves",
+              "index": 2
             }
           ]
         }
       ],
       "questions": [],
-      "questionPurpose": "response"
+      "questionPurpose": "response",
+      "pictureGrid": {
+        "columns": 2,
+        "rows": 2,
+        "sourceAspectRatio": 1
+      }
     },
     "s_reply": {
       "type": "facts",
@@ -617,61 +614,22 @@
       "questions": [
         {
           "id": "leo",
-          "prompt": "What could you say to reassure Leo?",
-          "hint": "No problem. Thanks for …"
+          "prompt": "Shall we get a table?",
+          "hint": "Yes, let’s … / Let’s wait …"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "What will you do while you wait?",
-          "hint": "We’ll … while you …"
+          "prompt": "Shall we order food now?",
+          "hint": "Yes, let’s order … / Let’s wait for …"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "How will you confirm the arrival time?",
-          "hint": "See you at … Is that right?"
+          "prompt": "What can we text Leo?",
+          "hint": "Don’t worry. See you at …"
         }
       ],
       "questionPurpose": "response",
       "referenceLabel": "Leo’s message"
-    },
-    "s_mission_story": {
-      "type": "timeline",
-      "title": "Three moments",
-      "facts": [
-        {
-          "id": "0",
-          "label": "12:00",
-          "value": "Waiting for the bus"
-        },
-        {
-          "id": "1",
-          "label": "12:05",
-          "value": "Rain · went into a shop · missed the bus"
-        },
-        {
-          "id": "2",
-          "label": "12:40",
-          "value": "Arrived at the café"
-        }
-      ],
-      "questions": [
-        {
-          "id": "delay",
-          "prompt": "What were you doing at twelve?",
-          "hint": "I was waiting for …"
-        },
-        {
-          "id": "@s_mission_story.q98.2",
-          "prompt": "What happened when the rain started?",
-          "hint": "I went into … and missed …"
-        },
-        {
-          "id": "@s_mission_story.q98.3",
-          "prompt": "How would you apologise when you arrived?",
-          "hint": "Sorry I’m late. I was … when …"
-        }
-      ],
-      "questionPurpose": "response"
     }
   }
 }

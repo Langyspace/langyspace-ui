@@ -219,6 +219,12 @@ Antes de fechar uma aula, leia em ordem todas as perguntas, opções corretas, d
 
 Trate o inglês autêntico de um vídeo como escuta. Confira o trecho e sua transcrição, prepare expressões necessárias para entender dia, lugar ou intenção e peça a transferência oral com uma estrutura que a aluna já praticou. Na A1.12, “When shall we go?” sinaliza uma pergunta sobre dia ou horário; a aluna pode responder com “Saturday” e propor seu próprio plano com “Let’s meet …”.
 
+### Progressão das tarefas orais no A2
+
+Compare o que a aluna terá de dizer em duas atividades consecutivas. Se ela puder repetir a mesma resposta com os mesmos fatos, reúna as referências em uma tarefa. Na A2.03, as imagens e os horários ficam juntos para a aluna explicar o atraso à pessoa que a esperava. Uma segunda rodada pode mudar o interlocutor, trazer uma decisão ou acrescentar informação que realmente altere a resposta.
+
+Leia a conversa de WhatsApp como a aluna vai encontrá-la, da saudação até a réplica. Confira quem fala, abra a transcrição e escute o arquivo associado. Verifique se a aluna consegue entender a proposta e responder com uma expressão já praticada. Na A2.04, “Are you free at eleven thirty?” retoma a pergunta sobre disponibilidade e permite aceitar ou sugerir outro horário. Ao reescrever a mensagem falada, atualize a gravação, a transcrição e as perguntas a partir da mesma versão.
+
 ## Perguntas conforme a finalidade — revisão94
 
 O pedido de 23/11/2026 manteve as 12 aulas por nível e definiu os balões com intenção de resposta e dica como apoio às perguntas. A revisão de24/11 abaixo distingue conversas pessoais de compreensão factual e tem prioridade sobre a apresentação de perguntas nos [60 planos de exercícios A1–C1](planos-a1-c1/README.md).

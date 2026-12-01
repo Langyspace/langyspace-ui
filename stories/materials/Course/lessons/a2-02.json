@@ -419,7 +419,7 @@
       "message": "Hi, Ana! You asked about my Sunday. I didn’t visit the museum in the end. The weather was beautiful, so I went to the beach instead",
       "audioText": "Hi, Ana! You asked about my Sunday. I didn’t visit the museum in the end. The weather was beautiful, so I went to the beach instead.",
       "audioId": "A202-W141.1",
-      "greeting": "Here’s what I ended up doing on Sunday",
+      "greeting": "Here’s what I did on Sunday",
       "items": [
         {
           "id": "listen",
@@ -458,7 +458,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Ask about the change. Use the message to update your response and agree on the next step",
+      "instruction": "Reply to Niamh. Share one thing you did and ask about her Sunday at the beach",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -685,18 +685,18 @@
       "questions": [
         {
           "id": "followup",
-          "prompt": "What would you like to ask about Kim’s beach walk?",
-          "hint": "Where did you …?"
+          "prompt": "Niamh asks, “What did you do?”",
+          "hint": "On Sunday I …"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "How could you ask about her company?",
-          "hint": "Who did you have lunch with?"
+          "prompt": "What do you want to know about her photos?",
+          "hint": "What did you take photos of?"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What part of your own weekend could you share?",
-          "hint": "I … too. / My weekend was different: I …"
+          "prompt": "What can you ask about lunch?",
+          "hint": "Where did you eat? / What did you have?"
         }
       ],
       "questionPurpose": "response",

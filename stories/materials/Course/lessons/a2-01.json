@@ -471,7 +471,7 @@
       "message": "Hey! What are you doing? I'm at home right now. I'm making some coffee and listening to music. I usually go to the gym in the morning, but today I'm just relaxing. My sister is watching TV, and my parents are cooking lunch. What about you? What are you doing today?",
       "audioText": "Hey! What are you doing? I'm at home right now. I'm making some coffee and listening to music. I usually go to the gym in the morning, but today I'm just relaxing. My sister is watching TV, and my parents are cooking lunch. What about you? What are you doing today?",
       "audioId": "a201.listening.anna.01",
-      "greeting": "What are you up to today?",
+      "greeting": "What are you doing today?",
       "items": [
         {
           "id": "listen",
@@ -502,7 +502,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Ask about Anna’s family. Use the message to update your response and agree on the next step",
+      "instruction": "Answer Anna’s question about today. Then ask her about someone at home",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -714,18 +714,18 @@
       "questions": [
         {
           "id": "reply",
-          "prompt": "What are you doing today?",
-          "hint": "Today I’m …"
+          "prompt": "Anna asks, “What are you doing today?”",
+          "hint": "Right now I’m …"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "What do you usually do at this time?",
-          "hint": "I usually …, but today …"
+          "prompt": "Is this a usual day for you?",
+          "hint": "Yes, I usually … / No, I usually …"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What would you ask Anna about her day?",
-          "hint": "Are you …? / What are you …?"
+          "prompt": "What do you want to ask Anna about her family?",
+          "hint": "What are your parents cooking? / What’s your sister watching?"
         }
       ],
       "questionPurpose": "response",

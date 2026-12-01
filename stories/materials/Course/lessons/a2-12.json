@@ -334,30 +334,30 @@
     {
       "id": "s_personal",
       "kind": "questions",
-      "title": "Suggest another time",
-      "instruction": "Plan dinner with me. Choose the day, then agree on a place and time",
+      "title": "Suggest something to do",
+      "instruction": "Choose something you and your teacher would enjoy after class. Suggest another activity if your teacher says no",
       "minutes": 3,
       "eyebrow": "Your turn",
       "items": [
         {
           "id": "0",
-          "prompt": "How about dinner on Friday?",
-          "cue": "Accept or offer another day",
-          "hint": "That sounds good / I can’t on Friday. How about Saturday?",
+          "prompt": "What can we do after class?",
+          "cue": "Suggest an activity you enjoy",
+          "hint": "Let’s go for a walk. / How about getting a coffee?",
           "answer": "One possible response"
         },
         {
           "id": "1",
-          "prompt": "Would you prefer the café at seven or the new restaurant at eight?",
-          "cue": "Choose a place and time. Check with me",
-          "hint": "The café at seven works for me. Is that OK?",
+          "prompt": "I can’t do that today. Any other ideas?",
+          "cue": "Make a different suggestion",
+          "hint": "Why don’t we …?",
           "answer": "One possible response"
         },
         {
           "id": "personal.follow-up94",
-          "prompt": "How can we confirm our plan?",
-          "cue": "Summarise the time and place, then check",
-          "hint": "So, we’re meeting … Is that right?",
+          "prompt": "Which idea do we both like?",
+          "cue": "Check the activity with your teacher",
+          "hint": "So, let’s … Is that OK?",
           "answer": "One possible response"
         }
       ],
@@ -450,7 +450,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Confirm the complete plan. Use the message to update your response and agree on the next step",
+      "instruction": "Send the group the new dinner plan. Include the day, time and restaurant, then ask everyone to confirm",
       "minutes": 3,
       "eyebrow": "Your turn"
     },

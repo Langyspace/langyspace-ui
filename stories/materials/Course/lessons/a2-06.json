@@ -270,11 +270,7 @@
         "src": "a2-06-choice-back",
         "alt": "A person touches their lower back."
       },
-      "options": [
-        "My lower back hurts.",
-        "My head hurts.",
-        "My ankle hurts."
-      ],
+      "options": ["My lower back hurts.", "My head hurts.", "My ankle hurts."],
       "correctIndex": 0
     },
     {
@@ -415,7 +411,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Check the updated appointment. Use the message to update your response and agree on the next step",
+      "instruction": "Call Green Clinic back. Confirm the new time or ask for another appointment",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -617,7 +613,7 @@
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What will you say if the new time doesn’t work?",
+          "prompt": "You can’t come at four. What do you say?",
           "hint": "Could I have another time, please?"
         }
       ],
