@@ -1,0 +1,21 @@
+{
+  "name": "@langyspace/material-opening",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./index.d.mts",
+      "default": "./index.mjs"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.mts"
+  ],
+  "peerDependencies": {
+    "react": ">=18 <20",
+    "styled-components": "^6.1.0"
+  }
+}

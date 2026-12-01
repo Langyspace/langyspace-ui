@@ -1,0 +1,39 @@
+{
+  "lesson": "A2.04",
+  "id": "A204-L81.1-dec01",
+  "speaker": "Kim",
+  "text": "Hi, Ana! I checked the festival times. On Sunday, the festival opens at eleven, not ten. Are you free at eleven thirty? Let’s meet at the main entrance and have lunch there. I’m free in the afternoon too. Saturday is also good for me. The festival closes at six on Saturday. Which day is good for you?",
+  "file": "assets/audio/A204-L81.1-dec01.mp3",
+  "provider": "ElevenLabs",
+  "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+  "modelId": "eleven_multilingual_v2",
+  "voiceSettings": {
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "style": 0.1,
+    "use_speaker_boost": true,
+    "speed": 0.92
+  },
+  "requestBody": {
+    "text": "Hi, Ana! I checked the festival times. On Sunday, the festival opens at eleven, not ten. Are you free at eleven thirty? Let’s meet at the main entrance and have lunch there. I’m free in the afternoon too. Saturday is also good for me. The festival closes at six on Saturday. Which day is good for you?",
+    "model_id": "eleven_multilingual_v2",
+    "language_code": "en",
+    "voice_settings": {
+      "stability": 0.5,
+      "similarity_boost": 0.75,
+      "style": 0.1,
+      "use_speaker_boost": true,
+      "speed": 0.92
+    },
+    "seed": 2041201
+  },
+  "requestId": "GIf9XgIVPnqx2SnJil17",
+  "outputFormat": "mp3_44100_128",
+  "sha256": "1d7b0120933f695b5f42b1dd290f93d76896f5c2bf6efa8babb5a58e8874e748",
+  "bytes": 385819,
+  "durationSeconds": 24.055873,
+  "replaces": {
+    "id": "A204-L81.1",
+    "sha256": "ccdeb529e5e910612e8bb9eae0db4dac4d9c2439400cad231864b48fbbbe09d7"
+  }
+}

@@ -22,7 +22,7 @@ import a10 from '../assets/audio/A204-D81.5.mp3'
 import a11 from '../assets/audio/A204-D81.6.mp3'
 import a12 from '../assets/audio/A204-D81.7.mp3'
 import a13 from '../assets/audio/A204-D81.8.mp3'
-import a14 from '../assets/audio/A204-L81.1.mp3'
+import a14 from '../assets/audio/A204-L81.1-dec01.mp3'
 import i0 from '../assets/a2-04-vocabulary81.webp'
 const prepared: PreparedCourseData = {
   data: data as CourseLessonData,
@@ -98,8 +98,8 @@ const prepared: PreparedCourseData = {
       src: a13,
     },
     {
-      id: 'A204-L81.1',
-      text: 'Hi, Ana! I checked the food festival. It opens at eleven on Sunday, not ten. Would eleven thirty work for you? We could meet at the main entrance and have lunch there. I’m still free in the afternoon. If Sunday is difficult, the festival is also open on Saturday until six. What do you think?',
+      id: 'A204-L81.1-dec01',
+      text: 'Hi, Ana! I checked the festival times. On Sunday, the festival opens at eleven, not ten. Are you free at eleven thirty? Let’s meet at the main entrance and have lunch there. I’m free in the afternoon too. Saturday is also good for me. The festival closes at six on Saturday. Which day is good for you?',
       src: a14,
     },
   ],

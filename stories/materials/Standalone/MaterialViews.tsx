@@ -30,7 +30,9 @@ const DevOneOnOne = lazy(() =>
   })),
 )
 const Course = lazy(() =>
-  import('../Course/CourseLesson').then((m) => ({ default: m.CourseLesson })),
+  import('../Course/CourseLesson').then((m) => ({
+    default: m.CourseLessonContent,
+  })),
 )
 import type { MaterialViewProps } from './MaterialApp.types'
 const InfluencerRoutine = lazy(() =>
@@ -55,15 +57,6 @@ const A105 = lazy(() =>
 )
 const A106 = lazy(() =>
   import('../A106/A106Lesson').then((m) => ({ default: m.A106Lesson })),
-)
-const A201 = lazy(() =>
-  import('../A201/A201Lesson').then((m) => ({ default: m.A201Lesson })),
-)
-const B101 = lazy(() =>
-  import('../B101/B101Lesson').then((m) => ({ default: m.B101Lesson })),
-)
-const B201 = lazy(() =>
-  import('../B201/B201Lesson').then((m) => ({ default: m.B201Lesson })),
 )
 const C101 = lazy(() =>
   import('../C101/C101Lesson').then((m) => ({ default: m.C101Lesson })),
@@ -115,12 +108,6 @@ export function MaterialView({
     return <A105 studentPortalOrigin={studentPortalOrigin} />
   if (materialKey === 'a1-06')
     return <A106 studentPortalOrigin={studentPortalOrigin} />
-  if (materialKey === 'a2-01')
-    return <A201 studentPortalOrigin={studentPortalOrigin} />
-  if (materialKey === 'b1-01')
-    return <B101 studentPortalOrigin={studentPortalOrigin} />
-  if (materialKey === 'b2-01')
-    return <B201 studentPortalOrigin={studentPortalOrigin} />
   if (materialKey === 'c1-01')
     return <C101 studentPortalOrigin={studentPortalOrigin} />
   if (/^(a1|a2|b1|b2|c1)-(0[1-9]|1[0-2])$/.test(materialKey))

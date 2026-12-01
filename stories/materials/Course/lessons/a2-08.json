@@ -396,7 +396,7 @@
       "id": "s_mission",
       "kind": "activity",
       "title": "Recommend something I’ll enjoy",
-      "instruction": "Choose an experience, ask about it and give a useful follow-up",
+      "instruction": "Ask your teacher what they have tried and what they like. Use the travel options to recommend one activity",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -441,7 +441,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Give a useful recommendation. Use the message to update your response and agree on the next step",
+      "instruction": "Answer Kim’s question about the aquarium. Tell her about a visit or suggest one thing to check before she books",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -616,18 +616,18 @@
       "questions": [
         {
           "id": "experience",
-          "prompt": "Have you ever tried this experience?",
-          "hint": "Yes, I have. / No, I haven’t"
+          "prompt": "Ask your teacher about one of these activities",
+          "hint": "Have you ever taken a tram?"
         },
         {
           "id": "@s_mission.q98.2",
-          "prompt": "When did you do it, or would you like to try it?",
-          "hint": "I did it … / I’d like to …"
+          "prompt": "What does your teacher enjoy on a trip?",
+          "hint": "Do you like sea life, history or seeing the city?"
         },
         {
           "id": "@s_mission.q98.3",
-          "prompt": "What detail would you like to ask me about it?",
-          "hint": "Was it …? What was … like?"
+          "prompt": "Which activity do you recommend to your teacher?",
+          "hint": "Try … because you like …"
         }
       ],
       "questionPurpose": "response"
@@ -648,8 +648,8 @@
         },
         {
           "id": "2",
-          "label": "Wants",
-          "value": "Your experience or honest uncertainty"
+          "label": "Kim’s question",
+          "value": "Have you ever been?"
         }
       ],
       "questions": [
@@ -660,7 +660,7 @@
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "What can you honestly tell Kim about it?",
+          "prompt": "What was it like, or what would you like to know?",
           "hint": "I thought … / I’m not sure, but …"
         },
         {

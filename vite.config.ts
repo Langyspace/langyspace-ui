@@ -1,10 +1,15 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
+import { materialOpeningBootstrap } from './scripts/material-opening-bootstrap.mjs'
 import { styledComponentsBuild } from './scripts/styled-components-build.mjs'
 
 export default defineConfig({
   base: './',
-  plugins: [styledComponentsBuild(), react()],
+  plugins: [
+    { ...materialOpeningBootstrap(), apply: 'serve' },
+    styledComponentsBuild(),
+    react(),
+  ],
   build: {
     minify: 'terser',
     terserOptions: { ecma: 2020, compress: { passes: 3 } },

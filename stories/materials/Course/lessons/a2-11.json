@@ -334,30 +334,30 @@
     {
       "id": "s_personal",
       "kind": "questions",
-      "title": "Make a backup plan",
-      "instruction": "We’re taking the bus to go hiking. Make a plan in case the weather or transport changes",
+      "title": "Say what you’ll do if plans change",
+      "instruction": "Imagine you’re meeting a friend after class. Take turns giving each other a problem and a backup plan",
       "minutes": 3,
       "eyebrow": "Your turn",
       "items": [
         {
           "id": "0",
-          "prompt": "What will you do if it rains?",
-          "cue": "Suggest a realistic alternative for the outing",
-          "hint": "If it rains, we’ll …",
+          "prompt": "What will you do if you finish class late?",
+          "cue": "Tell your friend how you’ll let them know",
+          "hint": "If I finish late, I’ll send you a message.",
           "answer": "One possible response"
         },
         {
           "id": "1",
-          "prompt": "What if the bus is late?",
-          "cue": "Agree on a second way to reach the destination",
-          "hint": "If the bus is late, we can …",
+          "prompt": "What if your phone stops working?",
+          "cue": "Agree on a place where you can find each other",
+          "hint": "If my phone stops working, I’ll wait at …",
           "answer": "One possible response"
         },
         {
           "id": "personal.follow-up94",
-          "prompt": "How will we keep each other updated?",
-          "cue": "Agree on how to confirm or change the plan",
-          "hint": "I’ll … if … Can you …?",
+          "prompt": "What do you want to ask your friend?",
+          "cue": "Ask about a different problem",
+          "hint": "What will you do if the café is closed?",
           "answer": "One possible response"
         }
       ],
@@ -436,7 +436,7 @@
         {
           "id": "s_listening.q98.3",
           "prompt": "What should they do if that bus is late?",
-          "hint": "They should … rather than …",
+          "hint": "Wait for the … bus",
           "answer": "They should wait for the nine thirty bus rather than walk in the rain"
         }
       ],

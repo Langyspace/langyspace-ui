@@ -130,11 +130,11 @@ export const Option = styled(Pressable).withConfig({
         border-radius: ${theme.radius.circle};
         background: ${(p) => resolveSlideTheme(p).canvas};
         font-family: ${theme.typography.fontFamily.sans};
-        font-size: var(--slide-choice-letter, 0.9375rem);
+        font-size: 0.9375rem;
       }
       ${OptionText} {
         font-size: var(
-          --slide-choice-type,
+          --illustrated-option-type,
           clamp(${theme.typography.fontSize.lg}, 2.8cqh, 1.375rem)
         );
         font-weight: ${theme.typography.fontWeight.semibold};
