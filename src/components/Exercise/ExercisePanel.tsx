@@ -77,6 +77,7 @@ export function ExercisePanel({
   screenAspectRatio,
   screenTextAlign,
   warmupMediaSizing = 'natural',
+  warmupChoiceLayout = 'stacked',
   variant = 'default',
   children,
   ...props
@@ -150,6 +151,10 @@ export function ExercisePanel({
         {controls}
       </Styled.Workstation>
     )
+  const readAloud =
+    variant === 'warmup' &&
+    Boolean(media) &&
+    warmupChoiceLayout === 'read-aloud'
   const counterInMedia = variant === 'warmup' && Boolean(media)
   const heading = (
     <>
@@ -170,32 +175,32 @@ export function ExercisePanel({
       as={props.role === 'article' ? 'article' : undefined}
       {...props}
       $warmup={variant === 'warmup'}
-      data-classroom-choice={
-        variant === 'warmup' && warmupMediaSizing === 'presentation'
-          ? ''
-          : undefined
+      $readAloud={readAloud}
+      $illustrated={
+        variant === 'warmup' &&
+        Boolean(media) &&
+        warmupMediaSizing === 'presentation'
       }
     >
       {variant === 'warmup' ? (
-        <Styled.Warmup>
+        <Styled.Warmup $readAloud={readAloud}>
           {heading}
           {media ? (
-            <Styled.WarmupMedia data-exercise-media="true">
-              <Styled.WarmupPicture
-                $presentation={warmupMediaSizing === 'presentation'}
-              >
-                {media}
-                {mediaBadge ? (
-                  <Styled.MediaBadge
-                    data-exercise-media-badge
-                    src={mediaBadge.src}
-                    alt={mediaBadge.alt}
-                  />
-                ) : null}
-                {progress ? (
-                  <Styled.MediaCounter>{progress}</Styled.MediaCounter>
-                ) : null}
-              </Styled.WarmupPicture>
+            <Styled.WarmupMedia
+              data-exercise-media="true"
+              $presentation={warmupMediaSizing === 'presentation'}
+            >
+              {media}
+              {mediaBadge ? (
+                <Styled.MediaBadge
+                  data-exercise-media-badge
+                  src={mediaBadge.src}
+                  alt={mediaBadge.alt}
+                />
+              ) : null}
+              {progress ? (
+                <Styled.MediaCounter>{progress}</Styled.MediaCounter>
+              ) : null}
             </Styled.WarmupMedia>
           ) : null}
           <Styled.Stack>{children}</Styled.Stack>
