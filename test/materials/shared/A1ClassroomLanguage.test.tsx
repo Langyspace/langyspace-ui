@@ -1,5 +1,5 @@
 import { render, screen } from '@testing-library/react'
-import { expect, it } from 'vitest'
+import { assert, expect, it } from 'vitest'
 import { CourseActivity } from '../../../stories/materials/Course/CourseActivity'
 import dayTrip from '../../../stories/materials/Course/lessons/a1-12.module'
 import market from '../../../stories/materials/A105/A105.review.json'
@@ -20,19 +20,20 @@ it('prepares like and does before the first independent market exchange', () => 
 
 it('shows both destination pictures with their own travel facts on the day-trip mission', () => {
   const mission = dayTrip.data.activities.s_mission
-  render(
-    <CourseActivity
-      activity={mission}
-      resolveImage={(key) => dayTrip.images[key]}
-    />,
-  )
+  assert.exists(mission, 'Missing day-trip destination mission')
+  const resolveImage = (key: string) => {
+    const src = dayTrip.images[key]
+    assert.ok(src, `Missing day-trip artwork: ${key}`)
+    return src
+  }
+  render(<CourseActivity activity={mission} resolveImage={resolveImage} />)
   for (const [title, key] of [
     ['Park', 'a1-09-choice-park'],
     ['Museum', 'a1-12-choice-museum'],
-  ]) {
+  ] as const) {
     expect(screen.getByRole('img', { name: title })).toHaveAttribute(
       'src',
-      dayTrip.images[key],
+      resolveImage(key),
     )
   }
   expect(screen.getByText('Train')).toBeVisible()
