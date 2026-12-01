@@ -19,6 +19,9 @@ Ao criar ou alterar um dever, confira o encerramento de uma aula e o segundo sli
 
 ## Revisar a conversa com a tela compartilhada
 
+- Em escolhas com imagem, conferir a tela **recebida** em retrato e paisagem com uma câmera ativa. Capturar a transmissão da professora, verificar as três alternativas completas e conferir a legibilidade depois da redução. Registrar se a chamada foi de teste ou de uma aluna.
+- Em apresentações de personagens, alinhar o início da foto ao início da ficha. Manter as informações no mesmo lugar ao abrir a dica ou a fala-modelo. Conferir também a disposição empilhada do celular.
+
 Antes de dar uma prática oral por pronta, imagine duas respostas diferentes à primeira fala. Leia a réplica da professora para cada uma. Esse ensaio costuma revelar problemas que a contagem de perguntas não mostra.
 
 | Durante a revisão                                            | Critério para a aula                                                                                                                                                                                                                                                                                                                                                                                         |
@@ -209,6 +212,12 @@ Esse mínimo é do conjunto de prática no portal. O mínimo de 6 itens por bloc
 - Simplificar a apresentação, não a regra a ponto de ficar falsa. Ex.: present perfect simple também pode descrever uma situação que continua; didn’t need to não informa sozinho se a ação ocorreu; a forma de uma dedução não prova a sua conclusão.
 - Usar o componente canônico GrammarTable e separar em páginas coerentes quando necessário. Não encher o espaço com tópicos sem ligação, atividade avaliativa, múltipla escolha ou perguntas extras embaixo da explicação. Um bloco de be pode ter afirmativa em uma página e negativas/perguntas na seguinte.
 - As estruturas devem corresponder à aula que a aluna está tendo. Reaproveitar o vocabulário/contexto nos exemplos, manter a progressão A1–C1 e preservar falas e áudios válidos. Não acrescentar um novo tópico só para dar aparência de profundidade.
+
+### Repertório para falar no A1
+
+Antes de fechar uma aula, leia em ordem todas as perguntas, opções corretas, dicas e respostas esperadas. Para cada fala que a aluna precisa produzir, localize um modelo anterior ou coloque um exemplo curto no próprio exercício. Confira também o segundo papel quando a professora e a aluna trocam de lugar. Uma pergunta de compra pode ser respondida com “These glasses, please” mesmo que a personagem tenha dito “I’d like …” no diálogo. Numa confirmação ou correção, deixe visível qual informação deve ser comparada.
+
+Trate o inglês autêntico de um vídeo como escuta. Confira o trecho e sua transcrição, prepare expressões necessárias para entender dia, lugar ou intenção e peça a transferência oral com uma estrutura que a aluna já praticou. Na A1.12, “When shall we go?” sinaliza uma pergunta sobre dia ou horário; a aluna pode responder com “Saturday” e propor seu próprio plano com “Let’s meet …”.
 
 ## Perguntas conforme a finalidade — revisão94
 

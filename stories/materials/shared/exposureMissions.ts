@@ -14,7 +14,7 @@ const missions: Partial<Record<string, ExposureMission>> = {
     instruction:
       'Set YouTube to English and subscribe to three channels about things you like',
     reviewInstruction:
-      'Which channels did you find? Tell me about one you subscribed to or would like to follow',
+      'Show me one of your channels. What’s its name? You can start with “It’s …”',
     steps: {
       lang: 'pt-BR',
       items: [
@@ -33,7 +33,7 @@ const missions: Partial<Record<string, ExposureMission>> = {
     instruction:
       'Pick videos in English about things you like. Bring both links to your next class',
     reviewInstruction:
-      'Show me the two videos you found. Which one did you like more? Why?',
+      'Show me your two videos. Which one do you like? You can say “I like this one”',
     steps: {
       lang: 'pt-BR',
       items: [

@@ -170,26 +170,32 @@ export function ExercisePanel({
       as={props.role === 'article' ? 'article' : undefined}
       {...props}
       $warmup={variant === 'warmup'}
+      data-classroom-choice={
+        variant === 'warmup' && warmupMediaSizing === 'presentation'
+          ? ''
+          : undefined
+      }
     >
       {variant === 'warmup' ? (
         <Styled.Warmup>
           {heading}
           {media ? (
-            <Styled.WarmupMedia
-              data-exercise-media="true"
-              $presentation={warmupMediaSizing === 'presentation'}
-            >
-              {media}
-              {mediaBadge ? (
-                <Styled.MediaBadge
-                  data-exercise-media-badge
-                  src={mediaBadge.src}
-                  alt={mediaBadge.alt}
-                />
-              ) : null}
-              {progress ? (
-                <Styled.MediaCounter>{progress}</Styled.MediaCounter>
-              ) : null}
+            <Styled.WarmupMedia data-exercise-media="true">
+              <Styled.WarmupPicture
+                $presentation={warmupMediaSizing === 'presentation'}
+              >
+                {media}
+                {mediaBadge ? (
+                  <Styled.MediaBadge
+                    data-exercise-media-badge
+                    src={mediaBadge.src}
+                    alt={mediaBadge.alt}
+                  />
+                ) : null}
+                {progress ? (
+                  <Styled.MediaCounter>{progress}</Styled.MediaCounter>
+                ) : null}
+              </Styled.WarmupPicture>
             </Styled.WarmupMedia>
           ) : null}
           <Styled.Stack>{children}</Styled.Stack>

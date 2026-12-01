@@ -87,6 +87,11 @@ it('shows the previous portal assignment with its original voice-note prompt', a
   })
   expect(screen.getByRole('heading', { name: 'Homework review' })).toBeVisible()
   expect(
+    screen.getByText(
+      'Choose one activity. Show me a question or say one word from it',
+    ),
+  ).toBeVisible()
+  expect(
     screen.getByText(secondAssignment.code + ' · ' + secondAssignment.title),
   ).toBeInTheDocument()
   expect(

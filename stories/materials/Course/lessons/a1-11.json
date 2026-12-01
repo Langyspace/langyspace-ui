@@ -4,7 +4,7 @@
   "key": "a1-11",
   "title": "This one, please",
   "goal": "Ask for a gift and choose an available alternative",
-  "freeConversationInstruction": "Who would you like to buy a gift for? Talk about what they like and choose something together",
+  "freeConversationInstruction": "Who is the gift for? Talk about what they like and choose a gift together",
   "freeConversationMinutes": 12,
   "pages": [
     {
@@ -214,14 +214,6 @@
       "dialogueGroup": "a1-11.model"
     },
     {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Let’s go shopping!",
-      "instruction": "Choose what you’d like to buy, then ask me about colours, sizes and prices",
-      "minutes": 4,
-      "eyebrow": "Your turn"
-    },
-    {
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
@@ -261,6 +253,14 @@
         }
       ],
       "note": "Price questions follow the same number: How much is this bag? How much are these shoes?"
+    },
+    {
+      "id": "s_personal",
+      "kind": "activity",
+      "title": "Let’s go shopping!",
+      "instruction": "Point and order. Try “This dress, please” or “These shoes, please”. Then ask the price",
+      "minutes": 4,
+      "eyebrow": "Your turn"
     },
     {
       "id": "s_choice_this",
@@ -372,7 +372,7 @@
       "options": [
         "We only have it in red.",
         "Sorry, we don’t have any bags.",
-        "We have it in blue. Would you like it?"
+        "We have it in blue. Is that OK?"
       ],
       "correctIndex": 2
     },
@@ -380,7 +380,7 @@
       "id": "s_mission",
       "kind": "activity",
       "title": "Find a gift",
-      "instruction": "Ask for a blue T-shirt in size M, then choose an available alternative",
+      "instruction": "You want a blue T-shirt in medium. Ask the assistant, then choose from the shop",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -575,18 +575,18 @@
       "questions": [
         {
           "id": "gift",
-          "prompt": "What item and colour would you like?",
-          "hint": "I’d like this … in …"
+          "prompt": "Can I help you?",
+          "hint": "A blue …, please"
         },
         {
           "id": "@s_mission.q98.2",
           "prompt": "What size do you need?",
-          "hint": "Do you have it in …?"
+          "hint": "Size …, please"
         },
         {
           "id": "@s_mission.q98.3",
-          "prompt": "Which available alternative will you choose?",
-          "hint": "Can I see the … one, please?"
+          "prompt": "We have blue in large or green in medium. Which one?",
+          "hint": "The … one, please"
         }
       ],
       "questionPurpose": "response",
@@ -684,8 +684,8 @@
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "How will you check the price before buying it?",
-          "hint": "How much is this …, please?"
+          "prompt": "Can you ask me the price?",
+          "hint": "How much is this …?"
         }
       ],
       "questionPurpose": "response",
@@ -718,8 +718,8 @@
             },
             "prompt": "",
             "example": "M · $30",
-            "hint": "I’d like this … / Do you have it in …? / How much …?",
-            "answer": "I’d like this pink dress, please. Do you have it in medium? How much is it?"
+            "hint": "This …, please. How much is it?",
+            "answer": "This pink dress, please. How much is it?"
           },
           {
             "id": "bag",
@@ -734,8 +734,8 @@
             },
             "prompt": "",
             "example": "$18",
-            "hint": "I’d like this … / Do you have it in …? / How much …?",
-            "answer": "I’d like this beige bag, please. Do you have it in black? How much is it?"
+            "hint": "This …, please. How much is it?",
+            "answer": "This beige bag, please. How much is it?"
           },
           {
             "id": "glasses",
@@ -750,8 +750,8 @@
             },
             "prompt": "",
             "example": "$10",
-            "hint": "I’d like these … / Do you have them in …? / How much …?",
-            "answer": "I’d like these black glasses, please. Do you have them in blue? How much are they?"
+            "hint": "These …, please. How much are they?",
+            "answer": "These black glasses, please. How much are they?"
           },
           {
             "id": "blue-large",
@@ -766,8 +766,8 @@
             },
             "prompt": "",
             "example": "L · $12",
-            "hint": "I’d like this … / Do you have it in …? / How much …?",
-            "answer": "I’d like this blue T-shirt, please. Do you have it in large? How much is it?"
+            "hint": "This …, please. How much is it?",
+            "answer": "This blue T-shirt, please. How much is it?"
           },
           {
             "id": "green-medium",
@@ -782,8 +782,8 @@
             },
             "prompt": "",
             "example": "M · $12",
-            "hint": "I’d like this … / Do you have it in …? / How much …?",
-            "answer": "I’d like this green T-shirt, please. Do you have it in medium? How much is it?"
+            "hint": "This …, please. How much is it?",
+            "answer": "This green T-shirt, please. How much is it?"
           },
           {
             "id": "jacket",
@@ -798,8 +798,8 @@
             },
             "prompt": "",
             "example": "M · $25",
-            "hint": "I’d like this … / Do you have it in …? / How much …?",
-            "answer": "I’d like this blue jacket, please. Do you have it in medium? How much is it?"
+            "hint": "This …, please. How much is it?",
+            "answer": "This blue jacket, please. How much is it?"
           },
           {
             "id": "shoes",
@@ -814,8 +814,8 @@
             },
             "prompt": "",
             "example": "38 · $35",
-            "hint": "I’d like these … / Do you have them in size …? / How much …?",
-            "answer": "I’d like these white shoes, please. Do you have them in size thirty-eight? How much are they?"
+            "hint": "These …, please. How much are they?",
+            "answer": "These white shoes, please. How much are they?"
           }
         ]
       }
@@ -872,9 +872,9 @@
                 "id": "choose",
                 "speaker": "Ruby",
                 "side": "end",
-                "content": "Great! I’ll take the green one, please.",
+                "content": "The green one, please.",
                 "cue": "Choose a gift you can afford.",
-                "hint": "Great! I’ll take …"
+                "hint": "The … one, please."
               }
             ],
             "situation": "Your sister wears medium. You have $15 for her gift."
@@ -907,9 +907,9 @@
                 "id": "choose",
                 "speaker": "Leo",
                 "side": "end",
-                "content": "I’ll take the blue T-shirt in large, please.",
+                "content": "The blue T-shirt in large, please.",
                 "cue": "Choose the item in your size.",
-                "hint": "I’ll take … in …, please."
+                "hint": "The … one, please."
               }
             ],
             "situation": "You want a blue jacket in large. A T-shirt is OK, too."
@@ -942,9 +942,9 @@
                 "id": "choose",
                 "speaker": "Raj",
                 "side": "end",
-                "content": "That’s fine. I’ll take the green T-shirt.",
+                "content": "This green T-shirt, please.",
                 "cue": "Accept the cheaper option.",
-                "hint": "That’s fine. I’ll take …"
+                "hint": "The … one, please."
               }
             ],
             "situation": "You want a top in medium. You have $20."

@@ -1,4 +1,5 @@
 import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
+import { LessonHint } from '../shared/LessonHint'
 import { LessonPracticePlan } from '../shared/LessonBookends'
 import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
 import { useEffect, useRef, useState } from 'react'
@@ -23,11 +24,11 @@ import {
   gaps,
   portraits,
   anaContact,
-  call,
+  contactOptions,
 } from './A102.data'
 import reception from './assets/scene-school-reception.webp'
 import ringtone from './assets/classic-phone-ring.mp3'
-import type { A102Speech, SymbolItem } from './A102.types'
+import type { A102Speech, ContactCheck, SymbolItem } from './A102.types'
 
 function Symbols({
   items,
@@ -85,13 +86,13 @@ export function NumberVocabulary({
   )
 }
 export function NumberReference({ speech }: { speech: A102Speech }) {
-  const [all, setAll] = useState(false)
+  const [visible, setVisible] = useState<readonly string[]>([])
+  const all = visible.length === numbers.length
   return (
     <VocabularyGrid
       layout="reference"
-      interaction="listen"
-      revealOnHover={false}
-      revealLabel="Reveal and listen"
+      revealVariant="tooltip"
+      revealLabel="Reveal and listen to digit"
       items={numbers.map((item) => ({
         id: item.id,
         symbol: item.symbol,
@@ -99,7 +100,14 @@ export function NumberReference({ speech }: { speech: A102Speech }) {
         translation: '',
         imageAlt: item.symbol,
       }))}
-      revealedIds={[]}
+      revealedIds={visible}
+      onReveal={(id) =>
+        setVisible((open) =>
+          open.includes(id)
+            ? open.filter((item) => item !== id)
+            : [...open, id],
+        )
+      }
       showAll={all}
       onPlay={(id) => {
         const line = numbers.find((item) => item.id === id)
@@ -107,7 +115,8 @@ export function NumberReference({ speech }: { speech: A102Speech }) {
       }}
       controls={{
         showInitial: all,
-        onToggleInitial: () => setAll(!all),
+        onToggleInitial: () =>
+          setVisible(all ? [] : numbers.map((item) => item.id)),
         labels: {
           hint: all ? 'Hide English number words' : 'Show English number words',
         },
@@ -282,6 +291,17 @@ export function ContactPractice() {
     </ExercisePanel>
   )
 }
+export function ContactSearch() {
+  return (
+    <Common.Stack>
+      <KeyValueList tone="material" layout="reference" items={contactOptions} />
+      <Common.Row $justify="center">
+        <Common.SpokenPrompt>How do you spell it?</Common.SpokenPrompt>
+        <Common.SpokenPrompt>Is that right?</Common.SpokenPrompt>
+      </Common.Row>
+    </Common.Stack>
+  )
+}
 const callTheme = withVoiceMessageLayout({
   contentWidth: '47.5rem',
   phoneWidth:
@@ -292,11 +312,11 @@ const callTheme = withVoiceMessageLayout({
 export function CallPractice({
   active,
   speech,
-  lines = call,
+  lines,
 }: {
   active: boolean
   speech: A102Speech
-  lines?: readonly { id: string; text: string; caption?: string }[]
+  lines: readonly ContactCheck[]
 }) {
   const [state, setState] = useState<'idle' | 'connected' | 'ended'>('idle')
   const [index, setIndex] = useState(0)
@@ -320,9 +340,7 @@ export function CallPractice({
         avatarUrl={portraits.Kim}
         state={state}
         elapsedLabel=""
-        caption={
-          state === 'connected' ? (line.caption ?? line.text) : undefined
-        }
+        caption={state === 'connected' ? line.text : undefined}
         captionLabel="Kim"
         onCall={() => {
           setState('connected')
@@ -367,13 +385,28 @@ export function CallPractice({
             tone="material"
             density="compact"
             layout="reference"
-            items={anaContact}
+            items={
+              state === 'connected' && line.field
+                ? anaContact.filter((item) => item.id === line.field)
+                : anaContact
+            }
           />
         </Common.Surface>
-        <Common.Row>
-          <Common.SpokenPrompt>Yes, that’s right</Common.SpokenPrompt>
-          <Common.SpokenPrompt>No, sorry. It’s …</Common.SpokenPrompt>
-        </Common.Row>
+        {state === 'connected' && line.reply && (
+          <>
+            <Common.Row>
+              <Common.SpokenPrompt>Yes, that’s right. …</Common.SpokenPrompt>
+              <Common.SpokenPrompt>No, sorry. It’s …</Common.SpokenPrompt>
+            </Common.Row>
+            <LessonHint
+              key={line.id}
+              label="Check your reply"
+              hideLabel="Hide reply"
+            >
+              {line.reply}
+            </LessonHint>
+          </>
+        )}
       </CallSimulation>
     </ThemeProvider>
   )

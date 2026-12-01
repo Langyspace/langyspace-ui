@@ -17,27 +17,32 @@ export function MarketCase({ request = false }: { request?: boolean }) {
       tracker={
         <MaterialQuestions
           items={[
-            {
-              id: request ? 'request' : 'order',
-              question: request
-                ? 'What would you like for Kim?'
-                : 'Hello! What would you like?',
-              cue: request
-                ? 'Use Kim’s message to choose the fruit'
-                : 'Choose two fruits from the pictures',
-              hint: 'Can I have … and …, please?',
-            },
+            request
+              ? {
+                  id: 'request',
+                  question: 'What fruit does Kim want?',
+                  cue: 'Name both fruits from her message',
+                  hint: 'She wants a … and a …',
+                }
+              : {
+                  id: 'order',
+                  question: 'What fruit do you like?',
+                  cue: 'Choose two fruits from the pictures',
+                  hint: 'I like … and …',
+                },
             {
               id: 'quantity',
-              question: 'How many would you like?',
-              cue: 'Say how many of each fruit you want',
-              hint: '… bananas and … apples, please',
+              question: request ? 'One banana or two?' : 'How many?',
+              cue: 'Tell the seller how many of each fruit you need',
+              hint: request
+                ? 'One … and one …, please'
+                : 'Two … and three …, please',
             },
             {
               id: 'price',
-              question: 'Anything else?',
-              cue: 'Finish your order and ask the price',
-              hint: 'That’s all, thank you. How much is that?',
+              question: 'Here’s your fruit. Anything else?',
+              cue: 'Ask the seller. Swap roles and give the total',
+              hint: 'How much are they? / They’re … dollars',
             },
           ]}
         />

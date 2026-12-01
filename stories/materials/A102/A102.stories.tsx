@@ -9,7 +9,7 @@ const meta = {
     docs: {
       description: {
         component:
-          'Your name and number: 11 pages for a 50-minute teacher-led contact exchange. Prepared ElevenLabs recordings, native digit/letter tiles, alphabet lookup, contextual dialogues and a correction call. UI Library patterns reviewed in A1.01/A2.01/A1.05 take precedence over historical Claude markup.',
+          'Your name and number: ask, spell, confirm and correct contact details. Prepared ElevenLabs recordings, native digit/letter tiles, alphabet lookup, contextual dialogues and a correction call. UI Library patterns reviewed in A1.01/A2.01/A1.05 take precedence over historical Claude markup.',
       },
     },
   },
