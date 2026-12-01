@@ -31,8 +31,12 @@ it('explores all six work situations and plays each existing word-plus-example r
   expect(screen.queryByRole('region')).toBeNull()
   expect(media.play).not.toHaveBeenCalled()
   for (const [word, recordingId, example] of targets) {
-    fireEvent.click(screen.getByRole('button', { name: word }))
-    expect(screen.getByRole('region', { name: word })).toBeVisible()
+    const label = screen.getByRole('button', { name: word })
+    fireEvent.click(label)
+    const balloon = screen.getByRole('region', { name: word })
+    expect(balloon).toBeVisible()
+    expect(balloon.parentElement).toBe(label.parentElement)
+    expect(label).toHaveAttribute('aria-controls', balloon.id)
     expect(screen.getByText(example)).toBeVisible()
     const clip = devRecordings.find((item) => item.id === recordingId)!
     expect(media.play).toHaveBeenLastCalledWith(clip.id, clip.text)

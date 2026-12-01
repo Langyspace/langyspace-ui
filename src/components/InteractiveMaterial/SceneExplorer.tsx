@@ -59,6 +59,7 @@ export function SceneExplorer(options: SceneExplorerProps) {
   const controlledSelection = Object.hasOwn(options, 'selectedId')
   const vocabulary = presentation === 'vocabulary'
   const vocabularyLabels = vocabulary && vocabularyTrigger === 'label'
+  const anchoredVocabulary = vocabulary && Boolean(vocabularyTrigger)
   const revealOnVisit = vocabulary && !vocabularyTrigger
   const compactLabels =
     presentation === 'labels' &&
@@ -121,12 +122,33 @@ export function SceneExplorer(options: SceneExplorerProps) {
     setImageBounds((old) =>
       JSON.stringify(old) === JSON.stringify(visible) ? old : visible,
     )
-    if (!selected || !calloutRef.current || vocabularyLabels) return
+    if (!selected || !calloutRef.current) return
     const point = scenePoint(next, selected.xPercent, selected.yPercent)
+    const visibleLabels = new Map(
+      Array.from(
+        frameRef.current.querySelectorAll<HTMLElement>('[data-scene-word]'),
+        (label) => {
+          const box = label.getBoundingClientRect()
+          return [
+            label.dataset.sceneWord,
+            {
+              left: box.left - bounds.left,
+              top: box.top - bounds.top,
+              width: box.width,
+              height: box.height,
+            },
+          ] as const
+        },
+      ),
+    )
     const target = selected.targetBounds
+    const labelBounds = visibleLabels.get(selected.id)
     const start = target
       ? scenePoint(next, target.xPercent, target.yPercent)
-      : { x: point.x - 24, y: point.y - 24 }
+      : {
+          x: labelBounds?.left ?? point.x - 24,
+          y: labelBounds?.top ?? point.y - 24,
+        }
     const panel = calloutRef.current.getBoundingClientRect()
     if (hotspotInteraction === 'area') {
       const edge = 8
@@ -161,7 +183,12 @@ export function SceneExplorer(options: SceneExplorerProps) {
         ? scenePoint(next, bounds.xPercent, bounds.yPercent)
         : center
       return [
-        { left: center.x - 22, top: center.y - 22, width: 44, height: 44 },
+        visibleLabels.get(hotspot.id) ?? {
+          left: center.x - 22,
+          top: center.y - 22,
+          width: 44,
+          height: 44,
+        },
         ...(bounds
           ? [
               {
@@ -174,31 +201,48 @@ export function SceneExplorer(options: SceneExplorerProps) {
           : []),
       ]
     })
+    // A compact scene can borrow nearby space for its balloon without resizing the art.
+    const compactVocabulary =
+      anchoredVocabulary && bounds.width < parseFloat(theme.breakpoints.sm)
+    const above = compactVocabulary
+      ? Math.min(panel.height / 2, Math.max(0, box.top))
+      : 0
+    const below = compactVocabulary
+      ? Math.min(
+          panel.height + 24,
+          Math.max(0, window.innerHeight - box.bottom),
+        )
+      : 0
+    const calloutTop = top - above
     const relativeLayout = sceneCalloutLayout(
-      visible,
-      { x: point.x - left, y: point.y - top },
+      { width: visible.width, height: visible.height + above + below },
+      { x: point.x - left, y: point.y - calloutTop },
       {
         left: start.x - left,
-        top: start.y - top,
-        width: target ? (next.width * target.widthPercent) / 100 : 48,
-        height: target ? (next.height * target.heightPercent) / 100 : 48,
+        top: start.y - calloutTop,
+        width: target
+          ? (next.width * target.widthPercent) / 100
+          : (labelBounds?.width ?? 48),
+        height: target
+          ? (next.height * target.heightPercent) / 100
+          : (labelBounds?.height ?? 48),
       },
       panel,
       obstacles.map((obstacle) => ({
         ...obstacle,
         left: obstacle.left - left,
-        top: obstacle.top - top,
+        top: obstacle.top - calloutTop,
       })),
     )
     const nextLayout = {
       ...relativeLayout,
       left: relativeLayout.left + left,
-      top: relativeLayout.top + top,
+      top: relativeLayout.top + calloutTop,
     }
     setLayout((old) =>
       JSON.stringify(old) === JSON.stringify(nextLayout) ? old : nextLayout,
     )
-  }, [selected, hotspots, hotspotInteraction, vocabularyLabels])
+  }, [selected, hotspots, hotspotInteraction, anchoredVocabulary])
   useLayoutEffect(measure, [measure, answerVisible, imageUrl, compactLabels])
   useEffect(() => {
     if (typeof ResizeObserver === 'undefined') return
@@ -220,9 +264,7 @@ export function SceneExplorer(options: SceneExplorerProps) {
         aria-label={selected.label}
         aria-live="polite"
         data-scene-callout={selected.id}
-        data-scene-vocabulary-trigger={
-          vocabulary ? vocabularyTrigger : undefined
-        }
+        data-scene-vocabulary={anchoredVocabulary || undefined}
         $left={layout?.left ?? 8}
         $top={layout?.top ?? 8}
         $placement={layout?.placement ?? 'above'}
@@ -323,11 +365,7 @@ export function SceneExplorer(options: SceneExplorerProps) {
         ref={frameRef}
         $bounded={imageSizing === 'presentation'}
         $area={hotspotInteraction === 'area'}
-        $gutter={
-          selected && showCallout && !vocabularyLabels
-            ? (layout?.gutter ?? 0)
-            : 0
-        }
+        $gutter={selected && showCallout ? (layout?.gutter ?? 0) : 0}
       >
         <img ref={imageRef} src={imageUrl} alt={imageAlt} onLoad={measure} />
         {geometry && connections.length ? (
@@ -425,15 +463,15 @@ export function SceneExplorer(options: SceneExplorerProps) {
                 onPlayHotspot?.(h.id)
               }}
             >
-              {labelButtons || vocabularyLabel ? <span>{h.label}</span> : null}
+              {labelButtons || vocabularyLabel ? (
+                <span data-scene-word={vocabularyLabels ? h.id : undefined}>
+                  {h.label}
+                </span>
+              ) : null}
             </Marker>
           )
         })}
-        {vocabularyLabels ? (
-          <Styled.VocabularyDetails>{callout}</Styled.VocabularyDetails>
-        ) : (
-          callout
-        )}
+        {callout}
       </Frame>
     </Styled.Root>
   )
