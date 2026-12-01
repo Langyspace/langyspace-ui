@@ -208,7 +208,7 @@ it('ignores late API resolution after the owning page unmounts', async () => {
   expect(construct).not.toHaveBeenCalled()
 })
 
-it('adopts the standard Questions column with four authored items, progressive hints and the authored bounded excerpt', () => {
+it('adopts the standard Questions column with four authored items, per-question hints and the authored bounded excerpt', () => {
   const page = source.pages.find(
     (p) => p.id === 's_video_intro',
   ) as ReviewedPage
@@ -228,13 +228,11 @@ it('adopts the standard Questions column with four authored items, progressive h
   expect(slide.getByRole('button', { name: 'Recomeçar' })).toBeInTheDocument()
   expect(slide.queryByRole('button', { name: /loop/i })).toBeNull()
   const list = container.querySelector('[data-question-list]')!
-  expect(
-    within(list as HTMLElement).getAllByRole('button', { expanded: false }),
-  ).toHaveLength(4)
-  expect(slide.getAllByRole('button', { name: 'Show next hint' })).toHaveLength(
-    1,
+  expect(within(list as HTMLElement).getAllByRole('listitem')).toHaveLength(4)
+  expect(slide.getAllByRole('button', { name: /^Show hint: / })).toHaveLength(4)
+  fireEvent.click(
+    slide.getByRole('button', { name: 'Show hint: What’s the man’s name?' }),
   )
-  fireEvent.click(slide.getByRole('button', { name: 'Show next hint' }))
   expect(
     slide.getByText('Listen for “I’m…” after Vanya asks about Paul'),
   ).toBeVisible()

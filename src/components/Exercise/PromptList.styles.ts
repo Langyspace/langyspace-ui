@@ -1,9 +1,11 @@
-import { styled } from 'styled-components'
+import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { revealContentMotion } from '../../foundations/motion/reveal'
 import { resolveButtonsTheme } from '../../foundations/theme/resolveTheme'
+import { IconButton } from '../IconButton/IconButton'
 import { recipe } from './Exercise.shared.styles'
 import {
+  PromptPanel,
   PromptTrigger,
   PromptAnswer,
   GuidanceContent,
@@ -11,12 +13,11 @@ import {
 
 export const Root = styled.div.withConfig({
   componentId: 'lsui-sc-question-list',
-})<{ $compact: boolean }>`
+})`
   display: flex;
   flex: 0 0 auto;
   flex-direction: column;
   min-width: 0;
-  gap: ${theme.spacing[2]};
   width: 100%;
   font-family: ${theme.typography.fontFamily.sans};
   color: ${(p) => recipe(p).foreground};
@@ -32,7 +33,11 @@ export const PromptList = styled.ol`
   gap: ${theme.spacing[2]};
 `
 
-export const Prompt = styled.li<{ $numbered?: boolean; $compact: boolean }>`
+export const Prompt = styled.li<{
+  $numbered?: boolean
+  $compact: boolean
+  $hasHint?: boolean
+}>`
   display: grid;
   box-sizing: border-box;
   min-width: 0;
@@ -43,6 +48,26 @@ export const Prompt = styled.li<{ $numbered?: boolean; $compact: boolean }>`
   border: 1px solid ${(p) => recipe(p).border};
   border-radius: ${theme.radius.lg};
   background: ${(p) => recipe(p).surface};
+  ${(p) =>
+    p.$hasHint &&
+    css`
+      grid-template-columns: minmax(0, 1fr) auto;
+      row-gap: ${theme.spacing[1]};
+      ${PromptPanel} {
+        display: contents;
+      }
+      ${PromptTrigger} {
+        grid-column: 1;
+        grid-row: 1;
+      }
+      ${GuidanceContent} {
+        grid-column: 1 / -1;
+        grid-row: 2;
+      }
+      > p {
+        grid-column: 1 / -1;
+      }
+    `}
   p {
     margin: 0;
   }
@@ -110,10 +135,18 @@ export const Guidance = styled.p<{ $numbered: boolean }>`
   }
 `
 
-export const Footer = styled.div`
-  display: flex;
-  justify-content: flex-end;
-  flex-shrink: 0;
+export const HintButton = styled(IconButton).attrs({
+  variant: 'neutral',
+  size: 'sm',
+  feedbackSound: 'hint',
+})`
+  grid-column: 2;
+  grid-row: 1;
+  align-self: center;
+  &[aria-expanded='true'] {
+    color: ${(p) => recipe(p).accent};
+    border-color: ${(p) => recipe(p).accent};
+  }
 `
 
 export const PromptQuestion = styled.div`

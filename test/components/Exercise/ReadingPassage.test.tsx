@@ -139,14 +139,18 @@ it('places three interpretation questions beside the B1 reading and binds the wh
     slide.getByRole('button', { name: `Pause audio: ${page.title}` }),
   ).toBeInTheDocument()
   fireEvent.click(
-    slide.getByRole('button', { name: /Which rooms has Ana finished/ }),
+    slide.getByRole('button', { name: /^Which rooms has Ana finished/ }),
   )
   expect(
     slide.getByText(
       'She has finished the living room and the kitchen. The bedroom is next.',
     ),
   ).toBeVisible()
-  fireEvent.click(slide.getByRole('button', { name: 'Show next hint' }))
+  fireEvent.click(
+    slide.getByRole('button', {
+      name: 'Show hint: Which rooms has Ana finished, and which one is next?',
+    }),
+  )
   expect(
     slide.getByText('Two rooms are finished; one room is still waiting'),
   ).toBeVisible()
@@ -205,7 +209,11 @@ it('lets the learner use the B1.04 reception story to answer a checking question
   expect(
     slide.getByText('Several bags at the desk had chargers inside.'),
   ).toBeVisible()
-  fireEvent.click(slide.getByRole('button', { name: 'Show next hint' }))
+  fireEvent.click(
+    slide.getByRole('button', {
+      name: 'Show hint: Why couldn’t the customers tell if the owner was flying that day?',
+    }),
+  )
   expect(
     slide.getByText('Think about what they could see on the boarding pass'),
   ).toBeVisible()

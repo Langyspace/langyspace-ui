@@ -16,6 +16,7 @@ export function RevealCard({
   ...props
 }: RevealCardProps) {
   const answerId = useId()
+  const promptSupportId = props['aria-controls'] ?? answerId
   if (guidance && guidanceControl === 'inline') {
     const next =
       guidance.level === 'cue'
@@ -85,8 +86,11 @@ export function RevealCard({
             }
           }}
           type={type}
-          aria-expanded={guidance ? guidance.level !== 'cue' : revealed}
-          aria-controls={answerId}
+          aria-expanded={
+            props['aria-expanded'] ??
+            (guidance ? guidance.level !== 'cue' : revealed)
+          }
+          aria-controls={promptSupportId}
         >
           {typeof marker === 'string' || typeof marker === 'number' ? (
             <Styled.Marker>{marker}</Styled.Marker>
@@ -97,11 +101,12 @@ export function RevealCard({
         </Styled.PromptTrigger>
         {guidance ? (
           <Styled.GuidanceContent
-            id={answerId}
+            id={promptSupportId}
             aria-live="polite"
             data-question-support=""
           >
             <Styled.PromptAnswer
+              id={`${promptSupportId}-hint`}
               $revealed={guidance.level === 'hint'}
               $minLines={answerMinLines}
               aria-hidden={guidance.level !== 'hint'}
@@ -120,7 +125,7 @@ export function RevealCard({
           </Styled.GuidanceContent>
         ) : (
           <Styled.PromptAnswer
-            id={answerId}
+            id={promptSupportId}
             $revealed={revealed}
             $minLines={answerMinLines}
             aria-hidden={!revealed}
