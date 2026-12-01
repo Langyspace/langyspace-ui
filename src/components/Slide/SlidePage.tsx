@@ -61,9 +61,7 @@ export function SlidePage({
             )}
           </Styled.Title>
           {instruction ? (
-            <Styled.Instruction $tone={tone} data-slide-instruction="">
-              {instruction}
-            </Styled.Instruction>
+            <Styled.Instruction $tone={tone}>{instruction}</Styled.Instruction>
           ) : null}
         </Styled.Heading>
         {tools ? <Styled.Tools>{tools}</Styled.Tools> : null}

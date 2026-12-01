@@ -317,7 +317,7 @@
       "kind": "image-choice",
       "choiceGroup": "a2-04.classroom",
       "title": "Explain a plan you already have",
-      "instruction": "You’ve agreed to visit family on Saturday. Decline, then offer a different day",
+      "instruction": "You’re visiting family on Saturday. Say you can’t go, then offer a different day",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -334,30 +334,30 @@
     {
       "id": "s_personal",
       "kind": "questions",
-      "title": "Make plans together",
-      "instruction": "Invite each other to the food festival. Agree on a day, time and meeting place",
+      "title": "Talk about your weekend plans",
+      "instruction": "Tell each other about a plan with a time and something you want to do. You can use real or invented plans",
       "minutes": 3,
       "eyebrow": "Your turn",
       "items": [
         {
           "id": "0",
-          "prompt": "Are you doing anything on Saturday?",
-          "cue": "Describe a plan or say you are free",
-          "hint": "I’m … on Saturday / I’m free on …",
+          "prompt": "What are you doing on Saturday?",
+          "cue": "Give one arrangement and a time",
+          "hint": "I’m meeting a friend at ten.",
           "answer": "One possible response"
         },
         {
           "id": "1",
-          "prompt": "Would you like to go to the food festival together?",
-          "cue": "Accept or offer another day",
-          "hint": "I’d love to / I can’t on Saturday. How about Sunday?",
+          "prompt": "What are you going to do in your free time?",
+          "cue": "Tell me one thing you plan to do",
+          "hint": "I’m going to try a new café.",
           "answer": "One possible response"
         },
         {
           "id": "personal.follow-up94",
-          "prompt": "Where shall we meet?",
-          "cue": "Agree on a meeting point and check the time",
-          "hint": "Let’s meet at … Does … work for you?",
+          "prompt": "What do you want to ask me about Sunday?",
+          "cue": "Ask about one of my plans",
+          "hint": "Are you doing anything on Sunday?",
           "answer": "One possible response"
         }
       ],
@@ -405,7 +405,7 @@
       "id": "s_mission",
       "kind": "activity",
       "title": "Find a plan that works",
-      "instruction": "Invite me to the food festival and find a time that works for both of us",
+      "instruction": "Invite your teacher to the food festival. Check both diaries and agree on a day and time",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -416,10 +416,10 @@
       "instruction": "The opening time is later. Listen and answer, then open the video shared in the chat",
       "minutes": 5,
       "eyebrow": "Listening",
-      "message": "Hi, Ana! I checked the food festival. It opens at eleven on Sunday, not ten. Would eleven thirty work for you? We could meet at the main entrance and have lunch there. I’m still free in the afternoon. If Sunday is difficult, the festival is also open on Saturday until six. What do you think?",
-      "audioText": "Hi, Ana! I checked the food festival. It opens at eleven on Sunday, not ten. Would eleven thirty work for you? We could meet at the main entrance and have lunch there. I’m still free in the afternoon. If Sunday is difficult, the festival is also open on Saturday until six. What do you think?",
-      "audioId": "A204-L81.1",
-      "greeting": "This clip gave me another idea for making plans",
+      "message": "Hi, Ana! I checked the festival times. On Sunday, the festival opens at eleven, not ten. Are you free at eleven thirty? Let’s meet at the main entrance and have lunch there. I’m free in the afternoon too. Saturday is also good for me. The festival closes at six on Saturday. Which day is good for you?",
+      "audioText": "Hi, Ana! I checked the festival times. On Sunday, the festival opens at eleven, not ten. Are you free at eleven thirty? Let’s meet at the main entrance and have lunch there. I’m free in the afternoon too. Saturday is also good for me. The festival closes at six on Saturday. Which day is good for you?",
+      "audioId": "A204-L81.1-dec01",
+      "greeting": "I checked the festival times",
       "items": [
         {
           "id": "listen",
@@ -429,15 +429,15 @@
         },
         {
           "id": "s_listening.q98.2",
-          "prompt": "When and where does Kim suggest meeting?",
-          "hint": "She suggests … at …",
-          "answer": "Kim suggests meeting at eleven thirty at the main entrance"
+          "prompt": "What time and place does Kim suggest?",
+          "hint": "At …, at the …",
+          "answer": "Eleven thirty, at the main entrance"
         },
         {
           "id": "s_listening.q98.3",
-          "prompt": "What alternative does Kim offer?",
-          "hint": "They could go on …",
-          "answer": "They could go on Saturday, when the festival is open until six"
+          "prompt": "What other day can they go?",
+          "hint": "On …, before …",
+          "answer": "They can go on Saturday before six"
         }
       ],
       "greetingTimestamp": "10:00",
@@ -451,7 +451,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Confirm or suggest an alternative. Use the message to update your response and agree on the next step",
+      "instruction": "Tell Kim if Sunday at 11:30 works for you. Confirm where to meet or offer another time",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -479,7 +479,7 @@
       "kind": "image-choice",
       "choiceGroup": "a2-04.classroom",
       "title": "Agree a place",
-      "instruction": "You’ve fixed the time. Suggest where to meet, then ask for directions",
+      "instruction": "You both said yes to the time. Suggest where to meet, then ask for directions",
       "minutes": 0.5,
       "eyebrow": "Speaking practice",
       "image": {
@@ -529,7 +529,7 @@
         {
           "id": "a2-04.video102.q4",
           "prompt": "Invite your teacher to something you both might enjoy",
-          "hint": "Suggest an activity and ask about availability",
+          "hint": "Are you free on …? Let’s …",
           "answer": "Example: Would you like to go to a café on Saturday?"
         }
       ]
@@ -604,18 +604,18 @@
       "questions": [
         {
           "id": "invite",
-          "prompt": "Would you like to go to the festival together?",
-          "hint": "Yes, I’d love to. / I’d like to, but …"
+          "prompt": "How can you invite me?",
+          "hint": "Are you free on …? Let’s go to the food festival."
         },
         {
           "id": "@s_mission.q98.2",
-          "prompt": "What time fits your diary?",
-          "hint": "I’m … at … How about …?"
+          "prompt": "Can we go at two on Saturday?",
+          "hint": "I’m going to yoga at … How about … instead?"
         },
         {
           "id": "@s_mission.q98.3",
-          "prompt": "What information should we check first?",
-          "hint": "What time does …? Shall we check …?"
+          "prompt": "What do we need to check about Sunday?",
+          "hint": "What time does the festival open?"
         }
       ],
       "questionPurpose": "response"
@@ -648,12 +648,12 @@
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "Where shall we meet?",
+          "prompt": "Where can we meet?",
           "hint": "Let’s meet at …"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "What alternative could you suggest if Sunday is difficult?",
+          "prompt": "If Sunday doesn’t work, when can we go?",
           "hint": "How about Saturday …?"
         }
       ],

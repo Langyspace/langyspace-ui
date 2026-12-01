@@ -405,7 +405,7 @@
       "id": "s_mission",
       "kind": "activity",
       "title": "Tell the story",
-      "instruction": "Catch up after a long time. Choose a change and tell me what is different now",
+      "instruction": "Use the timeline to introduce this person. Say what has changed and what has stayed the same",
       "minutes": 5,
       "eyebrow": "Speaking task"
     },
@@ -450,7 +450,7 @@
       "id": "s_reply",
       "kind": "activity",
       "title": "Respond to the message",
-      "instruction": "Continue the catch-up. Use the message to update your response and agree on the next step",
+      "instruction": "Kim asks about her new routine. Ask about her course and her Sundays, then share a change in your own life",
       "minutes": 3,
       "eyebrow": "Your turn"
     },
@@ -576,18 +576,18 @@
       "questions": [
         {
           "id": "change",
-          "prompt": "Where does this person live, and since when?",
+          "prompt": "Where do they live now? Since when?",
           "hint": "They’ve lived in … since …"
         },
         {
           "id": "@s_mission.q98.2",
-          "prompt": "What new hobby did they start?",
-          "hint": "They started … in …"
+          "prompt": "How long have they been in the photography group?",
+          "hint": "They’ve been in the group since …"
         },
         {
           "id": "@s_mission.q98.3",
-          "prompt": "What achievement can you mention without changing their job?",
-          "hint": "They haven’t …, but they’ve …"
+          "prompt": "Have they changed jobs? What have they finished?",
+          "hint": "They haven’t …, but they’ve finished …"
         }
       ],
       "questionPurpose": "response",
@@ -616,18 +616,18 @@
       "questions": [
         {
           "id": "follow",
-          "prompt": "What would you ask about life in Porto?",
-          "hint": "How long have you …? What’s … like?"
+          "prompt": "What do you want to ask Kim about her course?",
+          "hint": "What did you study?"
         },
         {
           "id": "@s_reply.q98.2",
-          "prompt": "What could you ask about the finished course?",
-          "hint": "When did you …? What did you study?"
+          "prompt": "What can you ask about her Sundays?",
+          "hint": "What do you do at the photography group?"
         },
         {
           "id": "@s_reply.q98.3",
-          "prompt": "How could you follow up about the photography group?",
-          "hint": "How often do you …? What do you enjoy about …?"
+          "prompt": "What’s new in your life?",
+          "hint": "I’ve started … / I’ve lived in … since …"
         }
       ],
       "questionPurpose": "response",

@@ -4,6 +4,7 @@ import choiceImage2 from '../assets/a2-03-choice-spill.webp'
 import choiceImage3 from '../assets/a2-03-choice-station.webp'
 import choiceImage4 from '../assets/a2-03-choice-fix.webp'
 import choiceImage5 from '../assets/a2-03-choice-eta.webp'
+import busStory from '../assets/a2-03-bus-story.webp'
 import data from './a2-03.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -91,6 +92,7 @@ const prepared: PreparedCourseData = {
     },
   ],
   images: {
+    'a2-03-bus-story': busStory,
     'a2-03-choice-bus': choiceImage0,
     'a2-03-choice-call': choiceImage1,
     'a2-03-choice-spill': choiceImage2,

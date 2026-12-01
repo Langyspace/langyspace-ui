@@ -137,6 +137,10 @@ jobs:
       - name: Install Chromium
         run: pnpm exec playwright install --with-deps chromium
 
+      - name: Check illustrated choices in real lessons
+        if: matrix.shard == 0
+        run: node scripts/test-illustrated-choice-layout.mjs
+
       - name: Build catalog
         run: pnpm run build:storybook
 

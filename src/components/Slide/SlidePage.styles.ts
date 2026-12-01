@@ -105,20 +105,6 @@ export const Content = styled.div<{
                 : sizes.wideWidth
   }};
   margin-inline: auto;
-  /* The receiver sees a scaled copy of the teacher's viewport in a video call. */
-  @container (min-width: ${theme.breakpoints.md}) {
-    &:has([data-classroom-choice]) {
-      max-width: min(91cqw, 88rem);
-      --slide-choice-type: clamp(1.375rem, 3.25cqw, 4rem);
-      --slide-choice-letter: clamp(1rem, 1.8cqw, 2rem);
-      h2 {
-        font-size: clamp(1.625rem, 3.6cqw, 4.25rem);
-      }
-      [data-slide-instruction] {
-        font-size: clamp(1rem, 2.15cqw, 2.5rem);
-      }
-    }
-  }
   > [data-slide-introduction] {
     min-width: 0;
     > header {

@@ -202,6 +202,7 @@ function PageContent({
     return (
       <ChoiceExercise
         presentation="warmup"
+        choiceLayout={page.choiceLayout}
         counter={imageChoiceCounter}
         question={page.title}
         image={page.image}
@@ -712,11 +713,14 @@ export function ReviewedLesson({
                     }
                     columns={
                       page.columns ??
-                      (page.kind === 'dialogue' ||
-                      page.kind === 'questions' ||
-                      page.kind === 'image-choice'
-                        ? 1
-                        : undefined)
+                      (page.kind === 'image-choice' &&
+                      page.choiceLayout === 'read-aloud'
+                        ? 2
+                        : page.kind === 'dialogue' ||
+                            page.kind === 'questions' ||
+                            page.kind === 'image-choice'
+                          ? 1
+                          : undefined)
                     }
                     width={
                       page.kind === 'image-choice'
