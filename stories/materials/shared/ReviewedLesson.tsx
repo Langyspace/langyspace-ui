@@ -1,4 +1,5 @@
 import { cumulativeWordControls } from './lessonState'
+import { ReadAloudChoicePage } from './WarmupPage.styles'
 import { ArticleReadingSlide } from './ArticleReadingSlide'
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
 import {
@@ -666,7 +667,12 @@ export function ReviewedLesson({
                 page.kind === 'source' &&
                 page.presentation === 'article' &&
                 Boolean(page.questions?.length)
-              const Page = pairedReading ? ArticleReadingSlide : SlidePage
+              const Page = pairedReading
+                ? ArticleReadingSlide
+                : page.kind === 'image-choice' &&
+                    page.choiceLayout === 'read-aloud'
+                  ? ReadAloudChoicePage
+                  : SlidePage
               return {
                 id: page.id,
                 label: `${page.eyebrow} · ${page.title}`,
