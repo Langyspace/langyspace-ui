@@ -10,6 +10,78 @@ export const Artwork = styled.img`
   border-radius: ${theme.radii.lg};
 `
 
+export const VocabularyCanvas = styled.div`
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+
+  /* Use this canvas for the scene's container queries and layer its controls above the artwork. */
+  > section > div {
+    container-type: normal;
+  }
+
+  > section button[aria-expanded] {
+    z-index: 2;
+  }
+`
+
+export const VocabularyLaptopArtwork = styled.img`
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  border-radius: ${theme.slides.panelRadius};
+  pointer-events: none;
+  mask-image:
+    linear-gradient(
+      to right,
+      ${theme.colors.palette.black} 71.6%,
+      transparent 73.2%
+    ),
+    linear-gradient(
+      to bottom,
+      transparent 59.6%,
+      ${theme.colors.palette.black} 61.2%
+    );
+  mask-composite: intersect;
+`
+
+const vocabularyScreenInsets = {
+  html: '65% 67.4% 18% 9%',
+  css: '65% 34.8% 18% 41.2%',
+}
+
+export const VocabularyLaptopScreen = styled.div<{
+  $kind: keyof typeof vocabularyScreenInsets
+}>`
+  position: absolute;
+  inset: ${({ $kind }) => vocabularyScreenInsets[$kind]};
+  z-index: 1;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: clamp(2px, 0.65cqw, ${theme.spacing[2]});
+  pointer-events: none;
+  color: ${theme.colors.text.primary};
+  line-height: 1.15;
+
+  > code {
+    font-family: ${theme.typography.fontFamily.mono};
+    font-size: clamp(0.53rem, 2.45cqw, ${theme.typography.fontSize.lg});
+    white-space: nowrap;
+  }
+
+  > strong {
+    color: ${theme.colors.text.info};
+    font-size: clamp(
+      ${theme.typography.fontSize.xs},
+      3.55cqw,
+      ${theme.typography.fontSize['2xl']}
+    );
+  }
+`
+
 export const VocabularyReference = styled.span`
   display: block;
   margin-top: ${theme.spacing[1]};

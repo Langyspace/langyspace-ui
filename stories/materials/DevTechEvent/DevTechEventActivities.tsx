@@ -16,6 +16,7 @@ import {
   personalTurns,
   rolePlayCues,
   vocabulary,
+  vocabularyLaptopExamples,
 } from './DevTechEvent.data'
 import { dialogueClips, vocabularyClips } from './DevTechEvent.recordings'
 import * as S from './DevTechEvent.styles'
@@ -28,6 +29,7 @@ import htmlArt from './assets/html.webp'
 import peopleArt from './assets/people.webp'
 import sketchArt from './assets/sketch.webp'
 import vocabularyScene from './assets/vocabulary-scene.webp'
+import vocabularyLaptops from './assets/vocabulary-laptops.webp'
 
 export const eventAlt =
   'A volunteer hands over a name badge, two learners work on laptops, and a presenter shows a printed design'
@@ -170,24 +172,33 @@ export function EventVocabulary({ active }: { active: boolean }) {
   const audio = useSceneAudio(active, vocabularyClips)
   return (
     <Common.Stack>
-      <SceneExplorer
-        imageSizing="presentation"
-        imageUrl={vocabularyScene}
-        imageAlt="A tech event with a name badge at check-in, hands-on laptop practice, a presenter showing a prototype, and a table with a code notebook, blue color samples, and a registration form on a phone"
-        presentation="vocabulary"
-        vocabularyTrigger="dot"
-        hotspots={vocabularyHotspots}
-        selectedId={selectedId}
-        playingId={audio.playingId}
-        visitedIds={[]}
-        onSelect={select}
-        onDismiss={() => {
-          select(undefined)
-          audio.stop()
-        }}
-        onPlayHotspot={audio.play}
-        labels={{ play: 'Listen again' }}
-      />
+      <S.VocabularyCanvas>
+        <SceneExplorer
+          imageUrl={vocabularyScene}
+          imageAlt="A tech event with a name badge at check-in, hands-on laptop practice, a presenter showing a prototype, and a table with two laptops and a sign-up form on a phone"
+          presentation="vocabulary"
+          vocabularyTrigger="dot"
+          hotspots={vocabularyHotspots}
+          selectedId={selectedId}
+          playingId={audio.playingId}
+          visitedIds={[]}
+          onSelect={select}
+          onDismiss={() => {
+            select(undefined)
+            audio.stop()
+          }}
+          onPlayHotspot={audio.play}
+          labels={{ play: 'Listen again' }}
+        />
+        <S.VocabularyLaptopArtwork src={vocabularyLaptops} alt="" />
+        <S.VocabularyLaptopScreen $kind="html" data-vocabulary-laptop="html">
+          <code>{vocabularyLaptopExamples.html}</code>
+        </S.VocabularyLaptopScreen>
+        <S.VocabularyLaptopScreen $kind="css" data-vocabulary-laptop="css">
+          <code>{vocabularyLaptopExamples.css}</code>
+          <strong>Hi!</strong>
+        </S.VocabularyLaptopScreen>
+      </S.VocabularyCanvas>
       {audio.error && <Common.Hint role="alert">{audio.error}</Common.Hint>}
     </Common.Stack>
   )

@@ -2,6 +2,11 @@ export const materialKey = 'extra-dev-tech-event'
 export const title = 'Introduce yourself at a tech event'
 export const objective = 'Meet someone new and talk about what you’re learning'
 
+export const vocabularyLaptopExamples = {
+  html: '<h1>Hi!</h1>',
+  css: 'color: blue;',
+} as const
+
 export const vocabulary = [
   {
     id: 'badge',
@@ -28,17 +33,17 @@ export const vocabulary = [
     id: 'html',
     label: 'HTML',
     example: 'I’m learning HTML',
-    xPercent: 18.7,
-    yPercent: 77.6,
-    reference: '<h1>Hi!</h1>',
+    xPercent: 19,
+    yPercent: 88.5,
+    reference: vocabularyLaptopExamples.html,
   },
   {
     id: 'css',
     label: 'CSS',
     example: 'I’m learning CSS',
-    xPercent: 47.8,
-    yPercent: 71.5,
-    reference: 'color: blue;',
+    xPercent: 52.3,
+    yPercent: 89,
+    reference: vocabularyLaptopExamples.css,
   },
   {
     id: 'signup',
