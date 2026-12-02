@@ -12,6 +12,7 @@ export function VideoExerciseYouTube({
   playbackControls,
   active,
   preload,
+  onPlayFromChange,
   labels,
 }: VideoExerciseYouTubeProps) {
   const host = useRef<HTMLDivElement>(null)
@@ -141,6 +142,31 @@ export function VideoExerciseYouTube({
       player.current?.pauseVideo()
     }
   }, [active])
+  useEffect(() => {
+    if (!active || !valid || status !== 'ready' || !onPlayFromChange) return
+    const instance = player.current
+    if (!instance) return
+    onPlayFromChange((seconds) => {
+      if (
+        player.current === instance &&
+        activeRef.current &&
+        Number.isFinite(seconds) &&
+        seconds >= startSeconds &&
+        seconds < endSeconds
+      ) {
+        instance.loadVideoById({ videoId, startSeconds: seconds, endSeconds })
+      }
+    })
+    return () => onPlayFromChange(undefined)
+  }, [
+    active,
+    valid,
+    status,
+    onPlayFromChange,
+    videoId,
+    startSeconds,
+    endSeconds,
+  ])
   return (
     <Common.Stack>
       <Styled.PlayerHost ref={host} />

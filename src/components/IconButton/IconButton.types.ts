@@ -3,7 +3,13 @@ import type { AccessibleName } from '../../foundations/accessibility'
 import type { ActionSize } from '../../foundations/actions/types'
 
 export type IconButtonVariant =
-  'neutral' | 'subtle' | 'brand' | 'success' | 'danger' | 'inverse'
+  | 'neutral'
+  | 'subtle'
+  | 'brand'
+  | 'success'
+  | 'danger'
+  | 'disclosure'
+  | 'inverse'
 
 export type IconButtonSize = ActionSize
 

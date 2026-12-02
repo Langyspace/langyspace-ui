@@ -59,12 +59,17 @@ export const StableQuestionReveals: Story = {
     })
     if (toggle) await userEvent.click(toggle)
     const first = canvas.getByRole('button', {
-      name: /What needs to be agreed/,
+      name: 'What needs to be agreed for hybrid work to help?',
+      exact: true,
     })
     const second = canvas.getByRole('button', {
-      name: /How many shared team days/,
+      name: 'How many shared team days does Kim suggest?',
+      exact: true,
     })
-    const third = canvas.getByRole('button', { name: /What should they check/ })
+    const third = canvas.getByRole('button', {
+      name: 'What should they check as well as team contact?',
+      exact: true,
+    })
     const fit = slide.querySelector<HTMLElement>('[data-slide-fit]')!
     const nextLayout = () =>
       new Promise<void>((resolve) => {

@@ -8,6 +8,7 @@ import type { ActionVariant } from '../../foundations/actions/types'
 const actionVariants = {
   brand: 'brand',
   danger: 'tertiary',
+  disclosure: 'secondary',
   inverse: 'inverse',
   neutral: 'secondary',
   subtle: 'tertiary',

@@ -5,6 +5,7 @@ import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.t
 import type { PictureImageProps } from '../../../src/internal/PictureImage.types'
 import type { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
 import type { ReactNode } from 'react'
+import type { MaterialVideoPageContent } from './MaterialVideoPage.types'
 import type { SlideColumns } from '../../../src/foundations/layout/slideColumns'
 
 export interface ReviewedTurn {
@@ -130,7 +131,7 @@ export type ReviewedPage = PageBase &
           title: string
           credit?: string
         }
-        items: readonly ReviewedPrompt[]
+        items: MaterialVideoPageContent['items']
       }
     | {
         kind: 'image-choice'
@@ -209,7 +210,6 @@ export interface ReviewedDialogueProps {
 }
 export interface ReviewedPageContentProps {
   sharedVideo?: { title: string; imageUrl: string; onOpen: () => void }
-  preloadVideo?: boolean
   page: ReviewedPage
   speech: ReviewedSpeech
   active: boolean
