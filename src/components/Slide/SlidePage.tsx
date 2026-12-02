@@ -95,7 +95,10 @@ export function SlidePage({
                 {...panels}
                 reference={compactReference?.label ?? 'Activity'}
               />
-              <Styled.ConversationText data-reference-panel="">
+              <Styled.ConversationText
+                data-reference-panel=""
+                data-slide-native-scroll="true"
+              >
                 {children}
               </Styled.ConversationText>
               <Styled.Questions

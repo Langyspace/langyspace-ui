@@ -26,10 +26,30 @@ function centeredRows(columns: number, count: number) {
   `
 }
 
+const nativeVocabularyScroll = css`
+  max-height: 58cqh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: ${theme.spacing[1]};
+  box-sizing: border-box;
+  scrollbar-width: thin;
+`
+
+export const VocabularyScroll = styled.div.attrs({
+  'data-slide-native-scroll': 'true',
+})`
+  min-width: 0;
+  [data-slide-fit] & {
+    ${nativeVocabularyScroll}
+  }
+`
+
 export const Vocabulary = styled.div.withConfig({
   componentId: 'lsui-sc-vocabulary-grid',
 })<{
   $count: number
+  $imageCards: boolean
+  $stableCaptions: boolean
   $columns?: 2 | 3 | 4
   $native?: boolean
   $regularScene?: boolean
@@ -46,21 +66,25 @@ export const Vocabulary = styled.div.withConfig({
           margin-inline: auto;
         `
       : undefined}
-  [data-slide-fit] &[data-slide-native-scroll='true'] {
-    grid-auto-rows: max-content;
-    max-height: 58cqh;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    align-content: start;
-    padding: ${theme.spacing[1]};
-    box-sizing: border-box;
-    scrollbar-width: thin;
-  }
+  ${(p) =>
+    p.$stableCaptions
+      ? css`
+          grid-auto-rows: 1fr;
+          && > * {
+            align-self: stretch;
+          }
+        `
+      : css`
+          [data-slide-fit] &[data-slide-native-scroll='true'] {
+            grid-auto-rows: max-content;
+            align-content: start;
+            ${nativeVocabularyScroll}
+          }
+        `}
+
   @container (max-width: ${theme.breakpoints.sm}) {
     ${(p) => centeredRows(p.$reference ? 4 : p.$native || p.$columns === 4 ? 2 : (p.$columns ?? 2), p.$count)}
-    &[data-slide-native-scroll='true'] {
-      ${(p) => centeredRows(2, p.$count)}
-    }
+    ${(p) => p.$imageCards && centeredRows(2, p.$count)}
   }
 `
 export const Artwork = styled.span<{
@@ -347,6 +371,19 @@ export const WordLabel = styled.span<{
           }
         `
       : undefined}
+`
+
+/** Reserve full caption geometry, including words that have not been revealed. */
+export const CaptionSlot = styled.span`
+  display: grid;
+  flex: 1;
+  > * {
+    grid-area: 1 / 1;
+    align-content: center;
+  }
+  > [aria-hidden='true'] {
+    visibility: hidden;
+  }
 `
 
 export const WordExample = styled.span`

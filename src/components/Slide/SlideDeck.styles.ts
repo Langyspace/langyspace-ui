@@ -3,6 +3,7 @@ import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import { Button } from '../Button/Button'
 import { IconButton } from '../IconButton/IconButton'
+import { compactDialogue } from './CompactQuestionView.styles'
 
 const recipe = resolveSlideTheme
 
@@ -245,10 +246,16 @@ export const FitContent = styled.div<{ $scale: number; $answerSpace: number }>`
   transform: scale(${(p) => p.$scale});
   transform-origin: top center;
   --slide-answer-space: ${(p) => p.$answerSpace}px;
+  @container (max-width: ${theme.breakpoints.sm}) {
+    &:has(${compactDialogue}) {
+      height: calc(100cqh - ${(p) => recipe(p).headerHeight});
+    }
+  }
   /* Short phones need enough line length before fitting questions to a single page. */
   @container (max-width: ${theme.breakpoints.xs}) and (max-height: ${theme.viewportHeights.sm}) {
     &:has([data-question-view]):not(
-        :has([data-question-view='reference'] [data-inline-video])
+        :has([data-question-view='reference'] [data-inline-video]),
+        :has(${compactDialogue})
       ) {
       width: 130%;
       align-self: center;

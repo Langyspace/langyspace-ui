@@ -52,6 +52,23 @@ export const UndoGreeting: Story = {
   },
 }
 export const Countries: Story = { args: { initialPageId: 's1' } }
+export const CountriesRevealed: Story = {
+  ...Countries,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  tags: ['visual-review'],
+  play: async ({ canvasElement }) => {
+    const slide = within(
+      canvasElement.querySelector<HTMLElement>('[data-current="true"]')!,
+    )
+    await userEvent.click(slide.getByRole('button', { name: 'Show all words' }))
+    await expect(
+      slide.getByRole('button', { name: 'the United States: Estados Unidos' }),
+    ).toBeVisible()
+    await expect(
+      slide.getByRole('button', { name: 'Japan: Japão' }),
+    ).toBeVisible()
+  },
+}
 export const Feelings: Story = { args: { initialPageId: 's4' } }
 export const FeelingsWarmup: Story = {
   args: { initialPageId: 's_visual1' },
@@ -91,6 +108,23 @@ export const WarmUpWithAnswerSounds: Story = {
   tags: ['visual-review', 'audio-review'],
 }
 export const Dialogue: Story = { args: { initialPageId: 's6' } }
+export const DialogueInProgress: Story = {
+  ...Dialogue,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  tags: ['visual-review'],
+  play: async ({ canvasElement }) => {
+    const slide = within(
+      canvasElement.querySelector<HTMLElement>('[data-current="true"]')!,
+    )
+    await userEvent.click(
+      slide.getByRole('button', {
+        name: "Good morning! What's your name?",
+        exact: true,
+      }),
+    )
+    await expect(slide.getByText('Bom dia! Qual é seu nome?')).toBeVisible()
+  },
+}
 export const Listening: Story = {
   args: { initialPageId: 's9', learnerName: 'Carla' },
 }

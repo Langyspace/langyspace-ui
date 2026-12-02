@@ -36,7 +36,7 @@ export function VocabularyGrid({
   useLayoutEffect(() => {
     const card = clickedCardRef.current
     clickedCardRef.current = null
-    const grid = card?.parentElement
+    const grid = card?.closest<HTMLElement>('[data-slide-native-scroll]')
     if (!card || !grid || grid.scrollHeight <= grid.clientHeight) return
     const picture = card.getBoundingClientRect()
     const viewport = grid.getBoundingClientRect()
@@ -52,6 +52,18 @@ export function VocabularyGrid({
   const captionId = useId()
   const sharedExample =
     examplePlacement === 'footer' && interaction === 'reveal'
+  const imageCards = layout === 'cards' && items.some((item) => item.imageUrl)
+  const stableCaptions =
+    imageCards &&
+    interaction !== 'listen' &&
+    density === 'regular' &&
+    examplePlacement === 'label' &&
+    items.some((item) => item.example) &&
+    items.every(
+      (item) =>
+        item.imageUrl && item.visual === undefined && item.symbol === undefined,
+    )
+  const Frame = stableCaptions ? Styled.VocabularyScroll : Fragment
   const selectedExample = sharedExample
     ? items.find(
         (item) =>
@@ -73,15 +85,15 @@ export function VocabularyGrid({
       }
     />
   ) : null
-  return (
-    <Styled.VocabularySection>
+  const vocabulary = (
+    <Frame>
       <Styled.Vocabulary
         {...props}
         data-slide-native-scroll={
-          layout === 'cards' && items.some((item) => item.imageUrl)
-            ? 'true'
-            : undefined
+          imageCards && !stableCaptions ? 'true' : undefined
         }
+        $imageCards={imageCards}
+        $stableCaptions={stableCaptions}
         $count={items.length}
         $native={items.some((item) => item.visual !== undefined)}
         $columns={columns}
@@ -123,6 +135,27 @@ export function VocabularyGrid({
               (showAll ||
                 (activeId === undefined && revealedIds.includes(item.id)) ||
                 (showInitial && !revealed)))
+          const showAnswer = showChip && revealed
+          const hasAnswer = stableCaptions || revealed
+          const answer = (
+            <Styled.WordLabel
+              $separateCaption={separateCaption}
+              $native={item.visual !== undefined}
+              $revealed={hasAnswer}
+              $reference={layout === 'reference'}
+              $hasExample={!sharedExample && hasAnswer && Boolean(item.example)}
+              aria-hidden={stableCaptions && !showAnswer ? true : undefined}
+              inert={stableCaptions && !showAnswer ? true : undefined}
+            >
+              <b>{hasAnswer ? item.word : hint}</b>
+              {!sharedExample && hasAnswer && item.example ? (
+                <Styled.WordExample>{item.example}</Styled.WordExample>
+              ) : null}
+              {hasAnswer && item.translation ? (
+                <small>{item.translation}</small>
+              ) : null}
+            </Styled.WordLabel>
+          )
           const preview = () => {
             if (
               interaction === 'reveal' &&
@@ -273,29 +306,27 @@ export function VocabularyGrid({
                   </Styled.QuestionMark>
                 ) : null}
               </Artwork>
-              {showChip ? (
-                <Styled.WordLabel
-                  $separateCaption={separateCaption}
-                  $native={item.visual !== undefined}
-                  $revealed={revealed}
-                  $reference={layout === 'reference'}
-                  $hasExample={
-                    !sharedExample && revealed && Boolean(item.example)
-                  }
-                >
-                  <b>{revealed ? item.word : hint}</b>
-                  {!sharedExample && revealed && item.example ? (
-                    <Styled.WordExample>{item.example}</Styled.WordExample>
+              {stableCaptions ? (
+                <Styled.CaptionSlot>
+                  {answer}
+                  {showChip && !revealed ? (
+                    <Styled.WordLabel $separateCaption $revealed={false}>
+                      <b>{hint}</b>
+                    </Styled.WordLabel>
                   ) : null}
-                  {revealed && item.translation ? (
-                    <small>{item.translation}</small>
-                  ) : null}
-                </Styled.WordLabel>
+                </Styled.CaptionSlot>
+              ) : showChip ? (
+                answer
               ) : null}
             </Styled.Word>
           )
         })}
       </Styled.Vocabulary>
+    </Frame>
+  )
+  return (
+    <Styled.VocabularySection>
+      {vocabulary}
       {sharedExample ? (
         <Styled.ExampleFooter
           $columns={columns}
