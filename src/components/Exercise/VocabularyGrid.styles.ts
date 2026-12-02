@@ -58,7 +58,7 @@ export const Vocabulary = styled.div.withConfig({
   }
   @container (max-width: ${theme.breakpoints.sm}) {
     ${(p) => centeredRows(p.$reference ? 4 : p.$native || p.$columns === 4 ? 2 : (p.$columns ?? 2), p.$count)}
-    &[data-slide-native-scroll='true'] {
+    &[data-vocabulary-image-grid] {
       ${(p) => centeredRows(2, p.$count)}
     }
   }
@@ -140,14 +140,21 @@ export const Word = styled(Pressable)<{
       min-height: 0;
       aspect-ratio: auto;
 
-      &[data-reserve-caption-space] {
+      &[data-vocabulary-balloon] {
         display: grid;
         grid-template-columns: minmax(0, 1fr);
         align-items: start;
 
-        /* The hint shares the full caption's space below the artwork. */
+        /* Artwork and both captions share a track. The rail gives short labels room
+           below the picture, and longer labels grow upward over its lower edge. */
+        > :first-child {
+          grid-area: 1 / 1;
+          margin-block-end: ${theme.spacing[8]};
+        }
+
         > :nth-child(n + 2) {
-          grid-area: 2 / 1;
+          grid-area: 1 / 1;
+          align-self: end;
           padding-block: ${theme.spacing[1]};
         }
 
@@ -157,8 +164,8 @@ export const Word = styled(Pressable)<{
 
         @container (max-width: ${theme.breakpoints.sm}) {
           [data-slide-fit] & > :first-child {
-            /* Leave room for three captions, the heading and the controls on short phones. */
-            max-height: max(${theme.spacing[16]}, calc((100cqh - 25rem) / 3));
+            /* Leave room for the rails, heading and controls on short phones. */
+            max-height: max(${theme.spacing[16]}, calc((100cqh - 18rem) / 3));
           }
         }
       }

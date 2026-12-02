@@ -23,7 +23,6 @@ export function SupportVocabulary({ speech }: DevStudyRecordedProps) {
       imageAspectRatio={1}
       revealOnHover={false}
       revealVariant="tooltip"
-      examplePlacement="footer"
       revealedIds={revealed}
       showInitial={initial}
       controls={{

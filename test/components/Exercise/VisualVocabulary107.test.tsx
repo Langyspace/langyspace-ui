@@ -26,7 +26,7 @@ it('keeps the time visible before revealing a greeting and delegates a single ca
     />,
   )
   expect(screen.getByText('07:00 a.m.')).toBeVisible()
-  expect(screen.queryByText('Good morning!')).toBeNull()
+  expect(screen.getByText('Good morning!')).not.toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: /Ana waving at sunrise/ }))
   expect(reveal).toHaveBeenCalledExactlyOnceWith('morning')
   expect(play).toHaveBeenCalledExactlyOnceWith('morning')

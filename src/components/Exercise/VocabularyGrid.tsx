@@ -23,7 +23,6 @@ export function VocabularyGrid({
   columns,
   density = 'compact',
   examplePlacement = 'label',
-  reserveCaptionSpace = false,
   revealVariant = 'overlay',
   revealLabel = 'Mostrar palavra',
   playLabel = 'Listen to',
@@ -53,7 +52,8 @@ export function VocabularyGrid({
   const captionId = useId()
   const sharedExample =
     examplePlacement === 'footer' && interaction === 'reveal'
-  const fitReservedCaptions = reserveCaptionSpace && interaction === 'reveal'
+  const imageCards = layout === 'cards' && items.some((item) => item.imageUrl)
+  const fitInSlide = interaction === 'reveal' && items.length <= 6
   const selectedExample = sharedExample
     ? items.find(
         (item) =>
@@ -79,12 +79,9 @@ export function VocabularyGrid({
     <Styled.VocabularySection>
       <Styled.Vocabulary
         {...props}
+        data-vocabulary-image-grid={imageCards || undefined}
         data-slide-native-scroll={
-          !fitReservedCaptions &&
-          layout === 'cards' &&
-          items.some((item) => item.imageUrl)
-            ? 'true'
-            : undefined
+          imageCards && !fitInSlide ? 'true' : undefined
         }
         $count={items.length}
         $native={items.some((item) => item.visual !== undefined)}
@@ -98,7 +95,7 @@ export function VocabularyGrid({
             Boolean(item.imageUrl) &&
             item.visual === undefined &&
             item.symbol === undefined
-          const reserveCaption = separateCaption && fitReservedCaptions
+          const balloonCaption = separateCaption && interaction === 'reveal'
           const Artwork = separateCaption ? Styled.Artwork : Fragment
           const artworkProps = separateCaption
             ? {
@@ -128,9 +125,9 @@ export function VocabularyGrid({
               (showAll ||
                 (activeId === undefined && revealedIds.includes(item.id)) ||
                 (showInitial && !revealed)))
-          const hideCaption = reserveCaption && !(showChip && revealed)
+          const hideCaption = balloonCaption && !(showChip && revealed)
           const hideHint = !showChip || revealed
-          const fullCaption = reserveCaption || revealed
+          const fullCaption = balloonCaption || revealed
           const preview = () => {
             if (
               interaction === 'reveal' &&
@@ -154,7 +151,7 @@ export function VocabularyGrid({
               $regular={density === 'regular'}
               $imageAspectRatio={imageAspectRatio}
               key={item.id}
-              data-reserve-caption-space={reserveCaption || undefined}
+              data-vocabulary-balloon={balloonCaption || undefined}
               data-selected-example={
                 selectedExample?.id === item.id || undefined
               }
@@ -199,8 +196,7 @@ export function VocabularyGrid({
                   ? undefined
                   : (event: MouseEvent<HTMLButtonElement>) => {
                       if (interaction === 'reveal') {
-                        // Reserved captions can be read without moving the grid on reveal.
-                        if (!reserveCaption)
+                        if (!balloonCaption)
                           clickedCardRef.current = event.currentTarget
                         setSelectedExampleId(item.id)
                       }
@@ -284,7 +280,7 @@ export function VocabularyGrid({
                   </Styled.QuestionMark>
                 ) : null}
               </Artwork>
-              {reserveCaption || showChip ? (
+              {balloonCaption || showChip ? (
                 <Styled.WordLabel
                   $separateCaption={separateCaption}
                   $native={item.visual !== undefined}
@@ -305,7 +301,7 @@ export function VocabularyGrid({
                   ) : null}
                 </Styled.WordLabel>
               ) : null}
-              {reserveCaption ? (
+              {balloonCaption ? (
                 <Styled.WordLabel
                   $separateCaption
                   $revealed={false}

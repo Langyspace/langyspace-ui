@@ -54,7 +54,7 @@ it('resets individual reveals and hints in the actual lesson vocabulary, and all
   expect(screen.getByText(item.example)).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: 'Hint: first letter' }))
   fireEvent.click(screen.getByRole('button', { name: 'Reset vocabulary' }))
-  expect(screen.queryByText(item.example)).toBeNull()
+  expect(screen.getByText(item.example)).not.toBeVisible()
   expect(
     screen.getByRole('button', { name: 'Hint: first letter' }),
   ).toHaveAttribute('aria-pressed', 'false')
@@ -66,7 +66,7 @@ it('resets individual reveals and hints in the actual lesson vocabulary, and all
   expect(screen.getByText(item.example)).toBeVisible()
   expect(screen.getByText(other.example)).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: 'Reset vocabulary' }))
-  expect(screen.queryByText(other.example)).toBeNull()
+  expect(screen.getByText(other.example)).not.toBeVisible()
   expect(screen.queryByRole('button', { name: 'Hide all words' })).toBeNull()
   expect(
     screen.getByRole('button', { name: /A person resting/ }),
@@ -100,9 +100,9 @@ it('reveals the usage example only on the explicit word click, keeps it stable a
   const button = screen.getByRole('button', {
     name: /A person facing unfinished work/,
   })
-  expect(screen.queryByText(item.example)).toBeNull()
+  expect(screen.getByText(item.example)).not.toBeVisible()
   fireEvent.pointerEnter(button)
-  expect(screen.queryByText(item.example)).toBeNull()
+  expect(screen.getByText(item.example)).not.toBeVisible()
   fireEvent.click(button)
   expect(screen.getByText(item.example)).toBeVisible()
   expect(play).toHaveBeenCalledExactlyOnceWith('busy')
@@ -120,7 +120,7 @@ it('does not expose the example with only a first-letter hint, and shows it with
       revealVariant="tooltip"
     />,
   )
-  expect(screen.queryByText(item.example)).toBeNull()
+  expect(screen.getByText(item.example)).not.toBeVisible()
   view.rerender(
     <VocabularyGrid
       items={[item]}

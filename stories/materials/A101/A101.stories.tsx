@@ -94,6 +94,10 @@ export const RevealCountryCaptions: Story = {
       await userEvent.click(card)
     }
     await expect(example).toBeVisible()
+    const examplePicture = example.closest('button')!.querySelector('img')!
+    await expect(
+      example.parentElement!.getBoundingClientRect().top,
+    ).toBeLessThan(examplePicture.getBoundingClientRect().bottom)
     await expect(await positions()).toEqual(before)
     await expect(grid.scrollHeight).toBe(grid.clientHeight)
     await userEvent.click(

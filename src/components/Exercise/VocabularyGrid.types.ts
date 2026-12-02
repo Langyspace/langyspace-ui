@@ -52,8 +52,6 @@ export interface VocabularyGridProps extends Omit<
   density?: 'compact' | 'regular'
   /** Reveal examples in the image label by default, or in one shared footer for the selected picture. */
   examplePlacement?: 'label' | 'footer'
-  /** Reserve space under each picture for its full caption before it is revealed. */
-  reserveCaptionSpace?: boolean
   revealVariant?: 'overlay' | 'tooltip'
   revealLabel?: string
   /** Accessible playback action prefix for listen-only cards. */

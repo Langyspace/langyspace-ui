@@ -208,7 +208,7 @@ describe('B1.01 shared presentation contracts', () => {
       />,
     )
     await user.hover(screen.getByRole('button'))
-    expect(screen.queryByText('playing the guitar')).not.toBeInTheDocument()
+    expect(screen.getByText('playing the guitar')).not.toBeVisible()
     expect(screen.getByText('playing the g_____')).toBeVisible()
     rerender(
       <VocabularyGrid

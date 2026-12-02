@@ -733,7 +733,7 @@ A prévia de flashcards no dever e na retomada precisa permitir ler a pista na f
 
 Quando a frente contém uma pista escrita, conferir a imagem no tamanho do telefone. Se a imagem ajuda a recuperar o termo sem exibir a resposta, registrar `imageSupportsPrompt` nesse cartão para mostrar as duas pistas juntas. Para expressões abstratas, exibir a frase e o áudio diretamente. Na B2.01, a bateria quase descarregada dá contexto a “run out of battery”; “by then” se pratica com a sequência de acontecimentos da frase.
 
-**Protótipo A1.08 — legenda compartilhada de vocabulário:** quando a frase no card encobrir a ilustração ou aumentar duas fileiras, usar a variação opcional `examplePlacement="footer"` do VocabularyGrid: etiqueta curta com a palavra na imagem e uma única faixa com palavra/exemplo ao lado dos controles. A faixa acompanha a seleção e mantém os mesmos seis quadros; não criar uma legenda alta por card nem reduzir a frase a texto ilegível. Validar este protótipo antes de adotar em outros materiais.
+**Balão do vocabulário ilustrado:** ancorar o balão na base do cartão. Quando palavra, exemplo e tradução precisarem de mais linhas, o balão cresce sobre a parte inferior da própria imagem. A ilustração e a grade mantêm o tamanho e a posição nos estados inicial, dica e revelação. Manter o texto completo.
 
 ## Fundos das cenas de vocabulário — revisão160
 
