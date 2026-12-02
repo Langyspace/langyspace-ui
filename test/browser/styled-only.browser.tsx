@@ -593,60 +593,74 @@ it('renders the shared SlidePage question heading in the material accent', () =>
   )
 })
 
-it('keeps both status columns in the same laptop row while resizing', () => {
-  const board = (width: number) => (
-    <Composition.LaptopBoardHost $width={width}>
-      <ExercisePanel variant="monitor" title="Friday demo">
-        <TaskBoard
-          aria-label="Friday demo readiness"
-          columns={[
-            {
-              id: 'ready',
-              title: 'Ready',
-              cards: [{ id: 'login', title: 'Login screen' }],
-            },
-            {
-              id: 'blocked',
-              title: 'Blocked',
-              cards: [
-                {
-                  id: 'account',
-                  title: 'Activate test account',
-                  assignee: { name: 'Priya' },
-                },
-              ],
-            },
-          ]}
-        />
-      </ExercisePanel>
-    </Composition.LaptopBoardHost>
-  )
-  const { rerender } = render(board(512))
-  const panel = screen.getByRole('region', { name: 'Friday demo readiness' })
-  const laptop = panel.closest('[data-device-frame="laptop"]')!
-  const measure = (width: number) => {
-    rerender(board(width))
-    const ready = screen
-      .getByRole('region', { name: 'Ready' })
-      .getBoundingClientRect()
-    const blocked = screen
-      .getByRole('region', { name: 'Blocked' })
-      .getBoundingClientRect()
-    expect(blocked.top).toBeCloseTo(ready.top)
-    expect(blocked.left).toBeGreaterThan(ready.right)
-    expect(panel.scrollWidth).toBeLessThanOrEqual(panel.clientWidth + 1)
-    return laptop.getBoundingClientRect().height
-  }
-  for (const [wide, narrow] of [
-    [512, 480],
-    [352, 336],
-  ] as const) {
-    const wideHeight = measure(wide)
-    const narrowHeight = measure(narrow)
-    expect(Math.abs(wideHeight - narrowHeight)).toBeLessThan(48)
-    expect(measure(wide)).toBeCloseTo(wideHeight)
-  }
-})
+it.each([2, 3])(
+  'keeps %i status columns in the same laptop row while resizing',
+  (count) => {
+    const board = (width: number) => (
+      <Composition.LaptopBoardHost $width={width}>
+        <ExercisePanel variant="monitor" title="Friday demo">
+          <TaskBoard
+            aria-label="Friday demo readiness"
+            columns={[
+              {
+                id: 'ready',
+                title: 'Ready',
+                cards: [{ id: 'login', title: 'Login screen' }],
+              },
+              {
+                id: 'blocked',
+                title: 'Blocked',
+                cards: [
+                  {
+                    id: 'account',
+                    title: 'Activate test account',
+                    assignee: { name: 'Priya' },
+                  },
+                ],
+              },
+              {
+                id: 'done',
+                title: 'Done',
+                cards: [
+                  {
+                    id: 'layout',
+                    title: 'Connect Login to the API',
+                    assignee: { name: 'You' },
+                  },
+                ],
+              },
+            ].slice(0, count)}
+          />
+        </ExercisePanel>
+      </Composition.LaptopBoardHost>
+    )
+    const { rerender } = render(board(512))
+    const panel = screen.getByRole('region', { name: 'Friday demo readiness' })
+    const laptop = panel.closest('[data-device-frame="laptop"]')!
+    const measure = (width: number) => {
+      rerender(board(width))
+      const columns = [...panel.querySelectorAll('h3')].map((heading) =>
+        heading.closest('section')!.getBoundingClientRect(),
+      )
+      for (const [index, column] of columns.slice(1).entries()) {
+        expect(column.top).toBeCloseTo(columns[0]!.top)
+        expect(column.left).toBeGreaterThan(columns[index]!.right)
+      }
+      expect(panel.scrollWidth).toBeLessThanOrEqual(panel.clientWidth + 1)
+      return laptop.getBoundingClientRect().height
+    }
+    for (const [wide, narrow] of [
+      [512, 480],
+      [352, 336],
+      [320, 288],
+    ] as const) {
+      const wideHeight = measure(wide)
+      const narrowHeight = measure(narrow)
+      expect(Math.abs(wideHeight - narrowHeight)).toBeLessThan(48)
+      expect(measure(wide)).toBeCloseTo(wideHeight)
+    }
+  },
+)
 
 it('centers the compact slide switch in both views', async () => {
   const user = userEvent.setup()

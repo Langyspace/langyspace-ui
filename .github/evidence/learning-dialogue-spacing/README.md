@@ -24,3 +24,5 @@ A revisão de cor e responsividade tem [comparativos próprios](responsive/READM
 O quadro **Ready / Blocked** da página 16 tem [comparativos de redimensionamento](laptop-board/README.md).
 
 A revisão do seletor compacto tem [comparativos de alinhamento das abas](centered-tabs/README.md).
+
+A [página 13 também mantém os três status lado a lado](daily-board/README.md).

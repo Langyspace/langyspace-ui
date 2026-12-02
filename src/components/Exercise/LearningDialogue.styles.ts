@@ -238,7 +238,7 @@ export const AlternatingDialogue = styled(Dialogue)<{ $turnCount: number }>`
     }
   }
   @container (max-width: ${theme.breakpoints.phonePreview}) {
-    grid-template-columns: fit-content(35%) minmax(0, 1fr) fit-content(35%);
+    grid-template-columns: fit-content(45%) minmax(0, 1fr) fit-content(45%);
     column-gap: ${theme.spacing[1]};
     > ${DialogueLine} {
       > :first-child {

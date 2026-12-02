@@ -20,7 +20,10 @@ export const Toolkit: Story = { args: { initialPageId: 'toolkit' } }
 export const GuidedCall: Story = { args: { initialPageId: 'team-call' } }
 export const Access: Story = { args: { initialPageId: 'access' } }
 export const Planning: Story = { args: { initialPageId: 'planning' } }
-export const Daily: Story = { args: { initialPageId: 'daily' } }
+export const Daily: Story = {
+  args: { initialPageId: 'daily' },
+  tags: ['layout-boundary', 'visual-review'],
+}
 export const Demo: Story = { args: { initialPageId: 'demo' } }
 export const Feedback: Story = {
   args: { initialPageId: 'feedback' },
