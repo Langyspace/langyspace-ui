@@ -10,6 +10,7 @@ import {
   resolveButtonsTheme,
   resolveTheme,
 } from '../../foundations/theme/resolveTheme'
+import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import { theme as defaultTheme } from '../../foundations/theme/theme'
 
 interface IconButtonStyleProps extends ActionRecipeStyleProps {
@@ -31,6 +32,12 @@ const intentStyles = {
       border-color: transparent;
       color: ${(context) => resolveTheme(context).semantic?.status.danger.foreground ?? defaultTheme.semantic.status.danger.foreground};
       background-color: ${(context) => resolveTheme(context).colors?.palette.neutral[200] ?? defaultTheme.colors.palette.neutral[200]};
+    }
+  `,
+  disclosure: css`
+    &[aria-expanded='true'] {
+      color: ${(context) => resolveSlideTheme(context).accent};
+      border-color: ${(context) => resolveSlideTheme(context).accent};
     }
   `,
   inverse: css`

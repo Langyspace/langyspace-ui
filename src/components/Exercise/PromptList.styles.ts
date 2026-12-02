@@ -2,7 +2,6 @@ import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { revealContentMotion } from '../../foundations/motion/reveal'
 import { resolveButtonsTheme } from '../../foundations/theme/resolveTheme'
-import { IconButton } from '../IconButton/IconButton'
 import { recipe } from './Exercise.shared.styles'
 import {
   PromptPanel,
@@ -141,17 +140,6 @@ export const PromptActions = styled.div`
   align-self: center;
   display: flex;
   gap: ${theme.spacing[1]};
-`
-
-export const HintButton = styled(IconButton).attrs({
-  variant: 'neutral',
-  size: 'sm',
-  feedbackSound: 'hint',
-})`
-  &[aria-expanded='true'] {
-    color: ${(p) => recipe(p).accent};
-    border-color: ${(p) => recipe(p).accent};
-  }
 `
 
 export const PromptQuestion = styled.div`

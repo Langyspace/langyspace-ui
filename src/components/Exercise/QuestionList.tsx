@@ -1,4 +1,5 @@
 import { useId, useState } from 'react'
+import { IconButton } from '../IconButton/IconButton'
 import { HintIcon } from './HintIcon'
 import { RevealCard } from './RevealCard'
 import type { QuestionListProps } from './QuestionList.types'
@@ -74,7 +75,10 @@ export function QuestionList({
               {hasAction ? (
                 <S.PromptActions>
                   {item.hint ? (
-                    <S.HintButton
+                    <IconButton
+                      variant="disclosure"
+                      size="sm"
+                      feedbackSound="hint"
                       aria-label={`${hintLabel}: ${item.prompt}`}
                       aria-controls={`${supportId}-hint`}
                       aria-expanded={level === 'hint'}
@@ -82,7 +86,7 @@ export function QuestionList({
                       onClick={() => toggle(item.id, 'hint')}
                     >
                       <HintIcon />
-                    </S.HintButton>
+                    </IconButton>
                   ) : null}
                   {item.action}
                 </S.PromptActions>

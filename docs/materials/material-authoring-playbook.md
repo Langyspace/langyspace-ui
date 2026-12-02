@@ -54,7 +54,7 @@ A UI Library revisada tem prioridade sobre cópias antigas e protótipos do Clau
 | Board                                            | `TaskBoard` dentro do monitor; apenas colunas de status, títulos de tarefas e avatar circular do responsável                                                                         |
 | Chamada guiada                                   | `InterviewSimulation` / `MeetingFrame` + `AudioSequenceControls`; legenda do participante e intenção silenciosa da aluna dentro do frame                                             |
 | Apresentação de uma tela                         | `MeetingFrame.sharedContent` e `sharedContentLabel`; apresentador identificado, aplicação legível e retratos na coluna lateral                                                       |
-| Dever e revisão na aula seguinte                 | `LessonHomeworkClosing` apresenta a galeria do portal ou a missão de imersão. A revisão usa a chave da aula anterior e `mode="review"`. |
+| Dever e revisão na aula seguinte                 | `LessonHomeworkClosing` apresenta a galeria do portal ou a missão de imersão. A revisão usa a chave da aula anterior e `mode="review"`.                                              |
 
 As props acima foram conferidas na fonte atual. Antes da adoção em outro produto, confirmar que a versão consumida contém o contrato e seguir o fluxo do repositório. A existência de uma prop nesta branch não comprova publicação de pacote ou Hosting.
 
@@ -112,12 +112,14 @@ Para cadastrar exercícios, usar a API oficial, preservar IDs e progressos e con
 
 Para o material, seguir o export/adoção e o coordenador de publicação do repositório, preservando o catálogo e as capas existentes. Uma entrega consolidada evita publicar versões intermediárias. Separar os estados:
 
-| Estado               | Evidência necessária                                          |
-| -------------------- | ------------------------------------------------------------- |
-| Planejado            | Páginas, textos, interação, componentes e mídia especificados |
-| Prévia local         | Fonte renderizada e revisão do escopo alterado                |
-| Exercício no Student | ID, payload e mídia confirmados no ambiente correto           |
-| Material em staging  | Export/adoção e recibo real da publicação                     |
-| Produção             | Autorização e evidência próprias; não inferir de staging      |
+| Estado               | Evidência necessária                                                                                            |
+| -------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Planejado            | Páginas, textos, interação, componentes e mídia especificados                                                   |
+| Prévia local         | Fonte renderizada e revisão do escopo alterado                                                                  |
+| Exercício no Student | ID, payload e mídia confirmados no ambiente correto                                                             |
+| Material em staging  | Export/adoção e recibo real da publicação                                                                       |
+| Produção             | Todos os PRs do lote incorporados à `main` dos respectivos repositórios e versão confirmada no ambiente público |
+
+Antes de dar a publicação por concluída, conferir os merges da fonte e das adoções envolvidas. A próxima compilação do catálogo deve partir da fonte integrada à `main`.
 
 Entregar um resumo curto com o que mudou, o link correto, verificações relevantes e pendências reais. Nunca confundir proposta, mídia pronta, preview, cadastro de atividade e material publicado.
