@@ -59,11 +59,15 @@ const choiceImages = import.meta.glob(
     import: 'default',
   },
 ) as Record<string, string>
-const choicePages = classroomChoiceSlides(choiceData, choiceImages)
+const choicePages = classroomChoiceSlides(choiceData, choiceImages, {
+  width: 'standard',
+  eyebrow: 'Vocabulary practice',
+})
 
+const vocabularyPageId = 'toolkit'
 const basePageIds = [
   'cover',
-  'toolkit',
+  vocabularyPageId,
   'team-call',
   'access',
   'planning',
@@ -78,7 +82,7 @@ const basePageIds = [
 export const devPageIds = insertClassroomChoicesAfter<string>(
   basePageIds,
   choicePages.map((page) => page.id),
-  'team-call',
+  vocabularyPageId,
   (id) => id,
 )
 
@@ -113,16 +117,16 @@ export function DevFirstDayLesson({
       ),
     },
     {
-      id: 'toolkit',
+      id: vocabularyPageId,
       label: exerciseHeadings.sceneVocabulary,
       content: (
         <SlidePage
           eyebrow="Vocabulary"
           title={exerciseHeadings.sceneVocabulary}
-          instruction="Explore your desk. Click each dot to hear a work word and its example, then use it with your teacher"
-          width={{ mediaAspectRatio: 16 / 9 }}
+          instruction="Explore your desk. Tap a word to hear it in a sentence, then say the sentence aloud"
+          width={{ mediaAspectRatio: 1672 / 941 }}
         >
-          <DevToolkit active={pageId === 'toolkit'} />
+          <DevToolkit active={pageId === vocabularyPageId} />
         </SlidePage>
       ),
     },
@@ -324,7 +328,7 @@ export function DevFirstDayLesson({
         pages={insertClassroomChoicesAfter<SlideDeckPage>(
           pages,
           choicePages,
-          'team-call',
+          vocabularyPageId,
           (page) => page.id,
         )}
         overlay={

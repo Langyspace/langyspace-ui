@@ -12,25 +12,24 @@
     {
       "id": "dev-first-day.video131.q1",
       "prompt": "What does Paul say the client wants?",
-      "hint": "Listen for the two words describing the design",
+      "answerSeconds": 71,
       "answer": "The client wants a clean, minimal design"
     },
     {
       "id": "dev-first-day.video131.q2",
       "prompt": "Why is Emir unsure about Paul’s design?",
-      "hint": "Compare simple with minimal",
+      "answerSeconds": 51,
       "answer": "Emir thinks Paul’s design is too simple"
     },
     {
       "id": "dev-first-day.video131.q3",
       "prompt": "Why does Paul think Emir’s examples do not fit the brief?",
-      "hint": "Think about how busy the examples look",
+      "answerSeconds": 85,
       "answer": "Paul thinks the examples have too much going on for the client’s brief"
     },
     {
       "id": "dev-first-day.video131.q4",
       "prompt": "How would you check a teammate’s idea before changing the Login screen?",
-      "hint": "Refer to the brief and ask one clear question",
       "answer": "Example: Could we check the brief together? Which change would help customers sign in?"
     }
   ]

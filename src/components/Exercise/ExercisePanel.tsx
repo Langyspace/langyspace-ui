@@ -77,6 +77,7 @@ export function ExercisePanel({
   screenAspectRatio,
   screenTextAlign,
   warmupMediaSizing = 'natural',
+  warmupWidth = 'focused',
   warmupChoiceLayout = 'stacked',
   variant = 'default',
   children,
@@ -175,6 +176,7 @@ export function ExercisePanel({
       as={props.role === 'article' ? 'article' : undefined}
       {...props}
       $warmup={variant === 'warmup'}
+      $warmupWidth={warmupWidth}
       $readAloud={readAloud}
       $illustrated={
         variant === 'warmup' &&

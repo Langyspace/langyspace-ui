@@ -6,6 +6,8 @@ export interface QuestionListItem {
   answer?: ReactNode
   cue?: ReactNode
   hint?: ReactNode
+  /** Optional action beside the question, such as playing a moment in adjacent media. */
+  action?: ReactNode
 }
 
 export interface QuestionListProps extends Omit<

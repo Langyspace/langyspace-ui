@@ -354,13 +354,14 @@ export const AnswerFeedbackSounds: Story = {
   tags: ['visual-review', 'audio-review'],
 }
 
-function StaticLearnedVocabulary() {
+function StaticLearnedVocabulary({ trigger }: { trigger?: 'dot' }) {
   const [visited, visit] = useState<string[]>([])
   const [selected, select] = useState<string>()
   const words = ['passport', 'suitcase', 'plane', 'taxi', 'bus', 'gate']
   return (
     <SceneExplorer
       presentation="vocabulary"
+      vocabularyTrigger={trigger}
       imageUrl={airportVocabulary81}
       imageAlt="Six airport objects on a transparent background"
       hotspots={words.map((label, i) => ({
@@ -383,6 +384,10 @@ function StaticLearnedVocabulary() {
 }
 export const LearnedVocabularyLabels: Story = {
   render: () => <StaticLearnedVocabulary />,
+}
+
+export const VocabularyDiscoveryDots: Story = {
+  render: () => <StaticLearnedVocabulary trigger="dot" />,
 }
 
 export const MapReference: Story = {

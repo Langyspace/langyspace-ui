@@ -356,7 +356,9 @@ it('lets a hint-only question reveal optional support on click, without inventin
   fireEvent.click(question)
   expect(question).toHaveAttribute('aria-expanded', 'false')
   expect(latest().sources).toHaveLength(2)
-  fireEvent.click(screen.getByRole('button', { name: 'Show next hint' }))
+  fireEvent.click(
+    screen.getByRole('button', { name: 'Show hint: What do you usually eat?' }),
+  )
   expect(question).toHaveAttribute('aria-expanded', 'true')
   fireEvent.click(question)
   expect(question).toHaveAttribute('aria-expanded', 'false')

@@ -51,6 +51,15 @@ export const Root = styled.div.withConfig({
   :where([data-slide-fit]) && {
     padding-block-start: ${theme.spacing[2]};
   }
+  @container (width > ${(p) => recipe(p).compactBreakpoint}) {
+    [data-slide-fit] &:has([data-inline-video]):has([data-question-panel]) {
+      /* The questions end above the deck's floating page controls. */
+      padding-block-end: calc(
+        ${theme.spacing[16]} + ${theme.spacing[2]} +
+          env(safe-area-inset-bottom, 0px)
+      );
+    }
+  }
   @container (max-width: ${theme.breakpoints.sm}) {
     [data-slide-fit] &:has([data-question-view]) {
       justify-content: flex-start;
@@ -224,20 +233,6 @@ export const Body = styled.div<{ $columns?: SlidePageProps['columns'] }>`
   grid-template-columns: repeat(${(p) => p.$columns ?? 1}, minmax(0, 1fr));
   /* Only the outer exercise reserves the expanded footprint. Its cards still fit their content. */
   min-block-size: var(--slide-answer-space, 0px);
-  @container (min-width: ${theme.breakpoints.md}) {
-    &:has([data-inline-video]):has(
-        [data-question-panel] [data-slide-native-scroll]
-      ) {
-      min-block-size: 0;
-      [data-question-panel] [data-slide-native-scroll] {
-        max-block-size: 44cqh;
-        overflow-y: auto;
-        overscroll-behavior: contain;
-        padding: ${theme.spacing[1]};
-        scrollbar-width: thin;
-      }
-    }
-  }
   align-content: start;
   [data-measuring-answers] & {
     min-block-size: 0;
@@ -262,6 +257,11 @@ export const Conversation = styled.div<{
   gap: ${theme.spacing[8]};
   align-items: ${(p) => p.$alignment};
   min-width: 0;
+  @container (width > ${theme.breakpoints.md}) {
+    &:has([data-inline-video]) {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    }
+  }
   @container (max-width: ${theme.breakpoints.md}) {
     grid-template-columns: minmax(0, 1fr);
     gap: ${theme.spacing[5]};

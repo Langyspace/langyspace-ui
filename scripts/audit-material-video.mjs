@@ -50,7 +50,14 @@ for (const entry of catalog) {
   assert.equal(page.items.length, 4, `${entry.code}: four questions required`)
   assert.equal(new Set(page.items.map((item) => item.prompt)).size, 4)
   for (const item of page.items) {
-    assert(item.prompt.trim() && item.hint.trim() && item.answer.trim())
+    assert(item.prompt.trim() && item.answer.trim())
+    if (item.answerSeconds !== undefined)
+      assert(
+        Number.isFinite(item.answerSeconds) &&
+          item.answerSeconds >= page.video.startSeconds &&
+          item.answerSeconds < page.video.endSeconds,
+        `${entry.code}: answer timestamp outside the excerpt`,
+      )
     assert(!seen.has(item.id), `${entry.code}: repeated question ID`)
     seen.add(item.id)
     questions += 1

@@ -4,6 +4,7 @@ export interface VideoExerciseYouTubeProps {
   playbackControls: NonNullable<VideoExerciseProps['playbackControls']>
   active: boolean
   preload: boolean
+  onPlayFromChange?: VideoExerciseProps['onPlayFromChange']
   labels: {
     replay: string
     loop: string
