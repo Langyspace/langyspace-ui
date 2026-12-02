@@ -93,7 +93,7 @@ export const Prompt = styled.li<{
       }
     }
   }
-  [data-measuring-answers] & {
+  :is([data-measuring-answers='all'], [data-measuring-answers='questions']) & {
     ${GuidanceContent} {
       display: none;
     }
@@ -104,7 +104,7 @@ export const Prompt = styled.li<{
   [data-measuring-answers='all']
     &
     ${GuidanceContent},
-    [data-measuring-answers]
+    [data-measuring-answers='questions']
     &
     ${GuidanceContent}[data-measure-support] {
     display: grid;

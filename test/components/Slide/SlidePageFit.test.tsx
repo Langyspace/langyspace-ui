@@ -55,8 +55,11 @@ it('uses the expanded exercise size for a fitted page while each visible card ca
     <section>
       <SlidePageFit>
         <div data-slide-body="">
+          <div data-progressive-support="" />
           <div data-question-list="">
             <button>Show answer</button>
+            <div data-question-support="" />
+            <div data-question-support="" />
           </div>
         </div>
       </SlidePageFit>
@@ -64,10 +67,24 @@ it('uses the expanded exercise size for a fitted page while each visible card ca
   )
   const content = container.querySelector<HTMLElement>('[data-slide-fit]')!
   const body = container.querySelector<HTMLElement>('[data-slide-body]')!
+  const [shortSupport, longSupport] = body.querySelectorAll(
+    '[data-question-support]',
+  )
+  vi.spyOn(shortSupport, 'getBoundingClientRect').mockReturnValue(
+    new DOMRect(0, 0, 100, 40),
+  )
+  vi.spyOn(longSupport, 'getBoundingClientRect').mockReturnValue(
+    new DOMRect(0, 0, 100, 80),
+  )
   let visible = 460
   let widthAdjusted = 780
-  const naturalBody = () =>
-    content.hasAttribute('data-measuring-answers') ? widthAdjusted : visible
+  const naturalBody = () => {
+    if (!content.hasAttribute('data-measuring-answers')) return visible
+    expect(content).toHaveAttribute('data-measuring-answers', 'questions')
+    expect(shortSupport).not.toHaveAttribute('data-measure-support')
+    expect(longSupport).toHaveAttribute('data-measure-support')
+    return widthAdjusted
+  }
   Object.defineProperty(content.parentElement, 'clientHeight', {
     get: () => 600,
   })
@@ -89,7 +106,9 @@ it('uses the expanded exercise size for a fitted page while each visible card ca
   act(() => resize())
   expect(getComputedStyle(content).transform).toBe('scale(1)')
   Object.defineProperty(content, 'offsetWidth', { get: () => 416 })
-  Object.defineProperty(content.parentElement, 'clientWidth', { get: () => 320 })
+  Object.defineProperty(content.parentElement, 'clientWidth', {
+    get: () => 320,
+  })
   act(() => resize())
   expect(getComputedStyle(content).transform).toBe(`scale(${320 / 416})`)
 })
