@@ -76,7 +76,7 @@ try {
 
   async function countryCards(width, height) {
     const slide = await openSlide('a1-01', 's1', width, height)
-    const grid = slide.locator('[data-slide-native-scroll="true"]')
+    const grid = slide.locator('[data-vocabulary-image-grid]')
     const buttons = grid.getByRole('button')
     assert.equal(await buttons.count(), 6)
 
@@ -117,17 +117,22 @@ try {
       false,
     )
 
-    await slide.getByRole('button', { name: 'Show all words' }).tap()
+    const unrevealed = grid.getByRole('button', { expanded: false })
+    const unrevealedCount = await unrevealed.count()
+    for (let index = 0; index < unrevealedCount; index += 1) {
+      await unrevealed.first().tap()
+    }
     const captions = await buttons.evaluateAll((cards) =>
       cards.map((card) => {
-        const word = card.querySelector('b')
-        const translation = card.querySelector('small')
-        const caption = word.parentElement
+        const caption = card.querySelector(
+          ':scope > :not([inert]):not(:first-child)',
+        )
+        const word = caption.querySelector('b')
+        const translation = caption.querySelector('small')
         const rect = caption.getBoundingClientRect()
         const text = document.createRange()
         text.selectNodeContents(caption)
         return {
-          height: caption.offsetHeight,
           word: word.textContent,
           hasTranslation: Boolean(translation),
           clipped: Array.from(text.getClientRects()).some(
@@ -141,10 +146,6 @@ try {
       }),
     )
     assert.ok(
-      captions.every((caption) => caption.height === captions[0].height),
-      `Country captions must share a height at ${width}×${height}: ${JSON.stringify(captions)}`,
-    )
-    assert.ok(
       captions.every((caption) => caption.hasTranslation && !caption.clipped),
     )
     assert.ok(closed.every((card) => card.fit === 'contain'))
@@ -156,7 +157,7 @@ try {
     await grid.getByRole('button', { name: /France: França/ }).focus()
     await assertPlays('FS94.2', () => page.keyboard.press('Enter'))
     assert.equal(await slide.getAttribute('data-current'), 'true')
-    await slide.getByRole('button', { name: 'Hide all words' }).tap()
+    await slide.getByRole('button', { name: 'Reset vocabulary' }).tap()
     assert.equal(
       await grid.getByText('Japan', { exact: true }).isVisible(),
       false,

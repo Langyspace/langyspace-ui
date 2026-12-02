@@ -165,6 +165,11 @@ export const DialogueInProgress: Story = {
     )
   },
 }
+export const PresentBe: Story = {
+  args: { initialPageId: 's_be169' },
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  tags: ['visual-review'],
+}
 export const Listening: Story = {
   args: { initialPageId: 's9', learnerName: 'Carla' },
 }
