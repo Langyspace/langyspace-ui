@@ -4,9 +4,10 @@ import * as Meeting from '../InteractiveMaterial/InterviewSimulation.styles'
 
 export const Root = styled(Meeting.Meet).withConfig({
   componentId: 'lsui-sc-meeting-frame',
-})`
-  margin: 0;
+})<{ $nativeStageWidth?: number }>`
+  margin: 0 auto;
   width: 100%;
+  max-width: ${(p) => (p.$nativeStageWidth === undefined ? undefined : `calc(${p.$nativeStageWidth}px + ${theme.spacing[5]})`)};
   min-width: 0;
   box-sizing: border-box;
 `
@@ -231,9 +232,14 @@ export const LearnerCaption = styled(Caption)`
   margin-left: auto;
 `
 
-export const Portrait = styled.svg`
+export const Portrait = styled.svg<{
+  $pixelWidth?: number
+  $pixelHeight?: number
+}>`
   display: block;
   width: 100%;
   height: 100%;
+  max-width: ${(p) => (p.$pixelWidth === undefined ? undefined : `${p.$pixelWidth}px`)};
+  max-height: ${(p) => (p.$pixelHeight === undefined ? undefined : `${p.$pixelHeight}px`)};
   overflow: hidden;
 `

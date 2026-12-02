@@ -14,6 +14,18 @@ export interface MeetingParticipant {
   imageAlt?: string
   /** Optional registered image-atlas frame; consumer owns playback timing. */
   imageFrame?: MeetingImageFrame
+  /** Fixed native-resolution base with registered motion restricted to explicit pixel regions. */
+  imageMotion?: {
+    pixelWidth: number
+    pixelHeight: number
+    regions: readonly {
+      imageUrl: string
+      x: number
+      y: number
+      pixelWidth: number
+      pixelHeight: number
+    }[]
+  }
 }
 export interface MeetingFrameProps extends Omit<
   ComponentPropsWithRef<'figure'>,

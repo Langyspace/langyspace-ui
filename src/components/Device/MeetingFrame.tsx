@@ -1,5 +1,6 @@
 import { MeetingPortrait } from './MeetingPortrait'
 import { useState } from 'react'
+import { usePixelDensity } from '../../internal/usePixelDensity'
 import { Avatar } from '../Avatar/Avatar'
 import { SimulationIcon } from '../InteractiveMaterial/SimulationIcon'
 import * as S from './MeetingFrame.styles'
@@ -23,6 +24,7 @@ export function MeetingFrame({
   onParticipantImageError,
   ...props
 }: MeetingFrameProps) {
+  const density = usePixelDensity()
   const [failedParticipantImages, setFailedParticipantImages] = useState<
     readonly string[]
   >([])
@@ -33,7 +35,19 @@ export function MeetingFrame({
   const [failedMainImage, setFailedMainImage] = useState<string>()
   const [failedInsetImage, setFailedInsetImage] = useState<string>()
   return (
-    <S.Root as="figure" aria-label="Video meeting" {...props}>
+    <S.Root
+      as="figure"
+      aria-label="Video meeting"
+      $nativeStageWidth={
+        spotlight &&
+        main.imageMotion &&
+        Number.isFinite(main.imageMotion.pixelHeight) &&
+        main.imageMotion.pixelHeight > 0
+          ? (main.imageMotion.pixelHeight / density) * (16 / 9)
+          : undefined
+      }
+      {...props}
+    >
       {layout === 'grid' && participants?.length ? (
         <S.GroupStage $shared={Boolean(sharedContent)}>
           {sharedContent ? (
@@ -78,6 +92,7 @@ export function MeetingFrame({
                 !failedParticipantImages.includes(person.imageUrl) ? (
                   <MeetingPortrait
                     frame={person.imageFrame}
+                    motion={person.imageMotion}
                     src={person.imageUrl}
                     alt={person.imageAlt ?? person.name}
                     onError={() => {
@@ -125,6 +140,7 @@ export function MeetingFrame({
                 (position === 'main' ? failedMainImage : failedInsetImage) ? (
                 <MeetingPortrait
                   frame={person.imageFrame}
+                  motion={person.imageMotion}
                   src={person.imageUrl}
                   alt={person.imageAlt ?? person.name}
                   onError={() => {
@@ -147,6 +163,7 @@ export function MeetingFrame({
           {main.imageUrl && main.imageUrl !== failedMainImage ? (
             <MeetingPortrait
               frame={main.imageFrame}
+              motion={main.imageMotion}
               src={main.imageUrl}
               alt={main.imageAlt ?? main.name}
               onError={() => {
@@ -187,6 +204,7 @@ export function MeetingFrame({
             inset.imageUrl !== failedInsetImage ? (
               <MeetingPortrait
                 frame={inset.imageFrame}
+                motion={inset.imageMotion}
                 src={inset.imageUrl}
                 alt={inset.imageAlt ?? inset.name}
                 onError={() => {
