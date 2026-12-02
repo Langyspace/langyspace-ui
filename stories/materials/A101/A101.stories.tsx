@@ -48,25 +48,63 @@ export const UndoGreeting: Story = {
     )
     await userEvent.click(slide.getByRole('button', { name: 'Hide last word' }))
     await expect(slide.getByText('Good night!')).toBeVisible()
-    await expect(slide.queryByText('Nice to meet you!')).toBeNull()
+    await expect(slide.getByText('Nice to meet you!')).not.toBeVisible()
   },
 }
 export const Countries: Story = { args: { initialPageId: 's1' } }
-export const CountriesRevealed: Story = {
+export const RevealCountryCaptions: Story = {
   ...Countries,
   globals: { viewport: { value: 'mobile1', isRotated: false } },
   tags: ['visual-review'],
   play: async ({ canvasElement }) => {
-    const slide = within(
-      canvasElement.querySelector<HTMLElement>('[data-current="true"]')!,
+    const slide = canvasElement.querySelector<HTMLElement>(
+      '[data-slide-id="s1"]',
+    )!
+    const words = within(slide)
+    const pictures = [
+      ...slide.querySelectorAll<HTMLImageElement>('button[aria-expanded] img'),
+    ]
+    const example = words.getByText('I’m from the United States')
+    await Promise.all(pictures.map((picture) => picture.decode()))
+    await slide.ownerDocument.fonts.ready
+    const positions = async () => {
+      await new Promise((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(resolve)),
+      )
+      return pictures.map((picture) => picture.getBoundingClientRect().toJSON())
+    }
+
+    await expect(pictures).toHaveLength(6)
+    const grid = pictures[0]!.closest('button')!.parentElement!
+    const before = await positions()
+    await expect(grid.scrollHeight).toBe(grid.clientHeight)
+    await expect(example).not.toBeVisible()
+    await userEvent.click(
+      words.getByRole('button', { name: 'Hint: first letter' }),
     )
-    await userEvent.click(slide.getByRole('button', { name: 'Show all words' }))
+    await expect(example).not.toBeVisible()
+    await expect(await positions()).toEqual(before)
+    await userEvent.click(pictures[0]!)
+    await expect(words.getByText('I’m from Brazil')).toBeVisible()
+    await expect(await positions()).toEqual(before)
     await expect(
-      slide.getByRole('button', { name: 'the United States: Estados Unidos' }),
-    ).toBeVisible()
+      words.queryByRole('button', { name: 'Show all words' }),
+    ).toBeNull()
+    for (const card of words.getAllByRole('button', { expanded: false })) {
+      await userEvent.click(card)
+    }
+    await expect(example).toBeVisible()
+    const examplePicture = example.closest('button')!.querySelector('img')!
     await expect(
-      slide.getByRole('button', { name: 'Japan: Japão' }),
-    ).toBeVisible()
+      example.parentElement!.getBoundingClientRect().top,
+    ).toBeLessThan(examplePicture.getBoundingClientRect().bottom)
+    await expect(await positions()).toEqual(before)
+    await expect(grid.scrollHeight).toBe(grid.clientHeight)
+    await userEvent.click(
+      words.getByRole('button', { name: 'Reset vocabulary' }),
+    )
+    await expect(example).not.toBeVisible()
+    await expect(await positions()).toEqual(before)
   },
 }
 export const Feelings: Story = { args: { initialPageId: 's4' } }

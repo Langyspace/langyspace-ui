@@ -15,7 +15,6 @@ import data from './content.json'
 
 export function ReviewVocabulary({ active }: { active: boolean }) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [all, setAll] = useState(false)
   const [initial, setInitial] = useState(false)
   const audio = usePracticePlayback(active, recordings)
   return (
@@ -32,7 +31,6 @@ export function ReviewVocabulary({ active }: { active: boolean }) {
           imageAlt: 'Code review moment ' + (index + 1),
         }))}
         revealedIds={revealed}
-        showAll={all}
         showInitial={initial}
         onReveal={(id) =>
           setRevealed((ids) => (ids.includes(id) ? ids : [...ids, id]))
@@ -42,13 +40,10 @@ export function ReviewVocabulary({ active }: { active: boolean }) {
           if (v) audio.play(id, v.word + '. ' + v.example)
         }}
         controls={{
-          showAll: all,
           showInitial: initial,
-          onToggleAll: () => setAll(!all),
           onToggleInitial: () => setInitial(!initial),
           onReset: () => {
             setRevealed([])
-            setAll(false)
             setInitial(false)
             audio.stop()
           },

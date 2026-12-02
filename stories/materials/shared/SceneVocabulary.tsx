@@ -13,9 +13,8 @@ export function SceneVocabulary({
 }) {
   const [visited, visit] = useState<readonly string[]>([])
   const [selected, select] = useState<string>()
-  const [all, showAll] = useState(false)
   const [initial, showInitial] = useState(false)
-  const visible = all || initial ? page.hotspots.map((h) => h.id) : visited
+  const visible = initial ? page.hotspots.map((h) => h.id) : visited
   return (
     <Common.Stack>
       <SceneExplorer
@@ -26,7 +25,7 @@ export function SceneVocabulary({
         hotspots={page.hotspots.map((h) => ({
           ...h,
           label:
-            initial && !all && !visited.includes(h.id)
+            initial && !visited.includes(h.id)
               ? h.label.slice(0, 1) + '…'
               : h.label,
         }))}
@@ -49,12 +48,7 @@ export function SceneVocabulary({
       <Common.Row $justify="center">
         <VocabularyControls
           showInitial={initial}
-          showAll={all}
           onToggleInitial={() => showInitial(!initial)}
-          onToggleAll={() => {
-            showAll(!all)
-            select(undefined)
-          }}
         />
       </Common.Row>
     </Common.Stack>

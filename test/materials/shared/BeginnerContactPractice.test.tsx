@@ -24,7 +24,7 @@ const speech = () => ({
 })
 afterEach(() => vi.restoreAllMocks())
 
-it('opens and closes every digit independently and replays its own recording on every click, including after showing all', () => {
+it('opens and closes every digit independently and replays its own recording on every click', () => {
   const voice = speech()
   render(<NumberReference speech={voice} />)
   for (const number of numbers) {
@@ -39,13 +39,9 @@ it('opens and closes every digit independently and replays its own recording on 
     }
   }
   expect(voice.speak).toHaveBeenCalledTimes(30)
-  fireEvent.click(
-    screen.getByRole('button', { name: 'Hide English number words' }),
-  )
-  expect(screen.queryByText('zero')).toBeNull()
-  fireEvent.click(
-    screen.getByRole('button', { name: 'Show English number words' }),
-  )
+  expect(
+    screen.queryByRole('button', { name: /English number words/ }),
+  ).toBeNull()
   fireEvent.click(screen.getByRole('button', { name: 'zero' }))
   expect(screen.queryByText('zero')).toBeNull()
   expect(screen.getByText('nine')).toBeVisible()

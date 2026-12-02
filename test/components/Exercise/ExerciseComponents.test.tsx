@@ -47,7 +47,7 @@ describe('shared exercise contracts', () => {
           onPlay={onPlay}
         />,
       )
-      expect(screen.queryByText('feliz')).toBeNull()
+      expect(screen.getByText('feliz')).not.toBeVisible()
       fireEvent.click(screen.getByRole('button'))
       expect(onReveal).toHaveBeenCalledWith('happy')
       expect(onPlay).toHaveBeenCalledWith('happy')
@@ -229,7 +229,7 @@ it('keeps a controlled vocabulary tooltip active and marks reviewed cards withou
       onReveal={() => {}}
     />,
   )
-  expect(screen.queryByText('um mapa')).not.toBeInTheDocument()
+  expect(screen.getByText('um mapa')).not.toBeVisible()
   expect(
     screen.getByRole('button', { name: 'a map: um mapa' }),
   ).toHaveAttribute('aria-expanded', 'false')

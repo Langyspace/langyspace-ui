@@ -1,4 +1,4 @@
-import { cumulativeWordControls } from './lessonState'
+import { hideLastRevealedWord } from './lessonState'
 import { ReadAloudChoicePage } from './WarmupPage.styles'
 import { ArticleReadingSlide } from './ArticleReadingSlide'
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
@@ -180,7 +180,6 @@ function PageContent({
 }: ReviewedPageContentProps) {
   const [revealed, setRevealed] = useState<string[]>([])
   const [initial, setInitial] = useState(false)
-  const [all, setAll] = useState(false)
   const [selected, setSelected] = useState<string>()
   const [helpLevel, setHelpLevel] = useState<RevealGuidanceLevel>('cue')
   if (page.kind === 'prompts' || page.kind === 'questions')
@@ -247,22 +246,13 @@ function PageContent({
         revealVariant="tooltip"
         density="regular"
         revealedIds={revealed}
-        showAll={all}
         showInitial={initial}
         controls={{
-          ...cumulativeWordControls(
-            page.items.map((item) => item.id),
-            revealed,
-            all,
-            setRevealed,
-            setAll,
-            speech.stop,
-          ),
+          onHideLast: hideLastRevealedWord(revealed, setRevealed, speech.stop),
           showInitial: initial,
           onToggleInitial: () => setInitial(!initial),
           onReset: () => {
             setRevealed([])
-            setAll(false)
             setInitial(false)
             speech.stop()
           },

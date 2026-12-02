@@ -72,7 +72,6 @@ export const FreeConversation: Story = {
 }
 function CutoutPreview({ staticCards = false }: { staticCards?: boolean }) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [all, setAll] = useState(false)
   const [initial, setInitial] = useState(false)
   return (
     <MaterialTheme>
@@ -88,16 +87,13 @@ function CutoutPreview({ staticCards = false }: { staticCards?: boolean }) {
           imageUrl: scene(item.id),
           imageAlt: item.translation,
         }))}
-        showAll={all}
         showInitial={initial}
         revealedIds={revealed}
         controls={
           staticCards
             ? undefined
             : {
-                showAll: all,
                 showInitial: initial,
-                onToggleAll: () => setAll(!all),
                 onToggleInitial: () => setInitial(!initial),
               }
         }
