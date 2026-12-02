@@ -41,7 +41,7 @@ export const Default: Story = {
       ).toHaveAttribute('data-slide-id', 'warm-up'),
     )
     await userEvent.click(canvas.getByRole('button', { name: 'A I’m tired.' }))
-    await userEvent.click(canvas.getByRole('button', { name: /Voltar/ }))
+    await userEvent.click(canvas.getByRole('button', { name: 'Voltar' }))
     await waitFor(() =>
       expect(
         canvasElement.querySelector('[data-current="true"]'),

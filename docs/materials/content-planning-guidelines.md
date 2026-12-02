@@ -2,7 +2,7 @@
 
 Fonte central de regras de conteúdo e apresentação. Ler antes de criar ou replanejar uma aula.
 
-O rodapé compartilhado dos materiais mostra a página atual e o total no canto inferior esquerdo. A seta para voltar à primeira página fica no canto inferior direito. A apresentação da professora e a revisão da aluna usam a mesma disposição.
+O rodapé compartilhado dos materiais mostra a página atual e o total no canto inferior esquerdo. Os três botões de navegação ficam visíveis no canto inferior direito, com opacidade reduzida quando desativados. Na primeira página, a seta de atalho aponta para baixo e leva à última. Nas demais, aponta para cima e volta à primeira. A apresentação da professora e a revisão da aluna usam a mesma disposição.
 
 ## Processo de criação e revisão de trilhas
 
