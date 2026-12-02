@@ -1,4 +1,4 @@
-import { cumulativeWordControls } from '../shared/lessonState'
+import { hideLastRevealedWord } from '../shared/lessonState'
 import { useState } from 'react'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
@@ -73,7 +73,6 @@ export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
 export function DevStudyVocabulary({ speech }: DevStudyRecordedProps) {
   const [revealed, setRevealed] = useState<readonly string[]>([])
   const [initial, setInitial] = useState(false)
-  const [all, setAll] = useState(false)
   return (
     <Common.Stack>
       <VocabularyGrid
@@ -96,21 +95,12 @@ export function DevStudyVocabulary({ speech }: DevStudyRecordedProps) {
         }))}
         revealedIds={revealed}
         showInitial={initial}
-        showAll={all}
         controls={{
           showInitial: initial,
-          ...cumulativeWordControls(
-            source.vocabulary.map((item) => item.audioId),
-            revealed,
-            all,
-            setRevealed,
-            setAll,
-            speech.stop,
-          ),
+          onHideLast: hideLastRevealedWord(revealed, setRevealed, speech.stop),
           onToggleInitial: () => setInitial((value) => !value),
           onReset: () => {
             setRevealed([])
-            setAll(false)
             setInitial(false)
             speech.stop()
           },

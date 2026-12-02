@@ -1,4 +1,4 @@
-import { cumulativeWordControls } from '../shared/lessonState'
+import { hideLastRevealedWord } from '../shared/lessonState'
 import { useState } from 'react'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
@@ -9,7 +9,6 @@ import atlas from './assets/vocabulary-atlas131.webp'
 
 export function InterviewVocabulary({ active }: { active: boolean }) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [all, showAll] = useState(false)
   const [hints, showHints] = useState(false)
   const audio = usePracticePlayback(active, interviewRecordings)
   const play = (id: string) => {
@@ -46,21 +45,12 @@ export function InterviewVocabulary({ active }: { active: boolean }) {
           setRevealed((ids) => (ids.includes(id) ? ids : [...ids, id]))
         }
         onPlay={play}
-        showAll={all}
         showInitial={hints}
         controls={{
-          ...cumulativeWordControls(
-            source.vocabulary.map((item) => item.id),
-            revealed,
-            all,
-            setRevealed,
-            showAll,
-            audio.stop,
-          ),
+          onHideLast: hideLastRevealedWord(revealed, setRevealed, audio.stop),
           showInitial: hints,
           onReset: () => {
             setRevealed([])
-            showAll(false)
             showHints(false)
             audio.stop()
           },

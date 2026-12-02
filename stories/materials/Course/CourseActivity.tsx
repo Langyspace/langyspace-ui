@@ -54,7 +54,6 @@ export function CourseActivity({
     row: Math.floor(index / grid.columns),
   })
   const [revealed, reveal] = useState<string[]>([])
-  const [allPlaces, showAllPlaces] = useState(false)
   const [initialPlaces, showInitialPlaces] = useState(false)
   const map = selected?.map ?? activity.map
   const comparison = activity.type === 'comparison' &&
@@ -197,14 +196,14 @@ export function CourseActivity({
       places={map.places.map((p) => ({
         ...p,
         label:
-          initialPlaces && !allPlaces && !revealed.includes(p.id)
+          initialPlaces && !revealed.includes(p.id)
             ? p.label.slice(0, 1) + '…'
             : p.label,
       }))}
       selectedId={place}
       revealedIds={
         activity.vocabulary
-          ? allPlaces || initialPlaces
+          ? initialPlaces
             ? map.places.map((p) => p.id)
             : revealed
           : undefined
@@ -224,13 +223,10 @@ export function CourseActivity({
         <Common.Row $justify="center">
           <VocabularyControls
             showInitial={initialPlaces}
-            showAll={allPlaces}
             onToggleInitial={() => showInitialPlaces(!initialPlaces)}
-            onToggleAll={() => showAllPlaces(!allPlaces)}
             onReset={() => {
               reveal([])
               showInitialPlaces(false)
-              showAllPlaces(false)
               setPlace(undefined)
             }}
           />

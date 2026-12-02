@@ -22,7 +22,7 @@ const item = {
   imageAlt: 'A person facing unfinished work',
 }
 
-it('resets individual reveals, hints and show-all in the actual lesson vocabulary, and allows a fresh reveal', () => {
+it('resets individual reveals and hints in the actual lesson vocabulary, and allows a fresh reveal', () => {
   const other = {
     ...item,
     id: 'break',
@@ -58,13 +58,16 @@ it('resets individual reveals, hints and show-all in the actual lesson vocabular
   expect(
     screen.getByRole('button', { name: 'Hint: first letter' }),
   ).toHaveAttribute('aria-pressed', 'false')
-  fireEvent.click(screen.getByRole('button', { name: 'Show all words' }))
+  expect(screen.queryByRole('button', { name: 'Show all words' })).toBeNull()
+  fireEvent.click(
+    screen.getByRole('button', { name: /A person facing unfinished work/ }),
+  )
+  fireEvent.click(screen.getByRole('button', { name: /A person resting/ }))
+  expect(screen.getByText(item.example)).toBeVisible()
   expect(screen.getByText(other.example)).toBeVisible()
   fireEvent.click(screen.getByRole('button', { name: 'Reset vocabulary' }))
   expect(screen.queryByText(other.example)).toBeNull()
-  expect(
-    screen.getByRole('button', { name: 'Show all words' }),
-  ).toHaveAttribute('aria-pressed', 'false')
+  expect(screen.queryByRole('button', { name: 'Hide all words' })).toBeNull()
   expect(
     screen.getByRole('button', { name: /A person resting/ }),
   ).toHaveAttribute('aria-expanded', 'false')

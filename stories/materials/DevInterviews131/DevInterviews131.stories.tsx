@@ -26,7 +26,12 @@ export const CodingTaskRevealAndReplay: Story = {
     ).toBeVisible()
     await userEvent.click(card.querySelector('[data-vocabulary-replay]')!)
     await expect(card).toHaveAttribute('aria-expanded', 'true')
-    await userEvent.click(slide.getByRole('button', { name: 'Show all words' }))
+    await expect(
+      slide.queryByRole('button', { name: 'Show all words' }),
+    ).toBeNull()
+    for (const unopened of slide.getAllByRole('button', { expanded: false })) {
+      await userEvent.click(unopened)
+    }
     await userEvent.click(slide.getByRole('button', { name: 'Hide last word' }))
     await expect(slide.getAllByRole('button', { expanded: true })).toHaveLength(
       5,

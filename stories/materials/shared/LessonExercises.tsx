@@ -24,7 +24,6 @@ const toggle = (ids: readonly string[], id: string) =>
 
 export function VocabularyExercise({ items, note }: VocabularyExerciseProps) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [all, setAll] = useState(false)
   const [hint, setHint] = useState(false)
   const { speak, stop, error } = useMaterialSpeech()
   return (
@@ -38,7 +37,6 @@ export function VocabularyExercise({ items, note }: VocabularyExerciseProps) {
         revealOnHover={false}
         imageFit="contain"
         onPlay={(id) => speak(items.find((item) => item.id === id)?.word ?? '')}
-        showAll={all}
         showInitial={hint}
         imageVariant="scene"
         revealVariant="tooltip"
@@ -46,12 +44,9 @@ export function VocabularyExercise({ items, note }: VocabularyExerciseProps) {
       />
       <VocabularyControls
         showInitial={hint}
-        showAll={all}
         onToggleInitial={() => setHint(!hint)}
-        onToggleAll={() => setAll(!all)}
         onReset={() => {
           setRevealed([])
-          setAll(false)
           setHint(false)
           stop()
         }}

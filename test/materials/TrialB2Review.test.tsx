@@ -108,7 +108,9 @@ it('reveals six illustrated expressions and their examples, plays exact native c
     expect(audio.play).toHaveBeenCalledOnce()
   }
   expect(vocabulary.queryByText(/Audio is unavailable/)).toBeNull()
-  fireEvent.click(vocabulary.getByRole('button', { name: 'Show all words' }))
+  expect(
+    vocabulary.queryByRole('button', { name: 'Show all words' }),
+  ).toBeNull()
   for (const item of content.vocabulary.items)
     expect(vocabulary.getByText(item.example)).toBeVisible()
   const last = NativeAudio.all.find((media) => media.src.endsWith('V.5.mp3'))!

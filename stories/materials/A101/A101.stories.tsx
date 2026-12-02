@@ -87,7 +87,12 @@ export const RevealCountryCaptions: Story = {
     await userEvent.click(pictures[0]!)
     await expect(words.getByText('I’m from Brazil')).toBeVisible()
     await expect(await positions()).toEqual(before)
-    await userEvent.click(words.getByRole('button', { name: 'Show all words' }))
+    await expect(
+      words.queryByRole('button', { name: 'Show all words' }),
+    ).toBeNull()
+    for (const card of words.getAllByRole('button', { expanded: false })) {
+      await userEvent.click(card)
+    }
     await expect(example).toBeVisible()
     await expect(await positions()).toEqual(before)
     await expect(grid.scrollHeight).toBe(grid.clientHeight)

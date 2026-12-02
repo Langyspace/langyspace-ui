@@ -22,7 +22,6 @@ export function Questions({ items }: { items: readonly string[][] }) {
 }
 export function Vocabulary({ media }: AudioProps) {
   const [revealed, setRevealed] = useState<string[]>([]),
-    [all, setAll] = useState(false),
     [hints, setHints] = useState(false)
   return (
     <S.Stack>
@@ -31,7 +30,6 @@ export function Vocabulary({ media }: AudioProps) {
         columns={4}
         revealedIds={revealed}
         revealOnHover={false}
-        showAll={all}
         showInitial={hints}
         revealVariant="tooltip"
         onReveal={(id) => {
@@ -41,9 +39,7 @@ export function Vocabulary({ media }: AudioProps) {
       />
       <VocabularyControls
         showInitial={hints}
-        showAll={all}
         onToggleInitial={() => setHints(!hints)}
-        onToggleAll={() => setAll(!all)}
       />
       <S.Hint>
         <b>on mobile</b> = no celular · <b>on desktop</b> = no computador. The

@@ -34,8 +34,6 @@ const vocabularyRecordings = recordings.filter((clip) =>
 function Vocabulary({ active }: { active: boolean }) {
   const speech = useRecordedAudio(vocabularyRecordings)
   const [revealed, setRevealed] = useState<string[]>([])
-  const [selected, setSelected] = useState<string>()
-  const [showAll, setShowAll] = useState(false)
   const [showInitial, setShowInitial] = useState(false)
   useEffect(() => {
     if (!active) speech.stop()
@@ -50,21 +48,16 @@ function Vocabulary({ active }: { active: boolean }) {
         density="regular"
         revealVariant="tooltip"
         revealOnHover={false}
-        activeId={selected}
         revealedIds={revealed}
-        showAll={showAll}
         showInitial={showInitial}
         revealLabel="Reveal expression"
         controls={{
-          showAll,
           showInitial,
-          onToggleAll: () => setShowAll(!showAll),
           onToggleInitial: () => setShowInitial(!showInitial),
         }}
-        onReveal={(id) => {
-          setSelected(id)
+        onReveal={(id) =>
           setRevealed((ids) => (ids.includes(id) ? ids : [...ids, id]))
-        }}
+        }
         onPlay={(id) => {
           const item = items.find((item) => item.id === id)
           if (item && active) speech.speak([{ id, text: item.audioText }])

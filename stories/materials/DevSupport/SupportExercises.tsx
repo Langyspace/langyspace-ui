@@ -14,8 +14,6 @@ import { supportCardImages } from './cardImages'
 export function SupportVocabulary({ speech }: DevStudyRecordedProps) {
   const [revealed, setRevealed] = useState<string[]>([])
   const [initial, setInitial] = useState(false)
-  const [all, setAll] = useState(false)
-  const [selected, setSelected] = useState<string>()
   return (
     <VocabularyGrid
       columns={3}
@@ -26,31 +24,24 @@ export function SupportVocabulary({ speech }: DevStudyRecordedProps) {
       revealOnHover={false}
       revealVariant="tooltip"
       examplePlacement="footer"
-      activeId={selected}
       revealedIds={revealed}
       showInitial={initial}
-      showAll={all}
       controls={{
         showInitial: initial,
-        showAll: all,
         onReset: () => {
           setRevealed([])
-          setSelected(undefined)
-          setAll(false)
           setInitial(false)
         },
         onToggleInitial: () => setInitial(!initial),
-        onToggleAll: () => setAll(!all),
       }}
       items={source.vocab.map((item) => ({
         ...item,
         imageUrl: supportCardImages[item.imageKey],
         initialHint: item.word[0],
       }))}
-      onReveal={(id) => {
-        setSelected(id)
+      onReveal={(id) =>
         setRevealed((old) => (old.includes(id) ? old : [...old, id]))
-      }}
+      }
       onPlay={(id) => {
         const item = source.vocab.find((v) => v.id === id)
         if (item) speech.speak([item])

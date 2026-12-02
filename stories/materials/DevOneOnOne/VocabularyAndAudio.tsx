@@ -121,8 +121,7 @@ const scenes = [
 export function Vocabulary({ active }: { active: boolean }) {
   const audio = usePracticePlayback(active, vocabularyClips)
   const [revealed, setRevealed] = useState<string[]>([]),
-    [initial, setInitial] = useState(false),
-    [all, setAll] = useState(false)
+    [initial, setInitial] = useState(false)
   return (
     <SlidePage
       eyebrow="Vocabulary"
@@ -152,7 +151,6 @@ export function Vocabulary({ active }: { active: boolean }) {
         }))}
         revealedIds={revealed}
         showInitial={initial}
-        showAll={all}
         onReveal={(id) =>
           setRevealed((old) => (old.includes(id) ? old : [...old, id]))
         }
@@ -162,13 +160,10 @@ export function Vocabulary({ active }: { active: boolean }) {
         }}
         controls={{
           showInitial: initial,
-          showAll: all,
           onToggleInitial: () => setInitial((v) => !v),
-          onToggleAll: () => setAll((v) => !v),
           onReset: () => {
             setRevealed([])
             setInitial(false)
-            setAll(false)
             audio.stop()
           },
         }}
