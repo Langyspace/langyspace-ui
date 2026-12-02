@@ -11,6 +11,7 @@ export function VideoExercise({
   active = true,
   playbackControls = 'replay-and-loop',
   preload = false,
+  onPlayFromChange,
   presentation = 'staged',
   page,
   onPageChange,
@@ -42,6 +43,7 @@ export function VideoExercise({
       clip={youtube}
       playbackControls={playbackControls}
       preload={preload}
+      onPlayFromChange={onPlayFromChange}
       active={active && (presentation === 'inline' || currentPage === 'watch')}
       labels={text}
     />

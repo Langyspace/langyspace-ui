@@ -1,4 +1,5 @@
 import type { ComponentPropsWithRef, ReactNode } from 'react'
+import type { CompactQuestionViewProps } from './CompactQuestionView.types'
 import type { SlideAudioActionProps } from './SlideAudioAction.types'
 import type { SlideColumns } from '../../foundations/layout/slideColumns'
 
@@ -16,7 +17,11 @@ export interface SlidePageProps extends Omit<
   questions?: ReactNode
   questionsTitle?: ReactNode
   /** Compact paged decks can show the reference or its questions at full width. */
-  compactReference?: { label: string; active?: boolean }
+  compactReference?: {
+    label: string
+    active?: boolean
+    selection?: Pick<CompactQuestionViewProps, 'view' | 'setView'>
+  }
   /** Vertical alignment of paired content; existing pages remain top-aligned. */
   columnAlignment?: 'start' | 'center' | 'stretch'
   /** Optional introductory content before the exercise heading. */

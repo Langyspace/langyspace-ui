@@ -26,6 +26,8 @@ export interface VideoExerciseProps extends Omit<
   playbackControls?: 'replay-only' | 'replay-and-loop'
   /** Prepare a neighbouring page without autoplay; keep its ready player on entry. */
   preload?: boolean
+  /** Supplies a bounded play-from action while the YouTube player is active and ready. */
+  onPlayFromChange?: (playFrom: ((seconds: number) => void) | undefined) => void
   page?: 'watch' | 'discuss'
   onPageChange?: (page: 'watch' | 'discuss') => void
   chapters?: readonly VideoChapter[]

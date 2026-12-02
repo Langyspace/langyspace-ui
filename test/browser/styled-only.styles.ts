@@ -31,3 +31,19 @@ export const CalendarSurface = styled.div`
     top: 1px;
   }
 `
+
+export const DialogueColumn = styled.div<{ $stretched: boolean }>`
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  max-inline-size: 20rem;
+  min-block-size: ${(p) => (p.$stretched ? '26rem' : undefined)};
+  > * {
+    flex: 1;
+  }
+`
+
+export const LaptopBoardHost = styled.div<{ $width: number }>`
+  inline-size: ${(p) => p.$width}px;
+  max-inline-size: 100%;
+`

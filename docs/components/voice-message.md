@@ -45,7 +45,7 @@ Materials share English transcript action labels through `stories/materials/shar
 
 Set `active` from the deck's page-change state to pause a departing page; returning retains transcript/listen state. Unmount pauses media and invalidates pending play requests. Product pages own this orchestration, file availability and recording authorization.
 
-Layout is two columns above the container breakpoint and stacks naturally in narrow containers. Long transcript content scrolls inside the physical phone frame; questions and long names wrap. `createTheme({ voiceMessage: ... })` changes the recipe without private selectors or a global stylesheet.
+The default `fluid` layout and `balanced` layout use two columns above the container breakpoint. In narrow containers they stack, and fitted slide decks can switch between the audio and questions. Use `layout="side-by-side"` when both panels need to stay visible at the same time. It keeps two equal columns and reduces the spacing around the device and between the panels. The shared question heading uses the slide accent. Long transcript content scrolls inside the phone frame. `createTheme({ voiceMessage: ... })` changes the device recipe.
 
 Storybook supplies an explicitly labeled locally generated voice demonstration, not a final lesson recording. Missing recordings render a disabled play control with an availability explanation rather than fake audio. Do not pass an unrelated file while displaying a different transcript.
 

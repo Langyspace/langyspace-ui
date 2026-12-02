@@ -12,6 +12,13 @@ import { Dialog } from '../../src/components/Dialog/Dialog'
 import { Drawer } from '../../src/components/Drawer/Drawer'
 import * as Composition from './styled-only.styles'
 import { WeekView } from '../../src/components/Calendar/WeekView'
+import { LearningDialogue } from '../../src/components/Exercise/LearningDialogue'
+import { Speech } from '../../src/components/Exercise/LearningDialogue.styles'
+import { SlidePage } from '../../src/components/Slide/SlidePage'
+import { VoiceMessageExercise } from '../../src/components/VoiceMessage/VoiceMessageExercise'
+import { MaterialTheme } from '../../stories/materials/shared/MaterialTheme'
+import { ExercisePanel } from '../../src/components/Exercise/ExercisePanel'
+import { TaskBoard } from '../../src/components/TaskBoard/TaskBoard'
 import { modalScrollLockAttribute } from '../../src/internal/ModalLayer/stack'
 
 export default function DialogHarness({
@@ -430,4 +437,249 @@ it('preserves finite chart, progress, calendar and Swiper measures under consume
       '--tx',
     ),
   ).toBe('1px')
+})
+
+for (const withFooter of [false, true]) {
+  it(`keeps compact turns at their natural spacing in a stretched column ${withFooter ? 'with' : 'without'} support`, () => {
+    const question = 'What did you try?'
+    const answer =
+      'I tested the registration form on a smaller screen and checked that every field still had enough room for its explanatory text.'
+    const followUp = 'What did you find?'
+    const dialogue = (stretched: boolean) => (
+      <Composition.DialogueColumn $stretched={stretched}>
+        <LearningDialogue
+          density="compact"
+          lines={[
+            {
+              id: 'question',
+              speaker: 'Teacher',
+              side: 'start',
+              content: question,
+            },
+            { id: 'answer', speaker: 'You', side: 'end', content: answer },
+            {
+              id: 'follow-up',
+              speaker: 'Teacher',
+              side: 'start',
+              content: followUp,
+            },
+          ]}
+          footerAction={withFooter ? <Button>Show hint</Button> : undefined}
+        />
+      </Composition.DialogueColumn>
+    )
+    const { container, rerender } = render(dialogue(false))
+    const measure = () => {
+      const [first, second, third] = [question, answer, followUp].map((line) =>
+        screen.getByText(line).closest(String(Speech))!.getBoundingClientRect(),
+      )
+      return [second!.top - first!.bottom, third!.top - second!.bottom]
+    }
+    const naturalGaps = measure()
+    const naturalHeight =
+      container.firstElementChild!.getBoundingClientRect().height
+
+    rerender(dialogue(true))
+
+    const stretchedBottom =
+      container.firstElementChild!.getBoundingClientRect().bottom
+    expect(
+      container.firstElementChild!.getBoundingClientRect().height,
+    ).toBeGreaterThan(naturalHeight + 100)
+    expect(measure()).toEqual(naturalGaps)
+    if (withFooter) {
+      const support = screen.getByRole('group', {
+        name: 'Conversation support',
+      })
+      expect(support.getBoundingClientRect().bottom).toBeCloseTo(
+        stretchedBottom,
+      )
+    }
+  })
+}
+
+it('keeps paired listening and questions visible in a narrow material', async () => {
+  const user = userEvent.setup()
+  render(
+    <MaterialTheme>
+      <Composition.DialogueColumn $stretched={false} data-slide-fit="">
+        <SlidePage title="Listen and respond" eyebrow="Listening">
+          <VoiceMessageExercise
+            layout="side-by-side"
+            columnAlignment="stretch"
+            contact={{ name: 'Kim' }}
+            greeting={{ text: 'Here is my feedback', timestamp: '14:09' }}
+            audio={{
+              id: 'feedback',
+              transcript: 'Try a narrower screen.',
+              timestamp: '14:10',
+            }}
+            labels={{ questions: 'Questions' }}
+            questions={[]}
+            onAnswer={() => undefined}
+            footer={
+              <LearningDialogue
+                density="compact"
+                lines={[
+                  {
+                    id: 'question',
+                    speaker: 'Teacher',
+                    side: 'start',
+                    content: 'What did Kim suggest, and how would you respond?',
+                  },
+                  {
+                    id: 'reply',
+                    speaker: 'You',
+                    side: 'end',
+                    content:
+                      'Acknowledge the feedback and suggest a next step.',
+                  },
+                ]}
+              />
+            }
+          />
+        </SlidePage>
+      </Composition.DialogueColumn>
+    </MaterialTheme>,
+  )
+
+  const panel = screen.getByRole('group', { name: 'Questions' })
+  const heading = screen.getByRole('heading', { name: /Questions/ })
+  const phone = screen
+    .getByRole('region', { name: /Conversa: Kim/ })
+    .closest('[data-device-frame]')!
+  const sectionEyebrow = screen.getByText('Listening')
+  const teacherName = screen.getByText('Teacher')
+  expect(teacherName.getBoundingClientRect().height).toBeCloseTo(
+    Number.parseFloat(getComputedStyle(teacherName).lineHeight),
+    0,
+  )
+  expect(getComputedStyle(heading).color).toBe(
+    getComputedStyle(sectionEyebrow).color,
+  )
+  expect(
+    screen.queryByRole('group', { name: 'Exercise view' }),
+  ).not.toBeInTheDocument()
+  expect(panel.getBoundingClientRect().left).toBeGreaterThan(
+    phone.getBoundingClientRect().right,
+  )
+  expect(panel.getBoundingClientRect().top).toBeCloseTo(
+    phone.getBoundingClientRect().top,
+  )
+
+  await user.click(screen.getByRole('button', { name: 'Mostrar transcrição' }))
+  expect(screen.getByRole('region', { name: 'Transcrição' })).toHaveTextContent(
+    'Try a narrower screen.',
+  )
+  expect(panel).toBeVisible()
+  expect(panel.scrollWidth).toBeLessThanOrEqual(panel.clientWidth + 1)
+})
+
+it('renders the shared SlidePage question heading in the material accent', () => {
+  render(
+    <MaterialTheme>
+      <SlidePage
+        title="Read the dialogue"
+        eyebrow="Reading"
+        questions={<p>What happened?</p>}
+      >
+        <p>They tried the new website.</p>
+      </SlidePage>
+    </MaterialTheme>,
+  )
+  const heading = screen.getByRole('heading', { name: /Questions/ })
+  expect(getComputedStyle(heading).color).toBe(
+    getComputedStyle(screen.getByText('Reading')).color,
+  )
+})
+
+it.each([2, 3])(
+  'keeps %i status columns in the same laptop row while resizing',
+  (count) => {
+    const board = (width: number) => (
+      <Composition.LaptopBoardHost $width={width}>
+        <ExercisePanel variant="monitor" title="Friday demo">
+          <TaskBoard
+            aria-label="Friday demo readiness"
+            columns={[
+              {
+                id: 'ready',
+                title: 'Ready',
+                cards: [{ id: 'login', title: 'Login screen' }],
+              },
+              {
+                id: 'blocked',
+                title: 'Blocked',
+                cards: [
+                  {
+                    id: 'account',
+                    title: 'Activate test account',
+                    assignee: { name: 'Priya' },
+                  },
+                ],
+              },
+              {
+                id: 'done',
+                title: 'Done',
+                cards: [
+                  {
+                    id: 'layout',
+                    title: 'Connect Login to the API',
+                    assignee: { name: 'You' },
+                  },
+                ],
+              },
+            ].slice(0, count)}
+          />
+        </ExercisePanel>
+      </Composition.LaptopBoardHost>
+    )
+    const { rerender } = render(board(512))
+    const panel = screen.getByRole('region', { name: 'Friday demo readiness' })
+    const laptop = panel.closest('[data-device-frame="laptop"]')!
+    const measure = (width: number) => {
+      rerender(board(width))
+      const columns = [...panel.querySelectorAll('h3')].map((heading) =>
+        heading.closest('section')!.getBoundingClientRect(),
+      )
+      for (const [index, column] of columns.slice(1).entries()) {
+        expect(column.top).toBeCloseTo(columns[0]!.top)
+        expect(column.left).toBeGreaterThan(columns[index]!.right)
+      }
+      expect(panel.scrollWidth).toBeLessThanOrEqual(panel.clientWidth + 1)
+      return laptop.getBoundingClientRect().height
+    }
+    for (const [wide, narrow] of [
+      [512, 480],
+      [352, 336],
+      [320, 288],
+    ] as const) {
+      const wideHeight = measure(wide)
+      const narrowHeight = measure(narrow)
+      expect(Math.abs(wideHeight - narrowHeight)).toBeLessThan(48)
+      expect(measure(wide)).toBeCloseTo(wideHeight)
+    }
+  },
+)
+
+it('centers the compact slide switch in both views', async () => {
+  const user = userEvent.setup()
+  render(
+    <Composition.DialogueColumn $stretched={false} data-slide-fit="">
+      <SlidePage title="Discuss the demo" questions={<p>What is blocked?</p>}>
+        <p>Friday demo</p>
+      </SlidePage>
+    </Composition.DialogueColumn>,
+  )
+  const tabs = screen.getByRole('group', { name: 'Exercise view' })
+  const center = (node: Element) => {
+    const { left, width } = node.getBoundingClientRect()
+    return left + width / 2
+  }
+  const distanceFromCenter = () => center(tabs) - center(tabs.parentElement!)
+
+  expect(distanceFromCenter()).toBeCloseTo(0, 0)
+  await user.click(screen.getByRole('button', { name: 'Questions' }))
+  expect(screen.getByText('What is blocked?')).toBeVisible()
+  expect(distanceFromCenter()).toBeCloseTo(0, 0)
 })

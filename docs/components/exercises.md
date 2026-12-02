@@ -31,7 +31,8 @@ Warm-up images occupy the same complete column as the choices, with a contained 
 `LearningDialogue.footerAction` centers a consumer-owned action at the bottom of
 a stretched conversation column, outside the bubbles. Compose it with
 `SlidePage columnAlignment="stretch"` or the equivalent voice-message layout.
-Omitting the slot preserves existing message layouts.
+Dialogue rows size to their content in columns of any height. Spare space stays
+below the turns, with optional support at the bottom of the column.
 
 The monitor and workstation variants share an illustrated silver laptop with a
 camera, keyboard and trackpad. The window bar, optional taskbar, text and controls
