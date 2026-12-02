@@ -56,6 +56,8 @@ A UI Library revisada tem prioridade sobre cópias antigas e protótipos do Clau
 | Apresentação de uma tela                         | `MeetingFrame.sharedContent` e `sharedContentLabel`; apresentador identificado, aplicação legível e retratos na coluna lateral                                                       |
 | Dever e revisão na aula seguinte                 | `LessonHomeworkClosing` apresenta a galeria do portal ou a missão de imersão. A revisão usa a chave da aula anterior e `mode="review"`.                                              |
 
+Nos exercícios de vocabulário, use a cor de destaque do tema na tradução em português e a cor de texto do cartão no termo em inglês. Nas legendas translúcidas claras, o `VocabularyGrid` usa o rosa escuro da paleta para manter o contraste.
+
 Quando o material precisar alternar referência e prática em telas estreitas, o seletor de abas fica centralizado acima do painel ativo. O rótulo **Questions** usa o tom de destaque do tema Langy.
 
 As props acima foram conferidas na fonte atual. Antes da adoção em outro produto, confirmar que a versão consumida contém o contrato e seguir o fluxo do repositório. A existência de uma prop nesta branch não comprova publicação de pacote ou Hosting.

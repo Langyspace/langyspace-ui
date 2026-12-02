@@ -76,6 +76,9 @@ try {
 
   async function countryCards(width, height) {
     const slide = await openSlide('a1-01', 's1', width, height)
+    const accent = await slide
+      .getByText('Vocabulary', { exact: true })
+      .evaluate((label) => getComputedStyle(label).color)
     const grid = slide.locator('[data-vocabulary-image-grid]')
     const buttons = grid.getByRole('button')
     assert.equal(await buttons.count(), 6)
@@ -134,7 +137,7 @@ try {
         text.selectNodeContents(caption)
         return {
           word: word.textContent,
-          hasTranslation: Boolean(translation),
+          translationColor: translation && getComputedStyle(translation).color,
           clipped: Array.from(text.getClientRects()).some(
             (line) =>
               line.left < rect.left - 1 ||
@@ -146,7 +149,10 @@ try {
       }),
     )
     assert.ok(
-      captions.every((caption) => caption.hasTranslation && !caption.clipped),
+      captions.every(
+        (caption) => caption.translationColor === accent && !caption.clipped,
+      ),
+      'Country translations should use the vocabulary accent and fit their captions',
     )
     assert.ok(closed.every((card) => card.fit === 'contain'))
     assert.deepEqual(
