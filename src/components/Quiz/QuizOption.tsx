@@ -30,15 +30,11 @@ export function QuizOption({
     >
       {letter != null ? <Styled.Letter>{letter}</Styled.Letter> : null}
       <Styled.OptionText $state={state}>{children}</Styled.OptionText>
-      {layout === 'inline' ? (
-        <Styled.InlineResult>
-          {state === 'correct' || state === 'wrong' ? (
-            <QuizResponseMark tone={state} variant="option" />
-          ) : null}
-        </Styled.InlineResult>
-      ) : state === 'correct' || state === 'wrong' ? (
-        <QuizResponseMark tone={state} variant="option" />
-      ) : null}
+      <Styled.Result>
+        {state === 'correct' || state === 'wrong' ? (
+          <QuizResponseMark tone={state} variant="option" />
+        ) : null}
+      </Styled.Result>
     </Styled.Option>
   )
 }
