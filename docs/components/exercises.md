@@ -162,7 +162,7 @@ The page containing regular scene vocabulary can select `SlidePage width={{ voca
 
 ### Compreensão ao lado de diálogo
 
-Compor `RevealCard presentation="prompt"` numa lista numerada para perguntas factuais. A pergunta clicável revela a resposta abaixo; `VocabularyControls` oferece a lâmpada inferior quando há apoios graduais. Essa composição não reutiliza os participantes e balões do diálogo. A interação pessoal continua usando `LearningDialogue` com pistas e, normalmente, pelo menos três pares de fala. Os adaptadores dos materiais escolhem a finalidade; o componente não infere pedagogia a partir do título.
+Usar [`QuestionList`](question-list.md) para perguntas factuais. O enunciado revela a resposta abaixo e cada dica usa a lâmpada dentro de seu card. Uma única dica ou resposta fica aberta por lista. A interação pessoal usa os balões de `LearningDialogue` com apoios e pelo menos três pares de fala quando a prática for completa.
 
 
 ### Slide appearance control
