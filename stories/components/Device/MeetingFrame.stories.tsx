@@ -202,10 +202,16 @@ export const SteadyVoicePortrait: Story = {
       imageUrl: portraitBase,
       imageAlt: 'Evelyn in the Langy illustrated character style',
       imageMotion: {
-        width: 1536,
-        height: 1024,
+        pixelWidth: 1536,
+        pixelHeight: 1024,
         regions: [
-          { imageUrl: portraitMouth, x: 665, y: 565, width: 220, height: 125 },
+          {
+            imageUrl: portraitMouth,
+            x: 665,
+            y: 565,
+            pixelWidth: 220,
+            pixelHeight: 125,
+          },
         ],
       },
     },

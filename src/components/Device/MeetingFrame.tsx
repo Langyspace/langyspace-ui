@@ -41,9 +41,9 @@ export function MeetingFrame({
       $nativeStageWidth={
         spotlight &&
         main.imageMotion &&
-        Number.isFinite(main.imageMotion.height) &&
-        main.imageMotion.height > 0
-          ? (main.imageMotion.height / density) * (16 / 9)
+        Number.isFinite(main.imageMotion.pixelHeight) &&
+        main.imageMotion.pixelHeight > 0
+          ? (main.imageMotion.pixelHeight / density) * (16 / 9)
           : undefined
       }
       {...props}

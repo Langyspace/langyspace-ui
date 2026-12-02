@@ -172,11 +172,23 @@ it('keeps the decoded base image and bounds motion to masked regions at native p
     name: 'AI teacher',
     imageUrl: '/base.webp',
     imageMotion: {
-      width: 1536,
-      height: 1024,
+      pixelWidth: 1536,
+      pixelHeight: 1024,
       regions: [
-        { imageUrl: '/mouth-a.webp', x: 665, y: 565, width: 220, height: 125 },
-        { imageUrl: '/invalid.webp', x: 1500, y: 0, width: 100, height: 100 },
+        {
+          imageUrl: '/mouth-a.webp',
+          x: 665,
+          y: 565,
+          pixelWidth: 220,
+          pixelHeight: 125,
+        },
+        {
+          imageUrl: '/invalid.webp',
+          x: 1500,
+          y: 0,
+          pixelWidth: 100,
+          pixelHeight: 100,
+        },
       ],
     },
   }

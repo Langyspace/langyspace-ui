@@ -15,45 +15,46 @@ export function MeetingPortrait({
   const density = usePixelDensity()
   if (
     motion &&
-    Number.isFinite(motion.width) &&
-    Number.isFinite(motion.height) &&
-    motion.width > 0 &&
-    motion.height > 0
+    Number.isFinite(motion.pixelWidth) &&
+    Number.isFinite(motion.pixelHeight) &&
+    motion.pixelWidth > 0 &&
+    motion.pixelHeight > 0
   ) {
     const regions = motion.regions.filter(
       (region) =>
-        [region.x, region.y, region.width, region.height].every(
+        [region.x, region.y, region.pixelWidth, region.pixelHeight].every(
           Number.isFinite,
         ) &&
         region.x >= 0 &&
         region.y >= 0 &&
-        region.width > 0 &&
-        region.height > 0 &&
-        region.x + region.width <= motion.width &&
-        region.y + region.height <= motion.height,
+        region.pixelWidth > 0 &&
+        region.pixelHeight > 0 &&
+        region.x + region.pixelWidth <= motion.pixelWidth &&
+        region.y + region.pixelHeight <= motion.pixelHeight,
     )
     return (
       <S.Portrait
         role="img"
         aria-label={alt}
-        viewBox={`0 0 ${motion.width} ${motion.height}`}
+        viewBox={`0 0 ${motion.pixelWidth} ${motion.pixelHeight}`}
         preserveAspectRatio="xMidYMax meet"
         data-image-motion="regions"
-        $pixelWidth={motion.width / density}
-        $pixelHeight={motion.height / density}
+        $pixelWidth={motion.pixelWidth / density}
+        $pixelHeight={motion.pixelHeight / density}
       >
         <image
           href={src}
-          width={motion.width}
-          height={motion.height}
+          width={motion.pixelWidth}
+          height={motion.pixelHeight}
           onError={onError}
           data-portrait-base="true"
         />
         {regions.map((region) => {
-          const key = `${region.x}-${region.y}-${region.width}-${region.height}`
+          const key = `${region.x}-${region.y}-${region.pixelWidth}-${region.pixelHeight}`
           const id = `${maskId}-${key}`
           // White below encodes mask opacity; it is not a presentation color.
-          const feather = Math.min(region.width, region.height) * 0.045
+          const feather =
+            Math.min(region.pixelWidth, region.pixelHeight) * 0.045
           return (
             <g key={key} data-portrait-region={key}>
               <defs>
@@ -65,14 +66,14 @@ export function MeetingPortrait({
                   maskUnits="userSpaceOnUse"
                   x={region.x}
                   y={region.y}
-                  width={region.width}
-                  height={region.height}
+                  width={region.pixelWidth}
+                  height={region.pixelHeight}
                 >
                   <rect
                     x={region.x + feather * 2}
                     y={region.y + feather * 2}
-                    width={region.width - feather * 4}
-                    height={region.height - feather * 4}
+                    width={region.pixelWidth - feather * 4}
+                    height={region.pixelHeight - feather * 4}
                     fill="white"
                     filter={`url(#${id}-soft)`}
                   />
@@ -80,8 +81,8 @@ export function MeetingPortrait({
               </defs>
               <image
                 href={region.imageUrl}
-                width={motion.width}
-                height={motion.height}
+                width={motion.pixelWidth}
+                height={motion.pixelHeight}
                 mask={`url(#${id})`}
               />
             </g>

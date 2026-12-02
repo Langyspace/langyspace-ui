@@ -16,14 +16,14 @@ export interface MeetingParticipant {
   imageFrame?: MeetingImageFrame
   /** Fixed native-resolution base with registered motion restricted to explicit pixel regions. */
   imageMotion?: {
-    width: number
-    height: number
+    pixelWidth: number
+    pixelHeight: number
     regions: readonly {
       imageUrl: string
       x: number
       y: number
-      width: number
-      height: number
+      pixelWidth: number
+      pixelHeight: number
     }[]
   }
 }
