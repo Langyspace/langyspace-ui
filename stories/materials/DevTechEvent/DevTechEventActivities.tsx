@@ -23,12 +23,13 @@ import eventArt from './assets/event.webp'
 import badgesArt from './assets/badges.webp'
 import workshopArt from './assets/workshop.webp'
 import demoArt from './assets/demo.webp'
+import gameArt from './assets/game.webp'
 import htmlArt from './assets/html.webp'
 import peopleArt from './assets/people.webp'
 import sketchArt from './assets/sketch.webp'
 
 export const eventAlt =
-  'The check-in desk, web workshop and demo at a community tech event'
+  'A volunteer hands over a name badge, two learners work on laptops, and a presenter shows a printed design'
 export { eventArt, demoArt }
 
 const media = {
@@ -36,72 +37,71 @@ const media = {
   workshop: workshopArt,
   demo: demoArt,
   html: htmlArt,
-  people: peopleArt,
   sketch: sketchArt,
 }
 const hotspots = vocabulary.map((word) => ({ ...word, prompt: null }))
 const portraitCards = [
   { name: 'Ana', subject: 'HTML' },
-  { name: 'Alex', subject: 'English' },
+  { name: 'Leo', subject: 'English' },
   { name: 'Kim', subject: 'CSS' },
 ]
 
 function FormSketch() {
   return (
-    <>
+    <S.SketchReference role="group" aria-label="Web page sketch">
       <S.PageField>Name</S.PageField>
       <S.PageField>Email</S.PageField>
       <S.PageAction>Sign up</S.PageAction>
-    </>
+    </S.SketchReference>
   )
 }
 
-export function ChoiceScene({
+function ChoiceScene({
   id,
   alt,
 }: {
   id: (typeof choices)[number]['id']
   alt: string
 }) {
-  return (
-    <S.ChoiceArtwork>
-      <S.Artwork src={media[id]} alt={alt} />
-      {id === 'workshop' && <S.RoomSign>Room 2</S.RoomSign>}
-      {id === 'demo' && (
-        <S.SurfaceContent $surface="demo" data-surface="demo">
-          <strong data-screen-title>Sign-up page</strong>
-          <S.PageField>Email</S.PageField>
-          <S.PageAction>Sign up</S.PageAction>
-        </S.SurfaceContent>
-      )}
-      {id === 'html' && (
-        <S.SurfaceContent $surface="laptop" data-surface="laptop">
+  if (id === 'people') {
+    return (
+      <S.ProfileOptions role="group" aria-label={alt}>
+        {portraitCards.map(({ name, subject }) => (
+          <S.PersonBadge key={name}>
+            <Avatar
+              initials={name.slice(0, 1)}
+              imageUrl={characterPortrait(name)}
+              size="md"
+            />
+            <S.PersonName>{name}</S.PersonName>
+            <span>Learning {subject}</span>
+          </S.PersonBadge>
+        ))}
+      </S.ProfileOptions>
+    )
+  }
+  const picture = <S.Artwork src={media[id]} alt={alt} />
+  if (id === 'html') {
+    return (
+      <S.SceneWithReference>
+        {picture}
+        <S.CodeReference>
           <strong>HTML</strong>
-          <span>Build a web page</span>
-        </S.SurfaceContent>
-      )}
-      {id === 'people' && (
-        <S.ScenePeople>
-          {portraitCards.map(({ name, subject }) => (
-            <S.PersonBadge key={name}>
-              <Avatar
-                initials={name[0]!}
-                imageUrl={characterPortrait(name)}
-                size="sm"
-              />
-              <S.PersonName>{name}</S.PersonName>
-              <span>Learning {subject}</span>
-            </S.PersonBadge>
-          ))}
-        </S.ScenePeople>
-      )}
-      {id === 'sketch' && (
-        <S.SurfaceContent $surface="paper" data-surface="paper">
-          <FormSketch />
-        </S.SurfaceContent>
-      )}
-    </S.ChoiceArtwork>
-  )
+          <code>{'<h1>My page</h1>'}</code>
+          <code>{'<p>Hello!</p>'}</code>
+        </S.CodeReference>
+      </S.SceneWithReference>
+    )
+  }
+  if (id === 'sketch') {
+    return (
+      <S.SceneWithReference>
+        {picture}
+        <FormSketch />
+      </S.SceneWithReference>
+    )
+  }
+  return picture
 }
 
 export function EventChoice({ index }: { index: number }) {
@@ -113,7 +113,7 @@ export function EventChoice({ index }: { index: number }) {
       variant="warmup"
       warmupWidth="standard"
       warmupMediaSizing="presentation"
-      counter={`${index + 1}/${choices.length}`}
+      counter={id === 'people' ? undefined : `${index + 1}/${choices.length}`}
       media={<ChoiceScene id={id} alt={alt} />}
     >
       <Common.Stack role="group" aria-label={title}>
@@ -307,7 +307,7 @@ export function EventOptions() {
       <S.Exhibit>
         <ChoiceScene
           id="demo"
-          alt="A presenter shows a sign-up page to attendees"
+          alt="Two people watch a presenter showing a colorful printed sign-up page design"
         />
         <figcaption>Sign-up page demo</figcaption>
       </S.Exhibit>
@@ -325,18 +325,14 @@ export function ProjectOptions() {
       </Common.Row>
       <S.EventCards>
         <S.Exhibit>
-          <ChoiceScene id="sketch" alt="Sketch for a web page" />
+          <FormSketch />
           <figcaption>Build a sign-up page</figcaption>
         </S.Exhibit>
         <S.Exhibit>
-          <ExercisePanel
-            variant="monitor"
-            workstationMeta={{ appLabel: 'Game' }}
-            screenAspectRatio={16 / 9}
-            screenTextAlign="center"
-          >
-            <Common.Heading as="p">Play again?</Common.Heading>
-          </ExercisePanel>
+          <S.Artwork
+            src={gameArt}
+            alt="A game character follows a maze path to reach a star"
+          />
           <figcaption>Build a game</figcaption>
         </S.Exhibit>
       </S.EventCards>
@@ -349,10 +345,10 @@ export function TechEventRolePlay() {
   const person = participants.find((candidate) => candidate.name === name)
   return (
     <S.RolePlayLayout data-engaged={Boolean(person)}>
-      <S.Scene>
+      <S.NetworkingScene>
         <S.Artwork
           src={peopleArt}
-          alt="A corner of the event between the workshop and the demo"
+          alt="Two attendees stop to talk during the break at a tech event"
         />
         <S.RolePlayTargets>
           {participants.map((participant) => (
@@ -373,7 +369,7 @@ export function TechEventRolePlay() {
             </S.PersonCard>
           ))}
         </S.RolePlayTargets>
-      </S.Scene>
+      </S.NetworkingScene>
       {person && (
         <Common.Stack>
           <OralSupport

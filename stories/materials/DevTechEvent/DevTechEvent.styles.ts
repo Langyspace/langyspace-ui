@@ -10,108 +10,70 @@ export const Artwork = styled.img`
   border-radius: ${theme.radii.lg};
 `
 
-export const Scene = styled.div`
-  position: relative;
-  width: 100%;
+export const SceneWithReference = styled.div`
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: ${theme.spacing[3]};
 `
 
-export const ChoiceArtwork = styled(Scene)`
-  container-type: inline-size;
-`
-
-// Center the demo on its monitor and keep the form above the audience.
-const artworkInsets = {
-  demo: '11% 42% 60% 23%',
-  laptop: '53% 34% 20% 29%',
-  paper: '20% 25% 19% 23%',
-}
-
-export const SurfaceContent = styled.div<{
-  $surface: keyof typeof artworkInsets
-}>`
-  position: absolute;
-  inset: ${({ $surface }) => artworkInsets[$surface]};
+const referenceBase = styled.div`
   display: grid;
   align-content: center;
-  gap: clamp(2px, 0.8cqw, ${theme.spacing[2]});
+  gap: ${theme.spacing[1]};
+  min-width: 0;
+  padding: clamp(${theme.spacing[2]}, 3vw, ${theme.spacing[4]});
+  border: 1px solid ${theme.colors.border.default};
+  border-radius: ${theme.radii.lg};
+  background: ${theme.colors.surface.raised};
   color: ${theme.colors.text.primary};
-  font-size: clamp(0.625rem, 3cqw, ${theme.typography.fontSize.sm});
+  font-size: ${theme.typography.fontSize.xs};
+`
+
+export const CodeReference = styled(referenceBase)`
+  font-size: clamp(
+    ${theme.typography.fontSize.xs},
+    1.3vw,
+    ${theme.typography.fontSize.md}
+  );
+  line-height: 1.5;
+
+  > strong {
+    margin-bottom: ${theme.spacing[1]};
+    font-size: clamp(
+      ${theme.typography.fontSize.sm},
+      1.4vw,
+      ${theme.typography.fontSize.lg}
+    );
+  }
+
+  > code {
+    overflow-wrap: anywhere;
+    font-family: ${theme.typography.fontFamily.mono};
+  }
+`
+
+export const SketchReference = styled(referenceBase)`
   line-height: 1.15;
-  text-align: center;
-
-  &[data-surface='laptop'] > strong {
-    font-size: clamp(0.875rem, 6cqw, ${theme.typography.fontSize['2xl']});
-  }
-
-  @container (max-width: 240px) {
-    &[data-surface='demo'] {
-      gap: 1px;
-
-      > * {
-        padding-block: 0;
-      }
-
-      > [data-screen-title] {
-        display: none;
-      }
-    }
-  }
 `
 
 export const PageField = styled.span`
-  padding: clamp(1px, 0.7cqw, ${theme.spacing[1]})
-    clamp(3px, 1cqw, ${theme.spacing[2]});
+  padding: ${theme.spacing[1]} ${theme.spacing[2]};
   border: 1px solid ${theme.colors.border.default};
   border-radius: ${theme.radii.sm};
-  text-align: left;
-
-  [data-surface='demo'] & {
-    background: ${theme.colors.surface.raised};
-  }
-
-  [data-surface='paper'] & {
-    border-color: currentColor;
-  }
 `
 
 export const PageAction = styled.strong`
-  padding: clamp(1px, 0.7cqw, ${theme.spacing[1]});
+  justify-self: start;
+  padding: ${theme.spacing[1]} ${theme.spacing[2]};
   border-radius: ${theme.radii.sm};
   background: ${theme.colors.brand.primary};
   color: ${theme.colors.text.inverse};
-
-  [data-surface='paper'] & {
-    justify-self: start;
-    padding-inline: clamp(4px, 1.5cqw, ${theme.spacing[3]});
-    color: inherit;
-    background: transparent;
-    border: 1px solid currentColor;
-  }
 `
 
-export const RoomSign = styled.span`
-  position: absolute;
-  inset: 4.5% 4.3% 82% 68.5%;
-  display: grid;
-  place-items: center;
-  transform: rotate(-2.5deg);
-  color: ${theme.colors.text.primary};
-  font-size: clamp(0.625rem, 3.8cqw, ${theme.typography.fontSize.lg});
-  font-weight: ${theme.typography.fontWeight.bold};
-  line-height: 1;
-  white-space: nowrap;
-
-  @container (max-width: 150px) {
-    font-size: 0.5625rem;
-  }
-`
-
-export const ScenePeople = styled.div`
-  position: absolute;
-  inset: auto ${theme.spacing[3]} 20%;
+export const ProfileOptions = styled.div`
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  justify-items: center;
   gap: ${theme.spacing[2]};
 `
 
@@ -122,7 +84,6 @@ export const PersonBadge = styled.div`
   align-content: start;
   gap: ${theme.spacing[1]};
   width: 100%;
-  max-width: 9.5rem;
   padding: clamp(${theme.spacing[2]}, 2cqw, ${theme.spacing[3]});
   border: 1px solid ${theme.colors.border.default};
   border-radius: ${theme.radii.lg};
@@ -130,7 +91,7 @@ export const PersonBadge = styled.div`
   color: ${theme.colors.text.primary};
   font-size: clamp(
     ${theme.typography.fontSize.xs},
-    2.8cqw,
+    2.8vw,
     ${theme.typography.fontSize.sm}
   );
   text-align: center;
@@ -158,18 +119,19 @@ export const RolePlayLayout = styled.div`
   }
 `
 
+export const NetworkingScene = styled.div`
+  display: grid;
+  gap: ${theme.spacing[3]};
+`
+
 export const RolePlayTargets = styled.div`
-  position: absolute;
-  inset: auto 16% 22%;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  justify-items: center;
   gap: ${theme.spacing[3]};
 `
 
 export const PersonCard = styled(Button)`
   width: 100%;
-  max-width: 9rem;
   min-width: 0;
   height: auto;
   padding: clamp(${theme.spacing[1]}, 1.7cqw, ${theme.spacing[3]});
@@ -197,6 +159,10 @@ export const Exhibit = styled.figure`
   margin: 0;
   font-size: ${theme.typography.fontSize.sm};
   font-weight: ${theme.typography.fontWeight.semibold};
+
+  > :first-child {
+    aspect-ratio: 3 / 2;
+  }
 `
 
 export const NotesTitle = styled.summary`

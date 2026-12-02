@@ -7,43 +7,43 @@ export const vocabulary = [
     id: 'badge',
     label: 'name badge',
     example: 'This is my name badge',
-    xPercent: 18,
-    yPercent: 72,
+    xPercent: 22,
+    yPercent: 76,
   },
   {
     id: 'workshop',
     label: 'workshop',
     example: 'I’m here for the workshop',
-    xPercent: 46,
-    yPercent: 39,
+    xPercent: 50,
+    yPercent: 22,
   },
   {
     id: 'demo',
     label: 'demo',
     example: 'Let’s watch the demo',
-    xPercent: 85,
-    yPercent: 19,
+    xPercent: 88,
+    yPercent: 7.5,
   },
   {
     id: 'html',
     label: 'HTML',
     example: 'I’m learning HTML',
-    xPercent: 46.5,
-    yPercent: 64,
+    xPercent: 47,
+    yPercent: 54,
   },
   {
     id: 'css',
     label: 'CSS',
     example: 'I’m learning CSS',
-    xPercent: 66,
-    yPercent: 64,
+    xPercent: 59,
+    yPercent: 69,
   },
   {
     id: 'signup',
     label: 'sign-up page',
     example: 'I want to build a sign-up page',
-    xPercent: 81,
-    yPercent: 47,
+    xPercent: 85,
+    yPercent: 59,
   },
 ] as const
 
@@ -51,7 +51,7 @@ export const choices = [
   {
     id: 'badges',
     title: 'What can you pick up here?',
-    alt: 'Three name badges on the check-in desk',
+    alt: 'A volunteer offers a name badge by its lanyard',
     options: [
       'You can pick up a laptop.',
       'You can pick up a name badge.',
@@ -61,7 +61,7 @@ export const choices = [
   },
   {
     id: 'workshop',
-    title: 'What can you see in Room 2?',
+    title: 'What can you see in this room?',
     alt: 'Two participants practise on their own laptops with an instructor',
     options: [
       'I can see a workshop.',
@@ -73,7 +73,7 @@ export const choices = [
   {
     id: 'demo',
     title: 'What can you do at this table?',
-    alt: 'A presenter shows a web page to a seated audience',
+    alt: 'Two people watch a presenter showing a printed design',
     options: [
       'You can get a name badge.',
       'You can join a workshop.',
@@ -84,7 +84,7 @@ export const choices = [
   {
     id: 'html',
     title: 'What are you learning at this table?',
-    alt: 'An open laptop on a workshop table',
+    alt: 'A learner studying at a workshop table',
     options: [
       'I’m learning HTML.',
       'I’m learning CSS.',
@@ -95,18 +95,14 @@ export const choices = [
   {
     id: 'people',
     title: 'Who can you talk to about CSS?',
-    alt: 'A corner of the event between the workshop and the demo',
-    options: [
-      'I can talk to Ana.',
-      'I can talk to Alex.',
-      'I can talk to Kim.',
-    ],
+    alt: 'Three attendee profiles with names and learning topics',
+    options: ['I can talk to Ana.', 'I can talk to Leo.', 'I can talk to Kim.'],
     correct: 2,
   },
   {
     id: 'sketch',
     title: 'What can you build from this sketch?',
-    alt: 'A paper sketch on the workshop desk',
+    alt: 'A pencil draws a project in a notebook',
     options: [
       'I can build a game.',
       'I can build a sign-up page.',

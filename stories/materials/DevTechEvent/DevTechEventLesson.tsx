@@ -77,7 +77,7 @@ export function DevTechEventHomework({ review = false }: { review?: boolean }) {
         video={{
           title: 'HTML sign-up page for beginners',
           poster: demoArt,
-          posterAlt: 'A presenter shows a web page at a tech event',
+          posterAlt: 'A presenter shows a printed design at a tech event',
           comment: 'I want to build this!',
         }}
       />
