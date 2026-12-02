@@ -218,9 +218,7 @@ describe('SlideDeck', () => {
     expect(screen.getByRole('progressbar')).toHaveAttribute('value', '50')
     scroll(0)
     expect(screen.getByRole('textbox')).toHaveValue('Minha resposta')
-    expect(
-      screen.queryByRole('button', { name: 'Voltar' }),
-    ).not.toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Voltar' })).toBeDisabled()
   })
 
   it('scopes keyboard navigation to its focused scroll region and respects reduced motion', () => {
@@ -288,29 +286,62 @@ describe('SlideDeck', () => {
     },
   )
 
-  it('offers the available directions and keeps the separate return to the beginning', () => {
+  it('keeps the previous and next controls mounted and jumps between deck boundaries', () => {
     render(<SlideDeck label="Aula" pages={pages} />)
-    const { scroll, scrollTo } = geometry()
-    const previous = () =>
-      screen.queryByRole('button', { name: 'Página anterior' })
-    const next = () => screen.queryByRole('button', { name: 'Próxima página' })
-    expect(previous()).toBeNull()
-    fireEvent.click(next()!)
+    const { scroll, scrollTo, viewport } = geometry()
+    const previous = screen.getByRole('button', { name: 'Página anterior' })
+    const next = screen.getByRole('button', { name: 'Próxima página' })
+    const jump = screen.getByRole('button', { name: 'Ir à última página' })
+    const back = screen.getByRole('button', { name: 'Voltar' })
+
+    expect(previous).toBeDisabled()
+    expect(back).toBeDisabled()
+    expect(next).toBeEnabled()
+    fireEvent.click(previous)
+    fireEvent.click(back)
+    expect(scrollTo).not.toHaveBeenCalled()
+
+    fireEvent.click(next)
     expect(scrollTo).toHaveBeenLastCalledWith({ top: 500, behavior: 'smooth' })
     scroll(500)
-    expect(previous()).toBeVisible()
-    expect(next()).toBeVisible()
+    expect(previous).toBeEnabled()
+    expect(next).toBeEnabled()
+    expect(jump).toHaveAccessibleName('Voltar à primeira página')
+    fireEvent.click(jump)
+    expect(scrollTo).toHaveBeenLastCalledWith({ top: 0, behavior: 'smooth' })
+
+    scroll(0)
+    expect(jump).toHaveAccessibleName('Ir à última página')
+    fireEvent.click(jump)
+    expect(scrollTo).toHaveBeenLastCalledWith({ top: 1000, behavior: 'smooth' })
     scroll(1000)
-    expect(next()).toBeNull()
-    fireEvent.click(previous()!)
+    expect(previous).toBeEnabled()
+    expect(next).toBeDisabled()
+    expect(jump).toHaveAccessibleName('Voltar à primeira página')
+    expect(viewport).toHaveFocus()
+
+    scrollTo.mockClear()
+    fireEvent.click(next)
+    expect(scrollTo).not.toHaveBeenCalled()
+    fireEvent.click(previous)
     expect(scrollTo).toHaveBeenLastCalledWith({ top: 500, behavior: 'smooth' })
-    fireEvent.click(
-      screen.getByRole('button', { name: 'Voltar à primeira página' }),
-    )
+  })
+
+  it('keeps only the boundary jump in continuous reading', () => {
+    render(<SlideDeck label="Aula" pages={pages} navigationMode="continuous" />)
+    const { scroll, scrollTo } = geometry()
+    expect(screen.queryByRole('button', { name: 'Página anterior' })).toBeNull()
+    expect(screen.queryByRole('button', { name: 'Próxima página' })).toBeNull()
+    const jump = screen.getByRole('button', { name: 'Ir à última página' })
+    fireEvent.click(jump)
+    expect(scrollTo).toHaveBeenLastCalledWith({ top: 1000, behavior: 'smooth' })
+    scroll(1000)
+    expect(jump).toHaveAccessibleName('Voltar à primeira página')
+    fireEvent.click(jump)
     expect(scrollTo).toHaveBeenLastCalledWith({ top: 0, behavior: 'smooth' })
   })
 
-  it('navigates previous, preserving keyboard focus when the first-page button disappears', () => {
+  it('keeps keyboard focus in the lesson when Back reaches the first page', () => {
     render(<SlideDeck label="Aula" pages={pages} />)
     const { scroll, scrollTo, viewport } = geometry()
     scroll(500)
@@ -422,7 +453,18 @@ describe('SlideDeck', () => {
     expect(screen.queryByRole('progressbar')).not.toBeInTheDocument()
     rerender(<SlideDeck label="Aula" pages={[pages[0]!]} />)
     expect(screen.getByRole('progressbar')).toHaveAttribute('max', '100')
-    expect(screen.queryByRole('button')).not.toBeInTheDocument()
+    const { scrollTo } = geometry()
+    for (const name of [
+      'Voltar',
+      'Página anterior',
+      'Próxima página',
+      'Ir à última página',
+    ]) {
+      const button = screen.getByRole('button', { name })
+      expect(button).toBeDisabled()
+      fireEvent.click(button)
+    }
+    expect(scrollTo).not.toHaveBeenCalled()
     unmount()
     expect(disconnect).toHaveBeenCalled()
   })

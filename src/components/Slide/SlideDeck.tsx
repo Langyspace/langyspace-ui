@@ -30,6 +30,9 @@ export function SlideDeck({
       onPageChange,
       navigationMode,
     })
+  const atFirst = index === 0
+  const atLast = index === pages.length - 1
+  const jumpLabel = atFirst ? 'Ir à última página' : firstPageLabel
   return (
     <Styled.Root
       data-slide-deck="true"
@@ -40,10 +43,11 @@ export function SlideDeck({
       }}
     >
       <Styled.Navigation aria-label={label} data-slide-navigation="true">
-        {onBack || (navigationMode === 'pages' && index > 0) ? (
+        {onBack || (navigationMode === 'pages' && pages.length > 0) ? (
           <Styled.BackButton
             variant="secondary"
             size="sm"
+            disabled={!onBack && atFirst}
             onClick={() => {
               if (onBack) onBack()
               else {
@@ -194,74 +198,74 @@ export function SlideDeck({
               [
                 {
                   direction: -1 as const,
-                  visible: index > 0,
+                  disabled: atFirst,
                   label: 'Página anterior',
                   icon: 'm6 15 6-6 6 6',
                 },
                 {
                   direction: 1 as const,
-                  visible: index < pages.length - 1,
+                  disabled: atLast,
                   label: 'Próxima página',
                   icon: 'm6 9 6 6 6-6',
                 },
-              ]
-                .filter((action) => action.visible)
-                .map((action) => (
-                  <Styled.FirstPageButton
-                    key={action.direction}
-                    variant="neutral"
-                    shape="circle"
-                    size="md"
-                    aria-label={action.label}
-                    title={action.label}
-                    onClick={() => {
-                      step(action.direction)
-                      viewportRef.current?.focus({ preventScroll: true })
-                    }}
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    >
-                      <path d={action.icon} />
-                    </svg>
-                  </Styled.FirstPageButton>
-                ))}
-            {pages.length > 1 &&
-            (navigationMode === 'continuous' || index > 0) ? (
-              <Styled.FirstPageButton
-                variant="neutral"
-                shape="circle"
-                size="md"
-                aria-label={firstPageLabel}
-                title={firstPageLabel}
-                onClick={() => {
-                  goToIndex(0)
-                  viewportRef.current?.focus({ preventScroll: true })
-                }}
-              >
-                <svg
-                  aria-hidden="true"
-                  width="20"
-                  height="20"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
+              ].map((action) => (
+                <Styled.FirstPageButton
+                  key={action.direction}
+                  variant="neutral"
+                  shape="circle"
+                  size="md"
+                  disabled={action.disabled}
+                  aria-label={action.label}
+                  title={action.label}
+                  onClick={() => {
+                    step(action.direction)
+                    viewportRef.current?.focus({ preventScroll: true })
+                  }}
                 >
-                  <path d="M5 4h14M12 20V8m-6 6 6-6 6 6" />
-                </svg>
-              </Styled.FirstPageButton>
-            ) : null}
+                  <svg
+                    aria-hidden="true"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d={action.icon} />
+                  </svg>
+                </Styled.FirstPageButton>
+              ))}
+            <Styled.FirstPageButton
+              variant="neutral"
+              shape="circle"
+              size="md"
+              disabled={pages.length < 2}
+              aria-label={jumpLabel}
+              title={jumpLabel}
+              onClick={() => {
+                goToIndex(atFirst ? pages.length - 1 : 0, undefined, atFirst)
+                viewportRef.current?.focus({ preventScroll: true })
+              }}
+            >
+              <svg
+                aria-hidden="true"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path
+                  d="M5 4h14M12 20V8m-6 6 6-6 6 6"
+                  transform={atFirst ? 'rotate(180 12 12)' : undefined}
+                />
+              </svg>
+            </Styled.FirstPageButton>
           </Styled.PageActions>
         </Styled.PageNavigation>
       ) : null}
