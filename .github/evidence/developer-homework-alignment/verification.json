@@ -1,0 +1,529 @@
+{
+  "checkedOn": "2026-12-02",
+  "teacherProduction": {
+    "sourceCommit": "b9a3b788332db4d51e004b7d4c769e45d8067d7d"
+  },
+  "candidate": {
+    "sourceCommit": "d78ce825e0465e4315a602455aaece2beeff63cf",
+    "manifestSha256": "1dfbab4c0d66e5a6fe66583679fda56ef431c02345063c339253d096024d2212"
+  },
+  "matchedClipboardAfter": {
+    "extra-influencer-routine": "*Lição de casa — Minha rotina*\n\n1) Estudar o vocabulário da manhã, da academia e dos cuidados antes de dormir:\nhttps://student.langy.space/licoes?tab=flashcards&deck=course-practice-extra-influencer-routine-flashcards\n\n2) Ouvir e repetir as frases sobre rotina em inglês:\nhttps://student.langy.space/licoes?tab=shadowing&activity=course-practice-extra-influencer-routine-shadowing\n\n3) Mandar um áudio em inglês para a teacher contando como é sua rotina de manhã, antes da academia e antes de dormir. Termine com duas perguntas",
+    "extra-dev-interviews": "*Lição de casa — Entrevistas para desenvolvedores*\n\n1) Revisar as vinte expressões de entrevista nos flashcards:\nhttps://student.langy.space/licoes?tab=flashcards&deck=dev-interviews-flashcards\n\n2) Ouvir e repetir as seis frases para explicar sua experiência e fazer perguntas:\nhttps://student.langy.space/licoes?tab=shadowing&activity=dev-interviews-shadowing\n\n3) Mandar um áudio em inglês para a teacher apresentando um projeto, sua contribuição e um desafio que resolveu",
+    "extra-dev-support": "*Lição de casa — Seu dever de hoje continua o plantão de suporte*\n\n1) Revise os 20 flashcards da aula:\nhttps://student.langy.space/licoes?tab=flashcards&deck=dev-support-shift-flashcards\n\n2) Ouça e repita as frases para investigar um problema com uma colega:\nhttps://student.langy.space/licoes?tab=shadowing&activity=dev-support-shift-shadowing\n\n3) Me mande um áudio de 30 a 45 segundos em inglês, como se eu fosse assumir seu turno. O que já foi corrigido e testado? O que falta fazer e quem vai cuidar disso?",
+    "extra-dev-one-on-one": "*Lição de casa — Dever de casa · Your one-on-one with your manager*\n\n1) Revise as 20 expressões para conversar sobre seu trabalho e seu desenvolvimento:\nhttps://student.langy.space/licoes?tab=flashcards&deck=extra-dev-one-on-one-flashcards\n\n2) Ouça e repita as frases de uma reunião com sua gestora:\nhttps://student.langy.space/licoes?tab=shadowing&activity=extra-dev-one-on-one-shadowing\n\n3) Me mande um áudio de até 1 minuto em inglês. Conte uma contribuição sua e seu próximo passo. De que apoio você precisa? Quando podemos conversar de novo?"
+  },
+  "destinations": [
+    {
+      "key": "extra-influencer-routine",
+      "id": "course-practice-extra-influencer-routine-flashcards",
+      "url": "https://student.langy.space/licoes?tab=flashcards&deck=course-practice-extra-influencer-routine-flashcards",
+      "updated": "2026-11-30T10:01:21.098984Z",
+      "count": 24,
+      "sample": [
+        {
+          "id": "course-extra-influencer-routine-v1",
+          "word": "wake up"
+        },
+        {
+          "id": "course-extra-influencer-routine-v2",
+          "word": "get out of bed"
+        },
+        {
+          "id": "course-extra-influencer-routine-v3",
+          "word": "open the curtains"
+        }
+      ],
+      "shadowLevel": null,
+      "type": "flashcards",
+      "deleted": false,
+      "tags": ["course-practice85", "extra-influencer-routine", "English · US"],
+      "levels": ["A2", "B1"],
+      "status": "active",
+      "scope": "school",
+      "title": "A2 / B1 Extra · A day in my life · Flashcards",
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=flashcards&deck=course-practice-extra-influencer-routine-flashcards"
+    },
+    {
+      "key": "extra-influencer-routine",
+      "id": "course-practice-extra-influencer-routine-shadowing",
+      "url": "https://student.langy.space/licoes?tab=shadowing&activity=course-practice-extra-influencer-routine-shadowing",
+      "updated": "2026-11-24T19:57:07.674126Z",
+      "count": 24,
+      "sample": [
+        {
+          "text": "What time do you usually wake up?"
+        },
+        {
+          "text": "Around seven. I get out of bed, open the curtains and make my bed"
+        },
+        {
+          "text": "Do you check your phone straight away?"
+        }
+      ],
+      "shadowLevel": "A2",
+      "deleted": false,
+      "title": "A2 / B1 Extra · A day in my life · Shadowing",
+      "type": "shadowing",
+      "scope": "school",
+      "status": "active",
+      "tags": ["course-practice85", "extra-influencer-routine", "English · US"],
+      "levels": ["A2", "B1"],
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=shadowing&activity=course-practice-extra-influencer-routine-shadowing"
+    },
+    {
+      "key": "extra-dev-interviews",
+      "id": "dev-interviews-flashcards",
+      "url": "https://student.langy.space/licoes?tab=flashcards&deck=dev-interviews-flashcards",
+      "updated": "2026-11-30T19:21:27.710109Z",
+      "count": 20,
+      "sample": [
+        {
+          "id": "dev-interviews-word-01",
+          "word": "recruiter"
+        },
+        {
+          "id": "dev-interviews-word-02",
+          "word": "a job description"
+        },
+        {
+          "id": "dev-interviews-word-03",
+          "word": "experience"
+        }
+      ],
+      "shadowLevel": null,
+      "title": "DEV.02 · Your developer job interviews · Flashcards",
+      "deleted": false,
+      "type": "flashcards",
+      "tags": ["dev-track131", "extra-dev-interviews", "DEV.02"],
+      "levels": ["B1", "B2"],
+      "scope": "school",
+      "status": "active",
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=flashcards&deck=dev-interviews-flashcards"
+    },
+    {
+      "key": "extra-dev-interviews",
+      "id": "dev-interviews-shadowing",
+      "url": "https://student.langy.space/licoes?tab=shadowing&activity=dev-interviews-shadowing",
+      "updated": "2026-11-29T08:38:38.820342Z",
+      "count": 6,
+      "sample": [
+        {
+          "text": "Let me give you a specific example."
+        },
+        {
+          "text": "I was responsible for the login form."
+        },
+        {
+          "text": "Could you clarify the expected behavior?"
+        }
+      ],
+      "shadowLevel": "B1",
+      "deleted": false,
+      "scope": "school",
+      "title": "DEV.02 · Your developer job interviews · Shadowing",
+      "levels": ["B1", "B2"],
+      "status": "active",
+      "tags": ["dev-track131", "extra-dev-interviews", "DEV.02"],
+      "type": "shadowing",
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=shadowing&activity=dev-interviews-shadowing"
+    },
+    {
+      "key": "extra-dev-support",
+      "id": "dev-support-shift-flashcards",
+      "url": "https://student.langy.space/licoes?tab=flashcards&deck=dev-support-shift-flashcards",
+      "updated": "2026-11-30T10:01:21.098984Z",
+      "count": 20,
+      "sample": [
+        {
+          "id": "support-card-1",
+          "word": "triage a ticket"
+        },
+        {
+          "id": "support-card-2",
+          "word": "be locked out"
+        },
+        {
+          "id": "support-card-3",
+          "word": "reset a password"
+        }
+      ],
+      "shadowLevel": null,
+      "status": "active",
+      "levels": ["B1", "B2"],
+      "type": "flashcards",
+      "tags": ["dev-track175", "extra-dev-support", "DEV.04"],
+      "deleted": false,
+      "scope": "school",
+      "title": "DEV.04 · A day on support · Flashcards",
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=flashcards&deck=dev-support-shift-flashcards"
+    },
+    {
+      "key": "extra-dev-support",
+      "id": "dev-support-shift-shadowing",
+      "url": "https://student.langy.space/licoes?tab=shadowing&activity=dev-support-shift-shadowing",
+      "updated": "2026-11-29T08:38:41.364014Z",
+      "count": 6,
+      "sample": [
+        {
+          "text": "What did you see after you typed your email?"
+        },
+        {
+          "text": "Can you leave the keyboard open while you scroll?"
+        },
+        {
+          "text": "I can reproduce the issue in Safari on the iPhone"
+        }
+      ],
+      "shadowLevel": "B1",
+      "scope": "school",
+      "title": "DEV.04 · A day on support · Shadowing",
+      "status": "active",
+      "levels": ["B1", "B2"],
+      "type": "shadowing",
+      "tags": ["dev-track175", "extra-dev-support", "DEV.04"],
+      "deleted": false,
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=shadowing&activity=dev-support-shift-shadowing"
+    },
+    {
+      "key": "extra-dev-one-on-one",
+      "id": "extra-dev-one-on-one-flashcards",
+      "url": "https://student.langy.space/licoes?tab=flashcards&deck=extra-dev-one-on-one-flashcards",
+      "updated": "2026-11-30T10:01:21.098984Z",
+      "count": 20,
+      "sample": [
+        {
+          "id": "one-on-one-1",
+          "word": "settle in"
+        },
+        {
+          "id": "one-on-one-2",
+          "word": "a contribution"
+        },
+        {
+          "id": "one-on-one-3",
+          "word": "take ownership"
+        }
+      ],
+      "shadowLevel": null,
+      "title": "DEV.06 · Your one-on-one with your manager · Flashcards",
+      "status": "active",
+      "levels": ["B2", "C1"],
+      "tags": ["dev-track175", "extra-dev-one-on-one", "DEV.06"],
+      "type": "flashcards",
+      "deleted": false,
+      "scope": "school",
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=flashcards&deck=extra-dev-one-on-one-flashcards"
+    },
+    {
+      "key": "extra-dev-one-on-one",
+      "id": "extra-dev-one-on-one-shadowing",
+      "url": "https://student.langy.space/licoes?tab=shadowing&activity=extra-dev-one-on-one-shadowing",
+      "updated": "2026-11-29T08:38:43.250Z",
+      "count": 6,
+      "sample": [
+        {
+          "text": "I’m starting to settle in."
+        },
+        {
+          "text": "One contribution I’m proud of is spotting a gap in our tests."
+        },
+        {
+          "text": "Could you give me a specific example?"
+        }
+      ],
+      "shadowLevel": "B2",
+      "tags": ["dev-track175", "extra-dev-one-on-one", "DEV.06"],
+      "status": "active",
+      "type": "shadowing",
+      "deleted": false,
+      "title": "DEV.06 · Your one-on-one with your manager · Shadowing",
+      "levels": ["B2", "C1"],
+      "scope": "school",
+      "httpStatus": 200,
+      "browserStep": "student authentication",
+      "loginPath": "/login",
+      "retainedPath": "/licoes?tab=shadowing&activity=extra-dev-one-on-one-shadowing"
+    }
+  ],
+  "unassignedPortalPractices": [
+    {
+      "key": "extra-dev-study",
+      "id": "dev-study-flashcards",
+      "httpError": 404
+    },
+    {
+      "key": "extra-dev-study",
+      "id": "dev-study-shadowing",
+      "httpError": 404
+    },
+    {
+      "key": "extra-dev-first-day",
+      "id": "dev-first-day-flashcards",
+      "url": "https://student.langy.space/licoes?tab=flashcards&deck=dev-first-day-flashcards",
+      "updated": "2026-11-30T10:01:21.098984Z",
+      "count": 20,
+      "sample": [
+        {
+          "id": "V.0",
+          "word": "task"
+        },
+        {
+          "id": "V.1",
+          "word": "access"
+        },
+        {
+          "id": "V.2",
+          "word": "blocker"
+        }
+      ],
+      "shadowLevel": null,
+      "tags": [
+        "dev-first-day95",
+        "extra-dev-first-day",
+        "DEV.02",
+        "English · US"
+      ],
+      "type": "flashcards",
+      "status": "active",
+      "title": "DEV.02 · Your first day on the team · Flashcards",
+      "levels": ["B1"],
+      "scope": "school",
+      "deleted": false
+    },
+    {
+      "key": "extra-dev-first-day",
+      "id": "dev-first-day-shadowing",
+      "url": "https://student.langy.space/licoes?tab=shadowing&activity=dev-first-day-shadowing",
+      "updated": "2026-11-25T10:27:10.828605Z",
+      "count": 6,
+      "sample": [
+        {
+          "text": "Could you say that again?"
+        },
+        {
+          "text": "Could you give me access to the repository?"
+        },
+        {
+          "text": "What should happen when the user clicks Sign in?"
+        }
+      ],
+      "shadowLevel": "B1",
+      "deleted": false,
+      "type": "shadowing",
+      "tags": [
+        "dev-first-day95",
+        "extra-dev-first-day",
+        "DEV.02",
+        "English · US"
+      ],
+      "levels": ["B1"],
+      "status": "active",
+      "scope": "school",
+      "title": "DEV.02 · Your first day on the team · Shadowing"
+    },
+    {
+      "key": "extra-dev-change-review",
+      "id": "dev-change-review-flashcards",
+      "httpError": 404
+    },
+    {
+      "key": "extra-dev-change-review",
+      "id": "dev-change-review-shadowing",
+      "httpError": 404
+    }
+  ],
+  "before": [
+    {
+      "key": "extra-dev-study",
+      "id": "homework",
+      "width": 1440,
+      "images": 4,
+      "text": "AFTER CLASS\nFind two short viral videos\nSet YouTube to English. Find two short videos about things you like and bring both links to your next class\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nEscolha dois vídeos curtos com muitas visualizações e falas em inglês sobre algo que você gosta.\n\n3\n\nUse Compartilhar para copiar os links. Leve os dois para a próxima aula.\n\n9:41\nSaved videos\n0:30\n30-second breakfast\n0:24\nMy dog’s morning walk"
+    },
+    {
+      "key": "extra-dev-first-day",
+      "id": "homework",
+      "width": 1440,
+      "images": 2,
+      "text": "AFTER CLASS\nWatch an episode in English\nWatch a full episode of a series you like. Say a few lines the way the characters say them\n1\n\nEscolha uma série de que você já gosta.\n\n2\n\nAssista a um episódio completo com áudio e legendas em inglês.\n\n3\n\nPause e repita algumas falas em voz alta, imitando o ritmo e a entonação dos personagens.\n\nFriends · S1 E1\nThis is Rachel."
+    },
+    {
+      "key": "extra-dev-change-review",
+      "id": "homework",
+      "width": 1440,
+      "images": 2,
+      "text": "AFTER CLASS\nFind a podcast in English\nPick a topic you like. Listen during your routine and share one thing you understood next class\n1\n\nBusque um podcast em inglês sobre algo de que você gosta.\n\n2\n\nOuça pelo menos 10 minutos enquanto caminha ou faz outra tarefa.\n\n3\n\nAnote o nome do podcast e uma ideia que entendeu. Conte na próxima aula.\n\nNow playing\nA walk before work\nEveryday on Foot\n10:12\n18:30"
+    },
+    {
+      "key": "extra-dev-interviews",
+      "id": "homework-review",
+      "width": 1440,
+      "images": 4,
+      "text": "DEV.01 · BUILD YOUR PATH INTO TECH\nHomework review\nShow me the two videos you found. Which one did you like more? Why?\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nEscolha dois vídeos curtos com muitas visualizações e falas em inglês sobre algo que você gosta.\n\n3\n\nUse Compartilhar para copiar os links. Leve os dois para a próxima aula.\n\n9:41\nSaved videos\n0:30\n30-second breakfast\n0:24\nMy dog’s morning walk"
+    },
+    {
+      "key": "extra-dev-support",
+      "id": "homework-review",
+      "width": 1440,
+      "images": 2,
+      "text": "DEV.03 · YOUR FIRST DAY ON THE TEAM\nHomework review\nPick a line you practised. Say it the way the character said it\n1\n\nEscolha uma série de que você já gosta.\n\n2\n\nAssista a um episódio completo com áudio e legendas em inglês.\n\n3\n\nPause e repita algumas falas em voz alta, imitando o ritmo e a entonação dos personagens.\n\nFriends · S1 E1\nThis is Rachel."
+    },
+    {
+      "key": "extra-dev-one-on-one",
+      "id": "homework-review",
+      "width": 1440,
+      "images": 2,
+      "text": "DEV.05 · REVIEWING CHANGES TOGETHER\nHomework review\nWhat podcast did you choose? Tell me one thing you understood\n1\n\nBusque um podcast em inglês sobre algo de que você gosta.\n\n2\n\nOuça pelo menos 10 minutos enquanto caminha ou faz outra tarefa.\n\n3\n\nAnote o nome do podcast e uma ideia que entendeu. Conte na próxima aula.\n\nNow playing\nA walk before work\nEveryday on Foot\n10:12\n18:30"
+    },
+    {
+      "key": "extra-dev-study",
+      "id": "homework",
+      "width": 390,
+      "images": 4,
+      "text": "AFTER CLASS\nFind two short viral videos\nSet YouTube to English. Find two short videos about things you like and bring both links to your next class\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nEscolha dois vídeos curtos com muitas visualizações e falas em inglês sobre algo que você gosta.\n\n3\n\nUse Compartilhar para copiar os links. Leve os dois para a próxima aula.\n\n9:41\nSaved videos\n0:30\n30-second breakfast\n0:24\nMy dog’s morning walk"
+    },
+    {
+      "key": "extra-dev-first-day",
+      "id": "homework",
+      "width": 390,
+      "images": 2,
+      "text": "AFTER CLASS\nWatch an episode in English\nWatch a full episode of a series you like. Say a few lines the way the characters say them\n1\n\nEscolha uma série de que você já gosta.\n\n2\n\nAssista a um episódio completo com áudio e legendas em inglês.\n\n3\n\nPause e repita algumas falas em voz alta, imitando o ritmo e a entonação dos personagens.\n\nFriends · S1 E1\nThis is Rachel."
+    },
+    {
+      "key": "extra-dev-change-review",
+      "id": "homework",
+      "width": 390,
+      "images": 2,
+      "text": "AFTER CLASS\nFind a podcast in English\nPick a topic you like. Listen during your routine and share one thing you understood next class\n1\n\nBusque um podcast em inglês sobre algo de que você gosta.\n\n2\n\nOuça pelo menos 10 minutos enquanto caminha ou faz outra tarefa.\n\n3\n\nAnote o nome do podcast e uma ideia que entendeu. Conte na próxima aula.\n\nNow playing\nA walk before work\nEveryday on Foot\n10:12\n18:30"
+    },
+    {
+      "key": "extra-dev-interviews",
+      "id": "homework-review",
+      "width": 390,
+      "images": 4,
+      "text": "DEV.01 · BUILD YOUR PATH INTO TECH\nHomework review\nShow me the two videos you found. Which one did you like more? Why?\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nEscolha dois vídeos curtos com muitas visualizações e falas em inglês sobre algo que você gosta.\n\n3\n\nUse Compartilhar para copiar os links. Leve os dois para a próxima aula.\n\n9:41\nSaved videos\n0:30\n30-second breakfast\n0:24\nMy dog’s morning walk"
+    },
+    {
+      "key": "extra-dev-support",
+      "id": "homework-review",
+      "width": 390,
+      "images": 2,
+      "text": "DEV.03 · YOUR FIRST DAY ON THE TEAM\nHomework review\nPick a line you practised. Say it the way the character said it\n1\n\nEscolha uma série de que você já gosta.\n\n2\n\nAssista a um episódio completo com áudio e legendas em inglês.\n\n3\n\nPause e repita algumas falas em voz alta, imitando o ritmo e a entonação dos personagens.\n\nFriends · S1 E1\nThis is Rachel."
+    },
+    {
+      "key": "extra-dev-one-on-one",
+      "id": "homework-review",
+      "width": 390,
+      "images": 2,
+      "text": "DEV.05 · REVIEWING CHANGES TOGETHER\nHomework review\nWhat podcast did you choose? Tell me one thing you understood\n1\n\nBusque um podcast em inglês sobre algo de que você gosta.\n\n2\n\nOuça pelo menos 10 minutos enquanto caminha ou faz outra tarefa.\n\n3\n\nAnote o nome do podcast e uma ideia que entendeu. Conte na próxima aula.\n\nNow playing\nA walk before work\nEveryday on Foot\n10:12\n18:30"
+    }
+  ],
+  "after": [
+    {
+      "key": "extra-dev-study",
+      "id": "homework",
+      "width": 1440,
+      "images": 4,
+      "text": "AFTER CLASS\nFind two short coding videos\nSet YouTube to English. Find two short tutorials for your project and bring both links and one tip\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nVeja dois tutoriais curtos e falados em inglês sobre algo que quer criar ou um erro que quer resolver no seu projeto.\n\n3\n\nLeve os dois links para a próxima aula. Prepare uma frase em inglês sobre uma dica que quer testar.\n\n9:41\nSaved videos\n2:30\nBuild a task list\n3:24\nFix a missing task"
+    },
+    {
+      "key": "extra-dev-first-day",
+      "id": "homework",
+      "width": 1440,
+      "images": 2,
+      "text": "AFTER CLASS\nListen to a team at work\nWatch a full workplace episode in English. Practise two lines for your first day on a team\n1\n\nEscolha um episódio de uma série sobre trabalho em equipe. Assista ao episódio inteiro com áudio e legendas em inglês.\n\n2\n\nProcure duas falas de alguém recebendo uma tarefa, dando uma atualização ou pedindo ajuda.\n\n3\n\nPause e imite o ritmo das duas falas. Leve uma delas para usar numa situação de primeiro dia no time.\n\nFirst day on the team\nCan you help me get access?"
+    },
+    {
+      "key": "extra-dev-change-review",
+      "id": "homework",
+      "width": 1440,
+      "images": 2,
+      "text": "AFTER CLASS\nListen to a podcast about code review\nListen in English and bring one idea for giving or replying to feedback on a change\n1\n\nBusque um podcast em inglês sobre revisão de código ou feedback em times de desenvolvimento.\n\n2\n\nOuça pelo menos 10 minutos. Anote o nome do episódio e uma ideia que entendeu.\n\n3\n\nPrepare uma frase em inglês usando essa ideia para responder a um comentário de revisão.\n\nNow playing\nFeedback in code review\nDeveloper Conversations\n10:12\n18:30"
+    },
+    {
+      "key": "extra-dev-interviews",
+      "id": "homework-review",
+      "width": 1440,
+      "images": 4,
+      "text": "DEV.01 · BUILD YOUR PATH INTO TECH\nHomework review\nShow me your two videos. Which tip could help your project?\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nVeja dois tutoriais curtos e falados em inglês sobre algo que quer criar ou um erro que quer resolver no seu projeto.\n\n3\n\nLeve os dois links para a próxima aula. Prepare uma frase em inglês sobre uma dica que quer testar.\n\n9:41\nSaved videos\n2:30\nBuild a task list\n3:24\nFix a missing task"
+    },
+    {
+      "key": "extra-dev-support",
+      "id": "homework-review",
+      "width": 1440,
+      "images": 2,
+      "text": "DEV.03 · YOUR FIRST DAY ON THE TEAM\nHomework review\nSay one line you practised. How could you use it on your first day?\n1\n\nEscolha um episódio de uma série sobre trabalho em equipe. Assista ao episódio inteiro com áudio e legendas em inglês.\n\n2\n\nProcure duas falas de alguém recebendo uma tarefa, dando uma atualização ou pedindo ajuda.\n\n3\n\nPause e imite o ritmo das duas falas. Leve uma delas para usar numa situação de primeiro dia no time.\n\nFirst day on the team\nCan you help me get access?"
+    },
+    {
+      "key": "extra-dev-one-on-one",
+      "id": "homework-review",
+      "width": 1440,
+      "images": 2,
+      "text": "DEV.05 · REVIEWING CHANGES TOGETHER\nHomework review\nShare one idea from the podcast. How would you use it to reply to a reviewer?\n1\n\nBusque um podcast em inglês sobre revisão de código ou feedback em times de desenvolvimento.\n\n2\n\nOuça pelo menos 10 minutos. Anote o nome do episódio e uma ideia que entendeu.\n\n3\n\nPrepare uma frase em inglês usando essa ideia para responder a um comentário de revisão.\n\nNow playing\nFeedback in code review\nDeveloper Conversations\n10:12\n18:30"
+    },
+    {
+      "key": "extra-dev-study",
+      "id": "homework",
+      "width": 390,
+      "images": 4,
+      "text": "AFTER CLASS\nFind two short coding videos\nSet YouTube to English. Find two short tutorials for your project and bring both links and one tip\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nVeja dois tutoriais curtos e falados em inglês sobre algo que quer criar ou um erro que quer resolver no seu projeto.\n\n3\n\nLeve os dois links para a próxima aula. Prepare uma frase em inglês sobre uma dica que quer testar.\n\n9:41\nSaved videos\n2:30\nBuild a task list\n3:24\nFix a missing task"
+    },
+    {
+      "key": "extra-dev-first-day",
+      "id": "homework",
+      "width": 390,
+      "images": 2,
+      "text": "AFTER CLASS\nListen to a team at work\nWatch a full workplace episode in English. Practise two lines for your first day on a team\n1\n\nEscolha um episódio de uma série sobre trabalho em equipe. Assista ao episódio inteiro com áudio e legendas em inglês.\n\n2\n\nProcure duas falas de alguém recebendo uma tarefa, dando uma atualização ou pedindo ajuda.\n\n3\n\nPause e imite o ritmo das duas falas. Leve uma delas para usar numa situação de primeiro dia no time.\n\nFirst day on the team\nCan you help me get access?"
+    },
+    {
+      "key": "extra-dev-change-review",
+      "id": "homework",
+      "width": 390,
+      "images": 2,
+      "text": "AFTER CLASS\nListen to a podcast about code review\nListen in English and bring one idea for giving or replying to feedback on a change\n1\n\nBusque um podcast em inglês sobre revisão de código ou feedback em times de desenvolvimento.\n\n2\n\nOuça pelo menos 10 minutos. Anote o nome do episódio e uma ideia que entendeu.\n\n3\n\nPrepare uma frase em inglês usando essa ideia para responder a um comentário de revisão.\n\nNow playing\nFeedback in code review\nDeveloper Conversations\n10:12\n18:30"
+    },
+    {
+      "key": "extra-dev-interviews",
+      "id": "homework-review",
+      "width": 390,
+      "images": 4,
+      "text": "DEV.01 · BUILD YOUR PATH INTO TECH\nHomework review\nShow me your two videos. Which tip could help your project?\n1\n\nNo YouTube, abra Configurações. Em Idiomas, selecione English como idioma do app.\n\n2\n\nVeja dois tutoriais curtos e falados em inglês sobre algo que quer criar ou um erro que quer resolver no seu projeto.\n\n3\n\nLeve os dois links para a próxima aula. Prepare uma frase em inglês sobre uma dica que quer testar.\n\n9:41\nSaved videos\n2:30\nBuild a task list\n3:24\nFix a missing task"
+    },
+    {
+      "key": "extra-dev-support",
+      "id": "homework-review",
+      "width": 390,
+      "images": 2,
+      "text": "DEV.03 · YOUR FIRST DAY ON THE TEAM\nHomework review\nSay one line you practised. How could you use it on your first day?\n1\n\nEscolha um episódio de uma série sobre trabalho em equipe. Assista ao episódio inteiro com áudio e legendas em inglês.\n\n2\n\nProcure duas falas de alguém recebendo uma tarefa, dando uma atualização ou pedindo ajuda.\n\n3\n\nPause e imite o ritmo das duas falas. Leve uma delas para usar numa situação de primeiro dia no time.\n\nFirst day on the team\nCan you help me get access?"
+    },
+    {
+      "key": "extra-dev-one-on-one",
+      "id": "homework-review",
+      "width": 390,
+      "images": 2,
+      "text": "DEV.05 · REVIEWING CHANGES TOGETHER\nHomework review\nShare one idea from the podcast. How would you use it to reply to a reviewer?\n1\n\nBusque um podcast em inglês sobre revisão de código ou feedback em times de desenvolvimento.\n\n2\n\nOuça pelo menos 10 minutos. Anote o nome do episódio e uma ideia que entendeu.\n\n3\n\nPrepare uma frase em inglês usando essa ideia para responder a um comentário de revisão.\n\nNow playing\nFeedback in code review\nDeveloper Conversations\n10:12\n18:30"
+    }
+  ]
+}

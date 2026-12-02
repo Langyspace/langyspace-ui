@@ -33,3 +33,17 @@ O vínculo era explícito no mapa `exposureMissions`. A configuração apontava 
 - As próprias missões são a fonte única dos passos e da retomada. As prévias compartilham os formatos publicados e recebem exemplos do tema da extra. Os exemplos ilustrados são modelos para a estudante procurar seu próprio conteúdo.
 - `HomeworkReview.test.tsx` exige o tema e a entrega esperados na missão, o exemplo correto na tela, a alternância e o vínculo no segundo slide da aula seguinte. `HomeworkMessage.test.ts` fixa os dois IDs e assunto da cópia para cada extra de Portal e valida as restrições de ambiente.
 - Os oito registros consultados em produção são escolares, ativos, sem exclusão e têm a tag da própria aula. A rota do Portal resolve os IDs pelo índice autorizado do aluno. As atividades exigem nível e trilha, atribuição da escola ou histórico conforme a política do Portal.
+
+## Resultado da validação e integração
+
+As quatro cópias foram acionadas no navegador. Os oito destinos responderam HTTP 200 e abriram o login em sessão anônima, mantendo a rota e o ID no estado da navegação. O conteúdo vinculado foi conferido pelos registros ativos de produção. A abertura do exercício após autenticação de uma aluna elegível segue pendente.
+
+Os quatro IDs preparados das missões DEV.01 e DEV.05 retornaram 404 no banco de produção. O par legado da DEV.03 existe de forma independente e ainda usa o rótulo DEV.02 no Portal. Esses dois registros têm título e conteúdo de primeiro dia e ficam fora da atribuição da missão. Nenhum dado escolar foi alterado.
+
+A revisão humana precisa avaliar as três missões e as três retomadas em 1440 × 1000 e 390 × 844. Os testes focados de revisão e texto copiado passam com 28 casos. O candidato publicado no PR é da UI Library. O artefato Teacher continua no commit de produção registrado acima.
+
+A integração do Teacher deve recompor o artefato neutro a partir das revisões aprovadas da UI junto às demais correções de materiais. As mudanças deste lote pertencem às missões e exemplos compartilhados. As frentes de áudio, ilustração e layout podem usar o mesmo catálogo e manifesto de publicação, portanto o PR do Teacher precisa preservar a versão integrada e registrar o novo manifesto. A primeira condição para avançar é o aceite explícito do PR visual.
+
+O build de evidência usou o commit de fonte `d78ce825e0465e4315a602455aaece2beeff63cf`, com fonte limpa e manifesto neutro SHA-256 `1dfbab4c0d66e5a6fe66583679fda56ef431c02345063c339253d096024d2212`. Os pares de imagens usam esse build e o artefato do Teacher em produção.
+
+O [registro de evidência](../../../.github/evidence/developer-homework-alignment/verification.json) guarda as instruções renderizadas, os quatro textos copiados antes e depois e os campos conferidos no Portal. Os 12 pares de imagens estão na mesma pasta. O segundo commit reúne documentação e evidência, com as fontes renderizadas idênticas às do candidato.
