@@ -53,6 +53,7 @@ export function VocabularyGrid({
   const captionId = useId()
   const sharedExample =
     examplePlacement === 'footer' && interaction === 'reveal'
+  const fitReservedCaptions = reserveCaptionSpace && interaction === 'reveal'
   const selectedExample = sharedExample
     ? items.find(
         (item) =>
@@ -79,7 +80,9 @@ export function VocabularyGrid({
       <Styled.Vocabulary
         {...props}
         data-slide-native-scroll={
-          layout === 'cards' && items.some((item) => item.imageUrl)
+          !fitReservedCaptions &&
+          layout === 'cards' &&
+          items.some((item) => item.imageUrl)
             ? 'true'
             : undefined
         }
@@ -95,8 +98,7 @@ export function VocabularyGrid({
             Boolean(item.imageUrl) &&
             item.visual === undefined &&
             item.symbol === undefined
-          const reserveCaption =
-            separateCaption && reserveCaptionSpace && interaction === 'reveal'
+          const reserveCaption = separateCaption && fitReservedCaptions
           const Artwork = separateCaption ? Styled.Artwork : Fragment
           const artworkProps = separateCaption
             ? {

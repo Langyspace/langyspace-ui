@@ -75,7 +75,9 @@ export const RevealCountryCaptions: Story = {
     }
 
     await expect(pictures).toHaveLength(6)
+    const grid = pictures[0]!.closest('button')!.parentElement!
     const before = await positions()
+    await expect(grid.scrollHeight).toBe(grid.clientHeight)
     await expect(example).not.toBeVisible()
     await userEvent.click(
       words.getByRole('button', { name: 'Hint: first letter' }),
@@ -88,6 +90,7 @@ export const RevealCountryCaptions: Story = {
     await userEvent.click(words.getByRole('button', { name: 'Show all words' }))
     await expect(example).toBeVisible()
     await expect(await positions()).toEqual(before)
+    await expect(grid.scrollHeight).toBe(grid.clientHeight)
     await userEvent.click(
       words.getByRole('button', { name: 'Reset vocabulary' }),
     )

@@ -148,10 +148,18 @@ export const Word = styled(Pressable)<{
         /* The hint shares the full caption's space below the artwork. */
         > :nth-child(n + 2) {
           grid-area: 2 / 1;
+          padding-block: ${theme.spacing[1]};
         }
 
         > [inert] {
           visibility: hidden;
+        }
+
+        @container (max-width: ${theme.breakpoints.sm}) {
+          [data-slide-fit] & > :first-child {
+            /* Leave room for three captions, the heading and the controls on short phones. */
+            max-height: max(${theme.spacing[16]}, calc((100cqh - 25rem) / 3));
+          }
         }
       }
     `}
