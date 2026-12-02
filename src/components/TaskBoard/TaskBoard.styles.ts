@@ -1,6 +1,9 @@
-import { styled } from 'styled-components'
+import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
+
+const columnMinHeight = `calc(${theme.spacing[24]} * 2)`
+const compactLaptopWidth = '16rem'
 
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-task-board',
@@ -21,18 +24,61 @@ export const Columns = styled.div<{ $count: number }>`
   @container (max-width: ${theme.breakpoints.xs}) {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  ${(p) =>
+    (p.$count === 2 || p.$count === 3) &&
+    css`
+      [data-device-frame='laptop'] & {
+        grid-template-columns: repeat(${p.$count}, minmax(0, 1fr));
+        gap: clamp(${theme.spacing[1]}, 3cqw, ${theme.spacing[3]});
+        > ${Column} {
+          min-height: min(${columnMinHeight}, 50cqw);
+          gap: clamp(${theme.spacing[1]}, 3cqw, ${theme.spacing[3]});
+          padding: clamp(${theme.spacing[2]}, 3cqw, ${theme.spacing[3]});
+        }
+        ${Heading} {
+          overflow-wrap: anywhere;
+        }
+        ${Card} {
+          padding: clamp(${theme.spacing[1]}, 3cqw, ${theme.spacing[3]});
+          gap: clamp(${theme.spacing[1]}, 4cqw, ${theme.spacing[4]});
+        }
+        ${
+          p.$count === 3 &&
+          css`
+            @container (max-width: ${theme.breakpoints.xs}) {
+              > ${Column}, ${Card} {
+                padding: clamp(${theme.spacing[1]}, 2cqw, ${theme.spacing[2]});
+              }
+              ${Heading}, ${Title} {
+                font-size: clamp(
+                  ${theme.typography.fontSize.xs},
+                  4cqw,
+                  ${theme.typography.fontSize.sm}
+                );
+              }
+            }
+            @container (max-width: ${compactLaptopWidth}) {
+              > ${Column}, ${Card} {
+                padding-inline: calc(${theme.spacing[1]} / 2);
+              }
+            }
+          `
+        }
+      }
+    `}
 `
 export const Column = styled.section`
   display: flex;
   flex-direction: column;
   gap: ${theme.spacing[3]};
   min-width: 0;
-  min-height: calc(${theme.spacing[24]} * 2);
+  min-height: ${columnMinHeight};
   padding: ${theme.spacing[3]};
   border: 1px solid ${(p) => resolveSlideTheme(p).border};
   border-radius: ${theme.radius.lg};
   background: ${(p) => resolveSlideTheme(p).surface};
-  @container (max-width: 16rem) {
+  @container (max-width: ${compactLaptopWidth}) {
     [data-device-frame='laptop'] & {
       min-height: auto;
       gap: ${theme.spacing[1]};
@@ -63,7 +109,7 @@ export const Card = styled.li`
   border: 1px solid ${(p) => resolveSlideTheme(p).border};
   border-radius: ${theme.radius.md};
   background: ${(p) => resolveSlideTheme(p).canvas};
-  @container (max-width: 16rem) {
+  @container (max-width: ${compactLaptopWidth}) {
     [data-device-frame='laptop'] & {
       padding: ${theme.spacing[1]};
       gap: ${theme.spacing[1]};

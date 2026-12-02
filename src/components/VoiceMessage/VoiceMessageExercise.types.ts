@@ -69,8 +69,8 @@ export interface VoiceMessageExerciseProps extends Omit<
   additionalAudios?: readonly VoiceMessageAudio[]
   /** Pause when leaving a slide, without losing its transcript/listening history. */
   active?: boolean
-  /** Equal tracks centre a phone beside comprehension; fluid preserves legacy layouts. */
-  layout?: 'fluid' | 'balanced'
+  /** Balanced uses equal tracks. Side-by-side keeps both equal tracks in narrow containers. */
+  layout?: 'fluid' | 'balanced' | 'side-by-side'
   /** Override vertical alignment without changing the layout's track widths. */
   columnAlignment?: 'start' | 'center' | 'stretch'
   questions: readonly VoiceMessageQuestion[]

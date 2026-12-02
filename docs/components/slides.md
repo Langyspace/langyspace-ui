@@ -19,6 +19,9 @@ within their shared row. The default remains `start` for existing lessons. Use t
 centered pairing for a device/board beside a shorter live conversation; this does
 not move the slide heading or change its width.
 
+When a fitted slide uses tabs to switch between its reference and task, the
+shared selector is centered above the active panel.
+
 ## SlideDeck
 
 Sequence of `{ id, label, content }` pages. Give its parent an explicit available height. In default pages mode, each page occupies that viewport and SlidePageFit measures and fits its complete content. The shared controller owns wheel, touch and keyboard navigation; CSS snapping and nested reading scroll do not compete with it. Pages remain mounted to preserve exercise state. Explicit continuous mode keeps native scrolling and natural content height.

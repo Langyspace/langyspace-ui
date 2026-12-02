@@ -3,6 +3,7 @@ import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { Pressable } from '../Pressable'
+import type { VoiceMessageExerciseProps } from './VoiceMessageExercise.types'
 
 const recipe = (props: Parameters<typeof resolveTheme>[0]) =>
   resolveTheme(props).voiceMessage ?? theme.voiceMessage
@@ -31,12 +32,12 @@ export const Root = styled.section.withConfig({
 `
 
 export const Layout = styled.div<{
-  $balanced?: boolean
+  $layout: NonNullable<VoiceMessageExerciseProps['layout']>
   $alignment?: 'start' | 'center' | 'stretch'
 }>`
   display: grid;
-  grid-template-columns: ${(p) => (p.$balanced ? 'repeat(2, minmax(0, 1fr))' : `minmax(0, ${recipe(p).phoneWidth}) minmax(0, 1fr)`)};
-  align-items: ${(p) => p.$alignment ?? (p.$balanced ? 'center' : 'start')};
+  grid-template-columns: ${(p) => (p.$layout === 'fluid' ? `minmax(0, ${recipe(p).phoneWidth}) minmax(0, 1fr)` : 'repeat(2, minmax(0, 1fr))')};
+  align-items: ${(p) => p.$alignment ?? (p.$layout === 'fluid' ? 'start' : 'center')};
   gap: ${theme.spacing[8]};
   width: min(100%, ${(p) => recipe(p).contentWidth});
   margin-inline: auto;
@@ -50,8 +51,40 @@ export const Layout = styled.div<{
     `}
 
   @container (max-width: ${theme.breakpoints.sm}) {
-    grid-template-columns: minmax(0, 1fr);
-    gap: ${theme.spacing[6]};
+    ${(p) =>
+      p.$layout === 'side-by-side'
+        ? css`
+            gap: ${theme.spacing[2]};
+            > ${Side} {
+              container-type: inline-size;
+            }
+            > ${Phone} {
+              ${StatusBar}, ${Conversation}, ${Bubble}, ${Composer}, ${MessagePlaceholder} {
+                padding-inline: ${theme.spacing[1]};
+              }
+              ${StatusBar} {
+                white-space: nowrap;
+              }
+              ${Bubble}, ${VideoPreview} {
+                width: 100%;
+              }
+              ${Contact} {
+                padding: ${theme.spacing[1]};
+              }
+              ${Conversation} {
+                gap: ${theme.spacing[1]};
+                padding-block: ${theme.spacing[1]};
+              }
+              ${Composer} {
+                gap: ${theme.spacing[1]};
+                padding-block: ${theme.spacing[1]} ${theme.spacing[3]};
+              }
+            }
+          `
+        : css`
+            grid-template-columns: minmax(0, 1fr);
+            gap: ${theme.spacing[6]};
+          `}
   }
   ${compactQuestionPanels}
 `

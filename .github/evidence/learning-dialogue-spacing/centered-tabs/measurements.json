@@ -1,0 +1,118 @@
+{
+  "before": [
+    {
+      "label": "login",
+      "width": 320,
+      "state": "reference",
+      "name": "Activity",
+      "offset": -42.48
+    },
+    {
+      "label": "login",
+      "width": 320,
+      "state": "task",
+      "name": "Questions",
+      "offset": -42.97
+    },
+    {
+      "label": "login",
+      "width": 390,
+      "state": "reference",
+      "name": "Activity",
+      "offset": -77.48
+    },
+    {
+      "label": "login",
+      "width": 390,
+      "state": "task",
+      "name": "Questions",
+      "offset": -77.97
+    },
+    {
+      "label": "study",
+      "width": 390,
+      "state": "reference",
+      "name": "Audio",
+      "offset": -83.76
+    },
+    {
+      "label": "study",
+      "width": 390,
+      "state": "task",
+      "name": "Questions",
+      "offset": -60
+    },
+    {
+      "label": "shop",
+      "width": 390,
+      "state": "reference",
+      "name": "Shop",
+      "offset": -76.05
+    },
+    {
+      "label": "shop",
+      "width": 390,
+      "state": "task",
+      "name": "Conversation",
+      "offset": -74.75
+    }
+  ],
+  "after": [
+    {
+      "label": "login",
+      "width": 320,
+      "state": "reference",
+      "name": "Activity",
+      "offset": 0
+    },
+    {
+      "label": "login",
+      "width": 320,
+      "state": "task",
+      "name": "Questions",
+      "offset": 0
+    },
+    {
+      "label": "login",
+      "width": 390,
+      "state": "reference",
+      "name": "Activity",
+      "offset": 0
+    },
+    {
+      "label": "login",
+      "width": 390,
+      "state": "task",
+      "name": "Questions",
+      "offset": 0
+    },
+    {
+      "label": "study",
+      "width": 390,
+      "state": "reference",
+      "name": "Audio",
+      "offset": 0
+    },
+    {
+      "label": "study",
+      "width": 390,
+      "state": "task",
+      "name": "Questions",
+      "offset": -0.01
+    },
+    {
+      "label": "shop",
+      "width": 390,
+      "state": "reference",
+      "name": "Shop",
+      "offset": -0.01
+    },
+    {
+      "label": "shop",
+      "width": 390,
+      "state": "task",
+      "name": "Conversation",
+      "offset": 0
+    }
+  ]
+}
