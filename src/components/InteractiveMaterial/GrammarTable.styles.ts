@@ -64,6 +64,10 @@ export const Table = styled.table<{
       color: ${(p) => Common.recipe(p).canvas};
     }
   }
+  [data-verb] {
+    /* Keep whole words in the column's minimum width inside a slide. */
+    overflow-wrap: break-word;
+  }
   td[data-verb],
   td strong {
     font-weight: 700;

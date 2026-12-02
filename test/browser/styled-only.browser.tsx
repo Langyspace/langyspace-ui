@@ -14,9 +14,11 @@ import * as Composition from './styled-only.styles'
 import { WeekView } from '../../src/components/Calendar/WeekView'
 import { LearningDialogue } from '../../src/components/Exercise/LearningDialogue'
 import { Speech } from '../../src/components/Exercise/LearningDialogue.styles'
+import { GrammarTable } from '../../src/components/InteractiveMaterial/GrammarTable'
 import { SlidePage } from '../../src/components/Slide/SlidePage'
 import { VoiceMessageExercise } from '../../src/components/VoiceMessage/VoiceMessageExercise'
 import { MaterialTheme } from '../../stories/materials/shared/MaterialTheme'
+import { FontStyles } from '../../stories/materials/Standalone/Standalone.styles'
 import { ExercisePanel } from '../../src/components/Exercise/ExercisePanel'
 import { TaskBoard } from '../../src/components/TaskBoard/TaskBoard'
 import { modalScrollLockAttribute } from '../../src/internal/ModalLayer/stack'
@@ -573,6 +575,59 @@ it('keeps paired listening and questions visible in a narrow material', async ()
   )
   expect(panel).toBeVisible()
   expect(panel.scrollWidth).toBeLessThanOrEqual(panel.clientWidth + 1)
+})
+
+it('keeps the verb column readable in a narrow slide', async () => {
+  render(
+    <MaterialTheme>
+      <FontStyles />
+      <Composition.DialogueColumn $stretched={false} data-slide-fit="">
+        <SlidePage title="Use am, is and are">
+          <GrammarTable
+            title="Forms of be"
+            captionVisibility="screen-reader"
+            columns={{
+              subject: 'Subject',
+              verb: 'Be',
+              example: 'Example · full → short',
+            }}
+            rows={[
+              {
+                id: 'i',
+                subject: 'I',
+                verb: 'am',
+                example: 'I am Ana → I’m Ana',
+              },
+              {
+                id: 'she',
+                subject: 'He / she / it',
+                verb: 'is',
+                example: 'She is happy → She’s happy',
+              },
+              {
+                id: 'they',
+                subject: 'You / we / they',
+                verb: 'are',
+                example: 'They are from Brazil → They’re from Brazil',
+              },
+            ]}
+          />
+        </SlidePage>
+      </Composition.DialogueColumn>
+    </MaterialTheme>,
+  )
+
+  await document.fonts.ready
+  for (const word of ['Be', 'am', 'is', 'are']) {
+    const text = document.createRange()
+    text.selectNodeContents(screen.getByText(word, { exact: true }))
+    expect(text.getClientRects(), word).toHaveLength(1)
+  }
+
+  const tableWrapper = screen.getByRole('table', {
+    name: 'Forms of be',
+  }).parentElement!
+  expect(tableWrapper.scrollWidth).toBe(tableWrapper.clientWidth)
 })
 
 it('renders the shared SlidePage question heading in the material accent', () => {

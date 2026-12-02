@@ -33,7 +33,9 @@ export function GrammarTable({
             <tr>
               <th scope="col">{columns.subject}</th>
               {columns.verb && layout === 'columns' ? (
-                <th scope="col">{columns.verb}</th>
+                <th scope="col" data-verb="true">
+                  {columns.verb}
+                </th>
               ) : null}
               <th scope="col">{columns.example}</th>
             </tr>
