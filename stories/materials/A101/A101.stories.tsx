@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect, userEvent, within } from 'storybook/test'
+import { expect, userEvent, waitFor, within } from 'storybook/test'
 import fluentLicense from './assets/FLUENT-EMOJI-LICENSE.txt?raw'
 import flagsLicense from './assets/FLAG-ICONS-LICENSE.txt?raw'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
@@ -48,10 +48,65 @@ export const UndoGreeting: Story = {
     )
     await userEvent.click(slide.getByRole('button', { name: 'Hide last word' }))
     await expect(slide.getByText('Good night!')).toBeVisible()
-    await expect(slide.queryByText('Nice to meet you!')).toBeNull()
+    await expect(slide.getByText('Nice to meet you!')).not.toBeVisible()
   },
 }
 export const Countries: Story = { args: { initialPageId: 's1' } }
+export const RevealCountryCaptions: Story = {
+  ...Countries,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  tags: ['visual-review'],
+  play: async ({ canvasElement }) => {
+    const slide = canvasElement.querySelector<HTMLElement>(
+      '[data-slide-id="s1"]',
+    )!
+    const words = within(slide)
+    const pictures = [
+      ...slide.querySelectorAll<HTMLImageElement>('button[aria-expanded] img'),
+    ]
+    const example = words.getByText('I’m from the United States')
+    await Promise.all(pictures.map((picture) => picture.decode()))
+    await slide.ownerDocument.fonts.ready
+    const positions = async () => {
+      await new Promise((resolve) =>
+        requestAnimationFrame(() => requestAnimationFrame(resolve)),
+      )
+      return pictures.map((picture) => picture.getBoundingClientRect().toJSON())
+    }
+
+    await expect(pictures).toHaveLength(6)
+    const grid = pictures[0]!.closest('button')!.parentElement!
+    const before = await positions()
+    await expect(grid.scrollHeight).toBe(grid.clientHeight)
+    await expect(example).not.toBeVisible()
+    await userEvent.click(
+      words.getByRole('button', { name: 'Hint: first letter' }),
+    )
+    await expect(example).not.toBeVisible()
+    await expect(await positions()).toEqual(before)
+    await userEvent.click(pictures[0]!)
+    await expect(words.getByText('I’m from Brazil')).toBeVisible()
+    await expect(await positions()).toEqual(before)
+    await expect(
+      words.queryByRole('button', { name: 'Show all words' }),
+    ).toBeNull()
+    for (const card of words.getAllByRole('button', { expanded: false })) {
+      await userEvent.click(card)
+    }
+    await expect(example).toBeVisible()
+    const examplePicture = example.closest('button')!.querySelector('img')!
+    await expect(
+      example.parentElement!.getBoundingClientRect().top,
+    ).toBeLessThan(examplePicture.getBoundingClientRect().bottom)
+    await expect(await positions()).toEqual(before)
+    await expect(grid.scrollHeight).toBe(grid.clientHeight)
+    await userEvent.click(
+      words.getByRole('button', { name: 'Reset vocabulary' }),
+    )
+    await expect(example).not.toBeVisible()
+    await expect(await positions()).toEqual(before)
+  },
+}
 export const Feelings: Story = { args: { initialPageId: 's4' } }
 export const FeelingsWarmup: Story = {
   args: { initialPageId: 's_visual1' },
@@ -91,6 +146,29 @@ export const WarmUpWithAnswerSounds: Story = {
   tags: ['visual-review', 'audio-review'],
 }
 export const Dialogue: Story = { args: { initialPageId: 's6' } }
+export const DialogueInProgress: Story = {
+  ...Dialogue,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  tags: ['visual-review'],
+  play: async ({ canvasElement }) => {
+    const slide = within(
+      canvasElement.querySelector<HTMLElement>('[data-current="true"]')!,
+    )
+    await userEvent.click(
+      slide.getByRole('button', {
+        name: /^Good morning! What's your name\?$/,
+      }),
+    )
+    await waitFor(() =>
+      expect(slide.getByText('Bom dia! Qual é seu nome?')).toBeVisible(),
+    )
+  },
+}
+export const PresentBe: Story = {
+  args: { initialPageId: 's_be169' },
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  tags: ['visual-review'],
+}
 export const Listening: Story = {
   args: { initialPageId: 's9', learnerName: 'Carla' },
 }

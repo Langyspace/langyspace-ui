@@ -1,0 +1,1673 @@
+[
+  {
+    "lesson": "a1-01",
+    "id": "s1",
+    "width": 390,
+    "height": 844,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 800,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 800,
+      "client": 800,
+      "text": "VOCABULARY\nName the pictures\nSay each word or expression in English, then click a picture to check a"
+    },
+    "fit": {
+      "x": 0,
+      "y": 56,
+      "w": 390,
+      "h": 744,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 744,
+      "client": 744,
+      "text": "VOCABULARY\nName the pictures\nSay each word or expression in English, then click a picture to check a"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "title": {
+      "x": 16,
+      "y": 130,
+      "w": 358,
+      "h": 25.3,
+      "lh": "25.3px",
+      "font": "22px",
+      "scroll": 26,
+      "client": 25,
+      "text": "Name the pictures"
+    },
+    "instruction": {
+      "x": 16,
+      "y": 159,
+      "w": 358,
+      "h": 39.2,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "Say each word or expression in English, then click a picture to check and listen"
+    },
+    "grid": {
+      "x": 16,
+      "y": 219,
+      "w": 358,
+      "h": 464,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 601,
+      "client": 464,
+      "text": "Brazil\nI’m from Brazil\nBrasil\nSouth Korea\nI’m from South Korea\nCoreia do Sul\nthe United States\nI’m f"
+    },
+    "cards": [
+      [
+        {
+          "x": 20,
+          "y": 223,
+          "w": 169,
+          "h": 183.4,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "Brazil\nI’m from Brazil\nBrasil"
+        },
+        {
+          "x": 20,
+          "y": 335,
+          "w": 169,
+          "h": 70.8,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "Brazil\nI’m from Brazil\nBrasil"
+        }
+      ],
+      [
+        {
+          "x": 201,
+          "y": 223,
+          "w": 169,
+          "h": 183.4,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "South Korea\nI’m from South Korea\nCoreia do Sul"
+        },
+        {
+          "x": 201,
+          "y": 335,
+          "w": 169,
+          "h": 70.8,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "South Korea\nI’m from South Korea\nCoreia do Sul"
+        }
+      ],
+      [
+        {
+          "x": 20,
+          "y": 418,
+          "w": 169,
+          "h": 202.3,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 202,
+          "client": 202,
+          "text": "the United States\nI’m from the United States\nEstados Unidos"
+        },
+        {
+          "x": 20,
+          "y": 531,
+          "w": 169,
+          "h": 89.7,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 90,
+          "client": 90,
+          "text": "the United States\nI’m from the United States\nEstados Unidos"
+        }
+      ],
+      [
+        {
+          "x": 201,
+          "y": 418,
+          "w": 169,
+          "h": 183.4,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "Japan\nI’m from Japan\nJapão"
+        },
+        {
+          "x": 201,
+          "y": 531,
+          "w": 169,
+          "h": 70.8,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "Japan\nI’m from Japan\nJapão"
+        }
+      ],
+      [
+        {
+          "x": 20,
+          "y": 632,
+          "w": 169,
+          "h": 183.4,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "Germany\nI’m from Germany\nAlemanha"
+        },
+        {
+          "x": 20,
+          "y": 745,
+          "w": 169,
+          "h": 70.8,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "Germany\nI’m from Germany\nAlemanha"
+        }
+      ],
+      [
+        {
+          "x": 201,
+          "y": 632,
+          "w": 169,
+          "h": 183.4,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "France\nI’m from France\nFrança"
+        },
+        {
+          "x": 201,
+          "y": 745,
+          "w": 169,
+          "h": 70.8,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "France\nI’m from France\nFrança"
+        }
+      ]
+    ],
+    "bubbles": []
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s1",
+    "width": 390,
+    "height": 564,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 520,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 520,
+      "client": 520,
+      "text": "VOCABULARY\nName the pictures\nSay each word or expression in English, then click a picture to check a"
+    },
+    "fit": {
+      "x": 6,
+      "y": 56,
+      "w": 377.8,
+      "h": 464.5,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 479,
+      "client": 479,
+      "text": "VOCABULARY\nName the pictures\nSay each word or expression in English, then click a picture to check a"
+    },
+    "transform": "matrix(0.968685, 0, 0, 0.968685, 0, 0)",
+    "title": {
+      "x": 22,
+      "y": 80,
+      "w": 346.8,
+      "h": 29,
+      "lh": "29.9px",
+      "font": "26px",
+      "scroll": 31,
+      "client": 30,
+      "text": "Name the pictures"
+    },
+    "instruction": {
+      "x": 22,
+      "y": 113,
+      "w": 346.8,
+      "h": 38,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "Say each word or expression in English, then click a picture to check and listen"
+    },
+    "grid": {
+      "x": 22,
+      "y": 166,
+      "w": 346.8,
+      "h": 292.1,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 601,
+      "client": 302,
+      "text": "Brazil\nI’m from Brazil\nBrasil\nSouth Korea\nI’m from South Korea\nCoreia do Sul\nthe United States\nI’m f"
+    },
+    "cards": [
+      [
+        {
+          "x": 25,
+          "y": 170,
+          "w": 163.7,
+          "h": 177.7,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "Brazil\nI’m from Brazil\nBrasil"
+        },
+        {
+          "x": 25,
+          "y": 279,
+          "w": 163.7,
+          "h": 68.5,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "Brazil\nI’m from Brazil\nBrasil"
+        }
+      ],
+      [
+        {
+          "x": 201,
+          "y": 170,
+          "w": 163.7,
+          "h": 177.7,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "South Korea\nI’m from South Korea\nCoreia do Sul"
+        },
+        {
+          "x": 201,
+          "y": 279,
+          "w": 163.7,
+          "h": 68.5,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "South Korea\nI’m from South Korea\nCoreia do Sul"
+        }
+      ],
+      [
+        {
+          "x": 25,
+          "y": 359,
+          "w": 163.7,
+          "h": 196,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 202,
+          "client": 202,
+          "text": "the United States\nI’m from the United States\nEstados Unidos"
+        },
+        {
+          "x": 25,
+          "y": 469,
+          "w": 163.7,
+          "h": 86.8,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 90,
+          "client": 90,
+          "text": "the United States\nI’m from the United States\nEstados Unidos"
+        }
+      ],
+      [
+        {
+          "x": 201,
+          "y": 359,
+          "w": 163.7,
+          "h": 177.7,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "Japan\nI’m from Japan\nJapão"
+        },
+        {
+          "x": 201,
+          "y": 469,
+          "w": 163.7,
+          "h": 68.5,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "Japan\nI’m from Japan\nJapão"
+        }
+      ],
+      [
+        {
+          "x": 25,
+          "y": 567,
+          "w": 163.7,
+          "h": 177.7,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "Germany\nI’m from Germany\nAlemanha"
+        },
+        {
+          "x": 25,
+          "y": 676,
+          "w": 163.7,
+          "h": 68.5,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "Germany\nI’m from Germany\nAlemanha"
+        }
+      ],
+      [
+        {
+          "x": 201,
+          "y": 567,
+          "w": 163.7,
+          "h": 177.7,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 183,
+          "client": 183,
+          "text": "France\nI’m from France\nFrança"
+        },
+        {
+          "x": 201,
+          "y": 676,
+          "w": 163.7,
+          "h": 68.5,
+          "lh": "16.25px",
+          "font": "13px",
+          "scroll": 71,
+          "client": 71,
+          "text": "France\nI’m from France\nFrança"
+        }
+      ]
+    ],
+    "bubbles": []
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s1",
+    "width": 1366,
+    "height": 768,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 1366,
+      "h": 768,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 768,
+      "client": 768,
+      "text": "VOCABULARY\nName the pictures\nSay each word or expression in English, then click a picture to check a"
+    },
+    "fit": {
+      "x": 0,
+      "y": 56,
+      "w": 1366,
+      "h": 712,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 712,
+      "client": 712,
+      "text": "VOCABULARY\nName the pictures\nSay each word or expression in English, then click a picture to check a"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "title": {
+      "x": 274,
+      "y": 112,
+      "w": 818.9,
+      "h": 38.9,
+      "lh": "38.8608px",
+      "font": "33.792px",
+      "scroll": 40,
+      "client": 39,
+      "text": "Name the pictures"
+    },
+    "instruction": {
+      "x": 274,
+      "y": 159,
+      "w": 818.9,
+      "h": 23.6,
+      "lh": "23.6544px",
+      "font": "16.896px",
+      "scroll": 24,
+      "client": 24,
+      "text": "Say each word or expression in English, then click a picture to check and listen"
+    },
+    "grid": {
+      "x": 274,
+      "y": 211,
+      "w": 818.9,
+      "h": 445.4,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 518,
+      "client": 445,
+      "text": "Brazil\nI’m from Brazil\nBrasil\nSouth Korea\nI’m from South Korea\nCoreia do Sul\nthe United States\nI’m f"
+    },
+    "cards": [
+      [
+        {
+          "x": 278,
+          "y": 215,
+          "w": 262.3,
+          "h": 248.7,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 249,
+          "client": 249,
+          "text": "Brazil\nI’m from Brazil\nBrasil"
+        },
+        {
+          "x": 278,
+          "y": 390,
+          "w": 262.3,
+          "h": 73.9,
+          "lh": "18.75px",
+          "font": "15px",
+          "scroll": 74,
+          "client": 74,
+          "text": "Brazil\nI’m from Brazil\nBrasil"
+        }
+      ],
+      [
+        {
+          "x": 552,
+          "y": 215,
+          "w": 262.3,
+          "h": 248.8,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 249,
+          "client": 249,
+          "text": "South Korea\nI’m from South Korea\nCoreia do Sul"
+        },
+        {
+          "x": 552,
+          "y": 390,
+          "w": 262.3,
+          "h": 73.9,
+          "lh": "18.75px",
+          "font": "15px",
+          "scroll": 74,
+          "client": 74,
+          "text": "South Korea\nI’m from South Korea\nCoreia do Sul"
+        }
+      ],
+      [
+        {
+          "x": 826,
+          "y": 215,
+          "w": 262.3,
+          "h": 248.8,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 249,
+          "client": 249,
+          "text": "the United States\nI’m from the United States\nEstados Unidos"
+        },
+        {
+          "x": 826,
+          "y": 390,
+          "w": 262.3,
+          "h": 73.9,
+          "lh": "18.75px",
+          "font": "15px",
+          "scroll": 74,
+          "client": 74,
+          "text": "the United States\nI’m from the United States\nEstados Unidos"
+        }
+      ],
+      [
+        {
+          "x": 278,
+          "y": 476,
+          "w": 262.3,
+          "h": 248.7,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 249,
+          "client": 249,
+          "text": "Japan\nI’m from Japan\nJapão"
+        },
+        {
+          "x": 278,
+          "y": 651,
+          "w": 262.3,
+          "h": 73.9,
+          "lh": "18.75px",
+          "font": "15px",
+          "scroll": 74,
+          "client": 74,
+          "text": "Japan\nI’m from Japan\nJapão"
+        }
+      ],
+      [
+        {
+          "x": 552,
+          "y": 476,
+          "w": 262.3,
+          "h": 248.8,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 249,
+          "client": 249,
+          "text": "Germany\nI’m from Germany\nAlemanha"
+        },
+        {
+          "x": 552,
+          "y": 651,
+          "w": 262.3,
+          "h": 73.9,
+          "lh": "18.75px",
+          "font": "15px",
+          "scroll": 74,
+          "client": 74,
+          "text": "Germany\nI’m from Germany\nAlemanha"
+        }
+      ],
+      [
+        {
+          "x": 826,
+          "y": 476,
+          "w": 262.3,
+          "h": 248.8,
+          "lh": "22.4px",
+          "font": "16px",
+          "scroll": 249,
+          "client": 249,
+          "text": "France\nI’m from France\nFrança"
+        },
+        {
+          "x": 826,
+          "y": 651,
+          "w": 262.3,
+          "h": 73.9,
+          "lh": "18.75px",
+          "font": "15px",
+          "scroll": 74,
+          "client": 74,
+          "text": "France\nI’m from France\nFrança"
+        }
+      ]
+    ],
+    "bubbles": []
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s6",
+    "width": 390,
+    "height": 844,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 800,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 801,
+      "client": 800,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "fit": {
+      "x": 12,
+      "y": 56,
+      "w": 365.4,
+      "h": 744.5,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 795,
+      "client": 795,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "transform": "matrix(0.937028, 0, 0, 0.937028, 0, 0)",
+    "title": {
+      "x": 27,
+      "y": 79,
+      "w": 335.5,
+      "h": 47.4,
+      "lh": "25.3px",
+      "font": "22px",
+      "scroll": 51,
+      "client": 51,
+      "text": "Practise the conversation"
+    },
+    "instruction": {
+      "x": 27,
+      "y": 130,
+      "w": 335.5,
+      "h": 36.7,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions"
+    },
+    "ref": {
+      "x": 27,
+      "y": 238,
+      "w": 335.5,
+      "h": 344.3,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 367,
+      "client": 367,
+      "text": "An\nAna\nGood morning! What's your name?\nBom dia! Qual é seu nome?\nKi\nKim\nGood morning! My name is Kim"
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 0,
+      "client": 0,
+      "text": "Questions1Do they meet in the morning or at night?They meet in …They meet in the morning2Where is An"
+    },
+    "cards": [],
+    "bubbles": [
+      {
+        "x": 288,
+        "y": 249,
+        "w": 30,
+        "h": 30,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 288,
+        "y": 329,
+        "w": 30,
+        "h": 30,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 288,
+        "y": 377,
+        "w": 30,
+        "h": 30,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 288,
+        "y": 425,
+        "w": 30,
+        "h": 30,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 288,
+        "y": 484,
+        "w": 30,
+        "h": 30,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 288,
+        "y": 542,
+        "w": 30,
+        "h": 30,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s6",
+    "width": 390,
+    "height": 564,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 520,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 520,
+      "client": 520,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "fit": {
+      "x": 81,
+      "y": 56,
+      "w": 227.6,
+      "h": 464.4,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 796,
+      "client": 796,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "transform": "matrix(0.583648, 0, 0, 0.583648, 0, 0)",
+    "title": {
+      "x": 91,
+      "y": 70,
+      "w": 208.9,
+      "h": 34.9,
+      "lh": "29.9px",
+      "font": "26px",
+      "scroll": 61,
+      "client": 60,
+      "text": "Practise the conversation"
+    },
+    "instruction": {
+      "x": 91,
+      "y": 108,
+      "w": 208.9,
+      "h": 22.9,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions"
+    },
+    "ref": {
+      "x": 91,
+      "y": 173,
+      "w": 208.9,
+      "h": 214.5,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 367,
+      "client": 367,
+      "text": "An\nAna\nGood morning! What's your name?\nBom dia! Qual é seu nome?\nKi\nKim\nGood morning! My name is Kim"
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 0,
+      "client": 0,
+      "text": "Questions1Do they meet in the morning or at night?They meet in …They meet in the morning2Where is An"
+    },
+    "cards": [],
+    "bubbles": [
+      {
+        "x": 253,
+        "y": 179,
+        "w": 18.7,
+        "h": 18.7,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 253,
+        "y": 229,
+        "w": 18.7,
+        "h": 18.7,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 253,
+        "y": 259,
+        "w": 18.7,
+        "h": 18.7,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 253,
+        "y": 289,
+        "w": 18.7,
+        "h": 18.7,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 253,
+        "y": 325,
+        "w": 18.7,
+        "h": 18.7,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 253,
+        "y": 362,
+        "w": 18.7,
+        "h": 18.7,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s6",
+    "width": 1366,
+    "height": 768,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 1366,
+      "h": 768,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 768,
+      "client": 768,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "fit": {
+      "x": 0,
+      "y": 56,
+      "w": 1366,
+      "h": 712,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 712,
+      "client": 712,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "title": {
+      "x": 163,
+      "y": 171,
+      "w": 1040,
+      "h": 40,
+      "lh": "38.8608px",
+      "font": "33.792px",
+      "scroll": 41,
+      "client": 40,
+      "text": "Practise the conversation"
+    },
+    "instruction": {
+      "x": 163,
+      "y": 219,
+      "w": 1040,
+      "h": 23.6,
+      "lh": "23.6544px",
+      "font": "16.896px",
+      "scroll": 24,
+      "client": 24,
+      "text": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions"
+    },
+    "ref": {
+      "x": 163,
+      "y": 266,
+      "w": 600,
+      "h": 265.7,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 266,
+      "client": 266,
+      "text": "An\nAna\nGood morning! What's your name?\nBom dia! Qual é seu nome?\nKi\nKim\nGood morning! My name is Kim"
+    },
+    "panel": {
+      "x": 795,
+      "y": 266,
+      "w": 408,
+      "h": 265.7,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 266,
+      "client": 266,
+      "text": "QUESTIONS\n1\nDo they meet in the morning or at night?\n2\nWhere is Ana from?\n3\nHow is Kim today?"
+    },
+    "cards": [],
+    "bubbles": [
+      {
+        "x": 679,
+        "y": 266,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 590,
+        "y": 328,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 679,
+        "y": 366,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 601,
+        "y": 404,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 679,
+        "y": 442,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 564,
+        "y": 480,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s_visual1",
+    "width": 390,
+    "height": 844,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 800,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 800,
+      "client": 800,
+      "text": "WARM-UP · HOW DO YOU FEEL?\nChoose how Tom feels\nChoose a sentence. Then ask your teacher if they’re "
+    },
+    "fit": {
+      "x": 0,
+      "y": 56,
+      "w": 390,
+      "h": 744,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 744,
+      "client": 744,
+      "text": "WARM-UP · HOW DO YOU FEEL?\nChoose how Tom feels\nChoose a sentence. Then ask your teacher if they’re "
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "title": {
+      "x": 16,
+      "y": 170,
+      "w": 358,
+      "h": 25.3,
+      "lh": "25.3px",
+      "font": "22px",
+      "scroll": 26,
+      "client": 25,
+      "text": "Choose how Tom feels"
+    },
+    "instruction": {
+      "x": 16,
+      "y": 199,
+      "w": 358,
+      "h": 39.2,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "Choose a sentence. Then ask your teacher if they’re tired today"
+    },
+    "cards": [],
+    "bubbles": [],
+    "image": {
+      "x": 16,
+      "y": 258,
+      "w": 358,
+      "h": 238.7,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 239,
+      "client": 239,
+      "text": ""
+    }
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s_visual1",
+    "width": 390,
+    "height": 564,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 520,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 520,
+      "client": 520,
+      "text": "WARM-UP · HOW DO YOU FEEL?\nChoose how Tom feels\nChoose a sentence. Then ask your teacher if they’re "
+    },
+    "fit": {
+      "x": 34,
+      "y": 56,
+      "w": 321.4,
+      "h": 463.6,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 563,
+      "client": 563,
+      "text": "WARM-UP · HOW DO YOU FEEL?\nChoose how Tom feels\nChoose a sentence. Then ask your teacher if they’re "
+    },
+    "transform": "matrix(0.824156, 0, 0, 0.824156, 0, 0)",
+    "title": {
+      "x": 47,
+      "y": 76,
+      "w": 295,
+      "h": 24.6,
+      "lh": "29.9px",
+      "font": "26px",
+      "scroll": 31,
+      "client": 30,
+      "text": "Choose how Tom feels"
+    },
+    "instruction": {
+      "x": 47,
+      "y": 104,
+      "w": 295,
+      "h": 32.3,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "Choose a sentence. Then ask your teacher if they’re tired today"
+    },
+    "cards": [],
+    "bubbles": [],
+    "image": {
+      "x": 47,
+      "y": 150,
+      "w": 295,
+      "h": 196.7,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 239,
+      "client": 239,
+      "text": ""
+    }
+  },
+  {
+    "lesson": "a1-01",
+    "id": "s_visual1",
+    "width": 1366,
+    "height": 768,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 1366,
+      "h": 768,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 768,
+      "client": 768,
+      "text": "WARM-UP · HOW DO YOU FEEL?\nChoose how Tom feels\nChoose a sentence. Then ask your teacher if they’re "
+    },
+    "fit": {
+      "x": 29,
+      "y": 56,
+      "w": 1307.2,
+      "h": 711.9,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 744,
+      "client": 744,
+      "text": "WARM-UP · HOW DO YOU FEEL?\nChoose how Tom feels\nChoose a sentence. Then ask your teacher if they’re "
+    },
+    "transform": "matrix(0.956989, 0, 0, 0.956989, 0, 0)",
+    "title": {
+      "x": 396,
+      "y": 84,
+      "w": 574.2,
+      "h": 37.2,
+      "lh": "38.8608px",
+      "font": "33.792px",
+      "scroll": 40,
+      "client": 39,
+      "text": "Choose how Tom feels"
+    },
+    "instruction": {
+      "x": 396,
+      "y": 128,
+      "w": 574.2,
+      "h": 22.6,
+      "lh": "23.6544px",
+      "font": "16.896px",
+      "scroll": 24,
+      "client": 24,
+      "text": "Choose a sentence. Then ask your teacher if they’re tired today"
+    },
+    "cards": [],
+    "bubbles": [],
+    "image": {
+      "x": 396,
+      "y": 174,
+      "w": 574.2,
+      "h": 382.8,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 400,
+      "client": 400,
+      "text": ""
+    }
+  },
+  {
+    "lesson": "a1-02",
+    "id": "s8",
+    "width": 390,
+    "height": 844,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 800,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 800,
+      "client": 800,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "fit": {
+      "x": 0,
+      "y": 56,
+      "w": 390,
+      "h": 744,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 744,
+      "client": 744,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "title": {
+      "x": 16,
+      "y": 81,
+      "w": 358,
+      "h": 50.6,
+      "lh": "25.3px",
+      "font": "22px",
+      "scroll": 51,
+      "client": 51,
+      "text": "Practise the conversation"
+    },
+    "instruction": {
+      "x": 16,
+      "y": 135,
+      "w": 358,
+      "h": 39.2,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions"
+    },
+    "ref": {
+      "x": 16,
+      "y": 251,
+      "w": 358,
+      "h": 296.9,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 297,
+      "client": 297,
+      "text": "Ki\nKim\nHi, Ana! What’s your last name?\nAn\nAna\nMy last name is Souza\nKi\nKim\nHow do you spell it?\nAn\nA"
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 0,
+      "client": 0,
+      "text": "Questions1What’s Ana’s last name?Her last name is …Ana’s last name is Souza2How does she spell her l"
+    },
+    "cards": [],
+    "bubbles": [
+      {
+        "x": 294,
+        "y": 262,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 294,
+        "y": 313,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 239,
+        "y": 353,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 294,
+        "y": 393,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 294,
+        "y": 444,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 294,
+        "y": 495,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "lesson": "a1-02",
+    "id": "s8",
+    "width": 390,
+    "height": 564,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 520,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 520,
+      "client": 520,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "fit": {
+      "x": 17,
+      "y": 56,
+      "w": 355.5,
+      "h": 463.8,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 509,
+      "client": 509,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "transform": "matrix(0.911591, 0, 0, 0.911591, 0, 0)",
+    "title": {
+      "x": 32,
+      "y": 79,
+      "w": 326.3,
+      "h": 54.5,
+      "lh": "29.9px",
+      "font": "26px",
+      "scroll": 61,
+      "client": 60,
+      "text": "Practise the conversation"
+    },
+    "instruction": {
+      "x": 32,
+      "y": 137,
+      "w": 326.3,
+      "h": 35.7,
+      "lh": "19.6px",
+      "font": "14px",
+      "scroll": 39,
+      "client": 39,
+      "text": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions"
+    },
+    "ref": {
+      "x": 32,
+      "y": 238,
+      "w": 326.3,
+      "h": 270.6,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 297,
+      "client": 297,
+      "text": "Ki\nKim\nHi, Ana! What’s your last name?\nAn\nAna\nMy last name is Souza\nKi\nKim\nHow do you spell it?\nAn\nA"
+    },
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 0,
+      "client": 0,
+      "text": "Questions1What’s Ana’s last name?Her last name is …Ana’s last name is Souza2How does she spell her l"
+    },
+    "cards": [],
+    "bubbles": [
+      {
+        "x": 285,
+        "y": 248,
+        "w": 29.2,
+        "h": 29.2,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 285,
+        "y": 295,
+        "w": 29.2,
+        "h": 29.2,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 235,
+        "y": 331,
+        "w": 29.2,
+        "h": 29.2,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 285,
+        "y": 368,
+        "w": 29.2,
+        "h": 29.2,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 285,
+        "y": 415,
+        "w": 29.2,
+        "h": 29.2,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 285,
+        "y": 461,
+        "w": 29.2,
+        "h": 29.2,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      }
+    ]
+  },
+  {
+    "lesson": "a1-02",
+    "id": "s8",
+    "width": 1366,
+    "height": 768,
+    "slide": {
+      "x": 0,
+      "y": 0,
+      "w": 1366,
+      "h": 768,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 768,
+      "client": 768,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "fit": {
+      "x": 0,
+      "y": 56,
+      "w": 1366,
+      "h": 712,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 712,
+      "client": 712,
+      "text": "GUIDED CONVERSATION\nPractise the conversation\nYou are Ana and Teacher is Kim. Practise together, swa"
+    },
+    "transform": "matrix(1, 0, 0, 1, 0, 0)",
+    "title": {
+      "x": 163,
+      "y": 229,
+      "w": 1040,
+      "h": 40,
+      "lh": "38.8608px",
+      "font": "33.792px",
+      "scroll": 41,
+      "client": 40,
+      "text": "Practise the conversation"
+    },
+    "instruction": {
+      "x": 163,
+      "y": 277,
+      "w": 1040,
+      "h": 23.6,
+      "lh": "23.6544px",
+      "font": "16.896px",
+      "scroll": 24,
+      "client": 24,
+      "text": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions"
+    },
+    "ref": {
+      "x": 163,
+      "y": 324,
+      "w": 600,
+      "h": 242.1,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 242,
+      "client": 242,
+      "text": "Ki\nKim\nHi, Ana! What’s your last name?\nAn\nAna\nMy last name is Souza\nKi\nKim\nHow do you spell it?\nAn\nA"
+    },
+    "panel": {
+      "x": 795,
+      "y": 324,
+      "w": 408,
+      "h": 242.1,
+      "lh": "22.4px",
+      "font": "16px",
+      "scroll": 242,
+      "client": 242,
+      "text": "QUESTIONS\n1\nWhat’s Ana’s last name?\n2\nHow does she spell her last name?\n3\nWhat’s her phone number?"
+    },
+    "cards": [],
+    "bubbles": [
+      {
+        "x": 499,
+        "y": 324,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 679,
+        "y": 362,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 400,
+        "y": 400,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 679,
+        "y": 438,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 475,
+        "y": 476,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      },
+      {
+        "x": 679,
+        "y": 514,
+        "w": 32,
+        "h": 32,
+        "lh": "17.5px",
+        "font": "14px",
+        "scroll": 30,
+        "client": 30,
+        "text": ""
+      }
+    ]
+  }
+]

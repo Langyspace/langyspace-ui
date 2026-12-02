@@ -4,6 +4,7 @@ export interface SlideNotesWindowProps {
   onSave?: () => void
   onReload?: () => void
   onClose: () => void
+  title?: string
   contextLabel?: string
   statusLabel?: string
   placeholder?: string

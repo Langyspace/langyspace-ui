@@ -26,7 +26,6 @@ import type { SpeechProps, WarmupProps } from './A201.types'
 
 export function VocabularySection({ speech }: SpeechProps) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [all, setAll] = useState(false)
   const [hint, setHint] = useState(false)
   if (!hasVocabularyImages)
     return (
@@ -45,7 +44,6 @@ export function VocabularySection({ speech }: SpeechProps) {
         revealVariant="tooltip"
         revealOnHover={false}
         revealedIds={revealed}
-        showAll={all}
         showInitial={hint}
         onReveal={(id) =>
           setRevealed((ids) => (ids.includes(id) ? ids : [...ids, id]))
@@ -61,9 +59,7 @@ export function VocabularySection({ speech }: SpeechProps) {
       />
       <VocabularyControls
         showInitial={hint}
-        showAll={all}
         onToggleInitial={() => setHint(!hint)}
-        onToggleAll={() => setAll(!all)}
       />
     </Common.Stack>
   )

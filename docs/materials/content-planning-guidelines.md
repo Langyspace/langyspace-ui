@@ -393,7 +393,7 @@ A cada revisão, incorporar automaticamente as novas regras gerais aprendidas co
 
 - Apresente todas as 26 letras na mesma página de consulta, sem abas de grupos nem seleção fixa que pareça usar o nome da aluna. Use a variação reference do VocabularyGrid, com símbolos nativos e medidas compactas legíveis.
 - Nesse formato, a letra já está visível: o clique apenas toca sua gravação existente. A única lâmpada mostra ou oculta o apoio completo de pronúncia, sem primeira letra da dica nem botão de olho redundante. Reserve a área das pronúncias para não deslocar a grade ao alternar.
-- Essa é uma variação semântica da biblioteca: os demais vocabulários mantêm os controles de dica e de revelação quando ambos têm função. Não remover o olho globalmente nem gerar áudio ou imagem novos para letras já gravadas.
+- Essa é uma variação semântica da biblioteca. Nos exercícios de vocabulário com revelação, cada imagem, símbolo ou ponto abre seu próprio texto no clique. Use a lâmpada quando houver dica. O olho dos exercícios de conversação continua a abrir o modelo de fala.
 
 ## Contato, pronúncia e ligações — feedback36
 
@@ -693,7 +693,7 @@ Na entrega dos flashcards, valide também os campos aceitos e devolvidos pelo co
 
 O modelo visual e o payload publicado não são intercambiáveis: PictureRegion permite recortes arbitrários, enquanto o contrato de atividades atual aceita apenas grades até8×8 sem spans. Exporte a mesma vista nativa para uma imagem inteira quando o recorte não cabe nesse contrato; preserve original, coordenadas, fonte, bytes e hash, sem redesenhar a cena. Ao corrigir o enquadramento de um atlas, confira também os flashcards que reutilizam a mesma imagem, inclusive em outras aulas: a correção no vocabulário não atualiza automaticamente o homework. Compare por imagem de origem e palavra; mantenha a janela aprovada, a proporção e os campos aceitos pelo portal do aluno. Dados de shadowing precisam de IDs de personagem canônicos associados às frases, sotaques aceitos, tema e tom. Antes de publicar um lote, confira o payload completo contra o validador oficial e compare os campos resultantes, mantendo o readback exato após a gravação.
 
-**Reset do vocabulário:** ao lado da lâmpada e do olho, oferecer o ícone de reset para voltar à exploração inicial. Limpar palavras reveladas individualmente, exemplos, dicas e mostrar-todas, além de interromper o áudio atual. O próximo clique numa imagem deve continuar revelando e tocando normalmente. Usar o controle canônico, sem recriar botões por aula.
+**Reset do vocabulário:** ao lado da lâmpada, oferecer o ícone de reset para voltar à exploração inicial. Limpar palavras reveladas individualmente, exemplos e dicas, além de interromper o áudio atual. O próximo clique numa imagem deve continuar revelando e tocando normalmente. Usar o controle canônico.
 
 **Anatomia em ações com objetos:** conferir a ligação contínua de cada braço ao respectivo ombro, além da contagem de membros e mãos. Um braço de cada lado do tronco; evitar sobreposições ambíguas que pareçam dois braços saindo do mesmo lado. Corrigir a imagem antes de adotá-la, mantendo o prompt de estilo canônico intacto.
 
@@ -733,7 +733,7 @@ A prévia de flashcards no dever e na retomada precisa permitir ler a pista na f
 
 Quando a frente contém uma pista escrita, conferir a imagem no tamanho do telefone. Se a imagem ajuda a recuperar o termo sem exibir a resposta, registrar `imageSupportsPrompt` nesse cartão para mostrar as duas pistas juntas. Para expressões abstratas, exibir a frase e o áudio diretamente. Na B2.01, a bateria quase descarregada dá contexto a “run out of battery”; “by then” se pratica com a sequência de acontecimentos da frase.
 
-**Protótipo A1.08 — legenda compartilhada de vocabulário:** quando a frase no card encobrir a ilustração ou aumentar duas fileiras, usar a variação opcional `examplePlacement="footer"` do VocabularyGrid: etiqueta curta com a palavra na imagem e uma única faixa com palavra/exemplo ao lado dos controles. A faixa acompanha a seleção e mantém os mesmos seis quadros; não criar uma legenda alta por card nem reduzir a frase a texto ilegível. Validar este protótipo antes de adotar em outros materiais.
+**Balão do vocabulário ilustrado:** ancorar o balão na base do cartão. Quando palavra, exemplo e tradução precisarem de mais linhas, o balão cresce sobre a parte inferior da própria imagem. A ilustração e a grade mantêm o tamanho e a posição nos estados inicial, dica e revelação. Manter o texto completo.
 
 ## Fundos das cenas de vocabulário — revisão160
 

@@ -141,6 +141,10 @@ jobs:
         if: matrix.shard == 0
         run: node scripts/test-illustrated-choice-layout.mjs
 
+      - name: Check A1.01 vocabulary and conversation on mobile
+        if: matrix.shard == 0
+        run: node scripts/test-a101-mobile-layout.mjs
+
       - name: Build catalog
         run: pnpm run build:storybook
 

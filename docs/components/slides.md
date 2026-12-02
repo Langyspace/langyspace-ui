@@ -82,7 +82,7 @@ The standalone material boundary accepts a trusted `langy.material.focus` messag
 ## SlideNotesWindow
 
 Controlled, full-window notes editor shared by materials and their hosts. It reuses the existing
-SlideNotes header, textarea, actions and effective theme, with a visible context label, truthful
+SlideNotes header, textarea, actions and effective theme, with an optional title, a visible context label, truthful
 status/error, optional context choices and explicit save/reload/close callbacks. The component owns
 only presentation and editor focus: it never opens a browser window, reads storage, resolves a
 lesson, authenticates a user or saves data. `readOnly` disables editing/clearing/saving; `saving`
@@ -92,11 +92,11 @@ Load fonts and the existing GlobalStyles through the consumer's normal boundary.
 The Teacher consumes this same component through its pinned neutral `view=notes` bundle at the
 protected `/materiais/anotacoes` route. Teacher owns the correct scheduled lesson, authenticated
 read/save and concurrency. Private text is exchanged only with that dedicated editor frame, never
-with the presentation. Shared material Notes launch a named popup window on the actual user click;
-a blocked popup displays a warning without opening an inline editor. Browser preferences may still
-choose a tab. In standalone or lab previews the separate window is explicitly a browser-local
-draft, not cloud saving. Legacy material-only storage keys are preserved and never imported into an
-unknown teacher or lesson.
+with the presentation. Desktop material Notes launch a named popup on the user click. If the
+browser blocks it, the material displays a warning. Compact materials keep browsing and slide
+navigation available while hiding Notes and student selection. Desktop standalone and lab previews
+use a separate browser-local draft. Legacy material-only storage keys are preserved and never
+imported into an unknown teacher or lesson.
 
 Coverage: Slide/SlideNotesWindow stories exercise controlled/read-only/saving/error and long narrow
 content; focused tests cover controlled actions, native readonly/disabled/status contracts and SSR.

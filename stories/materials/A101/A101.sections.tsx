@@ -43,7 +43,6 @@ export function VocabularySection({
   imageVariant = 'isolated',
 }: VocabularySectionProps) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [all, setAll] = useState(false)
   const [hint, setHint] = useState(false)
   return (
     <Styled.Stack>
@@ -56,7 +55,6 @@ export function VocabularySection({
         imageFit="contain"
         revealOnHover={false}
         revealedIds={revealed}
-        showAll={all}
         showInitial={hint}
         onReveal={(id) =>
           setRevealed((old) => (old.includes(id) ? old : [...old, id]))
@@ -67,9 +65,7 @@ export function VocabularySection({
       />
       <VocabularyControls
         showInitial={hint}
-        showAll={all}
         onToggleInitial={() => setHint(!hint)}
-        onToggleAll={() => setAll(!all)}
       />
     </Styled.Stack>
   )

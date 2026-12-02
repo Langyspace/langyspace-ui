@@ -36,7 +36,6 @@ export function ProduceVocabulary({
   speech: A105Speech
 }) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [showAll, setAll] = useState(false)
   const [showInitial, setInitial] = useState(false)
   const items = fruit ? produce.slice(0, 6) : produce.slice(6)
   return (
@@ -53,12 +52,9 @@ export function ProduceVocabulary({
       surface="plain"
       density="regular"
       revealVariant="tooltip"
-      showAll={showAll}
       showInitial={showInitial}
       controls={{
-        showAll,
         showInitial,
-        onToggleAll: () => setAll(!showAll),
         onToggleInitial: () => setInitial(!showInitial),
       }}
       onReveal={(id) =>

@@ -1,4 +1,7 @@
-import { compactQuestionPanels } from './CompactQuestionView.styles'
+import {
+  compactDialogue,
+  compactQuestionPanels,
+} from './CompactQuestionView.styles'
 import { styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { presentationMedia } from '../../foundations/layout/presentationMedia'
@@ -67,6 +70,20 @@ export const Root = styled.div.withConfig({
     [data-slide-fit]
       &:has([data-question-view='reference'] [data-inline-video]) {
       justify-content: center;
+    }
+    [data-slide-fit] &:has(${compactDialogue}) {
+      min-height: 0;
+      justify-content: center;
+      [data-slide-columns] {
+        min-height: 0;
+      }
+      header {
+        flex-shrink: 0;
+      }
+      [data-slide-body] {
+        min-block-size: 0;
+        grid-template-rows: minmax(0, 1fr);
+      }
     }
   }
 `

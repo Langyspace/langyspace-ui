@@ -38,7 +38,6 @@ function Symbols({
   speech: A102Speech
 }) {
   const [revealed, setRevealed] = useState<string[]>([])
-  const [all, setAll] = useState(false)
   const [hint, setHint] = useState(false)
   return (
     <VocabularyGrid
@@ -53,7 +52,6 @@ function Symbols({
         imageAlt: item.symbol,
       }))}
       revealedIds={revealed}
-      showAll={all}
       showInitial={hint}
       onReveal={(id) =>
         setRevealed((old) => (old.includes(id) ? old : [...old, id]))
@@ -63,9 +61,7 @@ function Symbols({
         if (line) speech.speak([line])
       }}
       controls={{
-        showAll: all,
         showInitial: hint,
-        onToggleAll: () => setAll(!all),
         onToggleInitial: () => setHint(!hint),
       }}
     />
@@ -87,7 +83,6 @@ export function NumberVocabulary({
 }
 export function NumberReference({ speech }: { speech: A102Speech }) {
   const [visible, setVisible] = useState<readonly string[]>([])
-  const all = visible.length === numbers.length
   return (
     <VocabularyGrid
       layout="reference"
@@ -108,18 +103,9 @@ export function NumberReference({ speech }: { speech: A102Speech }) {
             : [...open, id],
         )
       }
-      showAll={all}
       onPlay={(id) => {
         const line = numbers.find((item) => item.id === id)
         if (line) speech.speak([line])
-      }}
-      controls={{
-        showInitial: all,
-        onToggleInitial: () =>
-          setVisible(all ? [] : numbers.map((item) => item.id)),
-        labels: {
-          hint: all ? 'Hide English number words' : 'Show English number words',
-        },
       }}
     />
   )

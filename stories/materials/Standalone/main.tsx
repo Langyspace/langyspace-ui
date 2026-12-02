@@ -10,6 +10,8 @@ import { FontStyles } from './Standalone.styles'
 import catalog from './catalog.json'
 import type { MaterialKey } from './MaterialApp.types'
 const key = window.location.hash.slice(1)
+const view = new URLSearchParams(window.location.search).get('view')
+const isLessonPreview = view === 'preview' && key === 'extra-dev-tech-event'
 const studentPortalOrigin = readStudentPortalOrigin(window.location.search)
 const localMaterials = catalog.map((entry) => {
   const href = new URL('./', window.location.href)
@@ -33,17 +35,14 @@ function mount() {
     <>
       <GlobalStyles />
       <FontStyles />
-      {isStudentMaterialView() &&
-      new URLSearchParams(window.location.search).has('view') ? (
+      {isStudentMaterialView() && view !== null ? (
         <p role="alert">Material não encontrado. Volte ao portal do aluno.</p>
-      ) : new URLSearchParams(window.location.search).get('view') ===
-        'notes' ? (
+      ) : view === 'notes' ? (
         <MaterialNotesEditor materialKey="notes" />
-      ) : studentPortalOrigin &&
-        new URLSearchParams(window.location.search).get('view') ===
-          'catalog' ? (
+      ) : studentPortalOrigin && view === 'catalog' ? (
         <MaterialsCatalogView materials={localMaterials} />
-      ) : studentPortalOrigin && catalog.some((m) => m.key === key) ? (
+      ) : studentPortalOrigin &&
+        (isLessonPreview || catalog.some((m) => m.key === key)) ? (
         <MaterialPracticeOrigin.Provider value={studentPortalOrigin}>
           <MaterialApp
             materialKey={key as MaterialKey}

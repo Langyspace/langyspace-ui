@@ -127,6 +127,7 @@ export function LearningDialogue({
   const dialogue = (
     <DialogueLayout
       {...props}
+      data-learning-dialogue=""
       $paired={presentation === 'paired'}
       $turnCount={lines.length}
     >

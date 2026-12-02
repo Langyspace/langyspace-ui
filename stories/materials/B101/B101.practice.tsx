@@ -22,7 +22,6 @@ export function VocabularySection({
 }: VocabularySectionProps) {
   const audio = useVocabularyAudio(vocabularyRecordings, active)
   const [ids, setIds] = useState<string[]>([])
-  const [all, setAll] = useState(false)
   const [initial, setInitial] = useState(false)
   return (
     <VocabularyGrid
@@ -34,13 +33,10 @@ export function VocabularySection({
       revealOnHover={false}
       revealVariant="tooltip"
       revealedIds={ids}
-      showAll={all}
       showInitial={initial}
       controls={{
-        showAll: all,
         showInitial: initial,
         onToggleInitial: () => setInitial(!initial),
-        onToggleAll: () => setAll(!all),
       }}
       onPlay={(id) => {
         const item = vocabulary.find((x) => x.id === id)

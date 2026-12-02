@@ -9,6 +9,7 @@ export function SlideNotesWindow({
   onSave,
   onReload,
   onClose,
+  title,
   contextLabel,
   statusLabel,
   placeholder = 'Como o aluno foi? Onde travou? Próximos passos…',
@@ -25,9 +26,11 @@ export function SlideNotesWindow({
     if (!readOnly) inputRef.current?.focus()
   }, [readOnly])
   return (
-    <S.Root aria-label="Anotações da aula">
+    <S.Root aria-label={title ?? 'Anotações da aula'}>
       <Notes.Header>
-        <Notes.Heading>Notes</Notes.Heading>
+        <Notes.Heading role="heading" aria-level={2}>
+          {title ?? 'Notes'}
+        </Notes.Heading>
         <Notes.Action size="sm" variant="secondary" onClick={onClose}>
           Fechar
         </Notes.Action>

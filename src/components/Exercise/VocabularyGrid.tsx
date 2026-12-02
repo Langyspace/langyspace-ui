@@ -52,6 +52,8 @@ export function VocabularyGrid({
   const captionId = useId()
   const sharedExample =
     examplePlacement === 'footer' && interaction === 'reveal'
+  const imageCards = layout === 'cards' && items.some((item) => item.imageUrl)
+  const fitInSlide = interaction === 'reveal' && items.length <= 6
   const selectedExample = sharedExample
     ? items.find(
         (item) =>
@@ -77,10 +79,9 @@ export function VocabularyGrid({
     <Styled.VocabularySection>
       <Styled.Vocabulary
         {...props}
+        data-vocabulary-image-grid={imageCards || undefined}
         data-slide-native-scroll={
-          layout === 'cards' && items.some((item) => item.imageUrl)
-            ? 'true'
-            : undefined
+          imageCards && !fitInSlide ? 'true' : undefined
         }
         $count={items.length}
         $native={items.some((item) => item.visual !== undefined)}
@@ -94,6 +95,7 @@ export function VocabularyGrid({
             Boolean(item.imageUrl) &&
             item.visual === undefined &&
             item.symbol === undefined
+          const balloonCaption = separateCaption && interaction === 'reveal'
           const Artwork = separateCaption ? Styled.Artwork : Fragment
           const artworkProps = separateCaption
             ? {
@@ -123,6 +125,9 @@ export function VocabularyGrid({
               (showAll ||
                 (activeId === undefined && revealedIds.includes(item.id)) ||
                 (showInitial && !revealed)))
+          const hideCaption = balloonCaption && !(showChip && revealed)
+          const hideHint = !showChip || revealed
+          const fullCaption = balloonCaption || revealed
           const preview = () => {
             if (
               interaction === 'reveal' &&
@@ -146,6 +151,7 @@ export function VocabularyGrid({
               $regular={density === 'regular'}
               $imageAspectRatio={imageAspectRatio}
               key={item.id}
+              data-vocabulary-balloon={balloonCaption || undefined}
               data-selected-example={
                 selectedExample?.id === item.id || undefined
               }
@@ -190,7 +196,8 @@ export function VocabularyGrid({
                   ? undefined
                   : (event: MouseEvent<HTMLButtonElement>) => {
                       if (interaction === 'reveal') {
-                        clickedCardRef.current = event.currentTarget
+                        if (!balloonCaption)
+                          clickedCardRef.current = event.currentTarget
                         setSelectedExampleId(item.id)
                       }
                       if (interaction === 'reveal') onReveal?.(item.id)
@@ -273,23 +280,35 @@ export function VocabularyGrid({
                   </Styled.QuestionMark>
                 ) : null}
               </Artwork>
-              {showChip ? (
+              {balloonCaption || showChip ? (
                 <Styled.WordLabel
                   $separateCaption={separateCaption}
                   $native={item.visual !== undefined}
-                  $revealed={revealed}
+                  $revealed={fullCaption}
                   $reference={layout === 'reference'}
                   $hasExample={
-                    !sharedExample && revealed && Boolean(item.example)
+                    !sharedExample && fullCaption && Boolean(item.example)
                   }
+                  aria-hidden={hideCaption || undefined}
+                  inert={hideCaption || undefined}
                 >
-                  <b>{revealed ? item.word : hint}</b>
-                  {!sharedExample && revealed && item.example ? (
+                  <b>{fullCaption ? item.word : hint}</b>
+                  {!sharedExample && fullCaption && item.example ? (
                     <Styled.WordExample>{item.example}</Styled.WordExample>
                   ) : null}
-                  {revealed && item.translation ? (
+                  {fullCaption && item.translation ? (
                     <small>{item.translation}</small>
                   ) : null}
+                </Styled.WordLabel>
+              ) : null}
+              {balloonCaption ? (
+                <Styled.WordLabel
+                  $separateCaption
+                  $revealed={false}
+                  aria-hidden={hideHint || undefined}
+                  inert={hideHint || undefined}
+                >
+                  <b>{hint}</b>
                 </Styled.WordLabel>
               ) : null}
             </Styled.Word>

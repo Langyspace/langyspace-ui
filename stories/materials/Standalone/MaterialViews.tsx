@@ -1,4 +1,9 @@
 import { lazy } from 'react'
+const DevTechEvent = lazy(() =>
+  import('../DevTechEvent/DevTechEventLesson').then((m) => ({
+    default: m.DevTechEventLesson,
+  })),
+)
 const DevStudy = lazy(() =>
   import('../DevStudy131/DevStudy131Lesson').then((m) => ({
     default: m.DevStudy131Lesson,
@@ -85,6 +90,7 @@ export function MaterialView({
   materialKey,
   studentPortalOrigin,
 }: MaterialViewProps) {
+  if (materialKey === 'extra-dev-tech-event') return <DevTechEvent />
   if (materialKey === 'extra-dev-support') return <DevSupport />
   if (materialKey === 'extra-dev-change-review') return <DevChangeReview />
   if (materialKey === 'extra-dev-one-on-one') return <DevOneOnOne />

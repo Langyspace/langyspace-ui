@@ -112,6 +112,7 @@ it('uses the contextual placeholder and leaves out an empty status row', () => {
   const { rerender } = render(
     <SlideNotesWindow
       {...props}
+      title="Notes · Rascunho"
       placeholder="Anote ideias, dúvidas ou lembretes…"
     />,
   )
@@ -119,6 +120,9 @@ it('uses the contextual placeholder and leaves out an empty status row', () => {
     screen.getByPlaceholderText('Anote ideias, dúvidas ou lembretes…'),
   ).toBe(screen.getByRole('textbox'))
   expect(screen.queryByRole('status')).toBeNull()
+  expect(
+    screen.getByRole('heading', { name: 'Notes · Rascunho' }),
+  ).toBeVisible()
   rerender(
     <SlideNotesWindow
       {...props}

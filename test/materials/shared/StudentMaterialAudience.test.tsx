@@ -1,11 +1,12 @@
 import { LessonHomeworkGallery } from '../../../stories/materials/shared/LessonHomeworkGallery'
-import { fireEvent, render, screen } from '@testing-library/react'
+import { act, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import {
   NotesHostProvider,
   useNotesCapability,
 } from '../../../stories/materials/shared/NotesHostContext'
 import { LessonNotesTrigger } from '../../../stories/materials/shared/LessonNotesTrigger'
+import { MaterialTheme } from '../../../stories/materials/shared/MaterialTheme'
 import { MaterialStudentSelectionMenu } from '../../../stories/materials/shared/MaterialStudentSelection'
 import { useLessonNotesPopup } from '../../../stories/materials/shared/useLessonNotesPopup'
 
@@ -14,9 +15,59 @@ function Probe() {
   const notes = useLessonNotesPopup('private')
   return <button onClick={notes.open}>{capability.mode}</button>
 }
+
+function trackCompactViewport(initial: boolean) {
+  const query = Object.assign(new EventTarget(), { matches: initial })
+  vi.stubGlobal('matchMedia', (media: string) =>
+    media === '(max-width: 700px), (pointer: coarse)'
+      ? query
+      : Object.assign(new EventTarget(), { matches: false }),
+  )
+  return (matches: boolean) => {
+    act(() => {
+      query.matches = matches
+      query.dispatchEvent(new Event('change'))
+    })
+  }
+}
 afterEach(() => {
   history.replaceState(null, '', '/')
   vi.restoreAllMocks()
+  vi.unstubAllGlobals()
+})
+
+describe('Teacher material on a compact viewport', () => {
+  it('hides Notes and student selection at compact widths and restores both on desktop', () => {
+    const resize = trackCompactViewport(false)
+    render(
+      <MaterialTheme>
+        <MaterialStudentSelectionMenu />
+        <LessonNotesTrigger open={false} onClick={vi.fn()} />
+      </MaterialTheme>,
+    )
+    expect(
+      screen.getByRole('button', { name: 'Selecionar aluna' }),
+    ).toBeTruthy()
+    expect(screen.getByRole('button', { name: /Notes, abrir/ })).toBeTruthy()
+    resize(true)
+    expect(
+      screen.queryByRole('button', { name: 'Selecionar aluna' }),
+    ).toBeNull()
+    expect(screen.queryByRole('button', { name: /Notes, abrir/ })).toBeNull()
+    resize(false)
+    expect(
+      screen.getByRole('button', { name: 'Selecionar aluna' }),
+    ).toBeTruthy()
+    expect(screen.getByRole('button', { name: /Notes, abrir/ })).toBeTruthy()
+  })
+
+  it('does not open a Notes window from a compact material', () => {
+    trackCompactViewport(true)
+    const open = vi.spyOn(window, 'open')
+    render(<Probe />)
+    fireEvent.click(screen.getByRole('button', { name: 'preview-local' }))
+    expect(open).not.toHaveBeenCalled()
+  })
 })
 describe('Student material audience', () => {
   it('returns homework practice to the authorized host instead of mounting embedded exercise content', () => {
