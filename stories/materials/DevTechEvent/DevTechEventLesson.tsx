@@ -108,13 +108,13 @@ export function DevTechEventLesson({
     },
     {
       id: 'vocabulary',
-      label: exerciseHeadings.sceneVocabulary,
+      label: exerciseHeadings.pictureVocabulary,
       content: (
         <SlidePage
           eyebrow="Vocabulary"
-          title={exerciseHeadings.sceneVocabulary}
-          instruction="Point to something you know. Click to check and listen"
-          width={{ mediaAspectRatio: 3 / 2 }}
+          title={exerciseHeadings.pictureVocabulary}
+          instruction="Say what you see. Click to hear the word and an example"
+          width={{ vocabularyColumns: 3 }}
         >
           <EventVocabulary active={pageId === 'vocabulary'} />
         </SlidePage>

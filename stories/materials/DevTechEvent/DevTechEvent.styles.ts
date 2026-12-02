@@ -10,6 +10,65 @@ export const Artwork = styled.img`
   border-radius: ${theme.radii.lg};
 `
 
+export const VocabularyClue = styled.span`
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 4.75rem;
+  aspect-ratio: 3 / 2;
+`
+
+export const VocabularyPhoto = styled.img`
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: ${theme.radii.md};
+  object-fit: contain;
+`
+
+export const VocabularyCode = styled.span`
+  display: grid;
+  gap: ${theme.spacing[2]};
+  text-align: center;
+  font-size: ${theme.typography.fontSize.sm};
+
+  > code {
+    font-family: ${theme.typography.fontFamily.mono};
+    font-size: ${theme.typography.fontSize.xs};
+  }
+
+  > strong {
+    font-size: ${theme.typography.fontSize.xl};
+  }
+`
+
+export const StyledHeading = styled.strong`
+  padding: ${theme.spacing[1]} ${theme.spacing[2]};
+  border-radius: ${theme.radii.sm};
+  background: ${theme.colors.surface.raised};
+  color: ${theme.colors.text.info};
+`
+
+export const VocabularyWord = styled.strong`
+  font-size: ${theme.typography.fontSize.sm};
+
+  &[data-selected='true'] {
+    text-decoration: underline;
+    text-decoration-color: ${(p) => resolveSlideTheme(p).accent};
+    text-decoration-thickness: 2px;
+    text-underline-offset: ${theme.spacing[1]};
+  }
+`
+
+export const VocabularyExample = styled.div`
+  display: grid;
+  align-content: center;
+  gap: ${theme.spacing[1]};
+  min-block-size: ${theme.spacing[12]};
+  font-size: ${theme.typography.fontSize.sm};
+  line-height: ${theme.typography.lineHeight.snug};
+`
+
 export const SceneWithReference = styled.div`
   display: grid;
   grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
@@ -69,6 +128,15 @@ export const PageAction = styled.strong`
   border-radius: ${theme.radii.sm};
   background: ${theme.colors.brand.primary};
   color: ${theme.colors.text.inverse};
+`
+
+export const VocabularySignup = styled.span`
+  display: grid;
+  justify-self: stretch;
+  gap: ${theme.spacing[1]};
+  font-size: ${theme.typography.fontSize.xs};
+  line-height: 1.15;
+  text-align: left;
 `
 
 export const ProfileOptions = styled.div`
