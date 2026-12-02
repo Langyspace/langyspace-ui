@@ -16,14 +16,14 @@ export const Scene = styled.div`
 `
 
 export const Cue = styled.div<{
-  $position: 'room' | 'demo' | 'laptop' | 'paper'
+  $position: 'demo' | 'laptop' | 'paper'
 }>`
   position: absolute;
   display: grid;
   gap: ${theme.spacing[1]};
-  left: ${({ $position }) => ({ room: '50%', demo: '39%', laptop: '50%', paper: '50%' })[$position]};
-  top: ${({ $position }) => ({ room: '14%', demo: '42%', laptop: '67%', paper: '48%' })[$position]};
-  width: ${({ $position }) => ({ room: 'max-content', demo: '34%', laptop: '34%', paper: '33%' })[$position]};
+  left: ${({ $position }) => ({ demo: '39%', laptop: '50%', paper: '50%' })[$position]};
+  top: ${({ $position }) => ({ demo: '42%', laptop: '67%', paper: '48%' })[$position]};
+  width: ${({ $position }) => ({ demo: '34%', laptop: '34%', paper: '33%' })[$position]};
   max-width: 90%;
   transform: translate(-50%, -50%);
   padding: clamp(${theme.spacing[1]}, 1.6cqw, ${theme.spacing[3]});

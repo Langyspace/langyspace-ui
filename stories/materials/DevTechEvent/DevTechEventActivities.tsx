@@ -66,7 +66,6 @@ export function ChoiceScene({
   return (
     <S.Scene>
       <S.Artwork src={media[id]} alt={alt} />
-      {id === 'workshop' && <S.Cue $position="room">Room 2</S.Cue>}
       {id === 'demo' && (
         <S.Cue $position="demo">
           <strong>Sign-up page</strong>
