@@ -4,6 +4,14 @@ Fonte central de regras de conteúdo e apresentação. Ler antes de criar ou rep
 
 O rodapé compartilhado dos materiais mostra a página atual e o total no canto inferior esquerdo. A seta para voltar à primeira página fica no canto inferior direito. A apresentação da professora e a revisão da aluna usam a mesma disposição.
 
+## Processo de criação e revisão de trilhas
+
+1. **Temas.** Apresentar a sequência de aulas por nível, com o tema e uma ação concreta que a aluna vai praticar em cada aula. Margarida revisa e aprova os temas antes da elaboração dos planos.
+2. **Planos página a página.** A partir dos temas aprovados, detalhar o conteúdo de cada página, a referência visual e o que a aluna fará ou dirá em inglês. Margarida revisa e aprova os planos antes da produção das telas.
+3. **Telas.** Produzir as telas a partir dos planos aprovados e apresentá-las na ordem das aulas para a revisão de Margarida. A aprovação das telas conclui a revisão de criação.
+
+Quando houver ajustes, reapresentar a etapa em revisão e aguardar a aprovação explícita para avançar.
+
 ## Revisão do dever na aula seguinte
 
 Sempre que uma aula passar um dever de casa, a aula seguinte da mesma sequência dedica o **segundo slide, logo após a capa**, a retomar aquele dever. A professora deve reconhecer na tela exatamente o que propôs. Use a mesma fonte de conteúdo e a mesma composição do encerramento anterior:
