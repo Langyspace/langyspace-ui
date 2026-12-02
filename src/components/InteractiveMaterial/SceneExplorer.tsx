@@ -38,6 +38,7 @@ export function SceneExplorer(options: SceneExplorerProps) {
     onPlayHotspot,
     playingId,
     presentation = 'explore',
+    vocabularyTrigger,
     labelVisibility = 'responsive',
     answerVisible = false,
     onAnswerToggle,
@@ -56,6 +57,10 @@ export function SceneExplorer(options: SceneExplorerProps) {
   const [frameWidth, setFrameWidth] = useState(0)
   const [localSelectedId, setLocalSelectedId] = useState<string>()
   const controlledSelection = Object.hasOwn(options, 'selectedId')
+  const vocabulary = presentation === 'vocabulary'
+  const vocabularyLabels = vocabulary && vocabularyTrigger === 'label'
+  const anchoredVocabulary = vocabulary && Boolean(vocabularyTrigger)
+  const revealOnVisit = vocabulary && !vocabularyTrigger
   const compactLabels =
     presentation === 'labels' &&
     labelVisibility === 'responsive' &&
@@ -119,10 +124,31 @@ export function SceneExplorer(options: SceneExplorerProps) {
     )
     if (!selected || !calloutRef.current) return
     const point = scenePoint(next, selected.xPercent, selected.yPercent)
+    const visibleLabels = new Map(
+      Array.from(
+        frameRef.current.querySelectorAll<HTMLElement>('[data-scene-word]'),
+        (label) => {
+          const box = label.getBoundingClientRect()
+          return [
+            label.dataset.sceneWord,
+            {
+              left: box.left - bounds.left,
+              top: box.top - bounds.top,
+              width: box.width,
+              height: box.height,
+            },
+          ] as const
+        },
+      ),
+    )
     const target = selected.targetBounds
+    const labelBounds = visibleLabels.get(selected.id)
     const start = target
       ? scenePoint(next, target.xPercent, target.yPercent)
-      : { x: point.x - 24, y: point.y - 24 }
+      : {
+          x: labelBounds?.left ?? point.x - 24,
+          y: labelBounds?.top ?? point.y - 24,
+        }
     const panel = calloutRef.current.getBoundingClientRect()
     if (hotspotInteraction === 'area') {
       const edge = 8
@@ -157,7 +183,12 @@ export function SceneExplorer(options: SceneExplorerProps) {
         ? scenePoint(next, bounds.xPercent, bounds.yPercent)
         : center
       return [
-        { left: center.x - 22, top: center.y - 22, width: 44, height: 44 },
+        visibleLabels.get(hotspot.id) ?? {
+          left: center.x - 22,
+          top: center.y - 22,
+          width: 44,
+          height: 44,
+        },
         ...(bounds
           ? [
               {
@@ -170,31 +201,48 @@ export function SceneExplorer(options: SceneExplorerProps) {
           : []),
       ]
     })
+    // A compact scene can borrow nearby space for its balloon without resizing the art.
+    const compactVocabulary =
+      anchoredVocabulary && bounds.width < parseFloat(theme.breakpoints.sm)
+    const above = compactVocabulary
+      ? Math.min(panel.height / 2, Math.max(0, box.top))
+      : 0
+    const below = compactVocabulary
+      ? Math.min(
+          panel.height + 24,
+          Math.max(0, window.innerHeight - box.bottom),
+        )
+      : 0
+    const calloutTop = top - above
     const relativeLayout = sceneCalloutLayout(
-      visible,
-      { x: point.x - left, y: point.y - top },
+      { width: visible.width, height: visible.height + above + below },
+      { x: point.x - left, y: point.y - calloutTop },
       {
         left: start.x - left,
-        top: start.y - top,
-        width: target ? (next.width * target.widthPercent) / 100 : 48,
-        height: target ? (next.height * target.heightPercent) / 100 : 48,
+        top: start.y - calloutTop,
+        width: target
+          ? (next.width * target.widthPercent) / 100
+          : (labelBounds?.width ?? 48),
+        height: target
+          ? (next.height * target.heightPercent) / 100
+          : (labelBounds?.height ?? 48),
       },
       panel,
       obstacles.map((obstacle) => ({
         ...obstacle,
         left: obstacle.left - left,
-        top: obstacle.top - top,
+        top: obstacle.top - calloutTop,
       })),
     )
     const nextLayout = {
       ...relativeLayout,
       left: relativeLayout.left + left,
-      top: relativeLayout.top + top,
+      top: relativeLayout.top + calloutTop,
     }
     setLayout((old) =>
       JSON.stringify(old) === JSON.stringify(nextLayout) ? old : nextLayout,
     )
-  }, [selected, hotspots, hotspotInteraction])
+  }, [selected, hotspots, hotspotInteraction, anchoredVocabulary])
   useLayoutEffect(measure, [measure, answerVisible, imageUrl, compactLabels])
   useEffect(() => {
     if (typeof ResizeObserver === 'undefined') return
@@ -207,6 +255,107 @@ export function SceneExplorer(options: SceneExplorerProps) {
     }
   }, [measure, compactLabels])
   const Frame = presentation !== 'explore' ? Styled.LabelScene : Styled.Scene
+  const callout =
+    showCallout && selected ? (
+      <Styled.Callout
+        ref={calloutRef}
+        id={id}
+        role="region"
+        aria-label={selected.label}
+        aria-live="polite"
+        data-scene-callout={selected.id}
+        data-scene-vocabulary={anchoredVocabulary || undefined}
+        $left={layout?.left ?? 8}
+        $top={layout?.top ?? 8}
+        $placement={layout?.placement ?? 'above'}
+        $arrow={layout?.arrow ?? 24}
+        $imageWidth={imageBounds?.width}
+        $imageHeight={imageBounds?.height}
+        $area={hotspotInteraction === 'area'}
+        $bottom={layout?.bottom}
+      >
+        <Styled.CalloutHeading>
+          <Styled.CalloutTitle>
+            <Common.Heading>{selected.label}</Common.Heading>
+            {selected.summary ? (
+              <Styled.CalloutSummary>{selected.summary}</Styled.CalloutSummary>
+            ) : null}
+          </Styled.CalloutTitle>
+          <Styled.CalloutActions>
+            {selected.actions}
+            {onPlayHotspot ? (
+              <IconButton
+                variant="brand"
+                size="md"
+                aria-label={`${text.play}: ${selected.label}`}
+                aria-busy={playingId === selected.id || undefined}
+                onClick={() => {
+                  onPlayHotspot(selected.id)
+                }}
+              >
+                <svg
+                  aria-hidden="true"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path d="M11 5 6 9H3v6h3l5 4zM15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14" />
+                </svg>
+              </IconButton>
+            ) : null}
+            {onDismiss ? (
+              <IconButton
+                variant="subtle"
+                size="sm"
+                aria-label={`Close: ${selected.label}`}
+                onClick={() => {
+                  frameRef.current
+                    ?.querySelector<HTMLButtonElement>(
+                      `button[aria-controls="${id}"]`,
+                    )
+                    ?.focus({ preventScroll: true })
+                  if (!controlledSelection) setLocalSelectedId(undefined)
+                  onDismiss()
+                }}
+              >
+                <svg
+                  aria-hidden="true"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                >
+                  <path d="m6 6 12 12M18 6 6 18" />
+                </svg>
+              </IconButton>
+            ) : null}
+          </Styled.CalloutActions>
+        </Styled.CalloutHeading>
+        {selected.example ? (
+          <Styled.CalloutExample>{selected.example}</Styled.CalloutExample>
+        ) : null}
+        {practice ? selected.prompt : null}
+        {practice ? (
+          <Common.Action
+            type="button"
+            variant="secondary"
+            aria-expanded={answerVisible}
+            onClick={() => {
+              onAnswerToggle?.()
+              playFeedbackSound('question')
+            }}
+          >
+            {answerVisible ? text.hide : text.show}
+          </Common.Action>
+        ) : null}
+        {practice && answerVisible ? selected.answer : null}
+      </Styled.Callout>
+    ) : null
   return (
     <Styled.Root as="section" {...props}>
       {presentation === 'explore' && !selected && text.initial ? (
@@ -247,14 +396,16 @@ export function SceneExplorer(options: SceneExplorerProps) {
           const area =
             hotspotInteraction === 'area' ? h.targetBounds : undefined
           const vocabularyLabel =
-            presentation === 'vocabulary' && visitedIds.includes(h.id)
+            vocabularyLabels || (revealOnVisit && visitedIds.includes(h.id))
           const Marker = area
             ? Styled.AreaHotspot
-            : presentation === 'vocabulary'
-              ? Styled.VocabularyHotspot
-              : presentation === 'labels'
-                ? Styled.LabelHotspot
-                : Styled.DotHotspot
+            : vocabularyLabels
+              ? Styled.VocabularyLabelHotspot
+              : revealOnVisit
+                ? Styled.VocabularyHotspot
+                : presentation === 'labels'
+                  ? Styled.LabelHotspot
+                  : Styled.DotHotspot
           const x = area ? area.xPercent + area.widthPercent / 2 : h.xPercent
           const y = area ? area.yPercent + area.heightPercent / 2 : h.yPercent
           const point = geometry ? scenePoint(geometry, x, y) : undefined
@@ -304,117 +455,23 @@ export function SceneExplorer(options: SceneExplorerProps) {
               onClick={() => {
                 if (!controlledSelection)
                   setLocalSelectedId((old) =>
-                    !labelButtons && old === h.id ? undefined : h.id,
+                    !labelButtons && !vocabularyLabels && old === h.id
+                      ? undefined
+                      : h.id,
                   )
                 onSelect(h.id)
                 onPlayHotspot?.(h.id)
               }}
             >
-              {labelButtons || vocabularyLabel ? <span>{h.label}</span> : null}
+              {labelButtons || vocabularyLabel ? (
+                <span data-scene-word={vocabularyLabels ? h.id : undefined}>
+                  {h.label}
+                </span>
+              ) : null}
             </Marker>
           )
         })}
-        {showCallout && selected ? (
-          <Styled.Callout
-            ref={calloutRef}
-            id={id}
-            role="region"
-            aria-label={selected.label}
-            aria-live="polite"
-            data-scene-callout={selected.id}
-            $left={layout?.left ?? 8}
-            $top={layout?.top ?? 8}
-            $placement={layout?.placement ?? 'above'}
-            $arrow={layout?.arrow ?? 24}
-            $imageWidth={imageBounds?.width}
-            $imageHeight={imageBounds?.height}
-            $area={hotspotInteraction === 'area'}
-            $bottom={layout?.bottom}
-          >
-            <Styled.CalloutHeading>
-              <Styled.CalloutTitle>
-                <Common.Heading>{selected.label}</Common.Heading>
-                {selected.summary ? (
-                  <Styled.CalloutSummary>
-                    {selected.summary}
-                  </Styled.CalloutSummary>
-                ) : null}
-              </Styled.CalloutTitle>
-              <Styled.CalloutActions>
-                {selected.actions}
-                {onPlayHotspot ? (
-                  <IconButton
-                    variant="brand"
-                    size="md"
-                    aria-label={`${text.play}: ${selected.label}`}
-                    aria-busy={playingId === selected.id || undefined}
-                    onClick={() => {
-                      onPlayHotspot(selected.id)
-                    }}
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="20"
-                      height="20"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path d="M11 5 6 9H3v6h3l5 4zM15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14" />
-                    </svg>
-                  </IconButton>
-                ) : null}
-                {onDismiss ? (
-                  <IconButton
-                    variant="subtle"
-                    size="sm"
-                    aria-label={`Close: ${selected.label}`}
-                    onClick={() => {
-                      frameRef.current
-                        ?.querySelector<HTMLButtonElement>(
-                          `button[aria-controls="${id}"]`,
-                        )
-                        ?.focus({ preventScroll: true })
-                      if (!controlledSelection) setLocalSelectedId(undefined)
-                      onDismiss()
-                    }}
-                  >
-                    <svg
-                      aria-hidden="true"
-                      width="16"
-                      height="16"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                    >
-                      <path d="m6 6 12 12M18 6 6 18" />
-                    </svg>
-                  </IconButton>
-                ) : null}
-              </Styled.CalloutActions>
-            </Styled.CalloutHeading>
-            {selected.example ? (
-              <Styled.CalloutExample>{selected.example}</Styled.CalloutExample>
-            ) : null}
-            {practice ? selected.prompt : null}
-            {practice ? (
-              <Common.Action
-                type="button"
-                variant="secondary"
-                aria-expanded={answerVisible}
-                onClick={() => {
-                  onAnswerToggle?.()
-                  playFeedbackSound('question')
-                }}
-              >
-                {answerVisible ? text.hide : text.show}
-              </Common.Action>
-            ) : null}
-            {practice && answerVisible ? selected.answer : null}
-          </Styled.Callout>
-        ) : null}
+        {callout}
       </Frame>
     </Styled.Root>
   )

@@ -17,6 +17,13 @@ export default meta
 type Story = StoryObj<typeof meta>
 export const Cover: Story = {}
 export const Toolkit: Story = { args: { initialPageId: 'toolkit' } }
+export const NarrowToolkit: Story = {
+  ...Toolkit,
+  globals: { viewport: { value: 'mobile1' } },
+}
+export const VocabularyChoice: Story = {
+  args: { initialPageId: 's_choice_access' },
+}
 export const GuidedCall: Story = { args: { initialPageId: 'team-call' } }
 export const Access: Story = { args: { initialPageId: 'access' } }
 export const Planning: Story = { args: { initialPageId: 'planning' } }

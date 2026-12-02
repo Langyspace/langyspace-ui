@@ -6,6 +6,13 @@ import type { ClassroomChoice } from './classroomChoiceSlides.types'
 export function classroomChoiceSlides(
   choices: readonly ClassroomChoice[],
   images: Record<string, string>,
+  {
+    width = 'focused',
+    eyebrow = 'Speaking practice',
+  }: {
+    width?: 'focused' | 'standard'
+    eyebrow?: string
+  } = {},
 ): readonly SlideDeckPage[] {
   return choices.map((choice, index) => {
     const src = images[`./assets/${choice.image.src}.webp`]
@@ -16,14 +23,16 @@ export function classroomChoiceSlides(
       label: choice.title,
       content: (
         <SlidePage
-          columns={1}
-          width="focused"
-          eyebrow="Speaking practice"
+          columns={width === 'focused' ? 1 : undefined}
+          width={width}
+          density={width === 'standard' ? 'compact' : undefined}
+          eyebrow={eyebrow}
           title={choice.title}
           instruction={choice.instruction}
         >
           <ChoiceExercise
             presentation="warmup"
+            warmupWidth={width}
             counter={`${index + 1}/${choices.length}`}
             question={choice.title}
             options={choice.options}

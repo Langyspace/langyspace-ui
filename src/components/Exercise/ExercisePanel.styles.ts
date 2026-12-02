@@ -4,6 +4,7 @@ import { theme } from '../../foundations/theme/theme'
 import { readAloudPresentationType } from '../../foundations/layout/presentationMedia'
 import { alpha } from '../../foundations/theme/alpha'
 import { recipe, Stack as SharedStack } from './Exercise.shared.styles'
+import type { ExercisePanelProps } from './ExercisePanel.types'
 
 /** Internal composition width, also used by a warm-up page's external header. */
 export const warmupMaxWidth = theme.slides.focusedWidth
@@ -32,7 +33,12 @@ export const Navigation = styled.nav`
 `
 export const Panel = styled.section.withConfig({
   componentId: 'lsui-sc-exercise-panel',
-})<{ $warmup?: boolean; $illustrated?: boolean; $readAloud?: boolean }>`
+})<{
+  $warmup?: boolean
+  $warmupWidth?: ExercisePanelProps['warmupWidth']
+  $illustrated?: boolean
+  $readAloud?: boolean
+}>`
   min-width: 0;
   padding: ${theme.spacing[3]} ${theme.spacing[4]};
   border: 1px solid ${(p) => recipe(p).border};
@@ -46,7 +52,7 @@ export const Panel = styled.section.withConfig({
     p.$warmup &&
     css`
       width: 100%;
-      max-width: ${warmupMaxWidth};
+      max-width: ${p.$warmupWidth === 'standard' ? theme.slides.standardWidth : warmupMaxWidth};
       margin-inline: auto;
       padding: 0;
       border: 0;

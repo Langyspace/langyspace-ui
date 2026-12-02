@@ -59,3 +59,46 @@ it('keeps a learned word visible after closing its example and exploring another
   expect(within(passport).getByText('a passport')).toBeVisible()
   expect(screen.getByRole('region', { name: 'a suitcase' })).toBeVisible()
 })
+
+it('keeps discovery markers as dots while the word and example are open', async () => {
+  const user = userEvent.setup()
+  const play = vi.fn()
+  render(
+    <SceneExplorer
+      presentation="vocabulary"
+      vocabularyTrigger="dot"
+      imageUrl="/objects.png"
+      imageAlt="Objects at an airport"
+      hotspots={[
+        {
+          id: 'passport',
+          label: 'a passport',
+          xPercent: 20,
+          yPercent: 40,
+          prompt: null,
+          example: 'Here is my passport',
+        },
+      ]}
+      visitedIds={['passport']}
+      onSelect={() => {}}
+      onDismiss={() => {}}
+      onPlayHotspot={play}
+    />,
+  )
+  const marker = screen.getByRole('button', { name: 'a passport' })
+  expect(marker).toBeEmptyDOMElement()
+  await user.tab()
+  expect(marker).toHaveFocus()
+  await user.keyboard('{Enter}')
+  expect(marker).toBeVisible()
+  expect(marker).toBeEmptyDOMElement()
+  expect(marker).toHaveAttribute('aria-expanded', 'true')
+  const callout = screen.getByRole('region', { name: 'a passport' })
+  expect(within(callout).getByText('Here is my passport')).toBeVisible()
+  expect(play).toHaveBeenCalledExactlyOnceWith('passport')
+  await user.click(
+    within(callout).getByRole('button', { name: 'Close: a passport' }),
+  )
+  expect(marker).toHaveFocus()
+  expect(marker).toHaveAttribute('aria-expanded', 'false')
+})

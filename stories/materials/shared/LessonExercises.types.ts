@@ -15,6 +15,7 @@ export interface ChoiceExerciseProps {
   imageBadge?: { src: string; alt: string }
   explanation?: string
   presentation?: 'default' | 'warmup'
+  warmupWidth?: 'focused' | 'standard'
   choiceLayout?: 'stacked' | 'read-aloud'
   counter?: string
 }

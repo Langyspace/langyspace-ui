@@ -163,6 +163,18 @@ export const VocabularyHotspot = styled(LabelHotspot)`
     `}
 `
 
+export const VocabularyLabelHotspot = styled(VocabularyHotspot)`
+  width: max-content;
+  &[aria-expanded='true']:not(:focus-visible) {
+    outline: none;
+  }
+  &:hover span,
+  &[aria-expanded='true'] span {
+    background: ${theme.semantic.status.brand.foreground};
+    color: ${theme.colors.palette.white};
+  }
+`
+
 export const Instruction = styled(Common.Hint)`
   margin: 0;
 `
@@ -195,6 +207,12 @@ export const Callout = styled(Common.Surface)<{
   overflow-wrap: anywhere;
   p {
     margin: 0;
+  }
+  @container (max-width: ${theme.breakpoints.sm}) {
+    &[data-scene-vocabulary] {
+      padding-block: ${theme.spacing[2]};
+      gap: ${theme.spacing[1]};
+    }
   }
   &::after {
     content: '';

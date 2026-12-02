@@ -70,6 +70,7 @@ export function ChoiceExercise({
   imageBadge,
   presentation = 'default',
   choiceLayout,
+  warmupWidth,
   counter,
 }: ChoiceExerciseProps) {
   const [selected, setSelected] = useState<number>()
@@ -127,6 +128,7 @@ export function ChoiceExercise({
       variant="warmup"
       warmupMediaSizing="presentation"
       warmupChoiceLayout={choiceLayout}
+      warmupWidth={warmupWidth}
       counter={counter}
       media={media}
       mediaBadge={imageBadge}

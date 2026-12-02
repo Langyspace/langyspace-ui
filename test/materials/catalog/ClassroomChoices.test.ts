@@ -63,6 +63,18 @@ function materialChoices({ key, kind, coverSource }: (typeof catalog)[number]) {
 }
 
 describe('classroom choices in the standalone materials catalog', () => {
+  it('puts each DEV.01 interpretation question in the heading without gaps', () => {
+    const pages = read<ChoicePage[]>('DevFirstDay/classroom-choices.json')
+    expect(pages).toHaveLength(6)
+    for (const { id, title, instruction, options } of pages) {
+      expect(title, id).toMatch(/\?$/)
+      expect(instruction, id).not.toContain('?')
+      expect([title, instruction, ...options].join(' '), id).not.toMatch(
+        /_{2,}/,
+      )
+    }
+  })
+
   it('gives each material at least six questions with separate uncropped generated images', () => {
     const originalHashes = new Set<string>()
     const finalHashes = new Set<string>()

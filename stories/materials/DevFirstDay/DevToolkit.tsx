@@ -4,42 +4,45 @@ import * as Common from '../../../src/components/InteractiveMaterial/Material.sh
 import { usePracticePlayback } from '../shared/usePracticePlayback'
 import { devRecordings } from './DevFirstDay.recordings'
 import source from './DevFirstDay.content.json'
-import scene from './assets/scene-work-toolkit95.png'
+import scene from './assets/scene-work-toolkit-concepts.webp'
 
 const recordingId = (id: string) =>
   id === 'V.0' ? 'ACCOUNT.VS.0' : id.replace('V.', 'VS.')
-// Original-image anchors: notebook, access card, blocked laptop, calendar,
-// progress message, annotated printout, measured against the saved scene.
-const anchors = [
-  [20, 73],
-  [51, 84],
-  [51, 20],
-  [18, 31],
-  [85, 29],
-  [82, 78],
-] as const
+// Place each word just below the evidence inside its object.
+const anchors = new Map<string, readonly [number, number]>([
+  ['task', [20, 91]],
+  ['access', [50, 91]],
+  ['blocker', [52, 43]],
+  ['deadline', [21, 43]],
+  ['update', [84, 43]],
+  ['feedback', [81, 91]],
+] as const)
+const hotspots = source.vocabulary.map((item) => {
+  const [xPercent, yPercent] = anchors.get(item.word)!
+  return {
+    id: item.id,
+    xPercent,
+    yPercent,
+    label: item.word,
+    example: item.example,
+    prompt: null,
+  }
+})
 
 export function DevToolkit({ active }: { active: boolean }) {
   const [selectedId, select] = useState<string>()
-  const [visitedIds, visit] = useState<string[]>([])
   const audio = usePracticePlayback(active, devRecordings)
   return (
     <Common.Stack>
       <SceneExplorer
         imageUrl={scene}
-        imageAlt="Your view of a developer’s desk: a task notebook, access card, blocked laptop, deadline calendar, update message and reviewed Login sketch"
+        imageAlt="A developer’s desk with a flagged calendar date, a halted workflow, a progress message, a task board, an unlocked permission screen and an annotated login sketch"
         imageSizing="presentation"
         presentation="vocabulary"
-        hotspots={source.vocabulary.map((item, index) => ({
-          id: item.id,
-          xPercent: anchors[index]![0],
-          yPercent: anchors[index]![1],
-          label: item.word,
-          example: item.example,
-          prompt: null,
-        }))}
+        vocabularyTrigger="label"
+        hotspots={hotspots}
         selectedId={selectedId}
-        visitedIds={visitedIds}
+        visitedIds={[]}
         playingId={
           audio.paused
             ? undefined
@@ -47,10 +50,7 @@ export function DevToolkit({ active }: { active: boolean }) {
                 (item) => recordingId(item.id) === audio.playingId,
               )?.id
         }
-        onSelect={(id) => {
-          select((current) => (current === id ? undefined : id))
-          visit((ids) => (ids.includes(id) ? ids : [...ids, id]))
-        }}
+        onSelect={select}
         onDismiss={() => select(undefined)}
         onPlayHotspot={(id) => {
           const clip = devRecordings.find(
