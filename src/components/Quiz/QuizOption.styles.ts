@@ -164,8 +164,7 @@ export const Option = styled(Pressable).withConfig({
     `}
 `
 
-// Reserve the mark before grading so feedback cannot rewrap the answer.
-export const Result = styled.span`
+export const InlineResult = styled.span`
   display: inline-grid;
   place-items: center;
   width: 1.625rem;

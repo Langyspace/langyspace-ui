@@ -30,11 +30,12 @@ export function QuizOption({
     >
       {letter != null ? <Styled.Letter>{letter}</Styled.Letter> : null}
       <Styled.OptionText $state={state}>{children}</Styled.OptionText>
-      <Styled.Result>
+      {/* Reserve the mark before grading so feedback cannot rewrap the answer. */}
+      <Styled.InlineResult>
         {state === 'correct' || state === 'wrong' ? (
           <QuizResponseMark tone={state} variant="option" />
         ) : null}
-      </Styled.Result>
+      </Styled.InlineResult>
     </Styled.Option>
   )
 }
