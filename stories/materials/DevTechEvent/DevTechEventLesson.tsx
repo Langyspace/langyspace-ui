@@ -94,7 +94,7 @@ export function DevTechEventLesson({
   const pages: readonly SlideDeckPage[] = [
     {
       id: 'cover',
-      label: title,
+      label: 'Lesson cover',
       content: (
         <SlidePage
           eyebrow="A1 · Developer English · 01"
