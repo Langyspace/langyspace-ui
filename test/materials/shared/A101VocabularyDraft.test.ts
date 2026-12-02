@@ -39,9 +39,10 @@ it('keeps the six published A1.01 identities and authors twenty taught targets w
 it('uses the replacement sad recording in Feelings and in the flashcard draft', () => {
   const feelings = lesson.pages.find((page) => page.id === 's4')
   const card = feelings?.items?.find((item) => item.id === 'vocab94.3')
+  if (!card || !('audioId' in card)) throw new Error('Sad audio card missing')
   expect(card).toMatchObject({ audioId: 'ph_sad', audioText: 'sad' })
 
-  const clip = recordings.items.find((item) => item.id === card?.audioId)
+  const clip = recordings.items.find((item) => item.id === card.audioId)
   expect(clip).toMatchObject({ file: 'assets/audio/ph_sad.mp3', text: 'sad' })
 
   const bytes = readFileSync('stories/materials/A101/assets/audio/ph_sad.mp3')

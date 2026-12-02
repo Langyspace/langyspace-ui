@@ -156,8 +156,7 @@ export const DialogueInProgress: Story = {
     )
     await userEvent.click(
       slide.getByRole('button', {
-        name: "Good morning! What's your name?",
-        exact: true,
+        name: /^Good morning! What's your name\?$/,
       }),
     )
     await waitFor(() =>
