@@ -113,7 +113,7 @@ export function DevTechEventLesson({
         <SlidePage
           eyebrow="Vocabulary"
           title={exerciseHeadings.pictureVocabulary}
-          instruction="Say what you see. Click to hear the word and an example"
+          instruction="Name a picture, then click to check and listen"
           width={{ vocabularyColumns: 3 }}
         >
           <EventVocabulary active={pageId === 'vocabulary'} />

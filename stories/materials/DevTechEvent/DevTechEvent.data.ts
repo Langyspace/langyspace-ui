@@ -25,13 +25,13 @@ export const vocabulary = [
     id: 'html',
     label: 'HTML',
     example: 'I’m learning HTML',
-    imageAlt: 'A heading written as HTML and the heading it creates',
+    imageAlt: 'A line of code and the heading it creates',
   },
   {
     id: 'css',
     label: 'CSS',
     example: 'I’m learning CSS',
-    imageAlt: 'A CSS rule that makes a heading blue, and the blue heading',
+    imageAlt: 'A color rule that makes a heading blue, and the blue heading',
   },
   {
     id: 'signup',

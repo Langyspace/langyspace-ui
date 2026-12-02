@@ -3,7 +3,7 @@ import { Avatar } from '../../../src/components/Avatar/Avatar'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { QuizOption } from '../../../src/components/Quiz/QuizOption'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
+import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { characterPortrait } from '../shared/characterPortraits'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
@@ -173,32 +173,39 @@ export function EventChoice({ index }: { index: number }) {
 }
 
 export function EventVocabulary({ active }: { active: boolean }) {
+  const [revealedIds, setRevealedIds] = useState<readonly string[]>([])
   const [selectedId, select] = useState<string>()
   const selected = vocabulary.find(({ id }) => id === selectedId)
   const audio = useSceneAudio(active, vocabularyClips)
   return (
     <Common.Stack>
-      <VocabularyGrid
+      <S.EventVocabularyGrid
         columns={3}
         density="regular"
         imageVariant="scene"
         interaction="listen"
-        items={vocabulary.map(({ id, label, imageAlt }) => ({
-          id,
-          word: label,
-          imageAlt: `${label}. ${imageAlt}`,
-          translation: '',
-          visual: (
-            <>
-              <S.VocabularyClue>{vocabularyClues[id]}</S.VocabularyClue>
-              <S.VocabularyWord data-selected={id === selectedId}>
-                {label}
-              </S.VocabularyWord>
-            </>
-          ),
-        }))}
-        revealedIds={[]}
+        items={vocabulary.map(({ id, label, imageAlt }) => {
+          const revealed = revealedIds.includes(id)
+          return {
+            id,
+            word: label,
+            imageAlt: revealed ? label : imageAlt,
+            translation: '',
+            visual: (
+              <>
+                <S.VocabularyClue>{vocabularyClues[id]}</S.VocabularyClue>
+                <S.VocabularyWord data-selected={id === selectedId}>
+                  {revealed ? label : <SimulationIcon name="play" />}
+                </S.VocabularyWord>
+              </>
+            ),
+          }
+        })}
+        revealedIds={revealedIds}
         onPlay={(id) => {
+          setRevealedIds((previous) =>
+            previous.includes(id) ? previous : [...previous, id],
+          )
           select(id)
           audio.play(id)
         }}

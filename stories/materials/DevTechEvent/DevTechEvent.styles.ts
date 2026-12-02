@@ -1,5 +1,6 @@
 import { styled } from 'styled-components'
 import { Button } from '../../../src/components/Button/Button'
+import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { theme } from '../../../src/foundations/theme/theme'
 import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
 
@@ -10,18 +11,48 @@ export const Artwork = styled.img`
   border-radius: ${theme.radii.lg};
 `
 
+export const EventVocabularyGrid = styled(VocabularyGrid)`
+  @media (min-width: 31rem), (min-width: 26.25rem) and (max-height: 40rem) {
+    && {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-height: 40rem) {
+    && {
+      gap: ${theme.spacing[2]};
+    }
+
+    && > button {
+      padding: ${theme.spacing[1]};
+    }
+
+    && > button > span {
+      gap: ${theme.spacing[1]};
+      padding: ${theme.spacing[1]};
+    }
+  }
+`
+
 export const VocabularyClue = styled.span`
   display: grid;
   place-items: center;
   width: 100%;
   min-height: 4.75rem;
   aspect-ratio: 3 / 2;
+
+  @media (max-height: 40rem) {
+    grid-template-rows: minmax(0, 1fr);
+    min-height: 0;
+    max-height: clamp(4rem, 13dvh, 6rem);
+  }
 `
 
 export const VocabularyPhoto = styled.img`
   display: block;
   width: 100%;
   height: 100%;
+  min-height: 0;
   border-radius: ${theme.radii.md};
   object-fit: contain;
 `
@@ -50,7 +81,16 @@ export const StyledHeading = styled.strong`
 `
 
 export const VocabularyWord = styled.strong`
+  display: grid;
+  min-block-size: ${theme.spacing[6]};
+  place-items: center;
   font-size: ${theme.typography.fontSize.sm};
+
+  > svg {
+    width: ${theme.spacing[4]};
+    height: ${theme.spacing[4]};
+    color: ${(p) => resolveSlideTheme(p).muted};
+  }
 
   &[data-selected='true'] {
     text-decoration: underline;
@@ -137,6 +177,12 @@ export const VocabularySignup = styled.span`
   font-size: ${theme.typography.fontSize.xs};
   line-height: 1.15;
   text-align: left;
+
+  @media (max-height: 40rem) {
+    > * {
+      padding-block: 2px;
+    }
+  }
 `
 
 export const ProfileOptions = styled.div`
