@@ -3,7 +3,7 @@ import { Avatar } from '../../../src/components/Avatar/Avatar'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { QuizOption } from '../../../src/components/Quiz/QuizOption'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
-import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
+import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { characterPortrait } from '../shared/characterPortraits'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
@@ -27,6 +27,7 @@ import gameArt from './assets/game.webp'
 import htmlArt from './assets/html.webp'
 import peopleArt from './assets/people.webp'
 import sketchArt from './assets/sketch.webp'
+import vocabularyScene from './assets/vocabulary-scene.webp'
 
 export const eventAlt =
   'A volunteer hands over a name badge, two learners work on laptops, and a presenter shows a printed design'
@@ -39,30 +40,22 @@ const media = {
   html: htmlArt,
   sketch: sketchArt,
 }
-const vocabularyClues = {
-  badge: <S.VocabularyPhoto src={badgesArt} alt="" />,
-  workshop: <S.VocabularyPhoto src={workshopArt} alt="" />,
-  demo: <S.VocabularyPhoto src={demoArt} alt="" />,
-  html: (
-    <S.VocabularyCode>
-      <code>{'<h1>Hi!</h1>'}</code>
-      <strong>Hi!</strong>
-    </S.VocabularyCode>
-  ),
-  css: (
-    <S.VocabularyCode>
-      <code>color: blue;</code>
-      <S.StyledHeading>Hi!</S.StyledHeading>
-    </S.VocabularyCode>
-  ),
-  signup: (
-    <S.VocabularySignup>
-      <S.PageField>Name</S.PageField>
-      <S.PageField>Email</S.PageField>
-      <S.PageAction>Sign up</S.PageAction>
-    </S.VocabularySignup>
-  ),
-}
+const vocabularyHotspots = vocabulary.map((word) => ({
+  id: word.id,
+  label: word.label,
+  xPercent: word.xPercent,
+  yPercent: word.yPercent,
+  prompt: null,
+  example:
+    'reference' in word ? (
+      <>
+        {word.example}
+        <S.VocabularyReference>{word.reference}</S.VocabularyReference>
+      </>
+    ) : (
+      word.example
+    ),
+}))
 const portraitCards = [
   { name: 'Ana', subject: 'HTML' },
   { name: 'Leo', subject: 'English' },
@@ -173,51 +166,28 @@ export function EventChoice({ index }: { index: number }) {
 }
 
 export function EventVocabulary({ active }: { active: boolean }) {
-  const [revealedIds, setRevealedIds] = useState<readonly string[]>([])
   const [selectedId, select] = useState<string>()
-  const selected = vocabulary.find(({ id }) => id === selectedId)
   const audio = useSceneAudio(active, vocabularyClips)
   return (
     <Common.Stack>
-      <S.EventVocabularyGrid
-        columns={3}
-        density="regular"
-        imageVariant="scene"
-        interaction="listen"
-        items={vocabulary.map(({ id, label, imageAlt }) => {
-          const revealed = revealedIds.includes(id)
-          return {
-            id,
-            word: label,
-            imageAlt: revealed ? label : imageAlt,
-            translation: '',
-            visual: (
-              <>
-                <S.VocabularyClue>{vocabularyClues[id]}</S.VocabularyClue>
-                <S.VocabularyWord data-selected={id === selectedId}>
-                  {revealed ? label : <SimulationIcon name="play" />}
-                </S.VocabularyWord>
-              </>
-            ),
-          }
-        })}
-        revealedIds={revealedIds}
-        onPlay={(id) => {
-          setRevealedIds((previous) =>
-            previous.includes(id) ? previous : [...previous, id],
-          )
-          select(id)
-          audio.play(id)
+      <SceneExplorer
+        imageSizing="presentation"
+        imageUrl={vocabularyScene}
+        imageAlt="A tech event with a name badge at check-in, hands-on laptop practice, a presenter showing a prototype, and a table with a code notebook, blue color samples, and a registration form on a phone"
+        presentation="vocabulary"
+        vocabularyTrigger="dot"
+        hotspots={vocabularyHotspots}
+        selectedId={selectedId}
+        playingId={audio.playingId}
+        visitedIds={[]}
+        onSelect={select}
+        onDismiss={() => {
+          select(undefined)
+          audio.stop()
         }}
+        onPlayHotspot={audio.play}
+        labels={{ play: 'Listen again' }}
       />
-      <S.VocabularyExample role="status">
-        {selected ? (
-          <>
-            <strong>{selected.label}</strong>
-            <span>{selected.example}</span>
-          </>
-        ) : null}
-      </S.VocabularyExample>
       {audio.error && <Common.Hint role="alert">{audio.error}</Common.Hint>}
     </Common.Stack>
   )

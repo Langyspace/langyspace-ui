@@ -1,6 +1,5 @@
 import { styled } from 'styled-components'
 import { Button } from '../../../src/components/Button/Button'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { theme } from '../../../src/foundations/theme/theme'
 import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
 
@@ -11,102 +10,10 @@ export const Artwork = styled.img`
   border-radius: ${theme.radii.lg};
 `
 
-export const EventVocabularyGrid = styled(VocabularyGrid)`
-  @media (min-width: 31rem), (min-width: 26.25rem) and (max-height: 40rem) {
-    && {
-      grid-template-columns: repeat(6, minmax(0, 1fr));
-    }
-  }
-
-  @media (max-height: 40rem) {
-    && {
-      gap: ${theme.spacing[2]};
-    }
-
-    && > button {
-      padding: ${theme.spacing[1]};
-    }
-
-    && > button > span {
-      gap: ${theme.spacing[1]};
-      padding: ${theme.spacing[1]};
-    }
-  }
-`
-
-export const VocabularyClue = styled.span`
-  display: grid;
-  place-items: center;
-  width: 100%;
-  min-height: 4.75rem;
-  aspect-ratio: 3 / 2;
-
-  @media (max-height: 40rem) {
-    grid-template-rows: minmax(0, 1fr);
-    min-height: 0;
-    max-height: clamp(4rem, 13dvh, 6rem);
-  }
-`
-
-export const VocabularyPhoto = styled.img`
+export const VocabularyReference = styled.span`
   display: block;
-  width: 100%;
-  height: 100%;
-  min-height: 0;
-  border-radius: ${theme.radii.md};
-  object-fit: contain;
-`
-
-export const VocabularyCode = styled.span`
-  display: grid;
-  gap: ${theme.spacing[2]};
-  text-align: center;
-  font-size: ${theme.typography.fontSize.sm};
-
-  > code {
-    font-family: ${theme.typography.fontFamily.mono};
-    font-size: ${theme.typography.fontSize.xs};
-  }
-
-  > strong {
-    font-size: ${theme.typography.fontSize.xl};
-  }
-`
-
-export const StyledHeading = styled.strong`
-  padding: ${theme.spacing[1]} ${theme.spacing[2]};
-  border-radius: ${theme.radii.sm};
-  background: ${theme.colors.surface.raised};
-  color: ${theme.colors.text.info};
-`
-
-export const VocabularyWord = styled.strong`
-  display: grid;
-  min-block-size: ${theme.spacing[6]};
-  place-items: center;
-  font-size: ${theme.typography.fontSize.sm};
-
-  > svg {
-    width: ${theme.spacing[4]};
-    height: ${theme.spacing[4]};
-    color: ${(p) => resolveSlideTheme(p).muted};
-  }
-
-  &[data-selected='true'] {
-    text-decoration: underline;
-    text-decoration-color: ${(p) => resolveSlideTheme(p).accent};
-    text-decoration-thickness: 2px;
-    text-underline-offset: ${theme.spacing[1]};
-  }
-`
-
-export const VocabularyExample = styled.div`
-  display: grid;
-  align-content: center;
-  gap: ${theme.spacing[1]};
-  min-block-size: ${theme.spacing[12]};
-  font-size: ${theme.typography.fontSize.sm};
-  line-height: ${theme.typography.lineHeight.snug};
+  margin-top: ${theme.spacing[1]};
+  color: ${(p) => resolveSlideTheme(p).muted};
 `
 
 export const SceneWithReference = styled.div`
@@ -168,21 +75,6 @@ export const PageAction = styled.strong`
   border-radius: ${theme.radii.sm};
   background: ${theme.colors.brand.primary};
   color: ${theme.colors.text.inverse};
-`
-
-export const VocabularySignup = styled.span`
-  display: grid;
-  justify-self: stretch;
-  gap: ${theme.spacing[1]};
-  font-size: ${theme.typography.fontSize.xs};
-  line-height: 1.15;
-  text-align: left;
-
-  @media (max-height: 40rem) {
-    > * {
-      padding-block: 2px;
-    }
-  }
 `
 
 export const ProfileOptions = styled.div`
