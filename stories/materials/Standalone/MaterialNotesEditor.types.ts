@@ -5,6 +5,7 @@ export interface MaterialNotesEditorModel {
   contextId: string
   value: string
   editRevision: number
+  title?: string
   contextLabel: string
   statusLabel: string
   placeholder?: string

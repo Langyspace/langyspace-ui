@@ -6,7 +6,8 @@ export type NotesCapability =
       materialKey: string
       panelSupported: boolean
     }
-  | { mode: 'preview-local' | 'pending' | 'student' }
+  | { mode: 'pending'; materialKey?: string; panelSupported?: boolean }
+  | { mode: 'preview-local' | 'student' }
 export interface NotesHostProviderProps {
   materialKey: string
   children: ReactNode

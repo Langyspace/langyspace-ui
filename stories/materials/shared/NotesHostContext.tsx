@@ -12,23 +12,27 @@ import type {
 } from './NotesHostContext.types'
 const Context = createContext<NotesCapability>({ mode: 'preview-local' })
 export const useNotesCapability = () => useContext(Context)
-const compactNotesQuery =
-  '(max-width: 700px), (pointer: coarse) and (max-height: 600px)'
+const compactMaterialQuery = '(max-width: 700px), (pointer: coarse)'
 function subscribeViewport(notify: () => void) {
-  const match = window.matchMedia?.(compactNotesQuery)
+  const match = window.matchMedia?.(compactMaterialQuery)
   if (!match) return () => {}
   match.addEventListener('change', notify)
   return () => match.removeEventListener('change', notify)
 }
-export function useInlineNotesAvailable() {
-  const capability = useNotesCapability()
-  const compact = useSyncExternalStore(
+export function useCompactMaterialViewport() {
+  return useSyncExternalStore(
     subscribeViewport,
-    () => window.matchMedia?.(compactNotesQuery).matches ?? false,
+    () => window.matchMedia?.(compactMaterialQuery).matches ?? false,
     () => false,
   )
+}
+export function useInlineNotesAvailable() {
+  const capability = useNotesCapability()
+  const compact = useCompactMaterialViewport()
   return (
-    compact && capability.mode === 'teacher-popup' && capability.panelSupported
+    compact &&
+    'panelSupported' in capability &&
+    Boolean(capability.panelSupported)
   )
 }
 
@@ -74,7 +78,12 @@ export function NotesHostProvider({
       if ('mode' in value && value.mode === 'preview-local')
         setCapability({ mode: 'preview-local' })
       if ('mode' in value && value.mode === 'pending')
-        setCapability({ mode: 'pending' })
+        setCapability({
+          mode: 'pending',
+          materialKey,
+          panelSupported:
+            'panelSupported' in value && value.panelSupported === true,
+        })
       if (
         'mode' in value &&
         value.mode === 'teacher-popup' &&

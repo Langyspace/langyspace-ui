@@ -2,6 +2,7 @@ import { isStudentMaterialView } from './materialAudience'
 import { createContext, useContext, useEffect, useState } from 'react'
 import { ActionMenu } from '../../../src/components/ActionMenu/ActionMenu'
 import { Avatar } from '../../../src/components/Avatar/Avatar'
+import { useCompactMaterialViewport } from './NotesHostContext'
 import type {
   MaterialStudentSelection,
   MaterialStudentSelectionProviderProps,
@@ -92,10 +93,11 @@ export function MaterialStudentSelectionProvider({
 
 export function MaterialStudentSelectionMenu() {
   const context = useContext(Context)
+  const compact = useCompactMaterialViewport()
+  if (compact || isStudentMaterialView()) return null
   const selected = context?.options.find(
     (option) => option.id === context.selectedId,
   )
-  if (isStudentMaterialView()) return null
   return (
     <ActionMenu
       size="sm"

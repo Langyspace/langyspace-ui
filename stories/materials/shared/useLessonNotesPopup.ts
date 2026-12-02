@@ -7,6 +7,10 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
   const draftKey = JSON.stringify([storageKey, pageId])
   const capability = useNotesCapability()
   const inlineAvailable = useInlineNotesAvailable()
+  const panelMaterialKey =
+    'panelSupported' in capability &&
+    capability.panelSupported &&
+    capability.materialKey
   const popupUrl =
     capability.mode === 'teacher-popup'
       ? (() => {
@@ -28,22 +32,22 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
   const [inline, setInline] = useState(false)
   const announcePanel = useCallback(
     (type: 'open' | 'context') => {
-      if (capability.mode !== 'teacher-popup') return
+      if (!panelMaterialKey) return
       window.parent.postMessage(
         {
           type: 'langy.material.notes.panel.' + type,
           version: 1,
           sourceCommit: __MATERIAL_SOURCE_COMMIT__,
-          materialKey: capability.materialKey,
+          materialKey: panelMaterialKey,
           draftKey,
         },
         window.location.origin,
       )
     },
-    [capability, draftKey],
+    [panelMaterialKey, draftKey],
   )
   useEffect(() => {
-    if (!inline || capability.mode !== 'teacher-popup') return
+    if (!inline || !panelMaterialKey) return
     announcePanel('context')
     const closed = (event: MessageEvent) => {
       if (
@@ -51,7 +55,7 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
         event.origin !== window.location.origin ||
         event.data?.type !== 'langy.material.notes.panel.closed' ||
         event.data.version !== 1 ||
-        event.data.materialKey !== capability.materialKey ||
+        event.data.materialKey !== panelMaterialKey ||
         event.data.sourceCommit !== __MATERIAL_SOURCE_COMMIT__
       )
         return
@@ -60,7 +64,7 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
     }
     window.addEventListener('message', closed)
     return () => window.removeEventListener('message', closed)
-  }, [inline, capability, announcePanel])
+  }, [inline, panelMaterialKey, announcePanel])
   const [popupWindow, setPopupWindow] = useState<Window | null>(null)
   useEffect(() => {
     if (!popupWindow || popupWindow.closed) return
@@ -107,16 +111,16 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
   const open = () => {
     if (isStudentMaterialView()) return
     setError('')
+    if (panelMaterialKey && (inline || inlineAvailable)) {
+      announcePanel('open')
+      setInline(true)
+      return
+    }
     if (capability.mode === 'pending') {
       setError('As anotações ainda estão carregando. Tente novamente.')
       return
     }
     if (capability.mode === 'teacher-popup') {
-      if (inline || inlineAvailable) {
-        announcePanel('open')
-        setInline(true)
-        return
-      }
       const result = launchNotesWindow({ url: popupUrl! })
       if (result.kind !== 'opened') {
         setError(

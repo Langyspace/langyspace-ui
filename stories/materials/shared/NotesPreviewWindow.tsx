@@ -29,7 +29,8 @@ function LocalNotesEditor({ storageKey, popupWindow, onClose }: NotesProps) {
         <SlideNotesWindow
           value={value}
           onClose={onClose}
-          contextLabel="Rascunho"
+          title="Notes · Rascunho"
+          contextLabel="Fica neste navegador, no rascunho deste material, sem alterar a anotação de nenhum aluno."
           placeholder="Anote ideias, dúvidas ou lembretes…"
           error={error}
           onChange={(next) => {
