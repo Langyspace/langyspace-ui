@@ -23,7 +23,7 @@ Use um título de revisão e um único subtítulo que a professora possa dizer e
 
 Ao criar ou alterar um dever, confira o encerramento de uma aula e o segundo slide da seguinte como um par. A primeira página apresenta a ilustração de capa, o título e o objetivo da aula. Quando a aula abre uma trilha ou é avulsa sem antecessora definida, siga da capa para a primeira atividade.
 
-**Trilha de tecnologia.** Alterne uma missão de imersão com um dever nos celulares do portal. Na DEV.01, configurar o YouTube em inglês e trazer dois vídeos curtos. Na DEV.03, assistir a um episódio completo e imitar algumas falas. Na DEV.05, ouvir um podcast em inglês e trazer uma ideia que entendeu. DEV.02, DEV.04 e DEV.06 usam os celulares do portal. A aula seguinte retoma a tarefa no segundo slide em ambos os formatos.
+**Trilha de tecnologia.** Alterne uma missão de imersão com um dever nos celulares do portal. Na DEV.01, configurar o YouTube em inglês e trazer dois vídeos curtos sobre o próprio projeto e uma dica para testar. Na DEV.03, assistir a um episódio completo sobre trabalho em equipe e imitar falas úteis no primeiro dia. Na DEV.05, ouvir um podcast em inglês sobre revisão de código ou feedback e trazer uma ideia para aplicar. DEV.02, DEV.04 e DEV.06 usam os celulares do portal. A aula seguinte retoma a tarefa no segundo slide em ambos os formatos. Ao reaproveitar um formato, confira o tema, o exemplo exibido e o que a aluna precisa preparar. Valide o vínculo da aula, a retomada e, nos deveres do portal, os IDs das práticas e o texto de Copy homework.
 
 ## Revisar a conversa com a tela compartilhada
 

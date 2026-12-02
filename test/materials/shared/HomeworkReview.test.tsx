@@ -2,6 +2,7 @@ import { act, render, screen } from '@testing-library/react'
 import { afterAll, beforeAll, expect, it, vi } from 'vitest'
 import catalog from '../../../stories/materials/Standalone/catalog.json'
 import { getExposureMission } from '../../../stories/materials/shared/exposureMissions'
+import { LessonHomeworkClosing } from '../../../stories/materials/shared/LessonHomeworkClosing'
 import secondAssignment from '../../../stories/materials/Practice/lessons/a1-02.json'
 import {
   withHomeworkReviewPageIds,
@@ -24,6 +25,7 @@ beforeAll(async () => {
     import('../../../stories/materials/A104/ViralVideoMissionVisual'),
     import('../../../stories/materials/Course/SeriesMissionVisual'),
     import('../../../stories/materials/A201/PodcastMissionVisual'),
+    import('../../../stories/materials/shared/DeveloperMissionVisuals'),
     import('../../../stories/materials/Practice/lessons/a1-02.module'),
   ])
   vi.stubGlobal(
@@ -149,20 +151,65 @@ it.each([
 )
 
 it.each([
-  ['extra-dev-study', 'extra-dev-interviews', 'Find two short viral videos'],
-  ['extra-dev-interviews', 'extra-dev-first-day', undefined],
-  ['extra-dev-first-day', 'extra-dev-support', 'Watch an episode in English'],
-  ['extra-dev-support', 'extra-dev-change-review', undefined],
-  [
-    'extra-dev-change-review',
-    'extra-dev-one-on-one',
-    'Find a podcast in English',
-  ],
-  ['extra-dev-one-on-one', undefined, undefined],
-])('alternates the homework formats for %s', (lesson, next, missionTitle) => {
-  expect(getExposureMission(lesson)?.title).toBe(missionTitle)
+  {
+    key: 'extra-dev-study',
+    next: 'extra-dev-interviews',
+    title: 'Find two short coding videos',
+    preview: 'Build a task list',
+    task: /dois tutoriais curtos e falados em inglês/,
+    deliverable: /Leve os dois links/,
+    review: /Which tip could help your project/,
+  },
+  {
+    key: 'extra-dev-first-day',
+    next: 'extra-dev-support',
+    title: 'Listen to a team at work',
+    preview: 'Can you help me get access?',
+    task: /Assista ao episódio inteiro/,
+    deliverable: /imite o ritmo das duas falas/,
+    review: /use it on your first day/,
+  },
+  {
+    key: 'extra-dev-change-review',
+    next: 'extra-dev-one-on-one',
+    title: 'Listen to a podcast about code review',
+    preview: 'Feedback in code review',
+    task: /podcast em inglês sobre revisão de código/,
+    deliverable: /Anote o nome do episódio e uma ideia/,
+    review: /reply to a reviewer/,
+  },
+])(
+  'assigns the topic-specific immersion from $key and reviews it in $next',
+  async ({ key, next, title, preview, task, deliverable, review }) => {
+    const view = render(<LessonHomeworkClosing materialKey={key} active />)
+    expect(screen.getByRole('heading', { name: title })).toBeVisible()
+    expect(screen.getByText(task)).toBeVisible()
+    expect(screen.getByText(deliverable)).toBeVisible()
+    expect(await screen.findByText(preview)).toBeVisible()
+    expect(screen.queryByRole('button', { name: 'Copy homework' })).toBeNull()
+
+    expect(getPreviousHomeworkLesson(next)?.key).toBe(key)
+    expect(withHomeworkReviewPageIds(next, ids)[1]).toBe(reviewId)
+    const withReview = withHomeworkReviewPages(next, pages, reviewId)
+    view.rerender(<>{withReview[1]?.content}</>)
+    expect(
+      screen.getByRole('heading', { name: 'Homework review' }),
+    ).toBeVisible()
+    expect(screen.getByText(review)).toBeVisible()
+    expect(screen.getByText(deliverable)).toBeVisible()
+    expect(await screen.findByText(preview)).toBeVisible()
+    expect(screen.queryByRole('button', { name: 'Copy homework' })).toBeNull()
+  },
+)
+
+it.each([
+  ['extra-dev-interviews', 'extra-dev-first-day'],
+  ['extra-dev-support', 'extra-dev-change-review'],
+  ['extra-dev-one-on-one', undefined],
+])('keeps %s on portal practice', (key, next) => {
+  expect(getExposureMission(key)).toBeUndefined()
   if (next) {
-    expect(getPreviousHomeworkLesson(next)?.key).toBe(lesson)
+    expect(getPreviousHomeworkLesson(next)?.key).toBe(key)
     expect(withHomeworkReviewPageIds(next, ids)[1]).toBe(reviewId)
   }
 })

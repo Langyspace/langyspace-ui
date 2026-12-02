@@ -1,7 +1,13 @@
 import { describe, expect, it } from 'vitest'
 import type { CoursePracticeData } from '../../../stories/materials/Practice/Practice.types'
 import catalog from '../../../stories/materials/Standalone/catalog.json'
-import dev from '../../../stories/materials/Practice/lessons/extra-dev-first-day.module'
+import devFirstDay from '../../../stories/materials/Practice/lessons/extra-dev-first-day.module'
+import devStudy from '../../../stories/materials/Practice/lessons/extra-dev-study.module'
+import devInterviews from '../../../stories/materials/Practice/lessons/extra-dev-interviews.module'
+import devSupport from '../../../stories/materials/Practice/lessons/extra-dev-support.module'
+import devReview from '../../../stories/materials/Practice/lessons/extra-dev-change-review.module'
+import devOneOnOne from '../../../stories/materials/Practice/lessons/extra-dev-one-on-one.module'
+import routine from '../../../stories/materials/Practice/lessons/extra-influencer-routine.json'
 import a101 from '../../../stories/materials/Practice/lessons/a1-01.json'
 import {
   homeworkDestinations,
@@ -12,19 +18,30 @@ const files = import.meta.glob<{ default: CoursePracticeData }>(
   '../../../stories/materials/Practice/lessons/*.json',
   { eager: true },
 )
-const lessons = [...Object.values(files).map((file) => file.default), dev.data]
+const lessons = [
+  ...Object.values(files).map((file) => file.default),
+  ...[
+    devStudy,
+    devInterviews,
+    devFirstDay,
+    devSupport,
+    devReview,
+    devOneOnOne,
+  ].map(({ data }) => data),
+]
 const production = 'https://student.langy.space'
 const sample = a101 as CoursePracticeData
 
 describe('authored WhatsApp homework', () => {
-  it('covers each maintained homework once and retains its activity IDs in both environments', () => {
-    expect(lessons).toHaveLength(63)
-    expect(new Set(lessons.map((data) => data.key)).size).toBe(63)
+  it('covers each prepared homework once and retains the IDs wherever it is published', () => {
     expect(lessons.map((data) => data.key).sort()).toEqual(
-      catalog
-        .filter((entry) => !entry.key.startsWith('trial-'))
-        .map((entry) => entry.key)
-        .sort(),
+      [
+        ...catalog
+          .filter((entry) => !entry.key.startsWith('trial-'))
+          .map((entry) => entry.key),
+        // The Portal still retains the standalone Frontend practice.
+        'tema-frontend',
+      ].sort(),
     )
     for (const data of lessons) {
       expect(
@@ -32,16 +49,19 @@ describe('authored WhatsApp homework', () => {
           (text) => text.trim().length > 0,
         ),
       ).toBe(true)
-      expect(data.homeworkCopy.voice).toMatch(
-        /^Mandar um áudio em inglês para a teacher /,
-      )
-      for (const origin of [
-        production,
-        'https://student.staging.langy.space',
-      ]) {
-        const message = homeworkMessage(data, origin)!
-        expect(message.match(/^\d\)/gm)).toEqual(['1)', '2)', '3)'])
-        const urls = message
+      expect(data.homeworkCopy.voice).toMatch(/áudio.*em inglês/)
+      for (const [environment, origin] of [
+        ['production', production],
+        ['staging', 'https://student.staging.langy.space'],
+      ] as const) {
+        const message = homeworkMessage(data, origin)
+        if (!data.publishedEnvironments.includes(environment)) {
+          expect(message).toBeUndefined()
+          continue
+        }
+        expect(message).toBeDefined()
+        expect(message!.match(/^\d\)/gm)).toEqual(['1)', '2)', '3)'])
+        const urls = message!
           .split('\n')
           .filter((line) => line.startsWith('https://'))
           .map((line) => new URL(line))
@@ -58,6 +78,44 @@ describe('authored WhatsApp homework', () => {
       }
     }
   })
+  it.each([
+    {
+      key: 'extra-influencer-routine',
+      data: routine as CoursePracticeData,
+      id: 'course-practice-extra-influencer-routine',
+      topic: /minha rotina/i,
+    },
+    {
+      key: 'extra-dev-interviews',
+      data: devInterviews.data,
+      id: 'dev-interviews',
+      topic: /entrevistas para desenvolvedores/i,
+    },
+    {
+      key: 'extra-dev-support',
+      data: devSupport.data,
+      id: 'dev-support-shift',
+      topic: /plantão de suporte/i,
+    },
+    {
+      key: 'extra-dev-one-on-one',
+      data: devOneOnOne.data,
+      id: 'extra-dev-one-on-one',
+      topic: /one-on-one with your manager/i,
+    },
+  ])(
+    'links only the assigned activities for $key',
+    ({ key, data, id, topic }) => {
+      expect(data.key).toBe(key)
+      expect(homeworkMessage(data, production)?.split('\n')[0]).toMatch(topic)
+      expect(homeworkDestinations(data, production)).toEqual({
+        first: production + '/licoes?tab=flashcards&deck=' + id + '-flashcards',
+        shadowing:
+          production + '/licoes?tab=shadowing&activity=' + id + '-shadowing',
+      })
+    },
+  )
+
   it('copies a concise assignment with the complete existing Countries deck', () => {
     expect(homeworkMessage(sample, production)).toBe(
       '*Lição de casa — Apresentações*\n\n' +

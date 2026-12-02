@@ -10,7 +10,17 @@ const illustration = {
   screen: { x: 53.6, y: 5.6, width: 32.8, height: 88 },
 }
 
-export function PodcastMissionVisual() {
+const morningPodcast = {
+  cover,
+  title: 'A walk before work',
+  show: 'Everyday on Foot',
+}
+
+export function PodcastMissionVisual({
+  episode = morningPodcast,
+}: {
+  episode?: typeof morningPodcast
+}) {
   return (
     <S.Scene
       illustration={illustration}
@@ -19,9 +29,9 @@ export function PodcastMissionVisual() {
       <S.Screen>
         <S.Player>
           <S.PlayerLabel>Now playing</S.PlayerLabel>
-          <S.Cover src={cover} alt="" />
-          <S.Episode>A walk before work</S.Episode>
-          <S.Show>Everyday on Foot</S.Show>
+          <S.Cover src={episode.cover} alt="" />
+          <S.Episode>{episode.title}</S.Episode>
+          <S.Show>{episode.show}</S.Show>
           <S.Playback aria-hidden="true">
             <span />
             <span>10:12</span>
