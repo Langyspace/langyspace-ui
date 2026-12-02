@@ -108,101 +108,37 @@ try {
         .boundingBox()
       const options = slide.locator('[data-ui-quiz-option]')
       assert.equal(await options.count(), 3)
-      if (lesson === 'a1-02' && width === 1366) {
-        const spokenText = slide.locator(
-          'header h2, header h2 + div, [data-ui-quiz-option] span:nth-child(2)',
-        )
-        const reading = await spokenText.evaluateAll(async (nodes) => {
-          // A slide can be selected before the scroll anchor and fit transform
-          // finish resizing. Sample the geometry the pupil actually receives.
-          const slide = nodes[0]?.closest('[data-slide-id]')
-          if (!slide) throw new Error('Missing spoken text')
-          await slide.ownerDocument.fonts.ready
-          const deadline = performance.now() + 5000
-          let previous,
-            stableFrames = 0
-          while (performance.now() < deadline) {
-            await new Promise((resolve) =>
-              globalThis.requestAnimationFrame(resolve),
-            )
-            const fields = nodes.map((node) => {
-              const range = node.ownerDocument.createRange()
-              range.selectNodeContents(node)
-              const { left, top, right, bottom } = range.getBoundingClientRect()
-              const scale =
-                node.getBoundingClientRect().height / node.offsetHeight
-              return {
-                text: node.textContent,
-                left,
-                top,
-                right,
-                bottom,
-                font:
-                  parseFloat(globalThis.getComputedStyle(node).fontSize) *
-                  scale,
-              }
-            })
-            const current = JSON.stringify(fields)
-            const aligned =
-              Math.abs(
-                slide.getBoundingClientRect().top -
-                  slide.parentElement.getBoundingClientRect().top,
-              ) < 1
-            stableFrames =
-              aligned && current === previous ? stableFrames + 1 : 0
-            if (stableFrames >= 2) return fields
-            previous = current
-          }
-          throw new Error(
-            `Unstable text geometry in ${slide.dataset.slideId}: ${previous}`,
-          )
-        })
-        assert.equal(reading.length, 5)
-        for (const text of reading) {
-          assert.ok(
-            (text.font * 390) / width >= 12.6,
-            `${id}: shared instructions and replies must remain readable at 390px`,
-          )
-          // The upper-left 80% remains visible at 125% zoom in the tested call.
-          const rightLimit = width / 1.25
-          const bottomLimit = height / 1.25
-          assert.ok(
-            text.left >= -1 &&
-              text.top >= -1 &&
-              text.right <= rightLimit + 1 &&
-              text.bottom <= bottomLimit + 1,
-            `${id}: receiver zoom clips “${text.text}” in ${JSON.stringify(text)}; visible area (0, 0)–(${rightLimit}, ${bottomLimit})`,
-          )
-        }
-      }
+      let previousBottom = image.y + image.height
       for (const choice of await options.all()) {
         const bounds = await choice.boundingBox()
-        const label = `${lesson} ${width}×${height}`
-        const sideBySide = lesson === 'a1-02' && width >= 768
+        const label = `${lesson} ${id} ${width}×${height}`
         assert.ok(
           Math.abs(image.paintedWidth - bounds.width) <= 2,
           `${label}: painted artwork ${image.paintedWidth.toFixed(2)}px (box ${image.width.toFixed(2)}px) and answer ${bounds.width.toFixed(2)}px must have the same width`,
         )
-        if (sideBySide) {
-          assert.ok(
-            bounds.x + bounds.width <= image.x,
-            `${label}: reading columns overlap`,
-          )
-          assert.ok(
-            Math.abs(heading.x - bounds.x) <= 2,
-            `${label}: reading header alignment`,
-          )
-        } else {
-          assert.ok(
-            Math.abs(image.x - bounds.x) <= 2 &&
-              image.y + image.height <= bounds.y + 2,
-            `${label}: artwork above the answers`,
-          )
-          assert.ok(
-            Math.abs(heading.x - bounds.x) <= 2,
-            `${label}: heading alignment`,
-          )
-        }
+        assert.ok(
+          Math.abs(image.x - bounds.x) <= 2 && bounds.y >= previousBottom - 2,
+          `${label}: the illustration and each answer need their own row`,
+        )
+        previousBottom = bounds.y + bounds.height
+        assert.ok(
+          Math.abs(heading.x - bounds.x) <= 2,
+          `${label}: heading alignment`,
+        )
+        const fontSize = await choice
+          .locator('span')
+          .nth(1)
+          .evaluate((text) => {
+            const scale =
+              text.getBoundingClientRect().height / text.offsetHeight
+            return (
+              parseFloat(globalThis.getComputedStyle(text).fontSize) * scale
+            )
+          })
+        assert.ok(
+          fontSize <= 30.5 && (height < 600 || fontSize >= 14),
+          `${label}: rendered answer text is ${fontSize.toFixed(1)}px`,
+        )
         assert.ok(
           bounds.y + bounds.height <= height + 1,
           `${label}: clipped answer`,

@@ -16,7 +16,6 @@ export interface ChoiceExerciseProps {
   explanation?: string
   presentation?: 'default' | 'warmup'
   warmupWidth?: 'focused' | 'standard'
-  choiceLayout?: 'stacked' | 'read-aloud'
   counter?: string
 }
 export interface DialogueExerciseProps {

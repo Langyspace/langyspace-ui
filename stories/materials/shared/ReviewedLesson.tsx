@@ -1,5 +1,4 @@
 import { hideLastRevealedWord } from './lessonState'
-import { ReadAloudChoicePage } from './WarmupPage.styles'
 import { ArticleReadingSlide } from './ArticleReadingSlide'
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
 import {
@@ -189,7 +188,6 @@ function PageContent({
     return (
       <ChoiceExercise
         presentation="warmup"
-        choiceLayout={page.choiceLayout}
         counter={imageChoiceCounter}
         question={page.title}
         image={page.image}
@@ -656,12 +654,7 @@ export function ReviewedLesson({
                 page.kind === 'source' &&
                 page.presentation === 'article' &&
                 Boolean(page.questions?.length)
-              const Page = pairedReading
-                ? ArticleReadingSlide
-                : page.kind === 'image-choice' &&
-                    page.choiceLayout === 'read-aloud'
-                  ? ReadAloudChoicePage
-                  : SlidePage
+              const Page = pairedReading ? ArticleReadingSlide : SlidePage
               return {
                 id: page.id,
                 label: `${page.eyebrow} · ${page.title}`,
@@ -696,15 +689,12 @@ export function ReviewedLesson({
                         : 'regular'
                     }
                     columns={
-                      page.columns ??
-                      (page.kind === 'image-choice' &&
-                      page.choiceLayout === 'read-aloud'
-                        ? 2
-                        : page.kind === 'dialogue' ||
-                            page.kind === 'questions' ||
-                            page.kind === 'image-choice'
-                          ? 1
-                          : undefined)
+                      page.kind === 'image-choice'
+                        ? 1
+                        : (page.columns ??
+                          (page.kind === 'dialogue' || page.kind === 'questions'
+                            ? 1
+                            : undefined))
                     }
                     width={
                       page.kind === 'image-choice'

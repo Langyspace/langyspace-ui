@@ -64,7 +64,6 @@ export function ChoiceExercise({
   image,
   imageBadge,
   presentation = 'default',
-  choiceLayout,
   warmupWidth,
   counter,
 }: ChoiceExerciseProps) {
@@ -122,7 +121,7 @@ export function ChoiceExercise({
     <ExercisePanel
       variant="warmup"
       warmupMediaSizing="presentation"
-      warmupChoiceLayout={choiceLayout}
+      warmupChoiceLayout="stacked"
       warmupWidth={warmupWidth}
       counter={counter}
       media={media}
