@@ -106,6 +106,8 @@ Congelar texto exibido, texto exato de áudio, personagem e ID antes de gerar. P
 
 No clique do vocabulário, tocar palavra e exemplo com espaço natural. Manter um único playback por atividade, destaque na fala certa, interrupção ao sair e erro útil. Para um defeito repetido de pronúncia, comparar o arquivo servido e o binding com a fonte; investigar o trecho antes de gerar a mesma sequência outra vez. Hash comprova identidade, não qualidade perceptiva; não declarar pronúncia ou recorte perfeitos sem a revisão correspondente.
 
+Cada áudio novo, substituído ou vinculado a outro conteúdo passa pela [triagem de áudio](audio-review.md) antes do export publicável. Escutar o arquivo e o uso real na aula, registrar a revisão humana vinculada ao hash e repetir a triagem se o áudio ou o vínculo mudar.
+
 ## 8. Revisar localmente e lançar uma entrega coerente
 
 Durante a revisão página por página, aplicar o feedback e manter um resumo atual do resultado, separado do histórico de tentativas. Não repetir build, export, publicação ou auditoria de todo o catálogo a cada comentário.

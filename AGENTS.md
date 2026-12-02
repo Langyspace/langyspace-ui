@@ -155,6 +155,8 @@
   intentional color sequences on speaking activity markers; do not normalize them globally.
 - Reuse prepared ElevenLabs recordings and native players; preload before the click and retain
   buffers between plays. Do not replace recordings with browser speech or regenerate valid media.
+  Every new, replaced or reassigned lesson recording follows the [audio review](docs/materials/audio-review.md)
+  before a publishable export. Record human listening against the exact asset and binding.
 - New listening pages use the native phone play control, automatic third-listen transcript reveal,
   and one canonical manual show/hide transcript control per recording. Do not duplicate replay or
   transcript controls in lesson markup. Count real playback passes rather than pauses/resumes.

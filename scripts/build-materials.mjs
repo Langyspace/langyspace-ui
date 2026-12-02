@@ -16,6 +16,7 @@ import { resolve, relative, extname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { styledComponentsBuild } from './styled-components-build.mjs'
 import { auditStyling } from '../audit/index.mjs'
+import { assertMaterialAudioReview } from './check-material-audio-review.mjs'
 const root = resolve(fileURLToPath(new URL('..', import.meta.url)))
 const preview = process.argv.includes('--preview')
 const environment = 'neutral'
@@ -41,8 +42,12 @@ const dirty = git(
   'scripts/material-opening-bootstrap.mjs',
   'scripts/build-materials.mjs',
   'scripts/project-student-materials.mjs',
+  'scripts/check-material-audio-review.mjs',
+  'docs/materials/audio-reviews',
 )
 if (dirty && !preview) throw new Error('materials_source_must_be_committed')
+if (!preview) assertMaterialAudioReview(root)
+const sourceClean = !dirty && !preview
 const sourceCommit = git('rev-parse', 'HEAD')
 const sourceDate = git('show', '-s', '--format=%cI', 'HEAD')
 const audit = await auditStyling({
@@ -181,7 +186,7 @@ const manifest = {
   sourceRepository: 'https://github.com/Langyspace/langyspace-ui',
   sourceCommit,
   sourceDate,
-  sourceClean: !dirty,
+  sourceClean,
   styling: {
     engine: 'styled-components',
     policyVersion: 1,
@@ -196,7 +201,7 @@ console.log(
   JSON.stringify({
     outDir,
     sourceCommit,
-    sourceClean: !dirty,
+    sourceClean,
     manifestSha256: createHash('sha256').update(bytes).digest('hex'),
     files: Object.keys(files).length,
   }),
