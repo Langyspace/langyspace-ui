@@ -305,6 +305,8 @@ export const WordLabel = styled.span<{
   }
   small {
     display: block;
+    /* The translucent overlay uses the light palette in both themes. */
+    color: ${(p) => (p.$separateCaption || p.$reference ? recipe(p).accent : theme.colors.palette.extended.pink800)};
     font-size: ${theme.typography.fontSize.xs};
     line-height: ${theme.typography.lineHeight.snug};
   }
