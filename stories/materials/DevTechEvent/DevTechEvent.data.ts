@@ -61,7 +61,7 @@ export const choices = [
   },
   {
     id: 'workshop',
-    title: 'What can you see in this room?',
+    title: 'What can you see in Room 2?',
     alt: 'Two participants practise on their own laptops with an instructor',
     options: [
       'I can see a workshop.',

@@ -19,9 +19,9 @@ export const ChoiceArtwork = styled(Scene)`
   container-type: inline-size;
 `
 
-// Insets follow the unobstructed surface in each illustration.
+// Center the demo on its monitor and keep the form above the audience.
 const artworkInsets = {
-  demo: '13% 45% 57% 19%',
+  demo: '11% 42% 60% 23%',
   laptop: '53% 34% 20% 29%',
   paper: '20% 25% 19% 23%',
 }
@@ -89,9 +89,26 @@ export const PageAction = styled.strong`
   }
 `
 
+export const RoomSign = styled.span`
+  position: absolute;
+  inset: 4.5% 4.3% 82% 68.5%;
+  display: grid;
+  place-items: center;
+  transform: rotate(-2.5deg);
+  color: ${theme.colors.text.primary};
+  font-size: clamp(0.625rem, 3.8cqw, ${theme.typography.fontSize.lg});
+  font-weight: ${theme.typography.fontWeight.bold};
+  line-height: 1;
+  white-space: nowrap;
+
+  @container (max-width: 150px) {
+    font-size: 0.5625rem;
+  }
+`
+
 export const ScenePeople = styled.div`
   position: absolute;
-  inset: auto ${theme.spacing[3]} 12%;
+  inset: auto ${theme.spacing[3]} 20%;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   justify-items: center;
@@ -99,22 +116,29 @@ export const ScenePeople = styled.div`
 `
 
 export const PersonBadge = styled.div`
+  box-sizing: border-box;
   display: grid;
   justify-items: center;
-  align-content: center;
+  align-content: start;
+  gap: ${theme.spacing[1]};
   width: 100%;
-  max-width: 8rem;
-  padding: ${theme.spacing[2]};
+  max-width: 9.5rem;
+  padding: clamp(${theme.spacing[2]}, 2cqw, ${theme.spacing[3]});
+  border: 1px solid ${theme.colors.border.default};
   border-radius: ${theme.radii.lg};
   background: ${theme.colors.surface.raised};
   color: ${theme.colors.text.primary};
-  font-size: ${theme.typography.fontSize.xs};
+  font-size: clamp(
+    ${theme.typography.fontSize.xs},
+    2.8cqw,
+    ${theme.typography.fontSize.sm}
+  );
   text-align: center;
   line-height: 1.25;
+`
 
-  > span:last-child {
-    margin-top: ${theme.spacing[1]};
-  }
+export const PersonName = styled.strong`
+  font-size: ${theme.typography.fontSize.md};
 `
 
 export const RolePlayLayout = styled.div`

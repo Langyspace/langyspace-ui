@@ -66,6 +66,7 @@ export function ChoiceScene({
   return (
     <S.ChoiceArtwork>
       <S.Artwork src={media[id]} alt={alt} />
+      {id === 'workshop' && <S.RoomSign>Room 2</S.RoomSign>}
       {id === 'demo' && (
         <S.SurfaceContent $surface="demo" data-surface="demo">
           <strong data-screen-title>Sign-up page</strong>
@@ -85,10 +86,10 @@ export function ChoiceScene({
             <S.PersonBadge key={name}>
               <Avatar
                 initials={name[0]!}
-                name={name}
                 imageUrl={characterPortrait(name)}
                 size="sm"
               />
+              <S.PersonName>{name}</S.PersonName>
               <span>Learning {subject}</span>
             </S.PersonBadge>
           ))}
@@ -297,8 +298,8 @@ export function EventOptions() {
   return (
     <S.EventCards>
       <S.Exhibit>
-        <S.Artwork
-          src={workshopArt}
+        <ChoiceScene
+          id="workshop"
           alt="Participants practising on laptops at a workshop"
         />
         <figcaption>HTML workshop</figcaption>
