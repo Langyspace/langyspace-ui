@@ -43,6 +43,7 @@ const pages = (data.pages as readonly ReviewedPage[]).map((page) =>
   page.kind === 'vocabulary'
     ? {
         ...page,
+        reserveCaptionSpace: true,
         items: page.items.map((item) => {
           const id = item.imageUrl ?? ''
           return { ...item, imageUrl: preparedImage(id) }

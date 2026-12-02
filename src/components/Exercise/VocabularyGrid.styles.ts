@@ -139,6 +139,21 @@ export const Word = styled(Pressable)<{
       height: auto;
       min-height: 0;
       aspect-ratio: auto;
+
+      &[data-reserve-caption-space] {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        align-items: start;
+
+        /* The hint shares the full caption's space below the artwork. */
+        > :nth-child(n + 2) {
+          grid-area: 2 / 1;
+        }
+
+        > [inert] {
+          visibility: hidden;
+        }
+      }
     `}
   &:focus-visible,
   &[data-selected-example='true'] {

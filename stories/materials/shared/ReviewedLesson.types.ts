@@ -60,6 +60,7 @@ export type ReviewedPage = PageBase &
         alignHeading?: boolean
         imageAspectRatio?: number
         examplePlacement?: 'label' | 'footer'
+        reserveCaptionSpace?: boolean
         columns?: 2 | 3 | 4
       }
     | {

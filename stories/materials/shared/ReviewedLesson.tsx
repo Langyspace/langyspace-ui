@@ -241,6 +241,7 @@ function PageContent({
         imageFit="contain"
         imageAspectRatio={page.imageAspectRatio}
         examplePlacement={page.examplePlacement}
+        reserveCaptionSpace={page.reserveCaptionSpace}
         columns={page.columns}
         surface={page.surface ?? (page.isolated ? 'plain' : 'card')}
         revealOnHover={false}
