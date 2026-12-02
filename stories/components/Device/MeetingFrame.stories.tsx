@@ -1,3 +1,7 @@
+import { useState } from 'react'
+import type { MeetingFrameProps } from '../../../src/components/Device/MeetingFrame.types'
+import portraitBase from './assets/evelyn-base-v2.webp'
+import portraitMouth from './assets/evelyn-mouth-v2.webp'
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import portraitAtlas from './assets/evelyn-atlas-v1.webp'
 import { MeetingFrame } from '../../../src/components/Device/MeetingFrame'
@@ -164,4 +168,82 @@ export const VoicePortrait: Story = {
     controls: <Button onClick={() => undefined}>Mute microphone</Button>,
   },
   tags: ['visual-review'],
+}
+
+function SteadyVoiceDemo(args: MeetingFrameProps) {
+  const [moving, setMoving] = useState(false)
+  return (
+    <MeetingFrame
+      {...args}
+      main={{
+        ...args.main,
+        imageMotion: args.main.imageMotion
+          ? {
+              ...args.main.imageMotion,
+              regions: moving ? args.main.imageMotion.regions : [],
+            }
+          : undefined,
+      }}
+      controls={
+        <Button onClick={() => setMoving((value) => !value)}>
+          Change mouth pose
+        </Button>
+      }
+    />
+  )
+}
+
+/** The base remains unchanged even when a consumer updates the mouth source. */
+export const SteadyVoicePortrait: Story = {
+  render: (args) => <SteadyVoiceDemo {...args} />,
+  args: {
+    main: {
+      name: 'Evelyn · AI teacher',
+      imageUrl: portraitBase,
+      imageAlt: 'Evelyn in the Langy illustrated character style',
+      imageMotion: {
+        width: 1536,
+        height: 1024,
+        regions: [
+          { imageUrl: portraitMouth, x: 665, y: 565, width: 220, height: 125 },
+        ],
+      },
+    },
+    inset: { name: 'You' },
+    stageTone: 'sky',
+    imageFit: 'contain',
+    controls: <Button onClick={() => undefined}>Mute microphone</Button>,
+  },
+  tags: ['visual-review', 'layout-boundary'],
+}
+
+function FullImageVoiceDemo(args: MeetingFrameProps) {
+  const [moving, setMoving] = useState(false)
+  return (
+    <MeetingFrame
+      {...args}
+      main={{ ...args.main, imageUrl: moving ? portraitMouth : portraitBase }}
+      controls={
+        <Button onClick={() => setMoving((value) => !value)}>
+          Change mouth pose
+        </Button>
+      }
+    />
+  )
+}
+
+/** Previous full-image fitting, retained as the comparison surface for this revision. */
+export const FullImageVoicePortrait: Story = {
+  ...SteadyVoicePortrait,
+  render: (args) => <FullImageVoiceDemo {...args} />,
+  args: {
+    ...SteadyVoicePortrait.args,
+    stageTone: 'dark',
+    imageFit: 'cover',
+    main: {
+      name: 'Evelyn · AI teacher',
+      imageUrl: portraitMouth,
+      imageAlt: 'Evelyn in the Langy illustrated character style',
+    },
+  },
 }

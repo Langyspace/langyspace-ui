@@ -161,3 +161,62 @@ it('renders a registered portrait frame and real controls only when explicitly s
     screen.queryByRole('img', { name: 'AI teacher' }),
   ).not.toBeInTheDocument()
 })
+
+it('keeps the decoded base image and bounds motion to masked regions at native pixel density', () => {
+  const density = window.devicePixelRatio
+  Object.defineProperty(window, 'devicePixelRatio', {
+    configurable: true,
+    value: 2,
+  })
+  const main = {
+    name: 'AI teacher',
+    imageUrl: '/base.webp',
+    imageMotion: {
+      width: 1536,
+      height: 1024,
+      regions: [
+        { imageUrl: '/mouth-a.webp', x: 665, y: 565, width: 220, height: 125 },
+        { imageUrl: '/invalid.webp', x: 1500, y: 0, width: 100, height: 100 },
+      ],
+    },
+  }
+  const { container, rerender } = render(
+    <MeetingFrame main={main} inset={{ name: 'You' }} />,
+  )
+  const base = container.querySelector('[data-portrait-base]')
+  expect(base).toHaveAttribute('href', '/base.webp')
+  expect(container.querySelectorAll('mask')).toHaveLength(1)
+  expect(screen.getByRole('img', { name: 'AI teacher' })).toHaveStyle({
+    maxWidth: '768px',
+    maxHeight: '512px',
+  })
+  const overlay = container.querySelector('image[mask]')
+  expect(overlay).toHaveAttribute('href', '/mouth-a.webp')
+  expect(container.querySelector('mask')).toHaveAttribute('x', '665')
+  rerender(
+    <MeetingFrame
+      main={{
+        ...main,
+        imageMotion: {
+          ...main.imageMotion,
+          regions: [
+            { ...main.imageMotion.regions[0], imageUrl: '/mouth-b.webp' },
+          ],
+        },
+      }}
+      inset={{ name: 'You' }}
+    />,
+  )
+  expect(container.querySelector('[data-portrait-base]')).toBe(base)
+  expect(container.querySelector('image[mask]')).toHaveAttribute(
+    'href',
+    '/mouth-b.webp',
+  )
+  expect(
+    renderToString(<MeetingFrame main={main} inset={{ name: 'You' }} />),
+  ).toContain('data-portrait-base')
+  Object.defineProperty(window, 'devicePixelRatio', {
+    configurable: true,
+    value: density,
+  })
+})
