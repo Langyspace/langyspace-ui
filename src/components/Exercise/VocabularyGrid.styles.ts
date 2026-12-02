@@ -35,7 +35,9 @@ const nativeVocabularyScroll = css`
   scrollbar-width: thin;
 `
 
-export const VocabularyScroll = styled.div.attrs({
+export const VocabularyScroll = styled.div.attrs<{
+  'data-slide-native-scroll'?: 'true'
+}>({
   'data-slide-native-scroll': 'true',
 })`
   min-width: 0;

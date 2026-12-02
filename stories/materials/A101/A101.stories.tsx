@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect, userEvent, within } from 'storybook/test'
+import { expect, userEvent, waitFor, within } from 'storybook/test'
 import fluentLicense from './assets/FLUENT-EMOJI-LICENSE.txt?raw'
 import flagsLicense from './assets/FLAG-ICONS-LICENSE.txt?raw'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
@@ -122,7 +122,9 @@ export const DialogueInProgress: Story = {
         exact: true,
       }),
     )
-    await expect(slide.getByText('Bom dia! Qual é seu nome?')).toBeVisible()
+    await waitFor(() =>
+      expect(slide.getByText('Bom dia! Qual é seu nome?')).toBeVisible(),
+    )
   },
 }
 export const Listening: Story = {
