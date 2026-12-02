@@ -3,11 +3,8 @@ export type NotesCapability =
   | {
       mode: 'teacher-popup'
       popupUrl: string
-      materialKey: string
-      panelSupported: boolean
     }
-  | { mode: 'pending'; materialKey?: string; panelSupported?: boolean }
-  | { mode: 'preview-local' | 'student' }
+  | { mode: 'preview-local' | 'pending' | 'student' }
 export interface NotesHostProviderProps {
   materialKey: string
   children: ReactNode

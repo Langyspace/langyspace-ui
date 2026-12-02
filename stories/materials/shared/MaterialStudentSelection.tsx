@@ -2,7 +2,7 @@ import { isStudentMaterialView } from './materialAudience'
 import { createContext, useContext, useEffect, useState } from 'react'
 import { ActionMenu } from '../../../src/components/ActionMenu/ActionMenu'
 import { Avatar } from '../../../src/components/Avatar/Avatar'
-import { useCompactMaterialViewport } from './NotesHostContext'
+import { useCompactMaterialViewport } from './useCompactMaterialViewport'
 import type {
   MaterialStudentSelection,
   MaterialStudentSelectionProviderProps,

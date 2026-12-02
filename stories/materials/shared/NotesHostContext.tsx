@@ -1,40 +1,11 @@
 import { isStudentMaterialView } from './materialAudience'
-import {
-  createContext,
-  useContext,
-  useEffect,
-  useState,
-  useSyncExternalStore,
-} from 'react'
+import { createContext, useContext, useEffect, useState } from 'react'
 import type {
   NotesCapability,
   NotesHostProviderProps,
 } from './NotesHostContext.types'
 const Context = createContext<NotesCapability>({ mode: 'preview-local' })
 export const useNotesCapability = () => useContext(Context)
-const compactMaterialQuery = '(max-width: 700px), (pointer: coarse)'
-function subscribeViewport(notify: () => void) {
-  const match = window.matchMedia?.(compactMaterialQuery)
-  if (!match) return () => {}
-  match.addEventListener('change', notify)
-  return () => match.removeEventListener('change', notify)
-}
-export function useCompactMaterialViewport() {
-  return useSyncExternalStore(
-    subscribeViewport,
-    () => window.matchMedia?.(compactMaterialQuery).matches ?? false,
-    () => false,
-  )
-}
-export function useInlineNotesAvailable() {
-  const capability = useNotesCapability()
-  const compact = useCompactMaterialViewport()
-  return (
-    compact &&
-    'panelSupported' in capability &&
-    Boolean(capability.panelSupported)
-  )
-}
 
 export function NotesHostProvider({
   materialKey,
@@ -78,12 +49,7 @@ export function NotesHostProvider({
       if ('mode' in value && value.mode === 'preview-local')
         setCapability({ mode: 'preview-local' })
       if ('mode' in value && value.mode === 'pending')
-        setCapability({
-          mode: 'pending',
-          materialKey,
-          panelSupported:
-            'panelSupported' in value && value.panelSupported === true,
-        })
+        setCapability({ mode: 'pending' })
       if (
         'mode' in value &&
         value.mode === 'teacher-popup' &&
@@ -103,9 +69,6 @@ export function NotesHostProvider({
           setCapability({
             mode: 'teacher-popup',
             popupUrl: url.href,
-            materialKey,
-            panelSupported:
-              'panelSupported' in value && value.panelSupported === true,
           })
       }
     }

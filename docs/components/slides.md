@@ -93,10 +93,10 @@ The Teacher consumes this same component through its pinned neutral `view=notes`
 protected `/materiais/anotacoes` route. Teacher owns the correct scheduled lesson, authenticated
 read/save and concurrency. Private text is exchanged only with that dedicated editor frame, never
 with the presentation. Desktop material Notes launch a named popup on the user click. If the
-browser blocks it, the material displays a warning. A compact material uses the Teacher panel
-when the host offers it. That panel edits the local draft for the material. Standalone and lab
-previews use a separate browser-local draft. Legacy material-only storage keys are preserved and
-never imported into an unknown teacher or lesson.
+browser blocks it, the material displays a warning. Compact materials keep browsing and slide
+navigation available while hiding Notes and student selection. Desktop standalone and lab previews
+use a separate browser-local draft. Legacy material-only storage keys are preserved and never
+imported into an unknown teacher or lesson.
 
 Coverage: Slide/SlideNotesWindow stories exercise controlled/read-only/saving/error and long narrow
 content; focused tests cover controlled actions, native readonly/disabled/status contracts and SSR.

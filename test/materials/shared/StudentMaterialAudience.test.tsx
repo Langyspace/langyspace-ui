@@ -37,61 +37,35 @@ afterEach(() => {
 })
 
 describe('Teacher material on a compact viewport', () => {
-  it('removes student selection when the material becomes compact and restores it on desktop', () => {
+  it('hides Notes and student selection at compact widths and restores both on desktop', () => {
     const resize = trackCompactViewport(false)
     render(
       <MaterialTheme>
         <MaterialStudentSelectionMenu />
+        <LessonNotesTrigger open={false} onClick={vi.fn()} />
       </MaterialTheme>,
     )
     expect(
       screen.getByRole('button', { name: 'Selecionar aluna' }),
     ).toBeTruthy()
+    expect(screen.getByRole('button', { name: /Notes, abrir/ })).toBeTruthy()
     resize(true)
     expect(
       screen.queryByRole('button', { name: 'Selecionar aluna' }),
     ).toBeNull()
+    expect(screen.queryByRole('button', { name: /Notes, abrir/ })).toBeNull()
     resize(false)
     expect(
       screen.getByRole('button', { name: 'Selecionar aluna' }),
     ).toBeTruthy()
+    expect(screen.getByRole('button', { name: /Notes, abrir/ })).toBeTruthy()
   })
 
-  it('opens the compact draft while the host is resolving the desktop lesson', () => {
+  it('does not open a Notes window from a compact material', () => {
     trackCompactViewport(true)
-    const sourceCommit = 'a'.repeat(40)
-    vi.stubGlobal('__MATERIAL_SOURCE_COMMIT__', sourceCommit)
     const open = vi.spyOn(window, 'open')
-    const post = vi.spyOn(window.parent, 'postMessage')
-    render(
-      <NotesHostProvider materialKey="a1-01">
-        <Probe />
-      </NotesHostProvider>,
-    )
-    act(() =>
-      window.dispatchEvent(
-        new MessageEvent('message', {
-          origin: window.location.origin,
-          source: window.parent,
-          data: {
-            type: 'langy.material.notes.capability',
-            version: 1,
-            materialKey: 'a1-01',
-            sourceCommit,
-            mode: 'pending',
-            panelSupported: true,
-          },
-        }),
-      ),
-    )
-    fireEvent.click(screen.getByRole('button', { name: 'pending' }))
-    expect(post).toHaveBeenCalledWith(
-      expect.objectContaining({
-        type: 'langy.material.notes.panel.open',
-        materialKey: 'a1-01',
-      }),
-      window.location.origin,
-    )
+    render(<Probe />)
+    fireEvent.click(screen.getByRole('button', { name: 'preview-local' }))
     expect(open).not.toHaveBeenCalled()
   })
 })
