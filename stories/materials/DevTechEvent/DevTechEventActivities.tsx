@@ -64,20 +64,20 @@ export function ChoiceScene({
   alt: string
 }) {
   return (
-    <S.Scene>
+    <S.ChoiceArtwork>
       <S.Artwork src={media[id]} alt={alt} />
       {id === 'demo' && (
-        <S.Cue $position="demo">
-          <strong>Sign-up page</strong>
+        <S.SurfaceContent $surface="demo" data-surface="demo">
+          <strong data-screen-title>Sign-up page</strong>
           <S.PageField>Email</S.PageField>
           <S.PageAction>Sign up</S.PageAction>
-        </S.Cue>
+        </S.SurfaceContent>
       )}
       {id === 'html' && (
-        <S.Cue $position="laptop">
+        <S.SurfaceContent $surface="laptop" data-surface="laptop">
           <strong>HTML</strong>
           <span>Build a web page</span>
-        </S.Cue>
+        </S.SurfaceContent>
       )}
       {id === 'people' && (
         <S.ScenePeople>
@@ -95,11 +95,11 @@ export function ChoiceScene({
         </S.ScenePeople>
       )}
       {id === 'sketch' && (
-        <S.Cue $position="paper">
+        <S.SurfaceContent $surface="paper" data-surface="paper">
           <FormSketch />
-        </S.Cue>
+        </S.SurfaceContent>
       )}
-    </S.Scene>
+    </S.ChoiceArtwork>
   )
 }
 

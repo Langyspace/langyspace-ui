@@ -7,8 +7,8 @@ export const vocabulary = [
     id: 'badge',
     label: 'name badge',
     example: 'This is my name badge',
-    xPercent: 12,
-    yPercent: 80,
+    xPercent: 18,
+    yPercent: 72,
   },
   {
     id: 'workshop',
@@ -28,7 +28,7 @@ export const vocabulary = [
     id: 'html',
     label: 'HTML',
     example: 'I’m learning HTML',
-    xPercent: 45,
+    xPercent: 46.5,
     yPercent: 64,
   },
   {
@@ -42,8 +42,8 @@ export const vocabulary = [
     id: 'signup',
     label: 'sign-up page',
     example: 'I want to build a sign-up page',
-    xPercent: 79,
-    yPercent: 43,
+    xPercent: 81,
+    yPercent: 47,
   },
 ] as const
 

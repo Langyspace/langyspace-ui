@@ -15,43 +15,78 @@ export const Scene = styled.div`
   width: 100%;
 `
 
-export const Cue = styled.div<{
-  $position: 'demo' | 'laptop' | 'paper'
+export const ChoiceArtwork = styled(Scene)`
+  container-type: inline-size;
+`
+
+// Insets follow the unobstructed surface in each illustration.
+const artworkInsets = {
+  demo: '13% 45% 57% 19%',
+  laptop: '53% 34% 20% 29%',
+  paper: '20% 25% 19% 23%',
+}
+
+export const SurfaceContent = styled.div<{
+  $surface: keyof typeof artworkInsets
 }>`
   position: absolute;
+  inset: ${({ $surface }) => artworkInsets[$surface]};
   display: grid;
-  gap: ${theme.spacing[1]};
-  left: ${({ $position }) => ({ demo: '39%', laptop: '50%', paper: '50%' })[$position]};
-  top: ${({ $position }) => ({ demo: '42%', laptop: '67%', paper: '48%' })[$position]};
-  width: ${({ $position }) => ({ demo: '34%', laptop: '34%', paper: '33%' })[$position]};
-  max-width: 90%;
-  transform: translate(-50%, -50%);
-  padding: clamp(${theme.spacing[1]}, 1.6cqw, ${theme.spacing[3]});
-  border-radius: ${theme.radii.md};
+  align-content: center;
+  gap: clamp(2px, 0.8cqw, ${theme.spacing[2]});
   color: ${theme.colors.text.primary};
-  background: ${theme.colors.surface.raised};
-  font-size: clamp(
-    ${theme.typography.fontSize.xs},
-    2.8cqw,
-    ${theme.typography.fontSize.sm}
-  );
+  font-size: clamp(0.625rem, 3cqw, ${theme.typography.fontSize.sm});
   line-height: 1.15;
   text-align: center;
-  box-shadow: ${theme.shadows.sm};
+
+  &[data-surface='laptop'] > strong {
+    font-size: clamp(0.875rem, 6cqw, ${theme.typography.fontSize['2xl']});
+  }
+
+  @container (max-width: 240px) {
+    &[data-surface='demo'] {
+      gap: 1px;
+
+      > * {
+        padding-block: 0;
+      }
+
+      > [data-screen-title] {
+        display: none;
+      }
+    }
+  }
 `
 
 export const PageField = styled.span`
-  padding: ${theme.spacing[1]};
+  padding: clamp(1px, 0.7cqw, ${theme.spacing[1]})
+    clamp(3px, 1cqw, ${theme.spacing[2]});
   border: 1px solid ${theme.colors.border.default};
   border-radius: ${theme.radii.sm};
   text-align: left;
+
+  [data-surface='demo'] & {
+    background: ${theme.colors.surface.raised};
+  }
+
+  [data-surface='paper'] & {
+    border-color: currentColor;
+  }
 `
 
 export const PageAction = styled.strong`
-  padding: ${theme.spacing[1]};
+  padding: clamp(1px, 0.7cqw, ${theme.spacing[1]});
   border-radius: ${theme.radii.sm};
   background: ${theme.colors.brand.primary};
   color: ${theme.colors.text.inverse};
+
+  [data-surface='paper'] & {
+    justify-self: start;
+    padding-inline: clamp(4px, 1.5cqw, ${theme.spacing[3]});
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+  }
 `
 
 export const ScenePeople = styled.div`
