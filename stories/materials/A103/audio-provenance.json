@@ -972,41 +972,42 @@
     },
     {
       "id": "D.4",
-      "file": "assets/audio/D.4.mp3",
-      "provider": "elevenlabs",
       "speaker": "ana",
-      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "voiceName": "Jessica - Playful, Bright, Warm",
-      "modelId": "eleven_v4",
-      "requestId": "FFXwSlav3U66pNo86gyR",
-      "httpStatus": 200,
-      "providerHeaders": {
-        "request-id": "FFXwSlav3U66pNo86gyR",
-        "character-cost": "19",
-        "content-type": "audio/mpeg"
-      },
-      "sha256": "fd61dbda5f6f951e7255a08bae863fc40951689231805d0ff539babe35a0199a",
-      "bytes": 49780,
-      "durationSeconds": 3.04,
-      "createdAt": "2026-11-27T14:02:41.666470+00:00",
-      "kind": "speech",
-      "isDerived": false,
-      "processing": "Raw provider bytes; complete utterance; no audio edits",
-      "properNounIPA": "ʁeˈsifi",
-      "localeIntent": "English sentence with Brazilian-Portuguese proper noun",
-      "perceptualReview": "pending human",
       "text": "These are my parents. They’re from Recife.",
-      "synthesisInput": "These are my parents. They're from \"/ʁeˈsifi/\".",
+      "file": "assets/audio/D.4-classroom.mp3",
+      "processing": "Single continuous provider recording with no edits",
+      "replacesSha256": "fd61dbda5f6f951e7255a08bae863fc40951689231805d0ff539babe35a0199a",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "provider": "elevenlabs",
+      "modelId": "eleven_v4",
       "voiceSettings": {
-        "stability": 0.5,
-        "similarity_boost": 0.75,
-        "speed": 0.92
+        "stability": 0.65,
+        "similarity_boost": 0.8
       },
-      "languageCode": "en",
-      "historicalReplacedSha256": "897fd567e8e14bbd9cec9d045754cb42e6b9bd19128fb235c373fbd5568b6967",
-      "sampleRate": 44100,
-      "channels": 1,
-      "generationAttempts": 1
+      "synthesisInput": "These are my parents. They're from \"/ʁeˈsifi/\".",
+      "requestId": "erMm8KLTs7FDMfxrDQ05",
+      "providerHeaders": {
+        "request-id": "erMm8KLTs7FDMfxrDQ05",
+        "history-item-id": "QH12wYxlOc2NC2bicK8l",
+        "character-cost": "19"
+      },
+      "synthesisParameters": {
+        "text": "These are my parents. They're from \"/ʁeˈsifi/\".",
+        "model_id": "eleven_v4",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.8
+        },
+        "seed": 20261202,
+        "next_text": "No, she isn't. She's a doctor.",
+        "previous_text": "This is my brother, Leo. He's a student."
+      },
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-02T21:06:20.930666+00:00",
+      "bytes": 48526,
+      "sha256": "d12c99e11df23574463e661a3575885561d227ca10bf115c17e2b2901e449fcb",
+      "durationSeconds": 2.96
     },
     {
       "material": "A103",

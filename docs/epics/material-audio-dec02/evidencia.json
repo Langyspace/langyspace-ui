@@ -1,0 +1,5590 @@
+{
+  "origin": "https://teacher.langy.space/interactive-materials/",
+  "sourceCommit": "b9a3b788332db4d51e004b7d4c769e45d8067d7d",
+  "groups": {
+    "a1-02": {
+      "s6": [
+        {
+          "asset": "A102/A.C",
+          "focus": true,
+          "label": "Listen to C",
+          "action": "symbol"
+        },
+        {
+          "asset": "A102/A.D",
+          "focus": true,
+          "label": "Listen to D",
+          "action": "symbol"
+        },
+        {
+          "asset": "A102/A.G",
+          "focus": true,
+          "label": "Listen to G",
+          "action": "symbol"
+        },
+        {
+          "asset": "A102/A.N",
+          "focus": true,
+          "label": "Listen to N",
+          "action": "symbol"
+        },
+        {
+          "asset": "A102/A.Z",
+          "focus": true,
+          "label": "Listen to Z",
+          "action": "symbol"
+        }
+      ],
+      "s2": [
+        {
+          "asset": "A102/V.9",
+          "focus": true,
+          "label": "Reveal and listen to digit 10: 9",
+          "action": "symbol"
+        }
+      ]
+    },
+    "a1-03": {
+      "s71": [
+        {
+          "asset": "A103/D.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/D.2",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/D.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/D.4",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/D.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/D.6",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        }
+      ],
+      "s72": [
+        {
+          "asset": "A103/G.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/G.2",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/G.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/G.4",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/G.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A103/G.6",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        }
+      ]
+    },
+    "a1-04": {
+      "s2": [
+        {
+          "asset": "A104/FS79.0",
+          "focus": true,
+          "label": "Reveal and listen 1: Ana awake and stretching in bed in the morning",
+          "action": "vocabulary"
+        }
+      ],
+      "s6": [
+        {
+          "asset": "A104/D.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.2",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.4",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.6",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        }
+      ],
+      "s_gap99": [
+        {
+          "asset": "A104/D.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.2",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.4",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A104/D.6",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        }
+      ]
+    },
+    "a1-06": {
+      "s7": [
+        {
+          "asset": "A106/D.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A106/D.2",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A106/D.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A106/D.4",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A106/D.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "A106/D.6",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        }
+      ]
+    },
+    "a2-02": {
+      "s2": [
+        {
+          "asset": "Course/A202-FS81.0",
+          "focus": true,
+          "label": "Reveal and listen 1: visited a museum",
+          "action": "vocabulary"
+        },
+        {
+          "asset": "Course/A202-FS81.1",
+          "focus": true,
+          "label": "Reveal and listen 2: went to a market",
+          "action": "vocabulary"
+        },
+        {
+          "asset": "Course/A202-FS81.2",
+          "focus": true,
+          "label": "Reveal and listen 3: had coffee",
+          "action": "vocabulary"
+        }
+      ],
+      "s_dialogue1": [
+        {
+          "asset": "Course/A202-D81.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "Course/A202-D81.2",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "Course/A202-D81.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "Course/A202-D81.4",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        }
+      ],
+      "s_dialogue2": [
+        {
+          "asset": "Course/A202-D81.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "Course/A202-D81.6",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "Course/A202-D81.7",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "Course/A202-D81.8",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        }
+      ]
+    },
+    "a2-03": {
+      "s2": [
+        {
+          "asset": "Course/A203-FS81.0",
+          "focus": true,
+          "label": "Reveal and listen 1: wait for the bus",
+          "action": "vocabulary"
+        }
+      ]
+    },
+    "extra-influencer-routine": {
+      "morning-scene": [
+        {
+          "asset": "InfluencerRoutine/V.1.4",
+          "focus": true,
+          "label": "4: make the bed",
+          "action": "hotspot"
+        },
+        {
+          "asset": "InfluencerRoutine/V.1.5",
+          "focus": true,
+          "label": "5: make coffee",
+          "action": "hotspot"
+        },
+        {
+          "asset": "InfluencerRoutine/V.1.6",
+          "focus": true,
+          "label": "6: have breakfast",
+          "action": "hotspot"
+        }
+      ],
+      "morning-dialogue": [
+        {
+          "asset": "InfluencerRoutine/D.1.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.1.2",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.1.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.1.4",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.1.5",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.1.6",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        }
+      ],
+      "ready-scene": [
+        {
+          "asset": "InfluencerRoutine/V.2.2",
+          "focus": true,
+          "label": "2: get dressed",
+          "action": "hotspot"
+        }
+      ],
+      "gym-scene": [
+        {
+          "asset": "InfluencerRoutine/V.3.6",
+          "focus": true,
+          "label": "6: stretch",
+          "action": "hotspot"
+        }
+      ],
+      "gym-dialogue": [
+        {
+          "asset": "InfluencerRoutine/D.3.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.3.2",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.3.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.3.4",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.3.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.3.6",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        }
+      ],
+      "night-dialogue": [
+        {
+          "asset": "InfluencerRoutine/D.4.1",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.4.2",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.4.3",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.4.4",
+          "focus": true,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.4.5",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        },
+        {
+          "asset": "InfluencerRoutine/D.4.6",
+          "focus": false,
+          "label": null,
+          "action": "dialogue"
+        }
+      ],
+      "bedtime-message": [
+        {
+          "asset": "InfluencerRoutine/L.1",
+          "focus": true,
+          "label": null,
+          "action": "listening"
+        }
+      ]
+    }
+  },
+  "assets": {
+    "A102/A.C": {
+      "id": "A.C",
+      "spokenText": "C",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.C.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "83581d0a6d5cfb43f5819f1f355fd1ce65b7c1b9828df34376a9f86e8838d9fc",
+      "provenanceSha256": "83581d0a6d5cfb43f5819f1f355fd1ce65b7c1b9828df34376a9f86e8838d9fc",
+      "publishedAssets": ["assets/A.C-CSIfFLGl.mp3"],
+      "folder": "A102"
+    },
+    "A102/A.D": {
+      "id": "A.D",
+      "spokenText": "D",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.D.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "43de164fa5f6b8d049342eb47bd2c3cd74eee9481e841f363e56f221f9087775",
+      "provenanceSha256": "43de164fa5f6b8d049342eb47bd2c3cd74eee9481e841f363e56f221f9087775",
+      "publishedAssets": ["assets/A.D-D1GQWQo4.mp3"],
+      "folder": "A102"
+    },
+    "A102/A.G": {
+      "id": "A.G",
+      "spokenText": "G",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.G.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f",
+      "provenanceSha256": "1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f",
+      "publishedAssets": ["assets/A.G-C7uutHiQ.mp3"],
+      "folder": "A102"
+    },
+    "A102/A.N": {
+      "id": "A.N",
+      "spokenText": "N",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.N.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "ac9a3372a5a0a0b5457dd025a74fbb85c69b9dcfa0a8637dff5295807d8a280a",
+      "provenanceSha256": "ac9a3372a5a0a0b5457dd025a74fbb85c69b9dcfa0a8637dff5295807d8a280a",
+      "publishedAssets": ["assets/A.N-DkjGpTgt.mp3"],
+      "folder": "A102"
+    },
+    "A102/A.Z": {
+      "id": "A.Z",
+      "spokenText": "Z",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.Z.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "eb263c40af22cbf4735b16b52b4527a9371d77b19f72b16360ec7886e2cded37",
+      "provenanceSha256": "eb263c40af22cbf4735b16b52b4527a9371d77b19f72b16360ec7886e2cded37",
+      "publishedAssets": ["assets/A.Z-CS18l4N0.mp3"],
+      "folder": "A102"
+    },
+    "A102/V.9": {
+      "id": "V.9",
+      "spokenText": "nine",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/V.9.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "e801511fded029f3533d0832526fcbe1e34311cf6ad6898615c3bb4fe211c77b",
+      "provenanceSha256": "e801511fded029f3533d0832526fcbe1e34311cf6ad6898615c3bb4fe211c77b",
+      "publishedAssets": ["assets/V.9-BWeDRS2Z.mp3"],
+      "folder": "A102"
+    },
+    "A103/D.1": {
+      "id": "D.1",
+      "spokenText": "Who’s this?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A103/assets/audio/D.1.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "4da3c54af9d8a94e410cde677f6f9590aa9d98f732364b4265f2fb82b5bcf4c6",
+      "provenanceSha256": "4da3c54af9d8a94e410cde677f6f9590aa9d98f732364b4265f2fb82b5bcf4c6",
+      "publishedAssets": ["assets/D.1-CcsUqMmI.mp3"],
+      "folder": "A103"
+    },
+    "A103/D.2": {
+      "id": "D.2",
+      "spokenText": "This is my brother, Leo. He’s a student.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/D.2.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "7fe1717ead18a4f5cf2bc7fc57d35d9b22a290d288e2732da0a34d37b5fdde0d",
+      "provenanceSha256": "7fe1717ead18a4f5cf2bc7fc57d35d9b22a290d288e2732da0a34d37b5fdde0d",
+      "publishedAssets": ["assets/D.2-CA8REaV6.mp3"],
+      "folder": "A103"
+    },
+    "A103/D.3": {
+      "id": "D.3",
+      "spokenText": "And who are they?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A103/assets/audio/D.3.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "ecd4cdfae1b41b20fea73a10466859acc08190f06031eb81438d20a0ff5d77a7",
+      "provenanceSha256": "ecd4cdfae1b41b20fea73a10466859acc08190f06031eb81438d20a0ff5d77a7",
+      "publishedAssets": ["assets/D.3-CgKDDEK1.mp3"],
+      "folder": "A103"
+    },
+    "A103/D.4": {
+      "id": "D.4",
+      "spokenText": "These are my parents. They’re from Recife.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/D.4.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "fd61dbda5f6f951e7255a08bae863fc40951689231805d0ff539babe35a0199a",
+      "provenanceSha256": "fd61dbda5f6f951e7255a08bae863fc40951689231805d0ff539babe35a0199a",
+      "publishedAssets": ["assets/D.4-Dnu8FWQd.mp3"],
+      "folder": "A103"
+    },
+    "A103/D.5": {
+      "id": "D.5",
+      "spokenText": "Is your mother a teacher?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A103/assets/audio/D.5.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "02bd4858de5944ebd8a793dccfccd3e14ed76b4ec29e6db818f8f6d942829774",
+      "provenanceSha256": "02bd4858de5944ebd8a793dccfccd3e14ed76b4ec29e6db818f8f6d942829774",
+      "publishedAssets": ["assets/D.5-JYT-bOul.mp3"],
+      "folder": "A103"
+    },
+    "A103/D.6": {
+      "id": "D.6",
+      "spokenText": "No, she isn’t. She’s a doctor.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/D.6.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "2465c3c8efa0d48b57b947d683477306c211a7638c03f1d963cf54b61ca134ce",
+      "provenanceSha256": "2465c3c8efa0d48b57b947d683477306c211a7638c03f1d963cf54b61ca134ce",
+      "publishedAssets": ["assets/D.6-CNnidnjz.mp3"],
+      "folder": "A103"
+    },
+    "A103/G.1": {
+      "id": "G.1",
+      "spokenText": "Who’s this?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A103/assets/audio/G.1.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "4da3c54af9d8a94e410cde677f6f9590aa9d98f732364b4265f2fb82b5bcf4c6",
+      "provenanceSha256": "4da3c54af9d8a94e410cde677f6f9590aa9d98f732364b4265f2fb82b5bcf4c6",
+      "publishedAssets": ["assets/D.1-CcsUqMmI.mp3"],
+      "folder": "A103"
+    },
+    "A103/G.2": {
+      "id": "G.2",
+      "spokenText": "This is my sister, Bia.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/G.2.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "c6ce5f6e266f9e0e589eed35368e0897668e7b6df62e7c4aee6a8f53497b3341",
+      "provenanceSha256": "c6ce5f6e266f9e0e589eed35368e0897668e7b6df62e7c4aee6a8f53497b3341",
+      "publishedAssets": ["assets/G.2-D4qs4-JS.mp3"],
+      "folder": "A103"
+    },
+    "A103/G.3": {
+      "id": "G.3",
+      "spokenText": "Is she a teacher?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A103/assets/audio/G.3.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "6b983ac413f46adfaad254f91e2f5e80a8b9c3b464bc9bdd1cfdd596cb08c556",
+      "provenanceSha256": "6b983ac413f46adfaad254f91e2f5e80a8b9c3b464bc9bdd1cfdd596cb08c556",
+      "publishedAssets": ["assets/G.3-yI59JcDB.mp3"],
+      "folder": "A103"
+    },
+    "A103/G.4": {
+      "id": "G.4",
+      "spokenText": "No, she isn’t. She’s a cook.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/G.4.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "522e8c284adc312c57b652872619986b416cc40bd524c982e2877027f00505fa",
+      "provenanceSha256": "522e8c284adc312c57b652872619986b416cc40bd524c982e2877027f00505fa",
+      "publishedAssets": ["assets/G.4-N3so1xYu.mp3"],
+      "folder": "A103"
+    },
+    "A103/G.5": {
+      "id": "G.5",
+      "spokenText": "Where is she from?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A103/assets/audio/G.5.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "ebeed586ddc4d4839e87f3227f39e949c9a7d5a233de795a98be9328ce40dad8",
+      "provenanceSha256": "ebeed586ddc4d4839e87f3227f39e949c9a7d5a233de795a98be9328ce40dad8",
+      "publishedAssets": ["assets/G.5-5C1gED3w.mp3"],
+      "folder": "A103"
+    },
+    "A103/G.6": {
+      "id": "G.6",
+      "spokenText": "She’s from Recife.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/G.6.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "72b00aa10365454e8f02b6e1b9d9f9e7c5c201aa168ee1f9dd919c69f57c39f6",
+      "provenanceSha256": "72b00aa10365454e8f02b6e1b9d9f9e7c5c201aa168ee1f9dd919c69f57c39f6",
+      "publishedAssets": ["assets/G.6-0M9L62Zo.mp3"],
+      "folder": "A103"
+    },
+    "A104/FS79.0": {
+      "id": "FS79.0",
+      "spokenText": "wake up. I wake up at seven.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A104/assets/audio/FS79.0.mp3",
+      "provenance": "stories/materials/A104/audio-provenance79.json",
+      "sourceSha256": "cdb6edd66c7fe823a4096c9f6c8c6b056f2d5333200d0413095cadb8c3047ce8",
+      "provenanceSha256": "cdb6edd66c7fe823a4096c9f6c8c6b056f2d5333200d0413095cadb8c3047ce8",
+      "publishedAssets": ["assets/FS79.0-Bzq4BrnQ.mp3"],
+      "folder": "A104"
+    },
+    "A104/D.1": {
+      "id": "D.1",
+      "spokenText": "What time do you get up?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A104/assets/audio/D.1.mp3",
+      "provenance": "stories/materials/A104/audio-provenance.json",
+      "sourceSha256": "7392bfbd904f145fbbb0d4acbca205278903684deaec418524e819e5ae6b6ce4",
+      "provenanceSha256": "7392bfbd904f145fbbb0d4acbca205278903684deaec418524e819e5ae6b6ce4",
+      "publishedAssets": ["assets/D.1-DaCvzvTz.mp3"],
+      "folder": "A104"
+    },
+    "A104/D.2": {
+      "id": "D.2",
+      "spokenText": "I always get up early, at six. I work in the morning.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A104/assets/audio/D.2.mp3",
+      "provenance": "stories/materials/A104/audio-provenance.json",
+      "sourceSha256": "17d883bae99cd8710396c0a95c95d5281c54a55bed868ed141535bc179e8b720",
+      "provenanceSha256": "17d883bae99cd8710396c0a95c95d5281c54a55bed868ed141535bc179e8b720",
+      "publishedAssets": ["assets/D.2-DFYPcDBA.mp3"],
+      "folder": "A104"
+    },
+    "A104/D.3": {
+      "id": "D.3",
+      "spokenText": "And in the evening?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A104/assets/audio/D.3.mp3",
+      "provenance": "stories/materials/A104/audio-provenance.json",
+      "sourceSha256": "d3dafd9b347b2aad3b5b746d76168d5fad56ce654026a2a18459aa7e35d27a62",
+      "provenanceSha256": "d3dafd9b347b2aad3b5b746d76168d5fad56ce654026a2a18459aa7e35d27a62",
+      "publishedAssets": ["assets/D.3-DIAyzUke.mp3"],
+      "folder": "A104"
+    },
+    "A104/D.4": {
+      "id": "D.4",
+      "spokenText": "I study on Monday and Wednesday, after work.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A104/assets/audio/D.4.mp3",
+      "provenance": "stories/materials/A104/audio-provenance.json",
+      "sourceSha256": "172767563b168c0d86ea5e5565c56ca3a5b3e3726b74ea3d725137d9f5d86818",
+      "provenanceSha256": "172767563b168c0d86ea5e5565c56ca3a5b3e3726b74ea3d725137d9f5d86818",
+      "publishedAssets": ["assets/D.4-DRRntwwV.mp3"],
+      "folder": "A104"
+    },
+    "A104/D.5": {
+      "id": "D.5",
+      "spokenText": "I go to the gym on Tuesday at seven in the evening. Are you free?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A104/assets/audio/D.5.mp3",
+      "provenance": "stories/materials/A104/audio-provenance.json",
+      "sourceSha256": "d6a6b1ea9ad48663bc08706393348da3b754083e5237f1d1c1f6a6336e1e2942",
+      "provenanceSha256": "d6a6b1ea9ad48663bc08706393348da3b754083e5237f1d1c1f6a6336e1e2942",
+      "publishedAssets": ["assets/D.5-Dfs2S8ar.mp3"],
+      "folder": "A104"
+    },
+    "A104/D.6": {
+      "id": "D.6",
+      "spokenText": "Yes, I am. Great! See you on Tuesday.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A104/assets/audio/D.6.mp3",
+      "provenance": "stories/materials/A104/audio-provenance.json",
+      "sourceSha256": "856645f6274b6d088cea0cfabeacd192a1f97d2f4b3445a3ee064549e6d35801",
+      "provenanceSha256": "856645f6274b6d088cea0cfabeacd192a1f97d2f4b3445a3ee064549e6d35801",
+      "publishedAssets": ["assets/D.6-PjeRAgFg.mp3"],
+      "folder": "A104"
+    },
+    "A106/D.1": {
+      "id": "D.1",
+      "spokenText": "Is this your dog?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A106/assets/audio/D.1.mp3",
+      "provenance": "stories/materials/A106/audio-provenance.json",
+      "sourceSha256": "25850bd1a842a2e212961151181fc4f27d054e385c1aa1ea5a4d56d9d683930a",
+      "provenanceSha256": "25850bd1a842a2e212961151181fc4f27d054e385c1aa1ea5a4d56d9d683930a",
+      "publishedAssets": ["assets/D.1-Vmu5NZYH.mp3"],
+      "folder": "A106"
+    },
+    "A106/D.2": {
+      "id": "D.2",
+      "spokenText": "Yes! This is Thor. He’s three.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A106/assets/audio/D.2.mp3",
+      "provenance": "stories/materials/A106/audio-provenance.json",
+      "sourceSha256": "0cb0eed0027b85cc6b3255d9e5cd53129ba086120ad25d0c670502a68a24f026",
+      "provenanceSha256": "0cb0eed0027b85cc6b3255d9e5cd53129ba086120ad25d0c670502a68a24f026",
+      "publishedAssets": ["assets/D.2-C1c1rAny.mp3"],
+      "folder": "A106"
+    },
+    "A106/D.3": {
+      "id": "D.3",
+      "spokenText": "Hi, Thor! Do you have a cat too?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A106/assets/audio/D.3.mp3",
+      "provenance": "stories/materials/A106/audio-provenance.json",
+      "sourceSha256": "3d276e990956195e6d2760229d3a7d790f56dba49c32fcad99e9634b78e6d4eb",
+      "provenanceSha256": "3d276e990956195e6d2760229d3a7d790f56dba49c32fcad99e9634b78e6d4eb",
+      "publishedAssets": ["assets/D.3-CyrJp1b_.mp3"],
+      "folder": "A106"
+    },
+    "A106/D.4": {
+      "id": "D.4",
+      "spokenText": "Yes, I do. Her name is Mia. Mia! Where’s Mia?",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A106/assets/audio/D.4.mp3",
+      "provenance": "stories/materials/A106/audio-provenance.json",
+      "sourceSha256": "74798f15370275815f8a27932afb406b00d2521db9a49631db33ed2a1e55f5f2",
+      "provenanceSha256": "74798f15370275815f8a27932afb406b00d2521db9a49631db33ed2a1e55f5f2",
+      "publishedAssets": ["assets/D.4-BYfHPoO6.mp3"],
+      "folder": "A106"
+    },
+    "A106/D.5": {
+      "id": "D.5",
+      "spokenText": "Is she on the sofa?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/A106/assets/audio/D.5.mp3",
+      "provenance": "stories/materials/A106/audio-provenance.json",
+      "sourceSha256": "b2bf9e1b1ae29a6ed7171d826b4891a4d561f835f3dc72717a80b4c5aec289e3",
+      "provenanceSha256": "b2bf9e1b1ae29a6ed7171d826b4891a4d561f835f3dc72717a80b4c5aec289e3",
+      "publishedAssets": ["assets/D.5-Dlg6i94w.mp3"],
+      "folder": "A106"
+    },
+    "A106/D.6": {
+      "id": "D.6",
+      "spokenText": "No, she isn’t. Look! She’s under the bed.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A106/assets/audio/D.6.mp3",
+      "provenance": "stories/materials/A106/audio-provenance.json",
+      "sourceSha256": "e4aec84eac9030162ca697e475ce41c5a498d52bc97785b29e2f0ca8e090ed0f",
+      "provenanceSha256": "e4aec84eac9030162ca697e475ce41c5a498d52bc97785b29e2f0ca8e090ed0f",
+      "publishedAssets": ["assets/D.6-DBgQIo87.mp3"],
+      "folder": "A106"
+    },
+    "Course/A202-FS81.0": {
+      "id": "A202-FS81.0",
+      "spokenText": "visited a museum. I visited a museum on Sunday.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-FS81.0.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "1ea772d20fd92794b5f3fbea3b8bc95d4838aacfaa3101e1d85afee466465645",
+      "provenanceSha256": "1ea772d20fd92794b5f3fbea3b8bc95d4838aacfaa3101e1d85afee466465645",
+      "publishedAssets": ["assets/A202-FS81.0-gRMc1uDL.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-FS81.1": {
+      "id": "A202-FS81.1",
+      "spokenText": "went to a market. We went to a market in the morning.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-FS81.1.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "e9d9f3adc58234d5a3782c62ff9ca9172b20c345731de9c8d576663c6c154db4",
+      "provenanceSha256": "e9d9f3adc58234d5a3782c62ff9ca9172b20c345731de9c8d576663c6c154db4",
+      "publishedAssets": ["assets/A202-FS81.1-CihRTQt5.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-FS81.2": {
+      "id": "A202-FS81.2",
+      "spokenText": "had coffee. I had coffee with a friend.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-FS81.2.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "2b93d60eca42d4820dc75e42da2c41dffcd871db3f857f749bb556411944cd67",
+      "provenanceSha256": "2b93d60eca42d4820dc75e42da2c41dffcd871db3f857f749bb556411944cd67",
+      "publishedAssets": ["assets/A202-FS81.2-BzdCzyv-.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.1": {
+      "id": "A202-D81.1",
+      "spokenText": "How was your weekend? Did you go anywhere?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/Course/assets/audio/A202-D81.1.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "e7454e2785cd11bf656738ef74883a1f45d77220e5fd90f5db4f28e5f497fbbe",
+      "provenanceSha256": "e7454e2785cd11bf656738ef74883a1f45d77220e5fd90f5db4f28e5f497fbbe",
+      "publishedAssets": ["assets/A202-D81.1-D6PIaeV9.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.2": {
+      "id": "A202-D81.2",
+      "spokenText": "Yes! I went to a market on Saturday and had coffee with a friend.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-D81.2.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "f654a0a92946edae62a24a8283b14d03353fd3c18630a937f71c40bddd87c74c",
+      "provenanceSha256": "f654a0a92946edae62a24a8283b14d03353fd3c18630a937f71c40bddd87c74c",
+      "publishedAssets": ["assets/A202-D81.2-Bd6GcgTc.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.3": {
+      "id": "A202-D81.3",
+      "spokenText": "That sounds nice. Did you buy anything?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/Course/assets/audio/A202-D81.3.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "5198f05395f0c02cb64e47283767bb4fda6d8cd83b64ff316a36e733268bfb1f",
+      "provenanceSha256": "5198f05395f0c02cb64e47283767bb4fda6d8cd83b64ff316a36e733268bfb1f",
+      "publishedAssets": ["assets/A202-D81.3-CFFYBSJj.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.4": {
+      "id": "A202-D81.4",
+      "spokenText": "Just some fruit. Then we took photos by the river.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-D81.4.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "57cb9e7a99dea03252a9a2bf5230d509a2e1c6224a4a735b65b6be46989c1449",
+      "provenanceSha256": "57cb9e7a99dea03252a9a2bf5230d509a2e1c6224a4a735b65b6be46989c1449",
+      "publishedAssets": ["assets/A202-D81.4-Hamxqi0X.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.5": {
+      "id": "A202-D81.5",
+      "spokenText": "And what did you do on Sunday?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/Course/assets/audio/A202-D81.5.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "bf230223d666907f18676acd523ad8fbb5ae957dd63d941455991abaf1fa046d",
+      "provenanceSha256": "bf230223d666907f18676acd523ad8fbb5ae957dd63d941455991abaf1fa046d",
+      "publishedAssets": ["assets/A202-D81.5-2jXNBm_C.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.6": {
+      "id": "A202-D81.6",
+      "spokenText": "I stayed at home. I was tired, so I watched a film.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-D81.6.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "522de24369b9b4b52758161953c2ee52e95b5f91d739d2d573ff941560901f41",
+      "provenanceSha256": "522de24369b9b4b52758161953c2ee52e95b5f91d739d2d573ff941560901f41",
+      "publishedAssets": ["assets/A202-D81.6-C9GWcg7S.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.7": {
+      "id": "A202-D81.7",
+      "spokenText": "Was it good? I’m looking for something to watch.",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/Course/assets/audio/A202-D81.7.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "d87443b31adc13127dcaa3a65fbb3b982c59bfebeb14f1f6d1b4be3037c81fb9",
+      "provenanceSha256": "d87443b31adc13127dcaa3a65fbb3b982c59bfebeb14f1f6d1b4be3037c81fb9",
+      "publishedAssets": ["assets/A202-D81.7-DYdLqLgy.mp3"],
+      "folder": "Course"
+    },
+    "Course/A202-D81.8": {
+      "id": "A202-D81.8",
+      "spokenText": "It was really funny! What about you? How was your weekend?",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-D81.8.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "b7ea10304f2ec44b583f89571dd61b842c9154b827cd575d65ff19ce63c0863f",
+      "provenanceSha256": "b7ea10304f2ec44b583f89571dd61b842c9154b827cd575d65ff19ce63c0863f",
+      "publishedAssets": ["assets/A202-D81.8-CmMUStSF.mp3"],
+      "folder": "Course"
+    },
+    "Course/A203-FS81.0": {
+      "id": "A203-FS81.0",
+      "spokenText": "wait for the bus. I was waiting for the bus.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "a7a8abbb0ee7ce9bdd1e947700a35737d41f245adbc104a50cbf77c72349a698",
+      "provenanceSha256": "a7a8abbb0ee7ce9bdd1e947700a35737d41f245adbc104a50cbf77c72349a698",
+      "publishedAssets": ["assets/A203-FS81.0-D0wl4kLU.mp3"],
+      "folder": "Course"
+    },
+    "InfluencerRoutine/V.1.4": {
+      "id": "V.1.4",
+      "spokenText": "make the bed. I make my bed before breakfast",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.1.4.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "e0eed569de67f5a5d22c8aa136caa244bdad583a119fe510a6d45f1c85f160ec",
+      "provenanceSha256": "e0eed569de67f5a5d22c8aa136caa244bdad583a119fe510a6d45f1c85f160ec",
+      "publishedAssets": ["assets/V.1.4-BnH0KiWF.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/V.1.5": {
+      "id": "V.1.5",
+      "spokenText": "make coffee. I make coffee while my breakfast is cooking",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.1.5.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "76d6f2a5676f6cd2437c81b4a3f5f31e517b58199cdf8c6ee93fa0f95d69c575",
+      "provenanceSha256": "76d6f2a5676f6cd2437c81b4a3f5f31e517b58199cdf8c6ee93fa0f95d69c575",
+      "publishedAssets": ["assets/V.1.5-CgqReKUd.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/V.1.6": {
+      "id": "V.1.6",
+      "spokenText": "have breakfast. I have eggs and toast for breakfast",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.1.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "3b162481d386f5593a92b9ff4510db6275f6ace9d0ba2eaec41bd0504fa969cd",
+      "provenanceSha256": "3b162481d386f5593a92b9ff4510db6275f6ace9d0ba2eaec41bd0504fa969cd",
+      "publishedAssets": ["assets/V.1.6-DF5oopFP.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.1.1": {
+      "id": "D.1.1",
+      "spokenText": "What time do you usually wake up?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.1.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "bfdda166744fa89527582bfab865d593be911cd82ba52b75ee8226ac477c399f",
+      "provenanceSha256": "bfdda166744fa89527582bfab865d593be911cd82ba52b75ee8226ac477c399f",
+      "publishedAssets": ["assets/D.1.1-BIcH41eK.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.1.2": {
+      "id": "D.1.2",
+      "spokenText": "Around seven. I get out of bed, open the curtains and make my bed",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.2.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "0292c2bc0477e25a30b48edf955bed1728bdbd1b2933f0222aa794e74dab9a56",
+      "provenanceSha256": "0292c2bc0477e25a30b48edf955bed1728bdbd1b2933f0222aa794e74dab9a56",
+      "publishedAssets": ["assets/D.1.2-D08HoIDI.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.1.3": {
+      "id": "D.1.3",
+      "spokenText": "Do you check your phone straight away?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.3.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "c310f1fe50b3894f7d150c18b2f58fb8636e3802517f34439227587ba2c65e14",
+      "provenanceSha256": "c310f1fe50b3894f7d150c18b2f58fb8636e3802517f34439227587ba2c65e14",
+      "publishedAssets": ["assets/D.1.3-C7IFgTwo.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.1.4": {
+      "id": "D.1.4",
+      "spokenText": "No, I don’t. I brush my teeth and have breakfast first",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.4.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "6509bfb282ceb1396242d34db36edd259dd3b0cba824038394410ac822fa98a2",
+      "provenanceSha256": "6509bfb282ceb1396242d34db36edd259dd3b0cba824038394410ac822fa98a2",
+      "publishedAssets": ["assets/D.1.4-CQYteBZ_.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.1.5": {
+      "id": "D.1.5",
+      "spokenText": "What do you usually have for breakfast?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.5.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "6be879ccabb4dc02969db49cdf18dc5f7fc242d33403746ed06113332bdedecb",
+      "provenanceSha256": "6be879ccabb4dc02969db49cdf18dc5f7fc242d33403746ed06113332bdedecb",
+      "publishedAssets": ["assets/D.1.5-DUSU_Xz1.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.1.6": {
+      "id": "D.1.6",
+      "spokenText": "Eggs and toast, with a cup of coffee. Then I plan my content",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "37445df714e341f8099b4a43cb173e4296ceafac9a3b3875cc851682d042a317",
+      "provenanceSha256": "37445df714e341f8099b4a43cb173e4296ceafac9a3b3875cc851682d042a317",
+      "publishedAssets": ["assets/D.1.6-BuMIRgjN.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/V.2.2": {
+      "id": "V.2.2",
+      "spokenText": "get dressed. I get dressed after breakfast",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.2.2.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "ba383b24a8b6948a8cdfd615f25329e1142bdac61a7bb0655983f5ba8fdb47c1",
+      "provenanceSha256": "ba383b24a8b6948a8cdfd615f25329e1142bdac61a7bb0655983f5ba8fdb47c1",
+      "publishedAssets": ["assets/V.2.2-fHPfRlN_.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/V.3.6": {
+      "id": "V.3.6",
+      "spokenText": "stretch. I stretch at the end of my workout",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.3.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "1cf3eeed92646ca6a94439941d576beb14f7ff62029827036eb117035da639e9",
+      "provenanceSha256": "1cf3eeed92646ca6a94439941d576beb14f7ff62029827036eb117035da639e9",
+      "publishedAssets": ["assets/V.3.6-1-D-cINa.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.3.1": {
+      "id": "D.3.1",
+      "spokenText": "How often do you go to the gym?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.3.1.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "170e2232b1f5266f3d1856c451ef3b9a08706b656213bd5affa64e545a43a018",
+      "provenanceSha256": "170e2232b1f5266f3d1856c451ef3b9a08706b656213bd5affa64e545a43a018",
+      "publishedAssets": ["assets/D.3.1-DXsscWVN.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.3.2": {
+      "id": "D.3.2",
+      "spokenText": "Three times a week. I usually go in the afternoon",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.3.2.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "8adf94553b272f1fcbc480d2a72c98318125bb049f84f2394caa26e6c3518601",
+      "provenanceSha256": "8adf94553b272f1fcbc480d2a72c98318125bb049f84f2394caa26e6c3518601",
+      "publishedAssets": ["assets/D.3.2-CaWHqzuS.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.3.3": {
+      "id": "D.3.3",
+      "spokenText": "What do you do when you get there?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.3.3.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "1408b3735e8ca977d550ec2fbc7ecd6d1f4b7db8240630e1766311e0efd87583",
+      "provenanceSha256": "1408b3735e8ca977d550ec2fbc7ecd6d1f4b7db8240630e1766311e0efd87583",
+      "publishedAssets": ["assets/D.3.3-DIRRD7f3.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.3.4": {
+      "id": "D.3.4",
+      "spokenText": "I warm up, then I lift weights and use a few machines",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.3.4.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "c99878918c9853e10bdc809f11b8ec854722202ad19e727e225b1173f3663a7b",
+      "provenanceSha256": "c99878918c9853e10bdc809f11b8ec854722202ad19e727e225b1173f3663a7b",
+      "publishedAssets": ["assets/D.3.4-BTtZowdZ.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.3.5": {
+      "id": "D.3.5",
+      "spokenText": "Do you film your whole workout?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.3.5.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "91d753bea696cd81562ea8771977b6b5e5c132cbd2c064cbdbc219f5a1e1a785",
+      "provenanceSha256": "91d753bea696cd81562ea8771977b6b5e5c132cbd2c064cbdbc219f5a1e1a785",
+      "publishedAssets": ["assets/D.3.5-BMegjqBU.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.3.6": {
+      "id": "D.3.6",
+      "spokenText": "No, just a few clips. I put my phone away between exercises and stretch at the end",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.3.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "57c22e5ca2a7f368fd655c455fb1588df8e19c56686cbe23bbe885246800fe12",
+      "provenanceSha256": "57c22e5ca2a7f368fd655c455fb1588df8e19c56686cbe23bbe885246800fe12",
+      "publishedAssets": ["assets/D.3.6-BKuLHJHH.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.4.1": {
+      "id": "D.4.1",
+      "spokenText": "What do you usually do after dinner?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.4.1.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "0f4bb51123a9ff60861bfc2dfe2f2f362b7481429225115b4c8f47f30e80b559",
+      "provenanceSha256": "0f4bb51123a9ff60861bfc2dfe2f2f362b7481429225115b4c8f47f30e80b559",
+      "publishedAssets": ["assets/D.4.1-B1Kb6zHu.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.4.2": {
+      "id": "D.4.2",
+      "spokenText": "I choose my clothes and pack my gym bag for the next day",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.4.2.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "203c666ed922de0798ef844b9c9de25501164ed6d0df827ba91bb5d01a9e0373",
+      "provenanceSha256": "203c666ed922de0798ef844b9c9de25501164ed6d0df827ba91bb5d01a9e0373",
+      "publishedAssets": ["assets/D.4.2-D7FSfImT.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.4.3": {
+      "id": "D.4.3",
+      "spokenText": "Do you have a skincare routine?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.4.3.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "c02d455a119cdd666453b063e49c1275342164867e80c24f7d9b9fbea161a46d",
+      "provenanceSha256": "c02d455a119cdd666453b063e49c1275342164867e80c24f7d9b9fbea161a46d",
+      "publishedAssets": ["assets/D.4.3-D3VeWVuh.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.4.4": {
+      "id": "D.4.4",
+      "spokenText": "Yes, I remove my makeup, wash my face and put on moisturizer",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.4.4.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "e29d7a0b9ae9cd187d4e297e67e1628d8f3f9e768a6673d8d9b78532f5c5d855",
+      "provenanceSha256": "e29d7a0b9ae9cd187d4e297e67e1628d8f3f9e768a6673d8d9b78532f5c5d855",
+      "publishedAssets": ["assets/D.4.4-tac6PUZc.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.4.5": {
+      "id": "D.4.5",
+      "spokenText": "How do you relax before bed?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.4.5.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "f0abb696881474648b810d2b61854190c0a88117544d900217f025f7ddc8c8c6",
+      "provenanceSha256": "f0abb696881474648b810d2b61854190c0a88117544d900217f025f7ddc8c8c6",
+      "publishedAssets": ["assets/D.4.5-8U05RMft.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/D.4.6": {
+      "id": "D.4.6",
+      "spokenText": "I put on my pajamas and read for a few minutes. I don’t take my phone to bed",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.4.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "3a66dcd6eb0cf604bfa7805cf409c1517d75d24322aa3881c19a5ab1e2fbd7bf",
+      "provenanceSha256": "3a66dcd6eb0cf604bfa7805cf409c1517d75d24322aa3881c19a5ab1e2fbd7bf",
+      "publishedAssets": ["assets/D.4.6-BAtBclH8.mp3"],
+      "folder": "InfluencerRoutine"
+    },
+    "InfluencerRoutine/L.1": {
+      "id": "L.1",
+      "spokenText": "On most days, I wake up around seven and have coffee and toast. I plan my content before I start filming. Before the gym, I choose a comfortable outfit, tie my hair up and pack a towel and a water bottle. I go three times a week, usually in the afternoon. I warm up, lift weights and stretch at the end. I don’t post every clip I film. I save some for another day. After dinner, I reply to messages and do my skincare. I wash my face and put on moisturizer. Before bed, I leave my phone on my desk because I sleep better that way. What about you? What helps you relax at night?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/L.1.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "5db420152368bc090c4d4edae2cc3c6314f790745d18d2298c74003174f3d9d8",
+      "provenanceSha256": "5db420152368bc090c4d4edae2cc3c6314f790745d18d2298c74003174f3d9d8",
+      "publishedAssets": ["assets/L.1-BUplD7B_.mp3"],
+      "folder": "InfluencerRoutine"
+    }
+  },
+  "focus": {
+    "A102/A.C": {
+      "id": "A.C",
+      "spokenText": "C",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.C.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "83581d0a6d5cfb43f5819f1f355fd1ce65b7c1b9828df34376a9f86e8838d9fc",
+      "provenanceSha256": "83581d0a6d5cfb43f5819f1f355fd1ce65b7c1b9828df34376a9f86e8838d9fc",
+      "publishedAssets": ["assets/A.C-CSIfFLGl.mp3"],
+      "folder": "A102",
+      "sameBytesInSource": ["stories/materials/A102/assets/audio/A.C.mp3"],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 0.603719,
+        "silence": [
+          ["silence_start", 0.38805],
+          ["silence_end", 0.603719]
+        ],
+        "peakDb": -2.2
+      },
+      "transcript": "C.",
+      "isolatedAnalysis": {
+        "heard": "see",
+        "issues": "",
+        "uncertainty": ""
+      }
+    },
+    "A102/A.D": {
+      "id": "A.D",
+      "spokenText": "D",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.D.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "43de164fa5f6b8d049342eb47bd2c3cd74eee9481e841f363e56f221f9087775",
+      "provenanceSha256": "43de164fa5f6b8d049342eb47bd2c3cd74eee9481e841f363e56f221f9087775",
+      "publishedAssets": ["assets/A.D-D1GQWQo4.mp3"],
+      "folder": "A102",
+      "sameBytesInSource": ["stories/materials/A102/assets/audio/A.D.mp3"],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 0.650159,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0636735],
+          ["silence_start", 0.422132],
+          ["silence_end", 0.650159]
+        ],
+        "peakDb": -9.1
+      },
+      "transcript": "D.",
+      "isolatedAnalysis": {
+        "heard": "d",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "A102/A.G": {
+      "id": "A.G",
+      "spokenText": "G",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.G.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f",
+      "provenanceSha256": "1107c63d73a7a8f3f3d02583b59c63ab27d04f41ef99dba5128c26596898455f",
+      "publishedAssets": ["assets/A.G-C7uutHiQ.mp3"],
+      "folder": "A102",
+      "sameBytesInSource": ["stories/materials/A102/assets/audio/A.G.mp3"],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a1-02.module.ts"
+      ],
+      "acoustics": {
+        "duration": 0.510839,
+        "silence": [
+          ["silence_start", 0.325283],
+          ["silence_end", 0.510839]
+        ],
+        "peakDb": -8.3
+      },
+      "transcript": "G.",
+      "isolatedAnalysis": {
+        "heard": "g",
+        "issues": "",
+        "uncertainty": ""
+      }
+    },
+    "A102/A.N": {
+      "id": "A.N",
+      "spokenText": "N",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.N.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "ac9a3372a5a0a0b5457dd025a74fbb85c69b9dcfa0a8637dff5295807d8a280a",
+      "provenanceSha256": "ac9a3372a5a0a0b5457dd025a74fbb85c69b9dcfa0a8637dff5295807d8a280a",
+      "publishedAssets": ["assets/A.N-DkjGpTgt.mp3"],
+      "folder": "A102",
+      "sameBytesInSource": [
+        "stories/materials/A102/assets/audio/A.N.mp3",
+        "stories/materials/Practice/assets/flashcards124/ac9a3372a5a0a0b5457dd025a74fbb85c69b9dcfa0a8637dff5295807d8a280a.mp3"
+      ],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 0.603719,
+        "silence": [
+          ["silence_start", 0.277007],
+          ["silence_end", 0.603719]
+        ],
+        "peakDb": -0.7
+      },
+      "transcript": "And-",
+      "isolatedAnalysis": {
+        "heard": "and",
+        "issues": [],
+        "uncertainty": false
+      }
+    },
+    "A102/A.Z": {
+      "id": "A.Z",
+      "spokenText": "Z",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/A.Z.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "eb263c40af22cbf4735b16b52b4527a9371d77b19f72b16360ec7886e2cded37",
+      "provenanceSha256": "eb263c40af22cbf4735b16b52b4527a9371d77b19f72b16360ec7886e2cded37",
+      "publishedAssets": ["assets/A.Z-CS18l4N0.mp3"],
+      "folder": "A102",
+      "sameBytesInSource": [
+        "stories/materials/A102/assets/audio/A.Z.mp3",
+        "stories/materials/Practice/assets/flashcards124/eb263c40af22cbf4735b16b52b4527a9371d77b19f72b16360ec7886e2cded37.mp3"
+      ],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 0.650159,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.159116],
+          ["silence_start", 0.498118],
+          ["silence_end", 0.650159]
+        ],
+        "peakDb": -4.6
+      },
+      "transcript": "Z.",
+      "isolatedAnalysis": {
+        "error": 429
+      }
+    },
+    "A102/V.9": {
+      "id": "V.9",
+      "spokenText": "nine",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A102/assets/audio/V.9.mp3",
+      "provenance": "stories/materials/A102/audio-provenance.json",
+      "sourceSha256": "e801511fded029f3533d0832526fcbe1e34311cf6ad6898615c3bb4fe211c77b",
+      "provenanceSha256": "e801511fded029f3533d0832526fcbe1e34311cf6ad6898615c3bb4fe211c77b",
+      "publishedAssets": ["assets/V.9-BWeDRS2Z.mp3"],
+      "folder": "A102",
+      "sameBytesInSource": ["stories/materials/A102/assets/audio/V.9.mp3"],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a1-02.module.ts"
+      ],
+      "acoustics": {
+        "duration": 0.557279,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.11229],
+          ["silence_start", 0.379433],
+          ["silence_end", 0.557279]
+        ],
+        "peakDb": -0.6
+      },
+      "transcript": "Nine.",
+      "isolatedAnalysis": {
+        "heard": "nine",
+        "issues": [],
+        "uncertainty": false
+      }
+    },
+    "A103/D.2": {
+      "id": "D.2",
+      "spokenText": "This is my brother, Leo. He’s a student.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/D.2.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "7fe1717ead18a4f5cf2bc7fc57d35d9b22a290d288e2732da0a34d37b5fdde0d",
+      "provenanceSha256": "7fe1717ead18a4f5cf2bc7fc57d35d9b22a290d288e2732da0a34d37b5fdde0d",
+      "publishedAssets": ["assets/D.2-CA8REaV6.mp3"],
+      "folder": "A103",
+      "sameBytesInSource": ["stories/materials/A103/assets/audio/D.2.mp3"],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a1-03.module.ts"
+      ],
+      "acoustics": {
+        "duration": 2.832834,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0912698],
+          ["silence_start", 1.273265],
+          ["silence_end", 1.737596],
+          ["silence_start", 2.028141],
+          ["silence_end", 2.071451],
+          ["silence_start", 2.449342],
+          ["silence_end", 2.832834]
+        ],
+        "peakDb": -5.3
+      },
+      "transcript": "This is my brother, Leo. He's a student.",
+      "isolatedAnalysis": {
+        "heard": "This is my brother Leo. He's a student.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "A103/D.4": {
+      "id": "D.4",
+      "spokenText": "These are my parents. They’re from Recife.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/D.4.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "fd61dbda5f6f951e7255a08bae863fc40951689231805d0ff539babe35a0199a",
+      "provenanceSha256": "fd61dbda5f6f951e7255a08bae863fc40951689231805d0ff539babe35a0199a",
+      "publishedAssets": ["assets/D.4-Dnu8FWQd.mp3"],
+      "folder": "A103",
+      "sameBytesInSource": ["stories/materials/A103/assets/audio/D.4.mp3"],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a1-03.module.ts"
+      ],
+      "acoustics": {
+        "duration": 3.04,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0395238],
+          ["silence_start", 1.178163],
+          ["silence_end", 1.407438],
+          ["silence_start", 2.737619],
+          ["silence_end", 3.04]
+        ],
+        "peakDb": -8.8
+      },
+      "transcript": "These are my parents. They're from Recife.",
+      "isolatedAnalysis": {
+        "heard": "These are my parents. They're from Recife.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "A103/D.6": {
+      "id": "D.6",
+      "spokenText": "No, she isn’t. She’s a doctor.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/D.6.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "2465c3c8efa0d48b57b947d683477306c211a7638c03f1d963cf54b61ca134ce",
+      "provenanceSha256": "2465c3c8efa0d48b57b947d683477306c211a7638c03f1d963cf54b61ca134ce",
+      "publishedAssets": ["assets/D.6-CNnidnjz.mp3"],
+      "folder": "A103",
+      "sameBytesInSource": ["stories/materials/A103/assets/audio/D.6.mp3"],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a1-03.module.ts"
+      ],
+      "acoustics": {
+        "duration": 1.811156,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0414512],
+          ["silence_start", 1.132177],
+          ["silence_end", 1.171406],
+          ["silence_start", 1.180499],
+          ["silence_end", 1.233946],
+          ["silence_start", 1.470068],
+          ["silence_end", 1.811156]
+        ],
+        "peakDb": -3.5
+      },
+      "transcript": "No, she isn't. She's a doctor.",
+      "isolatedAnalysis": {
+        "error": 429
+      }
+    },
+    "A103/G.2": {
+      "id": "G.2",
+      "spokenText": "This is my sister, Bia.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/G.2.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "c6ce5f6e266f9e0e589eed35368e0897668e7b6df62e7c4aee6a8f53497b3341",
+      "provenanceSha256": "c6ce5f6e266f9e0e589eed35368e0897668e7b6df62e7c4aee6a8f53497b3341",
+      "publishedAssets": ["assets/G.2-D4qs4-JS.mp3"],
+      "folder": "A103",
+      "sameBytesInSource": ["stories/materials/A103/assets/audio/G.2.mp3"],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 1.532517,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0932653],
+          ["silence_start", 1.189705],
+          ["silence_end", 1.532517]
+        ],
+        "peakDb": -4.2
+      },
+      "transcript": "This is my sister, Bea.",
+      "isolatedAnalysis": {
+        "heard": "This is my sister, Bia.",
+        "issues": "",
+        "uncertainty": ""
+      }
+    },
+    "A103/G.4": {
+      "id": "G.4",
+      "spokenText": "No, she isn’t. She’s a cook.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/G.4.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "522e8c284adc312c57b652872619986b416cc40bd524c982e2877027f00505fa",
+      "provenanceSha256": "522e8c284adc312c57b652872619986b416cc40bd524c982e2877027f00505fa",
+      "publishedAssets": ["assets/G.4-N3so1xYu.mp3"],
+      "folder": "A103",
+      "sameBytesInSource": ["stories/materials/A103/assets/audio/G.4.mp3"],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 1.718277,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0371882],
+          ["silence_start", 1.174308],
+          ["silence_end", 1.245624],
+          ["silence_start", 1.351678],
+          ["silence_end", 1.718277]
+        ],
+        "peakDb": -2.2
+      },
+      "transcript": "No, she isn't. She's a cook.",
+      "isolatedAnalysis": {
+        "heard": "No, she isn't. She's a cook.",
+        "issues": "none",
+        "uncertainty": "none"
+      }
+    },
+    "A103/G.6": {
+      "id": "G.6",
+      "spokenText": "She’s from Recife.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A103/assets/audio/G.6.mp3",
+      "provenance": "stories/materials/A103/audio-provenance.json",
+      "sourceSha256": "72b00aa10365454e8f02b6e1b9d9f9e7c5c201aa168ee1f9dd919c69f57c39f6",
+      "provenanceSha256": "72b00aa10365454e8f02b6e1b9d9f9e7c5c201aa168ee1f9dd919c69f57c39f6",
+      "publishedAssets": ["assets/G.6-0M9L62Zo.mp3"],
+      "folder": "A103",
+      "sameBytesInSource": ["stories/materials/A103/assets/audio/G.6.mp3"],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 1.68,
+        "silence": [
+          ["silence_start", 1.379025],
+          ["silence_end", 1.676327]
+        ],
+        "peakDb": -8.6
+      },
+      "transcript": "She's from Recife.",
+      "isolatedAnalysis": {
+        "heard": "She's from Recife.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "A104/D.6": {
+      "id": "D.6",
+      "spokenText": "Yes, I am. Great! See you on Tuesday.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A104/assets/audio/D.6.mp3",
+      "provenance": "stories/materials/A104/audio-provenance.json",
+      "sourceSha256": "856645f6274b6d088cea0cfabeacd192a1f97d2f4b3445a3ee064549e6d35801",
+      "provenanceSha256": "856645f6274b6d088cea0cfabeacd192a1f97d2f4b3445a3ee064549e6d35801",
+      "publishedAssets": ["assets/D.6-PjeRAgFg.mp3"],
+      "folder": "A104",
+      "sameBytesInSource": ["stories/materials/A104/assets/audio/D.6.mp3"],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 2.786395,
+        "silence": [
+          ["silence_start", 0.715351],
+          ["silence_end", 1.038617],
+          ["silence_start", 1.349138],
+          ["silence_end", 1.501769],
+          ["silence_start", 2.437914],
+          ["silence_end", 2.786395]
+        ],
+        "peakDb": -1.1
+      },
+      "transcript": "Yes, I am. Great. See you on Tuesday.",
+      "isolatedAnalysis": {
+        "heard": "Yes, I am. Great, see you on Tuesday.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "A104/FS79.0": {
+      "id": "FS79.0",
+      "spokenText": "wake up. I wake up at seven.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A104/assets/audio/FS79.0.mp3",
+      "provenance": "stories/materials/A104/audio-provenance79.json",
+      "sourceSha256": "cdb6edd66c7fe823a4096c9f6c8c6b056f2d5333200d0413095cadb8c3047ce8",
+      "provenanceSha256": "cdb6edd66c7fe823a4096c9f6c8c6b056f2d5333200d0413095cadb8c3047ce8",
+      "publishedAssets": ["assets/FS79.0-Bzq4BrnQ.mp3"],
+      "folder": "A104",
+      "sameBytesInSource": ["stories/materials/A104/assets/audio/FS79.0.mp3"],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 2.006372,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0613379],
+          ["silence_start", 0.208821],
+          ["silence_end", 0.257007],
+          ["silence_start", 0.445238],
+          ["silence_end", 0.500884],
+          ["silence_start", 0.506395],
+          ["silence_end", 0.926735],
+          ["silence_start", 1.301338],
+          ["silence_end", 1.347438],
+          ["silence_start", 1.414195],
+          ["silence_end", 1.459456],
+          ["silence_start", 1.937234],
+          ["silence_end", 2.006372]
+        ],
+        "peakDb": -1.3
+      },
+      "transcript": "Wake up. I wake up at 7:00.",
+      "isolatedAnalysis": {
+        "heard": "Wake up, I wake up at 7.",
+        "issues": [],
+        "uncertainty": false
+      }
+    },
+    "A106/D.4": {
+      "id": "D.4",
+      "spokenText": "Yes, I do. Her name is Mia. Mia! Where’s Mia?",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/A106/assets/audio/D.4.mp3",
+      "provenance": "stories/materials/A106/audio-provenance.json",
+      "sourceSha256": "74798f15370275815f8a27932afb406b00d2521db9a49631db33ed2a1e55f5f2",
+      "provenanceSha256": "74798f15370275815f8a27932afb406b00d2521db9a49631db33ed2a1e55f5f2",
+      "publishedAssets": ["assets/D.4-BYfHPoO6.mp3"],
+      "folder": "A106",
+      "sameBytesInSource": ["stories/materials/A106/assets/audio/D.4.mp3"],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a1-06.module.ts"
+      ],
+      "acoustics": {
+        "duration": 3.808073,
+        "silence": [
+          ["silence_start", 0.830658],
+          ["silence_end", 0.909342],
+          ["silence_start", 1.822585],
+          ["silence_end", 2.220862],
+          ["silence_start", 2.704717],
+          ["silence_end", 2.822653],
+          ["silence_start", 3.535034],
+          ["silence_end", 3.808073]
+        ],
+        "peakDb": -2.7
+      },
+      "transcript": "Yes, I do. Her name is Mia. Mia? Where's Mia?",
+      "isolatedAnalysis": {
+        "heard": "Yes, I do. Her name is Mia. Mia, where's Mia?",
+        "issues": "",
+        "uncertainty": ""
+      }
+    },
+    "Course/A202-D81.2": {
+      "id": "A202-D81.2",
+      "spokenText": "Yes! I went to a market on Saturday and had coffee with a friend.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-D81.2.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "f654a0a92946edae62a24a8283b14d03353fd3c18630a937f71c40bddd87c74c",
+      "provenanceSha256": "f654a0a92946edae62a24a8283b14d03353fd3c18630a937f71c40bddd87c74c",
+      "publishedAssets": ["assets/A202-D81.2-Bd6GcgTc.mp3"],
+      "folder": "Course",
+      "sameBytesInSource": [
+        "stories/materials/Course/assets/audio/A202-D81.2.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a2-02.module.ts"
+      ],
+      "acoustics": {
+        "duration": 4.040272,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0418594],
+          ["silence_start", 0.506916],
+          ["silence_end", 1.003605],
+          ["silence_start", 1.58898],
+          ["silence_end", 1.633129],
+          ["silence_start", 2.663265],
+          ["silence_end", 2.706463],
+          ["silence_start", 3.68059],
+          ["silence_end", 4.040272]
+        ],
+        "peakDb": -1.3
+      },
+      "transcript": "Yes. I went to a market on Saturday and had coffee with a friend.",
+      "isolatedAnalysis": {
+        "heard": "Yes. I went to a market on Saturday and had coffee with a friend.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "Course/A202-D81.4": {
+      "id": "A202-D81.4",
+      "spokenText": "Just some fruit. Then we took photos by the river.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-D81.4.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "57cb9e7a99dea03252a9a2bf5230d509a2e1c6224a4a735b65b6be46989c1449",
+      "provenanceSha256": "57cb9e7a99dea03252a9a2bf5230d509a2e1c6224a4a735b65b6be46989c1449",
+      "publishedAssets": ["assets/A202-D81.4-Hamxqi0X.mp3"],
+      "folder": "Course",
+      "sameBytesInSource": [
+        "stories/materials/Course/assets/audio/A202-D81.4.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a2-02.module.ts"
+      ],
+      "acoustics": {
+        "duration": 3.204354,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0634467],
+          ["silence_start", 0.643175],
+          ["silence_end", 0.685646],
+          ["silence_start", 0.758503],
+          ["silence_end", 1.586689],
+          ["silence_start", 2.272472],
+          ["silence_end", 2.308481],
+          ["silence_start", 2.891701],
+          ["silence_end", 3.204354]
+        ],
+        "peakDb": -1.7
+      },
+      "transcript": "Just some fruit. Then we took photos by the river.",
+      "isolatedAnalysis": {
+        "heard": "just some fruit. Then we took photos by the river.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "Course/A202-D81.6": {
+      "id": "A202-D81.6",
+      "spokenText": "I stayed at home. I was tired, so I watched a film.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-D81.6.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "522de24369b9b4b52758161953c2ee52e95b5f91d739d2d573ff941560901f41",
+      "provenanceSha256": "522de24369b9b4b52758161953c2ee52e95b5f91d739d2d573ff941560901f41",
+      "publishedAssets": ["assets/A202-D81.6-C9GWcg7S.mp3"],
+      "folder": "Course",
+      "sameBytesInSource": [
+        "stories/materials/Course/assets/audio/A202-D81.6.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/a2-02.module.ts"
+      ],
+      "acoustics": {
+        "duration": 4.179592,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0502721],
+          ["silence_start", 0.884649],
+          ["silence_end", 1.642358],
+          ["silence_start", 2.412585],
+          ["silence_end", 2.868277],
+          ["silence_start", 3.847642],
+          ["silence_end", 4.179592]
+        ],
+        "peakDb": -3.0
+      },
+      "transcript": "I stayed at home. I was tired, so I watched a film.",
+      "isolatedAnalysis": {
+        "heard": "I stayed at home. I was tired, so I watched a film.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "Course/A202-FS81.0": {
+      "id": "A202-FS81.0",
+      "spokenText": "visited a museum. I visited a museum on Sunday.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-FS81.0.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "1ea772d20fd92794b5f3fbea3b8bc95d4838aacfaa3101e1d85afee466465645",
+      "provenanceSha256": "1ea772d20fd92794b5f3fbea3b8bc95d4838aacfaa3101e1d85afee466465645",
+      "publishedAssets": ["assets/A202-FS81.0-gRMc1uDL.mp3"],
+      "folder": "Course",
+      "sameBytesInSource": [
+        "stories/materials/Course/assets/audio/A202-FS81.0.mp3"
+      ],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 3.323379,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0365986],
+          ["silence_start", 1.190522],
+          ["silence_end", 1.570068],
+          ["silence_start", 3.247596],
+          ["silence_end", 3.323379]
+        ],
+        "peakDb": -2.7
+      },
+      "transcript": "Visited a museum. I visited a museum on Sunday.",
+      "isolatedAnalysis": {
+        "error": 429
+      }
+    },
+    "Course/A202-FS81.1": {
+      "id": "A202-FS81.1",
+      "spokenText": "went to a market. We went to a market in the morning.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-FS81.1.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "e9d9f3adc58234d5a3782c62ff9ca9172b20c345731de9c8d576663c6c154db4",
+      "provenanceSha256": "e9d9f3adc58234d5a3782c62ff9ca9172b20c345731de9c8d576663c6c154db4",
+      "publishedAssets": ["assets/A202-FS81.1-CihRTQt5.mp3"],
+      "folder": "Course",
+      "sameBytesInSource": [
+        "stories/materials/Course/assets/audio/A202-FS81.1.mp3"
+      ],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 2.879388,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0380499],
+          ["silence_start", 0.697007],
+          ["silence_end", 0.760317],
+          ["silence_start", 1.05966],
+          ["silence_end", 1.426372],
+          ["silence_start", 2.033719],
+          ["silence_end", 2.081474],
+          ["silence_start", 2.803333],
+          ["silence_end", 2.879388]
+        ],
+        "peakDb": -6.0
+      },
+      "transcript": "Went to a market. We went to a market in the morning.",
+      "isolatedAnalysis": {
+        "heard": "went to a market. We went to a market in the morning.",
+        "issues": [],
+        "uncertainty": "none"
+      }
+    },
+    "Course/A202-FS81.2": {
+      "id": "A202-FS81.2",
+      "spokenText": "had coffee. I had coffee with a friend.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A202-FS81.2.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "2b93d60eca42d4820dc75e42da2c41dffcd871db3f857f749bb556411944cd67",
+      "provenanceSha256": "2b93d60eca42d4820dc75e42da2c41dffcd871db3f857f749bb556411944cd67",
+      "publishedAssets": ["assets/A202-FS81.2-BzdCzyv-.mp3"],
+      "folder": "Course",
+      "sameBytesInSource": [
+        "stories/materials/Course/assets/audio/A202-FS81.2.mp3"
+      ],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 2.255805,
+        "silence": [
+          ["silence_start", 0.19619],
+          ["silence_end", 0.236825],
+          ["silence_start", 0.675079],
+          ["silence_end", 1.05093],
+          ["silence_start", 2.180794],
+          ["silence_end", 2.255805]
+        ],
+        "peakDb": -1.9
+      },
+      "transcript": "I had coffee. I had coffee with a friend.",
+      "isolatedAnalysis": {
+        "heard": "had coffee. I had coffee with a friend.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "Course/A203-FS81.0": {
+      "id": "A203-FS81.0",
+      "spokenText": "wait for the bus. I was waiting for the bus.",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+      "provenance": "stories/materials/Course/audio-provenance81.json",
+      "sourceSha256": "a7a8abbb0ee7ce9bdd1e947700a35737d41f245adbc104a50cbf77c72349a698",
+      "provenanceSha256": "a7a8abbb0ee7ce9bdd1e947700a35737d41f245adbc104a50cbf77c72349a698",
+      "publishedAssets": ["assets/A203-FS81.0-D0wl4kLU.mp3"],
+      "folder": "Course",
+      "sameBytesInSource": [
+        "stories/materials/Course/assets/audio/A203-FS81.0.mp3"
+      ],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 2.561066,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0890703],
+          ["silence_start", 0.90059],
+          ["silence_end", 1.278798],
+          ["silence_start", 2.484354],
+          ["silence_end", 2.561066]
+        ],
+        "peakDb": -2.2
+      },
+      "transcript": "Wait for the bus. I was waiting for the bus.",
+      "isolatedAnalysis": {
+        "heard": "Wait for the bus. I was waiting for the bus.",
+        "issues": "",
+        "uncertainty": ""
+      }
+    },
+    "InfluencerRoutine/D.1.4": {
+      "id": "D.1.4",
+      "spokenText": "No, I don’t. I brush my teeth and have breakfast first",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.4.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "6509bfb282ceb1396242d34db36edd259dd3b0cba824038394410ac822fa98a2",
+      "provenanceSha256": "6509bfb282ceb1396242d34db36edd259dd3b0cba824038394410ac822fa98a2",
+      "publishedAssets": ["assets/D.1.4-CQYteBZ_.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/D.1.4.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 3.715193,
+        "silence": [
+          ["silence_start", 0.42254],
+          ["silence_end", 0.492426],
+          ["silence_start", 0.897778],
+          ["silence_end", 1.491338],
+          ["silence_start", 2.217664],
+          ["silence_end", 2.257188],
+          ["silence_start", 2.513651],
+          ["silence_end", 2.564671],
+          ["silence_start", 2.667551],
+          ["silence_end", 2.71254],
+          ["silence_start", 3.431701],
+          ["silence_end", 3.715193]
+        ],
+        "peakDb": -1.5
+      },
+      "transcript": "No, I don't. I brush my teeth and have breakfast first.",
+      "isolatedAnalysis": {
+        "heard": "No, I don't. I brush my teeth and have breakfast first.",
+        "issues": "none",
+        "uncertainty": "none"
+      }
+    },
+    "InfluencerRoutine/D.1.5": {
+      "id": "D.1.5",
+      "spokenText": "What do you usually have for breakfast?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.1.5.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "6be879ccabb4dc02969db49cdf18dc5f7fc242d33403746ed06113332bdedecb",
+      "provenanceSha256": "6be879ccabb4dc02969db49cdf18dc5f7fc242d33403746ed06113332bdedecb",
+      "publishedAssets": ["assets/D.1.5-DUSU_Xz1.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/D.1.5.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 2.554195,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0647392],
+          ["silence_start", 0.216757],
+          ["silence_end", 0.262721],
+          ["silence_start", 1.546803],
+          ["silence_end", 1.615238],
+          ["silence_start", 2.084512],
+          ["silence_end", 2.126304],
+          ["silence_start", 2.172132],
+          ["silence_end", 2.554195]
+        ],
+        "peakDb": -3.6
+      },
+      "transcript": "What do you usually have for breakfast?",
+      "isolatedAnalysis": {
+        "error": 429
+      }
+    },
+    "InfluencerRoutine/D.3.6": {
+      "id": "D.3.6",
+      "spokenText": "No, just a few clips. I put my phone away between exercises and stretch at the end",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.3.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "57c22e5ca2a7f368fd655c455fb1588df8e19c56686cbe23bbe885246800fe12",
+      "provenanceSha256": "57c22e5ca2a7f368fd655c455fb1588df8e19c56686cbe23bbe885246800fe12",
+      "publishedAssets": ["assets/D.3.6-BKuLHJHH.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/D.3.6.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 5.619229,
+        "silence": [
+          ["silence_start", 0.839002],
+          ["silence_end", 0.891995],
+          ["silence_start", 1.094898],
+          ["silence_end", 1.191156],
+          ["silence_start", 1.408662],
+          ["silence_end", 1.982041],
+          ["silence_start", 3.339025],
+          ["silence_end", 3.382834],
+          ["silence_start", 4.567483],
+          ["silence_end", 4.615057],
+          ["silence_start", 4.718571],
+          ["silence_end", 4.790794],
+          ["silence_start", 5.292494],
+          ["silence_end", 5.619229]
+        ],
+        "peakDb": -2.0
+      },
+      "transcript": "No, just a few clips. I put my phone away between exercises and stretch at the end.",
+      "isolatedAnalysis": {
+        "heard": "No, just a few clips. I put my phone away between exercises and stretch at the end.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "InfluencerRoutine/D.4.4": {
+      "id": "D.4.4",
+      "spokenText": "Yes, I remove my makeup, wash my face and put on moisturizer",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/D.4.4.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "e29d7a0b9ae9cd187d4e297e67e1628d8f3f9e768a6673d8d9b78532f5c5d855",
+      "provenanceSha256": "e29d7a0b9ae9cd187d4e297e67e1628d8f3f9e768a6673d8d9b78532f5c5d855",
+      "publishedAssets": ["assets/D.4.4-tac6PUZc.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/D.4.4.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 3.947392,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0890703],
+          ["silence_start", 1.180522],
+          ["silence_end", 1.245034],
+          ["silence_start", 1.465261],
+          ["silence_end", 1.514649],
+          ["silence_start", 1.544694],
+          ["silence_end", 1.616304],
+          ["silence_start", 2.086961],
+          ["silence_end", 2.155147],
+          ["silence_start", 3.705533],
+          ["silence_end", 3.947392]
+        ],
+        "peakDb": -1.7
+      },
+      "transcript": "Yes, I remove my makeup, wash my face, and put on moisturizer.",
+      "isolatedAnalysis": {
+        "heard": "Yes, I remove my makeup, wash my face, and put on moisturizer.",
+        "issues": "",
+        "uncertainty": "none"
+      }
+    },
+    "InfluencerRoutine/L.1": {
+      "id": "L.1",
+      "spokenText": "On most days, I wake up around seven and have coffee and toast. I plan my content before I start filming. Before the gym, I choose a comfortable outfit, tie my hair up and pack a towel and a water bottle. I go three times a week, usually in the afternoon. I warm up, lift weights and stretch at the end. I don’t post every clip I film. I save some for another day. After dinner, I reply to messages and do my skincare. I wash my face and put on moisturizer. Before bed, I leave my phone on my desk because I sleep better that way. What about you? What helps you relax at night?",
+      "speaker": "Kim",
+      "voiceId": "Nhs7eitvQWFTQBsf0yiT",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/L.1.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "5db420152368bc090c4d4edae2cc3c6314f790745d18d2298c74003174f3d9d8",
+      "provenanceSha256": "5db420152368bc090c4d4edae2cc3c6314f790745d18d2298c74003174f3d9d8",
+      "publishedAssets": ["assets/L.1-BUplD7B_.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/L.1.mp3"
+      ],
+      "crossLessonImports": [],
+      "acoustics": {
+        "duration": 43.792834,
+        "silence": [
+          ["silence_start", 0.517211],
+          ["silence_end", 0.573424],
+          ["silence_start", 1.059796],
+          ["silence_end", 1.189796],
+          ["silence_start", 1.556122],
+          ["silence_end", 1.616553],
+          ["silence_start", 1.742245],
+          ["silence_end", 1.806599],
+          ["silence_start", 3.094036],
+          ["silence_end", 3.165215],
+          ["silence_start", 4.318413],
+          ["silence_end", 4.363447],
+          ["silence_start", 4.405011],
+          ["silence_end", 5.00619],
+          ["silence_start", 5.125714],
+          ["silence_end", 5.195692],
+          ["silence_start", 5.646372],
+          ["silence_end", 5.681497],
+          ["silence_start", 6.199138],
+          ["silence_end", 6.252585],
+          ["silence_start", 6.953651],
+          ["silence_end", 7.003311],
+          ["silence_start", 7.618526],
+          ["silence_end", 8.249524],
+          ["silence_start", 9.140272],
+          ["silence_end", 9.269184],
+          ["silence_start", 9.822653],
+          ["silence_end", 9.884467],
+          ["silence_start", 10.109456],
+          ["silence_end", 10.151088],
+          ["silence_start", 10.197868],
+          ["silence_end", 10.254467],
+          ["silence_start", 10.594603],
+          ["silence_end", 10.635442],
+          ["silence_start", 10.961429],
+          ["silence_end", 11.019592],
+          ["silence_start", 11.094694],
+          ["silence_end", 11.498844],
+          ["silence_start", 12.367959],
+          ["silence_end", 12.464603],
+          ["silence_start", 12.498639],
+          ["silence_end", 12.55542],
+          ["silence_start", 12.898413],
+          ["silence_end", 12.956644],
+          ["silence_start", 13.03805],
+          ["silence_end", 13.079773],
+          ["silence_start", 13.537846],
+          ["silence_end", 13.577438],
+          ["silence_start", 14.485011],
+          ["silence_end", 15.18932],
+          ["silence_start", 15.410567],
+          ["silence_end", 15.449002],
+          ["silence_start", 15.716485],
+          ["silence_end", 15.857279],
+          ["silence_start", 16.149501],
+          ["silence_end", 16.187619],
+          ["silence_start", 16.899977],
+          ["silence_end", 16.9922],
+          ["silence_start", 17.078209],
+          ["silence_end", 17.266259],
+          ["silence_start", 18.05839],
+          ["silence_end", 18.095669],
+          ["silence_start", 18.65356],
+          ["silence_end", 19.21941],
+          ["silence_start", 19.930385],
+          ["silence_end", 20.019116],
+          ["silence_start", 20.081202],
+          ["silence_end", 20.242653],
+          ["silence_start", 20.499705],
+          ["silence_end", 20.536168],
+          ["silence_start", 20.819615],
+          ["silence_end", 20.870431],
+          ["silence_start", 21.046939],
+          ["silence_end", 21.120181],
+          ["silence_start", 21.580748],
+          ["silence_end", 21.625147],
+          ["silence_start", 21.762041],
+          ["silence_end", 21.826893],
+          ["silence_start", 22.372154],
+          ["silence_end", 22.94483],
+          ["silence_start", 23.350249],
+          ["silence_end", 23.423152],
+          ["silence_start", 23.853991],
+          ["silence_end", 23.900204],
+          ["silence_start", 24.145669],
+          ["silence_end", 24.204535],
+          ["silence_start", 24.352177],
+          ["silence_end", 24.410635],
+          ["silence_start", 25.015283],
+          ["silence_end", 25.500635],
+          ["silence_start", 27.274172],
+          ["silence_end", 27.915941],
+          ["silence_start", 28.132812],
+          ["silence_end", 28.173129],
+          ["silence_start", 28.690136],
+          ["silence_end", 28.740998],
+          ["silence_start", 29.022268],
+          ["silence_end", 29.080159],
+          ["silence_start", 30.308141],
+          ["silence_end", 30.353469],
+          ["silence_start", 30.985533],
+          ["silence_end", 31.038821],
+          ["silence_start", 31.709206],
+          ["silence_end", 32.31381],
+          ["silence_start", 33.517732],
+          ["silence_end", 33.581451],
+          ["silence_start", 35.047143],
+          ["silence_end", 35.660839],
+          ["silence_start", 36.058095],
+          ["silence_end", 36.112426],
+          ["silence_start", 36.465125],
+          ["silence_end", 36.72585],
+          ["silence_start", 37.854399],
+          ["silence_end", 37.890136],
+          ["silence_start", 38.243492],
+          ["silence_end", 38.288639],
+          ["silence_start", 38.314444],
+          ["silence_end", 38.378594],
+          ["silence_start", 39.24746],
+          ["silence_end", 39.352404],
+          ["silence_start", 39.72839],
+          ["silence_end", 39.771519],
+          ["silence_start", 40.142812],
+          ["silence_end", 40.769297],
+          ["silence_start", 41.091542],
+          ["silence_end", 41.127596],
+          ["silence_start", 41.537959],
+          ["silence_end", 41.88229],
+          ["silence_start", 42.709161],
+          ["silence_end", 42.755215],
+          ["silence_start", 43.325261],
+          ["silence_end", 43.370567],
+          ["silence_start", 43.44263],
+          ["silence_end", 43.792834]
+        ],
+        "peakDb": -1.5
+      },
+      "transcript": "On most days, I wake up around 7:00 and have coffee and toast. I plan my content before I start filming. Before the gym, I choose a comfortable outfit, tie my hair up, and pack a towel and a water bottle. I go three times a week, usually in the afternoon. I warm up, lift weights, and stretch at the end. I don't post every clip I film. I save some for another day. After dinner, I reply to messages and do my skincare. I wash my face and put on moisturizer. Before bed, I leave my phone on my desk because I sleep better that way. What about you? What helps you relax at night?",
+      "isolatedAnalysis": {
+        "heard": "On most days, I wake up around seven and have coffee and toast. I plan my content before I start filming. Before the gym, I choose a comfortable outfit, tie my hair up, and pack a towel and a water bottle. I go three times a week, usually in the afternoon. I warm up, lift weights, and stretch at the end. I don't post every clip I film. I save some for another day. After dinner, I reply to messages and do my skin care. I wash my face and put on moisturizer. Before bed, I leave my phone on my desk because I sleep better that way. What about you? What helps you relax at night?",
+        "issues": null,
+        "uncertainty": false
+      }
+    },
+    "InfluencerRoutine/V.1.4": {
+      "id": "V.1.4",
+      "spokenText": "make the bed. I make my bed before breakfast",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.1.4.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "e0eed569de67f5a5d22c8aa136caa244bdad583a119fe510a6d45f1c85f160ec",
+      "provenanceSha256": "e0eed569de67f5a5d22c8aa136caa244bdad583a119fe510a6d45f1c85f160ec",
+      "publishedAssets": ["assets/V.1.4-BnH0KiWF.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/V.1.4.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 4.040272,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0568707],
+          ["silence_start", 0.660249],
+          ["silence_end", 2.006599],
+          ["silence_start", 3.162653],
+          ["silence_end", 3.199955],
+          ["silence_start", 3.660159],
+          ["silence_end", 3.695737],
+          ["silence_start", 3.76805],
+          ["silence_end", 4.040272]
+        ],
+        "peakDb": -4.8
+      },
+      "transcript": "Make the bed. I make my bed before breakfast.",
+      "isolatedAnalysis": {
+        "heard": "make the bed. I make my bed before breakfast.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "InfluencerRoutine/V.1.5": {
+      "id": "V.1.5",
+      "spokenText": "make coffee. I make coffee while my breakfast is cooking",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.1.5.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "76d6f2a5676f6cd2437c81b4a3f5f31e517b58199cdf8c6ee93fa0f95d69c575",
+      "provenanceSha256": "76d6f2a5676f6cd2437c81b4a3f5f31e517b58199cdf8c6ee93fa0f95d69c575",
+      "publishedAssets": ["assets/V.1.5-CgqReKUd.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/V.1.5.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 4.086712,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0662358],
+          ["silence_start", 0.217324],
+          ["silence_end", 0.295147],
+          ["silence_start", 0.831519],
+          ["silence_end", 1.60712],
+          ["silence_start", 1.882562],
+          ["silence_end", 1.941701],
+          ["silence_start", 2.811927],
+          ["silence_end", 2.854127],
+          ["silence_start", 3.4078],
+          ["silence_end", 3.465805],
+          ["silence_start", 3.780522],
+          ["silence_end", 4.086712]
+        ],
+        "peakDb": -2.0
+      },
+      "transcript": "Make coffee. I make coffee while my breakfast is cooking.",
+      "isolatedAnalysis": {
+        "heard": "Make coffee. I make coffee while my breakfast is cooking.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "InfluencerRoutine/V.1.6": {
+      "id": "V.1.6",
+      "spokenText": "have breakfast. I have eggs and toast for breakfast",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.1.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "3b162481d386f5593a92b9ff4510db6275f6ace9d0ba2eaec41bd0504fa969cd",
+      "provenanceSha256": "3b162481d386f5593a92b9ff4510db6275f6ace9d0ba2eaec41bd0504fa969cd",
+      "publishedAssets": ["assets/V.1.6-DF5oopFP.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/V.1.6.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 3.808073,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0714286],
+          ["silence_start", 0.203424],
+          ["silence_end", 0.242676],
+          ["silence_start", 0.355442],
+          ["silence_end", 0.402245],
+          ["silence_start", 0.78483],
+          ["silence_end", 0.823129],
+          ["silence_start", 0.872812],
+          ["silence_end", 1.644218],
+          ["silence_start", 3.041134],
+          ["silence_end", 3.084036],
+          ["silence_start", 3.45483],
+          ["silence_end", 3.498934],
+          ["silence_start", 3.536259],
+          ["silence_end", 3.808073]
+        ],
+        "peakDb": -3.1
+      },
+      "transcript": "Have breakfast. I have eggs and toast for breakfast.",
+      "isolatedAnalysis": {
+        "heard": "have breakfast. I have eggs and toast for breakfast.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "InfluencerRoutine/V.2.2": {
+      "id": "V.2.2",
+      "spokenText": "get dressed. I get dressed after breakfast",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.2.2.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "ba383b24a8b6948a8cdfd615f25329e1142bdac61a7bb0655983f5ba8fdb47c1",
+      "provenanceSha256": "ba383b24a8b6948a8cdfd615f25329e1142bdac61a7bb0655983f5ba8fdb47c1",
+      "publishedAssets": ["assets/V.2.2-fHPfRlN_.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/V.2.2.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 2.763673,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.108163],
+          ["silence_start", 0.616621],
+          ["silence_end", 0.654308],
+          ["silence_start", 0.710635],
+          ["silence_end", 0.982925],
+          ["silence_start", 1.933651],
+          ["silence_end", 1.970023],
+          ["silence_start", 2.316417],
+          ["silence_end", 2.353719],
+          ["silence_start", 2.405193],
+          ["silence_end", 2.763673]
+        ],
+        "peakDb": -2.8
+      },
+      "transcript": "Get dressed. I get dressed after breakfast.",
+      "isolatedAnalysis": {
+        "heard": "get dressed. I get dressed after breakfast.",
+        "issues": "",
+        "uncertainty": false
+      }
+    },
+    "InfluencerRoutine/V.3.6": {
+      "id": "V.3.6",
+      "spokenText": "stretch. I stretch at the end of my workout",
+      "speaker": "Ana",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "source": "stories/materials/InfluencerRoutine/assets/audio/V.3.6.mp3",
+      "provenance": "stories/materials/InfluencerRoutine/audio-provenance.json",
+      "sourceSha256": "1cf3eeed92646ca6a94439941d576beb14f7ff62029827036eb117035da639e9",
+      "provenanceSha256": "1cf3eeed92646ca6a94439941d576beb14f7ff62029827036eb117035da639e9",
+      "publishedAssets": ["assets/V.3.6-1-D-cINa.mp3"],
+      "folder": "InfluencerRoutine",
+      "sameBytesInSource": [
+        "stories/materials/InfluencerRoutine/assets/audio/V.3.6.mp3"
+      ],
+      "crossLessonImports": [
+        "stories/materials/Practice/lessons/extra-influencer-routine.module.ts"
+      ],
+      "acoustics": {
+        "duration": 3.250794,
+        "silence": [
+          ["silence_start", 0.0],
+          ["silence_end", 0.0445805],
+          ["silence_start", 0.339705],
+          ["silence_end", 0.429002],
+          ["silence_start", 0.629592],
+          ["silence_end", 1.245488],
+          ["silence_start", 1.821633],
+          ["silence_end", 1.860635],
+          ["silence_start", 2.52195],
+          ["silence_end", 2.571542],
+          ["silence_start", 2.845125],
+          ["silence_end", 3.250794]
+        ],
+        "peakDb": -4.7
+      },
+      "transcript": "Stretch. I stretch at the end of my workout.",
+      "isolatedAnalysis": {
+        "heard": "stretch. I stretch at the end of my workout.",
+        "issues": "",
+        "uncertainty": false
+      }
+    }
+  },
+  "orderedAnalysis": {
+    "a1-03_s71": {
+      "issues": [
+        {
+          "turn": "D.4",
+          "heard": "They're from Recife.",
+          "explanation": "There is a slight hesitation and a noticeable shift in acoustic quality/background noise right before 'Recife', making the pronunciation of the city name sound slightly edited or inserted compared to the rest of the turn."
+        },
+        {
+          "turn": "D.6",
+          "heard": "No, she isn't.",
+          "explanation": "The final 't' in 'isn't' is abruptly clipped, ending the word too quickly and sounding slightly unnatural."
+        }
+      ],
+      "continuity": "The voice actors for both Kim and Ana maintain consistent character voices, tone, and pacing across all their respective turns, with no sudden changes in identity or speech style."
+    },
+    "a1-03_s72": {
+      "issues": [
+        {
+          "turn": "G.6",
+          "heard": "She's from Recife.",
+          "explanation": "The pronunciation of 'Recife' features a distinct French-sounding 'R' (uvular fricative), which contrasts with the speaker's otherwise standard English accent in previous turns."
+        }
+      ],
+      "continuity": "The voices of both characters (Kim and Ana) are highly consistent in tone, quality, and pace across all their respective turns, with the minor exception of the pronunciation of 'Recife' in G.6."
+    },
+    "a1-04_s6": {
+      "issues": [],
+      "continuity": "The voices of both characters, Kim and Ana, are highly consistent across all their respective turns. The tone, accent, and pacing remain stable throughout the dialogue, and there are no noticeable issues with word onset, ending, or clarity."
+    },
+    "a1-04_s_gap99": {
+      "issues": [
+        {
+          "turn": "D.6",
+          "heard": "Yes, I am. Great, see you on Tuesday.",
+          "explanation": "The turn begins with Ana's voice saying 'Yes, I am', but then abruptly switches to Kim's voice for 'Great, see you on Tuesday', resulting in an inconsistent character voice within a single turn."
+        }
+      ],
+      "continuity": "The voices of both characters are clear and consistent from D.1 through D.5. However, D.6 contains a speaker identity mismatch where the voice changes from Ana to Kim mid-turn."
+    },
+    "a1-06_s7": {
+      "issues": [],
+      "continuity": "Both characters, Kim and Ana, sound highly consistent in voice quality, tone, and pace across all of their respective turns. The dialogue flows naturally with excellent clarity and no audible issues."
+    },
+    "a2-02_s_dialogue1": {
+      "error": 429
+    },
+    "a2-02_s_dialogue2": {
+      "issues": [
+        {
+          "turn": "A202-D81.8",
+          "heard": "Ana's voice tone and projection",
+          "explanation": "Ana's voice in this turn is much more projected, bright, and energetic compared to her previous turn (A202-D81.6), which was delivered in a very quiet, breathy, and whispered tone. This creates an inconsistent portrayal of her character's demeanor."
+        }
+      ],
+      "continuity": "The dialogue flow and pacing are natural, but the character continuity for Ana is disrupted by the sudden shift in her vocal delivery style between her two turns."
+    }
+  },
+  "comparisons": {
+    "wake": {
+      "perClip": [
+        {
+          "clipNumber": 1,
+          "specificObservation": "The first occurrence of 'Wake up' features a smooth, moderate attack with a natural, slightly falling pitch contour. The rhythm is relaxed and deliberate, with no rushing of either vowels or consonants, allowing the 'k' in 'Wake' and the 'p' in 'up' to sound fully formed and balanced."
+        },
+        {
+          "clipNumber": 2,
+          "specificObservation": "This clip features a sharper, more energetic attack with a noticeably higher pitch. The rhythm is faster and more urgent; the vowel in 'up' is slightly rushed and clipped, making the transition between the words feel more abrupt compared to Clip 1."
+        }
+      ],
+      "preferred": "Clip 1 is preferred for its more natural, balanced rhythm and smoother delivery, unless an urgent or highly energetic tone is specifically required.",
+      "uncertainty": "The choice between the two depends on the desired emotional context, as Clip 2's rushed vowel and higher pitch convey excitement or urgency, while Clip 1 is more neutral."
+    },
+    "wait": {
+      "perClip": [
+        {
+          "clipNumber": 1,
+          "observation": "The opening word 'Wait' has a clean, natural 'W' onset with no clipping. The diphthong is well-pronounced and smooth. There is a clear closure for the unreleased 't' before the 'f' in 'for', which sounds natural in connected speech."
+        },
+        {
+          "clipNumber": 2,
+          "observation": "The opening word 'Wait' in the first occurrence sounds slightly clipped or abrupt at the very beginning of the 'W' onset. The diphthong is present but feels a bit rushed. There is an acceptable unreleased 't' closure before 'f', but the start of the word lacks the natural breath/onset of Clip 1."
+        }
+      ],
+      "preferred": 1,
+      "uncertainty": "Low. Clip 1 is preferred due to the more natural and unclipped onset of the word 'Wait'."
+    },
+    "great": {
+      "perClip": {
+        "2": "Good continuity with the reference voice. The timing is natural and 'great' is clearly pronounced, though the overall cadence is slightly flatter than Clip 3.",
+        "3": "Excellent continuity with the reference voice. This clip features the most natural timing and a seamless transition between 'Yes I am' and 'Great'. The word 'Great' is fully and clearly pronounced with a warm, consistent tone.",
+        "4": "Maintains the voice profile, but exhibits a noticeable mid-turn change in pitch and energy on the word 'Great', making it sound somewhat detached from the preceding phrase. The pause before 'Great' is also slightly less natural."
+      },
+      "preferred": "Clip 3 is preferred due to its superior natural timing, seamless transition, and consistent vocal energy that matches the reference perfectly.",
+      "uncertainty": "Low, as the differences in timing and mid-turn vocal consistency are clearly audible."
+    },
+    "recife": {
+      "perClip": [
+        {
+          "clip": 2,
+          "observation": "The transition into the word 'Recife' has a very slight, abrupt pause, which creates a minor artificial seam, although the voice consistency with the reference clips (1 and 4) is maintained."
+        },
+        {
+          "clip": 3,
+          "observation": "The flow is seamless and natural. The localized Brazilian Portuguese pronunciation of 'Recife' (with the aspirated 'R' and palatalized ending) is integrated smoothly without any voice quality shift or artificial seams, perfectly matching the Ana voice references."
+        }
+      ],
+      "preferred": 3,
+      "uncertainty": "Low, as Clip 3 demonstrates a more fluid and natural transition into the localized pronunciation than Clip 2."
+    },
+    "tired": {
+      "perClip": {
+        "2": "This clip is the most natural. The phrasing is fluent, 'was tired' is fully pronounced, and there are no abrupt shifts in timbre or excessive pauses.",
+        "3": "The pauses between 'I stayed at home', 'I was tired', and 'so I watched a film' are excessively long and sound unnatural for a continuous response. The timbre remains relatively stable, but the flow is disrupted.",
+        "4": "While the pacing is better than Clip 3, there is a noticeable shift in speaker timbre and pitch when transitioning into 'I was tired', making it sound slightly pieced together compared to Clip 2."
+      },
+      "preferred": "Clip 2 is preferred due to its natural pacing, seamless transitions, and consistent voice timbre.",
+      "uncertainty": "Slight uncertainty regarding the exact acoustic differences between Clip 2 and Clip 4 without direct audio playback, but Clip 2 represents the most cohesive synthesis."
+    },
+    "mia": {
+      "perClip": [
+        {
+          "clipNumber": 2,
+          "observation": "Shows strong continuity immediately after 'Yes, I do.' The transition to 'Her name is Mia' is smooth, and the subsequent call 'Mia, where's Mia?' flows naturally as a single expressive thought, maintaining a consistent voice timbre and accent throughout."
+        },
+        {
+          "clipNumber": 3,
+          "observation": "Exhibits a slight pause and a minor shift in cadence immediately after 'Yes, I do.' The delivery of 'Mia. Where's Mia?' feels more fragmented and disjointed, with a noticeable drop in energy and a slight timbre shift that goes beyond just the expressive effect of calling for a cat."
+        }
+      ],
+      "preferred": 2,
+      "uncertainty": "Low, as Clip 2 provides a much more cohesive and natural-sounding performance with better vocal consistency."
+    },
+    "a202-vocab": {
+      "perClip": [
+        {
+          "clipNumber": 1,
+          "observation": "The word 'Sunday' is pronounced clearly and naturally. The vowels and consonants throughout the clip are natural, clear, and free of distortion."
+        },
+        {
+          "clipNumber": 2,
+          "observation": "The audio actually says 'We went' rather than 'each went'. The pronunciation of 'We went' and the rest of the clip is natural, clear, and easy to understand."
+        },
+        {
+          "clipNumber": 3,
+          "observation": "The word 'friend' is clear and natural. Regarding the very first sound of the clip ('had coffee'), there is a brief vocal onset/breath before 'had' that could be perceived as a faint 'I' sound, but it is most likely just the glottal onset of the word 'had' (sounding like 'ad' or 'had') rather than a fully pronounced pronoun 'I'."
+        }
+      ],
+      "preferred": null,
+      "uncertainty": "In Clip 3, the very brief initial sound before 'had' is ambiguous and could be interpreted either as a quick breathy onset of the 'h' or a faint, unintentional 'I' sound, though it leans towards being just the onset of 'had'."
+    },
+    "extra-gym": {
+      "perClip": {
+        "10": "The voice of Ana is highly consistent across turns 2, 4, and 6, maintaining the same speaker identity, natural tone, and volume. The word 'stretch' near the end of turn 6 is clearly and fully articulated, with the final 'ch' sound sounding natural and free of any clipping, slurring, or digital artifacts."
+      },
+      "preferred": null,
+      "uncertainty": "This evaluation is based on the textual dialogue flow and standard phonetic expectations; actual acoustic anomalies like micro-glitches or subtle background noise cannot be verified without direct audio playback."
+    },
+    "extra-night": {
+      "perClip": {
+        "10": "The six turns flow naturally. In Ana's second turn, the word 'Yes' is clearly pronounced with both the onset glide and the final sibilant /s/ fully intact and free of clipping. Comparing Ana's three turns, there is excellent voice continuity with consistent pitch, tone, and recording environment acoustics throughout."
+      },
+      "preferred": "Clip 10",
+      "uncertainty": "Low uncertainty; the phonetic elements and vocal consistency are of high quality."
+    },
+    "a202-part1": {
+      "perClip": {
+        "2": "Ana's projection on 'Yes' at the start of the turn has a slightly breathy onset and lower initial volume, but her projection quickly stabilizes and remains clear for the rest of the utterance.",
+        "4": "The word 'fruit' features an unreleased /t/, which is acceptable and natural in this context. Ana's overall projection in this turn is slightly softer and more relaxed compared to her first turn, but it remains fully intelligible."
+      },
+      "projectionComparison": "Ana's projection is stronger and more energetic in her first turn (Clip 2) than in her second turn (Clip 4), which is delivered in a quieter, more conversational tone.",
+      "preferred": "Both clips are acceptable as the variation in projection and the unreleased /t/ are natural characteristics of casual speech.",
+      "uncertainty": "The evaluation of projection differences is based on relative auditory perception rather than objective decibel analysis."
+    },
+    "final-wake": {
+      "perClip": [
+        {
+          "clipNumber": 1,
+          "observation": "The phrase 'wake up' is delivered at a measured, deliberate tempo suitable for A1 learners. The diphthong /eɪ/ in 'wake' is fully realized, and the final /p/ in 'up' has a clear, audible release, enhancing intelligibility."
+        },
+        {
+          "clipNumber": 2,
+          "observation": "The phrase 'wake up' is spoken with a slightly faster, more abrupt tempo. While the vowels are accurate, the final /p/ is unreleased or softer compared to Clip 1, which may make it slightly less distinct for an A1 listener."
+        }
+      ],
+      "preferred": {
+        "clipNumber": 1,
+        "reason": "Clip 1 is preferred for A1 learners due to its slightly more deliberate pacing and the clearly released final /p/ in 'up', which provides better phonetic clarity."
+      },
+      "uncertainty": "The differences are subtle as both clips feature the same voice and high-quality pronunciation, but Clip 1 offers marginally better articulation of the final consonant stop."
+    }
+  },
+  "browser": {
+    "engine": "Chromium",
+    "viewport": [1440, 900],
+    "published": [
+      {
+        "key": "a1-02",
+        "page": "s2",
+        "label": "A102/V.9",
+        "checked": true,
+        "expected": [["V.9-BWeDRS2Z.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.9-BWeDRS2Z.mp3",
+            "time": 0,
+            "duration": 0.557279,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "V.9-BWeDRS2Z.mp3",
+            "time": 0.557279,
+            "duration": 0.557279,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s2",
+        "label": "nine estado após primeiro clique",
+        "ariaExpanded": "true",
+        "events": []
+      },
+      {
+        "key": "a1-02",
+        "page": "s2",
+        "label": "A102/V.9 repetição",
+        "checked": true,
+        "expected": [["V.9-BWeDRS2Z.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.9-BWeDRS2Z.mp3",
+            "time": 0,
+            "duration": 0.557279,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "V.9-BWeDRS2Z.mp3",
+            "time": 0.557279,
+            "duration": 0.557279,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-04",
+        "page": "s2",
+        "label": "A104/FS79.0",
+        "checked": true,
+        "expected": [["FS79.0-Bzq4BrnQ.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "FS79.0-Bzq4BrnQ.mp3",
+            "time": 0,
+            "duration": 2.006372,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "FS79.0-Bzq4BrnQ.mp3",
+            "time": 2.006372,
+            "duration": 2.006372,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s71",
+        "label": "A103/D.2",
+        "checked": true,
+        "expected": [["D.2-CA8REaV6.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.2-CA8REaV6.mp3",
+            "time": 0.015167,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.2-CA8REaV6.mp3",
+            "time": 2.832834,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s2",
+        "label": "nine estado após repetição",
+        "events": []
+      },
+      {
+        "key": "a1-04",
+        "page": "s6",
+        "label": "A104/D.6",
+        "checked": true,
+        "expected": [["D.6-PjeRAgFg.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 0,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 2.786395,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "dicas de letras",
+        "text": "Listen to N: én",
+        "events": []
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.C",
+        "checked": true,
+        "expected": [["A.C-CSIfFLGl.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.C-CSIfFLGl.mp3",
+            "time": 0,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.C-CSIfFLGl.mp3",
+            "time": 0.603719,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s71",
+        "label": "A103/D.4",
+        "checked": true,
+        "expected": [["D.4-Dnu8FWQd.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.4-Dnu8FWQd.mp3",
+            "time": 0,
+            "duration": 3.04,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4-Dnu8FWQd.mp3",
+            "time": 3.04,
+            "duration": 3.04,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.C repetição",
+        "checked": true,
+        "expected": [["A.C-CSIfFLGl.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.C-CSIfFLGl.mp3",
+            "time": 0,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.C-CSIfFLGl.mp3",
+            "time": 0.603719,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.D",
+        "checked": true,
+        "expected": [["A.D-D1GQWQo4.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.D-D1GQWQo4.mp3",
+            "time": 0,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.D-D1GQWQo4.mp3",
+            "time": 0.650159,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.D repetição",
+        "checked": true,
+        "expected": [["A.D-D1GQWQo4.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.D-D1GQWQo4.mp3",
+            "time": 0,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.D-D1GQWQo4.mp3",
+            "time": 0.650159,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s71",
+        "label": "A103/D.6",
+        "checked": true,
+        "expected": [["D.6-CNnidnjz.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.6-CNnidnjz.mp3",
+            "time": 0.000714,
+            "duration": 1.811156,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.6-CNnidnjz.mp3",
+            "time": 1.811156,
+            "duration": 1.811156,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.G",
+        "checked": true,
+        "expected": [["A.G-C7uutHiQ.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.G-C7uutHiQ.mp3",
+            "time": 0,
+            "duration": 0.510839,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.G-C7uutHiQ.mp3",
+            "time": 0.510839,
+            "duration": 0.510839,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.G repetição",
+        "checked": true,
+        "expected": [["A.G-C7uutHiQ.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.G-C7uutHiQ.mp3",
+            "time": 0,
+            "duration": 0.510839,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.G-C7uutHiQ.mp3",
+            "time": 0.510839,
+            "duration": 0.510839,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.N",
+        "checked": true,
+        "expected": [["A.N-DkjGpTgt.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.N-DkjGpTgt.mp3",
+            "time": 0,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.N-DkjGpTgt.mp3",
+            "time": 0.603719,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.N repetição",
+        "checked": true,
+        "expected": [["A.N-DkjGpTgt.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.N-DkjGpTgt.mp3",
+            "time": 0,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.N-DkjGpTgt.mp3",
+            "time": 0.603719,
+            "duration": 0.603719,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.Z",
+        "checked": true,
+        "expected": [["A.Z-CS18l4N0.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.Z-CS18l4N0.mp3",
+            "time": 0,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.Z-CS18l4N0.mp3",
+            "time": 0.650159,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-02",
+        "page": "s6",
+        "label": "A102/A.Z repetição",
+        "checked": true,
+        "expected": [["A.Z-CS18l4N0.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A.Z-CS18l4N0.mp3",
+            "time": 0.00093,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A.Z-CS18l4N0.mp3",
+            "time": 0.650159,
+            "duration": 0.650159,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-04",
+        "page": "s6",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.1-DaCvzvTz.mp3"],
+          ["D.2-DFYPcDBA.mp3"],
+          ["D.3-DIAyzUke.mp3"],
+          ["D.4-DRRntwwV.mp3"],
+          ["D.5-Dfs2S8ar.mp3"],
+          ["D.6-PjeRAgFg.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1-DaCvzvTz.mp3",
+            "time": 0,
+            "duration": 1.671837,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1-DaCvzvTz.mp3",
+            "time": 1.671837,
+            "duration": 1.671837,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.2-DFYPcDBA.mp3",
+            "time": 0,
+            "duration": 3.390113,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.2-DFYPcDBA.mp3",
+            "time": 3.390113,
+            "duration": 3.390113,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3-DIAyzUke.mp3",
+            "time": 0,
+            "duration": 1.578957,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3-DIAyzUke.mp3",
+            "time": 1.578957,
+            "duration": 1.578957,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4-DRRntwwV.mp3",
+            "time": 0,
+            "duration": 2.507755,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4-DRRntwwV.mp3",
+            "time": 2.507755,
+            "duration": 2.507755,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.5-Dfs2S8ar.mp3",
+            "time": 0,
+            "duration": 4.736871,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.5-Dfs2S8ar.mp3",
+            "time": 4.736871,
+            "duration": 4.736871,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 0,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 2.786395,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s71",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.1-CcsUqMmI.mp3"],
+          ["D.2-CA8REaV6.mp3"],
+          ["D.3-CgKDDEK1.mp3"],
+          ["D.4-Dnu8FWQd.mp3"],
+          ["D.5-JYT-bOul.mp3"],
+          ["D.6-CNnidnjz.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1-CcsUqMmI.mp3",
+            "time": 0,
+            "duration": 1.207438,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1-CcsUqMmI.mp3",
+            "time": 1.207438,
+            "duration": 1.207438,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.2-CA8REaV6.mp3",
+            "time": 0,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.2-CA8REaV6.mp3",
+            "time": 2.832834,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3-CgKDDEK1.mp3",
+            "time": 0,
+            "duration": 1.671837,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3-CgKDDEK1.mp3",
+            "time": 1.671837,
+            "duration": 1.671837,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4-Dnu8FWQd.mp3",
+            "time": 0,
+            "duration": 3.04,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4-Dnu8FWQd.mp3",
+            "time": 3.04,
+            "duration": 3.04,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.5-JYT-bOul.mp3",
+            "time": 0,
+            "duration": 1.625397,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.5-JYT-bOul.mp3",
+            "time": 1.625397,
+            "duration": 1.625397,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.6-CNnidnjz.mp3",
+            "time": 0,
+            "duration": 1.811156,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.6-CNnidnjz.mp3",
+            "time": 1.811156,
+            "duration": 1.811156,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s72",
+        "label": "A103/G.2",
+        "checked": true,
+        "expected": [["G.2-D4qs4-JS.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "G.2-D4qs4-JS.mp3",
+            "time": 0,
+            "duration": 1.532517,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.2-D4qs4-JS.mp3",
+            "time": 1.532517,
+            "duration": 1.532517,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s72",
+        "label": "A103/G.4",
+        "checked": true,
+        "expected": [["G.4-N3so1xYu.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "G.4-N3so1xYu.mp3",
+            "time": 0,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.4-N3so1xYu.mp3",
+            "time": 1.718277,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-04",
+        "page": "s_gap99",
+        "label": "A104/D.6",
+        "checked": true,
+        "expected": [["D.6-PjeRAgFg.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 0,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 2.786395,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s72",
+        "label": "A103/G.6",
+        "checked": true,
+        "expected": [["G.6-0M9L62Zo.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "G.6-0M9L62Zo.mp3",
+            "time": 0,
+            "duration": 1.68,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.6-0M9L62Zo.mp3",
+            "time": 1.68,
+            "duration": 1.68,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-06",
+        "page": "s7",
+        "label": "A106/D.4",
+        "checked": true,
+        "expected": [["D.4-BYfHPoO6.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.4-BYfHPoO6.mp3",
+            "time": 0,
+            "duration": 3.808073,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4-BYfHPoO6.mp3",
+            "time": 3.808073,
+            "duration": 3.808073,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s72",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.1-CcsUqMmI.mp3"],
+          ["G.2-D4qs4-JS.mp3"],
+          ["G.3-yI59JcDB.mp3"],
+          ["G.4-N3so1xYu.mp3"],
+          ["G.5-5C1gED3w.mp3"],
+          ["G.6-0M9L62Zo.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1-CcsUqMmI.mp3",
+            "time": 0,
+            "duration": 1.207438,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1-CcsUqMmI.mp3",
+            "time": 1.207438,
+            "duration": 1.207438,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "G.2-D4qs4-JS.mp3",
+            "time": 0,
+            "duration": 1.532517,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.2-D4qs4-JS.mp3",
+            "time": 1.532517,
+            "duration": 1.532517,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "G.3-yI59JcDB.mp3",
+            "time": 0,
+            "duration": 1.811156,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.3-yI59JcDB.mp3",
+            "time": 1.811156,
+            "duration": 1.811156,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "G.4-N3so1xYu.mp3",
+            "time": 0,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.4-N3so1xYu.mp3",
+            "time": 1.718277,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "G.5-5C1gED3w.mp3",
+            "time": 0,
+            "duration": 1.393197,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.5-5C1gED3w.mp3",
+            "time": 1.393197,
+            "duration": 1.393197,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "G.6-0M9L62Zo.mp3",
+            "time": 0,
+            "duration": 1.68,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "G.6-0M9L62Zo.mp3",
+            "time": 1.68,
+            "duration": 1.68,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-04",
+        "page": "s_gap99",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.1-DaCvzvTz.mp3"],
+          ["D.2-DFYPcDBA.mp3"],
+          ["D.3-DIAyzUke.mp3"],
+          ["D.4-DRRntwwV.mp3"],
+          ["D.5-Dfs2S8ar.mp3"],
+          ["D.6-PjeRAgFg.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1-DaCvzvTz.mp3",
+            "time": 0,
+            "duration": 1.671837,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1-DaCvzvTz.mp3",
+            "time": 1.671837,
+            "duration": 1.671837,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.2-DFYPcDBA.mp3",
+            "time": 0,
+            "duration": 3.390113,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.2-DFYPcDBA.mp3",
+            "time": 3.390113,
+            "duration": 3.390113,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3-DIAyzUke.mp3",
+            "time": 0,
+            "duration": 1.578957,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3-DIAyzUke.mp3",
+            "time": 1.578957,
+            "duration": 1.578957,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4-DRRntwwV.mp3",
+            "time": 0,
+            "duration": 2.507755,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4-DRRntwwV.mp3",
+            "time": 2.507755,
+            "duration": 2.507755,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.5-Dfs2S8ar.mp3",
+            "time": 0,
+            "duration": 4.736871,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.5-Dfs2S8ar.mp3",
+            "time": 4.736871,
+            "duration": 4.736871,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 0.000108,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.6-PjeRAgFg.mp3",
+            "time": 2.786395,
+            "duration": 2.786395,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a1-06",
+        "page": "s7",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.1-Vmu5NZYH.mp3"],
+          ["D.2-C1c1rAny.mp3"],
+          ["D.3-CyrJp1b_.mp3"],
+          ["D.4-BYfHPoO6.mp3"],
+          ["D.5-Dlg6i94w.mp3"],
+          ["D.6-DBgQIo87.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1-Vmu5NZYH.mp3",
+            "time": 0,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1-Vmu5NZYH.mp3",
+            "time": 1.718277,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.2-C1c1rAny.mp3",
+            "time": 0,
+            "duration": 2.879274,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.2-C1c1rAny.mp3",
+            "time": 2.879274,
+            "duration": 2.879274,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3-CyrJp1b_.mp3",
+            "time": 0,
+            "duration": 2.693515,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3-CyrJp1b_.mp3",
+            "time": 2.693515,
+            "duration": 2.693515,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4-BYfHPoO6.mp3",
+            "time": 0,
+            "duration": 3.808073,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4-BYfHPoO6.mp3",
+            "time": 3.808073,
+            "duration": 3.808073,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.5-Dlg6i94w.mp3",
+            "time": 0,
+            "duration": 1.532517,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.5-Dlg6i94w.mp3",
+            "time": 1.532517,
+            "duration": 1.532517,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.6-DBgQIo87.mp3",
+            "time": 0,
+            "duration": 1.950476,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.6-DBgQIo87.mp3",
+            "time": 1.950476,
+            "duration": 1.950476,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s2",
+        "label": "Course/A202-FS81.0",
+        "checked": true,
+        "expected": [["A202-FS81.0-gRMc1uDL.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-FS81.0-gRMc1uDL.mp3",
+            "time": 0,
+            "duration": 3.323379,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-FS81.0-gRMc1uDL.mp3",
+            "time": 3.323379,
+            "duration": 3.323379,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s2",
+        "label": "Course/A202-FS81.1",
+        "checked": true,
+        "expected": [["A202-FS81.1-CihRTQt5.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-FS81.1-CihRTQt5.mp3",
+            "time": 0,
+            "duration": 2.879388,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-FS81.1-CihRTQt5.mp3",
+            "time": 2.879388,
+            "duration": 2.879388,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-03",
+        "page": "s2",
+        "label": "Course/A203-FS81.0",
+        "checked": true,
+        "expected": [["A203-FS81.0-D0wl4kLU.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A203-FS81.0-D0wl4kLU.mp3",
+            "time": 0,
+            "duration": 2.561066,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A203-FS81.0-D0wl4kLU.mp3",
+            "time": 2.561066,
+            "duration": 2.561066,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s2",
+        "label": "Course/A202-FS81.2",
+        "checked": true,
+        "expected": [["A202-FS81.2-BzdCzyv-.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-FS81.2-BzdCzyv-.mp3",
+            "time": 0,
+            "duration": 2.255805,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-FS81.2-BzdCzyv-.mp3",
+            "time": 2.255805,
+            "duration": 2.255805,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue1",
+        "label": "Course/A202-D81.2",
+        "checked": true,
+        "expected": [["A202-D81.2-Bd6GcgTc.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-D81.2-Bd6GcgTc.mp3",
+            "time": 0,
+            "duration": 4.040272,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.2-Bd6GcgTc.mp3",
+            "time": 4.040272,
+            "duration": 4.040272,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue1",
+        "label": "Course/A202-D81.4",
+        "checked": true,
+        "expected": [["A202-D81.4-Hamxqi0X.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-D81.4-Hamxqi0X.mp3",
+            "time": 0,
+            "duration": 3.204354,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.4-Hamxqi0X.mp3",
+            "time": 3.204354,
+            "duration": 3.204354,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue1",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["A202-D81.1-D6PIaeV9.mp3"],
+          ["A202-D81.2-Bd6GcgTc.mp3"],
+          ["A202-D81.3-CFFYBSJj.mp3"],
+          ["A202-D81.4-Hamxqi0X.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-D81.1-D6PIaeV9.mp3",
+            "time": 0,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.1-D6PIaeV9.mp3",
+            "time": 2.832834,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "A202-D81.2-Bd6GcgTc.mp3",
+            "time": 0,
+            "duration": 4.040272,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.2-Bd6GcgTc.mp3",
+            "time": 4.040272,
+            "duration": 4.040272,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "A202-D81.3-CFFYBSJj.mp3",
+            "time": 0,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.3-CFFYBSJj.mp3",
+            "time": 2.832834,
+            "duration": 2.832834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "A202-D81.4-Hamxqi0X.mp3",
+            "time": 0,
+            "duration": 3.204354,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.4-Hamxqi0X.mp3",
+            "time": 3.204354,
+            "duration": 3.204354,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue2",
+        "label": "Course/A202-D81.6",
+        "checked": true,
+        "expected": [["A202-D81.6-C9GWcg7S.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-D81.6-C9GWcg7S.mp3",
+            "time": 0,
+            "duration": 4.179592,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.6-C9GWcg7S.mp3",
+            "time": 4.179592,
+            "duration": 4.179592,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue2",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["A202-D81.5-2jXNBm_C.mp3"],
+          ["A202-D81.6-C9GWcg7S.mp3"],
+          ["A202-D81.7-DYdLqLgy.mp3"],
+          ["A202-D81.8-CmMUStSF.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "A202-D81.5-2jXNBm_C.mp3",
+            "time": 0,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.5-2jXNBm_C.mp3",
+            "time": 1.718277,
+            "duration": 1.718277,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "A202-D81.6-C9GWcg7S.mp3",
+            "time": 0,
+            "duration": 4.179592,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.6-C9GWcg7S.mp3",
+            "time": 4.179592,
+            "duration": 4.179592,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "A202-D81.7-DYdLqLgy.mp3",
+            "time": 0,
+            "duration": 3.204354,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.7-DYdLqLgy.mp3",
+            "time": 3.204354,
+            "duration": 3.204354,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "A202-D81.8-CmMUStSF.mp3",
+            "time": 0,
+            "duration": 4.643991,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "A202-D81.8-CmMUStSF.mp3",
+            "time": 4.643991,
+            "duration": 4.643991,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "morning-scene",
+        "label": "InfluencerRoutine/V.1.4",
+        "checked": false,
+        "expected": [["V.1.4-BnH0KiWF.mp3"]],
+        "issue": "page.waitForFunction: Timeout 8000ms exceeded.",
+        "buttons": [
+          "wake up",
+          "get out of bed",
+          "open the curtains",
+          "make the bed",
+          "make coffee",
+          "have breakfast",
+          "Listen again: make the bed",
+          "Close: make the bed"
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.1.4-BnH0KiWF.mp3",
+            "time": 0,
+            "duration": 4.040272,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "morning-scene",
+        "label": "InfluencerRoutine/V.1.5",
+        "checked": true,
+        "expected": [["V.1.5-CgqReKUd.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.1.5-CgqReKUd.mp3",
+            "time": 0,
+            "duration": 4.086712,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "V.1.5-CgqReKUd.mp3",
+            "time": 4.086712,
+            "duration": 4.086712,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "morning-scene",
+        "label": "InfluencerRoutine/V.1.6",
+        "checked": true,
+        "expected": [["V.1.6-DF5oopFP.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.1.6-DF5oopFP.mp3",
+            "time": 0,
+            "duration": 3.808073,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "V.1.6-DF5oopFP.mp3",
+            "time": 3.808073,
+            "duration": 3.808073,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "morning-dialogue",
+        "label": "InfluencerRoutine/D.1.4",
+        "checked": true,
+        "expected": [["D.1.4-CQYteBZ_.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1.4-CQYteBZ_.mp3",
+            "time": 0,
+            "duration": 3.715193,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.4-CQYteBZ_.mp3",
+            "time": 3.715193,
+            "duration": 3.715193,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "morning-dialogue",
+        "label": "InfluencerRoutine/D.1.5",
+        "checked": true,
+        "expected": [["D.1.5-DUSU_Xz1.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1.5-DUSU_Xz1.mp3",
+            "time": 0,
+            "duration": 2.554195,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.5-DUSU_Xz1.mp3",
+            "time": 2.554195,
+            "duration": 2.554195,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "morning-dialogue",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.1.1-BIcH41eK.mp3"],
+          ["D.1.2-D08HoIDI.mp3"],
+          ["D.1.3-C7IFgTwo.mp3"],
+          ["D.1.4-CQYteBZ_.mp3"],
+          ["D.1.5-DUSU_Xz1.mp3"],
+          ["D.1.6-BuMIRgjN.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.1.1-BIcH41eK.mp3",
+            "time": 0,
+            "duration": 2.275556,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.1-BIcH41eK.mp3",
+            "time": 2.275556,
+            "duration": 2.275556,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.1.2-D08HoIDI.mp3",
+            "time": 0,
+            "duration": 5.24771,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.2-D08HoIDI.mp3",
+            "time": 5.24771,
+            "duration": 5.24771,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.1.3-C7IFgTwo.mp3",
+            "time": 0,
+            "duration": 2.414875,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.3-C7IFgTwo.mp3",
+            "time": 2.414875,
+            "duration": 2.414875,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.1.4-CQYteBZ_.mp3",
+            "time": 0,
+            "duration": 3.715193,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.4-CQYteBZ_.mp3",
+            "time": 3.715193,
+            "duration": 3.715193,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.1.5-DUSU_Xz1.mp3",
+            "time": 0,
+            "duration": 2.554195,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.5-DUSU_Xz1.mp3",
+            "time": 2.554195,
+            "duration": 2.554195,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.1.6-BuMIRgjN.mp3",
+            "time": 0,
+            "duration": 3.900952,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.1.6-BuMIRgjN.mp3",
+            "time": 3.900952,
+            "duration": 3.900952,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "ready-scene",
+        "label": "InfluencerRoutine/V.2.2",
+        "checked": true,
+        "expected": [["V.2.2-fHPfRlN_.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.2.2-fHPfRlN_.mp3",
+            "time": 0,
+            "duration": 2.763673,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "V.2.2-fHPfRlN_.mp3",
+            "time": 2.763673,
+            "duration": 2.763673,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "gym-scene",
+        "label": "InfluencerRoutine/V.3.6",
+        "checked": true,
+        "expected": [["V.3.6-1-D-cINa.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.3.6-1-D-cINa.mp3",
+            "time": 0,
+            "duration": 3.250794,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "V.3.6-1-D-cINa.mp3",
+            "time": 3.250794,
+            "duration": 3.250794,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "gym-dialogue",
+        "label": "InfluencerRoutine/D.3.6",
+        "checked": true,
+        "expected": [["D.3.6-BKuLHJHH.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.3.6-BKuLHJHH.mp3",
+            "time": 0,
+            "duration": 5.619229,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3.6-BKuLHJHH.mp3",
+            "time": 5.619229,
+            "duration": 5.619229,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "gym-dialogue",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.3.1-DXsscWVN.mp3"],
+          ["D.3.2-CaWHqzuS.mp3"],
+          ["D.3.3-DIRRD7f3.mp3"],
+          ["D.3.4-BTtZowdZ.mp3"],
+          ["D.3.5-BMegjqBU.mp3"],
+          ["D.3.6-BKuLHJHH.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.3.1-DXsscWVN.mp3",
+            "time": 0,
+            "duration": 2.229116,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3.1-DXsscWVN.mp3",
+            "time": 2.229116,
+            "duration": 2.229116,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3.2-CaWHqzuS.mp3",
+            "time": 0,
+            "duration": 3.018594,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3.2-CaWHqzuS.mp3",
+            "time": 3.018594,
+            "duration": 3.018594,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3.3-DIRRD7f3.mp3",
+            "time": 0,
+            "duration": 2.229116,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3.3-DIRRD7f3.mp3",
+            "time": 2.229116,
+            "duration": 2.229116,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3.4-BTtZowdZ.mp3",
+            "time": 0,
+            "duration": 3.297234,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3.4-BTtZowdZ.mp3",
+            "time": 3.297234,
+            "duration": 3.297234,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3.5-BMegjqBU.mp3",
+            "time": 0,
+            "duration": 2.368435,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3.5-BMegjqBU.mp3",
+            "time": 2.368435,
+            "duration": 2.368435,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.3.6-BKuLHJHH.mp3",
+            "time": 0,
+            "duration": 5.619229,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.3.6-BKuLHJHH.mp3",
+            "time": 5.619229,
+            "duration": 5.619229,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "night-dialogue",
+        "label": "InfluencerRoutine/D.4.4",
+        "checked": true,
+        "expected": [["D.4.4-tac6PUZc.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.4.4-tac6PUZc.mp3",
+            "time": 0,
+            "duration": 3.947392,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4.4-tac6PUZc.mp3",
+            "time": 3.947392,
+            "duration": 3.947392,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "night-dialogue",
+        "label": "diálogo completo",
+        "checked": true,
+        "expected": [
+          ["D.4.1-B1Kb6zHu.mp3"],
+          ["D.4.2-D7FSfImT.mp3"],
+          ["D.4.3-D3VeWVuh.mp3"],
+          ["D.4.4-tac6PUZc.mp3"],
+          ["D.4.5-8U05RMft.mp3"],
+          ["D.4.6-BAtBclH8.mp3"]
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "D.4.1-B1Kb6zHu.mp3",
+            "time": 0,
+            "duration": 2.368435,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4.1-B1Kb6zHu.mp3",
+            "time": 2.368435,
+            "duration": 2.368435,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4.2-D7FSfImT.mp3",
+            "time": 0,
+            "duration": 2.879274,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4.2-D7FSfImT.mp3",
+            "time": 2.879274,
+            "duration": 2.879274,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4.3-D3VeWVuh.mp3",
+            "time": 0,
+            "duration": 2.229116,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4.3-D3VeWVuh.mp3",
+            "time": 2.229116,
+            "duration": 2.229116,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4.4-tac6PUZc.mp3",
+            "time": 0,
+            "duration": 3.947392,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4.4-tac6PUZc.mp3",
+            "time": 3.947392,
+            "duration": 3.947392,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4.5-8U05RMft.mp3",
+            "time": 0,
+            "duration": 2.043356,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4.5-8U05RMft.mp3",
+            "time": 2.043356,
+            "duration": 2.043356,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "playing",
+            "file": "D.4.6-BAtBclH8.mp3",
+            "time": 0,
+            "duration": 4.597551,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "D.4.6-BAtBclH8.mp3",
+            "time": 4.597551,
+            "duration": 4.597551,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "bedtime-message",
+        "label": "InfluencerRoutine/L.1",
+        "checked": false,
+        "expected": [["L.1-BUplD7B_.mp3"]],
+        "issue": "page.waitForFunction: Timeout 8000ms exceeded.",
+        "buttons": [
+          "Pause",
+          "Speed: 1x",
+          "Show transcript",
+          "What does Kim put in her gym bag?",
+          "Show hint: What does Kim put in her gym bag?",
+          "Does she post every clip she films?",
+          "Show hint: Does she post every clip she films?",
+          "Where does she leave her phone before bed?",
+          "Show hint: Where does she leave her phone before bed?"
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "file": "L.1-BUplD7B_.mp3",
+            "time": 0,
+            "duration": 43.792834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "morning-scene",
+        "label": "InfluencerRoutine/V.1.4",
+        "checked": true,
+        "expected": [["V.1.4-BnH0KiWF.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "V.1.4-BnH0KiWF.mp3",
+            "time": 0,
+            "duration": 4.040272,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "V.1.4-BnH0KiWF.mp3",
+            "time": 4.040272,
+            "duration": 4.040272,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      },
+      {
+        "key": "extra-influencer-routine",
+        "page": "bedtime-message",
+        "label": "InfluencerRoutine/L.1",
+        "checked": true,
+        "expected": [["L.1-BUplD7B_.mp3"]],
+        "events": [
+          {
+            "type": "playing",
+            "file": "L.1-BUplD7B_.mp3",
+            "time": 0,
+            "duration": 43.792834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          },
+          {
+            "type": "ended",
+            "file": "L.1-BUplD7B_.mp3",
+            "time": 43.792834,
+            "duration": 43.792834,
+            "rate": 1,
+            "volume": 1,
+            "muted": false
+          }
+        ]
+      }
+    ],
+    "localCandidate": [
+      {
+        "key": "a1-03",
+        "page": "s71",
+        "label": "A103/D.4",
+        "clips": [
+          {
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "sha256": "d12c99e11df23574463e661a3575885561d227ca10bf115c17e2b2901e449fcb"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "time": 0,
+            "duration": 2.96,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "time": 2.96,
+            "duration": 2.96,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s71",
+        "label": "A103/D.4 repetição",
+        "clips": [
+          {
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "sha256": "d12c99e11df23574463e661a3575885561d227ca10bf115c17e2b2901e449fcb"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "time": 0.004779,
+            "duration": 2.96,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "time": 2.96,
+            "duration": 2.96,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a1-03",
+        "page": "s71",
+        "label": "diálogo completo",
+        "clips": [
+          {
+            "path": "stories/materials/A103/assets/audio/D.1.mp3",
+            "sha256": "4da3c54af9d8a94e410cde677f6f9590aa9d98f732364b4265f2fb82b5bcf4c6"
+          },
+          {
+            "path": "stories/materials/A103/assets/audio/D.2.mp3",
+            "sha256": "7fe1717ead18a4f5cf2bc7fc57d35d9b22a290d288e2732da0a34d37b5fdde0d"
+          },
+          {
+            "path": "stories/materials/A103/assets/audio/D.3.mp3",
+            "sha256": "ecd4cdfae1b41b20fea73a10466859acc08190f06031eb81438d20a0ff5d77a7"
+          },
+          {
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "sha256": "d12c99e11df23574463e661a3575885561d227ca10bf115c17e2b2901e449fcb"
+          },
+          {
+            "path": "stories/materials/A103/assets/audio/D.5.mp3",
+            "sha256": "02bd4858de5944ebd8a793dccfccd3e14ed76b4ec29e6db818f8f6d942829774"
+          },
+          {
+            "path": "stories/materials/A103/assets/audio/D.6.mp3",
+            "sha256": "2465c3c8efa0d48b57b947d683477306c211a7638c03f1d963cf54b61ca134ce"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.1.mp3",
+            "time": 0,
+            "duration": 1.207438,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.1.mp3",
+            "time": 1.207438,
+            "duration": 1.207438,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.2.mp3",
+            "time": 0,
+            "duration": 2.832834,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.2.mp3",
+            "time": 2.832834,
+            "duration": 2.832834,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.3.mp3",
+            "time": 0,
+            "duration": 1.671837,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.3.mp3",
+            "time": 1.671837,
+            "duration": 1.671837,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "time": 0,
+            "duration": 2.96,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+            "time": 2.96,
+            "duration": 2.96,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.5.mp3",
+            "time": 0,
+            "duration": 1.625397,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.5.mp3",
+            "time": 1.625397,
+            "duration": 1.625397,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/A103/assets/audio/D.6.mp3",
+            "time": 0,
+            "duration": 1.811156,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A103/assets/audio/D.6.mp3",
+            "time": 1.811156,
+            "duration": 1.811156,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a1-04",
+        "page": "s2",
+        "label": "A104/FS79.0",
+        "clips": [
+          {
+            "path": "stories/materials/A104/assets/audio/FS79.0.mp3",
+            "sha256": "f5e032526e9e16cf81fbddfe62117645fd6e0d06344824ee24ee431db2ff9d72"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/A104/assets/audio/FS79.0.mp3",
+            "time": 0,
+            "duration": 2.062336,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A104/assets/audio/FS79.0.mp3",
+            "time": 2.062336,
+            "duration": 2.062336,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a1-04",
+        "page": "s2",
+        "label": "A104/FS79.0 repetição",
+        "clips": [
+          {
+            "path": "stories/materials/A104/assets/audio/FS79.0.mp3",
+            "sha256": "f5e032526e9e16cf81fbddfe62117645fd6e0d06344824ee24ee431db2ff9d72"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/A104/assets/audio/FS79.0.mp3",
+            "time": 0.006547,
+            "duration": 2.062336,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/A104/assets/audio/FS79.0.mp3",
+            "time": 2.062336,
+            "duration": 2.062336,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue2",
+        "label": "Course/A202-D81.6",
+        "clips": [
+          {
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "sha256": "49af8ce8ce96d6382599e31456e348efd84fedc8cef2924fdf0d1f70b96aa7c9"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "time": 0,
+            "duration": 3.297234,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "time": 3.297234,
+            "duration": 3.297234,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue2",
+        "label": "Course/A202-D81.6 repetição",
+        "clips": [
+          {
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "sha256": "49af8ce8ce96d6382599e31456e348efd84fedc8cef2924fdf0d1f70b96aa7c9"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "time": 0,
+            "duration": 3.297234,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "time": 3.297234,
+            "duration": 3.297234,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a2-02",
+        "page": "s_dialogue2",
+        "label": "diálogo completo",
+        "clips": [
+          {
+            "path": "stories/materials/Course/assets/audio/A202-D81.5.mp3",
+            "sha256": "bf230223d666907f18676acd523ad8fbb5ae957dd63d941455991abaf1fa046d"
+          },
+          {
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "sha256": "49af8ce8ce96d6382599e31456e348efd84fedc8cef2924fdf0d1f70b96aa7c9"
+          },
+          {
+            "path": "stories/materials/Course/assets/audio/A202-D81.7.mp3",
+            "sha256": "d87443b31adc13127dcaa3a65fbb3b982c59bfebeb14f1f6d1b4be3037c81fb9"
+          },
+          {
+            "path": "stories/materials/Course/assets/audio/A202-D81.8.mp3",
+            "sha256": "b7ea10304f2ec44b583f89571dd61b842c9154b827cd575d65ff19ce63c0863f"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A202-D81.5.mp3",
+            "time": 0,
+            "duration": 1.718277,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A202-D81.5.mp3",
+            "time": 1.718277,
+            "duration": 1.718277,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "time": 0,
+            "duration": 3.297234,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A202-D81.6-classroom.mp3",
+            "time": 3.297234,
+            "duration": 3.297234,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A202-D81.7.mp3",
+            "time": 0,
+            "duration": 3.204354,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A202-D81.7.mp3",
+            "time": 3.204354,
+            "duration": 3.204354,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A202-D81.8.mp3",
+            "time": 0,
+            "duration": 4.643991,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A202-D81.8.mp3",
+            "time": 4.643991,
+            "duration": 4.643991,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a2-03",
+        "page": "s2",
+        "label": "Course/A203-FS81.0",
+        "clips": [
+          {
+            "path": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+            "sha256": "eb67c5add92e5dd106e324f649569f04bcd93fe8af2c53fa183fe6bdbd7139c0"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+            "time": 0.00682,
+            "duration": 2.811406,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+            "time": 2.811406,
+            "duration": 2.811406,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      },
+      {
+        "key": "a2-03",
+        "page": "s2",
+        "label": "Course/A203-FS81.0 repetição",
+        "clips": [
+          {
+            "path": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+            "sha256": "eb67c5add92e5dd106e324f649569f04bcd93fe8af2c53fa183fe6bdbd7139c0"
+          }
+        ],
+        "events": [
+          {
+            "type": "playing",
+            "path": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+            "time": 0,
+            "duration": 2.811406,
+            "volume": 1,
+            "rate": 1
+          },
+          {
+            "type": "ended",
+            "path": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+            "time": 2.811406,
+            "duration": 2.811406,
+            "volume": 1,
+            "rate": 1
+          }
+        ]
+      }
+    ]
+  },
+  "candidateTranscripts": {
+    "FS79.0": {
+      "text": "Wake up. I wake up at 7:00.",
+      "alignment": [
+        ["Wake", 0.08, 0.32],
+        ["up.", 0.42, 0.62],
+        ["I", 1.02, 1.1],
+        ["wake", 1.14, 1.28],
+        ["up", 1.32, 1.4],
+        ["at", 1.44, 1.54],
+        ["7:00.", 1.58, 1.94]
+      ]
+    },
+    "A203-FS81.0": {
+      "text": "Wait for the bus. I was waiting for the bus.",
+      "alignment": [
+        ["Wait", 0.14, 0.32],
+        ["for", 0.36, 0.48],
+        ["the", 0.54, 0.64],
+        ["bus.", 0.7, 1.12],
+        ["I", 1.62, 1.68],
+        ["was", 1.72, 1.82],
+        ["waiting", 1.86, 2.08],
+        ["for", 2.12, 2.2],
+        ["the", 2.22, 2.3],
+        ["bus.", 2.34, 2.7]
+      ]
+    },
+    "D.4-classroom": {
+      "text": "These are my parents. They're from Recife.",
+      "alignment": [
+        ["These", 0.1, 0.26],
+        ["are", 0.28, 0.36],
+        ["my", 0.4, 0.52],
+        ["parents.", 0.58, 1.1],
+        ["They're", 1.44, 1.6],
+        ["from", 1.64, 1.8],
+        ["Recife.", 1.88, 2.46]
+      ]
+    },
+    "A202-D81.6-classroom": {
+      "text": "I stayed at home. I was tired, so I watched a film.",
+      "alignment": [
+        ["I", 0.12, 0.18],
+        ["stayed", 0.26, 0.42],
+        ["at", 0.44, 0.52],
+        ["home.", 0.58, 0.92],
+        ["I", 1.04, 1.08],
+        ["was", 1.12, 1.28],
+        ["tired,", 1.34, 1.8],
+        ["so", 1.9, 2.0],
+        ["I", 2.1, 2.14],
+        ["watched", 2.18, 2.42],
+        ["a", 2.46, 2.5],
+        ["film.", 2.58, 2.9]
+      ]
+    }
+  }
+}

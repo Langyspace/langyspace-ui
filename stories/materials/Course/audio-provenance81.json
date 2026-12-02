@@ -5535,43 +5535,45 @@
       "material": "Course",
       "lesson": "A2.02",
       "id": "A202-D81.6",
-      "text": "I stayed at home. I was tired, so I watched a film.",
       "speaker": "Ana",
-      "file": "assets/audio/A202-D81.6.mp3",
-      "provider": "elevenlabs",
+      "text": "I stayed at home. I was tired, so I watched a film.",
+      "file": "assets/audio/A202-D81.6-classroom.mp3",
+      "processing": "Single continuous provider recording with no edits",
+      "replacesSha256": "522de24369b9b4b52758161953c2ee52e95b5f91d739d2d573ff941560901f41",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "provider": "elevenlabs",
       "modelId": "eleven_multilingual_v2",
       "voiceSettings": {
-        "stability": 0.5,
-        "similarity_boost": 0.75,
-        "style": 0.1,
+        "stability": 0.65,
+        "similarity_boost": 0.8,
+        "style": 0.0,
         "use_speaker_boost": true,
         "speed": 0.92
       },
-      "status": "ready",
-      "requestId": "xuzAb2034Bxng1nYxiB6",
-      "synthesisInput": "I stayed at home. I was tired, so I watched a film.",
-      "requestBody": {
-        "text": "I stayed at home. I was tired, so I watched a film.",
+      "synthesisInput": "I stayed at home, I was tired, so I watched a film.",
+      "requestId": "Xx7vHTAj3zaUOrUEDtFu",
+      "providerHeaders": {
+        "request-id": "Xx7vHTAj3zaUOrUEDtFu",
+        "history-item-id": "yEl4pG1NUmtzl3IDcJFH",
+        "character-cost": "20"
+      },
+      "synthesisParameters": {
+        "text": "I stayed at home, I was tired, so I watched a film.",
         "model_id": "eleven_multilingual_v2",
         "voice_settings": {
-          "stability": 0.5,
-          "similarity_boost": 0.75,
-          "style": 0.1,
+          "stability": 0.65,
+          "similarity_boost": 0.8,
+          "style": 0.0,
           "use_speaker_boost": true,
           "speed": 0.92
-        }
+        },
+        "seed": 20261202
       },
-      "disposition": "generated_missing",
-      "providerHeaders": {
-        "request-id": "xuzAb2034Bxng1nYxiB6",
-        "character-cost": "20",
-        "content-type": "audio/mpeg"
-      },
-      "httpStatus": 200,
-      "sha256": "522de24369b9b4b52758161953c2ee52e95b5f91d739d2d573ff941560901f41",
-      "bytes": 67752,
-      "durationSeconds": 4.179592
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-02T21:08:04.659405+00:00",
+      "bytes": 53959,
+      "sha256": "49af8ce8ce96d6382599e31456e348efd84fedc8cef2924fdf0d1f70b96aa7c9",
+      "durationSeconds": 3.297234
     },
     {
       "material": "Course",
@@ -50363,16 +50365,58 @@
       "provider": "elevenlabs",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
       "requestId": null,
-      "sourceRequestIds": ["Ybrnbl1TGsjWgHGKOMX9", "FDBHIeaaoCi7x6nYmXoT"],
+      "sourceRequestIds": ["RkY3cG0VGdPGKzFrwE1Y", "FDBHIeaaoCi7x6nYmXoT"],
       "sources": [
         {
-          "leadingQuietFrames": 3740,
-          "trailingQuietFrames": 2646,
+          "text": "wait for the bus",
+          "file": "assets/audio-source/A203-FS81.0-label-20261202.mp3",
+          "sourceSha256": "b99afc78dbcc72c7b5d350426fc182c859a19ab15e35ab06dcb08e2cc8276f22",
           "trimStartFrames": 0,
-          "trimEndFrames": 11950,
-          "sourceSha256": "44bc51e073ed3e8a2c2a8091c2882aed628b62acaa77f3c0ced478bf23085f7c"
+          "trimEndFrames": 21632,
+          "trailingQuietFrames": 4410,
+          "silenceStartSeconds": 1.174195,
+          "silenceThresholdDb": -44,
+          "synthesis": {
+            "voiceId": "cgSgspJ2msm6clMCkdW9",
+            "provider": "elevenlabs",
+            "modelId": "eleven_multilingual_v2",
+            "voiceSettings": {
+              "stability": 0.65,
+              "similarity_boost": 0.8,
+              "style": 0.0,
+              "use_speaker_boost": true,
+              "speed": 0.78
+            },
+            "synthesisInput": "Wait for the bus.",
+            "requestId": "RkY3cG0VGdPGKzFrwE1Y",
+            "providerHeaders": {
+              "request-id": "RkY3cG0VGdPGKzFrwE1Y",
+              "history-item-id": "stJeKWYYnJ7ldLcjFchG",
+              "character-cost": "7"
+            },
+            "synthesisParameters": {
+              "text": "Wait for the bus.",
+              "model_id": "eleven_multilingual_v2",
+              "voice_settings": {
+                "stability": 0.65,
+                "similarity_boost": 0.8,
+                "style": 0.0,
+                "use_speaker_boost": true,
+                "speed": 0.78
+              },
+              "seed": 20261202,
+              "next_text": "I was waiting for the bus."
+            },
+            "outputFormat": "mp3_44100_128",
+            "generatedAt": "2026-12-02T21:06:17.882332+00:00",
+            "bytes": 29300,
+            "sha256": "b99afc78dbcc72c7b5d350426fc182c859a19ab15e35ab06dcb08e2cc8276f22",
+            "durationSeconds": 1.764717
+          }
         },
         {
+          "text": "I was waiting for the bus.",
+          "file": "assets/audio/A203-FE81.0.mp3",
           "leadingQuietFrames": 440,
           "trailingQuietFrames": 2646,
           "trimStartFrames": 0,
@@ -50380,12 +50424,15 @@
           "sourceSha256": "f49393505b333602d4cd80aeb5adccba26883adeed7a3b6e0650444b125a50d0"
         }
       ],
-      "insertedSilenceFrames": 12349,
+      "insertedSilenceFrames": 10585,
       "boundaryQuietMilliseconds": 350.0,
       "phonemeInteriorsModified": false,
-      "sha256": "a7a8abbb0ee7ce9bdd1e947700a35737d41f245adbc104a50cbf77c72349a698",
-      "bytes": 42256,
-      "durationSeconds": 2.561066
+      "sha256": "eb67c5add92e5dd106e324f649569f04bcd93fe8af2c53fa183fe6bdbd7139c0",
+      "bytes": 46018,
+      "durationSeconds": 2.811406,
+      "processing": "Decode the label and the original example in mono 44.1 kHz PCM. Trim only trailing quiet, retain a measured 350 ms boundary, and encode to MP3. The example uses its original source and trim.",
+      "pcmMasterSha256": "352a0ee7e53dec44ec2c0d7762ed9ec0a24fccf490a8fb4c393a9d15349d51c0",
+      "replacesSha256": "a7a8abbb0ee7ce9bdd1e947700a35737d41f245adbc104a50cbf77c72349a698"
     },
     {
       "material": "Course",

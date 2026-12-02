@@ -424,25 +424,37 @@
       "sources": [
         {
           "leadingQuietFrames": 2420,
-          "trailingQuietFrames": 2646,
+          "trailingQuietFrames": 4410,
           "trimStartFrames": 0,
           "trimEndFrames": 8918,
-          "sourceSha256": "6e5a4252170ad0b325f33ea82df4032cba2db114553a9ae24bd2e08a5498742b"
+          "sourceSha256": "6e5a4252170ad0b325f33ea82df4032cba2db114553a9ae24bd2e08a5498742b",
+          "file": "assets/audio/V79.0.mp3",
+          "text": "wake up",
+          "tempoFactor": 0.82,
+          "masterTrimEndFrames": 2673,
+          "detectedTrailingSilenceStartSeconds": 0.62966,
+          "tailPaddingBeforeTempoFrames": 2205,
+          "silenceThresholdDb": -44
         },
         {
           "leadingQuietFrames": 1540,
           "trailingQuietFrames": 2646,
           "trimStartFrames": 0,
           "trimEndFrames": 8058,
-          "sourceSha256": "2d5c27359f07ddcde8b90580b960878b1bac13c50de9e96189b5bfc4b396ccd8"
+          "sourceSha256": "2d5c27359f07ddcde8b90580b960878b1bac13c50de9e96189b5bfc4b396ccd8",
+          "file": "assets/audio/FE79.0.mp3",
+          "text": "I wake up at seven."
         }
       ],
-      "insertedSilenceFrames": 11249,
+      "insertedSilenceFrames": 9485,
       "boundaryQuietMilliseconds": 350.0,
-      "phonemeInteriorsModified": false,
-      "bytes": 33061,
-      "sha256": "cdb6edd66c7fe823a4096c9f6c8c6b056f2d5333200d0413095cadb8c3047ce8",
-      "durationSeconds": 2.006372
+      "phonemeInteriorsModified": true,
+      "bytes": 33897,
+      "sha256": "f5e032526e9e16cf81fbddfe62117645fd6e0d06344824ee24ee431db2ff9d72",
+      "durationSeconds": 2.062336,
+      "processing": "Pitch-preserving FFmpeg atempo 0.82 on the original label only. Reuse the original example PCM and trims, then retain a 350 ms label/example boundary.",
+      "pcmMasterSha256": "8beb8d51330499e8a4e7d6b72bc8044abf3a9c7ba00287ae4c0586bcb156cc2a",
+      "replacesSha256": "cdb6edd66c7fe823a4096c9f6c8c6b056f2d5333200d0413095cadb8c3047ce8"
     },
     {
       "material": "A104",
