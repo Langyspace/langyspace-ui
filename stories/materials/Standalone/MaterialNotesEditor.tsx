@@ -66,6 +66,7 @@ export function MaterialNotesEditor({ materialKey }: MaterialNotesEditorProps) {
         typeof next.editRevision !== 'number' ||
         !Number.isSafeInteger(next.editRevision) ||
         next.editRevision < 0 ||
+        (next.title !== undefined && typeof next.title !== 'string') ||
         typeof next.contextLabel !== 'string' ||
         typeof next.statusLabel !== 'string' ||
         (next.placeholder !== undefined &&

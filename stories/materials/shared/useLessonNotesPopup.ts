@@ -1,12 +1,13 @@
 import { isStudentMaterialView } from './materialAudience'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { useInlineNotesAvailable, useNotesCapability } from './NotesHostContext'
+import { useNotesCapability } from './NotesHostContext'
+import { useCompactMaterialViewport } from './useCompactMaterialViewport'
 import { launchNotesWindow } from './notesWindow'
 import { mountNotesPreview } from './NotesPreviewWindow'
 export function useLessonNotesPopup(storageKey: string, pageId = '') {
   const draftKey = JSON.stringify([storageKey, pageId])
   const capability = useNotesCapability()
-  const inlineAvailable = useInlineNotesAvailable()
+  const compact = useCompactMaterialViewport()
   const popupUrl =
     capability.mode === 'teacher-popup'
       ? (() => {
@@ -25,42 +26,6 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
   )
   const [isOpen, setIsOpen] = useState(false),
     [error, setError] = useState('')
-  const [inline, setInline] = useState(false)
-  const announcePanel = useCallback(
-    (type: 'open' | 'context') => {
-      if (capability.mode !== 'teacher-popup') return
-      window.parent.postMessage(
-        {
-          type: 'langy.material.notes.panel.' + type,
-          version: 1,
-          sourceCommit: __MATERIAL_SOURCE_COMMIT__,
-          materialKey: capability.materialKey,
-          draftKey,
-        },
-        window.location.origin,
-      )
-    },
-    [capability, draftKey],
-  )
-  useEffect(() => {
-    if (!inline || capability.mode !== 'teacher-popup') return
-    announcePanel('context')
-    const closed = (event: MessageEvent) => {
-      if (
-        event.source !== window.parent ||
-        event.origin !== window.location.origin ||
-        event.data?.type !== 'langy.material.notes.panel.closed' ||
-        event.data.version !== 1 ||
-        event.data.materialKey !== capability.materialKey ||
-        event.data.sourceCommit !== __MATERIAL_SOURCE_COMMIT__
-      )
-        return
-      setInline(false)
-      triggerRef.current?.focus({ preventScroll: true })
-    }
-    window.addEventListener('message', closed)
-    return () => window.removeEventListener('message', closed)
-  }, [inline, capability, announcePanel])
   const [popupWindow, setPopupWindow] = useState<Window | null>(null)
   useEffect(() => {
     if (!popupWindow || popupWindow.closed) return
@@ -105,18 +70,13 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
     return () => window.clearInterval(timer)
   }, [isOpen])
   const open = () => {
-    if (isStudentMaterialView()) return
+    if (compact || isStudentMaterialView()) return
     setError('')
     if (capability.mode === 'pending') {
       setError('As anotações ainda estão carregando. Tente novamente.')
       return
     }
     if (capability.mode === 'teacher-popup') {
-      if (inline || inlineAvailable) {
-        announcePanel('open')
-        setInline(true)
-        return
-      }
       const result = launchNotesWindow({ url: popupUrl! })
       if (result.kind !== 'opened') {
         setError(
@@ -156,7 +116,7 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
     setIsOpen(true)
   }
   return {
-    isOpen: inline || isOpen,
+    isOpen,
     open,
     close,
     popup: popupWindow,

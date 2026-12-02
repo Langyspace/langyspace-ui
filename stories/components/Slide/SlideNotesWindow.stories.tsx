@@ -15,7 +15,9 @@ function ControlledNotes(props: SlideNotesWindowProps) {
       value={value}
       onChange={setValue}
       statusLabel={status}
-      onSave={() => setStatus('Salvo na aula selecionada')}
+      onSave={() =>
+        setStatus(props.title ? undefined : 'Salvo na aula selecionada')
+      }
       onReload={() => setValue(props.value)}
     />
   )
@@ -65,6 +67,16 @@ export const ReadOnly: Story = {
     value: 'Carregando a anotação…',
     readOnly: true,
     statusLabel: 'Carregando',
+  },
+}
+export const LocalDraft: Story = {
+  parameters: { viewport: { defaultViewport: 'mobile1' } },
+  args: {
+    title: 'Notes · Rascunho',
+    contextLabel:
+      'Fica neste navegador, no rascunho deste material, sem alterar a anotação de nenhum aluno.',
+    statusLabel: '',
+    value: 'Rever as perguntas da capa.',
   },
 }
 export const Saving: Story = {
