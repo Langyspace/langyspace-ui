@@ -368,12 +368,13 @@
     {
       "bindingId": "a1-03.shadowing.04",
       "text": "These are my parents. They’re from Recife.",
-      "sha256": "e1cecfe67bbd2a71fd65f004c6ce7678842c400cd95665fd933a9cf86bdab452",
+      "sha256": "24d329ab021aeffdedcafc471a3efdc4e6aba696c34a91685bca8153a4d4e923",
       "provider": "elevenlabs",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
-      "requestId": "a3y8gdTy7mXxXFwqIPvE",
-      "durationSeconds": 2.786395,
-      "sourceManifest": "stories/materials/A103/audio-provenance.json"
+      "requestId": "CFtxSUZWo4qIaxp6LlCN",
+      "durationSeconds": 2.96,
+      "sourceManifest": "stories/materials/A103/audio-provenance.json",
+      "previousSha256": "e1cecfe67bbd2a71fd65f004c6ce7678842c400cd95665fd933a9cf86bdab452"
     },
     {
       "bindingId": "a1-03.shadowing.05",
@@ -428,12 +429,13 @@
     {
       "bindingId": "course-a1-03-father.back",
       "text": "This is my father. He’s from Recife.",
-      "sha256": "ccabf23e4d4da7bcb29f6e59dbd69a35d922cf5b35400ea3cb0c74ef422467c6",
+      "sha256": "6523d8643f263de8513a7a7faf2adc0441225fbf971e29fdbbcc52c1a9445fc4",
       "provider": "elevenlabs",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
-      "requestId": "b3bgp4VU7zZAPqkN5hgi",
-      "durationSeconds": 2.507755,
-      "sourceManifest": "stories/materials/A103/audio-provenance.json"
+      "requestId": "Sdz6DZqI4Fx4OdIOzWTW",
+      "durationSeconds": 3.04,
+      "sourceManifest": "stories/materials/A103/audio-provenance.json",
+      "previousSha256": "ccabf23e4d4da7bcb29f6e59dbd69a35d922cf5b35400ea3cb0c74ef422467c6"
     },
     {
       "bindingId": "course-a1-03-parents.front",
@@ -448,12 +450,13 @@
     {
       "bindingId": "course-a1-03-parents.back",
       "text": "My parents are from Recife.",
-      "sha256": "76449969351cb2a3df789d7be092fb4cb508886409c339380ed3708bddc7343b",
+      "sha256": "b8d218fed3ac2f660aa4510870911ccb5a69c551511cf9a84afb2b857604f629",
       "provider": "elevenlabs",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
-      "requestId": "yChYDOKOdMm2SZi7eAno",
-      "durationSeconds": 1.625397,
-      "sourceManifest": "stories/materials/A103/audio-provenance.json"
+      "requestId": "qyVJTQMXLgmLo9Qjg6Pu",
+      "durationSeconds": 2.24,
+      "sourceManifest": "stories/materials/A103/audio-provenance.json",
+      "previousSha256": "76449969351cb2a3df789d7be092fb4cb508886409c339380ed3708bddc7343b"
     },
     {
       "bindingId": "course-a1-03-brother.front",

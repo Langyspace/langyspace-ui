@@ -1,0 +1,49 @@
+{
+  "status": "pending listening and native Student adoption",
+  "assets": [
+    {
+      "activityId": "course-practice-a1-03-shadowing",
+      "bindingId": "a1-03.shadowing.04",
+      "text": "These are my parents. They’re from Recife.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "previousSrc": "/shadowing-audio/course/a1-03/e1cecfe67bbd2a71fd65f004c6ce7678842c400cd95665fd933a9cf86bdab452.mp3",
+      "source": "stories/materials/A103/assets/audio/D.4-classroom.mp3",
+      "newStoragePath": "shadowing-audio/course/a1-03/24d329ab021aeffdedcafc471a3efdc4e6aba696c34a91685bca8153a4d4e923.mp3",
+      "sha256": "24d329ab021aeffdedcafc471a3efdc4e6aba696c34a91685bca8153a4d4e923",
+      "bytes": 48526
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "bindingId": "course-a1-03-father.back",
+      "text": "This is my father. He’s from Recife.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "previousSrc": "/flashcards/course-practice/a1-03/course-a1-03-father/back-audio.mp3",
+      "source": "stories/materials/A103/assets/audio/FE.1.mp3",
+      "newStoragePath": "flashcards/course-practice/expanded124/6523d8643f263de8513a7a7faf2adc0441225fbf971e29fdbbcc52c1a9445fc4.mp3",
+      "sha256": "6523d8643f263de8513a7a7faf2adc0441225fbf971e29fdbbcc52c1a9445fc4",
+      "bytes": 49780
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "bindingId": "course-a1-03-parents.back",
+      "text": "My parents are from Recife.",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "previousSrc": "/flashcards/course-practice/a1-03/course-a1-03-parents/back-audio.mp3",
+      "source": "stories/materials/A103/assets/audio/FE.2.mp3",
+      "newStoragePath": "flashcards/course-practice/expanded124/b8d218fed3ac2f660aa4510870911ccb5a69c551511cf9a84afb2b857604f629.mp3",
+      "sha256": "b8d218fed3ac2f660aa4510870911ccb5a69c551511cf9a84afb2b857604f629",
+      "bytes": 36823
+    },
+    {
+      "activityId": "course-practice-a1-03-flashcards",
+      "bindingId": "flashcard124-uncle.back",
+      "text": "My uncle is from Recife",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "previousSrc": "/flashcards/course-practice/expanded124/46cef80670d9573e910d7fd06ba29aa65826017fb72a9d113be9d40af5e7701d.mp3",
+      "source": "stories/materials/A103/assets/audio/FE.pronunciation-uncle.mp3",
+      "newStoragePath": "flashcards/course-practice/expanded124/50dd52548c8c689199e1b38620e60b4fd9f97a44ca72ea5b0ac1f65c46d27384.mp3",
+      "sha256": "50dd52548c8c689199e1b38620e60b4fd9f97a44ca72ea5b0ac1f65c46d27384",
+      "bytes": 35569
+    }
+  ]
+}

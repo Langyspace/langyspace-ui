@@ -43,6 +43,7 @@ const dirty = git(
   'scripts/build-materials.mjs',
   'scripts/project-student-materials.mjs',
   'scripts/check-material-audio-review.mjs',
+  'docs/materials/recording-contracts.json',
   'docs/materials/audio-reviews',
 )
 if (dirty && !preview) throw new Error('materials_source_must_be_committed')

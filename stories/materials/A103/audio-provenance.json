@@ -976,8 +976,9 @@
       "voiceName": "Jessica - Playful, Bright, Warm",
       "text": "These are my parents. They’re from Recife.",
       "file": "assets/audio/D.4-classroom.mp3",
-      "processing": "Single continuous provider recording with no edits",
-      "replacesSha256": "fd61dbda5f6f951e7255a08bae863fc40951689231805d0ff539babe35a0199a",
+      "properNounIPA": "heˈsi.fi",
+      "processing": "Single continuous provider recording with the original cast voice and no edits",
+      "replacesSha256": "d12c99e11df23574463e661a3575885561d227ca10bf115c17e2b2901e449fcb",
       "voiceId": "cgSgspJ2msm6clMCkdW9",
       "provider": "elevenlabs",
       "modelId": "eleven_v4",
@@ -985,28 +986,28 @@
         "stability": 0.65,
         "similarity_boost": 0.8
       },
-      "synthesisInput": "These are my parents. They're from \"/ʁeˈsifi/\".",
-      "requestId": "erMm8KLTs7FDMfxrDQ05",
+      "synthesisInput": "These are my parents. They're from \"/heˈsi.fi/\".",
+      "requestId": "CFtxSUZWo4qIaxp6LlCN",
       "providerHeaders": {
-        "request-id": "erMm8KLTs7FDMfxrDQ05",
-        "history-item-id": "QH12wYxlOc2NC2bicK8l",
+        "request-id": "CFtxSUZWo4qIaxp6LlCN",
+        "history-item-id": "I1siR8qUNwvISsRLYCIg",
         "character-cost": "19"
       },
       "synthesisParameters": {
-        "text": "These are my parents. They're from \"/ʁeˈsifi/\".",
+        "text": "These are my parents. They're from \"/heˈsi.fi/\".",
         "model_id": "eleven_v4",
         "voice_settings": {
           "stability": 0.65,
           "similarity_boost": 0.8
         },
-        "seed": 20261202,
-        "next_text": "No, she isn't. She's a doctor.",
-        "previous_text": "This is my brother, Leo. He's a student."
+        "seed": 20261203,
+        "previous_text": "This is my brother, Leo. He's a student.",
+        "next_text": "No, she isn't. She's a doctor."
       },
       "outputFormat": "mp3_44100_128",
-      "generatedAt": "2026-12-02T21:06:20.930666+00:00",
+      "generatedAt": "2026-12-03T08:50:24.962919+00:00",
       "bytes": 48526,
-      "sha256": "d12c99e11df23574463e661a3575885561d227ca10bf115c17e2b2901e449fcb",
+      "sha256": "24d329ab021aeffdedcafc471a3efdc4e6aba696c34a91685bca8153a4d4e923",
       "durationSeconds": 2.96
     },
     {
@@ -1449,41 +1450,43 @@
     },
     {
       "id": "G.6",
-      "file": "assets/audio/G.6.mp3",
-      "provider": "elevenlabs",
       "speaker": "ana",
-      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "voiceName": "Jessica - Playful, Bright, Warm",
-      "modelId": "eleven_v4",
-      "requestId": "SWpZmnWitBthBZbJL9xD",
-      "httpStatus": 200,
-      "providerHeaders": {
-        "request-id": "SWpZmnWitBthBZbJL9xD",
-        "character-cost": "9",
-        "content-type": "audio/mpeg"
-      },
-      "sha256": "72b00aa10365454e8f02b6e1b9d9f9e7c5c201aa168ee1f9dd919c69f57c39f6",
-      "bytes": 28046,
-      "durationSeconds": 1.68,
-      "createdAt": "2026-11-27T14:02:41.486916+00:00",
-      "kind": "speech",
-      "isDerived": false,
-      "processing": "Raw provider bytes; complete utterance; no audio edits",
-      "properNounIPA": "ʁeˈsifi",
-      "localeIntent": "English sentence with Brazilian-Portuguese proper noun",
-      "perceptualReview": "pending human",
       "text": "She’s from Recife.",
-      "synthesisInput": "She's from \"/ʁeˈsifi/\".",
+      "kind": "speech",
+      "file": "assets/audio/G.6.mp3",
+      "properNounIPA": "heˈsi.fi",
+      "processing": "Single continuous provider recording with the original cast voice and no edits",
+      "replacesSha256": "72b00aa10365454e8f02b6e1b9d9f9e7c5c201aa168ee1f9dd919c69f57c39f6",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "provider": "elevenlabs",
+      "modelId": "eleven_v4",
       "voiceSettings": {
-        "stability": 0.5,
-        "similarity_boost": 0.75,
-        "speed": 0.92
+        "stability": 0.65,
+        "similarity_boost": 0.8
       },
-      "languageCode": "en",
-      "historicalReplacedSha256": "04004048f2ba4a024846e699a90e0380c3cd96fe7633cae343a49534bc5f3545",
-      "sampleRate": 44100,
-      "channels": 1,
-      "generationAttempts": 1
+      "synthesisInput": "She's from \"/heˈsi.fi/\".",
+      "requestId": "7zU0iMEiSIJJzbU2FVey",
+      "providerHeaders": {
+        "request-id": "7zU0iMEiSIJJzbU2FVey",
+        "history-item-id": "Wy95cZnYd45k4DAH3ixn",
+        "character-cost": "10"
+      },
+      "synthesisParameters": {
+        "text": "She's from \"/heˈsi.fi/\".",
+        "model_id": "eleven_v4",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.8
+        },
+        "seed": 20261203,
+        "previous_text": "No, she isn't. She's a cook."
+      },
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-03T08:50:24.919259+00:00",
+      "bytes": 24284,
+      "sha256": "66b395ea43744a2619e54a00f72acb578220282d4e958ce207ec2883dbf4c7f6",
+      "durationSeconds": 1.44
     },
     {
       "material": "A103",
@@ -1606,120 +1609,90 @@
       "durationMethod": "ffprobe metadata obtained during generation flow"
     },
     {
-      "id": "FE.1",
       "material": "A103",
-      "kind": "family-example",
-      "text": "This is my father. He’s from Recife.",
-      "synthesisInput": "This is my father. He's from Recife.",
+      "id": "FE.1",
       "speaker": "Ana",
       "speakerKey": "ana",
-      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "voiceName": "Jessica - Playful, Bright, Warm",
-      "synthesisRequest": {
-        "provider": "elevenlabs",
-        "voiceId": "cgSgspJ2msm6clMCkdW9",
-        "text": "This is my father. He's from Recife.",
-        "modelId": "eleven_multilingual_v2",
-        "voiceSettings": {
-          "stability": 0.5,
-          "similarity_boost": 0.75,
-          "style": 0.1,
-          "use_speaker_boost": true,
-          "speed": 0.92
-        },
-        "languageCode": "en",
-        "outputFormat": "mp3_44100_128"
-      },
-      "synthesisFingerprint": "9d189941ba407a9fc22ed98424b75d2f60acaea139e3c2b4ddcb6a704d7af19b",
+      "text": "This is my father. He’s from Recife.",
       "textSha256": "6b16e9cbf766793dc5beb449943c62d5755a7e506682973fa11c3d21e3f640bd",
-      "file": "assets/audio/FE.1.mp3",
-      "assetPath": "/Users/margaridamartins/Documents/Codex/2026-11-18/tenta-gerar-o-a-dio-do/outputs/a103-entrega37-family-audio-20261120/assets/audio/FE.1.mp3",
+      "kind": "family-example",
       "generationStatus": "ready",
-      "generationAttempts": 1,
-      "reusedSource": null,
-      "durationSeconds": 2.507755,
-      "sampleRate": 44100,
-      "channels": 1,
-      "bytes": 41003,
-      "sha256": "ccabf23e4d4da7bcb29f6e59dbd69a35d922cf5b35400ea3cb0c74ef422467c6",
+      "file": "assets/audio/FE.1.mp3",
+      "properNounIPA": "heˈsi.fi",
+      "processing": "Single continuous provider recording with the original cast voice and no edits",
+      "replacesSha256": "ccabf23e4d4da7bcb29f6e59dbd69a35d922cf5b35400ea3cb0c74ef422467c6",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "provider": "elevenlabs",
-      "modelId": "eleven_multilingual_v2",
+      "modelId": "eleven_v4",
       "voiceSettings": {
-        "stability": 0.5,
-        "similarity_boost": 0.75,
-        "style": 0.1,
-        "use_speaker_boost": true,
-        "speed": 0.92
+        "stability": 0.65,
+        "similarity_boost": 0.8
       },
-      "requestId": "b3bgp4VU7zZAPqkN5hgi",
+      "synthesisInput": "This is my father. He's from \"/heˈsi.fi/\".",
+      "requestId": "Sdz6DZqI4Fx4OdIOzWTW",
       "providerHeaders": {
-        "request-id": "b3bgp4VU7zZAPqkN5hgi",
-        "character-cost": "14",
-        "history-item-id": "HliY3NPXiOIoRda8OHS5"
+        "request-id": "Sdz6DZqI4Fx4OdIOzWTW",
+        "history-item-id": "9s6jqdONBPiDnuiidfID",
+        "character-cost": "17"
       },
-      "httpStatus": 200,
-      "cacheDisposition": "generated_missing",
-      "generatedAt": "2026-11-20T13:26:46.056002+00:00",
-      "generationElapsedSeconds": 0.883,
-      "durationMethod": "ffprobe metadata obtained during generation flow"
+      "synthesisParameters": {
+        "text": "This is my father. He's from \"/heˈsi.fi/\".",
+        "model_id": "eleven_v4",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.8
+        },
+        "seed": 20261203
+      },
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-03T08:53:23.162332+00:00",
+      "bytes": 49780,
+      "sha256": "6523d8643f263de8513a7a7faf2adc0441225fbf971e29fdbbcc52c1a9445fc4",
+      "durationSeconds": 3.04
     },
     {
-      "id": "FE.2",
       "material": "A103",
-      "kind": "family-example",
-      "text": "My parents are from Recife.",
-      "synthesisInput": "My parents are from Recife.",
+      "id": "FE.2",
       "speaker": "Ana",
       "speakerKey": "ana",
-      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "voiceName": "Jessica - Playful, Bright, Warm",
-      "synthesisRequest": {
-        "provider": "elevenlabs",
-        "voiceId": "cgSgspJ2msm6clMCkdW9",
-        "text": "My parents are from Recife.",
-        "modelId": "eleven_multilingual_v2",
-        "voiceSettings": {
-          "stability": 0.5,
-          "similarity_boost": 0.75,
-          "style": 0.1,
-          "use_speaker_boost": true,
-          "speed": 0.92
-        },
-        "languageCode": "en",
-        "outputFormat": "mp3_44100_128"
-      },
-      "synthesisFingerprint": "6599eef1ccebad0da0348647cf8378ca617dfc131eb8518c246f0285a26eea07",
+      "text": "My parents are from Recife.",
       "textSha256": "5824a499f384839eac4ea97402e8b31955803b17f19a62f2d051742a2d08e2b7",
-      "file": "assets/audio/FE.2.mp3",
-      "assetPath": "/Users/margaridamartins/Documents/Codex/2026-11-18/tenta-gerar-o-a-dio-do/outputs/a103-entrega37-family-audio-20261120/assets/audio/FE.2.mp3",
+      "kind": "family-example",
       "generationStatus": "ready",
-      "generationAttempts": 1,
-      "reusedSource": null,
-      "durationSeconds": 1.625397,
-      "sampleRate": 44100,
-      "channels": 1,
-      "bytes": 27210,
-      "sha256": "76449969351cb2a3df789d7be092fb4cb508886409c339380ed3708bddc7343b",
+      "file": "assets/audio/FE.2.mp3",
+      "properNounIPA": "heˈsi.fi",
+      "processing": "Single continuous provider recording with the original cast voice and no edits",
+      "replacesSha256": "76449969351cb2a3df789d7be092fb4cb508886409c339380ed3708bddc7343b",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "provider": "elevenlabs",
-      "modelId": "eleven_multilingual_v2",
+      "modelId": "eleven_v4",
       "voiceSettings": {
-        "stability": 0.5,
-        "similarity_boost": 0.75,
-        "style": 0.1,
-        "use_speaker_boost": true,
-        "speed": 0.92
+        "stability": 0.65,
+        "similarity_boost": 0.8
       },
-      "requestId": "yChYDOKOdMm2SZi7eAno",
+      "synthesisInput": "My parents are from \"/heˈsi.fi/\".",
+      "requestId": "qyVJTQMXLgmLo9Qjg6Pu",
       "providerHeaders": {
-        "request-id": "yChYDOKOdMm2SZi7eAno",
-        "character-cost": "11",
-        "history-item-id": "eBU4Tye2G5siigWPYhfX"
+        "request-id": "qyVJTQMXLgmLo9Qjg6Pu",
+        "history-item-id": "dngYcLSrJu9snnTKNscv",
+        "character-cost": "13"
       },
-      "httpStatus": 200,
-      "cacheDisposition": "generated_missing",
-      "generatedAt": "2026-11-20T13:26:46.536536+00:00",
-      "generationElapsedSeconds": 0.478,
-      "durationMethod": "ffprobe metadata obtained during generation flow"
+      "synthesisParameters": {
+        "text": "My parents are from \"/heˈsi.fi/\".",
+        "model_id": "eleven_v4",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.8
+        },
+        "seed": 20261203
+      },
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-03T08:53:22.849252+00:00",
+      "bytes": 36823,
+      "sha256": "b8d218fed3ac2f660aa4510870911ccb5a69c551511cf9a84afb2b857604f629",
+      "durationSeconds": 2.24
     },
     {
       "id": "FE.3",
@@ -2001,79 +1974,81 @@
     },
     {
       "id": "FS.1",
-      "file": "assets/audio/FS.1.mp3",
-      "provider": "elevenlabs",
       "speaker": "ana",
-      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "voiceName": "Jessica - Playful, Bright, Warm",
-      "modelId": "eleven_v4",
-      "requestId": "VOXnRmJN9QwY1cleDcIE",
-      "httpStatus": 200,
-      "providerHeaders": {
-        "request-id": "VOXnRmJN9QwY1cleDcIE",
-        "character-cost": "20",
-        "content-type": "audio/mpeg"
-      },
-      "sha256": "d1565b47f908722ae8d499aa92e8072b33ee0b767e5ac5cf30908064b2c08e61",
-      "bytes": 62318,
-      "durationSeconds": 3.84,
-      "createdAt": "2026-11-27T14:02:43.317975+00:00",
-      "kind": "speech",
-      "isDerived": false,
-      "processing": "Raw provider bytes; complete utterance; no audio edits",
-      "properNounIPA": "ʁeˈsifi",
-      "localeIntent": "English sentence with Brazilian-Portuguese proper noun",
-      "perceptualReview": "pending human",
       "text": "father. This is my father. He’s from Recife.",
-      "synthesisInput": "father. This is my father. He's from \"/ʁeˈsifi/\".",
+      "kind": "speech",
+      "file": "assets/audio/FS.1.mp3",
+      "properNounIPA": "heˈsi.fi",
+      "processing": "Single continuous provider recording with the original cast voice and no edits",
+      "replacesSha256": "d1565b47f908722ae8d499aa92e8072b33ee0b767e5ac5cf30908064b2c08e61",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "provider": "elevenlabs",
+      "modelId": "eleven_v4",
       "voiceSettings": {
-        "stability": 0.5,
-        "similarity_boost": 0.75,
-        "speed": 0.92
+        "stability": 0.65,
+        "similarity_boost": 0.8
       },
-      "languageCode": "en",
-      "historicalReplacedSha256": "7534008b63b2e47801001afb6c4540a417d5e35ccd2c7d738f019d11f6262a2d",
-      "sampleRate": 44100,
-      "channels": 1,
-      "generationAttempts": 1
+      "synthesisInput": "Father. This is my father. He's from \"/heˈsi.fi/\".",
+      "requestId": "tmGY3X2YpsLa0MgAqMTt",
+      "providerHeaders": {
+        "request-id": "tmGY3X2YpsLa0MgAqMTt",
+        "history-item-id": "Kx43DfMriw3ktV67igl6",
+        "character-cost": "20"
+      },
+      "synthesisParameters": {
+        "text": "Father. This is my father. He's from \"/heˈsi.fi/\".",
+        "model_id": "eleven_v4",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.8
+        },
+        "seed": 20261203
+      },
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-03T08:50:24.997980+00:00",
+      "bytes": 61065,
+      "sha256": "d31cfe22def262f8d9f40f66799096e9360034a7ae470fddd357bf1b63675f43",
+      "durationSeconds": 3.76
     },
     {
       "id": "FS.2",
-      "file": "assets/audio/FS.2.mp3",
-      "provider": "elevenlabs",
       "speaker": "ana",
-      "voiceId": "cgSgspJ2msm6clMCkdW9",
       "voiceName": "Jessica - Playful, Bright, Warm",
-      "modelId": "eleven_v4",
-      "requestId": "fDSbt8li89exDEgQSGgS",
-      "httpStatus": 200,
-      "providerHeaders": {
-        "request-id": "fDSbt8li89exDEgQSGgS",
-        "character-cost": "16",
-        "content-type": "audio/mpeg"
-      },
-      "sha256": "3871076d8c7c279e2b4f1c13304f0e74397aebcaf9b897b7f0399b14939c67cb",
-      "bytes": 48526,
-      "durationSeconds": 2.96,
-      "createdAt": "2026-11-27T14:02:43.164417+00:00",
-      "kind": "speech",
-      "isDerived": false,
-      "processing": "Raw provider bytes; complete utterance; no audio edits",
-      "properNounIPA": "ʁeˈsifi",
-      "localeIntent": "English sentence with Brazilian-Portuguese proper noun",
-      "perceptualReview": "pending human",
       "text": "parents. My parents are from Recife.",
-      "synthesisInput": "parents. My parents are from \"/ʁeˈsifi/\".",
+      "kind": "speech",
+      "file": "assets/audio/FS.2.mp3",
+      "properNounIPA": "heˈsi.fi",
+      "processing": "Single continuous provider recording with the original cast voice and no edits",
+      "replacesSha256": "3871076d8c7c279e2b4f1c13304f0e74397aebcaf9b897b7f0399b14939c67cb",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "provider": "elevenlabs",
+      "modelId": "eleven_v4",
       "voiceSettings": {
-        "stability": 0.5,
-        "similarity_boost": 0.75,
-        "speed": 0.92
+        "stability": 0.65,
+        "similarity_boost": 0.8
       },
-      "languageCode": "en",
-      "historicalReplacedSha256": "8f7c3a4073e33ae3a7f70a5bcbebd96ba7a226ce5eae35aec8fe93f9a5bfad09",
-      "sampleRate": 44100,
-      "channels": 1,
-      "generationAttempts": 1
+      "synthesisInput": "Parents. My parents are from \"/heˈsi.fi/\".",
+      "requestId": "v2M3a2afDWTJxZEpFcWV",
+      "providerHeaders": {
+        "request-id": "v2M3a2afDWTJxZEpFcWV",
+        "history-item-id": "N3ETgW0qLOhAeihI39Mg",
+        "character-cost": "17"
+      },
+      "synthesisParameters": {
+        "text": "Parents. My parents are from \"/heˈsi.fi/\".",
+        "model_id": "eleven_v4",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.8
+        },
+        "seed": 20261203
+      },
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-03T08:50:26.471561+00:00",
+      "bytes": 53541,
+      "sha256": "b31a581fbbda39d57eaabca8c181933f1bb2468f110bda9603ae6dff91258a79",
+      "durationSeconds": 3.28
     },
     {
       "id": "FS.3",
@@ -2386,6 +2361,46 @@
       },
       "durationMethod": "ffprobe metadata obtained after authorized composition/render",
       "createdAt": "2026-11-20T13:28:13.985593+00:00"
+    },
+    {
+      "material": "A103",
+      "id": "flashcard124-uncle.back",
+      "speaker": "Ana",
+      "speakerKey": "ana",
+      "text": "My uncle is from Recife",
+      "file": "assets/audio/FE.pronunciation-uncle.mp3",
+      "purpose": "Expanded A1.03 flashcard example",
+      "properNounIPA": "heˈsi.fi",
+      "processing": "Single continuous provider recording with the original lesson cast voice and no edits",
+      "replacesSha256": "46cef80670d9573e910d7fd06ba29aa65826017fb72a9d113be9d40af5e7701d",
+      "voiceId": "cgSgspJ2msm6clMCkdW9",
+      "provider": "elevenlabs",
+      "modelId": "eleven_v4",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.8
+      },
+      "synthesisInput": "My uncle is from \"/heˈsi.fi/\".",
+      "requestId": "lNPVixiMbtOGhLiXjjLV",
+      "providerHeaders": {
+        "request-id": "lNPVixiMbtOGhLiXjjLV",
+        "history-item-id": "QJeKKV80xq5rjnPtrPPS",
+        "character-cost": "12"
+      },
+      "synthesisParameters": {
+        "text": "My uncle is from \"/heˈsi.fi/\".",
+        "model_id": "eleven_v4",
+        "voice_settings": {
+          "stability": 0.65,
+          "similarity_boost": 0.8
+        },
+        "seed": 20261203
+      },
+      "outputFormat": "mp3_44100_128",
+      "generatedAt": "2026-12-03T08:53:22.923570+00:00",
+      "bytes": 35569,
+      "sha256": "50dd52548c8c689199e1b38620e60b4fd9f97a44ca72ea5b0ac1f65c46d27384",
+      "durationSeconds": 2.16
     }
   ],
   "dialogueSequence": ["D.1", "D.2", "D.3", "D.4", "D.5", "D.6"],

@@ -6,8 +6,10 @@ import { dirname, join } from 'node:path'
 import { test } from 'node:test'
 import {
   assertMaterialAudioReview,
+  assertMaterialRecordingContracts,
   materialAudioReviewTargets,
 } from './check-material-audio-review.mjs'
+import { createHash } from 'node:crypto'
 
 const audio = 'stories/materials/A102/assets/audio/N.mp3'
 const content = 'stories/materials/A102/lesson.json'
@@ -86,6 +88,77 @@ test('blocks a replacement without listening and rejects the same receipt after 
   write(audio, 'Later replacement after listening')
   commit()
   assert.throws(() => assertMaterialAudioReview(root, base), /Escuta pendente/)
+})
+
+test('requires each registered pronunciation and keeps one cast voice across the lesson', (t) => {
+  const { root, write, commit } = fixture(t)
+  const material = 'stories/materials/A102'
+  const asset = 'assets/audio/N.mp3'
+  const bytes = 'Audio fixture'
+  const sha256 = createHash('sha256').update(bytes).digest('hex')
+  const provenance = `${material}/audio-provenance.json`
+  const story = {
+    id: 'D.1',
+    speaker: 'Ana',
+    voiceId: 'ana-current',
+    text: 'I am from Recife.',
+    synthesisInput: 'I am from "/heˈsi.fi/".',
+    file: asset,
+    sha256,
+  }
+  const reference = { ...story, id: 'D.2', text: 'Yes, I am.' }
+  const manifest = (items) =>
+    write(
+      provenance,
+      JSON.stringify({ voices: { ana: { voiceId: 'ana-current' } }, items }),
+    )
+  const lesson = (lines) =>
+    write(content, JSON.stringify({ pages: [{ lines }] }))
+  write(
+    'docs/materials/recording-contracts.json',
+    JSON.stringify([
+      { material, lesson: content, pronunciations: { Recife: 'heˈsi.fi' } },
+    ]),
+  )
+  write(`${material}/${asset}`, bytes)
+  lesson([{ id: story.id, speaker: 'Ana', text: story.text }])
+
+  manifest([story, { ...reference, voiceId: 'other-voice' }])
+  commit()
+  assert.throws(
+    () => assertMaterialRecordingContracts(root),
+    /voz de ana diverge/,
+  )
+
+  manifest([{ ...story, synthesisInput: 'I am from "/ɾeˈsi.fi/".' }, reference])
+  commit()
+  assert.throws(
+    () => assertMaterialRecordingContracts(root),
+    /aplique a pronúncia registrada/,
+  )
+
+  manifest([story, reference])
+  lesson([
+    { id: story.id, speaker: 'Ana', text: story.text },
+    {
+      id: 'Vocabulary.2',
+      audioId: 'FS.2',
+      audioText: 'My parents are from Recife.',
+    },
+  ])
+  commit()
+  assert.throws(
+    () => assertMaterialRecordingContracts(root),
+    /FS\.2: falta a gravação/,
+  )
+
+  lesson([{ id: story.id, speaker: 'Ana', text: story.text }])
+  commit()
+  assert.doesNotThrow(() => assertMaterialRecordingContracts(root))
+
+  write(`${material}/${asset}`, 'Different bytes')
+  commit()
+  assert.throws(() => assertMaterialRecordingContracts(root), /bytes divergem/)
 })
 
 test('demands listening in the new context when existing audio is reassigned', (t) => {

@@ -10,6 +10,7 @@ export const materialAudioReviewBaseline =
 
 const materials = 'stories/materials'
 const reviewDirectory = 'docs/materials/audio-reviews'
+const recordingContracts = 'docs/materials/recording-contracts.json'
 const audioReference = /\.(?:mp3|wav|m4a|aac|ogg|opus|flac)(?:[?#].*)?$/i
 const audioProperty =
   /(?:audio|recording|sound)(?:id|text|src|url|file|clip)?$/i
@@ -28,6 +29,97 @@ const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex')
 
 function git(root, ...args) {
   return execFileSync('git', args, { cwd: root, maxBuffer: 64 * 1024 * 1024 })
+}
+
+const words = (value) =>
+  ` ${value
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim()} `
+
+export function assertMaterialRecordingContracts(root, head = 'HEAD') {
+  const contractsExist = git(
+    root,
+    'ls-tree',
+    '--name-only',
+    head,
+    '--',
+    recordingContracts,
+  )
+  if (!contractsExist.length) return
+  const read = (file) => JSON.parse(git(root, 'show', `${head}:${file}`))
+  for (const { material, lesson, pronunciations } of read(recordingContracts)) {
+    const manifest = read(`${material}/audio-provenance.json`)
+    const covered = new Map()
+    const rules = Object.entries(pronunciations).map(([term, ipa]) => [
+      words(term),
+      ipa,
+    ])
+
+    for (const recording of manifest.items) {
+      const speaker = (recording.speakerKey ?? recording.speaker)?.toLowerCase()
+      const voice = manifest.voices[speaker]?.voiceId
+      if (voice && voice !== recording.voiceId) {
+        throw new Error(
+          `${material} · ${recording.id}: a voz de ${speaker} diverge do elenco da aula.`,
+        )
+      }
+
+      const matching = rules.filter(([term]) =>
+        words(recording.text).includes(term),
+      )
+      if (!matching.length) continue
+      if (
+        !voice ||
+        !matching.every(([, ipa]) =>
+          recording.synthesisInput?.includes(`"/${ipa}/"`),
+        )
+      ) {
+        throw new Error(
+          `${material} · ${recording.id}: aplique a pronúncia registrada com a voz do elenco.`,
+        )
+      }
+      const asset = recording.file.match(
+        /(?:^|\/)(assets\/audio\/[^/]+\.mp3)$/,
+      )?.[1]
+      if (
+        !asset ||
+        sha256(git(root, 'show', `${head}:${material}/${asset}`)) !==
+          recording.sha256
+      ) {
+        throw new Error(
+          `${material} · ${recording.id}: os bytes divergem da proveniência da pronúncia.`,
+        )
+      }
+      covered.set(JSON.stringify([recording.id, recording.text]), speaker)
+    }
+
+    function checkLesson(value) {
+      if (!value || typeof value !== 'object') return
+      const { audioText, text, speaker, audioId, id } = value
+      const spoken = audioText ?? (speaker ? text : undefined)
+      if (
+        typeof spoken === 'string' &&
+        rules.some(([term]) => words(spoken).includes(term))
+      ) {
+        const recordedSpeaker = covered.get(
+          JSON.stringify([audioId ?? id, spoken]),
+        )
+        if (
+          !recordedSpeaker ||
+          (speaker && speaker.toLowerCase() !== recordedSpeaker)
+        ) {
+          throw new Error(
+            `${lesson} · ${audioId ?? id}: falta a gravação com a pronúncia e o locutor registrados.`,
+          )
+        }
+      }
+      for (const child of Object.values(value)) checkLesson(child)
+    }
+
+    checkLesson(read(lesson))
+  }
 }
 
 function jsonBindings(json) {
@@ -245,6 +337,7 @@ export function assertMaterialAudioReview(
   base = materialAudioReviewBaseline,
   head = 'HEAD',
 ) {
+  assertMaterialRecordingContracts(root, head)
   const targets = materialAudioReviewTargets(root, base, head)
   const reviewed = reviewedTargets(root, head)
   const missing = targets.filter(
