@@ -1,3 +1,4 @@
+import { reportMaterialError } from './materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { playPreparedAudio } from './playPreparedAudio'
 import { resetPreparedAudio, usePreparedAudio } from './usePreparedAudio'
@@ -77,6 +78,7 @@ export function useRecordedAudio(
         if (!src) {
           pending.current = undefined
           setPlayingId(undefined)
+          reportMaterialError({ code: 'audio_unavailable' })
           setError('Audio is unavailable. Read with your teacher.')
           return
         }

@@ -1,4 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
+import { setMaterialErrorReporter } from '../../src/internal/materialErrorReporting'
 import { playPreparedAudio } from '../../src/internal/playPreparedAudio'
 const fixture = () => {
   const audio = {
@@ -209,4 +210,35 @@ describe('Owned native media recovery', () => {
     expect(f.audio.load).not.toHaveBeenCalled()
     expect(f.onFailure).toHaveBeenCalledOnce()
   })
+})
+
+it('reports the final browser failure once with the material asset and retry state', async () => {
+  const report = vi.fn()
+  const unregister = setMaterialErrorReporter(report)
+  try {
+    const f = fixture()
+    Object.assign(f.audio, {
+      src: '/interactive-materials/assets/A202-D81.3-CFFYBSJj.mp3?private=ignored',
+      networkState: 3,
+      readyState: 0,
+    })
+    f.audio.play.mockRejectedValue(
+      new DOMException('private browser text', 'NotSupportedError'),
+    )
+    playPreparedAudio(f.element, f)
+    await settle()
+    expect(report).toHaveBeenCalledExactlyOnceWith({
+      code: 'audio_playback_failed',
+      asset: 'A202-D81.3-CFFYBSJj.mp3',
+      reason: 'NotSupportedError',
+      mediaCode: undefined,
+      networkState: 3,
+      readyState: 0,
+      retried: true,
+      started: false,
+    })
+    expect(f.onFailure).toHaveBeenCalledOnce()
+  } finally {
+    unregister()
+  }
 })

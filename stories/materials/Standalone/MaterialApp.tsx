@@ -1,3 +1,4 @@
+import { startMaterialErrorForwarding } from './materialErrorForwarding'
 import { isStudentMaterialView } from '../shared/materialAudience'
 import { recoverMaterialHost } from './recoverMaterialHost'
 import { studentMaterialHostTarget } from './destinations'
@@ -74,6 +75,10 @@ export function MaterialApp({
   materialKey,
   studentPortalOrigin,
 }: MaterialViewProps) {
+  useEffect(
+    () => startMaterialErrorForwarding(materialKey, __MATERIAL_SOURCE_COMMIT__),
+    [materialKey],
+  )
   return (
     <MaterialTheme>
       <Suspense fallback={<MaterialOpening />}>

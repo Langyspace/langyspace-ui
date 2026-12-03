@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { isStudentMaterialView } from './materialAudience'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNotesCapability } from './NotesHostContext'
@@ -30,6 +31,7 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
   useEffect(() => {
     if (!popupWindow || popupWindow.closed) return
     if (capability.mode === 'pending') {
+      reportMaterialError({ code: 'notes_open_failed', reason: 'pending' })
       popupWindow.postMessage(
         { type: 'langy.notes.pending', version: 1 },
         window.location.origin,
@@ -79,6 +81,7 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
     if (capability.mode === 'teacher-popup') {
       const result = launchNotesWindow({ url: popupUrl! })
       if (result.kind !== 'opened') {
+        reportMaterialError({ code: 'notes_open_failed', reason: result.kind })
         setError(
           result.kind === 'blocked'
             ? 'Permita pop-ups para abrir as anotações.'
@@ -101,6 +104,7 @@ export function useLessonNotesPopup(storageKey: string, pageId = '') {
       'popup=yes,width=480,height=720,resizable=yes,scrollbars=yes',
     )
     if (!preview) {
+      reportMaterialError({ code: 'notes_open_failed', reason: 'blocked' })
       setError('Permita pop-ups para abrir as anotações.')
       return
     }

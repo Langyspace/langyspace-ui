@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
 import { playPreparedAudio, resetPreparedAudio } from './usePreparedAudio'
@@ -32,6 +33,7 @@ export function usePracticePlayback(
         (item) => item.id === id && item.text === text,
       )
       if (!clip) {
+        reportMaterialError({ code: 'audio_unavailable' })
         setFailure({
           id,
           message: 'Audio is unavailable. Read with your teacher.',

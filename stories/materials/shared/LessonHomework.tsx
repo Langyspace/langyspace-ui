@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { bindStudentDestinations } from './studentDestinations'
 import { useEffect, useRef, useState } from 'react'
@@ -41,6 +42,7 @@ export function LessonHomework({
       await navigator.clipboard.writeText(message)
       setStatus('copied')
     } catch {
+      reportMaterialError({ code: 'homework_copy_failed' })
       setStatus('fallback')
     }
   }

@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { playPreparedAudio } from '../../../src/internal/playPreparedAudio'
 import { routineRecordings } from './InfluencerRoutine.recordings'
@@ -29,6 +30,7 @@ export function useRoutinePracticeAudio(active: boolean) {
       (item) => item.id === id && item.text === text,
     )
     if (!clip || !active) {
+      reportMaterialError({ code: 'audio_unavailable' })
       setError('Audio unavailable')
       return
     }

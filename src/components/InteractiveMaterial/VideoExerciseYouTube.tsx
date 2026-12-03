@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../internal/materialErrorReporting'
 import { useEffect, useRef, useState } from 'react'
 import { IconButton } from '../IconButton/IconButton'
 import { loadYouTubeApi } from '../../internal/loadYouTubeApi'
@@ -167,6 +168,13 @@ export function VideoExerciseYouTube({
     startSeconds,
     endSeconds,
   ])
+  useEffect(() => {
+    if (active && (!valid || status === 'error'))
+      reportMaterialError({
+        code: 'video_load_failed',
+        reason: valid ? 'provider' : 'invalid_excerpt',
+      })
+  }, [active, valid, status, videoId])
   return (
     <Common.Stack>
       <Styled.PlayerHost ref={host} />

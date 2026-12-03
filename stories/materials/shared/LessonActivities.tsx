@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { bindStudentDestinations } from './studentDestinations'
 import { GrammarTable } from '../../../src/components/InteractiveMaterial/GrammarTable'
@@ -159,6 +160,7 @@ export function HomeworkActivity({
               setCopied(true)
               setFallback(false)
             } catch {
+              reportMaterialError({ code: 'homework_copy_failed' })
               setFallback(true)
               setCopied(false)
             }
