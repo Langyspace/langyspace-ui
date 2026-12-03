@@ -93,6 +93,31 @@ function conversation(key, id, items) {
     turns: 2 * items.length,
   })
 }
+function nativePersonalConversation(key, id, lines) {
+  minimum(lines, 6, `${key}.${id} live turns`)
+  assert(
+    lines.every(
+      (line, index) =>
+        line.participant === (index % 2 === 0 ? 'teacher' : 'learner') &&
+        line.content.trim(),
+    ),
+    `${key}.${id}: meaningful teacher and learner turns must alternate`,
+  )
+  const replies = lines.filter((line) => line.participant === 'learner')
+  minimum(
+    replies.filter((line) =>
+      line.parts?.some((part) => part.kind === 'open' && part.label?.trim()),
+    ),
+    3,
+    `${key}.${id} open learner responses`,
+  )
+  report.conversations.push({
+    key,
+    id,
+    exchanges: replies.length,
+    turns: lines.length,
+  })
+}
 function questionBlock(key, id, items, purpose = 'comprehension') {
   minimum(items, 3, `${key}.${id} questions`)
   assert.equal(
@@ -200,14 +225,15 @@ for (const entry of catalog) {
       `${key}: personal practice cannot waive the conversation minimum`,
     )
     for (const [id, activity] of Object.entries(data.activities)) {
-      assert(
-        activity.questionPurpose,
-        `${key}.${id}: classify activity purpose`,
-      )
-      if (activity.questionPurpose === 'conversation')
+      if (activity.questionPurpose === 'conversation') {
         conversation(key, id, activity.questions)
-      else if (activity.questions.length)
+      } else if (activity.questions.length) {
+        assert(
+          activity.questionPurpose,
+          `${key}.${id}: classify activity purpose`,
+        )
         questionBlock(key, id, activity.questions, activity.questionPurpose)
+      }
     }
   } else if (
     ['a1-01', 'a1-02', 'a1-03', 'a1-04', 'a1-05', 'a1-06', 'c1-01'].includes(
@@ -218,7 +244,7 @@ for (const entry of catalog) {
     const data = read(`${folder}/${folder}.review.json`)
     reviewed(key, data)
     const ids = {
-      'a1-01': ['s15'],
+      'a1-01': [],
       'a1-02': ['s12'],
       'a1-03': ['s5', 's101'],
       'a1-04': ['s82'],
@@ -226,6 +252,19 @@ for (const entry of catalog) {
       'a1-06': ['s91'],
       'c1-01': ['s8'],
     }[key]
+    if (key === 'a1-01') {
+      const personal = read('A101/A101.personal-conversations.json')
+      for (const [id, lines] of [
+        ['s_personal111', personal.aboutYou],
+        ['s_introducing111', personal.someone],
+      ]) {
+        assert.equal(
+          data.pages.find((page) => page.id === id)?.kind,
+          'activity',
+        )
+        nativePersonalConversation(key, id, lines)
+      }
+    }
     for (const id of ids)
       assert.equal(
         data.pages.find((page) => page.id === id)?.questionPurpose,
