@@ -20,8 +20,12 @@ const { characters } = JSON.parse(await readFile(characterCatalog, 'utf8'))
 const voiceIds = [
   ...new Set(
     characters
-      .filter(({ voice }) => voice?.provider === 'elevenlabs')
-      .map(({ voice }) => voice.voiceId),
+      .flatMap(({ voice, voicesByMaterial = {} }) => [
+        voice,
+        ...Object.values(voicesByMaterial),
+      ])
+      .filter((voice) => voice?.provider === 'elevenlabs')
+      .map((voice) => voice.voiceId),
   ),
 ].sort()
 
