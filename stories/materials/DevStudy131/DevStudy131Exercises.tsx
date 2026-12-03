@@ -1,5 +1,6 @@
 import { hideLastRevealedWord } from '../shared/lessonState'
 import { useState } from 'react'
+import { styled } from 'styled-components'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
@@ -20,8 +21,23 @@ import type {
   DevStudyReferenceProps,
 } from './DevStudy131.types'
 
+const SupportLayers = styled.span`
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  > span {
+    grid-area: 1 / 1;
+    align-self: center;
+  }
+  > [aria-hidden='true'] {
+    visibility: hidden;
+  }
+`
+
 /** Product data and identities; the library owns every control and bubble. */
-export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
+export function DevStudyOralPractice({
+  turns,
+  reserveSupport = false,
+}: DevStudyOralPracticeProps) {
   const teacher = useMaterialTeacher()
   const [step, setStep] = useState(0)
   const totalSteps = turns.length * 2
@@ -49,6 +65,7 @@ export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
       }
       lines={turns.flatMap((turn, index) => {
         const level = Math.min(2, Math.max(0, step - index * 2))
+        const responses = [turn.cue, turn.hint, turn.model]
         return [
           {
             id: turn.id + '-teacher',
@@ -63,8 +80,17 @@ export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
             speaker: 'You',
             participant: 'learner' as const,
             side: 'end' as const,
-            content:
-              level === 2 ? turn.model : level === 1 ? turn.hint : turn.cue,
+            content: reserveSupport ? (
+              <SupportLayers>
+                {responses.map((response, index) => (
+                  <span key={index} aria-hidden={level !== index}>
+                    {response}
+                  </span>
+                ))}
+              </SupportLayers>
+            ) : (
+              responses[level]
+            ),
           },
         ]
       })}

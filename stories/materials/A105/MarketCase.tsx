@@ -50,7 +50,7 @@ export function MarketCase({ request = false }: { request?: boolean }) {
     >
       <VocabularyGrid
         columns={2}
-        density="regular"
+        density="compact"
         imageVariant="isolated"
         imageFit="contain"
         surface="plain"
