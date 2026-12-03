@@ -1,3 +1,4 @@
+import { reportMaterialAudioError } from './materialErrorReporting'
 import { observeFeedbackMedia } from './feedbackSounds'
 import type { PreparedAudioPlaybackOptions } from './playPreparedAudio.types'
 
@@ -46,8 +47,14 @@ export function playPreparedAudio(
       try {
         // Keep the element that received the user gesture and its event/queue bindings.
         audio.load()
-      } catch {
+      } catch (error) {
         failed = true
+        reportMaterialAudioError(
+          audio,
+          error instanceof Error ? error.name : name,
+          retried,
+          started,
+        )
         onFailure()
         return
       }
@@ -55,6 +62,12 @@ export function playPreparedAudio(
       return
     }
     failed = true
+    reportMaterialAudioError(
+      audio,
+      name,
+      retried,
+      started || audio.currentTime > 0,
+    )
     onFailure()
   }
   const play = () => {

@@ -92,6 +92,8 @@ Para cenas de consulta, descreva no brief a posição da câmera em relação a 
 
 ## 6. Preparar os deveres junto com a aula
 
+Uma missão de imersão pode ser compartilhada entre o material principal e as trilhas específicas quando cada aluna faz apenas uma das aulas. Escolha a missão pela qualidade da prática de inglês e pelo que a aluna pode trazer à próxima aula. A missão pode ser independente do tema da aula.
+
 Para o dever de imersão, mostre a missão que a aluna vai experimentar durante a semana. Para o dever do portal, use a galeria de três celulares com duas práticas ligadas ao conteúdo e uma orientação de áudio à professora. A galeria usa os mesmos componentes do Student e da simulação. O título informa que a aula acabou e o subtítulo orienta a prática. Experimentais mantêm seu encerramento de matrícula.
 
 - **Flashcards:** pelo menos 20 palavras ou expressões distintas e úteis; tradução, exemplo natural e mídia correspondente. Quando houver áudio de frente/verso, a frente toca a palavra e o verso o exemplo, não o mesmo arquivo de palavra nos dois lados. Não aumentar a quantidade com plurais, flexões ou exemplos quase iguais. A introdução de vocabulário da aula mantém seu mínimo próprio de 6 itens.

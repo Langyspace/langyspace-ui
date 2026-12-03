@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
   playPreparedAudio,
@@ -35,6 +36,7 @@ export function useC101Audio() {
         }
         const src = audioUrl(id)
         if (!src) {
+          reportMaterialError({ code: 'audio_unavailable' })
           setError('The recording is unavailable. Try again.')
           return
         }

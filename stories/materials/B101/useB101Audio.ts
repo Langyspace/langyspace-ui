@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
   playPreparedAudio,
@@ -60,6 +61,7 @@ export function useB101Audio() {
         }
         const src = sources[line.id]
         if (!src) {
+          reportMaterialError({ code: 'audio_unavailable' })
           setError('Audio unavailable. Try another clip.')
           return
         }

@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { useEffect, useRef, useState } from 'react'
 import { Button } from '../../../src/components/Button/Button'
@@ -27,6 +28,10 @@ export function HomeworkCopyAction({
     const timer = window.setTimeout(() => setStatus('idle'), 2500)
     return () => window.clearTimeout(timer)
   }, [status])
+  useEffect(() => {
+    if (active && !message)
+      reportMaterialError({ code: 'homework_unavailable' })
+  }, [active, message])
   const copy = async () => {
     if (!message || !active) return
     const request = ++revision.current
@@ -34,7 +39,10 @@ export function HomeworkCopyAction({
       await navigator.clipboard.writeText(message)
       if (request === revision.current) setStatus('copied')
     } catch {
-      if (request === revision.current) setStatus('manual')
+      if (request === revision.current) {
+        reportMaterialError({ code: 'homework_copy_failed' })
+        setStatus('manual')
+      }
     }
   }
   return (

@@ -1,3 +1,4 @@
+import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import provenance from './audio-provenance.json'
 import {
@@ -53,6 +54,7 @@ export function useLessonSpeech() {
         const src = findRecording(line)
         if (!src) {
           setPlayingId(undefined)
+          reportMaterialError({ code: 'audio_unavailable' })
           setError('Audio is unavailable. Read with your teacher.')
           return
         }
