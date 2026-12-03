@@ -1,4 +1,4 @@
-import { compactQuestionPanels } from '../Slide/CompactQuestionView.styles'
+import { compactQuestionPanels } from '../../foundations/layout/compactQuestionPanels'
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'

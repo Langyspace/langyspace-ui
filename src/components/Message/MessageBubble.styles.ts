@@ -4,10 +4,7 @@ import type {
   MessageBubbleStatus,
 } from './MessageBubble.types'
 import { theme } from '../../foundations/theme/theme'
-import { resolveTheme } from '../../foundations/theme/resolveTheme'
-
-const messaging = (props: Parameters<typeof resolveTheme>[0]) =>
-  resolveTheme(props).voiceMessage ?? theme.voiceMessage
+import { resolveVoiceMessageTheme as messaging } from '../../foundations/theme/resolveVoiceMessageTheme'
 
 interface MessageBubbleStyleProps {
   $side: MessageBubbleSide

@@ -57,9 +57,7 @@ export const Save = styled(Button)`
 `
 export const Choice = styled(Button)`
   width: 100%;
-  height: auto;
   justify-content: flex-start;
-  min-height: 40px;
   white-space: normal;
   text-align: start;
 `

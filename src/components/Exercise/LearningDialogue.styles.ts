@@ -134,6 +134,9 @@ const textAction = css`
 export const Translate = styled(Pressable)`
   ${textAction}
 `
+export const InlineTranslate = styled(Translate)`
+  display: inline;
+`
 export const RichTranslate = styled.div`
   ${textAction}
 `

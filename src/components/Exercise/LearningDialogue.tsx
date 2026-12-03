@@ -10,6 +10,8 @@ import type {
   LearningDialogueProps,
 } from './LearningDialogue.types'
 
+const emptyGapIds: readonly string[] = []
+
 function DialogueAction({
   content,
   completed,
@@ -41,7 +43,7 @@ function DialogueAction({
       tabIndex={0}
       {...accessibility}
       onClick={(event) => {
-        const control = (event.target as Element).closest?.(
+        const control = (event.target as Element).closest(
           'button, a, input, select, textarea, [role="button"]',
         )
         if (control && control !== event.currentTarget) return
@@ -74,7 +76,7 @@ export function LearningDialogue({
   playingId,
   onTranslate,
   onPlay,
-  revealedGapIds = [],
+  revealedGapIds = emptyGapIds,
   onRevealGap,
   gapValues,
   onGapChange,
@@ -85,12 +87,13 @@ export function LearningDialogue({
   const [failedLearnerAvatar, setFailedLearnerAvatar] = useState<string>()
   const learnerName = learnerIdentity?.firstName.trim().split(/\s+/u)[0]
   const learnerPhoto = learnerIdentity?.avatarUrl.trim()
-  const hasLearner = Boolean(
-    learnerName && learnerPhoto && failedLearnerAvatar !== learnerPhoto,
-  )
+  const learner =
+    learnerName && learnerPhoto && failedLearnerAvatar !== learnerPhoto
+      ? { name: learnerName, avatarUrl: learnerPhoto }
+      : undefined
   const sequential = sequentialGuidance
   const levelGuidance = sequential ? undefined : guidance
-  const supportedLines = lines.filter((line) => line.cue || line.hint)
+  const supportedLines = lines.filter((line) => Boolean(line.cue || line.hint))
   const nextHint =
     sequential &&
     supportedLines.find(
@@ -143,84 +146,122 @@ export function LearningDialogue({
             : sequential.hintedLineIds.includes(line.id)
               ? 'hint'
               : 'cue'
-          : inlineGuidance && levelGuidance?.activeLineId !== line.id
+          : inlineGuidance && levelGuidance.activeLineId !== line.id
             ? 'cue'
             : (levelGuidance?.level ?? 'cue')
         const supportContext = line.guidanceLabel ?? line.speaker
         const isLearner = line.participant === 'learner'
-        const speaker = isLearner
-          ? hasLearner
-            ? learnerName!
-            : 'You'
-          : line.speaker
-        const avatarUrl = isLearner
-          ? hasLearner
-            ? learnerPhoto
-            : undefined
-          : line.avatarUrl
-        const content =
-          (levelGuidance || sequential) && (line.cue || line.hint) ? (
-            <Styled.GuidedText
-              data-progressive-support={sequential ? true : undefined}
-            >
-              {(['cue', 'hint', 'full'] as const).map((layer) => (
-                <Styled.GuidedLayer
-                  key={layer}
-                  $visible={level === layer}
-                  $collapseHidden={Boolean(sequential)}
-                  aria-hidden={level !== layer}
-                  inert={level !== layer}
-                >
-                  {layer === 'cue'
-                    ? (line.cue ?? line.content)
-                    : layer === 'hint'
-                      ? (line.hint ?? line.content)
-                      : line.content}
-                </Styled.GuidedLayer>
-              ))}
-            </Styled.GuidedText>
-          ) : line.parts ? (
-            line.parts.map((part, index) =>
-              typeof part === 'string' ? (
-                <Fragment key={index}>{part}</Fragment>
-              ) : part.kind === 'open' ? (
-                <Gap.DialogueOpenGap
-                  {...materialInputAttributes}
-                  key={part.id}
-                  size="sm"
-                  type="text"
-                  value={gapValues?.[part.id] ?? ''}
-                  $characters={Math.max(
-                    7,
-                    Math.min(24, (gapValues?.[part.id]?.length ?? 0) + 2),
-                  )}
-                  aria-label={`${speaker}: ${part.label}`}
-                  readOnly={!onGapChange}
-                  onChange={(event) =>
-                    onGapChange?.(part.id, event.target.value, line.id)
-                  }
-                />
-              ) : (
-                <Gap.DialogueGap
-                  key={part.id}
-                  type="button"
-                  variant="text"
-                  $revealed={revealedGapIds.includes(part.id)}
-                  aria-expanded={revealedGapIds.includes(part.id)}
-                  aria-label={`Reveal answer ${index + 1}`}
-                  onClick={() => onRevealGap?.(part.id, line.id)}
-                >
-                  <Gap.DialogueGapAnswer
-                    $revealed={revealedGapIds.includes(part.id)}
+        const speaker = isLearner ? (learner?.name ?? 'You') : line.speaker
+        const avatarUrl = isLearner ? learner?.avatarUrl : line.avatarUrl
+        const showsGuidance = Boolean(
+          (levelGuidance || sequential) && (line.cue || line.hint),
+        )
+        const lineAction =
+          onComplete && line.actionLabel
+            ? {
+                label: line.actionLabel,
+                pressed: completedIds?.includes(line.id) ?? false,
+                completed: completedIds?.includes(line.id),
+                onActivate: () => {
+                  onComplete(line.id)
+                },
+              }
+            : onTranslate && line.translation
+              ? {
+                  expanded: translatedIds?.includes(line.id) ?? false,
+                  onActivate: () => {
+                    onTranslate(line.id)
+                  },
+                }
+              : undefined
+        const hasInlineControls =
+          !showsGuidance && line.parts?.some((part) => typeof part !== 'string')
+        const inlineAction = hasInlineControls ? lineAction : undefined
+        const actionPart =
+          inlineAction && line.parts
+            ? line.parts.findIndex(
+                (part) => typeof part === 'string' && part.trim(),
+              )
+            : -1
+        const content = showsGuidance ? (
+          <Styled.GuidedText
+            data-progressive-support={sequential ? true : undefined}
+          >
+            {(['cue', 'hint', 'full'] as const).map((layer) => (
+              <Styled.GuidedLayer
+                key={layer}
+                $visible={level === layer}
+                $collapseHidden={Boolean(sequential)}
+                aria-hidden={level !== layer}
+                inert={level !== layer}
+              >
+                {layer === 'cue'
+                  ? (line.cue ?? line.content)
+                  : layer === 'hint'
+                    ? (line.hint ?? line.content)
+                    : line.content}
+              </Styled.GuidedLayer>
+            ))}
+          </Styled.GuidedText>
+        ) : line.parts ? (
+          line.parts.map((part, index) =>
+            typeof part === 'string' ? (
+              // eslint-disable-next-line @eslint-react/no-array-index-key -- Authored text segments keep their positions and have no IDs.
+              <Fragment key={index}>
+                {inlineAction && index === actionPart ? (
+                  <Styled.InlineTranslate
+                    type="button"
+                    aria-label={inlineAction.label}
+                    aria-expanded={inlineAction.expanded}
+                    aria-pressed={inlineAction.pressed}
+                    onClick={inlineAction.onActivate}
                   >
-                    {part.answer}
-                  </Gap.DialogueGapAnswer>
-                </Gap.DialogueGap>
-              ),
-            )
-          ) : (
-            line.content
+                    {part}
+                    {inlineAction.completed ? (
+                      <span aria-hidden="true"> ✓</span>
+                    ) : null}
+                  </Styled.InlineTranslate>
+                ) : (
+                  part
+                )}
+              </Fragment>
+            ) : part.kind === 'open' ? (
+              <Gap.DialogueOpenGap
+                key={part.id}
+                {...materialInputAttributes}
+                size="sm"
+                type="text"
+                value={gapValues?.[part.id] ?? ''}
+                $characters={Math.max(
+                  7,
+                  Math.min(24, (gapValues?.[part.id]?.length ?? 0) + 2),
+                )}
+                aria-label={`${speaker}: ${part.label}`}
+                readOnly={!onGapChange}
+                onChange={(event) =>
+                  onGapChange?.(part.id, event.target.value, line.id)
+                }
+              />
+            ) : (
+              <Gap.DialogueGap
+                key={part.id}
+                type="button"
+                $revealed={revealedGapIds.includes(part.id)}
+                aria-expanded={revealedGapIds.includes(part.id)}
+                aria-label={`Reveal answer ${index + 1}`}
+                onClick={() => onRevealGap?.(part.id, line.id)}
+              >
+                <Gap.DialogueGapAnswer
+                  $revealed={revealedGapIds.includes(part.id)}
+                >
+                  {part.answer}
+                </Gap.DialogueGapAnswer>
+              </Gap.DialogueGap>
+            ),
           )
+        ) : (
+          line.content
+        )
         return (
           <Styled.DialogueLine
             key={line.id}
@@ -240,7 +281,7 @@ export function LearningDialogue({
               onImageError={isLearner ? setFailedLearnerAvatar : undefined}
               initials={
                 isLearner
-                  ? hasLearner
+                  ? learner
                     ? speaker.slice(0, 1)
                     : 'Yo'
                   : (line.initials ?? speaker.slice(0, 2))
@@ -262,22 +303,22 @@ export function LearningDialogue({
               $hasAudio={Boolean(onPlay && line.audioLabel)}
             >
               <Styled.Message>
-                {onComplete && line.actionLabel ? (
-                  <DialogueAction
-                    content={content}
-                    completed={completedIds?.includes(line.id)}
-                    label={line.actionLabel}
-                    pressed={completedIds?.includes(line.id) ?? false}
-                    onActivate={() => onComplete(line.id)}
-                  />
-                ) : onTranslate && line.translation ? (
-                  <DialogueAction
-                    content={content}
-                    expanded={translatedIds?.includes(line.id) ?? false}
-                    onActivate={() => onTranslate(line.id)}
-                  />
+                {lineAction && !inlineAction ? (
+                  <DialogueAction content={content} {...lineAction} />
                 ) : (
-                  <div>{content}</div>
+                  <div>
+                    {content}
+                    {inlineAction && actionPart === -1 ? (
+                      <Styled.Translate
+                        type="button"
+                        aria-expanded={inlineAction.expanded}
+                        aria-pressed={inlineAction.pressed}
+                        onClick={inlineAction.onActivate}
+                      >
+                        {inlineAction.label ?? 'Translation'}
+                      </Styled.Translate>
+                    ) : null}
+                  </div>
                 )}
               </Styled.Message>
               {line.translation &&
@@ -289,36 +330,34 @@ export function LearningDialogue({
                   {line.translation}
                 </Styled.Translation>
               ) : null}
-              {inlineGuidance && levelGuidance ? (
+              {inlineGuidance ? (
                 <Styled.LineControls
                   $afterAudio={Boolean(onPlay && line.audioLabel)}
                   role="group"
                   aria-label={`Support: ${supportContext}`}
                 >
-                  {inlineGuidance && levelGuidance ? (
-                    <VocabularyControls
-                      density="compact"
-                      showInitial={level === 'hint'}
-                      showAll={level === 'full'}
-                      onToggleInitial={() =>
-                        levelGuidance.onChange(
-                          level === 'hint' ? 'cue' : 'hint',
-                          line.id,
-                        )
-                      }
-                      onToggleAll={() =>
-                        levelGuidance.onChange(
-                          level === 'full' ? 'cue' : 'full',
-                          line.id,
-                        )
-                      }
-                      labels={{
-                        hint: `${level === 'hint' ? 'Hide' : 'Show'} tip: ${supportContext}`,
-                        showAll: `Show model: ${supportContext}`,
-                        hideAll: `Hide model: ${supportContext}`,
-                      }}
-                    />
-                  ) : null}
+                  <VocabularyControls
+                    density="compact"
+                    showInitial={level === 'hint'}
+                    showAll={level === 'full'}
+                    onToggleInitial={() => {
+                      levelGuidance.onChange(
+                        level === 'hint' ? 'cue' : 'hint',
+                        line.id,
+                      )
+                    }}
+                    onToggleAll={() => {
+                      levelGuidance.onChange(
+                        level === 'full' ? 'cue' : 'full',
+                        line.id,
+                      )
+                    }}
+                    labels={{
+                      hint: `${level === 'hint' ? 'Hide' : 'Show'} tip: ${supportContext}`,
+                      showAll: `Show model: ${supportContext}`,
+                      hideAll: `Hide model: ${supportContext}`,
+                    }}
+                  />
                 </Styled.LineControls>
               ) : null}
               {onPlay && line.audioLabel ? (
@@ -327,7 +366,9 @@ export function LearningDialogue({
                   variant="subtle"
                   aria-label={line.audioLabel}
                   aria-pressed={playingId === line.id}
-                  onClick={() => onPlay(line.id)}
+                  onClick={() => {
+                    onPlay(line.id)
+                  }}
                 >
                   <svg
                     aria-hidden="true"
@@ -365,7 +406,9 @@ export function LearningDialogue({
             sequential.revealedLineIds.includes(line.id),
           )}
           hintDisabled={!nextHint && !visibleHints}
-          onToggleInitial={() => sequential.onRevealHint(nextHint?.id)}
+          onToggleInitial={() => {
+            sequential.onRevealHint(nextHint?.id)
+          }}
           onToggleAll={
             sequential.onRevealModel
               ? () => {
@@ -383,16 +426,16 @@ export function LearningDialogue({
       <VocabularyControls
         showInitial={levelGuidance.level === 'hint'}
         showAll={levelGuidance.level === 'full'}
-        onToggleInitial={() =>
+        onToggleInitial={() => {
           levelGuidance.onChange(
             levelGuidance.level === 'hint' ? 'cue' : 'hint',
           )
-        }
-        onToggleAll={() =>
+        }}
+        onToggleAll={() => {
           levelGuidance.onChange(
             levelGuidance.level === 'full' ? 'cue' : 'full',
           )
-        }
+        }}
         labels={{
           hint: levelGuidance.level === 'hint' ? 'Hide tips' : 'Show tips',
           showAll: 'Show model dialogue',

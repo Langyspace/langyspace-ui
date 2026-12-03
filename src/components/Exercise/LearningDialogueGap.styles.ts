@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { Button } from '../Button/Button'
+import { Pressable } from '../Pressable'
 import { TextInput } from '../Form/TextInput'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { theme } from '../../foundations/theme/theme'
@@ -35,10 +35,14 @@ export const DialogueOpenGap = styled(TextInput)<DialogueOpenGapStyleProps>`
   }
 `
 
-export const DialogueGap = styled(Button)<DialogueGapStyleProps>`
+export const DialogueGap = styled(Pressable)<DialogueGapStyleProps>`
   && {
     position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     min-width: 0;
+    max-width: 100%;
     width: max-content;
     min-height: ${theme.sizes.control.sm};
     padding: 0 ${theme.spacing[1]};
@@ -69,6 +73,9 @@ export const DialogueGap = styled(Button)<DialogueGapStyleProps>`
       color: ${(p) => (p.$revealed ? (resolveTheme(p).semantic?.status.success.foreground ?? theme.semantic.status.success.foreground) : recipe(p).foreground)};
       text-decoration: none;
       transform: none;
+    }
+    &:focus-visible {
+      outline-offset: 3px;
     }
   }
 `

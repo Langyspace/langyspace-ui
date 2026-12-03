@@ -31,9 +31,7 @@ export function SlideNotesWindow({
         <Notes.Heading role="heading" aria-level={2}>
           {title ?? 'Notes'}
         </Notes.Heading>
-        <Notes.Action size="sm" variant="secondary" onClick={onClose}>
-          Fechar
-        </Notes.Action>
+        <Notes.Action onClick={onClose}>Fechar</Notes.Action>
       </Notes.Header>
       {contextLabel ? <S.Context>{contextLabel}</S.Context> : null}
       {choices?.length ? (
@@ -68,8 +66,6 @@ export function SlideNotesWindow({
       ) : null}
       <S.Actions>
         <Notes.Action
-          size="sm"
-          variant="secondary"
           disabled={readOnly || saving || !value}
           onClick={() => {
             onChange('')
@@ -79,12 +75,7 @@ export function SlideNotesWindow({
           Limpar
         </Notes.Action>
         {onReload ? (
-          <Notes.Action
-            size="sm"
-            variant="secondary"
-            disabled={saving}
-            onClick={onReload}
-          >
+          <Notes.Action disabled={saving} onClick={onReload}>
             Descartar rascunho e recarregar
           </Notes.Action>
         ) : null}

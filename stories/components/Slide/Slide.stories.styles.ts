@@ -53,7 +53,7 @@ export const Intro = styled.div`
   }
 `
 export const Goal = styled.strong`
-  color: ${theme.slides.indicator};
+  color: ${(p) => resolveSlideTheme(p).inverseAccent};
   font-size: ${theme.typography.fontSize.xs};
   text-transform: uppercase;
   letter-spacing: 0.1em;
