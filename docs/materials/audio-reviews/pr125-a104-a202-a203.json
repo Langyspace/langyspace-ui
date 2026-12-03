@@ -1,0 +1,42 @@
+{
+  "reviewer": "Margarida Martins",
+  "date": "2026-12-03",
+  "revision": "36a77ce1ad9db41cd241360a51588d9b2381a0c5",
+  "preview": "https://langyspace-teacher-staging--audio-pr125-8f64sips.web.app",
+  "previewRevision": "e63148cdc64aafe4449478b03d2802241661fbe4",
+  "confirmedListening": "Margarida confirmou que ouviu e aprovou os três áudios da prévia para produção.",
+  "playbackEvidence": "A prévia foi verificada em Chromium e WebKit no primeiro clique, na repetição e nas sequências afetadas. Os três MP3 em Git correspondem por SHA-256 aos arquivos servidos nessa prévia.",
+  "contexts": [
+    "A1.04, Vocabulary s2, Wake up e exemplo",
+    "A2.02, diálogo s_dialogue2, I was tired. O shadowing reutiliza os mesmos bytes com o mesmo texto.",
+    "A2.03, Vocabulary s2, Wait for the bus e exemplo"
+  ],
+  "checks": ["arquivo", "primeiro-clique", "repeticao", "contexto"],
+  "targets": [
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A104/assets/audio/FS79.0.mp3",
+      "sha256": "f5e032526e9e16cf81fbddfe62117645fd6e0d06344824ee24ee431db2ff9d72"
+    },
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/A104/audio-provenance79.json",
+      "sha256": "59982f7fd40592fde65b90999c85fc508152414b2a5b3da39a64d32545c41f53"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/Course/assets/audio/A202-D81.6.mp3",
+      "sha256": "49af8ce8ce96d6382599e31456e348efd84fedc8cef2924fdf0d1f70b96aa7c9"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/Course/assets/audio/A203-FS81.0.mp3",
+      "sha256": "eb67c5add92e5dd106e324f649569f04bcd93fe8af2c53fa183fe6bdbd7139c0"
+    },
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/Course/audio-provenance81.json",
+      "sha256": "25ada7401955e3bc7179a7930392275963b34b7d00b0b885c306bd01c4aa695c"
+    }
+  ]
+}
