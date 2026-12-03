@@ -150,9 +150,16 @@ Cuidados: Id explícito do campo deve coincidir com controlId. Não duplicar o t
 
 ## FileInput
 
-Seletor nativo de arquivo com receita única de 48px e integração com FieldRoot.
+Seletor de arquivo integrado ao FieldRoot. A variante padrão mantém o controle nativo de 48px;
+`variant="dropzone"` oferece uma superfície de arrastar ou clicar com o mesmo input/ref acessível.
 
-Contrato: Atributos/ref de input file, sem value/defaultValue/type/size/children.
+Contrato: atributos/ref de input file, sem value/defaultValue/type/size/children. Na variante
+`dropzone`, `onFilesSelected(files)` é obrigatório e informa a seleção nativa ou todos os arquivos
+soltos; `selectedFileName` e `prompt` controlam a apresentação em uma única linha de conteúdo.
+Não há botão separado para trocar: clicar na área seleciona outro arquivo.
+O consumidor valida quantidade, tipo e tamanho, faz o upload e mantém o nome selecionado. Cancelar
+o seletor preserva a seleção; selecionar novamente o mesmo arquivo dispara uma nova seleção.
+Drops desabilitados ou sem arquivos não emitem seleção. O componente não lê nem envia conteúdo.
 
 Cuidados: Arquivos e upload pertencem ao produto. Não tentar controlar o valor nativo por string ou criar size para pequenas diferenças de tela.
 
