@@ -1,0 +1,306 @@
+{
+  "reviewer": "Margarida Martins",
+  "date": "2026-12-03",
+  "revision": "06826d912a371a6bbf477d5d75d4b4781e05888d",
+  "preview": "https://langyspace-teacher-staging--a103-voz-ana-1fdb27ee.web.app",
+  "confirmedListening": "Margarida confirmou que ouviu e aprovou a aula e as práticas na revisão com a Roberta, incluindo a pronúncia de Recife e a continuidade de voz.",
+  "playbackEvidence": "A automação confrontou os 54 arquivos servidos com o SHA-256 e verificou os botões da aula e das práticas, o primeiro clique, a repetição e os diálogos em ordem.",
+  "contexts": [
+    "A1.03, Teacher s4 e s2, vocabulário de família e profissões",
+    "A1.03, Teacher s71 e s72, diálogo guiado, diálogo com lacunas e Recife",
+    "A1.03, Teacher s13, flashcards e shadowing da revisão com a Roberta"
+  ],
+  "checks": ["arquivo", "primeiro-clique", "repeticao", "contexto"],
+  "targets": [
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/D.2.mp3",
+      "sha256": "a3a00d22e761a0e13e62101a220d12dc7cf4ba330da97924a2087bb93b42f3e7"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/D.4.mp3",
+      "sha256": "e080dcdfa3b33260f5ed46590cecdf2fb03921463cbb879c2119baef2d1c9bba"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/D.6.mp3",
+      "sha256": "c5f8dbfc45d7720a27c5554d2a0d70297c438d31db68dca352f93eda590ff56b"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/F.0.mp3",
+      "sha256": "9b6ff99667a0dff36fcaa3de532227bf97718da117bdc16ac807feecc067dba0"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/F.1.mp3",
+      "sha256": "cec34039ba2a3a16137b6cf9fb36e23619f7d6b9dd7ecf5e79320be5bcd15958"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/F.2.mp3",
+      "sha256": "88bca6195bc20f32e8199a6f60e31aca0967c95fdb6f2e0cd3dfefde6df84638"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/F.3.mp3",
+      "sha256": "ff69d445f5b83c8641ab7485cc7f0f980488eb9e111aa900af3f88a121b0c463"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/F.4.mp3",
+      "sha256": "da0431e2609bdf15851c6e2108f1994a31d3aa83f30451655f8306463d1ff11d"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/F.5.mp3",
+      "sha256": "f1770677c41935adb1ff5724b444cf84a66807dd273349dc03c41424745958f2"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FE.0.mp3",
+      "sha256": "85301ca2e31a79b4259b709aba6abb254f4f3853d8a16063b88978402f9f9280"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FE.1.mp3",
+      "sha256": "22da2d70daef56c8b4a79b59570caa712f9d5ff08d8f326adf1d5960d870fe52"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FE.2.mp3",
+      "sha256": "f57edea6ba6665c3a003b7e48e1c1d93d9404bec6a673eb472123cccd3a82dca"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FE.3.mp3",
+      "sha256": "326e63ff2cb64aa19c46b58cd771b56054bc341e87f248e56e1ef1807a5d7451"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FE.4.mp3",
+      "sha256": "bb8635b0096061c206ea1375e5ff27cc1dc99426b6a220425e13df4a34fda549"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FE.5.mp3",
+      "sha256": "0bf555b610b91a48d17d7bda84630a033838ee3f536156c9ddfe774920fdee5c"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FS.0.mp3",
+      "sha256": "1d536b5fb07473acc4612efa3eed9600b62fb1a3085f353cbf05a4ecf41dd2da"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FS.1.mp3",
+      "sha256": "47429acd6740eae207f0c57453e2e4361420105302efd1e06accc956a10da6ca"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FS.2.mp3",
+      "sha256": "caa3f6e005114ce204b7dc18428fad3cad1b5f19b531ac68ddf740cdef3e9e08"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FS.3.mp3",
+      "sha256": "19f4ce7f61be3651d7a59dfdd37801d101e2f56550003f1ae1c4889248253c0a"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FS.4.mp3",
+      "sha256": "d446510b1204682000955922b1367168b56111ede466bd9320cb2f3e275db2ec"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/FS.5.mp3",
+      "sha256": "43f2e2868c789a959d1b86c6add69954a3b3f5b295d88661402754c602abf6b5"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/G.2.mp3",
+      "sha256": "88010bc6347412ba1e99db84f6ab602692a31d205c13b48cf525d02911b36985"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/G.4.mp3",
+      "sha256": "b0c8fb6e5a3e9a1c2804da26e1058b366efb9b47a4a0962d477d7a85f915ad29"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/G.6.mp3",
+      "sha256": "34c464258c1dd1424e190f6183669428561f75246c0c635679dc42b8b2daa3c1"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.course-a1-03-cook.back.mp3",
+      "sha256": "dec06275961b9d2252d555eadd2c3ea1e74286f1eaefae546338b2e2da7c5d96"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.course-a1-03-student.back.mp3",
+      "sha256": "89ceee09317c91a18fa7493f5ab1d877bbefcb970234b7ceeb592c6fd9a22f39"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-aunt.back.mp3",
+      "sha256": "2593a5d3ad2c0682c1dd65100034feaf834b8cc67ad4cd946a5f53bfada4143f"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-aunt.front.mp3",
+      "sha256": "e6603058bb591486996fe59ef0ae612f7fe9e32b13acd01a0754cf90bf139023"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-cousin.back.mp3",
+      "sha256": "6b8ca7a0a5edde295d7eb5a67b2d7b066aed3f603168f549e63f6319c8921414"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-cousin.front.mp3",
+      "sha256": "92a96456973cae27a811b5c44a85b334e8f732c81439d5e9c5c2e7f95ef8b174"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-daughter.back.mp3",
+      "sha256": "1e6613fb098972dae653651e977fd048be3f774eb7bbfd3cd728193fb6424a15"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-daughter.front.mp3",
+      "sha256": "c80a1aef30e705a66a35aaf49a4fcb5738fe2bdb9748e48ae6362135cc4bf6aa"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-grandfather.back.mp3",
+      "sha256": "2ba166827ba43b07fbc498f657528ffbf31cacc0176ce5b946f35bc7489da76e"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-grandfather.front.mp3",
+      "sha256": "a08a793a084bb10d82d898148dfdd13ce24fdc911e3447c8ccee2b57fe729b92"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-grandmother.back.mp3",
+      "sha256": "dd758e982269f437cc6f706ce689604332d01f877adbe84cd19e2da6f24b16fc"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-grandmother.front.mp3",
+      "sha256": "ec908813198c122d8c43ab1c79a609d52b65d4eded7f548de18ed3aea4f8bdbe"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-husband.back.mp3",
+      "sha256": "fdaf1d6e32b2cc9ba6413c40f521f3392112b280f619370118f1cea6e0c58082"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-husband.front.mp3",
+      "sha256": "a8d5eded8b5db52e52d64a92c485fab24cc5f84d9617ca067519f5db8b980439"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-neighbor.back.mp3",
+      "sha256": "a7731b77dbb2b87ac4cbef738729c5fa816de12687c53bc62600613363bb33ab"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-neighbor.front.mp3",
+      "sha256": "30f6107e477614a39981e73d476d41da094a88041a0e0b0643ba27d4249a6828"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-partner.back.mp3",
+      "sha256": "7244f442c59f1f2561b71f111cb1f27eb60fad68833a686aa103ad2cdc5fb00a"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-partner.front.mp3",
+      "sha256": "3643da519af0ff3070bf273d2880befee253fb77773765e0be3d8eef6c6767f2"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-son.back.mp3",
+      "sha256": "8e85d9540d1b6860f756580a40a8f55b1629dcfeb8de20493931ac7c02d8bf31"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-son.front.mp3",
+      "sha256": "8d7255851b7810e5996b5d2c7967a2cfa3ae55b4c8ab6ab8197071578c676b91"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-uncle.back.mp3",
+      "sha256": "1a69736fd92d8051158f704487fa9e8f06f6a26c3ae738d253d3cbad5ebae873"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-uncle.front.mp3",
+      "sha256": "3ecd032141c7556ba27a9034de7f51ed2dfecac6d4e69a169aa1745e6b33917e"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-wife.back.mp3",
+      "sha256": "caab85ff14825ba2ef616441ed324daacececc25ee9ca7413624694d93903a3a"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/Practice.flashcard124-wife.front.mp3",
+      "sha256": "f7237e71528e708c8cb59c4ffeee3e31bfb2d2360577cfbe5537796b7fcf24ef"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/V.0.mp3",
+      "sha256": "20b4cf07fc00fc1f56a134f908f39836be5019c80cd26d2ce3728cb621c38e00"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/V.1.mp3",
+      "sha256": "01447851f231041fe4cb21299a3591cdb0a482df7110f58c86265bc5c3af8772"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/V.2.mp3",
+      "sha256": "35395f659089cc7e78538f829679ea4b77b9df2209681add51706793e9759a2d"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/V.3.mp3",
+      "sha256": "a66465bd36fb9e1c010e6a4ac7ba8983f29504d87c59f6ebfeb8bf4d16424127"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/V.4.mp3",
+      "sha256": "d0729835e39f98ef9b3b63027541152534cc6da45b57c562160d6ad0a61aa147"
+    },
+    {
+      "kind": "arquivo",
+      "path": "stories/materials/A103/assets/audio/V.5.mp3",
+      "sha256": "5bdc54d7f9291fdbc0c97b7c5fdd3bcc8b6ba37c4cfdffdff679bf0e2e8a8dc9"
+    },
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/A103/audio-provenance.json",
+      "sha256": "d55d59c11fcbf3feb8a19ce466d08c14356c62067a4b5cd37d2f4b118b9ba0b2"
+    },
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/Practice/a103-audio-provenance.json",
+      "sha256": "dd2c1ee56f1b2164acb186d2c756df2ff61a4520ca37cdb50c28ae184407f95d"
+    },
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/Practice/audio-provenance85.json",
+      "sha256": "2a2bb3cf83947fb9524df1878dc62d9fd251ade15cdd856b0843b3fe17c74887"
+    },
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/Practice/lessons/a1-03.module.ts",
+      "sha256": "2cdfc627490613abaebd2136576bf603384897cb2d910be5e9b339d3d31f9c21"
+    }
+  ]
+}
