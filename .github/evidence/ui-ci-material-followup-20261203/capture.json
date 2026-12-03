@@ -1,0 +1,682 @@
+{
+  "before": "d53d9d60beba393790d5304b2ea9da6409554435",
+  "after": "79f962d66caf49c14453e591fbd751430eed2f49",
+  "scenarios": [
+    {
+      "story": "details-keyvaluelist--stacked-description",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-details-keyvaluelist--stacked-description-1366.jpg",
+        "sha256": "69a36df748f520ea461c29e72729aed4c570876bf7f2fd2bcfe52893437620a9"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-details-keyvaluelist--stacked-description-1366.jpg",
+        "sha256": "d513d2d22ee2bfbe17909cf57db784ed63e6f05efbaf3d02bddacb5a2bf10a30"
+      }
+    },
+    {
+      "story": "details-keyvaluelist--stacked-description",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-details-keyvaluelist--stacked-description-390.jpg",
+        "sha256": "a237cfea73cbde88828f9fd234d4a3046a4c2842b8ca882b76664d67c516f90b"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-details-keyvaluelist--stacked-description-390.jpg",
+        "sha256": "af71b3948685a3086fd9c34512467ca44d6d86e87355fd6d669a28d1e63158eb"
+      }
+    },
+    {
+      "story": "details-keyvaluelist--compact-facts",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-details-keyvaluelist--compact-facts-1366.jpg",
+        "sha256": "be8d39021c59067a48b4683404a40d3370d974d2ae169a67155cbe15f664134c"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-details-keyvaluelist--compact-facts-1366.jpg",
+        "sha256": "2126b3c448fc17d57055e9562752405e30473d81b762bdb8d59f1cb5a95cc294"
+      }
+    },
+    {
+      "story": "details-keyvaluelist--compact-facts",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-details-keyvaluelist--compact-facts-390.jpg",
+        "sha256": "7d2db0dbb7bd450a49f533358973d1b141b5d4cfbb251bc4ca5e849c8329e8a6"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-details-keyvaluelist--compact-facts-390.jpg",
+        "sha256": "76d96a2df8f9f0fb4eb17ce9d514b7fe254bb0091b84fe9b3fcc65cb1068bd44"
+      }
+    },
+    {
+      "story": "details-keyvaluelist--material-contact",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-details-keyvaluelist--material-contact-1366.jpg",
+        "sha256": "2baa345a40b9213597b1d35ba6b36cf566274207f08e6212a4a1785de08adf1c"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-details-keyvaluelist--material-contact-1366.jpg",
+        "sha256": "18f4d1631768d88bf10815226f676267725b2c9192eed8ef8ef65cb949dbd006"
+      }
+    },
+    {
+      "story": "details-keyvaluelist--material-contact",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-details-keyvaluelist--material-contact-390.jpg",
+        "sha256": "2165d3654593c2dc4f8ef22a6b702f54c7b0be4f5326feca5a3c959042280be5"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-details-keyvaluelist--material-contact-390.jpg",
+        "sha256": "4a7c15895c15839e47d4764dd113b676a3b492cb8885fbc674763bac2e0be2c6"
+      }
+    },
+    {
+      "story": "device-meetingframe--narrow",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-device-meetingframe--narrow-1366.jpg",
+        "sha256": "006d3e8c3825bf317bf29c7fa7dfe2b31cccfa3195f30aa5f353e4531ff42bc3"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-device-meetingframe--narrow-1366.jpg",
+        "sha256": "006d3e8c3825bf317bf29c7fa7dfe2b31cccfa3195f30aa5f353e4531ff42bc3"
+      }
+    },
+    {
+      "story": "device-meetingframe--narrow",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-device-meetingframe--narrow-390.jpg",
+        "sha256": "881b34ed3c31745d4a731023481cbf450a410c7b60646134ced18a7f934da07f"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-device-meetingframe--narrow-390.jpg",
+        "sha256": "881b34ed3c31745d4a731023481cbf450a410c7b60646134ced18a7f934da07f"
+      }
+    },
+    {
+      "story": "device-meetingframe--illustrated-spotlight",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-device-meetingframe--illustrated-spotlight-1366.jpg",
+        "sha256": "f3d46a56baa61a9e55b4f12971e0824562ca04bab587c21922ba233c4b247155"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-device-meetingframe--illustrated-spotlight-1366.jpg",
+        "sha256": "f3d46a56baa61a9e55b4f12971e0824562ca04bab587c21922ba233c4b247155"
+      }
+    },
+    {
+      "story": "device-meetingframe--illustrated-spotlight",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-device-meetingframe--illustrated-spotlight-390.jpg",
+        "sha256": "ab3324a19ec4959e94385b5df7f79b3f352167aa85cafb0de591871f7ec26b0b"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-device-meetingframe--illustrated-spotlight-390.jpg",
+        "sha256": "ab3324a19ec4959e94385b5df7f79b3f352167aa85cafb0de591871f7ec26b0b"
+      }
+    },
+    {
+      "story": "device-meetingframe--group-conversation-captions",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-device-meetingframe--group-conversation-captions-1366.jpg",
+        "sha256": "e43dd8c580c4fb8eb322d42a7b94a779a1b24c05a4d1001f969e82602aab1546"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-device-meetingframe--group-conversation-captions-1366.jpg",
+        "sha256": "e43dd8c580c4fb8eb322d42a7b94a779a1b24c05a4d1001f969e82602aab1546"
+      }
+    },
+    {
+      "story": "device-meetingframe--group-conversation-captions",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-device-meetingframe--group-conversation-captions-390.jpg",
+        "sha256": "6a9e03b6e8150417809b3557e724e4526baad55b63e426c57f398042e8f259f5"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-device-meetingframe--group-conversation-captions-390.jpg",
+        "sha256": "6a9e03b6e8150417809b3557e724e4526baad55b63e426c57f398042e8f259f5"
+      }
+    },
+    {
+      "story": "materials-developer-english-first-day--narrow-call",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-developer-english-first-day--narrow-call-1366.jpg",
+        "sha256": "e50388c9c11a6705bdd7b474ee5f943c49b1b56ada2c389df28fe9462154edaf"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-developer-english-first-day--narrow-call-1366.jpg",
+        "sha256": "6069256493a289116cf922dc9658f6156509d965a97d375be3198b3125492f81"
+      }
+    },
+    {
+      "story": "materials-developer-english-first-day--narrow-call",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-developer-english-first-day--narrow-call-390.jpg",
+        "sha256": "669f68f613bdb26ba3a868246fd33c12b7b48de12176ddbf6c63674c73d42304"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-developer-english-first-day--narrow-call-390.jpg",
+        "sha256": "669f68f613bdb26ba3a868246fd33c12b7b48de12176ddbf6c63674c73d42304"
+      }
+    },
+    {
+      "story": "slide-slidedeck--theme-toggle",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidedeck--theme-toggle-1366.jpg",
+        "sha256": "3affbcac8acaa45dc2f304e95b180ba0acbaf7614c5d316d24c3ecfa132dbd98"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidedeck--theme-toggle-1366.jpg",
+        "sha256": "8d50b2b7a057a707a5a23e16f894e9bee0869e32563fa627a95507a80011248c"
+      }
+    },
+    {
+      "story": "slide-slidedeck--theme-toggle",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidedeck--theme-toggle-390.jpg",
+        "sha256": "47b4f4e6899a12d766c669f515e474de11fa8aa2b622be2d7ca67322822bb4c4"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidedeck--theme-toggle-390.jpg",
+        "sha256": "c4b279b56e48bcf1a040044c8ed657efbc6a9842ea7fc8eb643fcd8b04c3b3b1"
+      }
+    },
+    {
+      "story": "slide-slidedeck--persistent-back-last-page",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidedeck--persistent-back-last-page-1366.jpg",
+        "sha256": "5189015c5bb3d240742bfd58be3b4d4cff66ace47623951c2a4dd540624898f6"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidedeck--persistent-back-last-page-1366.jpg",
+        "sha256": "5189015c5bb3d240742bfd58be3b4d4cff66ace47623951c2a4dd540624898f6"
+      }
+    },
+    {
+      "story": "slide-slidedeck--persistent-back-last-page",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidedeck--persistent-back-last-page-390.jpg",
+        "sha256": "0ceccb7e3219bdb067969af49c386a618f0b0df29bd59fc55af0a718f252b77d"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidedeck--persistent-back-last-page-390.jpg",
+        "sha256": "0ceccb7e3219bdb067969af49c386a618f0b0df29bd59fc55af0a718f252b77d"
+      }
+    },
+    {
+      "story": "slide-slidenotes--default",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenotes--default-1366.jpg",
+        "sha256": "04a0d0828f9199af89e5f69701263cba142c67beed7ba5254e2593246fcc963d"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenotes--default-1366.jpg",
+        "sha256": "04a0d0828f9199af89e5f69701263cba142c67beed7ba5254e2593246fcc963d"
+      }
+    },
+    {
+      "story": "slide-slidenotes--default",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenotes--default-390.jpg",
+        "sha256": "2b71d9b785345dbd6b3dd48d7a61b0a1c8f50bd823c50400ed8a6f906382ec48"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenotes--default-390.jpg",
+        "sha256": "2b71d9b785345dbd6b3dd48d7a61b0a1c8f50bd823c50400ed8a6f906382ec48"
+      }
+    },
+    {
+      "story": "slide-slidenotes--dark",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenotes--dark-1366.jpg",
+        "sha256": "7e4c999aa69b8ac51af6059152f5baf76090c43d1ad8d6ffd9dfa6b9fda85b68"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenotes--dark-1366.jpg",
+        "sha256": "9901b966fafc4ddbb8c2fc9dfe622379d97cd6305373c6c1864ef25b87354608"
+      }
+    },
+    {
+      "story": "slide-slidenotes--dark",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenotes--dark-390.jpg",
+        "sha256": "6651dfce7b03e4881773f2b2ce61c84b2e98bfdc18d23e364f356904d74336e3"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenotes--dark-390.jpg",
+        "sha256": "e4c4e1026784f429b2a7341e910b74995ea6366f6ba184d6fa0d5dcfaffff0ef"
+      }
+    },
+    {
+      "story": "slide-slidenoteswindow--controlled",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenoteswindow--controlled-1366.jpg",
+        "sha256": "225105ed586fede2a4c1096b41b59877420cda7abee115f651dfa5a8e9ede2c8"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenoteswindow--controlled-1366.jpg",
+        "sha256": "881dd378a232883d1440b47f6d750f54512851e3137fa8831e15698a17585911"
+      }
+    },
+    {
+      "story": "slide-slidenoteswindow--controlled",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenoteswindow--controlled-390.jpg",
+        "sha256": "e48f8184e7bb40ae179e607e549a671373bdd4f185f69abe777509284ee449db"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenoteswindow--controlled-390.jpg",
+        "sha256": "88d20242b56edde253222577d43a28a8731b966c8f189a49df796a05fd67a5ca"
+      }
+    },
+    {
+      "story": "slide-slidenoteswindow--local-draft",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenoteswindow--local-draft-1366.jpg",
+        "sha256": "13a98b40f7f5940974b49b4337cfc32d96729671d9681b831582162a95b3976e"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenoteswindow--local-draft-1366.jpg",
+        "sha256": "cb264e217314786213e9e3c4e6a482c8389ba3fb00768e02046e3b73a5ea7366"
+      }
+    },
+    {
+      "story": "slide-slidenoteswindow--local-draft",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-slide-slidenoteswindow--local-draft-390.jpg",
+        "sha256": "190516509178bfcb21195672ab23e36bbb4cd31bf99e3a76efa0adfa4bb97867"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-slide-slidenoteswindow--local-draft-390.jpg",
+        "sha256": "190516509178bfcb21195672ab23e36bbb4cd31bf99e3a76efa0adfa4bb97867"
+      }
+    },
+    {
+      "story": "voicemessage-voicemessageexercise--light-phone-in-dark-material",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-voicemessage-voicemessageexercise--light-phone-in-dark-material-1366.jpg",
+        "sha256": "3398c01a4655442338b491e1b406371412fbe9e096f041de9906acab13ddae68"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-voicemessage-voicemessageexercise--light-phone-in-dark-material-1366.jpg",
+        "sha256": "2a6e3775becabf1a466885e5755fa901ebe946b9f58dfe6bad0e3ae5f6070368"
+      }
+    },
+    {
+      "story": "voicemessage-voicemessageexercise--light-phone-in-dark-material",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-voicemessage-voicemessageexercise--light-phone-in-dark-material-390.jpg",
+        "sha256": "357142f2a98775375d0bcd90a55b34e70e042503ee944ba8dba7cb9562b878a8"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-voicemessage-voicemessageexercise--light-phone-in-dark-material-390.jpg",
+        "sha256": "397bf6a7a495e646d945cfe8850afeb077d910122164b8ba044283a7a492003a"
+      }
+    },
+    {
+      "story": "voicemessage-voicemessageexercise--two-messages",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-voicemessage-voicemessageexercise--two-messages-1366.jpg",
+        "sha256": "d4bd9eef7a226b280b63d16ad592c10b6d1f7036454b3de24f4ae80ff2c91c96"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-voicemessage-voicemessageexercise--two-messages-1366.jpg",
+        "sha256": "d4bd9eef7a226b280b63d16ad592c10b6d1f7036454b3de24f4ae80ff2c91c96"
+      }
+    },
+    {
+      "story": "voicemessage-voicemessageexercise--two-messages",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-voicemessage-voicemessageexercise--two-messages-390.jpg",
+        "sha256": "585f1236eeb0bd0ebc66e411b4549fe625b0d8756317885f3b632e2114d9ab48"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-voicemessage-voicemessageexercise--two-messages-390.jpg",
+        "sha256": "058c74c2782bd2d34835378f0cc98d434c309199b013246f3e48f1a4234180a4"
+      }
+    },
+    {
+      "story": "voicemessage-voicemessageexercise--narrow-container",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-voicemessage-voicemessageexercise--narrow-container-1366.jpg",
+        "sha256": "45de233d7145c04123c97c45ab289536b18548d9024b2e1334b0024e9368a5c9"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-voicemessage-voicemessageexercise--narrow-container-1366.jpg",
+        "sha256": "45de233d7145c04123c97c45ab289536b18548d9024b2e1334b0024e9368a5c9"
+      }
+    },
+    {
+      "story": "voicemessage-voicemessageexercise--narrow-container",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-voicemessage-voicemessageexercise--narrow-container-390.jpg",
+        "sha256": "9460c6604b155853e191356627c285add1518ef24a041db3b0e0d21d84e92b43"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-voicemessage-voicemessageexercise--narrow-container-390.jpg",
+        "sha256": "9460c6604b155853e191356627c285add1518ef24a041db3b0e0d21d84e92b43"
+      }
+    },
+    {
+      "story": "exercise-imagesortboard--unsorted",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-imagesortboard--unsorted-1366.jpg",
+        "sha256": "438a983abb1e86e46a6d1f23b120a459d0cf3dfe54b1d2b7376fce43e13ee96c"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-imagesortboard--unsorted-1366.jpg",
+        "sha256": "438a983abb1e86e46a6d1f23b120a459d0cf3dfe54b1d2b7376fce43e13ee96c"
+      }
+    },
+    {
+      "story": "exercise-imagesortboard--unsorted",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-imagesortboard--unsorted-390.jpg",
+        "sha256": "2ccbe1d5dd9f5d3933093ca1b5557be2c213b07c69112b3ff698a9f0b48a2247"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-imagesortboard--unsorted-390.jpg",
+        "sha256": "2ccbe1d5dd9f5d3933093ca1b5557be2c213b07c69112b3ff698a9f0b48a2247"
+      }
+    },
+    {
+      "story": "exercise-imagesortboard--mixed",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-imagesortboard--mixed-1366.jpg",
+        "sha256": "e6acf2c28eb1b3401bfb0e5b49b79655bf275ea384ed661de1ca9b2e5faabaae"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-imagesortboard--mixed-1366.jpg",
+        "sha256": "e6acf2c28eb1b3401bfb0e5b49b79655bf275ea384ed661de1ca9b2e5faabaae"
+      }
+    },
+    {
+      "story": "exercise-imagesortboard--mixed",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-imagesortboard--mixed-390.jpg",
+        "sha256": "5cf582b4b2da1ab887be5cfdb006187691cd0f004e7fcf2a6973cb42c258c856"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-imagesortboard--mixed-390.jpg",
+        "sha256": "5cf582b4b2da1ab887be5cfdb006187691cd0f004e7fcf2a6973cb42c258c856"
+      }
+    },
+    {
+      "story": "exercise-questionroulette--default",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-questionroulette--default-1366.jpg",
+        "sha256": "f291aa2aeac6d6a00352202e29eb47b9aba6791fd1c40c10d6efe15bbe759204"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-questionroulette--default-1366.jpg",
+        "sha256": "f291aa2aeac6d6a00352202e29eb47b9aba6791fd1c40c10d6efe15bbe759204"
+      }
+    },
+    {
+      "story": "exercise-questionroulette--default",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-questionroulette--default-390.jpg",
+        "sha256": "2abbc6df55d0d0d8a19b7a29c9d9f2b2ed3d4b5c2ed59d66a6668a2443f0aac1"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-questionroulette--default-390.jpg",
+        "sha256": "2abbc6df55d0d0d8a19b7a29c9d9f2b2ed3d4b5c2ed59d66a6668a2443f0aac1"
+      }
+    },
+    {
+      "story": "exercise-questionroulette--dark",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-questionroulette--dark-1366.jpg",
+        "sha256": "7805f2a571ef37e3ff6a64e2894a2b1b614aae54e3bcad5f8d62704df665eb96"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-questionroulette--dark-1366.jpg",
+        "sha256": "7805f2a571ef37e3ff6a64e2894a2b1b614aae54e3bcad5f8d62704df665eb96"
+      }
+    },
+    {
+      "story": "exercise-questionroulette--dark",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-questionroulette--dark-390.jpg",
+        "sha256": "f59cd11c14ce57be46d5076e9b65287f5259d6734d6bbacae3d81af84215dd20"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-questionroulette--dark-390.jpg",
+        "sha256": "f59cd11c14ce57be46d5076e9b65287f5259d6734d6bbacae3d81af84215dd20"
+      }
+    },
+    {
+      "story": "exercise-questionroulette--disabled",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-questionroulette--disabled-1366.jpg",
+        "sha256": "faa9798ad80481c2f58e0ddb4ffae4a6251d64acdc4f367d945c5009231ecde9"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-questionroulette--disabled-1366.jpg",
+        "sha256": "faa9798ad80481c2f58e0ddb4ffae4a6251d64acdc4f367d945c5009231ecde9"
+      }
+    },
+    {
+      "story": "exercise-questionroulette--disabled",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-questionroulette--disabled-390.jpg",
+        "sha256": "ae347db9fb79a29e2765a02b999cc6e853ea45665c0def7f7c067f252641ec17"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-questionroulette--disabled-390.jpg",
+        "sha256": "ae347db9fb79a29e2765a02b999cc6e853ea45665c0def7f7c067f252641ec17"
+      }
+    },
+    {
+      "story": "materials-a1-03--guided-gaps",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-a1-03--guided-gaps-1366.jpg",
+        "sha256": "1e94ddc33eb9a0540e26e1e3604e5417ee1bd45098d9cf7e208d924b7c63fdd1"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-a1-03--guided-gaps-1366.jpg",
+        "sha256": "2649511b0b5cbfe291596cf2dc1487ee61231e18b7278034e19b57619101a305"
+      }
+    },
+    {
+      "story": "materials-a1-03--guided-gaps",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-a1-03--guided-gaps-390.jpg",
+        "sha256": "ebe7268e417e9ab9fa7c042137a94f03d50db4f43edf04d9856b3aa4174cbe82"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-a1-03--guided-gaps-390.jpg",
+        "sha256": "6f28c29c16692eb0f9a71e19013c7aa4544fb8efe104f71e354076c6e1b97a5b"
+      }
+    },
+    {
+      "story": "exercise-ux-lab--named-guided-conversation",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-ux-lab--named-guided-conversation-1366.jpg",
+        "sha256": "b957eb8fad70048f764e512ed8cdb5f4db86240896723f13b5afb84a60c460cf"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-ux-lab--named-guided-conversation-1366.jpg",
+        "sha256": "2e486272e975bc28cb20227222c307f50d7b4a6e05a624e34d59467580ce7f8d"
+      }
+    },
+    {
+      "story": "exercise-ux-lab--named-guided-conversation",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-ux-lab--named-guided-conversation-390.jpg",
+        "sha256": "07d17cea055dbb5e139ac7d5351cb0a0d95537799fd681d3d9ef6bb57496e0d7"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-ux-lab--named-guided-conversation-390.jpg",
+        "sha256": "2404509c7aeb1825f42d438d5f61317708f547fe3f342977195ac29baa84efae"
+      }
+    },
+    {
+      "story": "exercise-ux-lab--dark-components",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-ux-lab--dark-components-1366.jpg",
+        "sha256": "5b17215929eab043999a6d64d2019e3e0d41eeee6d430efa0030a65bfa86fafd"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-ux-lab--dark-components-1366.jpg",
+        "sha256": "8fd25363c844edcffbf6d5fabbbd1f9fe404f4f5773cae11b4e064cc8826d1c2"
+      }
+    },
+    {
+      "story": "exercise-ux-lab--dark-components",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-exercise-ux-lab--dark-components-390.jpg",
+        "sha256": "b5d1d1a66e76c3018b584d7babd528f95f4be672527718f584f27ec39d0d4c8f"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-exercise-ux-lab--dark-components-390.jpg",
+        "sha256": "2cfbebfe473ec1c13b6d04613ffd38b892e7abe541a6f3fe321cb990f438d942"
+      }
+    },
+    {
+      "story": "materials-a1-05--task-1",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-a1-05--task-1-1366.jpg",
+        "sha256": "9d4646cf747e43334e61ed30f196d1f3f0b2c9f8e6a6326375f4372d7260724f"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-a1-05--task-1-1366.jpg",
+        "sha256": "4b179dbe6e0438cf825edf481b81b186bf64a51cb0b35508246e263b1a703214"
+      }
+    },
+    {
+      "story": "materials-a1-05--task-1",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-a1-05--task-1-390.jpg",
+        "sha256": "f0b4c4698b9d936599bb26b5993db50bab3c82ee659812995d44aec885b47a52"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-a1-05--task-1-390.jpg",
+        "sha256": "964f8e75610f5deccc6486a6c82a5876c49ed09e63f54e3ebb5cbbb516b97c80"
+      }
+    },
+    {
+      "story": "materials-a1-05--task-2",
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-a1-05--task-2-1366.jpg",
+        "sha256": "d7334df2988388480a5411c62972cc8f4737933dddae81897eb7546f2b3d6c29"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-a1-05--task-2-1366.jpg",
+        "sha256": "2631634626769efc54dfe7411743e33805bf5579e6149ce7c417d3f00c5f50d5"
+      }
+    },
+    {
+      "story": "materials-a1-05--task-2",
+      "width": 390,
+      "height": 700,
+      "before": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/before-materials-a1-05--task-2-390.jpg",
+        "sha256": "7834ca3e6c6e178eff94b144ff6e173b1d4d8666e7dd50258a0897f7b396546f"
+      },
+      "after": {
+        "path": ".github/evidence/ui-ci-material-followup-20261203/after-materials-a1-05--task-2-390.jpg",
+        "sha256": "da7f1b845aef2618fc8b09b85dbe22bc99c4bd567fd48301906f899c77bd1b49"
+      }
+    }
+  ]
+}
