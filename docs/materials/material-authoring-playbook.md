@@ -46,12 +46,12 @@ A UI Library revisada tem prioridade sobre cópias antigas e protótipos do Clau
 | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Título, instrução e conteúdo com a mesma largura | `SlidePage`; uma coluna para um conteúdo, composição pareada para visual + conversa, grade maior apenas quando o conteúdo exigir                                                     |
 | Uma cena                                         | `SlidePage.width={{ mediaAspectRatio: largura / altura }}` + `SceneExplorer imageSizing="presentation"`; imagem inteira e cabeçalho com os mesmos limites                            |
-| Vocabulário de um mesmo ambiente                 | `SceneExplorer presentation="vocabulary"` com pontos descobríveis ou rótulos visíveis na cena. Exemplo e áudio no balão ancorado.                                              |
-| Balões                                           | `LearningDialogue` / `MaterialLearningDialogue` com intervalo curto entre balões, largura natural e estados de áudio, tradução e lacunas.                                                  |
+| Vocabulário de um mesmo ambiente                 | `SceneExplorer presentation="vocabulary"` com pontos descobríveis ou rótulos visíveis na cena. Exemplo e áudio no balão ancorado.                                                    |
+| Balões                                           | `LearningDialogue` / `MaterialLearningDialogue` com intervalo curto entre balões, largura natural e estados de áudio, tradução e lacunas.                                            |
 | Conversa ao lado de imagem, monitor ou board     | `SlidePage columnAlignment="stretch"` + `LearningDialogue.footerAction`; balões no topo, lâmpada fora deles e centralizada no rodapé da coluna                                       |
-| Áudio recebido + resposta oral                   | `VoiceMessageExercise layout="side-by-side"` quando áudio e **Questions** precisarem ficar visíveis juntos, inclusive em telas estreitas                                                           |
+| Áudio recebido + resposta oral                   | `VoiceMessageExercise layout="side-by-side"` quando áudio e **Questions** precisarem ficar visíveis juntos, inclusive em telas estreitas                                             |
 | Computador                                       | `ExercisePanel variant="monitor"`; aplicação clara no fundo escuro, proporção legível e conteúdo sem cortes. `screenTextAlign` alinha o conteúdo interno sem mover a barra da janela |
-| Board                                            | `TaskBoard` dentro do laptop com dois ou três status lado a lado em telas estreitas, títulos curtos e avatar circular do responsável.                                                                         |
+| Board                                            | `TaskBoard` dentro do laptop com dois ou três status lado a lado em telas estreitas, títulos curtos e avatar circular do responsável.                                                |
 | Chamada guiada                                   | `InterviewSimulation` / `MeetingFrame` + `AudioSequenceControls`; legenda do participante e intenção silenciosa da aluna dentro do frame                                             |
 | Apresentação de uma tela                         | `MeetingFrame.sharedContent` e `sharedContentLabel`; apresentador identificado, aplicação legível e retratos na coluna lateral                                                       |
 | Dever e revisão na aula seguinte                 | `LessonHomeworkClosing` apresenta a galeria do portal ou a missão de imersão. A revisão usa a chave da aula anterior e `mode="review"`.                                              |
@@ -105,6 +105,8 @@ Para deveres do portal, planejar os IDs e os destinos antes da entrega. Escrever
 ## 7. Reutilizar e conferir a mídia certa
 
 Congelar texto exibido, texto exato de áudio, personagem e ID antes de gerar. Procurar reuso por texto, provider, voz e arquivo válido. Preservar gravações boas; não regenerar para ajustar pontuação, layout ou quantidade de páginas. Nova geração registra parâmetros reais e proveniência; montagens registram suas fontes, sem request-id fictício.
+
+Quando houver português falado, marque a palavra ou frase conforme a [regra de idiomas de voz](audio-review.md#português-falado-nos-materiais). Defina a voz e o modelo a partir das verificações de idioma da ElevenLabs e confirme a frase inteira por escuta antes de reaproveitar a gravação.
 
 No clique do vocabulário, tocar palavra e exemplo com espaço natural. Manter um único playback por atividade, destaque na fala certa, interrupção ao sair e erro útil. Para um defeito repetido de pronúncia, comparar o arquivo servido e o binding com a fonte; investigar o trecho antes de gerar a mesma sequência outra vez. Hash comprova identidade, não qualidade perceptiva; não declarar pronúncia ou recorte perfeitos sem a revisão correspondente.
 

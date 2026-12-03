@@ -36,7 +36,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Require recorded listening for changed material audio
+      - name: Verify voice languages and recorded listening for changed material audio
         env:
           AUDIO_REVIEW_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
@@ -50,7 +50,7 @@ jobs:
 
       - name: Validate architecture and source contracts
         run: |
-          node --test scripts/publish-release.node-test.mjs scripts/check-material-audio-review.node-test.mjs
+          node --test scripts/publish-release.node-test.mjs scripts/check-material-audio-review.node-test.mjs scripts/check-material-voice-languages.node-test.mjs
           pnpm run test:build-transforms
           pnpm run test:styling-policy
           pnpm run test:styling-system

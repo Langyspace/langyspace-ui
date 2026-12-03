@@ -46,6 +46,8 @@ function fixture(t) {
       }),
     )
   }
+  write('docs/characters/elevenlabs-voices.json', '{"voices": {}}')
+  write('docs/materials/portuguese-audio-terms.json', '["Recife"]')
   write(audio, 'Original audio fixture')
   write(
     content,
