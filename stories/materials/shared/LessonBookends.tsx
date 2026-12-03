@@ -15,6 +15,17 @@ const covers = import.meta.glob('../*/assets/*cover*.{webp,png}', {
   query: '?url',
   import: 'default',
 }) as Record<string, string>
+const previewCovers = new Map([
+  [
+    'tema-frontend',
+    {
+      code: 'B1 Tech',
+      title: 'Tech · Frontend',
+      levels: ['B1'],
+      coverSource: 'stories/materials/Frontend/assets/catalog-cover40.webp',
+    },
+  ],
+])
 const goals: Readonly<Record<string, string>> = {
   ...Object.fromEntries(Object.values(courseGoals).map((x) => [x.key, x.goal])),
   'a1-01': 'Say who you are, where you’re from and how you feel',
@@ -41,7 +52,9 @@ export function LessonOpening({
   closing = false,
   children,
 }: LessonOpeningProps) {
-  const entry = catalog.find((item) => item.key === materialKey)
+  const entry =
+    catalog.find((item) => item.key === materialKey) ??
+    previewCovers.get(materialKey)
   if (!entry) throw new Error(`Missing lesson cover: ${materialKey}`)
   const src =
     covers['../' + entry.coverSource.replace('stories/materials/', '')]

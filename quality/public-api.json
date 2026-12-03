@@ -361,7 +361,7 @@
     "dist/components/InteractiveMaterial/SceneExplorer.d.ts": "2f34e596a80469240663c0cd536cd1f3dafc7446398854c0f15be53e55a4e67d",
     "dist/components/InteractiveMaterial/SceneExplorer.geometry.d.ts": "3fa21f5807dc6a837488c12862948a7562ec525bb49c9b625f802e17aa6639d6",
     "dist/components/InteractiveMaterial/SceneExplorer.styles.d.ts": "0212b74fd6fbcb9dbcb4693bf2ecd6fa44cd7a340f055204b527c66ed7d6a5dc",
-    "dist/components/InteractiveMaterial/SceneExplorer.types.d.ts": "000d0ce0d138a05e43aadf08f484db18303da4b95b28acf44dbad102ec2d9dd5",
+    "dist/components/InteractiveMaterial/SceneExplorer.types.d.ts": "3a88c143ac5ca16031f627e70b6a70c3c51aba30a8c7c10361cbce25dc7f4f22",
     "dist/components/InteractiveMaterial/SimulationIcon.d.ts": "9fa0327b2ad744b4e8b45b7e10c817053bd069efceaef9ab25d1aadfa7f86159",
     "dist/components/InteractiveMaterial/SimulationIcon.types.d.ts": "6a8da20fcf2a848dc4568443e69f92c6d6962772a637ebe924257233edf39d9c",
     "dist/components/InteractiveMaterial/VideoExercise.d.ts": "0b2fb92549138c9bb00bbb266c4c4abdf36e09f4e9a5826caf842f8a6f1ade7b",
@@ -482,7 +482,7 @@
     "dist/components/Quiz/QuizSessionHeader.styles.d.ts": "02bbb6e7eebaaeafa16621dd6302cfc51205fb2bc78051124e91f0cbb015175d",
     "dist/components/Quiz/QuizSessionHeader.types.d.ts": "11c604a2d151fd1e2c90dc0c9163ad87ae61dd61b680d7017ca7954307d2343b",
     "dist/components/Quiz/useFeedbackSounds.d.ts": "c29e95b9e8f1c04b7288f3d2b73f0508d3cac29361f07745440fdd1f809267b5",
-    "dist/components/Quiz/useFeedbackSounds.types.d.ts": "2feab792010b85002156793a9b384317a0b9e76301a17042c0417f114f0e3a80",
+    "dist/components/Quiz/useFeedbackSounds.types.d.ts": "20a87e366709f4030f0e8dcf1e1ba2c02b31ce33205d72e97d962e1b1c61d772",
     "dist/components/RadioButton/RadioButton.d.ts": "92aebb6957c866f993275b2974481eb566fae7f6d514d53ad6074a7469cc0546",
     "dist/components/RadioButton/RadioButton.styles.d.ts": "8bafeebe4bad025a5797df4e2867ad2bb6e71cad506c560ead0a71e0284b7b21",
     "dist/components/RadioButton/RadioButton.types.d.ts": "bfe2a73778e36ad06d17840135a5f7d4f4a158dff260decbcffdc36e6ead41b4",
@@ -596,7 +596,7 @@
     "dist/components/VoiceMessage/VoiceMessageExercise.styles.d.ts": "a6f4381d80423694ac40556e693233c8b0a72590cf33e85c270c15a788c72e88",
     "dist/components/VoiceMessage/VoiceMessageExercise.types.d.ts": "cefeaab0dd56ae49d834041c20757993b508c027c6f2a8ec50a9e539ce466f8a",
     "dist/components/VoiceMessage/VoiceMessageRecording.d.ts": "c0a5c254c76a2d5b02865325c967f856692453413627ec087a6ab597766094a6",
-    "dist/components/VoiceMessage/VoiceMessageRecording.types.d.ts": "2a1af1b2a0d93b9f0e85f5ec1aff71e631623dd060136e03f3bfd76d78c5047d",
+    "dist/components/VoiceMessage/VoiceMessageRecording.types.d.ts": "822f5aed36e05507952da5ba19a2e89927b914ddce83aced6aeb21fd178d2456",
     "dist/components/VoiceMessage/useVoiceMessageAudio.d.ts": "935a54427e41428afe55098d9be72321dceeec81df90e477b09d3ec9d17195cf",
     "dist/form.d.ts": "f83616606b8f6bb9a4f5ee84fbc7478acfcc1bb09bf357486242e023c9cf3bca",
     "dist/foundations/accessibility.d.ts": "5d31307744fec3c16fce2d14703b446b59e895d00e97faa7725fba421232daa1",
@@ -647,7 +647,7 @@
     "dist/internal/compactPracticeLayout.d.ts": "ad1f9e40743d38525292f357abb08932a2c97525a79a8740603ab94ddd661c08",
     "dist/internal/cssIdSelector.d.ts": "dfc960dc550cdfe92a3ec134a65d4d73e586751480e6fc1df78b2c06d09d5234",
     "dist/internal/feedbackSounds.d.ts": "7af9d368600cf7207d5af9f3ce6fc8114a9b39739b80d0c645917e32a6a6ec15",
-    "dist/internal/feedbackSounds.types.d.ts": "a654e9c427724869e6dfbc70fcfe6980e20e14cc51816faee7875cda7e872509",
+    "dist/internal/feedbackSounds.types.d.ts": "c725f9a30664f18bb43b07d9f352e9311f9bff64ed2fa62e95581f0592f16b82",
     "dist/internal/flashcardWordLayout.d.ts": "6d59e959ac70fa9e872465a68ec46f262005c02984f8cd6f6c420aae2f6d403f",
     "dist/internal/focus.d.ts": "0513b12fe3c9e971f6fd2304a8c03c7e5b5e779801b65f6f117ea73d63100d93",
     "dist/internal/loadYouTubeApi.d.ts": "8018ff8df619129e70923ed1453be29a9e2ce205f5fe18a62e0af67ac53a1639",
@@ -669,7 +669,7 @@
     "dist/internal/usePreparedAudio.d.ts": "fc563777fef51a2229585040dbc1306624a792a899ea9e52babc8fa04651e25f",
     "dist/internal/useRecordedAudio.d.ts": "c5ab359429b61db100f0cc7432efcc3cdda6f6e1627da984d8b5eff95526ca9b",
     "dist/internal/useRecordedAudio.types.d.ts": "560deae41d74162b2f03467b4543b35857af935ee7314981e7fbc11cd4956713",
-    "dist/internal/youtubeApi.types.d.ts": "4ac04253aafa41fc4c3ed8e655675400d394bfdcaa02d5be55c923cd84d88ad9"
+    "dist/internal/youtubeApi.types.d.ts": "81b935bd57d1449b6b6c339c283097e164d585c5224a5354164bd1897324abe3"
   },
   "entrypoint": {
     "types": [

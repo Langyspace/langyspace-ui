@@ -59,20 +59,14 @@ export interface SceneExplorerProps extends Omit<
   }>
 }
 
-export interface SceneImageGeometry {
-  left: number
-  top: number
-  width: number
-  height: number
+export interface SceneImageGeometry extends SceneTargetRect {
   frameWidth: number
   frameHeight: number
 }
-export interface SceneTargetRect {
-  left: number
-  top: number
-  width: number
-  height: number
-}
+export type SceneTargetRect = Pick<
+  DOMRectReadOnly,
+  'left' | 'top' | 'width' | 'height'
+>
 export interface SceneCalloutLayout {
   left: number
   top: number
