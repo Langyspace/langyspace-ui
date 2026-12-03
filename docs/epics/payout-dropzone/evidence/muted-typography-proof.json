@@ -1,0 +1,67 @@
+{
+  "scope": "Prompt typography only. Real compiled candidate UI with synthetic boundary services; no production payment. Prior unchanged interaction/error/drag evidence reused.",
+  "cases": [
+    {
+      "width": 390,
+      "styles": {
+        "color": "rgb(107, 107, 107)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "background": "rgb(251, 251, 250)"
+      },
+      "contrast": 5.15,
+      "keyboardFocus": true,
+      "clickAndSubmit": true,
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": [
+          {
+            "amountCents": 5000,
+            "invoiceFile": {
+              "name": "nota-exemplo.xml",
+              "size": 50,
+              "contentType": "application/xml",
+              "storagePath": "teacherPayoutInvoices/teacher_preview/teacher_payout_preview_1/invoice.xml"
+            },
+            "requestId": "teacher_payout_preview_1"
+          }
+        ]
+      },
+      "errors": [],
+      "noHorizontalOverflow": true
+    },
+    {
+      "width": 1440,
+      "styles": {
+        "color": "rgb(107, 107, 107)",
+        "fontSize": "12px",
+        "fontWeight": "400",
+        "background": "rgb(251, 251, 250)"
+      },
+      "contrast": 5.15,
+      "keyboardFocus": true,
+      "clickAndSubmit": true,
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": [
+          {
+            "amountCents": 5000,
+            "invoiceFile": {
+              "name": "nota-exemplo.xml",
+              "size": 50,
+              "contentType": "application/xml",
+              "storagePath": "teacherPayoutInvoices/teacher_preview/teacher_payout_preview_1/invoice.xml"
+            },
+            "requestId": "teacher_payout_preview_1"
+          }
+        ]
+      },
+      "errors": [],
+      "noHorizontalOverflow": true
+    }
+  ]
+}

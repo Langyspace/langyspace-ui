@@ -101,8 +101,13 @@ export const Title = styled.span<{ $selected: boolean }>`
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: ${({ $selected }) => ($selected ? 'nowrap' : 'normal')};
-  color: ${(p) => resolveTheme(p).semantic?.foreground.default ?? theme.semantic.foreground.default};
-  font-size: ${theme.typography.fontSize.sm};
-  font-weight: ${theme.typography.fontWeight.medium};
+  color: ${(p) =>
+    p.$selected
+      ? (resolveTheme(p).semantic?.foreground.default ??
+        theme.semantic.foreground.default)
+      : (resolveTheme(p).semantic?.foreground.muted ??
+        theme.semantic.foreground.muted)};
+  font-size: ${({ $selected }) => ($selected ? theme.typography.fontSize.sm : theme.typography.fontSize.xs)};
+  font-weight: ${({ $selected }) => ($selected ? theme.typography.fontWeight.medium : theme.typography.fontWeight.regular)};
   line-height: ${theme.typography.lineHeight.relaxed};
 `
