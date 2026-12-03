@@ -18,8 +18,17 @@
       },
       "voice": {
         "voiceId": "cgSgspJ2msm6clMCkdW9",
-        "source": "stories/materials/A103/audio-provenance.json",
+        "source": "stories/materials/A101/audio-provenance.json",
         "provider": "elevenlabs"
+      },
+      "voicesByMaterial": {
+        "a1-03": {
+          "voiceId": "RGymW84CSmfVugnA5tvA",
+          "provider": "elevenlabs",
+          "modelId": "eleven_multilingual_v2",
+          "audioLocales": ["en-US", "pt-BR"],
+          "source": "stories/materials/A103/audio-provenance.json"
+        }
       },
       "conversationStyle": "Warm, curious and encouraging; invites personal examples",
       "styleStatus": "editorial writing direction, not a historical biography",

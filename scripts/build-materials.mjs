@@ -44,6 +44,9 @@ const dirty = git(
   'scripts/project-student-materials.mjs',
   'scripts/check-material-audio-review.mjs',
   'docs/materials/audio-reviews',
+  'scripts/check-material-voice-languages.mjs',
+  'docs/characters/elevenlabs-voices.json',
+  'docs/materials/portuguese-audio-terms.json',
 )
 if (dirty && !preview) throw new Error('materials_source_must_be_committed')
 if (!preview) assertMaterialAudioReview(root)

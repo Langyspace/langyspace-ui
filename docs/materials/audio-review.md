@@ -6,6 +6,16 @@ Cada gravação nova, substituída ou associada a outro conteúdo passa por esta
 2. **Escutar no material.** Uma pessoa registra a escuta do arquivo final e confirma que o botão da página certa toca a gravação no primeiro clique e na repetição. Escutar palavras e exemplos juntos e diálogos ou sequências em ordem, com volume suficiente para uso em aula. Se o problema foi observado em outro navegador, repetir lá.
 3. **Vincular o registro à revisão.** Gerar os alvos a partir do commit que contém o candidato, registrar quem escutou, a data e as páginas testadas. Comitar o registro junto à entrega. Mudanças de arquivo ou de vínculo geram outro hash, que precisa corresponder ao que foi escutado.
 
+## Português falado nos materiais
+
+Antes de escolher a voz, indique as palavras faladas em português. Cadastre nomes e termos recorrentes em [portuguese-audio-terms.json](portuguese-audio-terms.json). Para uma fala com português que o glossário ainda não cobre, registre `audioLocales: ["en", "pt-BR"]` nos dados ou na proveniência da gravação antes de gerar. Para uma gravação inteira em português brasileiro, use `audioLocales: ["pt-BR"]`. A indicação descreve o áudio e preserva o texto exibido para a aluna.
+
+Escolha uma combinação de voz e modelo que tenha, na ElevenLabs, verificação para cada idioma declarado. O export e a CI conferem essa combinação nas gravações e nos vínculos novos ou alterados. Um termo do glossário em uma fala presume inglês e pt-BR quando a autora ainda não declarou os idiomas. A confirmação vem dos registros `verified_languages` do modelo exato. Antes de gerar, consulte o cadastro com `node scripts/check-material-voice-languages.mjs <voice-id> <model-id> en pt-BR`, ajustando a lista de idiomas à fala.
+
+Salve nome, categoria, idioma e sotaque declarados, data da consulta e idiomas verificados por modelo no [cadastro da ElevenLabs](../characters/elevenlabs-voices.json). Atualize o cadastro ao adotar ou trocar uma voz com `node scripts/refresh-material-voice-metadata.mjs`, usando a variável `ELEVENLABS_API_KEY` no processo. A regra se aplica à produção futura e às novas associações. Em um catálogo existente, revise gravações legadas quando forem substituídas ou reutilizadas em outro contexto.
+
+Escute a frase inteira no ritmo da aula e confirme a continuidade da personagem. Se for preciso trocar a voz, aplique a nova voz em todas as falas da personagem na aula e nas práticas que as reutilizam. Registre a escuta do lote no fluxo abaixo.
+
 ## Registro versionado
 
 Liste os alvos ainda na branch, depois de comitar o candidato:

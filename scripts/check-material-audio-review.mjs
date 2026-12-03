@@ -3,6 +3,10 @@ import { createHash } from 'node:crypto'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import ts from 'typescript'
+import {
+  assertMaterialVoiceLanguages,
+  materialVoiceLanguageBaseline,
+} from './check-material-voice-languages.mjs'
 
 // Material audio already shipped when the review requirement was introduced.
 export const materialAudioReviewBaseline =
@@ -246,6 +250,11 @@ export function assertMaterialAudioReview(
   head = 'HEAD',
 ) {
   const targets = materialAudioReviewTargets(root, base, head)
+  assertMaterialVoiceLanguages(
+    root,
+    base === materialAudioReviewBaseline ? materialVoiceLanguageBaseline : base,
+    head,
+  )
   const reviewed = reviewedTargets(root, head)
   const missing = targets.filter(
     ({ kind, path, sha256 }) =>
