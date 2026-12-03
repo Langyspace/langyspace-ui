@@ -212,7 +212,7 @@ it('keeps the decoded base image and bounds motion to masked regions at native p
         imageMotion: {
           ...main.imageMotion,
           regions: [
-            { ...main.imageMotion.regions[0], imageUrl: '/mouth-b.webp' },
+            { ...main.imageMotion.regions[0]!, imageUrl: '/mouth-b.webp' },
           ],
         },
       }}

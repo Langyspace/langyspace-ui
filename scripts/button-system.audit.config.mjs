@@ -22,6 +22,20 @@ export default defineAuditConfig({
   ],
   allowedDomainMotion: [
     {
+      owner: 'Motion foundations',
+      path: 'src/foundations/motion/reveal.ts',
+      reason:
+        'Shared finite opacity and transform for user-triggered reveals. Reduced motion disables both and the content keeps its reserved space.',
+      expiresAt: '2027-04-15',
+    },
+    {
+      owner: 'Exercise presentation',
+      path: 'src/components/Exercise/QuestionRoulette.styles.ts',
+      reason:
+        'Finite entrance for the selected prompt, disabled with reduced motion. The wheel action retains its own timing.',
+      expiresAt: '2027-04-15',
+    },
+    {
       owner: 'Flashcard pronunciation presentation',
       path: 'src/components/Flashcard/FlashcardAudioButton.styles.ts',
       reason:

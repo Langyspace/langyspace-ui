@@ -42,6 +42,7 @@ import {
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { ThemeProvider } from 'styled-components'
 import { createTheme } from '../../../src/foundations/theme/createTheme'
+import { materialDarkTheme } from '../../../src/foundations/theme/materialDarkTheme'
 import { CallSimulation } from '../../../src/components/InteractiveMaterial/CallSimulation'
 import { InterviewSimulation } from '../../../src/components/InteractiveMaterial/InterviewSimulation'
 import { AudioSequenceControls } from '../../../src/components/InteractiveMaterial/AudioSequenceControls'
@@ -228,6 +229,7 @@ export const DarkComponents: Story = {
       <ThemeProvider
         theme={createTheme({
           colors: { text: { primary: '#F7F7F7', muted: '#B8B8B8' } },
+          semantic: materialDarkTheme.semantic,
           slides: {
             canvas: '#121212',
             surface: '#1F1F1F',

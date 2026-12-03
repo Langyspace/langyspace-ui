@@ -5,6 +5,7 @@ import type { ReviewedPage } from '../../../stories/materials/shared/ReviewedLes
 import { CourseActivity } from '../../../stories/materials/Course/CourseActivity'
 import { PromptExercise } from '../../../stories/materials/shared/LessonExercises'
 import { MaterialTheme } from '../../../stories/materials/shared/MaterialTheme'
+import { A101Lesson } from '../../../stories/materials/A101/A101Lesson'
 import source from '../../../stories/materials/A101/A101.review.json'
 import { createBrowserStorage } from '../../helpers/browserStorage'
 
@@ -25,13 +26,36 @@ beforeEach(() => {
   )
   vi.stubGlobal(
     'matchMedia',
-    vi.fn(() => ({ matches: true })),
+    vi.fn(() => ({
+      matches: false,
+      addEventListener: vi.fn(),
+      removeEventListener: vi.fn(),
+    })),
   )
 })
 afterEach(() => {
   vi.unstubAllGlobals()
   storage.dispose()
 })
+
+function showSlide(container: HTMLElement, id: string) {
+  const viewport = container.querySelector('[data-slide-viewport]')
+  const slide = viewport?.querySelector<HTMLElement>(`[data-slide-id="${id}"]`)
+  if (!viewport || !slide) throw new Error(`Missing lesson slide ${id}`)
+  const pages = Array.from(viewport.children)
+  const current = pages.indexOf(slide)
+  vi.spyOn(viewport, 'getBoundingClientRect').mockReturnValue(
+    new DOMRect(0, 0, 800, 600),
+  )
+  for (const [index, page] of pages.entries()) {
+    vi.spyOn(page, 'getBoundingClientRect').mockReturnValue(
+      new DOMRect(0, (index - current) * 600, 800, 600),
+    )
+  }
+  fireEvent.scroll(viewport)
+  expect(slide).toHaveAttribute('data-current', 'true')
+  return within(slide)
+}
 
 describe('authored material question purpose', () => {
   it('keeps comprehension as a numbered answer disclosure beside the recorded conversation', () => {
@@ -45,9 +69,7 @@ describe('authored material question purpose', () => {
         initialPageId="s6"
       />,
     )
-    const slide = within(
-      container.querySelector('[data-slide-id="s6"]') as HTMLElement,
-    )
+    const slide = showSlide(container, 's6')
     const question = slide.getByRole('button', {
       name: page.kind === 'dialogue' ? page.questions![0]!.prompt : '',
     })
@@ -64,24 +86,17 @@ describe('authored material question purpose', () => {
     fireEvent.click(question)
     expect(question).toHaveAttribute('aria-expanded', 'false')
   })
-  it('keeps the personal introduction as three teacher/learner pairs', () => {
-    const page = source.pages.find((x) => x.id === 's15') as ReviewedPage
-    const { container } = render(
-      <ReviewedLesson
-        code="A1.01"
-        title={source.title}
-        pages={[page]}
-        recordings={[]}
-        initialPageId="s15"
-      />,
-    )
-    const slide = within(
-      container.querySelector('[data-slide-id="s15"]') as HTMLElement,
-    )
-    expect(slide.getAllByText('You')).toHaveLength(3)
-    expect(slide.getByText('What’s your name?')).toBeVisible()
-    expect(slide.getByText('Where are you from?')).toBeVisible()
+  it('keeps the personal introduction as open teacher/learner practice', () => {
+    const { container } = render(<A101Lesson initialPageId="s_personal111" />)
+    const slide = showSlide(container, 's_personal111')
+    expect(slide.getByText(/Nice to meet you/)).toBeVisible()
+    expect(slide.getByText(/Where are you from\?/)).toBeVisible()
     expect(slide.getByText('How are you today?')).toBeVisible()
+    for (const field of ['Greeting', 'First feeling', 'Country']) {
+      expect(
+        slide.getByRole('textbox', { name: `You: ${field}` }),
+      ).toBeVisible()
+    }
   })
   it('keeps one question open as hints and answers are revealed', () => {
     render(
@@ -146,17 +161,16 @@ describe('authored material question purpose', () => {
       </MaterialTheme>,
     )
     expect(screen.getByText('Answer using your travel card')).toBeVisible()
-    expect(
-      screen.queryByRole('button', {
-        name: 'Where are you staying, and for how long?',
-      }),
-    ).not.toBeInTheDocument()
     expect(screen.queryByText('One possible response')).not.toBeInTheDocument()
-    fireEvent.click(
-      screen.getByRole('button', {
-        name: 'Show hint: Where are you staying, and for how long?',
-      }),
-    )
-    expect(screen.getByText('I’m staying at … for … days')).toBeVisible()
+    const prompt = screen.getByRole('button', {
+      name: 'Where are you staying, and for how long?',
+    })
+    fireEvent.click(prompt)
+    expect(prompt).toHaveAttribute('aria-expanded', 'true')
+    const hints = screen.getAllByText('I’m staying at … for … days')
+    expect(
+      hints.filter((hint) => !hint.closest('[aria-hidden="true"]')),
+    ).toHaveLength(1)
+    expect(screen.queryByText('One possible response')).not.toBeInTheDocument()
   })
 })

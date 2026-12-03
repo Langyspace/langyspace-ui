@@ -1,4 +1,4 @@
-import type { FeedbackSoundOutcome } from '../components/Quiz/useFeedbackSounds.types'
+export type FeedbackSoundOutcome = 'correct' | 'wrong'
 
 export type FeedbackSoundKind =
   FeedbackSoundOutcome | 'hint' | 'question' | 'roulette'

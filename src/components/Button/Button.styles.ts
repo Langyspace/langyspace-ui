@@ -1,12 +1,12 @@
 import { css, styled } from 'styled-components'
-import { actionRecipe } from '../../foundations/actions/recipe'
+import {
+  actionButtonStates,
+  actionRecipe,
+} from '../../foundations/actions/recipe'
 import { Pressable } from '../Pressable'
 import type { ActionRecipeStyleProps } from '../../foundations/actions/types'
 import type { ButtonTextVariant } from './Button.types'
-import {
-  resolveButtonsTheme,
-  resolveTheme,
-} from '../../foundations/theme/resolveTheme'
+import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { theme as defaultTheme } from '../../foundations/theme/theme'
 import type { ExecutionContext } from 'styled-components'
 
@@ -69,21 +69,9 @@ const textRecipe = css<ButtonStyleProps>`
   }
 `
 
-const actionStates = css`
-  &:disabled {
-    opacity: ${(context) => resolveButtonsTheme(context).base.disabledOpacity};
-    cursor: default;
-  }
-
-  &[data-loading='true'] {
-    opacity: 1;
-    cursor: wait;
-  }
-`
-
 export const Button = styled(Pressable).withConfig({
   componentId: 'lsui-sc-button',
 })<ButtonStyleProps>`
   ${({ $textVariant }) => ($textVariant ? textRecipe : actionRecipe)}
-  ${({ $textVariant }) => !$textVariant && actionStates}
+  ${({ $textVariant }) => !$textVariant && actionButtonStates}
 `

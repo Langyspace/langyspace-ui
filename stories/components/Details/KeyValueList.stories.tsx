@@ -1,7 +1,6 @@
-import { ThemeProvider } from 'styled-components'
-import { materialDarkTheme } from '../../../src/foundations/theme/materialDarkTheme'
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { KeyValueList } from '../../../src/components/Details/KeyValueList'
+import { MaterialTheme } from '../../materials/shared/MaterialTheme'
 
 const meta = {
   title: 'Details/KeyValueList',
@@ -40,9 +39,9 @@ export const StackedDescription: Story = {
   },
   decorators: [
     (Story) => (
-      <ThemeProvider theme={materialDarkTheme}>
+      <MaterialTheme>
         <Story />
-      </ThemeProvider>
+      </MaterialTheme>
     ),
   ],
 }
@@ -58,9 +57,9 @@ export const CompactFacts: Story = {
   },
   decorators: [
     (Story) => (
-      <ThemeProvider theme={materialDarkTheme}>
+      <MaterialTheme>
         <Story />
-      </ThemeProvider>
+      </MaterialTheme>
     ),
   ],
 }
@@ -78,9 +77,9 @@ export const MaterialContact: Story = {
   },
   decorators: [
     (Story) => (
-      <ThemeProvider theme={materialDarkTheme}>
+      <MaterialTheme>
         <Story />
-      </ThemeProvider>
+      </MaterialTheme>
     ),
   ],
 }

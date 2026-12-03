@@ -1,6 +1,6 @@
 import { lessonCanvas } from '../shared/storyViewport'
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { expect, userEvent } from 'storybook/test'
+import { expect, userEvent, waitFor } from 'storybook/test'
 import { TrialA1Lesson } from './TrialA1Lesson'
 const meta = {
   title: 'Materials/A1 Trial',
@@ -24,9 +24,9 @@ export const GreetingTranslation: Story = {
   play: async ({ canvasElement }) => {
     const c = await lessonCanvas(canvasElement, 's1')
     await userEvent.click(c.getByRole('button', { name: 'What’s your name?' }))
-    await expect(
-      c.getByText('Qual é o seu nome?', { exact: true }),
-    ).toBeVisible()
+    await waitFor(() =>
+      expect(c.getByText('Qual é o seu nome?', { exact: true })).toBeVisible(),
+    )
   },
 }
 export const PictureTalk: Story = {
@@ -34,7 +34,7 @@ export const PictureTalk: Story = {
   play: async ({ canvasElement }) => {
     const c = await lessonCanvas(canvasElement, 's2')
     await expect(
-      c.getByText('What can you name in the park?', { exact: true }),
+      c.getByRole('heading', { name: 'Name what you see' }),
     ).toBeVisible()
     await expect(c.queryByText('After exploring', { exact: true })).toBeNull()
     await userEvent.click(c.getByRole('button', { name: 'music' }))
@@ -48,11 +48,15 @@ export const Listening: Story = {
   tags: ['visual-review'],
   play: async ({ canvasElement }) => {
     const c = await lessonCanvas(canvasElement, 's5')
-    await expect(c.getByText('A message from Ana')).toBeVisible()
+    await expect(
+      c.getByRole('heading', { name: 'Listen and answer' }),
+    ).toBeVisible()
     await userEvent.click(
       c.getByRole('button', { name: 'What sport does Ana like?' }),
     )
-    await expect(c.getByText('Soccer', { exact: true })).toBeVisible()
+    await waitFor(() =>
+      expect(c.getByText('Ana likes soccer', { exact: true })).toBeVisible(),
+    )
   },
 }
 export const FreeConversation: Story = {
@@ -60,7 +64,9 @@ export const FreeConversation: Story = {
   tags: ['visual-review'],
   play: async ({ canvasElement }) => {
     const c = await lessonCanvas(canvasElement, 'free-conversation')
-    await expect(c.getByText('Free conversation')).toBeVisible()
+    await expect(
+      c.getByRole('heading', { name: 'Have a free conversation' }),
+    ).toBeVisible()
     await expect(
       c.getByRole('figure', { name: 'Your conversation with your teacher' }),
     ).toBeVisible()
@@ -77,9 +83,11 @@ export const GreetingHint: Story = {
     await userEvent.click(
       c.getByRole('button', { name: 'Show next tip (1/3)' }),
     )
-    await expect(
-      c.getByText('Diga seu primeiro nome', { exact: true }),
-    ).toBeVisible()
+    await waitFor(() =>
+      expect(
+        c.getByText('Diga seu primeiro nome', { exact: true }),
+      ).toBeVisible(),
+    )
   },
 }
 export const GreetingModel: Story = {
@@ -93,7 +101,9 @@ export const GreetingModel: Story = {
     await userEvent.click(
       c.getByRole('button', { name: 'Show next model (2/3)' }),
     )
-    await expect(c.getByText('I’m from …', { exact: true })).toBeVisible()
+    await waitFor(() =>
+      expect(c.getByText('I’m from …', { exact: true })).toBeVisible(),
+    )
   },
 }
 export const GreetingNarrow: Story = {
@@ -116,11 +126,13 @@ export const RehearseWithYourTeacher: Story = {
     await userEvent.click(
       c.getByRole('button', { name: 'Show next tip (1/3)' }),
     )
-    await expect(
-      c.getByText('Diga se gosta de música e pergunte de volta', {
-        exact: true,
-      }),
-    ).toBeVisible()
+    await waitFor(() =>
+      expect(
+        c.getByText('Diga se gosta de música e pergunte de volta', {
+          exact: true,
+        }),
+      ).toBeVisible(),
+    )
   },
 }
 export const StartANewConversation: Story = {
@@ -134,11 +146,13 @@ export const StartANewConversation: Story = {
     await userEvent.click(
       c.getByRole('button', { name: 'Show next tip (1/3)' }),
     )
-    await expect(
-      c.getByText('Escolha um assunto e use Do you like para perguntar', {
-        exact: true,
-      }),
-    ).toBeVisible()
+    await waitFor(() =>
+      expect(
+        c.getByText('Escolha um assunto e use Do you like para perguntar', {
+          exact: true,
+        }),
+      ).toBeVisible(),
+    )
   },
 }
 export const OpenConversationNarrow: Story = {

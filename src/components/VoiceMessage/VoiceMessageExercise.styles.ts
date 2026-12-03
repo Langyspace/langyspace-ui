@@ -1,12 +1,9 @@
-import { compactQuestionPanels } from '../Slide/CompactQuestionView.styles'
+import { compactQuestionPanels } from '../../foundations/layout/compactQuestionPanels'
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
-import { resolveTheme } from '../../foundations/theme/resolveTheme'
+import { resolveVoiceMessageTheme as recipe } from '../../foundations/theme/resolveVoiceMessageTheme'
 import { Pressable } from '../Pressable'
 import type { VoiceMessageExerciseProps } from './VoiceMessageExercise.types'
-
-const recipe = (props: Parameters<typeof resolveTheme>[0]) =>
-  resolveTheme(props).voiceMessage ?? theme.voiceMessage
 
 const DeviceControl = styled(Pressable)`
   display: inline-flex;
@@ -45,7 +42,7 @@ export const Layout = styled.div<{
   ${(p) =>
     p.$alignment === 'stretch' &&
     css`
-      > ${Phone} {
+      > [data-device-frame='message-phone'] {
         align-self: start;
       }
     `}
@@ -58,24 +55,27 @@ export const Layout = styled.div<{
             > ${Side} {
               container-type: inline-size;
             }
-            > ${Phone} {
-              ${StatusBar}, ${Conversation}, ${Bubble}, ${Composer}, ${MessagePlaceholder} {
+            > [data-device-frame='message-phone'] {
+              [data-phone-part='status'],
+              [data-phone-part='conversation'],
+              ${Bubble}, [data-phone-part='composer'],
+              [data-phone-part='placeholder'] {
                 padding-inline: ${theme.spacing[1]};
               }
-              ${StatusBar} {
+              [data-phone-part='status'] {
                 white-space: nowrap;
               }
               ${Bubble}, ${VideoPreview} {
                 width: 100%;
               }
-              ${Contact} {
+              [data-phone-part='contact'] {
                 padding: ${theme.spacing[1]};
               }
-              ${Conversation} {
+              [data-phone-part='conversation'] {
                 gap: ${theme.spacing[1]};
                 padding-block: ${theme.spacing[1]};
               }
-              ${Composer} {
+              [data-phone-part='composer'] {
                 gap: ${theme.spacing[1]};
                 padding-block: ${theme.spacing[1]} ${theme.spacing[3]};
               }
@@ -89,53 +89,6 @@ export const Layout = styled.div<{
   ${compactQuestionPanels}
 `
 
-export const Phone = styled.div`
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  margin-inline: auto;
-  box-shadow:
-    0 0 0 2px ${(p) => recipe(p).frameEdge},
-    ${theme.voiceMessage.phoneShadow};
-  border: ${theme.voiceMessage.frameWidth} solid ${(p) => recipe(p).frame};
-  border-radius: ${theme.voiceMessage.phoneRadius};
-  background: ${(p) => recipe(p).canvas};
-  overflow: hidden;
-  box-sizing: border-box;
-  min-height: 0;
-`
-
-export const Contact = styled.div`
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  gap: ${theme.spacing[2]};
-  padding: ${theme.voiceMessage.conversationInset};
-  background: ${(p) => recipe(p).surface};
-  color: ${(p) => recipe(p).foreground};
-  border-bottom: 1px solid ${(p) => recipe(p).border};
-`
-export const Conversation = styled.div`
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  align-items: flex-start;
-  min-height: 0;
-  gap: ${theme.voiceMessage.conversationInset};
-  padding: ${theme.spacing[2]} ${theme.voiceMessage.conversationInset};
-  overflow-y: auto;
-  overflow-x: hidden;
-  scrollbar-width: thin;
-  > * {
-    flex-shrink: 0;
-  }
-  overscroll-behavior: contain;
-  &:focus-visible {
-    outline: 2px solid ${(p) => recipe(p).accent};
-    outline-offset: -2px;
-  }
-`
 export const Bubble = styled.div`
   width: 86%;
   max-width: 100%;
@@ -390,60 +343,6 @@ export const Choice = styled(DeviceControl)<{
   max-width: 100%;
 `
 
-export const StatusBar = styled.div`
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  justify-content: space-between;
-  gap: ${theme.spacing[1]};
-  height: 2.125rem;
-  padding: 0 ${theme.spacing[2]};
-  background: ${(p) => recipe(p).surface};
-  color: ${(p) => recipe(p).foreground};
-  font-size: ${theme.typography.fontSize.xs};
-  font-weight: ${theme.typography.fontWeight.semibold};
-`
-export const Island = styled.span`
-  flex: 0 1 4.875rem;
-  height: 1.375rem;
-  border-radius: ${theme.radius.pill};
-  background: ${(p) => recipe(p).frame};
-`
-export const StatusIcons = styled.span`
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  gap: 2px;
-`
-export const Back = styled.span`
-  color: ${(p) => recipe(p).muted};
-`
-export const Composer = styled.div`
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
-  gap: ${theme.spacing[2]};
-  padding: ${theme.spacing[2]} ${theme.spacing[2]} ${theme.spacing[5]};
-`
-export const MessagePlaceholder = styled.span`
-  flex: 1;
-  min-width: 0;
-  border-radius: ${theme.radius.pill};
-  padding: ${theme.spacing[2]} ${theme.spacing[3]};
-  background: ${(p) => recipe(p).surface};
-  color: ${(p) => recipe(p).muted};
-  font-size: ${theme.typography.fontSize.xs};
-`
-export const Microphone = styled.span`
-  display: grid;
-  flex-shrink: 0;
-  place-items: center;
-  width: 2.375rem;
-  height: 2.375rem;
-  border-radius: ${theme.radius.circle};
-  color: ${(p) => recipe(p).onAccent};
-  background: ${(p) => recipe(p).composerAccent};
-`
 export const Reply = styled(DeviceControl)`
   flex-shrink: 0;
   width: ${theme.sizes.control.lg};
@@ -451,14 +350,4 @@ export const Reply = styled(DeviceControl)`
   padding: 0;
   background: ${(p) => recipe(p).composerAccent};
   color: ${(p) => recipe(p).onAccent};
-`
-export const HomeIndicator = styled.span`
-  position: absolute;
-  bottom: 6px;
-  left: 50%;
-  width: 6rem;
-  height: ${theme.spacing[1]};
-  transform: translateX(-50%);
-  border-radius: ${theme.radius.pill};
-  background: ${(p) => recipe(p).frame};
 `

@@ -1,15 +1,16 @@
 import { css, styled } from 'styled-components'
-import { actionRecipe } from '../../foundations/actions/recipe'
+import {
+  actionButtonStates,
+  actionRecipe,
+  iconActionSize,
+} from '../../foundations/actions/recipe'
 import { Pressable } from '../Pressable'
 import type {
   ActionRecipeStyleProps,
   ActionShape,
 } from '../../foundations/actions/types'
 import type { IconButtonVariant } from './IconButton.types'
-import {
-  resolveButtonsTheme,
-  resolveTheme,
-} from '../../foundations/theme/resolveTheme'
+import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import { theme as defaultTheme } from '../../foundations/theme/theme'
 
@@ -54,25 +55,9 @@ export const IconButton = styled(Pressable).withConfig({
   componentId: 'lsui-sc-icon-button',
 })<IconButtonStyleProps>`
   ${actionRecipe}
-  width: ${({ $size, ...context }) => resolveTheme(context).sizes?.control[$size] ?? defaultTheme.sizes.control[$size]};
-  height: ${({ $size, ...context }) => resolveTheme(context).sizes?.control[$size] ?? defaultTheme.sizes.control[$size]};
-  min-height: ${({ $size, ...context }) => resolveTheme(context).sizes?.control[$size] ?? defaultTheme.sizes.control[$size]};
-  padding-top: 0;
-  padding-bottom: 0;
-  max-width: none;
-  flex-shrink: 0;
-  padding-right: 0;
-  padding-left: 0;
+  ${iconActionSize}
 
   ${({ $iconVariant }) => intentStyles[$iconVariant]}
 
-  &:disabled {
-    opacity: ${(context) => resolveButtonsTheme(context).base.disabledOpacity};
-    cursor: default;
-  }
-
-  &[data-loading='true'] {
-    opacity: 1;
-    cursor: wait;
-  }
+  ${actionButtonStates}
 `
