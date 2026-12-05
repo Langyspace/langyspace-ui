@@ -1,8 +1,10 @@
 import * as StoryLayout from './QuizOption.stories.styles'
 import type { Meta, StoryObj } from '@storybook/react-vite'
+import { expect, userEvent, within } from 'storybook/test'
 import { QuizOption } from '../../../src/components/Quiz/QuizOption'
 import { QuizFeedback } from '../../../src/components/Quiz/QuizFeedback'
 import { useState } from 'react'
+import type { QuizOptionState } from '../../../src/components/Quiz/QuizOption.types'
 import { Button } from '../../../src/components/Button/Button'
 import { useFeedbackSounds } from '../../../src/components/Quiz/useFeedbackSounds'
 
@@ -124,4 +126,44 @@ export const InlineAnswers: Story = {
       </QuizOption>
     </StoryLayout.InlineStates>
   ),
+}
+
+export const StableAnswerFeedback: Story = {
+  args: {
+    density: 'compact',
+    children:
+      'I would ask for a smaller change and review the test results first.',
+  },
+  render: function StableAnswerFeedback(args) {
+    const [state, setState] = useState<QuizOptionState>('default')
+    return (
+      <StoryLayout.WrappingAnswer>
+        <QuizOption
+          {...args}
+          state={state}
+          aria-pressed={state !== 'default'}
+          onClick={() => setState('wrong')}
+        />
+        <Button variant="secondary" onClick={() => setState('default')}>
+          Reset
+        </Button>
+      </StoryLayout.WrappingAnswer>
+    )
+  },
+  play: async ({ canvasElement }) => {
+    const canvas = within(canvasElement)
+    const text = canvas.getByText(
+      'I would ask for a smaller change and review the test results first.',
+    )
+    const answer = canvas.getByRole('button', { name: /I would ask/ })
+    const initial = [text.offsetWidth, answer.offsetHeight]
+    answer.focus()
+    await userEvent.keyboard('{Enter}')
+    await expect(answer).toHaveFocus()
+    await expect(answer).toHaveAttribute('aria-pressed', 'true')
+    await expect([text.offsetWidth, answer.offsetHeight]).toEqual(initial)
+    await userEvent.click(canvas.getByRole('button', { name: 'Reset' }))
+    await expect(answer).toHaveAttribute('aria-pressed', 'false')
+    await expect([text.offsetWidth, answer.offsetHeight]).toEqual(initial)
+  },
 }
