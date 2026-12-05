@@ -1,0 +1,167 @@
+{
+  "boundary": "Actual PayoutsPage and shared UI in Chromium; synthetic authenticated services, no production or payment calls.",
+  "cases": [
+    {
+      "width": 390,
+      "scenario": "ready",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": [
+          {
+            "amountCents": 5000,
+            "invoiceFile": {
+              "name": "nota-exemplo.xml",
+              "size": 50,
+              "contentType": "application/xml",
+              "storagePath": "teacherPayoutInvoices/teacher_preview/teacher_payout_preview_1/invoice.xml"
+            },
+            "requestId": "teacher_payout_preview_1"
+          }
+        ]
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nArraste a nota fiscal em PDF ou XML (até 10 MB) ou clique aqui para anexar.\nNota fiscal enviada para análise.\nEnviar para análise"
+    },
+    {
+      "width": 390,
+      "scenario": "reading",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nConferindo nota…\n\nEnviar para análise"
+    },
+    {
+      "width": 390,
+      "scenario": "invalid",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nNão conseguimos ler essa nota. Tente o XML ou outro PDF.\n\nEnviar para análise"
+    },
+    {
+      "width": 390,
+      "scenario": "network",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 2,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nValor identificado: R$ 50,00.\n\nEnviar para análise"
+    },
+    {
+      "width": 390,
+      "scenario": "above-balance",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nO valor da nota não pode passar o saldo disponível.\n\nEnviar para análise"
+    },
+    {
+      "width": 1440,
+      "scenario": "ready",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": [
+          {
+            "amountCents": 5000,
+            "invoiceFile": {
+              "name": "nota-exemplo.xml",
+              "size": 50,
+              "contentType": "application/xml",
+              "storagePath": "teacherPayoutInvoices/teacher_preview/teacher_payout_preview_1/invoice.xml"
+            },
+            "requestId": "teacher_payout_preview_1"
+          }
+        ]
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nArraste a nota fiscal em PDF ou XML (até 10 MB) ou clique aqui para anexar.\nNota fiscal enviada para análise.\nEnviar para análise"
+    },
+    {
+      "width": 1440,
+      "scenario": "reading",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nConferindo nota…\n\nEnviar para análise"
+    },
+    {
+      "width": 1440,
+      "scenario": "invalid",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nNão conseguimos ler essa nota. Tente o XML ou outro PDF.\n\nEnviar para análise"
+    },
+    {
+      "width": 1440,
+      "scenario": "network",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 2,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nValor identificado: R$ 50,00.\n\nEnviar para análise"
+    },
+    {
+      "width": 1440,
+      "scenario": "above-balance",
+      "errors": [],
+      "audit": {
+        "requestIds": 1,
+        "uploads": 1,
+        "previews": 1,
+        "submissions": []
+      },
+      "noHorizontalOverflow": true,
+      "amountInputPresent": 0,
+      "formText": "Enviar nota fiscal\n\nR$ 90,00 disponíveis para nova nota.\n\nArquivo da nota\nnota-exemplo.xml\n\nO valor da nota não pode passar o saldo disponível.\n\nEnviar para análise"
+    }
+  ]
+}
