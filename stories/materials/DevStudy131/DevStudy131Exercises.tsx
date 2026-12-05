@@ -12,6 +12,8 @@ import { characterPortrait } from '../shared/characterPortraits'
 import { LoginDemoScreen } from '../DevFirstDay/DevWork'
 import source from './DevStudy131.content.json'
 import atlas from './assets/vocabulary-atlas131.webp'
+import tutorial from './assets/dev-study-vocabulary-tutorial.webp'
+import documentation from './assets/dev-study-vocabulary-documentation.webp'
 import type {
   DevStudyOralPracticeProps,
   DevStudyRecordedProps,
@@ -70,6 +72,11 @@ export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
   )
 }
 
+const vocabularySceneImages: Readonly<Record<string, string>> = {
+  'dev-study131.0': tutorial,
+  'dev-study131.1': documentation,
+}
+
 export function DevStudyVocabulary({ speech }: DevStudyRecordedProps) {
   const [revealed, setRevealed] = useState<readonly string[]>([])
   const [initial, setInitial] = useState(false)
@@ -83,16 +90,19 @@ export function DevStudyVocabulary({ speech }: DevStudyRecordedProps) {
         imageAspectRatio={1}
         revealOnHover={false}
         revealVariant="tooltip"
-        items={source.vocabulary.map((item) => ({
-          id: item.audioId,
-          word: item.word,
-          translation: item.translation,
-          example: item.example,
-          initialHint: item.initialHint,
-          imageUrl: atlas,
-          imageRegion: item.imageRegion,
-          imageAlt: `A learning situation showing ${item.word}`,
-        }))}
+        items={source.vocabulary.map((item) => {
+          const scene = vocabularySceneImages[item.id]
+          return {
+            id: item.audioId,
+            word: item.word,
+            translation: item.translation,
+            example: item.example,
+            initialHint: item.initialHint,
+            imageUrl: scene ?? atlas,
+            imageRegion: scene ? undefined : item.imageRegion,
+            imageAlt: `A learning situation showing ${item.word}`,
+          }
+        })}
         revealedIds={revealed}
         showInitial={initial}
         controls={{
