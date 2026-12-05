@@ -150,8 +150,6 @@ function RouletteRound({
             <path d="M3 3h18L12 19z" />
           </S.Pointer>
           <S.Spin
-            variant="brand"
-            size="lg"
             disabled={disabled || !bank.length}
             aria-disabled={!!pending || undefined}
             onClick={draw}

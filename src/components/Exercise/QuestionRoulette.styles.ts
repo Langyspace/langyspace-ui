@@ -1,7 +1,13 @@
 import { keyframes, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme as recipe } from '../../foundations/theme/resolveSlideTheme'
-import { Button } from '../Button/Button'
+import { Pressable } from '../Pressable'
+import {
+  actionButtonStates,
+  actionRecipe,
+  fixedActionAttrs,
+} from '../../foundations/actions/recipe'
+import type { ActionRecipeStyleProps } from '../../foundations/actions/types'
 
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-question-roulette',
@@ -120,7 +126,11 @@ export const Pointer = styled.svg`
   transform: translate(-50%, -15%);
   fill: ${(p) => recipe(p).accent};
 `
-export const Spin = styled(Button)`
+export const Spin = styled(Pressable).attrs<ActionRecipeStyleProps>(
+  fixedActionAttrs('brand', 'lg'),
+)`
+  ${actionRecipe}
+  ${actionButtonStates}
   position: absolute;
   inset: calc(50% - ${theme.spacing[8]}) auto auto
     calc(50% - ${theme.spacing[8]});

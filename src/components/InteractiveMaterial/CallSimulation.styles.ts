@@ -1,10 +1,8 @@
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
-import { resolveTheme } from '../../foundations/theme/resolveTheme'
+import { resolveVoiceMessageTheme as device } from '../../foundations/theme/resolveVoiceMessageTheme'
 import * as Common from './Material.shared.styles'
 import { ConnectionSignal } from './ConnectionSignal'
-const device = (props: Parameters<typeof resolveTheme>[0]) =>
-  resolveTheme(props).voiceMessage ?? theme.voiceMessage
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-call-simulation',
 })<{ $compactSupport?: boolean }>`

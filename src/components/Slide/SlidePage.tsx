@@ -1,3 +1,5 @@
+import { Eyebrow } from './SlideSectionHeading.styles'
+import { SlideSectionHeading } from './SlideSectionHeading'
 import { CompactQuestionView } from './CompactQuestionView'
 import { useQuestionView } from './useQuestionView'
 import { SlideTitle } from './SlideTitle'
@@ -48,9 +50,7 @@ export function SlidePage({
         }
       >
         <Styled.Heading>
-          {eyebrow ? (
-            <Styled.Eyebrow $tone={tone}>{eyebrow}</Styled.Eyebrow>
-          ) : null}
+          {eyebrow ? <Eyebrow $tone={tone}>{eyebrow}</Eyebrow> : null}
           <Styled.Title>
             {titleAudio && typeof title === 'string' ? (
               <SlideTitle
@@ -110,13 +110,13 @@ export function SlidePage({
                 }
               >
                 {questionsTitle ? (
-                  <Styled.QuestionsTitle
+                  <SlideSectionHeading
                     data-section-label={
                       questionsTitle === 'Questions' ? true : undefined
                     }
                   >
                     {questionsTitle}
-                  </Styled.QuestionsTitle>
+                  </SlideSectionHeading>
                 ) : null}
                 {questions}
               </Styled.Questions>

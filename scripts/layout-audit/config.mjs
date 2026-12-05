@@ -4,9 +4,11 @@ export const auditConfig = {
   height: 1100,
   messageThreadWidths: [390, 900, 901, 1281, 2048],
   motions: ['normal', 'reduced'],
+  renderTimeoutMs: Number(process.env.LAYOUT_AUDIT_RENDER_TIMEOUT_MS ?? 30_000),
   screenshotWidths: new Set([390, 1281, 2048]),
   timeoutMs: Number(process.env.LAYOUT_AUDIT_TIMEOUT_MS ?? 300_000),
   tolerance: 2,
+  workers: process.env.CI === 'true' ? 2 : 1,
 }
 
 export function widthsForStory(tags) {

@@ -1,13 +1,32 @@
-import { styled } from 'styled-components'
+import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
-import { Button } from '../Button/Button'
-import { IconButton } from '../IconButton/IconButton'
-import { compactDialogue } from './CompactQuestionView.styles'
+import { Pressable } from '../Pressable'
+import {
+  actionButtonStates,
+  actionRecipe,
+  fixedActionAttrs,
+  iconActionSize,
+} from '../../foundations/actions/recipe'
+import type { ActionRecipeStyleProps } from '../../foundations/actions/types'
+import { compactDialogue } from '../../foundations/layout/compactQuestionPanels'
 
 const recipe = resolveSlideTheme
 
-export const HeaderIconButton = styled(IconButton)`
+const slideIconAction = css<ActionRecipeStyleProps>`
+  ${actionRecipe}
+  ${iconActionSize}
+  ${actionButtonStates}
+  > svg {
+    display: block;
+    flex: 0 0 auto;
+  }
+`
+
+export const HeaderIconButton = styled(Pressable).attrs<ActionRecipeStyleProps>(
+  fixedActionAttrs('tertiary', 'sm'),
+)`
+  ${slideIconAction}
   flex-shrink: 0;
   color: ${(p) => recipe(p).muted};
   background: transparent;
@@ -54,7 +73,10 @@ export const PageCount = styled.span`
   line-height: 1.25;
 `
 
-export const FirstPageButton = styled(IconButton)`
+export const FirstPageButton = styled(Pressable).attrs<ActionRecipeStyleProps>(
+  fixedActionAttrs('secondary', 'md'),
+)`
+  ${slideIconAction}
   pointer-events: auto;
   border: 1px solid ${(p) => recipe(p).border};
   background: ${(p) => recipe(p).surface};
@@ -114,7 +136,11 @@ export const Navigation = styled.nav`
   }
 `
 
-export const BackButton = styled(Button)`
+export const BackButton = styled(Pressable).attrs<ActionRecipeStyleProps>(
+  fixedActionAttrs('secondary', 'sm'),
+)`
+  ${actionRecipe}
+  ${actionButtonStates}
   flex-shrink: 0;
   white-space: nowrap;
   font-family: ${theme.typography.fontFamily.sans};
