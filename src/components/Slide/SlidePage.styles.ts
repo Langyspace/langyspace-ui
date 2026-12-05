@@ -64,7 +64,8 @@ export const Root = styled.div.withConfig({
     }
   }
   @container (max-width: ${theme.breakpoints.sm}) {
-    [data-slide-fit] &:has([data-question-view]) {
+    [data-slide-fit]
+      &:has([data-question-view]):not(:has([data-guided-conversation])) {
       justify-content: flex-start;
     }
     [data-slide-fit]
