@@ -37,6 +37,10 @@ export const Grammar1: Story = {
   args: { initialPageId: 's_grammar' },
   tags: ['visual-review'],
 }
+export const Grammar2: Story = {
+  args: { initialPageId: 's_grammar_compare' },
+  tags: ['visual-review'],
+}
 export const Task1: Story = {
   args: { initialPageId: 's_mission' },
   tags: ['visual-review'],

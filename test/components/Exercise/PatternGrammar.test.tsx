@@ -47,3 +47,33 @@ it('groups pattern and example without leaking a concealed answer or changing th
   expect(screen.getAllByRole('columnheader')).toHaveLength(3)
   expect(view.container.firstChild).not.toHaveAttribute('layout')
 })
+
+it('keeps the two comparison values in separate cells under their own headers', () => {
+  render(
+    <GrammarTable
+      title="Compare actions"
+      layout="comparison"
+      columns={{
+        subject: 'Use',
+        verb: 'Present Simple',
+        example: 'Present Continuous',
+      }}
+      rows={[
+        {
+          id: 'coffee',
+          subject: 'Coffee',
+          verb: 'I drink coffee every morning.',
+          example: 'I am drinking coffee now.',
+        },
+      ]}
+    />,
+  )
+  expect(
+    screen.getAllByRole('columnheader').map((header) => header.textContent),
+  ).toEqual(['Use', 'Present Simple', 'Present Continuous'])
+  expect(screen.getByRole('rowheader', { name: 'Coffee' })).toBeVisible()
+  expect(screen.getAllByRole('cell').map((cell) => cell.textContent)).toEqual([
+    'I drink coffee every morning.',
+    'I am drinking coffee now.',
+  ])
+})

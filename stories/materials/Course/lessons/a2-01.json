@@ -30,7 +30,7 @@
           "translation": "",
           "example": "I’m making coffee right now",
           "imageUrl": "a2-01-vocabulary173",
-          "imageAlt": "make coffee",
+          "imageAlt": "A woman pours hot water into a filter",
           "imageRegion": {
             "columns": 1536,
             "rows": 1024,
@@ -49,7 +49,7 @@
           "translation": "",
           "example": "They’re cooking lunch in the kitchen",
           "imageUrl": "a2-01-vocabulary173",
-          "imageAlt": "cook lunch",
+          "imageAlt": "A woman stirs vegetables in a pan",
           "imageRegion": {
             "columns": 1536,
             "rows": 1024,
@@ -68,7 +68,7 @@
           "translation": "",
           "example": "My sister is watching TV",
           "imageUrl": "a2-01-vocabulary173",
-          "imageAlt": "watch TV",
+          "imageAlt": "A woman sits on a sofa facing a screen",
           "imageRegion": {
             "columns": 1536,
             "rows": 1024,
@@ -87,7 +87,7 @@
           "translation": "",
           "example": "I’m listening to music at home",
           "imageUrl": "a2-01-vocabulary173",
-          "imageAlt": "listen to music",
+          "imageAlt": "A woman wears headphones with her eyes closed",
           "imageRegion": {
             "columns": 1536,
             "rows": 1024,
@@ -106,7 +106,7 @@
           "translation": "",
           "example": "She usually works from home on Fridays",
           "imageUrl": "a2-01-vocabulary173",
-          "imageAlt": "work from home",
+          "imageAlt": "A woman uses a laptop at her kitchen table",
           "imageRegion": {
             "columns": 1536,
             "rows": 1024,
@@ -125,7 +125,7 @@
           "translation": "",
           "example": "We’re going for a walk this afternoon",
           "imageUrl": "a2-01-vocabulary173",
-          "imageAlt": "go for a walk",
+          "imageAlt": "A woman follows a path through a park",
           "imageRegion": {
             "columns": 1536,
             "rows": 1024,
@@ -138,7 +138,8 @@
           "audioId": "A201-FS81.5",
           "audioText": "go for a walk. We’re going for a walk this afternoon."
         }
-      ]
+      ],
+      "examplePlacement": "below-image"
     },
     {
       "id": "s_dialogue1",
@@ -216,36 +217,94 @@
       "id": "s_grammar",
       "kind": "grammar",
       "eyebrow": "Grammar",
-      "title": "Compare present simple and present continuous",
-      "instruction": "Use present simple for a routine and present continuous for an activity happening now",
-      "minutes": 3,
-      "layout": "patterns",
+      "title": "Present Simple vs. Present Continuous",
+      "instruction": "Compare when to use each tense and how to form it",
+      "minutes": 2,
+      "layout": "comparison",
       "columns": {
-        "subject": "Meaning",
-        "verb": "Form",
-        "example": "Pattern and examples"
+        "subject": "Use and form",
+        "verb": "Present Simple",
+        "example": "Present Continuous"
       },
       "rows": [
         {
-          "id": "0",
-          "subject": "Routine",
-          "verb": "subject + base verb / verb-s",
-          "example": "I usually cook at home. She usually cooks at home"
+          "id": "when",
+          "subject": "When",
+          "verb": "Habits and routines",
+          "example": "Actions in progress or temporary situations"
         },
         {
-          "id": "1",
-          "subject": "Happening now",
-          "verb": "subject + am / is / are + verb-ing",
-          "example": "I’m cooking now. She’s making coffee"
+          "id": "first-person",
+          "subject": "I",
+          "verb": "base verb",
+          "example": "am + verb-ing"
         },
         {
-          "id": "2",
-          "subject": "Questions",
-          "verb": "Do / Does + subject + base? / Am / Is / Are + subject + -ing?",
-          "example": "Do you usually cook? Are you cooking now?"
+          "id": "third-person",
+          "subject": "He / She / It",
+          "verb": "verb + -s or -es",
+          "example": "is + verb-ing"
+        },
+        {
+          "id": "other-subjects",
+          "subject": "You / We / They",
+          "verb": "base verb",
+          "example": "are + verb-ing"
+        },
+        {
+          "id": "example",
+          "subject": "Example",
+          "verb": "She cooks at home every day.",
+          "example": "She is cooking at home now."
+        },
+        {
+          "id": "time-words",
+          "subject": "Time words",
+          "verb": "always, usually, every day",
+          "example": "now, right now, at the moment"
+        }
+      ]
+    },
+    {
+      "id": "s_grammar_compare",
+      "kind": "grammar",
+      "eyebrow": "Grammar",
+      "title": "See the difference",
+      "instruction": "Compare the same action in both tenses",
+      "minutes": 1,
+      "layout": "comparison",
+      "columns": {
+        "subject": "Examples",
+        "verb": "Present Simple",
+        "example": "Present Continuous"
+      },
+      "rows": [
+        {
+          "id": "coffee",
+          "subject": "Coffee",
+          "verb": "I drink coffee every morning.",
+          "example": "I am drinking coffee now."
+        },
+        {
+          "id": "work",
+          "subject": "Work",
+          "verb": "She usually works at the office.",
+          "example": "She is working from home today."
+        },
+        {
+          "id": "question",
+          "subject": "Question",
+          "verb": "Do you usually cook?",
+          "example": "Are you cooking now?"
+        },
+        {
+          "id": "negative",
+          "subject": "Negative",
+          "verb": "I don’t cook on Sundays.",
+          "example": "I’m not cooking now."
         }
       ],
-      "note": "Use don’t/doesn’t for routine negatives; use am not/isn’t/aren’t + -ing for actions now. Some verbs, such as know, normally use the simple form."
+      "note": "With do, does, don’t and doesn’t, use the base verb. In Present Continuous questions, put am, is or are before the subject. For negatives, add not after am, is or are. Verbs like know usually use the simple form."
     },
     {
       "id": "s_choice_office",

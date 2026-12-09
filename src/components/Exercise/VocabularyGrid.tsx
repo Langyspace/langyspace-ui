@@ -52,6 +52,8 @@ export function VocabularyGrid({
   const captionId = useId()
   const sharedExample =
     examplePlacement === 'footer' && interaction === 'reveal'
+  const belowImage =
+    examplePlacement === 'below-image' && interaction === 'reveal'
   const imageCards = layout === 'cards' && items.some((item) => item.imageUrl)
   const fitInSlide = interaction === 'reveal' && items.length <= 6
   const selectedExample = sharedExample
@@ -80,6 +82,7 @@ export function VocabularyGrid({
       <Styled.Vocabulary
         {...props}
         data-vocabulary-image-grid={imageCards || undefined}
+        data-vocabulary-below-image={(imageCards && belowImage) || undefined}
         data-slide-native-scroll={
           imageCards && !fitInSlide ? 'true' : undefined
         }
@@ -95,7 +98,9 @@ export function VocabularyGrid({
             Boolean(item.imageUrl) &&
             item.visual === undefined &&
             item.symbol === undefined
-          const balloonCaption = separateCaption && interaction === 'reveal'
+          const reservedCaption = separateCaption && interaction === 'reveal'
+          const fixedCaption = reservedCaption && belowImage
+          const balloonCaption = reservedCaption && !fixedCaption
           const Artwork = separateCaption ? Styled.Artwork : Fragment
           const artworkProps = separateCaption
             ? {
@@ -125,9 +130,11 @@ export function VocabularyGrid({
               (showAll ||
                 (activeId === undefined && revealedIds.includes(item.id)) ||
                 (showInitial && !revealed)))
-          const hideCaption = balloonCaption && !(showChip && revealed)
+          const hideCaption = reservedCaption && !(showChip && revealed)
           const hideHint = !showChip || revealed
-          const fullCaption = balloonCaption || revealed
+          const fullCaption = reservedCaption || revealed
+          const exampleId =
+            fixedCaption && item.example ? `${captionId}-${index}` : undefined
           const preview = () => {
             if (
               interaction === 'reveal' &&
@@ -152,11 +159,16 @@ export function VocabularyGrid({
               $imageAspectRatio={imageAspectRatio}
               key={item.id}
               data-vocabulary-balloon={balloonCaption || undefined}
+              data-vocabulary-caption-below={fixedCaption || undefined}
               data-selected-example={
                 selectedExample?.id === item.id || undefined
               }
               aria-describedby={
-                selectedExample?.id === item.id ? captionId : undefined
+                selectedExample?.id === item.id
+                  ? captionId
+                  : hideCaption
+                    ? undefined
+                    : exampleId
               }
               type={interaction === 'static' ? undefined : 'button'}
               aria-label={
@@ -280,7 +292,7 @@ export function VocabularyGrid({
                   </Styled.QuestionMark>
                 ) : null}
               </Artwork>
-              {balloonCaption || showChip ? (
+              {reservedCaption || showChip ? (
                 <Styled.WordLabel
                   $separateCaption={separateCaption}
                   $native={item.visual !== undefined}
@@ -294,14 +306,16 @@ export function VocabularyGrid({
                 >
                   <b>{fullCaption ? item.word : hint}</b>
                   {!sharedExample && fullCaption && item.example ? (
-                    <Styled.WordExample>{item.example}</Styled.WordExample>
+                    <Styled.WordExample id={exampleId}>
+                      {item.example}
+                    </Styled.WordExample>
                   ) : null}
                   {fullCaption && item.translation ? (
                     <small>{item.translation}</small>
                   ) : null}
                 </Styled.WordLabel>
               ) : null}
-              {balloonCaption ? (
+              {reservedCaption ? (
                 <Styled.WordLabel
                   $separateCaption
                   $revealed={false}
