@@ -9,6 +9,7 @@ export interface SectionHeaderProps extends Omit<
   'title'
 > {
   actions?: ReactNode
+  density?: 'compact' | 'comfortable'
   headingLevel?: SectionHeaderLevel
   meta?: ReactNode
   spacing?: SectionHeaderSpacing

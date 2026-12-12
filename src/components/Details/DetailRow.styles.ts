@@ -1,9 +1,9 @@
-import { styled } from 'styled-components'
+import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 
 export const Root = styled.div.withConfig({
   componentId: 'lsui-sc-detail-row',
-})`
+})<{ $compact: boolean }>`
   display: flex;
   min-width: 0;
   align-items: center;
@@ -11,17 +11,29 @@ export const Root = styled.div.withConfig({
   border: 1px solid ${theme.semantic.border.default};
   border-radius: 12px;
   padding: 11px 12px;
+  ${({ $compact }) =>
+    $compact &&
+    css`
+      gap: ${theme.spacing[2]};
+      border-width: 0 0 1px;
+      border-radius: 0;
+      padding: ${theme.spacing[1]} 0;
+
+      &:last-child {
+        border-bottom-width: 0;
+      }
+    `}
 `
 
-export const Icon = styled.span`
+export const Icon = styled.span<{ $compact: boolean }>`
   display: inline-flex;
-  width: 32px;
-  height: 32px;
+  width: ${({ $compact }) => ($compact ? theme.spacing[6] : theme.spacing[8])};
+  height: ${({ $compact }) => ($compact ? theme.spacing[6] : theme.spacing[8])};
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
   border-radius: 8px;
-  background: ${theme.colors.palette.neutral[100]};
+  background: ${({ $compact }) => ($compact ? 'transparent' : theme.colors.palette.neutral[100])};
   color: ${theme.colors.text.muted};
 `
 

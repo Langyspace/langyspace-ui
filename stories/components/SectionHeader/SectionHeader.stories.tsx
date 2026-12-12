@@ -10,6 +10,7 @@ const meta = {
   },
   argTypes: {
     actions: { control: false },
+    density: { control: 'inline-radio', options: ['comfortable', 'compact'] },
     headingLevel: { control: 'inline-radio', options: [2, 3, 4] },
     spacing: { control: 'inline-radio', options: ['default', 'flush'] },
   },
@@ -59,4 +60,14 @@ export const NarrowStress: Story = {
     meta: '12 informações operacionais disponíveis',
     title: 'Acompanhamento detalhado das relações de cobrança',
   },
+}
+
+export const CompactWithAction: Story = {
+  ...WithAction,
+  args: { ...WithAction.args, density: 'compact', spacing: 'flush' },
+}
+
+export const CompactNarrowStress: Story = {
+  ...NarrowStress,
+  args: { ...NarrowStress.args, density: 'compact', spacing: 'flush' },
 }
