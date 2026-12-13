@@ -1,3 +1,4 @@
+import type { PreviewPosition } from './ListRow.types'
 import { css, styled } from 'styled-components'
 import { Pressable } from '../Pressable'
 import type {
@@ -79,6 +80,174 @@ export const Root = styled.div.withConfig({
     --lsui-operational-list-action-gap: calc(
       ${theme.spacing[1]} + ${theme.spacing[1]} / 2
     );
+  }
+  &[data-variant='directory'] {
+    --lsui-operational-list-cell-x: clamp(0.625rem, 1.2vw, 1.25rem);
+    --lsui-operational-list-cell-y: ${theme.spacing[4]};
+    --lsui-operational-list-action-gap: ${theme.spacing[1]};
+
+    [data-ui-operational-list-surface] {
+      border: 0;
+      border-radius: 0;
+      overflow: visible;
+      background: transparent;
+    }
+    [data-ui-operational-list-row] {
+      border: 0;
+      border-bottom: 1px solid ${theme.colors.palette.neutral[300]};
+      background: transparent;
+      border-radius: 0;
+      box-shadow: none;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      [data-ui-operational-list-row] {
+        transition: background-color ${theme.transitions.duration.fast}
+          ${theme.transitions.easing.standard};
+      }
+    }
+    [data-ui-operational-list-row]:is(:hover, :focus-within) {
+      background: ${theme.semantic.background.muted};
+    }
+    [data-ui-operational-list-primary] {
+      border: 0;
+      button,
+      a {
+        align-self: flex-start;
+        max-width: 100%;
+        color: ${theme.semantic.foreground.default};
+        text-decoration: none;
+        text-align: start;
+      }
+      button:hover,
+      a:hover {
+        color: ${theme.semantic.foreground.brand};
+      }
+    }
+    [data-ui-operational-list-actions] {
+      border: 0;
+      button {
+        min-width: 2.5rem;
+        min-height: 2.5rem;
+      }
+      [data-action-placement='quick'] button:not(:hover, :focus-visible) {
+        background: transparent;
+        border-color: transparent;
+      }
+    }
+    [data-ui-operational-list-table] > thead {
+      background: ${theme.semantic.background.muted};
+      border: 0;
+      border-radius: ${theme.radius.control};
+    }
+    [data-ui-operational-list-table] > thead th {
+      font-weight: ${theme.typography.fontWeight.semibold};
+      color: ${theme.colors.palette.extended.stone600};
+      padding-block: ${theme.spacing[1]};
+      height: 2.75rem;
+      box-sizing: border-box;
+    }
+    [data-sortable] button {
+      padding-inline: 0;
+    }
+    [data-sortable] button:hover {
+      background: transparent;
+      color: ${theme.semantic.foreground.default};
+    }
+    @container (min-width:45rem) {
+      [data-ui-operational-list-table] {
+        display: table;
+        border-collapse: separate;
+      }
+      [data-ui-operational-list-table] > thead {
+        display: table-header-group;
+        position: static;
+        width: auto;
+        height: auto;
+        overflow: visible;
+        clip: auto;
+        margin: 0;
+      }
+      [data-ui-operational-list-table] > thead tr,
+      [data-ui-operational-list-row] {
+        display: table-row;
+      }
+      [data-ui-operational-list-table] > thead th {
+        display: table-cell;
+        position: static;
+        width: auto;
+        margin: 0;
+        overflow: visible;
+        clip: auto;
+        padding-inline: var(--lsui-operational-list-cell-x);
+        background: ${theme.semantic.background.muted};
+        &:first-child {
+          border-radius: ${theme.radius.control} 0 0 ${theme.radius.control};
+        }
+        &:last-child {
+          border-radius: 0 ${theme.radius.control} ${theme.radius.control} 0;
+        }
+      }
+      [data-ui-operational-list-table] > tbody {
+        display: table-row-group;
+      }
+      [data-ui-operational-list-row] > :is(td, th) {
+        display: table-cell;
+        border-bottom: 1px solid ${theme.colors.palette.neutral[300]};
+      }
+      [data-ui-operational-list-primary] {
+        width: 30%;
+        min-width: 12rem;
+      }
+      [data-ui-operational-list-cell] > span[aria-hidden] {
+        display: none;
+      }
+      [data-ui-operational-list-cell][data-align='end'] {
+        text-align: end;
+      }
+      [data-ui-operational-list-actions] {
+        width: 1%;
+        > div {
+          flex-wrap: nowrap;
+        }
+      }
+    }
+    @container (max-width:44.99rem) {
+      [data-ui-operational-list-table] > tbody {
+        gap: 0;
+      }
+      [data-ui-operational-list-row] {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        padding-block: ${theme.spacing[3]};
+      }
+      [data-ui-operational-list-primary] {
+        flex: 1 1 100%;
+        &:has(~ [data-ui-operational-list-actions][data-has-actions='true']) {
+          flex-basis: calc(100% - 3rem);
+        }
+        padding: 0;
+        button,
+        a {
+          min-block-size: 1.5rem;
+        }
+      }
+      [data-ui-operational-list-actions] {
+        order: 1;
+        padding: 0;
+        button {
+          min-width: 2.75rem;
+          min-height: 2.75rem;
+        }
+      }
+      [data-ui-operational-list-cell] {
+        order: 2;
+        padding: ${theme.spacing[2]} ${theme.spacing[2]} 0 0;
+        &:has(> div:empty) {
+          display: none;
+        }
+      }
+    }
   }
 `
 
@@ -300,6 +469,11 @@ export const PrimaryButton = styled(Pressable)`
 `
 
 export const PrimaryDescription = styled.span`
+  [data-variant='directory'] & {
+    font-variant-numeric: tabular-nums;
+    color: ${theme.semantic.foreground.muted};
+    font-weight: ${theme.typography.fontWeight.regular};
+  }
   min-width: 0;
   color: ${theme.colors.text.secondary};
   font-size: ${theme.typography.fontSize.xs};
@@ -318,6 +492,11 @@ export const PrimaryMeta = styled.span`
 `
 
 export const NavigationHint = styled.span`
+  @container (min-width:45rem) {
+    [data-variant='directory'] & {
+      display: none;
+    }
+  }
   display: none;
   flex: 0 0 auto;
   color: ${theme.colors.text.muted};
@@ -451,4 +630,42 @@ export const Footer = styled.div`
   width: 100%;
   min-width: 0;
   margin-top: ${theme.spacing[3]};
+`
+
+export const ActionsLabel = styled.span`
+  [data-ui-operational-list][data-variant='directory'] & {
+    ${visuallyHidden}
+  }
+`
+
+export const Preview = styled.div<{ $position: PreviewPosition }>`
+  box-sizing: border-box;
+  position: fixed;
+  z-index: ${theme.zIndex.tooltip};
+  @media (prefers-reduced-motion: no-preference) {
+    transition: opacity ${theme.transitions.duration.fast}
+      ${theme.transitions.easing.standard};
+    @starting-style {
+      opacity: 0;
+    }
+  }
+  width: max-content;
+  max-width: min(22rem, calc(100vw - 2rem));
+  left: clamp(
+    1rem,
+    ${({ $position }) => $position.left}px,
+    max(1rem, 100vw - 23rem)
+  );
+  ${({ $position }) => ($position.above ? 'bottom' : 'top')}: ${({ $position }) => $position.edge}px;
+  padding: ${theme.spacing[3]} ${theme.spacing[4]};
+  border: 1px solid ${theme.colors.palette.neutral[300]};
+  border-radius: ${theme.radius.control};
+  background: ${theme.semantic.background.surface};
+  box-shadow: ${theme.shadows.pop};
+  color: ${theme.semantic.foreground.default};
+  font-family: ${theme.typography.fontFamily.sans};
+  font-size: ${theme.typography.fontSize.sm};
+  font-weight: ${theme.typography.fontWeight.semibold};
+  line-height: ${theme.typography.lineHeight.normal};
+  overflow-wrap: anywhere;
 `

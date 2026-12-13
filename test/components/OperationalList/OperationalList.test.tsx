@@ -378,3 +378,38 @@ describe('OperationalList', () => {
     )
   })
 })
+
+it('reveals a directory identity by keyboard and dismisses it without stealing focus', async () => {
+  const user = userEvent.setup()
+  const open = vi.fn()
+  render(
+    <OperationalList
+      aria-label="Pessoas"
+      variant="directory"
+      columns={columns}
+      items={people}
+      getItemKey={(item) => item.id}
+      primaryColumn={{
+        label: 'Pessoa',
+        render: (person) => ({
+          title: person.name,
+          description: '(00) 90000-0000',
+          preview: person.name + ' Martins',
+          navigation: {
+            label: 'Abrir ' + person.name + ' Martins',
+            onNavigate: open,
+          },
+        }),
+      }}
+    />,
+  )
+  const trigger = screen.getByRole('button', { name: 'Abrir Ana Lima Martins' })
+  expect(screen.queryByRole('tooltip')).toBeNull()
+  await user.tab()
+  expect(screen.getByRole('tooltip').textContent).toBe('Ana Lima Martins')
+  await user.keyboard('{Escape}')
+  expect(screen.queryByRole('tooltip')).toBeNull()
+  expect(document.activeElement).toBe(trigger)
+  await user.keyboard('{Enter}')
+  expect(open).toHaveBeenCalledOnce()
+})

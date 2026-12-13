@@ -2,7 +2,8 @@ import type { ComponentPropsWithRef, ReactNode } from 'react'
 
 export type AvatarSize = 'xs' | 'sm' | 'md' | 'lg' | 'xl'
 
-export type AvatarTone = 'neutral' | 'brand' | 'inverse'
+export type AvatarTone =
+  'neutral' | 'brand' | 'inverse' | 'aqua' | 'rose' | 'sand' | 'sky' | 'stone'
 
 export interface AvatarProps extends Omit<
   ComponentPropsWithRef<'span'>,
