@@ -32,6 +32,29 @@ describe('SectionHeader', () => {
     ).toBeInTheDocument()
   })
 
+  it('reduces spacing for dense card headings while retaining the action', () => {
+    render(
+      <SectionHeader
+        actions={<Button size="sm">Editar dados</Button>}
+        density="compact"
+        headingLevel={3}
+        spacing="flush"
+        title="Dados do aluno"
+      />,
+    )
+
+    const title = screen.getByRole('heading', {
+      level: 3,
+      name: 'Dados do aluno',
+    })
+    expect(title.closest('.lsui-sc-section-header')).toHaveStyle({
+      alignItems: 'center',
+      marginBottom: '0.5rem',
+      marginTop: '0',
+    })
+    expect(screen.getByRole('button', { name: 'Editar dados' })).toBeVisible()
+  })
+
   it('defaults to a level-two heading without an empty aside', () => {
     render(<SectionHeader title="Agenda de hoje" />)
 

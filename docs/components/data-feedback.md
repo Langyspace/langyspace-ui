@@ -97,7 +97,7 @@ Cuidados: O produto formata o valor. Não unificar com DetailRow por flags para 
 
 Linha compacta de detalhe com ícone opcional, identificação, valor e ação independente.
 
-Contrato: label, value, icon, action e atributos/ref de div.
+Contrato: label, value, icon, action, density comfortable/compact e atributos/ref de div. O modo compact usa divisórias para agrupar linhas no mesmo card.
 
 Cuidados: Ícone é decorativo; botões/links em action têm seus próprios nomes e callbacks. O container não deve se tornar outro comando envolvendo a ação.
 
@@ -179,7 +179,7 @@ Cuidados: Candidato 2.0.0: onOpen/openLabel substituem role/tabIndex/onClick/onK
 
 Título de seção com nível semântico e regiões estáveis de metadados/ações.
 
-Contrato: title, headingLevel 2/3/4, meta, actions, spacing default/flush e attrs de div.
+Contrato: title, headingLevel 2/3/4, meta, actions, spacing default/flush, density comfortable/compact e attrs de div. O modo compact usa menos espaço em cabeçalhos dentro de cards.
 
 Cuidados: A grade quebra conforme o espaço; manter a ordem dos comandos e a hierarquia. Não substituir PageTitle h1 com mais uma flag.
 

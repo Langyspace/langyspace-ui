@@ -45,12 +45,14 @@ const textRecipe = css<ButtonStyleProps>`
         defaultTheme.typography.fontWeight.medium)
       : (resolveTheme(context).typography?.fontWeight.semibold ??
         defaultTheme.typography.fontWeight.semibold)};
-  text-decoration: ${({ $textVariant }) =>
-    $textVariant === 'text-subtle' ? 'none' : 'underline'};
-  text-underline-offset: 2px;
+  text-decoration: none;
 
-  &:hover:not(:disabled) {
-    color: ${(context) => resolveTheme(context).semantic?.foreground.brand ?? defaultTheme.semantic.foreground.brand};
+  &:is(:hover, :active):not(:disabled, :focus-visible) {
+    --inline-action-background: ${(context) =>
+      resolveTheme(context).semantic?.status.neutral.background ??
+      defaultTheme.semantic.status.neutral.background};
+    background: var(--inline-action-background);
+    box-shadow: 0 0 0 4px var(--inline-action-background);
   }
 
   &:focus-visible {

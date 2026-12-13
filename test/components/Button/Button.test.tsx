@@ -149,12 +149,12 @@ describe('Button', () => {
   })
 
   it.each([
-    ['text', 'rgb(10, 10, 10)', '600', 'underline'],
-    ['text-subtle', 'rgb(107, 107, 107)', '500', 'none'],
-    ['text-danger', 'rgb(198, 40, 40)', '600', 'underline'],
+    ['text', 'rgb(10, 10, 10)', '600'],
+    ['text-subtle', 'rgb(107, 107, 107)', '500'],
+    ['text-danger', 'rgb(198, 40, 40)', '600'],
   ] as const)(
-    'offers %s as a native inline action without boxed-button spacing',
-    (variant, color, fontWeight, textDecoration) => {
+    'offers %s as a native inline action without a decoration or boxed-button spacing',
+    (variant, color, fontWeight) => {
       render(<Button variant={variant}>Editar detalhes</Button>)
 
       const styles = getComputedStyle(
@@ -172,7 +172,7 @@ describe('Button', () => {
       }).toEqual({
         color,
         fontWeight,
-        textDecoration,
+        textDecoration: 'none',
         padding: '0px',
         borderWidth: '0px',
         borderRadius: '4px',

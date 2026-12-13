@@ -7,6 +7,7 @@ it('keeps a supplied action independently accessible', () => {
 
   render(
     <DetailRow
+      density="compact"
       label="Contato"
       value="Nome longo"
       action={<button onClick={action}>Editar</button>}
