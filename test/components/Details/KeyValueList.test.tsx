@@ -28,3 +28,16 @@ it('retains caller formatted values', () => {
 
   expect(screen.getByRole('link').textContent).toBe('123')
 })
+
+it('allows long inline values to move below a readable label and wrap opaque references', () => {
+  const code = 'registro_de_exemplo_0123456789_0123456789_0123456789'
+  render(
+    <KeyValueList
+      density="compact"
+      items={[{ id: 'id', label: 'Identificador', value: code }]}
+    />,
+  )
+  const value = screen.getByText(code)
+  expect(value.parentElement).toHaveStyle({ flexWrap: 'wrap' })
+  expect(value).toHaveStyle({ maxWidth: '100%', overflowWrap: 'anywhere' })
+})

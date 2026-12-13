@@ -12,8 +12,20 @@ export const Row = styled.div<{
   align-items: ${(p) => (p.$stacked ? 'stretch' : 'center')};
   flex-direction: ${(p) => (p.$stacked ? 'column' : 'row')};
   justify-content: space-between;
+  ${(p) =>
+    !p.$material &&
+    !p.$stacked &&
+    css`
+      flex-wrap: wrap;
+    `}
   min-height: ${(p) => (p.$compact ? theme.spacing[8] : '44px')};
   gap: ${(p) => (p.$stacked ? theme.spacing[1] : theme.spacing[4])};
+  ${(p) =>
+    !p.$material &&
+    !p.$stacked &&
+    css`
+      row-gap: ${theme.spacing[1]};
+    `}
   padding-bottom: ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[3])};
   border-bottom: 1px solid
     ${(p) => (p.$material ? resolveSlideTheme(p).border : alpha(theme.colors.palette.extended.ink, 0.08))};
@@ -37,8 +49,8 @@ export const Value = styled.strong.withConfig({
 })<{ $material?: boolean; $compact?: boolean; $stacked?: boolean }>`
   flex-shrink: ${(p) => (p.$stacked ? 1 : 0)};
   min-width: 0;
-  max-width: ${(p) => (p.$stacked ? '100%' : undefined)};
-  overflow-wrap: ${(p) => (p.$stacked ? 'anywhere' : undefined)};
+  max-width: ${(p) => (p.$stacked || !p.$material ? '100%' : undefined)};
+  overflow-wrap: ${(p) => (p.$stacked || !p.$material ? 'anywhere' : undefined)};
   color: ${(p) => (p.$material ? resolveSlideTheme(p).foreground : 'inherit')};
   font-size: ${(p) => (p.$compact ? theme.typography.fontSize.md : theme.typography.fontSize.xl)};
 `
@@ -47,6 +59,12 @@ export const Root = styled.div.withConfig({
   componentId: 'lsui-sc-key-value-list',
 })<{ $compact?: boolean; $reference?: boolean }>`
   display: grid;
+  min-width: 0;
+  ${(p) =>
+    !p.$reference &&
+    css`
+      grid-template-columns: minmax(0, 1fr);
+    `}
   gap: ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[3])};
   ${(p) =>
     p.$reference &&
