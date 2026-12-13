@@ -27,3 +27,15 @@ export const LongNames: Story = {
     })),
   },
 }
+
+export const AdaptiveNames: Story = {
+  args: {
+    fitGrid: true,
+    events: scheduleCalendarFixture.events.map((event) => ({
+      ...event,
+      title: 'Maria Fernanda',
+      compactTitles: ['Maria', 'MF', 'M'],
+      label: 'Maria Fernanda de Albuquerque Nogueira · ' + event.timeLabel,
+    })),
+  },
+}

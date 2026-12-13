@@ -10,13 +10,17 @@ import type { ScheduleCalendarProps } from './ScheduleCalendar.types'
 export function ScheduleCalendar({
   view,
   navigation,
+  fitGrid,
   labels,
   ...body
 }: ScheduleCalendarProps) {
   const text = resolveScheduleCalendarLabels(labels)
 
   return (
-    <Styled.Root aria-label={text.calendar}>
+    <Styled.Root
+      aria-label={text.calendar}
+      data-fit-grid={fitGrid || undefined}
+    >
       <CalendarControls {...navigation} />
       <Styled.Desktop>
         <CalendarScroller data-calendar-scroller="true">
