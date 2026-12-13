@@ -244,3 +244,5 @@ A aparência usa as escalas de espaço, texto, fundo, raio e sombra de `foundati
 
 As cores suaves de `Avatar` (`aqua`, `rose`, `sand`, `sky` e `stone`) distinguem iniciais em diretórios.
 Mantenha a mesma cor na lista e no detalhe. Não use a cor para indicar a situação da pessoa.
+
+Em uma tabela com seleção em lote própria, use `OperationalIdentity` dentro da célula da pessoa. Recebe as propriedades de `OperationalListPrimaryContent`. O texto acessível de navegação deve identificar a pessoa e o registro. Mantenha a identificação principal disponível por toque na tela de detalhe.

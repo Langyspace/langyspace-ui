@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useId, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { OperationalRowActions } from './RowActions'
 import * as Styled from './OperationalList.styles'
@@ -36,6 +36,12 @@ function PrimaryNavigation({
       {title}
     </Styled.PrimaryButton>
   )
+}
+
+/** Same navigable identity for tables that own their selection and row controls. */
+export function OperationalIdentity(primary: RowIdentityProps['primary']) {
+  const previewId = useId()
+  return <RowIdentity primary={primary} previewId={previewId} />
 }
 
 function RowIdentity({ primary, previewId }: RowIdentityProps) {

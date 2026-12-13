@@ -4,6 +4,7 @@ import { createRef } from 'react'
 import { renderToString } from 'react-dom/server'
 import { styled } from 'styled-components'
 import { describe, expect, it, vi } from 'vitest'
+import { OperationalIdentity } from '../../../src/components/OperationalList/ListRow'
 import { OperationalList } from '../../../src/components/OperationalList/OperationalList'
 import type {
   OperationalListColumn,
@@ -412,4 +413,27 @@ it('reveals a directory identity by keyboard and dismisses it without stealing f
   expect(document.activeElement).toBe(trigger)
   await user.keyboard('{Enter}')
   expect(open).toHaveBeenCalledOnce()
+})
+
+it('shares the directory preview in a standalone identity with independent controls', async () => {
+  const user = userEvent.setup()
+  const onNavigate = vi.fn()
+  render(
+    <OperationalIdentity
+      title="Maria Eduarda"
+      description="90000-0000"
+      preview="Maria Eduarda Silva"
+      navigation={{ label: 'Abrir Maria Eduarda Silva', onNavigate }}
+    />,
+  )
+  const action = screen.getByRole('button', {
+    name: 'Abrir Maria Eduarda Silva',
+  })
+  await user.tab()
+  expect(action).toHaveFocus()
+  expect(screen.getByRole('tooltip')).toHaveTextContent('Maria Eduarda Silva')
+  await user.keyboard('{Escape}')
+  expect(screen.queryByRole('tooltip')).toBeNull()
+  await user.keyboard('{Enter}')
+  expect(onNavigate).toHaveBeenCalledTimes(1)
 })

@@ -169,6 +169,7 @@ export type {
   MessageThreadHeaderProps,
 } from './components/Message/MessageThreadHeader.types'
 
+export { OperationalIdentity } from './components/OperationalList/ListRow'
 export { OperationalList } from './components/OperationalList/OperationalList'
 export type {
   OperationalListAlign,
