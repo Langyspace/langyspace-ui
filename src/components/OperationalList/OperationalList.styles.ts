@@ -377,6 +377,14 @@ export const SortGlyph = styled.span`
 `
 
 export const Row = styled.tr`
+  &[data-navigable='true'] {
+    cursor: pointer;
+  }
+
+  [data-ui-operational-list-actions] {
+    cursor: auto;
+  }
+
   border-bottom: 1px solid ${theme.colors.border.subtle};
 
   &:last-child {

@@ -143,6 +143,61 @@ describe('OperationalList', () => {
     expect(onCommandNavigate).toHaveBeenCalledOnce()
   })
 
+  it('opens the row once, without stealing clicks on secondary actions or text selection', async () => {
+    const user = userEvent.setup()
+    const navigate = vi.fn()
+    const secondary = vi.fn()
+    render(
+      <main tabIndex={-1}>
+        <OperationalList
+          aria-label="Pessoas"
+          columns={[
+            {
+              id: 'status',
+              label: 'Status',
+              render: (person) => (
+                <>
+                  {person.status}
+                  <button type="button" onClick={secondary}>
+                    Contato
+                  </button>
+                </>
+              ),
+            },
+          ]}
+          getItemKey={(person) => person.id}
+          items={people.slice(0, 1)}
+          primaryColumn={{
+            label: 'Pessoa',
+            render: (person) => ({
+              title: person.name,
+              navigation: { label: 'Abrir cadastro', onNavigate: navigate },
+            }),
+          }}
+        />
+      </main>,
+    )
+    const cell = screen.getByRole('cell')
+    const primary = screen.getByRole('button', { name: 'Abrir cadastro' })
+    await user.click(cell)
+    expect(navigate).toHaveBeenCalledOnce()
+    expect(primary).toHaveFocus()
+    await user.keyboard('{Enter}')
+    expect(navigate).toHaveBeenCalledTimes(2)
+    await user.click(screen.getByText('Contato'))
+    expect(secondary).toHaveBeenCalledOnce()
+    const selection = vi.spyOn(document, 'getSelection').mockReturnValue({
+      isCollapsed: false,
+      anchorNode: cell,
+    } as unknown as Selection)
+    try {
+      cell.click()
+    } finally {
+      selection.mockRestore()
+    }
+    expect(navigate).toHaveBeenCalledTimes(2)
+  })
+
   it('uses controlled sort semantics and keeps non-sortable headers static', async () => {
     const onPrimarySort = vi.fn()
     const onStatusSort = vi.fn()

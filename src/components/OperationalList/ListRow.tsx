@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, useState } from 'react'
+import { type MouseEvent, useEffect, useId, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { OperationalRowActions } from './RowActions'
 import * as Styled from './OperationalList.styles'
@@ -17,6 +17,7 @@ function PrimaryNavigation({
   if ('href' in navigation) {
     return (
       <Styled.PrimaryLink
+        data-ui-row-navigation=""
         aria-label={navigation.label}
         aria-describedby={previewId}
         href={navigation.href}
@@ -29,6 +30,7 @@ function PrimaryNavigation({
 
   return (
     <Styled.PrimaryButton
+      data-ui-row-navigation=""
       aria-describedby={previewId}
       aria-label={navigation.label}
       onClick={navigation.onNavigate}
@@ -156,6 +158,36 @@ function RowIdentity({ primary, previewId }: RowIdentityProps) {
   )
 }
 
+// A linha mantém a semântica de tabela. O nome é o único destino de foco da
+// navegação, e um clique na área livre executa o mesmo controle uma única vez.
+function openRow(event: MouseEvent<HTMLTableRowElement>) {
+  const { currentTarget: row, target } = event
+  if (
+    event.defaultPrevented ||
+    event.button !== 0 ||
+    event.metaKey ||
+    event.ctrlKey ||
+    event.altKey ||
+    event.shiftKey
+  )
+    return
+  if (!(target instanceof Element) || !row.contains(target)) return
+  if (
+    row.contains(
+      target.closest(
+        'a,button,input,textarea,select,label,summary,[contenteditable],[tabindex],[role="button"],[role="link"],[role="checkbox"],[role="switch"],[data-ui-operational-list-actions]',
+      ),
+    )
+  )
+    return
+  const selection = row.ownerDocument.getSelection()
+  if (selection && !selection.isCollapsed && row.contains(selection.anchorNode))
+    return
+  const control = row.querySelector<HTMLElement>('[data-ui-row-navigation]')
+  control?.focus({ preventScroll: true })
+  control?.click()
+}
+
 export function OperationalRow({
   moreActionsLabel,
   actionsHeaderId,
@@ -176,6 +208,8 @@ export function OperationalRow({
     <Styled.Row
       data-item-key={String(row.key)}
       data-ui-operational-list-row="true"
+      data-navigable={primary.navigation ? 'true' : undefined}
+      onClick={primary.navigation ? openRow : undefined}
     >
       <Styled.PrimaryCell
         data-ui-operational-list-primary="true"
