@@ -651,10 +651,12 @@ export const Preview = styled.div<{ $position: PreviewPosition }>`
   position: fixed;
   z-index: ${theme.zIndex.tooltip};
   @media (prefers-reduced-motion: no-preference) {
-    transition: opacity ${theme.transitions.duration.fast}
-      ${theme.transitions.easing.standard};
+    transition:
+      opacity 140ms ease-out,
+      translate 160ms ease-out;
     @starting-style {
       opacity: 0;
+      translate: 0 ${({ $position }) => ($position.above ? '3px' : '-3px')};
     }
   }
   width: max-content;
@@ -664,13 +666,20 @@ export const Preview = styled.div<{ $position: PreviewPosition }>`
     ${({ $position }) => $position.left}px,
     max(1rem, 100vw - 23rem)
   );
-  ${({ $position }) => ($position.above ? 'bottom' : 'top')}: ${({ $position }) => $position.edge}px;
-  padding: ${theme.spacing[3]} ${theme.spacing[4]};
-  border: 1px solid ${theme.colors.palette.neutral[300]};
-  border-radius: ${theme.radius.control};
-  background: ${theme.semantic.background.surface};
+  ${({ $position }) => ($position.above ? 'bottom' : 'top')}: ${({ $position }) => $position.edge + 8}px;
+  &::before {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    ${({ $position }) => ($position.above ? 'top' : 'bottom')}: 100%;
+    height: 8px;
+  }
+  padding: ${theme.spacing[2]} ${theme.spacing[3]};
+  border: 1px solid transparent;
+  border-radius: ${theme.spacing[3]};
+  background: ${theme.colors.palette.neutral[900]};
   box-shadow: ${theme.shadows.pop};
-  color: ${theme.semantic.foreground.default};
+  color: ${theme.colors.palette.white};
   font-family: ${theme.typography.fontFamily.sans};
   font-size: ${theme.typography.fontSize.sm};
   font-weight: ${theme.typography.fontWeight.semibold};

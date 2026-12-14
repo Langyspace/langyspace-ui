@@ -574,7 +574,13 @@ export const Directory: Story = {
                     .join('')}
                 />
               ),
-              preview: `${item.name} Fernandes de Almeida`,
+              preview: (
+                <>
+                  {item.name} Fernandes de Almeida
+                  <br />
+                  +55 00 90000-000{index + 1}
+                </>
+              ),
               navigation: {
                 label: `Abrir ${item.name} Fernandes de Almeida`,
                 onNavigate: () => undefined,

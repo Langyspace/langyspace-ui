@@ -4,6 +4,7 @@ import { createRef } from 'react'
 import { renderToString } from 'react-dom/server'
 import { styled } from 'styled-components'
 import { describe, expect, it, vi } from 'vitest'
+import { useHoverPreview } from '../../../src/components/OperationalList/useHoverPreview'
 import { OperationalIdentity } from '../../../src/components/OperationalList/ListRow'
 import { OperationalList } from '../../../src/components/OperationalList/OperationalList'
 import type {
@@ -491,4 +492,35 @@ it('shares the directory preview in a standalone identity with independent contr
   expect(screen.queryByRole('tooltip')).toBeNull()
   await user.keyboard('{Enter}')
   expect(onNavigate).toHaveBeenCalledTimes(1)
+})
+
+it('allows pointer travel, keeps the control stable and consumes only the first Escape', async () => {
+  function Example() {
+    const { triggerProps, preview } = useHoverPreview('Maria Eduarda Alves')
+    return (
+      <>
+        <button {...triggerProps}>Maria Eduarda</button>
+        {preview}
+      </>
+    )
+  }
+  const user = userEvent.setup()
+  const keydown = vi.fn()
+  document.addEventListener('keydown', keydown)
+  try {
+    render(<Example />)
+    const control = screen.getByRole('button', { name: 'Maria Eduarda' })
+    await user.hover(control)
+    const tip = await screen.findByRole('tooltip')
+    await user.hover(tip)
+    expect(control).toHaveAccessibleDescription('Maria Eduarda Alves')
+    expect(control.textContent).toBe('Maria Eduarda')
+    await user.keyboard('{Escape}')
+    expect(screen.queryByRole('tooltip')).toBeNull()
+    expect(keydown).not.toHaveBeenCalled()
+    await user.keyboard('{Escape}')
+    expect(keydown).toHaveBeenCalledOnce()
+  } finally {
+    document.removeEventListener('keydown', keydown)
+  }
 })

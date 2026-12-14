@@ -429,6 +429,7 @@
     "dist/components/OperationalList/RowActions.d.ts": "aed96512e63b6482356c2ca356b5cf8caba2c47de61472130f48193f323ef9ac",
     "dist/components/OperationalList/RowActions.types.d.ts": "8f670cd1eebfcb121f257b03c7c7b15262d0b41517cf1a58ced36ebf672612bd",
     "dist/components/OperationalList/normalizeActions.d.ts": "9530e922f4a86bf062c435b6cf5fc5975a51dcdc2cfe77fb9ee2444f4bac7abb",
+    "dist/components/OperationalList/useHoverPreview.d.ts": "c609d65295c1f8c7228d7847a5001fffa999076ef2c0b2c2d5584c4475185a78",
     "dist/components/Practice/PracticeCard.d.ts": "5889625908395e88ac0dac6ab3f7d10ec84938613152d8678369b0f6c7f13242",
     "dist/components/Practice/PracticeCard.styles.d.ts": "0e8149055131bdd11499534292c65625f0e94fd8faa79265520232c65b1b61cb",
     "dist/components/Practice/PracticeCard.types.d.ts": "da725571a5babc3cc90e9dfe0296cf94b1bbf76069885ffeb90c09a70d90e794",
@@ -622,7 +623,7 @@
     "dist/foundations/theme/resolveTheme.d.ts": "2eef3ffb959e31e50553f68353effcba118a2bde8e3b306b6102f768ce6cfc46",
     "dist/foundations/theme/theme.d.ts": "ae6d0e5a7e961d8c2e36a6e9011857a54e7016266c1a3ac26e97ee9d7e5fe54c",
     "dist/foundations/theme/theme.types.d.ts": "404a8f82acf078a6f01defbe7b7a658f05676e180bf6b2311e555c0be49197d4",
-    "dist/index.d.ts": "abb986374560187fbf2cbaf73f696a534020a667091072a3f8402ef58818ab26",
+    "dist/index.d.ts": "63c5030706af436dfa7840b2225c3194210d8daf5a7d7f999a0dfd7d7db4a514",
     "dist/internal/ApplicationViewport.d.ts": "64000c649d180fe4510341a2afc3ef6a3a6e8fd82bf563a7122895028a3fba0d",
     "dist/internal/ApplicationViewport.styles.d.ts": "ac06a3fbf2d148ba69774e73ffbcf825bee61cd1db788c2cdce48f5f9590907e",
     "dist/internal/ApplicationViewport.types.d.ts": "76aeffe1caf48e3253989a67379c3372ebb3a055193b1dbe8f52b1443998e157",
@@ -1175,6 +1176,7 @@
       "materialDarkTheme",
       "theme",
       "useFeedbackSounds",
+      "useHoverPreview",
       "useToast"
     ]
   },
