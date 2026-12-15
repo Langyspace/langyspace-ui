@@ -15,12 +15,14 @@ import type {
 } from '../../../src/internal/youtubeApi.types'
 import { MaterialVideoPage } from '../../../stories/materials/shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../../../stories/materials/shared/isUpcomingLessonPage'
+import type { ReviewedPage } from '../../../stories/materials/shared/ReviewedLesson.types'
 import source from '../../../stories/materials/A101/A101.review.json'
 import firstDay from '../../../stories/materials/DevFirstDay/DevFirstDay.video.json'
 
 vi.mock('../../../src/internal/loadYouTubeApi', () => ({
   loadYouTubeApi: vi.fn(),
 }))
+const authoredPages = source.pages as readonly ReviewedPage[]
 const clip = {
   videoId: 'HooNbcbgi9U',
   startSeconds: 59,
@@ -208,7 +210,7 @@ it('ignores late API resolution after the owning page unmounts', async () => {
 })
 
 it('keeps the authored video questions and answers while withholding written hints', async () => {
-  const page = source.pages.find((entry) => entry.id === 's_video_intro')
+  const page = authoredPages.find((entry) => entry.id === 's_video_intro')
   if (page?.kind !== 'video') throw new Error('Expected the authored video')
   render(<MaterialVideoPage content={page} active />)
   const questions = screen.getByRole('complementary', { name: 'Questions' })
@@ -296,10 +298,8 @@ it('prepares the next page without autoplay and retains the ready bounded player
 })
 
 it('prepares extra lessons from their authored order and keeps the same player when the video becomes active', async () => {
-  const page = source.pages.find(
-    (item) => item.id === 's_video_intro',
-  ) as ReviewedPage
-  if (page.kind !== 'video') throw new Error('Expected a video fixture')
+  const page = authoredPages.find((item) => item.id === 's_video_intro')
+  if (page?.kind !== 'video') throw new Error('Expected a video fixture')
   const content = {
     title: page.title,
     instruction: page.instruction,

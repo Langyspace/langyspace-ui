@@ -54,6 +54,7 @@ export function VocabularyGrid({
     examplePlacement === 'footer' && interaction === 'reveal'
   const imageCards = layout === 'cards' && items.some((item) => item.imageUrl)
   const fitInSlide = interaction === 'reveal' && items.length <= 6
+  const nativeScroll = imageCards && !fitInSlide
   const selectedExample = sharedExample
     ? items.find(
         (item) =>
@@ -80,8 +81,10 @@ export function VocabularyGrid({
       <Styled.Vocabulary
         {...props}
         data-vocabulary-image-grid={imageCards || undefined}
-        data-slide-native-scroll={
-          imageCards && !fitInSlide ? 'true' : undefined
+        data-slide-native-scroll={nativeScroll || undefined}
+        tabIndex={
+          props.tabIndex ??
+          (nativeScroll && interaction === 'static' ? 0 : undefined)
         }
         $count={items.length}
         $native={items.some((item) => item.visual !== undefined)}

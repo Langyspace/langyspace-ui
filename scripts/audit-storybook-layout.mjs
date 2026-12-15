@@ -11,7 +11,10 @@ import { inspectStory } from './layout-audit/rules.mjs'
 import { startStaticStorybook } from './layout-audit/server.mjs'
 
 const root = resolve(import.meta.dirname, '..')
-const staticRoot = resolve(root, 'storybook-static')
+const staticRoot = resolve(
+  root,
+  process.env.LAYOUT_AUDIT_STATIC_ROOT ?? 'storybook-static',
+)
 const artifacts = resolve(root, '.local/layout-audit/latest')
 const captureScreenshots = process.env.LAYOUT_AUDIT_SCREENSHOTS === '1'
 const requestedStories = (process.env.LAYOUT_AUDIT_STORIES ?? '')
@@ -42,109 +45,128 @@ try {
     )
     .sort((left, right) => left.id.localeCompare(right.id))
 
-  for (const story of stories) {
-    for (const width of widthsForStory(story.tags)) {
-      for (const height of heightsForStory(story.tags)) {
-        for (const motion of auditConfig.motions) {
-          const page = await browser.newPage({
-            viewport: { height, width },
-          })
-          const pageErrors = []
-          const scenario = { height, motion, storyId: story.id, width }
-
-          page.on('pageerror', (error) => pageErrors.push(error.message))
-          await page.emulateMedia({
-            reducedMotion: motion === 'reduced' ? 'reduce' : 'no-preference',
-          })
-          await page.route('**/*', async (route) => {
-            if (route.request().url().startsWith(server.baseUrl)) {
-              await route.continue()
-              return
-            }
-
-            await route.abort('blockedbyclient')
-          })
-
-          await page.goto(
-            `${server.baseUrl}/iframe.html?id=${story.id}&viewMode=story`,
-            {
-              timeout: auditConfig.timeoutMs,
-              waitUntil: 'domcontentloaded',
-            },
-          )
-          const storyRoot = page.locator('#storybook-root')
-          // Fixed-position stories can render a visible child while their host has zero height.
-          await storyRoot.waitFor({
-            state: 'attached',
-            timeout: auditConfig.timeoutMs,
-          })
-          await page
-            .locator('#storybook-root > :visible, [aria-modal="true"]:visible')
-            .first()
-            .waitFor({ state: 'visible', timeout: auditConfig.timeoutMs })
-          await page.evaluate(() => document.fonts.ready)
-          // Let layout that depends on the loaded fonts settle before measuring.
-          await page.evaluate(
-            () =>
-              new Promise((resolve) => {
-                requestAnimationFrame(() => requestAnimationFrame(resolve))
-              }),
-          )
-          await page.evaluate(async () => {
-            const entrances = document.getAnimations().filter((animation) => {
-              const endTime = animation.effect?.getComputedTiming().endTime
-              return (
-                animation.playState === 'running' && Number.isFinite(endTime)
-              )
-            })
-            await Promise.all(
-              entrances.map((animation) =>
-                animation.finished.catch(() => undefined),
-              ),
-            )
-          })
-
-          const inspection = await inspectStory(
-            page,
-            scenario,
-            auditConfig.tolerance,
-          )
-          const issues = [
-            ...inspection.issues,
-            ...pageErrors.map((message) => ({
-              ...scenario,
-              message,
-              rule: 'render/page-error',
-            })),
-          ]
-          const shouldCapture =
-            issues.length > 0 ||
-            (captureScreenshots &&
-              motion === 'normal' &&
-              story.tags.includes('visual-review') &&
-              (auditConfig.screenshotWidths.has(width) ||
-                story.tags.includes('messaging-boundary')))
-
-          if (shouldCapture) {
-            const heightSuffix =
-              height === auditConfig.height ? '' : `-h${height}`
-            await captureVisualEvidence(page, {
-              path: resolve(
-                artifacts,
-                `${story.id}-${motion}-${width}${heightSuffix}.png`,
-              ),
-            })
-          }
-
-          results.push({ ...scenario, ...inspection, issues })
-          await page.close()
-        }
+  const scenarios = stories.flatMap((story) =>
+    widthsForStory(story.tags).flatMap((width) =>
+      heightsForStory(story.tags).flatMap((height) =>
+        auditConfig.motions.map((motion) => ({
+          story,
+          scenario: { height, motion, storyId: story.id, width },
+        })),
+      ),
+    ),
+  )
+  let next = 0
+  await Promise.all(
+    Array.from({ length: auditConfig.workers }, async () => {
+      while (next < scenarios.length) {
+        const index = next++
+        const { story, scenario } = scenarios[index]
+        results[index] = await inspectScenario(browser, server, story, scenario)
       }
-    }
-  }
+    }),
+  )
 } finally {
   await browser.close()
   await server.close()
+}
+
+async function inspectScenario(browser, server, story, scenario) {
+  const { height, motion, width } = scenario
+  const page = await browser.newPage({ viewport: { height, width } })
+  const pageErrors = []
+  try {
+    page.on('pageerror', (error) => pageErrors.push(error.message))
+    await page.emulateMedia({
+      reducedMotion: motion === 'reduced' ? 'reduce' : 'no-preference',
+    })
+    await page.route('**/*', async (route) => {
+      if (route.request().url().startsWith(server.baseUrl)) {
+        await route.continue()
+        return
+      }
+
+      await route.abort('blockedbyclient')
+    })
+
+    await page.goto(
+      `${server.baseUrl}/iframe.html?id=${story.id}&viewMode=story`,
+      {
+        timeout: auditConfig.timeoutMs,
+        waitUntil: 'domcontentloaded',
+      },
+    )
+    const storyRoot = page.locator('#storybook-root')
+    // Fixed-position stories can render a visible child while their host has zero height.
+    await storyRoot.waitFor({
+      state: 'attached',
+      timeout: auditConfig.timeoutMs,
+    })
+    await page
+      .locator('#storybook-root > :visible, [aria-modal="true"]:visible')
+      .first()
+      .waitFor({ state: 'visible', timeout: auditConfig.renderTimeoutMs })
+    await page.evaluate(() => document.fonts.ready)
+    // Let layout that depends on the loaded fonts settle before measuring.
+    await page.evaluate(
+      () =>
+        new Promise((resolve) => {
+          requestAnimationFrame(() => requestAnimationFrame(resolve))
+        }),
+    )
+    await page.evaluate(async () => {
+      const entrances = document.getAnimations().filter((animation) => {
+        const endTime = animation.effect?.getComputedTiming().endTime
+        return animation.playState === 'running' && Number.isFinite(endTime)
+      })
+      await Promise.all(
+        entrances.map((animation) => animation.finished.catch(() => undefined)),
+      )
+    })
+
+    const inspection = await inspectStory(page, scenario, auditConfig.tolerance)
+    const issues = [
+      ...inspection.issues,
+      ...pageErrors.map((message) => ({
+        ...scenario,
+        message,
+        rule: 'render/page-error',
+      })),
+    ]
+    const shouldCapture =
+      issues.length > 0 ||
+      (captureScreenshots &&
+        motion === 'normal' &&
+        story.tags.includes('visual-review') &&
+        (auditConfig.screenshotWidths.has(width) ||
+          story.tags.includes('messaging-boundary')))
+
+    if (shouldCapture) {
+      const heightSuffix = height === auditConfig.height ? '' : `-h${height}`
+      await captureVisualEvidence(page, {
+        path: resolve(
+          artifacts,
+          `${story.id}-${motion}-${width}${heightSuffix}.png`,
+        ),
+      })
+    }
+    return { ...scenario, ...inspection, issues }
+  } catch (error) {
+    const message = error instanceof Error ? error.message : String(error)
+    console.error(`${story.id} ${width}×${height} ${motion}: ${message}`)
+    return {
+      ...scenario,
+      issues: [
+        { ...scenario, message, rule: 'render/scenario-error' },
+        ...pageErrors.map((message) => ({
+          ...scenario,
+          message,
+          rule: 'render/page-error',
+        })),
+      ],
+    }
+  } finally {
+    await page.close()
+  }
 }
 
 const issues = results.flatMap((result) => result.issues)

@@ -10,6 +10,7 @@ export function CompactQuestionView({
   return (
     <Switch
       aria-label="Exercise view"
+      data-compact-question-switch=""
       options={[
         { value: 'reference', label: reference },
         { value: 'questions', label: question },

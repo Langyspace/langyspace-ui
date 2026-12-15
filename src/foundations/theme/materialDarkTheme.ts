@@ -12,6 +12,7 @@ export const materialDarkTheme = createTheme({
     headerSurface: 'rgba(11,11,12,.92)',
     inverseCanvas: '#F7F7F7',
     inverseForeground: '#0B0B0C',
+    inverseAccent: '#CC0F45',
     inverseMuted: '#5B5659',
     inverseBorder: '#D7D3D5',
   },

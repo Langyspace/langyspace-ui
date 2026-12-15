@@ -157,8 +157,6 @@ export function DialogueSection({
                   part.startsWith('{') ? (
                     <Styled.Gap
                       key={part}
-                      size="sm"
-                      variant="text"
                       $revealed={revealed.includes(index)}
                       aria-label={`Gap ${index + 1}: ${revealed.includes(index) ? 'hide' : 'show'} answer`}
                       aria-expanded={revealed.includes(index)}

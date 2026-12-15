@@ -2,7 +2,13 @@ import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import { ChoiceCard } from '../ChoiceCard/ChoiceCard'
-import { Button } from '../Button/Button'
+import { Pressable } from '../Pressable'
+import {
+  actionButtonStates,
+  actionRecipe,
+  fixedActionAttrs,
+} from '../../foundations/actions/recipe'
+import type { ActionRecipeStyleProps } from '../../foundations/actions/types'
 
 export const Root = styled.section.withConfig({
   componentId: 'lsui-sc-image-sort-board',
@@ -94,7 +100,11 @@ export const Column = styled.section<{ $bank: boolean; $target: boolean }>`
     min-height: ${(p) => (p.$bank ? '0' : undefined)};
   }
 `
-export const GroupButton = styled(Button)`
+export const GroupButton = styled(Pressable).attrs<ActionRecipeStyleProps>(
+  fixedActionAttrs('secondary', 'md'),
+)`
+  ${actionRecipe}
+  ${actionButtonStates}
   width: 100%;
   justify-content: center;
   font-family: ${theme.typography.fontFamily.sans};

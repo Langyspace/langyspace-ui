@@ -21,15 +21,15 @@ it('releases the model before rehearsal and reports the mode to an external play
       </GuidedConversation>
     </MaterialTheme>,
   )
-  fireEvent.click(screen.getByRole('button', { name: '2. Ensaio' }))
+  fireEvent.click(screen.getByRole('button', { name: '2. Rehearse' }))
   expect(release).toHaveBeenCalledTimes(1)
   expect(modeChange).toHaveBeenLastCalledWith('rehearse')
   expect(screen.queryByText('Recorded model')).not.toBeInTheDocument()
-  fireEvent.click(screen.getByRole('button', { name: '3. Sem roteiro' }))
+  fireEvent.click(screen.getByRole('button', { name: '3. Without the script' }))
   expect(modeChange).toHaveBeenLastCalledWith('independent')
   expect(screen.queryByText('Do you like music?')).not.toBeInTheDocument()
-  expect(screen.queryByRole('button', { name: /Ver apoio:/ })).toBeNull()
-  fireEvent.click(screen.getByRole('button', { name: '1. Modelo' }))
+  expect(screen.queryByRole('button', { name: /Phrase support:/ })).toBeNull()
+  fireEvent.click(screen.getByRole('button', { name: '1. Model' }))
   expect(screen.getByText('Recorded model')).toBeVisible()
   expect(modeChange).toHaveBeenLastCalledWith('model')
 })
@@ -42,21 +42,20 @@ it('shows one exchange, resets optional support and bounds turn navigation', () 
       </GuidedConversation>
     </MaterialTheme>,
   )
-  expect(screen.getByRole('button', { name: 'Voltar' })).toBeDisabled()
+  expect(screen.getByRole('button', { name: 'Previous turn' })).toBeDisabled()
   expect(screen.getByText('Do you like music?')).toBeVisible()
-  const support = screen.getByRole('button', { name: /Ver apoio:/ })
+  const support = screen.getByRole('button', { name: /Phrase support:/ })
   expect(support).toHaveAttribute('aria-expanded', 'false')
   fireEvent.click(support)
   expect(screen.getByText('Yes, I do. / No, I don’t. And you?')).toBeVisible()
-  fireEvent.click(screen.getByRole('button', { name: 'Próximo turno' }))
+  fireEvent.click(screen.getByRole('button', { name: 'Next turn' }))
   expect(screen.queryByText('Do you like music?')).not.toBeInTheDocument()
-  expect(screen.getByRole('button', { name: /Ver apoio:/ })).toHaveAttribute(
-    'aria-expanded',
-    'false',
-  )
-  expect(screen.getByRole('status')).toHaveTextContent('Turno 2 de 3')
-  fireEvent.click(screen.getByRole('button', { name: 'Próximo turno' }))
-  expect(screen.getByRole('button', { name: 'Próximo turno' })).toBeDisabled()
-  fireEvent.click(screen.getByRole('button', { name: 'Voltar' }))
-  expect(screen.getByRole('status')).toHaveTextContent('Turno 2 de 3')
+  expect(
+    screen.getByRole('button', { name: /Phrase support:/ }),
+  ).toHaveAttribute('aria-expanded', 'false')
+  expect(screen.getByRole('status')).toHaveTextContent('Turn 2 of 3')
+  fireEvent.click(screen.getByRole('button', { name: 'Next turn' }))
+  expect(screen.getByRole('button', { name: 'Next turn' })).toBeDisabled()
+  fireEvent.click(screen.getByRole('button', { name: 'Previous turn' }))
+  expect(screen.getByRole('status')).toHaveTextContent('Turn 2 of 3')
 })

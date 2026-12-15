@@ -166,7 +166,7 @@ export function VoiceMessageRecording({
         id={`${id}-transcript`}
         aria-live="polite"
         role="region"
-        aria-label={labels.transcript}
+        aria-label={labels.transcriptRegion ?? labels.transcript}
       >
         {canToggleTranscript ? (
           <>

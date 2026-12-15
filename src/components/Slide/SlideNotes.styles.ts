@@ -1,6 +1,12 @@
 import { materialInputAttributes } from '../../internal/materialInputAttributes'
 import { styled } from 'styled-components'
-import { Button } from '../Button/Button'
+import { Pressable } from '../Pressable'
+import {
+  actionButtonStates,
+  actionRecipe,
+  fixedActionAttrs,
+} from '../../foundations/actions/recipe'
+import type { ActionRecipeStyleProps } from '../../foundations/actions/types'
 import { TextareaInput } from '../Form/TextareaInput'
 import { theme } from '../../foundations/theme/theme'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
@@ -57,7 +63,11 @@ export const Heading = styled.b`
     color: ${(p) => resolveSlideTheme(p).accent};
   }
 `
-export const Action = styled(Button)`
+export const Action = styled(Pressable).attrs<ActionRecipeStyleProps>(
+  fixedActionAttrs('secondary', 'sm'),
+)`
+  ${actionRecipe}
+  ${actionButtonStates}
   min-height: 32px;
   padding: ${theme.spacing[1]} ${theme.spacing[3]};
   border-width: 1.5px;

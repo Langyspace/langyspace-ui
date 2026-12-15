@@ -1,6 +1,13 @@
 // GlobalStyle uses the browser entry here; the Node/CJS entry does not install client rules.
 import { useState } from 'react'
-import { act, fireEvent, render, screen, waitFor } from '@testing-library/react'
+import {
+  act,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { renderToString } from 'react-dom/server'
 import { hydrateRoot, type Root } from 'react-dom/client'
@@ -413,9 +420,13 @@ it('preserves finite chart, progress, calendar and Swiper measures under consume
       </Composition.CalendarSurface>
     </>,
   )
-  const bars = screen.getByTestId('composed-chart').querySelectorAll('span')
-  expect(getComputedStyle(bars[0]!).height).toBe('88px')
-  expect(getComputedStyle(bars[1]!).height).toBe('176px')
+  const chart = within(screen.getByTestId('composed-chart'))
+  expect(getComputedStyle(chart.getByText('1').parentElement!).height).toBe(
+    '88px',
+  )
+  expect(getComputedStyle(chart.getByText('2').parentElement!).height).toBe(
+    '176px',
+  )
   const progress = screen.getByTestId('composed-progress')
   expect(progress.firstElementChild!.getBoundingClientRect().width).toBeCloseTo(
     progress.getBoundingClientRect().width / 2,

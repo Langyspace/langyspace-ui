@@ -43,7 +43,6 @@ export function DialogueSection({
                 <S.Gap
                   key={part.id}
                   type="button"
-                  variant="text"
                   $revealed={gaps.includes(part.id)}
                   aria-expanded={gaps.includes(part.id)}
                   aria-label={`${gaps.includes(part.id) ? 'Hide' : 'Reveal'} answer ${Number(part.id.slice(1))}`}

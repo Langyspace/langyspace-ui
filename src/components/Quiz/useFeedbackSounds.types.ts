@@ -1,4 +1,6 @@
-export type FeedbackSoundOutcome = 'correct' | 'wrong'
+import type { FeedbackSoundOutcome } from '../../internal/feedbackSounds.types'
+
+export type { FeedbackSoundOutcome } from '../../internal/feedbackSounds.types'
 
 export interface FeedbackSoundsController {
   enabled: boolean

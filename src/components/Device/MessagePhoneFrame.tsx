@@ -1,5 +1,4 @@
 import { useLayoutEffect, useRef, useState } from 'react'
-import * as Phone from '../VoiceMessage/VoiceMessageExercise.styles'
 import * as Styled from './MessagePhoneFrame.styles'
 import type { MessagePhoneFrameProps } from './MessagePhoneFrame.types'
 
@@ -15,12 +14,12 @@ export function MessagePhoneFrame({
   composerAction,
   ...props
 }: MessagePhoneFrameProps) {
-  const viewport = useRef<HTMLDivElement>(null)
-  const messages = useRef<HTMLDivElement>(null)
+  const viewportRef = useRef<HTMLDivElement>(null)
+  const messagesRef = useRef<HTMLDivElement>(null)
   const [contentScale, setContentScale] = useState(1)
   useLayoutEffect(() => {
-    const host = viewport.current
-    const body = messages.current
+    const host = viewportRef.current
+    const body = messagesRef.current
     if (contentSizing !== 'fit' || !host || !body) return
     const measure = () => {
       const height = host.clientHeight
@@ -33,7 +32,9 @@ export function MessagePhoneFrame({
     const observer = new ResizeObserver(measure)
     observer.observe(host)
     observer.observe(body)
-    return () => observer.disconnect()
+    return () => {
+      observer.disconnect()
+    }
   }, [contentSizing, children])
   return (
     <Styled.Root
@@ -45,10 +46,10 @@ export function MessagePhoneFrame({
       data-device-frame="message-phone"
       data-content-sizing={contentSizing}
     >
-      <Phone.StatusBar aria-hidden="true">
+      <Styled.StatusBar data-phone-part="status" aria-hidden="true">
         <span>{time}</span>
-        <Phone.Island />
-        <Phone.StatusIcons>
+        <Styled.Island />
+        <Styled.StatusIcons>
           <svg width="18" height="12" viewBox="0 0 18 12" fill="currentColor">
             <rect x="0" y="8" width="3" height="4" rx="1" />
             <rect x="5" y="5" width="3" height="7" rx="1" />
@@ -73,21 +74,22 @@ export function MessagePhoneFrame({
               stroke="none"
             />
           </svg>
-        </Phone.StatusIcons>
-      </Phone.StatusBar>
-      <Phone.Contact>
-        <Phone.Back aria-hidden="true">‹</Phone.Back>
+        </Styled.StatusIcons>
+      </Styled.StatusBar>
+      <Styled.Contact data-phone-part="contact">
+        <Styled.Back aria-hidden="true">‹</Styled.Back>
         {contact}
-      </Phone.Contact>
-      <Phone.Conversation
+      </Styled.Contact>
+      <Styled.Conversation
+        data-phone-part="conversation"
         tabIndex={contentSizing === 'natural' ? 0 : undefined}
         {...conversationProps}
         data-slide-native-scroll={contentSizing === 'natural' || undefined}
       >
         {contentSizing === 'fit' ? (
-          <Styled.FitViewport ref={viewport} data-message-fit="true">
+          <Styled.FitViewport ref={viewportRef} data-message-fit="true">
             <Styled.FitMessages
-              ref={messages}
+              ref={messagesRef}
               $scale={contentScale}
               data-message-fit-content="true"
             >
@@ -97,20 +99,23 @@ export function MessagePhoneFrame({
         ) : (
           children
         )}
-      </Phone.Conversation>
-      <Phone.Composer aria-hidden={composerAction ? undefined : true}>
-        <Phone.MessagePlaceholder>
+      </Styled.Conversation>
+      <Styled.Composer
+        data-phone-part="composer"
+        aria-hidden={composerAction ? undefined : true}
+      >
+        <Styled.MessagePlaceholder data-phone-part="placeholder">
           {composerPlaceholder}
-        </Phone.MessagePlaceholder>
+        </Styled.MessagePlaceholder>
         {composerAction ?? (
-          <Phone.Microphone>
+          <Styled.Microphone>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
               <path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12z" />
             </svg>
-          </Phone.Microphone>
+          </Styled.Microphone>
         )}
-      </Phone.Composer>
-      <Phone.HomeIndicator aria-hidden="true" />
+      </Styled.Composer>
+      <Styled.HomeIndicator aria-hidden="true" />
     </Styled.Root>
   )
 }

@@ -55,6 +55,10 @@ export const Vocabulary = styled.div.withConfig({
     padding: ${theme.spacing[1]};
     box-sizing: border-box;
     scrollbar-width: thin;
+    &:focus-visible {
+      outline: ${theme.borders.width.medium} solid ${(p) => recipe(p).accent};
+      outline-offset: -${theme.borders.width.medium};
+    }
   }
   @container (max-width: ${theme.breakpoints.sm}) {
     ${(p) => centeredRows(p.$reference ? 4 : p.$native || p.$columns === 4 ? 2 : (p.$columns ?? 2), p.$count)}

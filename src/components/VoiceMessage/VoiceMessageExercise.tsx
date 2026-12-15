@@ -12,7 +12,11 @@ import {
 import * as Styled from './VoiceMessageExercise.styles'
 import type { VoiceMessageExerciseProps } from './VoiceMessageExercise.types'
 import { playFeedbackSound } from '../../internal/feedbackSounds'
-import { QuestionsTitle } from '../Slide/SlidePage.styles'
+import { SlideSectionHeading } from '../Slide/SlideSectionHeading'
+
+const noAdditionalRecordings: NonNullable<
+  VoiceMessageExerciseProps['additionalAudios']
+> = []
 
 function VoiceMessageContent({
   contact,
@@ -20,7 +24,7 @@ function VoiceMessageContent({
   attachment,
   videoAttachment,
   audio,
-  additionalAudios = [],
+  additionalAudios = noAdditionalRecordings,
   questions,
   questionHeading,
   onAnswer,
@@ -76,6 +80,7 @@ function VoiceMessageContent({
           play: `${labels.play} (${index + 1}/${additionalAudios.length + 1})`,
           pause: `${labels.pause} (${index + 1}/${additionalAudios.length + 1})`,
           replay: `${labels.replay} (${index + 1}/${additionalAudios.length + 1})`,
+          transcriptRegion: `${labels.transcript} (${index + 1}/${additionalAudios.length + 1})`,
           showTranscript: `${labels.showTranscript} (${index + 1}/${additionalAudios.length + 1})`,
           hideTranscript: `${labels.hideTranscript} (${index + 1}/${additionalAudios.length + 1})`,
           speed: `${labels.speed} (${index + 1}/${additionalAudios.length + 1})`,
@@ -162,7 +167,9 @@ function VoiceMessageContent({
               onClick={() => {
                 conversationRef.current
                   ?.querySelectorAll('audio')
-                  .forEach((element) => element.pause())
+                  .forEach((element) => {
+                    element.pause()
+                  })
                 videoAttachment.onOpen()
               }}
             >
@@ -224,7 +231,7 @@ function VoiceMessageContent({
           aria-label={labels.questions}
         >
           {questionHeading ?? (
-            <QuestionsTitle>{labels.questions}</QuestionsTitle>
+            <SlideSectionHeading>{labels.questions}</SlideSectionHeading>
           )}
           {questions.map((question, index) => (
             <Styled.Question
@@ -276,7 +283,7 @@ function VoiceMessageContent({
               disabled={!active || media.status !== 'ended'}
               onClick={() => {
                 setFollowUpStarted(true)
-                void media.toggle()
+                media.toggle()
               }}
             >
               {replayActionLabel}

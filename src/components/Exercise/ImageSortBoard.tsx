@@ -1,3 +1,4 @@
+import { IconSlot } from '../../internal/IconSlot/IconSlot'
 import { useId, useLayoutEffect, useRef, useState } from 'react'
 import * as S from './ImageSortBoard.styles'
 import type { ImageSortBoardProps } from './ImageSortBoard.types'
@@ -94,14 +95,6 @@ export function ImageSortBoard({
             >
               <S.GroupButton
                 id={`${id}-group-${index}`}
-                variant="secondary"
-                iconStart={
-                  group.preference ? (
-                    <span aria-hidden="true">
-                      {group.preference === 'positive' ? '+' : '−'}
-                    </span>
-                  ) : undefined
-                }
                 disabled={!selected}
                 aria-label={
                   selected
@@ -112,6 +105,15 @@ export function ImageSortBoard({
                   if (selected) move(selected.id, group.id)
                 }}
               >
+                {group.preference ? (
+                  <IconSlot
+                    icon={
+                      <span aria-hidden="true">
+                        {group.preference === 'positive' ? '+' : '−'}
+                      </span>
+                    }
+                  />
+                ) : null}
                 {group.label}
               </S.GroupButton>
               <S.Items $bank={!group.id}>

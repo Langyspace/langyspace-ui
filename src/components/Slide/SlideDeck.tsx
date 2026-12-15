@@ -1,9 +1,13 @@
+import { IconSlot } from '../../internal/IconSlot/IconSlot'
+import {
+  playFeedbackSound,
+  setFeedbackSoundsEnabledFromControl,
+} from '../../internal/feedbackSounds'
 import { useSlideNavigation } from './useSlideNavigation'
 import { SlidePageFit } from './SlidePageFit'
 import * as Styled from './SlideDeck.styles'
 import type { SlideDeckProps } from './SlideDeck.types'
 import { useFeedbackSounds } from '../Quiz/useFeedbackSounds'
-import { setFeedbackSoundsEnabledFromControl } from '../../internal/feedbackSounds'
 
 export function SlideDeck({
   pages,
@@ -45,8 +49,6 @@ export function SlideDeck({
       <Styled.Navigation aria-label={label} data-slide-navigation="true">
         {onBack || (navigationMode === 'pages' && pages.length > 0) ? (
           <Styled.BackButton
-            variant="secondary"
-            size="sm"
             disabled={!onBack && atFirst}
             onClick={() => {
               if (onBack) onBack()
@@ -55,22 +57,24 @@ export function SlideDeck({
                 viewportRef.current?.focus({ preventScroll: true })
               }
             }}
-            iconStart={
-              <svg
-                aria-hidden="true"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M15 5l-7 7 7 7" />
-              </svg>
-            }
           >
+            <IconSlot
+              icon={
+                <svg
+                  aria-hidden="true"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.4"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M15 5l-7 7 7 7" />
+                </svg>
+              }
+            />
             {previousPageLabel}
           </Styled.BackButton>
         ) : null}
@@ -78,9 +82,6 @@ export function SlideDeck({
           <Styled.Actions>
             {themeToggle ? (
               <Styled.HeaderIconButton
-                variant="subtle"
-                shape="circle"
-                size="sm"
                 aria-label="Tema claro"
                 aria-pressed={themeToggle.mode === 'light'}
                 title={
@@ -88,8 +89,10 @@ export function SlideDeck({
                     ? 'Usar tema claro'
                     : 'Voltar ao tema escuro'
                 }
-                onClick={themeToggle.onToggle}
-                feedbackSound="hint"
+                onClick={() => {
+                  themeToggle.onToggle()
+                  playFeedbackSound('hint')
+                }}
               >
                 <svg
                   aria-hidden="true"
@@ -115,9 +118,6 @@ export function SlideDeck({
             ) : null}
             {feedbackSounds ? (
               <Styled.HeaderIconButton
-                variant="subtle"
-                shape="circle"
-                size="sm"
                 aria-label={feedbackSoundsLabel}
                 title={feedbackSoundsLabel}
                 aria-pressed={sound.enabled}
@@ -211,9 +211,7 @@ export function SlideDeck({
               ].map((action) => (
                 <Styled.FirstPageButton
                   key={action.direction}
-                  variant="neutral"
-                  shape="circle"
-                  size="md"
+
                   disabled={action.disabled}
                   aria-label={action.label}
                   title={action.label}
@@ -238,9 +236,6 @@ export function SlideDeck({
                 </Styled.FirstPageButton>
               ))}
             <Styled.FirstPageButton
-              variant="neutral"
-              shape="circle"
-              size="md"
               disabled={pages.length < 2}
               aria-label={jumpLabel}
               title={jumpLabel}

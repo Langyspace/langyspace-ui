@@ -1,10 +1,20 @@
 import { styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
-import * as Meeting from '../InteractiveMaterial/InterviewSimulation.styles'
+import {
+  meetingShell,
+  meetingStage,
+  meetingName,
+  meetingCaption,
+  meetingControls,
+  meetingControl,
+} from '../../foundations/layout/meetingStage'
+import type { MeetingControlStyleProps } from '../../foundations/layout/meetingStage'
+import { Pressable } from '../Pressable'
 
-export const Root = styled(Meeting.Meet).withConfig({
+export const Root = styled.div.withConfig({
   componentId: 'lsui-sc-meeting-frame',
 })<{ $nativeStageWidth?: number }>`
+  ${meetingShell}
   margin: 0 auto;
   width: 100%;
   max-width: ${(p) => (p.$nativeStageWidth === undefined ? undefined : `calc(${p.$nativeStageWidth}px + ${theme.spacing[5]})`)};
@@ -14,10 +24,11 @@ export const Root = styled(Meeting.Meet).withConfig({
 const stageBackground = (tone: 'dark' | 'sky') =>
   tone === 'sky' ? theme.simulations.illustratedStage : theme.simulations.stage
 
-export const Stage = styled(Meeting.Main)<{
+export const Stage = styled.div<{
   $tone: 'dark' | 'sky'
   $fit?: 'contain' | 'cover'
 }>`
+  ${meetingStage}
   background: ${(p) => stageBackground(p.$tone)};
   > img {
     display: block;
@@ -95,17 +106,20 @@ export const Tile = styled.div<{
     border-radius: inherit;
   }
 `
-export const Name = styled(Meeting.Name)`
+export const Name = styled.span`
+  ${meetingName}
   max-width: calc(100% - 20px);
   box-sizing: border-box;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 `
-export {
-  Bar as Controls,
-  Control,
-} from '../InteractiveMaterial/InterviewSimulation.styles'
+export const Controls = styled.div`
+  ${meetingControls}
+`
+export const Control = styled(Pressable)<MeetingControlStyleProps>`
+  ${meetingControl}
+`
 
 export const GroupStage = styled.div<{ $shared: boolean }>`
   position: relative;
@@ -196,7 +210,9 @@ export const Caption = styled.div`
 `
 
 // Restore the reviewed caption overlay for a single speaker, above the video and clear of the learner inset.
-export { Caption as OverlayCaption } from '../InteractiveMaterial/InterviewSimulation.styles'
+export const OverlayCaption = styled.div`
+  ${meetingCaption}
+`
 
 /** Two caption rows remain inside the image; the learner sits below and right. */
 export const CaptionStack = styled.div<{ $hasInset?: boolean }>`
@@ -209,7 +225,7 @@ export const CaptionStack = styled.div<{ $hasInset?: boolean }>`
   align-items: flex-start;
   gap: ${theme.spacing[2]};
 `
-export const StackSpeakerCaption = styled(Meeting.Caption)`
+export const StackSpeakerCaption = styled(OverlayCaption)`
   position: static;
   width: fit-content;
   max-width: 100%;

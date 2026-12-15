@@ -135,8 +135,13 @@ it('keeps transcript overrides independent per recording and resets only a repla
   })
   expect(primary).toHaveTextContent(/^Transcript$/)
   expect(secondary).toHaveTextContent(/^Transcript$/)
-  expect(primary.getAttribute('aria-controls')).not.toBe(
-    secondary.getAttribute('aria-controls'),
+  expect(primary).toHaveAttribute(
+    'aria-controls',
+    screen.getByRole('region', { name: 'Transcript (1/2)' }).id,
+  )
+  expect(secondary).toHaveAttribute(
+    'aria-controls',
+    screen.getByRole('region', { name: 'Transcript (2/2)' }).id,
   )
   fireEvent.click(primary)
   expect(screen.queryByText(second.transcript)).not.toBeInTheDocument()

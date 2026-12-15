@@ -41,8 +41,6 @@ export function SlideNotes({
           {labels?.title ?? 'Notes'}
         </S.Heading>
         <S.Action
-          size="sm"
-          variant="secondary"
           onClick={() => {
             onChange('')
             inputRef.current?.focus()
@@ -50,12 +48,7 @@ export function SlideNotes({
         >
           {labels?.clear ?? 'Clear'}
         </S.Action>
-        <S.Action
-          size="sm"
-          variant="secondary"
-          aria-label={labels?.close ?? 'Close notes'}
-          onClick={onClose}
-        >
+        <S.Action aria-label={labels?.close ?? 'Close notes'} onClick={onClose}>
           ✕
         </S.Action>
       </S.Header>

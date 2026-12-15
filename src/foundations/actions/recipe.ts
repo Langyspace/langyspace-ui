@@ -216,3 +216,37 @@ export const actionRecipe = css<ActionRecipeStyleProps>`
     }
   }
 `
+
+export const actionButtonStates = css`
+  &:disabled {
+    opacity: ${(context) => resolveButtonsTheme(context).base.disabledOpacity};
+    cursor: default;
+  }
+
+  &[data-loading='true'] {
+    opacity: 1;
+    cursor: wait;
+  }
+`
+
+export const iconActionSize = css<ActionRecipeStyleProps>`
+  width: ${({ $size, ...context }) => resolveTheme(context).sizes?.control[$size] ?? defaultTheme.sizes.control[$size]};
+  height: ${({ $size, ...context }) => resolveTheme(context).sizes?.control[$size] ?? defaultTheme.sizes.control[$size]};
+  min-height: ${({ $size, ...context }) => resolveTheme(context).sizes?.control[$size] ?? defaultTheme.sizes.control[$size]};
+  padding: 0;
+  max-width: none;
+  flex-shrink: 0;
+`
+
+export function fixedActionAttrs(variant: ActionVariant, size: ActionSize) {
+  return {
+    $density: 'regular',
+    $fullWidth: false,
+    $shape: 'pill',
+    $size: size,
+    $variant: variant,
+    'data-action-appearance': 'button',
+    'data-density': 'regular',
+    'data-size': size,
+  } as const
+}
