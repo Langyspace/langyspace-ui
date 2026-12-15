@@ -8,6 +8,18 @@ import type { ReactNode } from 'react'
 import type { MaterialVideoPageContent } from './MaterialVideoPage.types'
 import type { SlideColumns } from '../../../src/foundations/layout/slideColumns'
 
+export interface ReviewedGap {
+  id: string
+  answer: string
+  alternative?: { answer: string; audioId: string; audioText: string }
+}
+
+export interface DialogueWordBank {
+  words: readonly string[]
+  start: number
+  firstSpeaker: string
+}
+
 export interface ReviewedTurn {
   id: string
   speaker: string
@@ -15,7 +27,7 @@ export interface ReviewedTurn {
   /** Exact original recording text when display punctuation differs. */
   audioText?: string
   translation?: string
-  parts?: readonly (string | { id: string; answer: string })[]
+  parts?: readonly (string | ReviewedGap)[]
   cue?: string
   hint?: string
 }
@@ -83,6 +95,8 @@ export type ReviewedPage = PageBase &
       }
     | {
         kind: 'grammar'
+        revealRows?: boolean
+        recordedExamples?: boolean
         /** Comparison pictures share a single authored atlas. */
         image?: Pick<PictureImageProps, 'src' | 'alt'>
         examples?: readonly {
@@ -92,12 +106,15 @@ export type ReviewedPage = PageBase &
           region: NonNullable<PictureImageProps['region']>
         }[]
         layout?: GrammarTableProps['layout']
-        rows: GrammarTableProps['rows']
+        rows: readonly (GrammarTableProps['rows'][number] & {
+          audioId?: string
+        })[]
         columns?: GrammarTableProps['columns']
         note?: string
       }
     | {
         kind: 'dialogue'
+        wordBank?: DialogueWordBank
         lines: readonly ReviewedTurn[]
         questions?: readonly ReviewedPrompt[]
       }
@@ -202,6 +219,13 @@ export interface ReviewedActivityContext {
   active: boolean
   speech: ReviewedSpeech
 }
+export interface WordBankDialogueProps {
+  page: Extract<ReviewedPage, { kind: 'dialogue' }>
+  bank: DialogueWordBank
+  speech: ReviewedSpeech
+  active: boolean
+}
+
 export interface ReviewedDialogueProps {
   lines: readonly ReviewedTurn[]
   speech: ReviewedSpeech

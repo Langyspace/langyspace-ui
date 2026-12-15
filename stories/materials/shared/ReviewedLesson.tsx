@@ -1,3 +1,5 @@
+import { WordBankDialogue } from './WordBankDialogue'
+import { VocabularyControls } from './VocabularyControls'
 import { hideLastRevealedWord } from './lessonState'
 import { ArticleReadingSlide } from './ArticleReadingSlide'
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
@@ -86,6 +88,11 @@ const vocabularyRecording = (
 function firstPageRecording(page?: ReviewedPage) {
   if (page?.kind === 'vocabulary' && page.items[0])
     return vocabularyRecording(page.items[0])
+  if (page?.kind === 'grammar' && page.recordedExamples && page.rows[0])
+    return {
+      id: page.rows[0].audioId ?? page.rows[0].id,
+      text: String(page.rows[0].example),
+    }
   if (page?.kind === 'dialogue' && page.lines[0])
     return recordingLine(page.lines[0])
   return page?.titleAudio?.[0]
@@ -355,7 +362,9 @@ function PageContent({
         />
       </Common.Stack>
     )
-  if (page.kind === 'grammar')
+  if (page.kind === 'grammar') {
+    const next = page.rows.find((row) => !revealed.includes(row.id))
+    const reveal = (id: string) => setRevealed((ids) => [...ids, id])
     return (
       <Common.Stack>
         {page.image && page.examples?.length ? (
@@ -380,10 +389,49 @@ function PageContent({
             }
           }
           rows={page.rows}
+          hiddenAnswers={page.revealRows}
+          revealedIds={revealed}
+          onReveal={reveal}
+          revealLabel="Reveal example"
+          onPlay={
+            page.recordedExamples
+              ? (id) => {
+                  const row = page.rows.find((item) => item.id === id)
+                  if (row)
+                    speech.speak([
+                      { id: row.audioId ?? row.id, text: String(row.example) },
+                    ])
+                }
+              : undefined
+          }
         />
+        {page.revealRows && (
+          <VocabularyControls
+            showInitial={false}
+            hintDisabled={!next}
+            showAll={!next}
+            labels={{
+              hint: 'Reveal next example',
+              showAll: 'Show all examples',
+              hideAll: 'Hide all examples',
+              hideLast: 'Hide last example',
+            }}
+            onToggleInitial={() => next && reveal(next.id)}
+            onToggleAll={() => {
+              speech.stop()
+              setRevealed(next ? page.rows.map((row) => row.id) : [])
+            }}
+            onHideLast={hideLastRevealedWord(
+              revealed,
+              setRevealed,
+              speech.stop,
+            )}
+          />
+        )}
         {page.note ? <Common.Hint>{page.note}</Common.Hint> : null}
       </Common.Stack>
     )
+  }
   if (page.kind === 'dialogue')
     return <Dialogue lines={page.lines} speech={speech} />
   if (page.kind === 'listening')
@@ -628,6 +676,19 @@ export function ReviewedLesson({
                   content: (
                     <LessonHomeworkClosing
                       materialKey={materialKey}
+                      active={pageId === page.id}
+                    />
+                  ),
+                }
+              if (page.kind === 'dialogue' && page.wordBank)
+                return {
+                  id: page.id,
+                  label: page.eyebrow + ' · ' + page.title,
+                  content: (
+                    <WordBankDialogue
+                      page={page}
+                      bank={page.wordBank}
+                      speech={speech}
                       active={pageId === page.id}
                     />
                   ),
