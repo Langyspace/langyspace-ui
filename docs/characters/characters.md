@@ -37,6 +37,8 @@ Documento inicial de continuidade · fonte-base `c771184` · 14 aulas ativas. Ca
 
 ## Manutenção
 
+**B1.04 · Must, might or can?** Emma e Daniel combinam uma viagem de ônibus. Lucas talvez não vá por causa de uma prova. Mark orienta Julia no primeiro dia de trabalho. Ana em Londres, Carlos na piscina, Sarah e Paul são exemplos desta aula. Os papéis ficam restritos a estas situações. Fonte em `stories/materials/Course/lessons/b1-04.json`.
+
 **Cenas162 — café, mudança e terminal:** Ana representa a cliente e Kim a barista na A1.10, mantendo o papel do diálogo. Na A2.05, Ana segura a caixa e Kim está pronta para ajudar; unpack hoje/paint amanhã são planos deste caso, sem estabelecer mudança de residência ou nova rotina biográfica. A mensagem de Owen permanece como existente e não recebe identidade visual por associação à imagem. Passageiros e motorista da C1.09 são adultos genéricos; as duas vistas reaproveitam o mesmo grupo para comparar momentos, sem nomes, contagens medidas ou biografias inferidas. Prompt1.8 literal, originais e requests em `docs/epics/scene-expansion162/`.
 
 **Cenas161 — assistência, convivência e hotel:** as quatro imagens usam Ana/Kim com as identidades visuais existentes. Na B2.06, Ana representa a cliente e Kim a atendente; na A1.08, Ana é a hóspede e Kim a recepcionista; na B2.10, os papéis visuais de hóspede/recepcionista são Kim/Ana. São papéis de simulação, não novas profissões nem uma cronologia entre aulas. Na C1.04, o ambiente compartilhado ilustra duas necessidades do caso; não fixa que Ana/Kim moram juntas ou que a família de Kim tem determinado fuso. Não alterar gravações válidas para atribuir biografia à cena. Prompts e recibos literais em `docs/epics/scene-expansion161/`.

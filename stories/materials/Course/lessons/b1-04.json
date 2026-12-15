@@ -2,20 +2,20 @@
   "version": 81,
   "code": "B1.04",
   "key": "b1-04",
-  "title": "Whose bag is this?",
-  "goal": "Separate clues from proof and ask a useful checking question",
-  "freeConversationInstruction": "You find a bag by an empty bench. What might tell you whose it is? Compare your guesses or share a time you lost something",
-  "freeConversationMinutes": 10,
+  "title": "Must, might or can?",
+  "goal": "Talk about rules, permission and abilities. Say what might happen and make deductions",
+  "freeConversationInstruction": "What might happen on your next trip? Ask your teacher what you must pack and what you can leave at home",
+  "freeConversationMinutes": 3,
   "pages": [
     {
       "id": "s1",
       "kind": "cover",
-      "minutes": 2
+      "minutes": 1
     },
     {
       "id": "s2",
       "title": "Name the pictures",
-      "minutes": 5,
+      "minutes": 2,
       "eyebrow": "Vocabulary",
       "kind": "vocabulary",
       "instruction": "Say each word or expression in English, then click a picture to check and listen",
@@ -145,7 +145,7 @@
       "kind": "source",
       "title": "Read and answer",
       "instruction": "Read the text and use its details to answer the questions",
-      "minutes": 4,
+      "minutes": 2,
       "eyebrow": "Reading",
       "subject": "A backpack by the café table",
       "paragraphs": [
@@ -175,332 +175,939 @@
       ]
     },
     {
+      "id": "s_warmup1",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "Your friend has a very high fever. What do you say?",
+      "instruction": "Choose the best reply. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-fever",
+        "alt": "A friend in bed holding a thermometer"
+      },
+      "options": [
+        "You must see a doctor.",
+        "You mustn’t see a doctor.",
+        "You can’t see a doctor."
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_warmup2",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "The museum sign says “NO PHOTOS”. What’s the rule?",
+      "instruction": "Choose the best reply. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-museum",
+        "alt": "A crossed-out camera beside a museum exhibit"
+      },
+      "options": [
+        "You must take photos here.",
+        "You might take photos here.",
+        "You mustn’t take photos here."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_warmup3",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "There are clouds, but you’re unsure about the weather. What do you say?",
+      "instruction": "Choose the best reply. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-clouds",
+        "alt": "Clouds gathering over a city"
+      },
+      "options": [
+        "It can’t rain later.",
+        "It might rain later.",
+        "It mustn’t rain later."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_warmup4",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "Ana lived in London for ten years. What would you guess?",
+      "instruction": "Choose the most likely answer. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-london",
+        "alt": "Ana in London by the Thames"
+      },
+      "options": [
+        "She can’t speak English.",
+        "She mustn’t speak English.",
+        "She must speak English very well."
+      ],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_warmup5",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "You both had a huge lunch ten minutes ago. Your friend says, “I’m starving!” How do you react?",
+      "instruction": "Show surprise. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-lunch",
+        "alt": "A friend leaning back beside a stack of empty plates"
+      },
+      "options": [
+        "You can’t be hungry!",
+        "You mustn’t be hungry!",
+        "You must be hungry!"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "id": "s_warmup6",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "There’s a party on Saturday, but you may have to work. Your boss will tell you tomorrow. What do you say?",
+      "instruction": "Choose the best reply. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-party",
+        "alt": "A cake and balloons ready for a party"
+      },
+      "options": [
+        "I must go to the party.",
+        "I might not go to the party.",
+        "I mustn’t go to the party."
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": "s_warmup7",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "Carlos never learned how to swim. What can you say about his ability?",
+      "instruction": "Choose the best reply. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-pool",
+        "alt": "Carlos in a life jacket beside a pool"
+      },
+      "options": ["He mustn’t swim.", "He might swim.", "He can’t swim."],
+      "correctIndex": 2
+    },
+    {
+      "id": "s_warmup8",
+      "kind": "image-choice",
+      "minutes": 0.75,
+      "eyebrow": "Warm-up",
+      "title": "The restaurant sign says “DOGS WELCOME”. What does it mean?",
+      "instruction": "Choose the best reply. Why are the other two wrong?",
+      "choiceGroup": "modals",
+      "image": {
+        "src": "b1-04-choice-dog",
+        "alt": "A dog at an outdoor café"
+      },
+      "options": [
+        "You must bring your dog.",
+        "You can bring your dog.",
+        "You can’t bring your dog."
+      ],
+      "correctIndex": 1
+    },
+    {
       "id": "s_dialogue1",
       "kind": "dialogue",
-      "title": "Practise the conversation",
-      "instruction": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions",
-      "minutes": 4,
+      "minutes": 3,
       "eyebrow": "Guided conversation · 1/2",
+      "title": "Practise the conversation",
+      "instruction": "You are Emma and your teacher is Daniel. Plan the weekend trip together",
+      "dialogueGroup": "trip",
       "lines": [
         {
-          "id": "B104-D81.1",
-          "speaker": "Kim",
-          "text": "Someone has left a backpack by our table. Should we take it to reception?",
-          "audioText": "Someone has left a backpack by our table. Should we take it to reception?",
-          "translation": "Alguém deixou uma mochila perto da mesa. Devemos levá-la à recepção?"
+          "id": "B104.trip.1",
+          "speaker": "Emma",
+          "text": "I’m so excited about our trip! What time is the bus?",
+          "audioText": "I’m so excited about our trip! What time is the bus?",
+          "translation": "Estou tão animada com a nossa viagem! Que horas sai o ônibus?"
         },
         {
-          "id": "B104-D81.2",
-          "speaker": "Ana",
-          "text": "Yes. There’s a boarding pass visible in the open pocket. The owner might be travelling",
-          "audioText": "Yes. There’s a boarding pass visible in the open pocket. The owner might be travelling.",
-          "translation": "Sim. Tem um cartão de embarque visível no bolso aberto. A pessoa pode estar viajando"
+          "id": "B104.trip.2",
+          "speaker": "Daniel",
+          "text": "At 7 a.m. We must be at the station by 6:30",
+          "audioText": "At 7 a.m. We must be at the station by 6:30.",
+          "translation": "Às 7 da manhã. Precisamos estar na rodoviária até as 6h30"
         },
         {
-          "id": "B104-D81.3",
-          "speaker": "Kim",
-          "text": "Maybe, but it could be an old pass. We don’t know the date",
-          "audioText": "Maybe, but it could be an old pass. We don’t know the date.",
-          "translation": "Talvez, mas pode ser antigo. Não sabemos a data"
+          "id": "B104.trip.3",
+          "speaker": "Emma",
+          "text": "That’s early! Can I bring my big suitcase?",
+          "audioText": "That’s early! Can I bring my big suitcase?",
+          "translation": "Que cedo! Posso levar minha mala grande?"
         },
         {
-          "id": "B104-D81.4",
-          "speaker": "Ana",
-          "text": "True. There’s also a charger and a black notebook",
-          "audioText": "True. There’s also a charger and a black notebook.",
-          "translation": "Verdade. Também tem um carregador e um caderno preto"
+          "id": "B104.trip.4",
+          "speaker": "Daniel",
+          "text": "No, you can’t. Each person can only take one small bag",
+          "audioText": "No, you can’t. Each person can only take one small bag.",
+          "translation": "Não, não pode. Cada pessoa só pode levar uma bolsa pequena"
+        },
+        {
+          "id": "B104.trip.5",
+          "speaker": "Emma",
+          "text": "OK. What about the weather?",
+          "audioText": "OK. What about the weather?",
+          "translation": "Tudo bem. E como vai estar o tempo?"
+        },
+        {
+          "id": "B104.trip.6",
+          "speaker": "Daniel",
+          "text": "It might rain on Saturday, so bring a jacket",
+          "audioText": "It might rain on Saturday, so bring a jacket.",
+          "translation": "Talvez chova no sábado, então leve uma jaqueta"
         }
-      ],
-      "questions": [
-        {
-          "id": "d0",
-          "prompt": "Where was the backpack left?",
-          "hint": "It was left …",
-          "answer": "The backpack was left by their table"
-        },
-        {
-          "id": "s_dialogue1.q98.2",
-          "prompt": "Why might the owner be travelling?",
-          "hint": "There’s a …",
-          "answer": "There is a boarding pass visible in the open pocket"
-        },
-        {
-          "id": "s_dialogue1.q98.3",
-          "prompt": "Does the boarding pass prove the owner is travelling today?",
-          "hint": "No, it could be …",
-          "answer": "No, the pass could be old and they don’t know its date"
-        }
-      ],
-      "dialogueGroup": "b1-04.model"
+      ]
     },
     {
       "id": "s_dialogue2",
       "kind": "dialogue",
-      "title": "Practise the conversation",
-      "instruction": "You are Ana and Teacher is Kim. Practise together, swap roles, then answer the questions",
-      "minutes": 4,
+      "minutes": 3,
       "eyebrow": "Guided conversation · 2/2",
+      "title": "Practise the conversation",
+      "instruction": "Finish planning the trip. Swap roles, practise both parts again, then answer the questions",
+      "dialogueGroup": "trip",
       "lines": [
         {
-          "id": "B104-D81.5",
-          "speaker": "Kim",
-          "text": "Those are common things. What detail could help reception identify it?",
-          "audioText": "Those are common things. What detail could help reception identify it?",
-          "translation": "São coisas comuns. Que detalhe ajudaria a recepção a identificar?"
+          "id": "B104.trip.7",
+          "speaker": "Emma",
+          "text": "Good idea. Is Lucas coming with us?",
+          "audioText": "Good idea. Is Lucas coming with us?",
+          "translation": "Boa ideia. O Lucas vai com a gente?"
         },
         {
-          "id": "B104-D81.6",
-          "speaker": "Ana",
-          "text": "The notebook has a silver star, and the key ring is a red fish",
-          "audioText": "The notebook has a silver star, and the key ring is a red fish.",
-          "translation": "O caderno tem uma estrela prateada e o chaveiro é um peixe vermelho"
+          "id": "B104.trip.8",
+          "speaker": "Daniel",
+          "text": "I’m not sure. He might not come because he has a test on Monday",
+          "audioText": "I’m not sure. He might not come because he has a test on Monday.",
+          "translation": "Não sei ao certo. Talvez ele não vá porque tem uma prova na segunda"
         },
         {
-          "id": "B104-D81.7",
-          "speaker": "Kim",
-          "text": "That’s more useful. Let’s let the caller describe those before we suggest them",
-          "audioText": "That’s more useful. Let’s let the caller describe those before we suggest them.",
-          "translation": "Isso ajuda mais. Vamos deixar quem ligar descrever antes de sugerirmos"
+          "id": "B104.trip.9",
+          "speaker": "Emma",
+          "text": "Poor Lucas. He must be stressed",
+          "audioText": "Poor Lucas. He must be stressed.",
+          "translation": "Coitado do Lucas. Ele deve estar estressado"
         },
         {
-          "id": "B104-D81.8",
-          "speaker": "Ana",
-          "text": "Agreed. We can make a guess, but we shouldn’t hand it over without checking",
-          "audioText": "Agreed. We can make a guess, but we shouldn’t hand it over without checking.",
-          "translation": "Concordo. Podemos levantar uma hipótese, mas não entregar sem conferir"
+          "id": "B104.trip.10",
+          "speaker": "Daniel",
+          "text": "He is! Oh, one more thing: we mustn’t forget our IDs. The hotel won’t accept us without them",
+          "audioText": "He is! Oh, one more thing: we mustn’t forget our IDs. The hotel won’t accept us without them.",
+          "translation": "Está mesmo! Ah, mais uma coisa. Não podemos esquecer nossos documentos. O hotel não vai nos aceitar sem eles"
+        },
+        {
+          "id": "B104.trip.11",
+          "speaker": "Emma",
+          "text": "Wait, is this hotel only $20 a night? That can’t be right!",
+          "audioText": "Wait, is this hotel only $20 a night? That can’t be right!",
+          "translation": "Espera, a diária deste hotel é só 20 dólares? Não pode ser!"
+        },
+        {
+          "id": "B104.trip.12",
+          "speaker": "Daniel",
+          "text": "It is! I can find great deals online. It’s my superpower",
+          "audioText": "It is! I can find great deals online. It’s my superpower.",
+          "translation": "É sim! Sei encontrar ótimas ofertas na internet. É o meu superpoder"
+        }
+      ]
+    },
+    {
+      "id": "s_dialogue3",
+      "kind": "dialogue",
+      "minutes": 3,
+      "eyebrow": "A weekend trip",
+      "title": "Answer the questions",
+      "instruction": "Use these lines from Emma and Daniel’s conversation to explain your answers",
+      "lines": [
+        {
+          "id": "B104.trip.1",
+          "speaker": "Emma",
+          "text": "I’m so excited about our trip! What time is the bus?",
+          "audioText": "I’m so excited about our trip! What time is the bus?",
+          "translation": "Estou tão animada com a nossa viagem! Que horas sai o ônibus?"
+        },
+        {
+          "id": "B104.trip.2",
+          "speaker": "Daniel",
+          "text": "At 7 a.m. We must be at the station by 6:30",
+          "audioText": "At 7 a.m. We must be at the station by 6:30.",
+          "translation": "Às 7 da manhã. Precisamos estar na rodoviária até as 6h30"
+        },
+        {
+          "id": "B104.trip.7",
+          "speaker": "Emma",
+          "text": "Good idea. Is Lucas coming with us?",
+          "audioText": "Good idea. Is Lucas coming with us?",
+          "translation": "Boa ideia. O Lucas vai com a gente?"
+        },
+        {
+          "id": "B104.trip.8",
+          "speaker": "Daniel",
+          "text": "I’m not sure. He might not come because he has a test on Monday",
+          "audioText": "I’m not sure. He might not come because he has a test on Monday.",
+          "translation": "Não sei ao certo. Talvez ele não vá porque tem uma prova na segunda"
+        },
+        {
+          "id": "B104.trip.9",
+          "speaker": "Emma",
+          "text": "Poor Lucas. He must be stressed",
+          "audioText": "Poor Lucas. He must be stressed.",
+          "translation": "Coitado do Lucas. Ele deve estar estressado"
+        },
+        {
+          "id": "B104.trip.10",
+          "speaker": "Daniel",
+          "text": "He is! Oh, one more thing: we mustn’t forget our IDs. The hotel won’t accept us without them",
+          "audioText": "He is! Oh, one more thing: we mustn’t forget our IDs. The hotel won’t accept us without them.",
+          "translation": "Está mesmo! Ah, mais uma coisa. Não podemos esquecer nossos documentos. O hotel não vai nos aceitar sem eles"
+        },
+        {
+          "id": "B104.trip.11",
+          "speaker": "Emma",
+          "text": "Wait, is this hotel only $20 a night? That can’t be right!",
+          "audioText": "Wait, is this hotel only $20 a night? That can’t be right!",
+          "translation": "Espera, a diária deste hotel é só 20 dólares? Não pode ser!"
         }
       ],
       "questions": [
         {
-          "id": "d1",
-          "prompt": "What makes the notebook distinctive?",
-          "hint": "It has …",
-          "answer": "The black notebook has a silver star"
+          "id": "trip-q1",
+          "prompt": "Why might Lucas stay home?",
+          "hint": "What does he have on Monday?",
+          "answer": "Lucas might stay home because he has a test on Monday."
         },
         {
-          "id": "s_dialogue2.q98.2",
-          "prompt": "What does the key ring look like?",
-          "hint": "It’s a …",
-          "answer": "The key ring is a red fish"
+          "id": "trip-q2",
+          "prompt": "What must they take with them?",
+          "hint": "What will the hotel ask for?",
+          "answer": "They must take their IDs because the hotel won’t accept them without identification."
         },
         {
-          "id": "s_dialogue2.q98.3",
-          "prompt": "How should reception check those details?",
-          "hint": "The caller should describe … before …",
-          "answer": "The caller should describe the details before reception suggests them"
+          "id": "trip-q3",
+          "prompt": "Why is Emma surprised about the hotel?",
+          "hint": "How much is one night?",
+          "answer": "Emma is surprised because the hotel costs only $20 a night."
+        },
+        {
+          "id": "trip-q4",
+          "prompt": "Find one must for obligation and one must for deduction.",
+          "hint": "Compare the time at the station with how Lucas feels.",
+          "answer": "“We must be at the station by 6:30” is an obligation. “He must be stressed” is a deduction."
         }
       ],
-      "dialogueGroup": "b1-04.model"
+      "dialogueGroup": "trip"
+    },
+    {
+      "id": "s_personal",
+      "kind": "questions",
+      "minutes": 3,
+      "eyebrow": "Speaking practice",
+      "title": "Talk about yourself",
+      "instruction": "Use can and can’t. Ask your teacher the same questions and follow up with “Why?”",
+      "questionPurpose": "conversation",
+      "items": [
+        {
+          "id": "s_personal-1",
+          "prompt": "What can you do really well? How did you learn it?",
+          "cue": "Name a skill and how you learnt it",
+          "hint": "I can … really well. I learnt by …"
+        },
+        {
+          "id": "s_personal-2",
+          "prompt": "What is something you can’t do but would love to learn?",
+          "cue": "Pick a skill to learn",
+          "hint": "I can’t … yet, but I’d love to …"
+        },
+        {
+          "id": "s_personal-3",
+          "prompt": "What can’t you live without? Why?",
+          "cue": "Name something essential",
+          "hint": "I can’t live without … because …"
+        },
+        {
+          "id": "s_personal-4",
+          "prompt": "What can people do in your city on a rainy day?",
+          "cue": "Suggest an indoor activity",
+          "hint": "When it rains, you can …"
+        }
+      ]
     },
     {
       "id": "s_grammar",
       "kind": "grammar",
+      "minutes": 2,
       "eyebrow": "Grammar",
-      "title": "Make present deductions with must, might and can’t",
-      "instruction": "Use a modal plus a base verb to show how strongly you interpret the evidence",
-      "minutes": 3,
-      "layout": "patterns",
-      "columns": {
-        "subject": "Meaning",
-        "verb": "Form",
-        "example": "Pattern and examples"
-      },
+      "title": "Use must and might",
+      "instruction": "Say the modal that fits each meaning. Reveal the example to check",
       "rows": [
         {
-          "id": "0",
-          "subject": "Strong deduction",
-          "verb": "must + base verb",
-          "example": "The indicator is empty. The battery must need charging"
-        },
-        {
           "id": "1",
-          "subject": "Possible explanation",
-          "verb": "might / may / could + base verb",
-          "example": "The owner might be travelling. The pass could be old"
+          "subject": "A duty",
+          "verb": "must",
+          "example": "You must wear a seat belt.",
+          "audioId": "B104.s_grammar.1"
         },
         {
           "id": "2",
-          "subject": "Strong negative deduction",
-          "verb": "can’t + base verb",
-          "example": "This blue bag can’t be the all-white bag described"
-        }
-      ],
-      "note": "These modals express deduction here, not obligation or permission. They have no -s ending and take a base verb without to."
-    },
-    {
-      "id": "s_choice_label",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Make a strong deduction",
-      "instruction": "The clipped ID belongs to Maya. Say whose bag it probably is, then decide how to check",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-label",
-        "alt": "An adult looks at an ID card clipped to a bag."
-      },
-      "options": [
-        "It must be Maya’s bag.",
-        "It can’t be Maya’s bag.",
-        "Maya must have bought it today."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_choice_colour",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Leave room for uncertainty",
-      "instruction": "You know the colour but have no other clue. Explain what the evidence supports",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-colour",
-        "alt": "Two similar blue backpacks are side by side."
-      },
-      "options": [
-        "It might be his; his bag is blue.",
-        "It’s definitely his.",
-        "It can’t be his; it’s blue."
-      ],
-      "correctIndex": 0
-    },
-    {
-      "id": "s_personal",
-      "kind": "activity",
-      "title": "Interpret the objects",
-      "instruction": "Look at the objects found at reception. Discuss possible owners with Teacher and explain your evidence",
-      "minutes": 3,
-      "eyebrow": "Discuss the situation"
-    },
-    {
-      "id": "s_choice_key",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Rule out an option",
-      "instruction": "You always use a green tag. Explain why this one isn’t yours, then suggest another check",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-key",
-        "alt": "A soft bag by a desk has a bright red tag."
-      },
-      "options": [
-        "This must be my bag.",
-        "I bought this bag yesterday.",
-        "It can’t be mine; mine has a green tag."
-      ],
-      "correctIndex": 2
-    },
-    {
-      "id": "s_choice_near",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Ask the owner a checking question",
-      "instruction": "You’re checking whether the coat is theirs. Ask without accusing anyone",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-near",
-        "alt": "A person is standing by an unattended coat."
-      },
-      "options": [
-        "Why did you take my coat?",
-        "Did you leave a grey coat by the door?",
-        "Are you sure it’s my coat?"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "id": "s_mission",
-      "kind": "activity",
-      "title": "Find the owner",
-      "instruction": "Use the clues to suggest an explanation and tell me what to check",
-      "minutes": 5,
-      "eyebrow": "Speaking task"
-    },
-    {
-      "id": "s_listening",
-      "kind": "listening",
-      "title": "Listen and answer",
-      "instruction": "A caller gives matching details. Listen for the new information and decide how to respond",
-      "minutes": 5,
-      "eyebrow": "Listening",
-      "message": "Hi, Ana. Reception has spoken to a caller about the backpack. The caller described a black notebook with a silver star and a red fish key ring, without being told those details first. Both descriptions match the objects in our example. That makes the claim more plausible, but reception still needs to follow its collection procedure. Could you explain why the matching details are stronger evidence than simply having a charger, and say what still needs to be checked?",
-      "audioText": "Hi, Ana. Reception has spoken to a caller about the backpack. The caller described a black notebook with a silver star and a red fish key ring, without being told those details first. Both descriptions match the objects in our example. That makes the claim more plausible, but reception still needs to follow its collection procedure. Could you explain why the matching details are stronger evidence than simply having a charger, and say what still needs to be checked?",
-      "audioId": "B104-L81.1",
-      "greeting": "Someone has called about the backpack",
-      "items": [
-        {
-          "id": "listen",
-          "prompt": "What did the caller correctly describe?",
-          "hint": "The caller described … and …",
-          "answer": "The caller described the black notebook with a silver star and the red fish key ring"
+          "subject": "A strong guess",
+          "verb": "must",
+          "example": "She’s yawning. She must be tired.",
+          "audioId": "B104.s_grammar.2"
         },
         {
-          "id": "s_listening.q98.2",
-          "prompt": "Why are those details stronger evidence than a charger?",
-          "hint": "They are more …",
-          "answer": "The notebook design and key ring are more distinctive than a common charger"
+          "id": "3",
+          "subject": "A ban",
+          "verb": "mustn’t",
+          "example": "You mustn’t smoke here.",
+          "audioId": "B104.s_grammar.3"
         },
         {
-          "id": "s_listening.q98.3",
-          "prompt": "What still needs to happen before collection?",
-          "hint": "Reception still needs to …",
-          "answer": "Reception still needs to follow its collection procedure"
+          "id": "4",
+          "subject": "Maybe",
+          "verb": "might",
+          "example": "I might travel in July.",
+          "audioId": "B104.s_grammar.4"
+        },
+        {
+          "id": "5",
+          "subject": "Maybe not",
+          "verb": "might not",
+          "example": "He might not come to the party.",
+          "audioId": "B104.s_grammar.5"
         }
       ],
-      "greetingTimestamp": "10:00",
-      "voiceTimestamp": "10:01",
-      "contact": {
-        "name": "Kim"
+      "columns": {
+        "subject": "Use",
+        "verb": "Modal",
+        "example": "Modal and example"
+      },
+      "revealRows": true,
+      "recordedExamples": true,
+      "note": "Use the base verb after a modal. We say “must wear” and “might travel”.",
+      "layout": "patterns"
+    },
+    {
+      "id": "s_can",
+      "kind": "grammar",
+      "minutes": 2,
+      "eyebrow": "Grammar",
+      "title": "Use can and can’t",
+      "instruction": "Say the modal that fits each meaning. Reveal the example to check",
+      "rows": [
+        {
+          "id": "1",
+          "subject": "Ability",
+          "verb": "can",
+          "example": "I can cook.",
+          "audioId": "B104.s_can.1"
+        },
+        {
+          "id": "2",
+          "subject": "Allowed",
+          "verb": "can",
+          "example": "You can sit here.",
+          "audioId": "B104.s_can.2"
+        },
+        {
+          "id": "3",
+          "subject": "Lack of ability",
+          "verb": "can’t",
+          "example": "I can’t drive.",
+          "audioId": "B104.s_can.3"
+        },
+        {
+          "id": "4",
+          "subject": "Not allowed",
+          "verb": "can’t",
+          "example": "You can’t park here.",
+          "audioId": "B104.s_can.4"
+        },
+        {
+          "id": "5",
+          "subject": "Very unlikely",
+          "verb": "can’t",
+          "example": "That can’t be Tom. He’s in Japan!",
+          "audioId": "B104.s_can.5"
+        }
+      ],
+      "columns": {
+        "subject": "Use",
+        "verb": "Modal",
+        "example": "Modal and example"
+      },
+      "revealRows": true,
+      "recordedExamples": true,
+      "note": "For questions, put the modal first. “Can I sit here?” “Yes, you can.”",
+      "layout": "patterns"
+    },
+    {
+      "id": "s_phone",
+      "kind": "grammar",
+      "minutes": 2,
+      "eyebrow": "Grammar",
+      "title": "The phone rings. Who is it?",
+      "instruction": "Guess who’s calling. Say how sure you are, then check",
+      "rows": [
+        {
+          "id": "1",
+          "subject": "She always calls at this time.",
+          "verb": "Almost certain",
+          "example": "It must be Mom.",
+          "audioId": "B104.s_phone.1"
+        },
+        {
+          "id": "2",
+          "subject": "You’re not sure.",
+          "verb": "Possible",
+          "example": "It might be Mom.",
+          "audioId": "B104.s_phone.2"
+        },
+        {
+          "id": "3",
+          "subject": "She’s sleeping.",
+          "verb": "Almost impossible",
+          "example": "It can’t be Mom.",
+          "audioId": "B104.s_phone.3"
+        }
+      ],
+      "columns": {
+        "subject": "Clue",
+        "verb": "Certainty",
+        "example": "Certainty and guess"
+      },
+      "revealRows": true,
+      "recordedExamples": true,
+      "layout": "patterns"
+    },
+    {
+      "id": "s_form",
+      "kind": "grammar",
+      "minutes": 2,
+      "eyebrow": "Speaking practice",
+      "title": "Correct the modal verbs",
+      "instruction": "Correct each mistake aloud, then check the rule",
+      "rows": [
+        {
+          "id": "1",
+          "subject": "I must to go.",
+          "verb": "Use the base verb without “to”.",
+          "example": "I must go.",
+          "audioId": "B104.s_form.1"
+        },
+        {
+          "id": "2",
+          "subject": "She cans swim.",
+          "verb": "Keep the modal the same for he, she and it.",
+          "example": "She can swim.",
+          "audioId": "B104.s_form.2"
+        },
+        {
+          "id": "3",
+          "subject": "I don’t can go.",
+          "verb": "Add “not” to the modal. Can’t is short for cannot.",
+          "example": "I can’t go.",
+          "audioId": "B104.s_form.3"
+        }
+      ],
+      "columns": {
+        "subject": "Mistake",
+        "verb": "Rule",
+        "example": "Rule and correction"
+      },
+      "revealRows": true,
+      "recordedExamples": true,
+      "layout": "patterns"
+    },
+    {
+      "id": "s_compare",
+      "kind": "grammar",
+      "minutes": 2,
+      "eyebrow": "Grammar",
+      "title": "Compare rules and deductions",
+      "instruction": "Compare mustn’t with don’t have to. Then compare must with can’t",
+      "rows": [
+        {
+          "id": "1",
+          "subject": "A ban",
+          "verb": "mustn’t",
+          "example": "You mustn’t go.",
+          "audioId": "B104.s_compare.1"
+        },
+        {
+          "id": "2",
+          "subject": "No need",
+          "verb": "don’t have to",
+          "example": "You don’t have to go.",
+          "audioId": "B104.s_compare.2"
+        },
+        {
+          "id": "3",
+          "subject": "Almost sure",
+          "verb": "must",
+          "example": "It must be Mom.",
+          "audioId": "B104.s_phone.1"
+        },
+        {
+          "id": "4",
+          "subject": "Very unlikely",
+          "verb": "can’t",
+          "example": "It can’t be Mom.",
+          "audioId": "B104.s_phone.3"
+        }
+      ],
+      "columns": {
+        "subject": "Use",
+        "verb": "Modal",
+        "example": "Form and example"
+      },
+      "revealRows": false,
+      "recordedExamples": true,
+      "note": "For deductions, the opposite of must is can’t. Mustn’t means something is forbidden.",
+      "layout": "patterns"
+    },
+    {
+      "id": "s_work1",
+      "kind": "dialogue",
+      "minutes": 3.5,
+      "eyebrow": "First day at work · 1/2",
+      "title": "Complete the conversation",
+      "instruction": "You are Julia and your teacher is Mark. Say the missing words. You can reuse them",
+      "dialogueGroup": "work",
+      "lines": [
+        {
+          "id": "B104.work.1",
+          "speaker": "Mark",
+          "text": "Welcome, Julia! First, you must wear your ID badge at all times. It’s a company rule",
+          "audioText": "Welcome, Julia! First, you must wear your ID badge at all times. It’s a company rule.",
+          "parts": [
+            "Welcome, Julia! First, you (1) ",
+            {
+              "id": "gap-1",
+              "answer": "must"
+            },
+            " wear your ID badge at all times. It’s a company rule"
+          ]
+        },
+        {
+          "id": "B104.work.2",
+          "speaker": "Julia",
+          "text": "Got it. Can I drink coffee at my desk?",
+          "audioText": "Got it. Can I drink coffee at my desk?",
+          "parts": [
+            "Got it. (2) ",
+            {
+              "id": "gap-2",
+              "answer": "Can"
+            },
+            " I drink coffee at my desk?"
+          ]
+        },
+        {
+          "id": "B104.work.3",
+          "speaker": "Mark",
+          "text": "Yes, coffee is fine. Is there anyone you’d like to meet?",
+          "audioText": "Yes, coffee is fine. Is there anyone you’d like to meet?"
+        },
+        {
+          "id": "B104.work.4",
+          "speaker": "Julia",
+          "text": "Yes, Sarah. Is she here today?",
+          "audioText": "Yes, Sarah. Is she here today?"
+        },
+        {
+          "id": "B104.work.5",
+          "speaker": "Mark",
+          "text": "I’m not sure. She might be in a meeting. Let me check",
+          "audioText": "I’m not sure. She might be in a meeting. Let me check.",
+          "parts": [
+            "I’m not sure. She (3) ",
+            {
+              "id": "gap-3",
+              "answer": "might"
+            },
+            " be in a meeting. Let me check"
+          ]
+        },
+        {
+          "id": "B104.work.6",
+          "speaker": "Julia",
+          "text": "Is that her, by the window?",
+          "audioText": "Is that her, by the window?"
+        },
+        {
+          "id": "B104.work.7",
+          "speaker": "Mark",
+          "text": "No, that can’t be Sarah. Sarah is on the second floor today",
+          "audioText": "No, that can’t be Sarah. Sarah is on the second floor today.",
+          "parts": [
+            "No, that (4) ",
+            {
+              "id": "gap-4",
+              "answer": "can’t"
+            },
+            " be Sarah. Sarah is on the second floor today"
+          ]
+        }
+      ],
+      "wordBank": {
+        "words": ["must", "mustn’t", "might", "might not", "can", "can’t"],
+        "start": 1,
+        "firstSpeaker": "Mark"
       }
     },
     {
-      "id": "s_reply",
-      "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Compare the caller’s description with the objects and recommend the next check",
-      "minutes": 2,
-      "eyebrow": "Your turn"
+      "id": "s_work2",
+      "kind": "dialogue",
+      "minutes": 3.5,
+      "eyebrow": "First day at work · 2/2",
+      "title": "Complete the conversation",
+      "instruction": "Complete Julia and Mark’s conversation. Swap roles and practise again",
+      "dialogueGroup": "work",
+      "lines": [
+        {
+          "id": "B104.work.8",
+          "speaker": "Julia",
+          "text": "Oh, look! There’s a cake with Paul’s name and candles on it",
+          "audioText": "Oh, look! There’s a cake with Paul’s name and candles on it."
+        },
+        {
+          "id": "B104.work.9",
+          "speaker": "Mark",
+          "text": "Then it must be his birthday!",
+          "audioText": "Then it must be his birthday!",
+          "parts": [
+            "Then it (5) ",
+            {
+              "id": "gap-5",
+              "answer": "must"
+            },
+            " be his birthday!"
+          ]
+        },
+        {
+          "id": "B104.work.10",
+          "speaker": "Julia",
+          "text": "How nice! Are you coming to the team lunch on Friday?",
+          "audioText": "How nice! Are you coming to the team lunch on Friday?"
+        },
+        {
+          "id": "B104.work.11",
+          "speaker": "Mark",
+          "text": "I don’t know yet. I might not come, because I have a lot of work",
+          "audioText": "I don’t know yet. I might not come, because I have a lot of work.",
+          "parts": [
+            "I don’t know yet. I (6) ",
+            {
+              "id": "gap-6",
+              "answer": "might not"
+            },
+            " come, because I have a lot of work"
+          ]
+        },
+        {
+          "id": "B104.work.12",
+          "speaker": "Julia",
+          "text": "That’s a shame. By the way, I have a problem. I can’t log in to my computer. It says “wrong password”",
+          "audioText": "That’s a shame. By the way, I have a problem. I can’t log in to my computer. It says “wrong password”.",
+          "parts": [
+            "That’s a shame. By the way, I have a problem. I (7) ",
+            {
+              "id": "gap-7",
+              "answer": "can’t"
+            },
+            " log in to my computer. It says “wrong password”"
+          ]
+        },
+        {
+          "id": "B104.work.13",
+          "speaker": "Mark",
+          "text": "I’ll help you. But remember, you mustn’t share your password with anyone. It’s strictly forbidden",
+          "audioText": "I’ll help you. But remember, you mustn’t share your password with anyone. It’s strictly forbidden.",
+          "parts": [
+            "I’ll help you. But remember, you (8) ",
+            {
+              "id": "gap-8",
+              "answer": "mustn’t",
+              "alternative": {
+                "answer": "can’t",
+                "audioId": "B104.work.13.alt",
+                "audioText": "I’ll help you. But remember, you can’t share your password with anyone. It’s strictly forbidden."
+              }
+            },
+            " share your password with anyone. It’s strictly forbidden"
+          ]
+        },
+        {
+          "id": "B104.work.14",
+          "speaker": "Julia",
+          "text": "Don’t worry. I can keep a secret!",
+          "audioText": "Don’t worry. I can keep a secret!",
+          "parts": [
+            "Don’t worry. I (9) ",
+            {
+              "id": "gap-9",
+              "answer": "can"
+            },
+            " keep a secret!"
+          ]
+        }
+      ],
+      "wordBank": {
+        "words": ["must", "mustn’t", "might", "might not", "can", "can’t"],
+        "start": 5,
+        "firstSpeaker": "Mark"
+      }
     },
     {
-      "id": "s_choice_match",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Avoid assuming from location",
-      "instruction": "The chair is the only clue. Give a cautious deduction, then say what would make you more certain",
-      "minutes": 0.5,
-      "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-match",
-        "alt": "An umbrella is leaning near a friend’s chair."
-      },
-      "options": [
-        "It must be theirs because I know the owner.",
-        "It can’t belong to anybody.",
-        "It could be theirs. It was by their chair."
-      ],
-      "correctIndex": 2
+      "id": "s_mission",
+      "kind": "questions",
+      "minutes": 3,
+      "eyebrow": "Your turn",
+      "title": "Role-play the situation",
+      "instruction": "It’s your teacher’s first day at your work or school. Explain the rules",
+      "questionPurpose": "conversation",
+      "items": [
+        {
+          "id": "s_mission-1",
+          "prompt": "Hi! It’s my first day. What are the rules here?",
+          "cue": "Give one rule",
+          "hint": "Welcome! First, you must …"
+        },
+        {
+          "id": "s_mission-2",
+          "prompt": "Can I drink coffee at my desk?",
+          "cue": "Explain what’s allowed",
+          "hint": "Yes, you can. / No, you can’t, but you can …"
+        },
+        {
+          "id": "s_mission-3",
+          "prompt": "Is your boss or teacher here today?",
+          "cue": "Make a guess",
+          "hint": "I’m not sure. They might be …"
+        },
+        {
+          "id": "s_mission-4",
+          "prompt": "Is there anything I can’t do?",
+          "cue": "Say what’s forbidden",
+          "hint": "Remember, you mustn’t …"
+        }
+      ]
     },
     {
-      "id": "s_choice_found",
-      "kind": "image-choice",
-      "choiceGroup": "b1-04.classroom",
-      "title": "Suggest the next check",
-      "instruction": "The two tags look different. Suggest a check that can confirm whose bag it is",
-      "minutes": 0.5,
+      "id": "s_rules",
+      "kind": "questions",
+      "minutes": 4,
       "eyebrow": "Speaking practice",
-      "image": {
-        "src": "b1-04-choice-found",
-        "alt": "Someone compares two luggage tags on a counter."
-      },
-      "options": [
-        "Two tags prove that the bag is yours.",
-        "Shall we check the tag numbers with reception?",
-        "I’m sure I know who left them here."
-      ],
-      "correctIndex": 1
+      "title": "Discuss the rules",
+      "instruction": "Use must and mustn’t. Can you give me an example?",
+      "questionPurpose": "conversation",
+      "items": [
+        {
+          "id": "s_rules-1",
+          "prompt": "What must you do every day, even when you don’t want to?",
+          "cue": "Describe a daily duty",
+          "hint": "Even when I’m tired, I must …"
+        },
+        {
+          "id": "s_rules-2",
+          "prompt": "What rules did you have at home as a child? What was forbidden?",
+          "cue": "Remember a childhood rule",
+          "hint": "I had to … and I wasn’t allowed to …"
+        },
+        {
+          "id": "s_rules-3",
+          "prompt": "A tourist is visiting your country. What must they see? What mustn’t they do?",
+          "cue": "Give a tip and a warning",
+          "hint": "You must see … but you mustn’t …"
+        },
+        {
+          "id": "s_rules-4",
+          "prompt": "What must a person do to have a healthy relationship?",
+          "cue": "Share a relationship rule",
+          "hint": "Partners must … because …"
+        }
+      ]
+    },
+    {
+      "id": "s_plans",
+      "kind": "questions",
+      "minutes": 4,
+      "eyebrow": "Speaking practice",
+      "title": "Talk about possibilities",
+      "instruction": "Use might and might not. What else might happen?",
+      "questionPurpose": "conversation",
+      "items": [
+        {
+          "id": "s_plans-1",
+          "prompt": "What might you do next weekend?",
+          "cue": "Mention a possible plan",
+          "hint": "I might … if …"
+        },
+        {
+          "id": "s_plans-2",
+          "prompt": "Where might you be in five years?",
+          "cue": "Imagine your future",
+          "hint": "In five years, I might be …"
+        },
+        {
+          "id": "s_plans-3",
+          "prompt": "What is something you might not do again? Why?",
+          "cue": "Explain a change of mind",
+          "hint": "I might not … again because …"
+        },
+        {
+          "id": "s_plans-4",
+          "prompt": "How might technology change your job in the future?",
+          "cue": "Predict a change at work",
+          "hint": "Technology might help me …"
+        }
+      ]
+    },
+    {
+      "id": "s_deductions",
+      "kind": "questions",
+      "minutes": 3,
+      "eyebrow": "Speaking practice",
+      "title": "Make a deduction",
+      "instruction": "Use must, might or can’t. Are you sure, or is it just a possibility?",
+      "questionPurpose": "conversation",
+      "items": [
+        {
+          "id": "s_deductions-1",
+          "prompt": "Your neighbor just bought a third sports car. What do you think about their life?",
+          "cue": "Make a guess. What else is possible?",
+          "hint": "They must really like … Or they might …"
+        },
+        {
+          "id": "s_deductions-2",
+          "prompt": "Your best friend hasn’t answered your messages for two days. What might be the reason?",
+          "cue": "Think of two explanations",
+          "hint": "They might be … or they might have …"
+        },
+        {
+          "id": "s_deductions-3",
+          "prompt": "You hear a strange noise in the kitchen at 3 a.m. What is it? What can you do?",
+          "cue": "Guess what happened and decide what to do",
+          "hint": "It might be … It can’t be … I can …"
+        }
+      ]
     },
     {
       "id": "s_video102",
@@ -508,7 +1115,7 @@
       "eyebrow": "Watch and talk",
       "title": "Watch and answer",
       "instruction": "Watch the deductions, then separate a strong claim from other possibilities",
-      "minutes": 4,
+      "minutes": 2,
       "video": {
         "videoId": "u6hEQdGGMuc",
         "startSeconds": 9,
@@ -548,7 +1155,7 @@
       "kind": "homework",
       "title": "Before next class",
       "instruction": "Practise a useful exchange and bring one question",
-      "minutes": 2,
+      "minutes": 1,
       "eyebrow": "Practice",
       "tasks": [
         {
@@ -562,119 +1169,5 @@
       ]
     }
   ],
-  "activities": {
-    "s_mission": {
-      "type": "facts",
-      "title": "Observed clues",
-      "facts": [],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What can you observe without guessing?",
-          "hint": "I can see …"
-        },
-        {
-          "id": "@s_mission.q98.2",
-          "prompt": "What might the boarding pass suggest?",
-          "hint": "The owner might …, but …"
-        },
-        {
-          "id": "@s_mission.q98.3",
-          "prompt": "Which details would help reception check a claim?",
-          "hint": "I’d ask the caller to describe …"
-        }
-      ],
-      "questionPurpose": "response",
-      "image": "b1-04-lost-property123",
-      "pictures": [
-        {
-          "id": "found-items",
-          "index": 0,
-          "label": "Found at reception"
-        }
-      ],
-      "pictureGrid": {
-        "columns": 1,
-        "rows": 1,
-        "sourceAspectRatio": 1.5
-      }
-    },
-    "s_reply": {
-      "type": "facts",
-      "title": "Caller’s description",
-      "facts": [
-        {
-          "id": "claim",
-          "label": "Caller’s description",
-          "value": "Black notebook with a silver star · red fish key ring"
-        },
-        {
-          "id": "procedure",
-          "label": "Before collection",
-          "value": "Follow reception’s collection procedure"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Which parts of the caller’s description match?",
-          "hint": "The … and … both match"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "How strong is this evidence?",
-          "hint": "It makes the claim more plausible because …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What would you check before handing over the bag?",
-          "hint": "Reception still needs to …"
-        }
-      ],
-      "questionPurpose": "response",
-      "image": "b1-04-lost-property123"
-    },
-    "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "What might these objects tell us?",
-          "cue": "Suggest a possibility and name the supporting clue",
-          "hint": "The owner might … because …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "How sure are you?",
-          "cue": "Explain what the evidence does and does not show",
-          "hint": "I’m not sure, but …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What would help you check your guess?",
-          "cue": "Ask for evidence instead of treating a guess as a fact",
-          "hint": "It might be …, but I’d check … What do you think?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "image": "b1-04-lost-property123",
-      "pictures": [
-        {
-          "id": "found-items",
-          "index": 0,
-          "label": "Found at reception"
-        }
-      ],
-      "pictureGrid": {
-        "columns": 1,
-        "rows": 1,
-        "sourceAspectRatio": 1.5
-      }
-    }
-  }
+  "activities": {}
 }

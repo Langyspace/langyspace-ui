@@ -29,10 +29,30 @@ beforeEach(() => {
       disconnect() {}
     },
   )
-  vi.stubGlobal('matchMedia', () => ({ matches: false }))
+  vi.stubGlobal('matchMedia', () => ({
+    matches: false,
+    addEventListener: vi.fn(),
+    removeEventListener: vi.fn(),
+  }))
+  // jsdom has no layout. SlideDeck determines which page is accessible from the scroll event.
+  const rect = Element.prototype.getBoundingClientRect
+  vi.spyOn(Element.prototype, 'getBoundingClientRect').mockImplementation(
+    function (this: Element) {
+      if (this.hasAttribute('data-slide-viewport'))
+        return new DOMRect(0, 0, 1024, 768)
+      if (!this.hasAttribute('data-slide-id') || !this.parentElement)
+        return rect.call(this)
+      const viewport = this.parentElement
+      const index = Array.from(viewport.children).indexOf(this)
+      return new DOMRect(0, index * 768 - viewport.scrollTop, 1024, 768)
+    },
+  )
   Object.defineProperty(Element.prototype, 'scrollTo', {
     configurable: true,
-    value: vi.fn(),
+    value(this: Element, options: ScrollToOptions) {
+      this.scrollTop = options.top ?? 0
+      this.dispatchEvent(new Event('scroll'))
+    },
   })
   vi.spyOn(HTMLMediaElement.prototype, 'load').mockImplementation(() => {})
   vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(function (
