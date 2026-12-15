@@ -16,3 +16,11 @@ Base `b77f5d1bb45d62ea962ff1967ac839b6d95dc172`. Impacto visual direto. Revisão
 - Na prévia, a seta avançou da capa até a revisão. O exemplo de gramática tocou no primeiro clique e na repetição. O diálogo da viagem iniciou e a tradução abriu. As duas variantes da oitava lacuna tocaram na atividade e o slide permaneceu no lugar ao completar a sequência.
 - Os 45 novos MP3 foram decodificados por inteiro. Hashes conferidos, duração entre 1,07 e 6,64 segundos, pico máximo de −0,31 dBFS. Os seis áudios do vocabulário são os originais. A proveniência dos áudios e das ilustrações está em `stories/materials/Course/b1-04-modals-*-provenance.json`.
 - A revisão humana visual e de áudio continua pendente. Ouvir as gravações na aula e registrar os vínculos conforme o [guia de áudio](../../materials/audio-review.md) antes do export publicável. A reprodução externa do vídeo e a recepção da tela em uma chamada real continuam sem verificação. Sem alteração em contas, práticas salvas ou ambientes publicados.
+
+## Revisão das ilustrações
+
+Na primeira prévia, a capa usava 556 × 313 pixels de uma única imagem com nove cenas e cada exercício usava 465 × 310. Em 1920 × 1080, a aula ampliava esses recortes para 910 × 512 e 600 × 400.
+
+A nova capa e as oito situações foram geradas individualmente com o [prompt oficial](../../materials/prompts/langy-illustration-v1.8.txt) e convertidas para WebP sem recorte nem redimensionamento. A capa tem 1672 × 941 pixels e as situações têm 1536 × 1024. O registro de imagens vincula cada página ao original, ao prompt e aos hashes. Permaneceram os seis objetos do vocabulário e todos os áudios.
+
+Os seis testes focados do B1.04 passaram, incluindo a verificação de nove originais independentes. Em Chromium, as nove imagens carregaram sem ampliação ou transbordamento em 390 × 844, 1366 × 768 e 1920 × 1080. As capturas da capa e do aquecimento foram atualizadas nas duas larguras de revisão.

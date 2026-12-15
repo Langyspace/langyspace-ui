@@ -183,17 +183,8 @@
       "instruction": "Choose the best reply. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "A friend in bed holding a thermometer",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 47,
-          "row": 1,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-fever",
+        "alt": "A friend in bed holding a thermometer"
       },
       "options": [
         "You must see a doctor.",
@@ -211,17 +202,8 @@
       "instruction": "Choose the best reply. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "A crossed-out camera beside a museum exhibit",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 628,
-          "row": 1,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-museum",
+        "alt": "A crossed-out camera beside a museum exhibit"
       },
       "options": [
         "You must take photos here.",
@@ -239,17 +221,8 @@
       "instruction": "Choose the best reply. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "Clouds gathering over a city",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 1161,
-          "row": 1,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-clouds",
+        "alt": "Clouds gathering over a city"
       },
       "options": [
         "It can’t rain later.",
@@ -267,17 +240,8 @@
       "instruction": "Choose the most likely answer. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "Ana in London by the Thames",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 47,
-          "row": 314,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-london",
+        "alt": "Ana in London by the Thames"
       },
       "options": [
         "She can’t speak English.",
@@ -295,17 +259,8 @@
       "instruction": "Show surprise. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "A friend leaning back beside a stack of empty plates",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 602,
-          "row": 314,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-lunch",
+        "alt": "A friend leaning back beside a stack of empty plates"
       },
       "options": [
         "You can’t be hungry!",
@@ -323,17 +278,8 @@
       "instruction": "Choose the best reply. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "A cake and balloons ready for a party",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 1177,
-          "row": 314,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-party",
+        "alt": "A cake and balloons ready for a party"
       },
       "options": [
         "I must go to the party.",
@@ -351,23 +297,10 @@
       "instruction": "Choose the best reply. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "Carlos in a life jacket beside a pool",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 39,
-          "row": 629,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-pool",
+        "alt": "Carlos in a life jacket beside a pool"
       },
-      "options": [
-        "He mustn’t swim.",
-        "He might swim.",
-        "He can’t swim."
-      ],
+      "options": ["He mustn’t swim.", "He might swim.", "He can’t swim."],
       "correctIndex": 2
     },
     {
@@ -379,17 +312,8 @@
       "instruction": "Choose the best reply. Why are the other two wrong?",
       "choiceGroup": "modals",
       "image": {
-        "src": "b1-04-modals",
-        "alt": "A dog at an outdoor café",
-        "region": {
-          "columns": 1672,
-          "rows": 941,
-          "column": 594,
-          "row": 629,
-          "columnSpan": 465,
-          "rowSpan": 310,
-          "sourceAspectRatio": 1.7768331562167907
-        }
+        "src": "b1-04-choice-dog",
+        "alt": "A dog at an outdoor café"
       },
       "options": [
         "You must bring your dog.",
@@ -943,14 +867,7 @@
         }
       ],
       "wordBank": {
-        "words": [
-          "must",
-          "mustn’t",
-          "might",
-          "might not",
-          "can",
-          "can’t"
-        ],
+        "words": ["must", "mustn’t", "might", "might not", "can", "can’t"],
         "start": 1,
         "firstSpeaker": "Mark"
       }
@@ -1053,14 +970,7 @@
         }
       ],
       "wordBank": {
-        "words": [
-          "must",
-          "mustn’t",
-          "might",
-          "might not",
-          "can",
-          "can’t"
-        ],
+        "words": ["must", "mustn’t", "might", "might not", "can", "can’t"],
         "start": 5,
         "firstSpeaker": "Mark"
       }

@@ -1,6 +1,7 @@
 import { fireEvent, render, screen, within } from '@testing-library/react'
 import { expect, it, vi } from 'vitest'
 import prepared from '../../stories/materials/Course/lessons/b1-04.module'
+import artwork from '../../stories/materials/Course/b1-04-modals-image-provenance.json'
 import catalog from '../../stories/materials/Standalone/catalog.json'
 import { WordBankDialogue } from '../../stories/materials/shared/WordBankDialogue'
 import type { ReviewedSpeech } from '../../stories/materials/shared/ReviewedLesson.types'
@@ -42,6 +43,24 @@ it('keeps the B1.04 sequence, lesson time and answer key', () => {
     'video',
     'homework',
   ])
+})
+
+it('uses a full illustration for the cover and each warm-up scene', () => {
+  const cover = catalog.find((entry) => entry.key === data.key)!.coverSource
+  const files = [
+    cover,
+    ...choices.map(({ image }) => {
+      expect(image.region).toBeUndefined()
+      return 'stories/materials/Course/assets/' + image.src + '.webp'
+    }),
+  ]
+  expect(new Set(files).size).toBe(9)
+  expect(
+    artwork.images.map(({ file }) => 'stories/materials/Course/' + file),
+  ).toEqual(files)
+  expect(
+    new Set(artwork.images.map((image) => image.originalSha256)).size,
+  ).toBe(9)
 })
 
 it('binds spoken examples, dialogue turns and alternatives to the exact recording', () => {

@@ -319,6 +319,8 @@ A sequência vocabulário → modelo → gramática → prática → escuta → 
 
 O prompt vigente está preservado literalmente em [prompts/langy-illustration-v1.8.txt](prompts/langy-illustration-v1.8.txt), com origem/hash no README da pasta. Não o reformular ao receber feedback sobre cabelo ou rosto; usar exatamente o texto salvo e acrescentar somente a cena e a identidade solicitadas.
 
+**Nitidez da capa e das cenas de aquecimento.** Confira a imagem no tamanho em que aparece na aula, inclusive na apresentação em tela grande. Ao usar uma grade de imagens, compare as dimensões do recorte de cada cena com a área exibida. Se o recorte precisar de ampliação ou perder nitidez, gere a cena separadamente com o mesmo prompt, na proporção do componente. Confira também se o contador deixa visíveis as pistas da atividade.
+
 ## Componentes e layout
 
 **Identidade da professora — revisão96, 25/11/2026.** Rótulos de participante usam `Teacher` quando não há perfil identificado; com perfil, usam somente o primeiro nome e a foto disponível. `MaterialTeacherContext` e seu resolvedor compartilhado são os donos dessa decisão para todas as aulas, incluindo balões, chamadas, role-play e celulares de dever. Consumidores usam a identidade resolvida, sem repetir cortes do nome, comparação de fallback ou outro rótulo por aula. A apresentação de um nome real depende do sinal explícito `identified`; nunca gerar “I’m Teacher”. A origem/autenticação continuam no produto e no contrato de mensagens existente. Preservar o inglês natural de instruções como “Ask your teacher” e os nomes de personagens gravados: essa regra é de identificação visual, não uma substituição global de frases.

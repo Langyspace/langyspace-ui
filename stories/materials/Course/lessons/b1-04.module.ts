@@ -1,6 +1,13 @@
 import type { CourseLessonData, PreparedCourseData } from '../Course.types'
 import data from './b1-04.json'
-import scenes from '../assets/b1-04-modals.webp'
+import choiceImage1 from '../assets/b1-04-choice-fever.webp'
+import choiceImage2 from '../assets/b1-04-choice-museum.webp'
+import choiceImage3 from '../assets/b1-04-choice-clouds.webp'
+import choiceImage4 from '../assets/b1-04-choice-london.webp'
+import choiceImage5 from '../assets/b1-04-choice-lunch.webp'
+import choiceImage6 from '../assets/b1-04-choice-party.webp'
+import choiceImage7 from '../assets/b1-04-choice-pool.webp'
+import choiceImage8 from '../assets/b1-04-choice-dog.webp'
 import clip0 from '../assets/audio/B104.s_grammar.1.mp3'
 import clip1 from '../assets/audio/B104.s_grammar.2.mp3'
 import clip2 from '../assets/audio/B104.s_grammar.3.mp3'
@@ -55,7 +62,17 @@ import a5 from '../assets/audio/B104-FS81.5.mp3'
 import i0 from '../assets/b1-04-vocabulary173.webp'
 const prepared: PreparedCourseData = {
   data: data as CourseLessonData,
-  images: { 'b1-04-vocabulary173': i0, 'b1-04-modals': scenes },
+  images: {
+    'b1-04-vocabulary173': i0,
+    'b1-04-choice-fever': choiceImage1,
+    'b1-04-choice-museum': choiceImage2,
+    'b1-04-choice-clouds': choiceImage3,
+    'b1-04-choice-london': choiceImage4,
+    'b1-04-choice-lunch': choiceImage5,
+    'b1-04-choice-party': choiceImage6,
+    'b1-04-choice-pool': choiceImage7,
+    'b1-04-choice-dog': choiceImage8,
+  },
   recordings: [
     {
       id: 'B104-FS81.0',
