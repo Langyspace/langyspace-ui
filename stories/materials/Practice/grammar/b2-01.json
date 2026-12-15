@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b2-01-quiz",
+    "questions": [
+      {
+        "id": "course-b2-01-q01",
+        "prompt": "I was ___ the map when my phone died.",
+        "options": [
+          {
+            "id": "a",
+            "text": "checking"
+          },
+          {
+            "id": "b",
+            "text": "checked"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Was checking mostra a ação em curso quando o celular apagou."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Was checking mostra a ação em curso quando o celular apagou."
+          }
+        }
+      },
+      {
+        "id": "course-b2-01-q02",
+        "prompt": "My phone suddenly ___ out of battery.",
+        "options": [
+          {
+            "id": "a",
+            "text": "run"
+          },
+          {
+            "id": "b",
+            "text": "ran"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O fato pontual vem no passado simples. Run vira ran."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O fato pontual vem no passado simples. Run vira ran."
+          }
+        }
+      },
+      {
+        "id": "course-b2-01-q03",
+        "prompt": "I realised I had ___ my charger at home.",
+        "options": [
+          {
+            "id": "a",
+            "text": "leave"
+          },
+          {
+            "id": "b",
+            "text": "left"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O esquecimento veio antes da descoberta. Use had left."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O esquecimento veio antes da descoberta. Use had left."
+          }
+        }
+      },
+      {
+        "id": "course-b2-01-q04",
+        "prompt": "I’d been ___ the GPS for hours by then.",
+        "options": [
+          {
+            "id": "a",
+            "text": "using"
+          },
+          {
+            "id": "b",
+            "text": "used"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Had been using mostra a duração até aquele ponto da história."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Had been using mostra a duração até aquele ponto da história."
+          }
+        }
+      },
+      {
+        "id": "course-b2-01-q05",
+        "prompt": "While we ___ looking for a socket, the train arrived.",
+        "options": [
+          {
+            "id": "a",
+            "text": "was"
+          },
+          {
+            "id": "b",
+            "text": "were"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Com we no passado contínuo, use were."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Com we no passado contínuo, use were."
+          }
+        }
+      },
+      {
+        "id": "course-b2-01-q06",
+        "prompt": "By then, the last bus had ___ without us.",
+        "options": [
+          {
+            "id": "a",
+            "text": "gone"
+          },
+          {
+            "id": "b",
+            "text": "went"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Com had, use gone para o que aconteceu antes."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Com had, use gone para o que aconteceu antes."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/16ae0a57c7cf265b21565aaed5fe8c48eddcda3a444336e973bf5770e0bcd5d5.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/2c8ab1c1895a91d2fa67628d870130e67ca06bb3661a01fb45a4cc0b82bf7edd.mp3'
-import quiz01Prompt from '../assets/quiz-audio/63b5b400caec724a9b223b2ca1a526aa10e471a9fe167afcf712be9515f77087.mp3'
-import quiz04Prompt from '../assets/quiz-audio/1c21a36d44b5381e5942a262c5ef893bcca3595abdecacbea8aefca2ba90efd8.mp3'
-import quiz06Completion from '../assets/quiz-audio/19bd80bbf58faf7c2256b33123ee9da569f31039cb51ce900396199e1f617d7e.mp3'
-import quiz92_course_b1_03_q05 from '../assets/quiz-audio/7ca6d046c3ef1327787e83372f29e77994fdc51f4a6b51330aaa359ceeaaf5b3.mp3'
-import quiz92_course_b1_03_q02 from '../assets/quiz-audio/27c6e9b3f65fb54105a076c3626f6318aef1a8646c59522396832996dc95be0e.mp3'
-import quizNarration1 from '../assets/quiz-audio/08c4cfbaa72e0467bde2ae566920145e364597c6ab2ad01c24d993fd1aff88eb.mp3'
-import quizNarration2 from '../assets/quiz-audio/891661ac59c3c105bdd8b005aac38014cc15c75746c500943be7f6972083e358.mp3'
-import quizNarration3 from '../assets/quiz-audio/4719dd7d96d984d6989385fa1e2b542ed34f4181635cf52694155946b66bb61d.mp3'
-import quizNarration5 from '../assets/quiz-audio/3cd08f7f3cc79c593139a4dab6d5b48ccdd138bf2ac274ca3fc4cc42cc666523.mp3'
-import quizNarration6 from '../assets/quiz-audio/2303745d2dc8fba8ea6101b3c85994c60cba110ada80d8c087ae4e1865cc92f9.mp3'
+import grammarAudio1 from '../assets/quiz-audio/14fd239a58b5c2b61d63166dd15ccbf1a1ab6bcc64c09006af77f228b8cf87e9.mp3'
+import grammarAudio2 from '../assets/quiz-audio/d62b0e2ba935fc54d047bdfeedebae53be5fa8489d3ab113f1780fbc6a545d7d.mp3'
+import grammarAudio3 from '../assets/quiz-audio/d68e14531f9424031178a834dbfbccec9c02d71de8ce875b593cdaafff17f6b9.mp3'
+import grammarAudio4 from '../assets/quiz-audio/b5ae949d13c556e598cff96d1d6b74117b57f1ada17523057f9654d6b1ce6365.mp3'
+import grammarAudio5 from '../assets/quiz-audio/fd946d280094ddf622a7ac8933202f3dc9104115c56f53ccd2e799fbca22465f.mp3'
+import grammarAudio6 from '../assets/quiz-audio/c3641fc1b7785f110d4842c9a859cb305b275820448ccee26b702501fa157672.mp3'
+import grammarAudio7 from '../assets/quiz-audio/896bff99f6409ba698220f9029ec69118a13b92a331b7c52c88ba487a806426c.mp3'
+import grammarAudio8 from '../assets/quiz-audio/abf27c79a54a8da2e009b58f5c599965c235a483e575a8816b5d7e9163132336.mp3'
+import grammarAudio9 from '../assets/quiz-audio/d719efafbb496712715493b60f40245d112756ed58b0376ef4b5a89051606672.mp3'
+import grammarAudio10 from '../assets/quiz-audio/7ab70a06b8c545f7f9fd67d18dd8d33898b6793892018a3a18eb9117df23fdb6.mp3'
+import grammarAudio11 from '../assets/quiz-audio/9bcca113efda00a54139634773feb26bdc1746451d3bf855b5fab9c7023cb4ad.mp3'
+import grammarAudio12 from '../assets/quiz-audio/7c2bf82b3b26dc17cfcc9b5089bed6a252dd740475f5fe0ef9321a019395cac6.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-03.json'
 import asset0 from '../../Course/assets/audio/B103-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-03-q01.prompt',
-      text: 'Complete the sentence. The show had ___',
-      src: quiz01Prompt,
+      text: 'The show had already ___ by eight.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b1-03-q01.completion',
-      text: 'The show had started',
-      src: quizNarration1,
+      text: 'The show had already started by eight.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b1-03-q02.prompt',
-      text: 'Is this sentence correct? She had forgotten her wristband',
-      src: quiz92_course_b1_03_q02,
+      text: 'She realised she had ___ her wristband.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b1-03-q02.completion',
-      text: 'She had forgotten her wristband',
-      src: quizNarration2,
+      text: 'She realised she had forgotten her wristband.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b1-03-q03.prompt',
-      text: 'Choose the correct sentence. Option one: They hadn’t checked the time. Option two: They didn’t had checked the time.',
-      src: quizEditorial20261129_03,
+      text: 'They hadn’t ___ the time.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b1-03-q03.completion',
-      text: 'They hadn’t checked the time',
-      src: quizNarration3,
+      text: 'They hadn’t checked the time.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b1-03-q04.prompt',
-      text: 'Complete the sentence. ___ left before you arrived?',
-      src: quiz04Prompt,
+      text: 'Where ___ they gone before the show?',
+      src: grammarAudio7,
     },
     {
       id: 'course-b1-03-q04.completion',
-      text: 'Had they left before you arrived?',
-      src: quizNarration5,
+      text: 'Where had they gone before the show?',
+      src: grammarAudio8,
     },
     {
       id: 'course-b1-03-q05.prompt',
-      text: 'Is this sentence correct? By the time we arrived, the show has begun',
-      src: quiz92_course_b1_03_q05,
+      text: 'The show ___ begun by the time we arrived.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b1-03-q05.completion',
-      text: 'By the time we arrived, the show had begun',
-      src: quizNarration6,
+      text: 'The show had begun by the time we arrived.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b1-03-q06.prompt',
-      text: 'Which sentence places the start before your arrival. The show began at eight. You reached your seats at a quarter past eight. Option one: When we arrived, the show started. Option two: When we arrived, the show had started.',
-      src: quizEditorial20261129_06,
+      text: 'By the time we sat down, the band had already ___ twice.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b1-03-q06.completion',
-      text: 'When we arrived, the show had started.',
-      src: quiz06Completion,
+      text: 'By the time we sat down, the band had already played twice.',
+      src: grammarAudio12,
     },
     {
       id: 'b1-03.shadowing.01',

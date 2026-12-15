@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b2-07-quiz",
+    "questions": [
+      {
+        "id": "course-b2-07-q01",
+        "prompt": "She insisted ___ paying for dinner.",
+        "options": [
+          {
+            "id": "a",
+            "text": "on"
+          },
+          {
+            "id": "b",
+            "text": "to"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Use insist on antes de paying."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Use insist on antes de paying."
+          }
+        }
+      },
+      {
+        "id": "course-b2-07-q02",
+        "prompt": "He suggested ___ the bill.",
+        "options": [
+          {
+            "id": "a",
+            "text": "to split"
+          },
+          {
+            "id": "b",
+            "text": "splitting"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de suggest, use splitting para propor a ação."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de suggest, use splitting para propor a ação."
+          }
+        }
+      },
+      {
+        "id": "course-b2-07-q03",
+        "prompt": "They promised ___ us back on Friday.",
+        "options": [
+          {
+            "id": "a",
+            "text": "to pay"
+          },
+          {
+            "id": "b",
+            "text": "paying"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Promise vem seguido de to + verbo."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Promise vem seguido de to + verbo."
+          }
+        }
+      },
+      {
+        "id": "course-b2-07-q04",
+        "prompt": "She refused ___ any money from us.",
+        "options": [
+          {
+            "id": "a",
+            "text": "to take"
+          },
+          {
+            "id": "b",
+            "text": "taking"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Refuse pede to + verbo."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Refuse pede to + verbo."
+          }
+        }
+      },
+      {
+        "id": "course-b2-07-q05",
+        "prompt": "Why did he insist on ___ the whole bill?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cover"
+          },
+          {
+            "id": "b",
+            "text": "covering"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "On é preposição. O verbo seguinte recebe ing."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "On é preposição. O verbo seguinte recebe ing."
+          }
+        }
+      },
+      {
+        "id": "course-b2-07-q06",
+        "prompt": "I suggested ___ a taxi after dinner.",
+        "options": [
+          {
+            "id": "a",
+            "text": "not to take"
+          },
+          {
+            "id": "b",
+            "text": "not taking"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para sugerir a negativa, use suggest + not + verbo com ing."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para sugerir a negativa, use suggest + not + verbo com ing."
+          }
+        }
+      }
+    ]
+  }
+}

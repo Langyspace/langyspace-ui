@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a2-08-quiz",
+    "questions": [
+      {
+        "id": "course-a2-08-q01",
+        "prompt": "Have you ever ___ to Lisbon?",
+        "options": [
+          {
+            "id": "a",
+            "text": "been"
+          },
+          {
+            "id": "b",
+            "text": "went"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Have you ever pede um particípio. Para uma visita, use been to."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Have you ever pede um particípio. Para uma visita, use been to."
+          }
+        }
+      },
+      {
+        "id": "course-a2-08-q02",
+        "prompt": "I’ve never ___ a castle.",
+        "options": [
+          {
+            "id": "a",
+            "text": "visited"
+          },
+          {
+            "id": "b",
+            "text": "visit"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de have, use o particípio visited."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de have, use o particípio visited."
+          }
+        }
+      },
+      {
+        "id": "course-a2-08-q03",
+        "prompt": "When did you ___ there?",
+        "options": [
+          {
+            "id": "a",
+            "text": "went"
+          },
+          {
+            "id": "b",
+            "text": "go"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de did, use go."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de did, use go."
+          }
+        }
+      },
+      {
+        "id": "course-a2-08-q04",
+        "prompt": "We ___ the old town last summer.",
+        "options": [
+          {
+            "id": "a",
+            "text": "have explored"
+          },
+          {
+            "id": "b",
+            "text": "explored"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Last summer indica um período encerrado. Use o passado simples."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Last summer indica um período encerrado. Use o passado simples."
+          }
+        }
+      },
+      {
+        "id": "course-a2-08-q05",
+        "prompt": "Has Ana ever ___ a tram?",
+        "options": [
+          {
+            "id": "a",
+            "text": "taken"
+          },
+          {
+            "id": "b",
+            "text": "took"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de has, use o particípio taken."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de has, use o particípio taken."
+          }
+        }
+      },
+      {
+        "id": "course-a2-08-q06",
+        "prompt": "What did she ___ on her first trip?",
+        "options": [
+          {
+            "id": "a",
+            "text": "saw"
+          },
+          {
+            "id": "b",
+            "text": "see"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Did marca o passado na pergunta. Use see."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Did marca o passado na pergunta. Use see."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-10-quiz",
+    "questions": [
+      {
+        "id": "course-a1-10-q01",
+        "prompt": "Can I have ___ sandwich, please?",
+        "options": [
+          {
+            "id": "a",
+            "text": "a"
+          },
+          {
+            "id": "b",
+            "text": "an"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Sandwich começa com som de consoante."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Sandwich começa com som de consoante."
+          }
+        }
+      },
+      {
+        "id": "course-a1-10-q02",
+        "prompt": "I’d like ___ orange juice, please.",
+        "options": [
+          {
+            "id": "a",
+            "text": "a few"
+          },
+          {
+            "id": "b",
+            "text": "some"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Aqui juice é bebida sem unidades. Use some."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Aqui juice é bebida sem unidades. Use some."
+          }
+        }
+      },
+      {
+        "id": "course-a1-10-q03",
+        "prompt": "We don’t have ___ milk left.",
+        "options": [
+          {
+            "id": "a",
+            "text": "a few"
+          },
+          {
+            "id": "b",
+            "text": "any"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Milk é incontável. A few pediria unidades."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Milk é incontável. A few pediria unidades."
+          }
+        }
+      },
+      {
+        "id": "course-a1-10-q04",
+        "prompt": "Can I have ___ slice of cake?",
+        "options": [
+          {
+            "id": "a",
+            "text": "a"
+          },
+          {
+            "id": "b",
+            "text": "an"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Slice é uma unidade e começa com som de consoante."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Slice é uma unidade e começa com som de consoante."
+          }
+        }
+      },
+      {
+        "id": "course-a1-10-q05",
+        "prompt": "Do you have ___ clean cups?",
+        "options": [
+          {
+            "id": "a",
+            "text": "any"
+          },
+          {
+            "id": "b",
+            "text": "much"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Cups está no plural. Much acompanha um nome incontável."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Cups está no plural. Much acompanha um nome incontável."
+          }
+        }
+      },
+      {
+        "id": "course-a1-10-q06",
+        "prompt": "Sorry, I ordered ___ iced tea.",
+        "options": [
+          {
+            "id": "a",
+            "text": "a"
+          },
+          {
+            "id": "b",
+            "text": "an"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O som inicial de iced pede an. Aqui você pede uma bebida."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O som inicial de iced pede an. Aqui você pede uma bebida."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -8,84 +8,82 @@
     "questions": [
       {
         "id": "course-a1-12-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "Let’s ___ to the park.",
         "options": [
-          {
-            "id": "b",
-            "text": "going"
-          },
           {
             "id": "a",
             "text": "go"
+          },
+          {
+            "id": "b",
+            "text": "going"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para sugerir algo com let’s, coloque o verbo na forma básica logo depois."
+            "title": "Acertou!",
+            "message": "Depois de let’s, use go sem “ing”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para sugerir algo com let’s, coloque o verbo na forma básica logo depois."
+            "message": "Depois de let’s, use go sem “ing”."
           }
-        },
-        "context": "Let’s ___ to the park"
+        }
       },
       {
         "id": "course-a1-12-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "It’s ___ today.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "sun"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "sunny"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Em inglês, a frase sobre o tempo precisa de it."
+            "title": "Acertou!",
+            "message": "Depois de it’s, sunny descreve o tempo."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Em inglês, a frase sobre o tempo precisa de it."
+            "message": "Depois de it’s, sunny descreve o tempo."
           }
-        },
-        "context": "It’s sunny today"
+        }
       },
       {
         "id": "course-a1-12-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Let’s ___ the train at ten.",
         "options": [
           {
             "id": "a",
-            "text": "Let’s meet at ten"
+            "text": "take"
           },
           {
             "id": "b",
-            "text": "Let’s to meet at ten"
+            "text": "to take"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de let’s, usamos meet diretamente."
+            "title": "Acertou!",
+            "message": "Depois de let’s, use take sem to."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de let’s, usamos meet diretamente."
+            "message": "Depois de let’s, use take sem to."
           }
         }
       },
       {
         "id": "course-a1-12-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "The bus leaves ___ nine.",
         "options": [
           {
             "id": "a",
@@ -99,67 +97,64 @@
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Quando falamos de uma hora marcada, usamos at."
+            "title": "Acertou!",
+            "message": "Use at antes da hora."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Quando falamos de uma hora marcada, usamos at."
+            "message": "Use at antes da hora."
           }
-        },
-        "context": "Let’s meet ___ nine"
+        }
       },
       {
         "id": "course-a1-12-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "Let’s meet ___ the station.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "to"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "at"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para marcar o ponto de encontro, use meet at."
+            "title": "Acertou!",
+            "message": "At marca o local de encontro."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para marcar o ponto de encontro, use meet at."
+            "message": "At marca o local de encontro."
           }
-        },
-        "context": "Let’s meet to the station"
+        }
       },
       {
         "id": "course-a1-12-q06",
-        "prompt": "How do you describe the weather?",
+        "prompt": "It’s ___ outside.",
         "options": [
           {
-            "id": "b",
-            "text": "It’s rainy today."
+            "id": "a",
+            "text": "raining"
           },
           {
-            "id": "a",
-            "text": "It’s rain today."
+            "id": "b",
+            "text": "rain"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de it’s, use o adjetivo rainy para descrever o tempo."
+            "title": "Acertou!",
+            "message": "Com is, use raining para dizer que está chovendo."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de it’s, use o adjetivo rainy para descrever o tempo."
+            "message": "Com is, use raining para dizer que está chovendo."
           }
-        },
-        "context": "Your friend asks about the weather for your day trip. Rain is falling outside."
+        }
       }
     ]
   },

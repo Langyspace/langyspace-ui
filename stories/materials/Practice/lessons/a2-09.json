@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-a2-09-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I’ve lived here ___ 2022.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "for"
           },
           {
+            "id": "b",
+            "text": "since"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O ano indica desde quando. Use since."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O ano indica desde quando. Use since."
+          }
+        }
+      },
+      {
+        "id": "course-a2-09-q02",
+        "prompt": "She’s worked here ___ three years.",
+        "options": [
+          {
             "id": "a",
+            "text": "for"
+          },
+          {
+            "id": "b",
             "text": "since"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use since com o ponto de início: since 2022."
+            "title": "Acertou!",
+            "message": "Three years mede duração. Use for."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Use since com o ponto de início: since 2022."
+            "message": "Three years mede duração. Use for."
           }
-        },
-        "context": "I’ve lived here ___ 2022"
-      },
-      {
-        "id": "course-a2-09-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use for com uma duração: for three years."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Use for com uma duração: for three years."
-          }
-        },
-        "context": "She’s worked here since three years"
+        }
       },
       {
         "id": "course-a2-09-q03",
-        "prompt": "Choose the correct question",
+        "prompt": "How long ___ lived here?",
         "options": [
           {
             "id": "a",
-            "text": "How long you have lived here?"
+            "text": "you have"
           },
           {
             "id": "b",
-            "text": "How long have you lived here?"
+            "text": "have you"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta direta com present perfect, have vem antes de you."
+            "title": "Acertou!",
+            "message": "A pergunta direta pede have you."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta direta com present perfect, have vem antes de you."
+            "message": "A pergunta direta pede have you."
           }
         }
       },
       {
         "id": "course-a2-09-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "When did you ___ here?",
         "options": [
-          {
-            "id": "b",
-            "text": "move"
-          },
           {
             "id": "a",
             "text": "moved"
+          },
+          {
+            "id": "b",
+            "text": "move"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de did, o verbo volta à forma básica: move."
+            "title": "Acertou!",
+            "message": "Did já indica passado. Use move."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de did, o verbo volta à forma básica: move."
+            "message": "Did já indica passado. Use move."
           }
-        },
-        "context": "When did you ___ here?"
+        }
       },
       {
         "id": "course-a2-09-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "I ___ here in 2022.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "moved"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "have moved"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Um ano passado já terminado pede passado simples: moved."
+            "title": "Acertou!",
+            "message": "In 2022 situa a mudança num período encerrado."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Um ano passado já terminado pede passado simples: moved."
+            "message": "In 2022 situa a mudança num período encerrado."
           }
-        },
-        "context": "I moved here in 2022"
+        }
       },
       {
         "id": "course-a2-09-q06",
-        "prompt": "How do you describe how long you’ve been neighbours?",
+        "prompt": "We’ve been neighbours ___ I moved here.",
         "options": [
           {
-            "id": "b",
-            "text": "We’ve been neighbours since May."
+            "id": "a",
+            "text": "since"
           },
           {
-            "id": "a",
-            "text": "We’ve been neighbours for May."
+            "id": "b",
+            "text": "for"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Since May indica quando a situação começou."
+            "title": "Acertou!",
+            "message": "I moved here marca o começo. Since também aceita uma oração."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Since May indica quando a situação começou."
+            "message": "I moved here marca o começo. Since também aceita uma oração."
           }
-        },
-        "context": "You moved next door to Kim in May and you still live there."
+        }
       }
     ]
   },

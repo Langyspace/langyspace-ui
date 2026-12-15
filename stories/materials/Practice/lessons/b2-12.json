@@ -8,84 +8,82 @@
     "questions": [
       {
         "id": "course-b2-12-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I could concentrate ___ the noise.",
         "options": [
           {
-            "id": "b",
-            "text": "Despite of"
+            "id": "a",
+            "text": "despite"
           },
           {
-            "id": "a",
-            "text": "Despite"
+            "id": "b",
+            "text": "although"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Despite recebe uma expressão nominal diretamente, sem of."
+            "title": "Acertou!",
+            "message": "Antes do nome the noise, use despite."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Despite recebe uma expressão nominal diretamente, sem of."
+            "message": "Antes do nome the noise, use despite."
           }
-        },
-        "context": "___ the noise, I could concentrate"
+        }
       },
       {
         "id": "course-b2-12-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "Phones can help ___ they sometimes distract us.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "although"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "despite"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Although pode introduzir uma oração completa, como phones distract."
+            "title": "Acertou!",
+            "message": "They sometimes distract us forma uma oração."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Although pode introduzir uma oração completa, como phones distract."
+            "message": "They sometimes distract us forma uma oração."
           }
-        },
-        "context": "Although phones distract, they can help"
+        }
       },
       {
         "id": "course-b2-12-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "She heard the alert despite ___ headphones.",
         "options": [
           {
-            "id": "b",
-            "text": "Despite using headphones, she heard the alerts"
+            "id": "a",
+            "text": "wear"
           },
           {
-            "id": "a",
-            "text": "Despite use headphones, she heard the alerts"
+            "id": "b",
+            "text": "wearing"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Quando colocamos uma ação depois de despite, usamos a forma com ing."
+            "title": "Acertou!",
+            "message": "Depois da preposição despite, use a forma com “ing”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Quando colocamos uma ação depois de despite, usamos a forma com ing."
+            "message": "Depois da preposição despite, use a forma com “ing”."
           }
         }
       },
       {
         "id": "course-b2-12-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "Some apps distract us, ___ others help us read.",
         "options": [
           {
             "id": "a",
@@ -93,73 +91,70 @@
           },
           {
             "id": "b",
-            "text": "whereas of"
+            "text": "despite"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Whereas liga duas orações para contrastar as situações."
+            "title": "Acertou!",
+            "message": "Whereas contrasta duas orações com sujeito e verbo."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Whereas liga duas orações para contrastar as situações."
+            "message": "Whereas contrasta duas orações com sujeito e verbo."
           }
-        },
-        "context": "Messages distract, ___ a reading tool can help"
+        }
       },
       {
         "id": "course-b2-12-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "I’d allow an exception ___ supporting the rule.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "despite of"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "despite"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Aqui while reconhece um ponto antes de apresentar uma ressalva."
+            "title": "Acertou!",
+            "message": "Despite vem diretamente antes de supporting."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Aqui while reconhece um ponto antes de apresentar uma ressalva."
+            "message": "Despite vem diretamente antes de supporting."
           }
-        },
-        "context": "While of I support the rule, I’d allow an exception"
+        }
       },
       {
         "id": "course-b2-12-q06",
-        "prompt": "Which sentence presents consistency as the point you concede?",
+        "prompt": "I’d allow an exception ___ consistency matters.",
         "options": [
           {
             "id": "a",
-            "text": "Although consistency matters, I’d allow a medical exception."
+            "text": "in spite of"
           },
           {
             "id": "b",
-            "text": "Because consistency matters, I’d allow a medical exception."
+            "text": "even though"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Although reconhece a importância da consistência e introduz uma ressalva."
+            "title": "Acertou!",
+            "message": "Consistency matters tem sujeito e verbo. Use even though."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Although reconhece a importância da consistência e introduz uma ressalva."
+            "message": "Consistency matters tem sujeito e verbo. Use even though."
           }
-        },
-        "context": "You support a consistent school rule. A student needs a medical device, so you accept an exception."
+        }
       }
     ]
   },

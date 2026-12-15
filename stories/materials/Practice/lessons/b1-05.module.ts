@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/aed989491c01075be728cd88e6d85548a8efa936e37039c309b3e2b55c5cad76.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/ac90f4bc9ff5cad7555ffc2d6295b3e0836d92967ae9aca812a725e185de0b45.mp3'
-import quiz01Prompt from '../assets/quiz-audio/b6f2e77bb8d796d65fcfb4b7f3db310c2b97944b4c2177a936744287e3462cf9.mp3'
-import quiz04Prompt from '../assets/quiz-audio/a46c17f3f613439a6e373b3eaa5682f6fd7711811b445811aa12dedfb54220d6.mp3'
-import quiz06Completion from '../assets/quiz-audio/5e1891927b8374081169e9b0a760cbf3a4c63d0de2e47c71a209413d05d13c97.mp3'
-import quiz92_course_b1_05_q05 from '../assets/quiz-audio/5a8793e074c441d44272e7f8ac4bd2d26cbe02b0f39c89c61521f4207478551c.mp3'
-import quiz92_course_b1_05_q02 from '../assets/quiz-audio/0a26e8e6a1cdf89644b40faa06859f56de12ca9d048147bf935f552a15115811.mp3'
-import quizNarration1 from '../assets/quiz-audio/15ddfdabf713da4d17e47ea60ff130dc566590d02f568b8042c2c84e0270d1df.mp3'
-import quizNarration2 from '../assets/quiz-audio/8601b49066a4c0f77890209a3f48e77497fa3b970f1f35b8d764768367ceaec7.mp3'
-import quizNarration3 from '../assets/quiz-audio/2503be56a0a207fd3d63544ad8d200f062a4690c65d50cf06877a0aaf0ae04df.mp3'
-import quizNarration4 from '../assets/quiz-audio/d3fc625cec9a7dac85040b1c22f0b13e72400b9dc1d1e243ed544da1dbad07b0.mp3'
-import quizNarration5 from '../assets/quiz-audio/1f9ae8148f31231c2d593a839f81e58d64709087e21e62fdf7b7da11dbf21db7.mp3'
+import grammarAudio1 from '../assets/quiz-audio/dc5cf7e4ed450e76b0ebc5db7c72b677f3c229208db111389dad85ca8903c825.mp3'
+import grammarAudio2 from '../assets/quiz-audio/d783bdddecebfe127e78796a094e858ea7e92182178fc01089c52b9c9acf847d.mp3'
+import grammarAudio3 from '../assets/quiz-audio/d33eb8198f3d8c3c116a78b13c3b70490c02472474f97ec07d1ae4adf1a3e34b.mp3'
+import grammarAudio4 from '../assets/quiz-audio/9e36e2de8eaf58b91796ed65c4e6e86e5a4974c844d9aba408717b939afecb58.mp3'
+import grammarAudio5 from '../assets/quiz-audio/e368a3f7dd8028bf1ef3b6ce4d3a4d60fe523cadb1a6885535edda9d403bcf63.mp3'
+import grammarAudio6 from '../assets/quiz-audio/27a85eaa0623a94aa17444ff04d6cf8915ac7ad39265994b9f6b77d3c7e4d6f5.mp3'
+import grammarAudio7 from '../assets/quiz-audio/b6d7558b696b6b55c64f484d07698c6e34d9bb16dd69cd61082ed6b5c05ccc17.mp3'
+import grammarAudio8 from '../assets/quiz-audio/71d6d5749ad23898b1f7b243468975518fcd9d19aa1203d2f2e82a6619f24400.mp3'
+import grammarAudio9 from '../assets/quiz-audio/eafca3333467b3072b7329a72aa9c142ec977c46118e99c25da071a2123e8b38.mp3'
+import grammarAudio10 from '../assets/quiz-audio/107d7a74cc198694d912a045d876388a7a2864df9664c3515ad423a7ce215a38.mp3'
+import grammarAudio11 from '../assets/quiz-audio/4cb169af9846f47a095d45f8b5a9064196c75d8fb88bf5eca1d2a458844485d2.mp3'
+import grammarAudio12 from '../assets/quiz-audio/5e1891927b8374081169e9b0a760cbf3a4c63d0de2e47c71a209413d05d13c97.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-05.json'
 import asset0 from '../assets/audio/35cd8918a1ea6d67f1a9feb6be38b621b23c21754852f038b3ed7859c956326a.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-05-q01.prompt',
-      text: 'Complete the sentence. He ___ me the time',
-      src: quiz01Prompt,
+      text: 'He ___ me the time.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b1-05-q01.completion',
-      text: 'He told me the time',
-      src: quizNarration1,
+      text: 'He told me the time.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b1-05-q02.prompt',
-      text: 'Is this sentence correct? She said she was busy',
-      src: quiz92_course_b1_05_q02,
+      text: 'She ___ she was busy.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b1-05-q02.completion',
-      text: 'She said she was busy',
-      src: quizNarration2,
+      text: 'She said she was busy.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b1-05-q03.prompt',
-      text: 'Choose the correct sentence. Option one: He asked us leave a key. Option two: He asked us to leave a key.',
-      src: quizEditorial20261129_03,
+      text: 'He asked us ___ a key.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b1-05-q03.completion',
-      text: 'He asked us to leave a key',
-      src: quizNarration3,
+      text: 'He asked us to leave a key.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b1-05-q04.prompt',
-      text: 'Complete the sentence. She asked me ___ early',
-      src: quiz04Prompt,
+      text: 'She asked me ___ early.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b1-05-q04.completion',
-      text: 'She asked me not to call early',
-      src: quizNarration4,
+      text: 'She asked me not to call early.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b1-05-q05.prompt',
-      text: 'Is this sentence correct? He said he would came on Thursday',
-      src: quiz92_course_b1_05_q05,
+      text: 'He said he would ___ on Thursday.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b1-05-q05.completion',
-      text: 'He said he would come on Thursday',
-      src: quizNarration5,
+      text: 'He said he would come on Thursday.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b1-05-q06.prompt',
-      text: 'How do you report the news. Ana didn’t know whether the key was ready. Kim gave her the good news. Option one: Kim told Ana that the key was ready. Option two: Kim said Ana that the key was ready.',
-      src: quizEditorial20261129_06,
+      text: 'Kim ___ Ana that the key was ready.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b1-05-q06.completion',
       text: 'Kim told Ana that the key was ready.',
-      src: quiz06Completion,
+      src: grammarAudio12,
     },
     {
       id: 'b1-05.shadowing.01',

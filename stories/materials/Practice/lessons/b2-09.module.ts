@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/5bea4eb5d8ba7284991cfb0aaae8d5de32d5a8060f4b0fd916fa2a72a88f258c.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/2ad1e8725cd1168584a9e73213d5420b0d9b93fae16fc177697cdc9b2582c5e9.mp3'
-import quiz01Prompt from '../assets/quiz-audio/4149e14d1d8446c39f8f59318cf56882bba23042e0b2c1988763095081b10846.mp3'
-import quiz04Prompt from '../assets/quiz-audio/17dbd7bfff38814cb83491f4f733951d53225b2f65e3ba132b5a2a7af569f8e0.mp3'
-import quiz06Completion from '../assets/quiz-audio/af645dc31572379f676dad3a0183fdde1a2402cabc3c9f9e438033afb1e11d8f.mp3'
-import quiz92_course_b2_09_q05 from '../assets/quiz-audio/e903aaacb4b8ba43ad9b934631757e6f553b23d3782097a17b23c7e5ac812595.mp3'
-import quiz92_course_b2_09_q02 from '../assets/quiz-audio/2c17618e48435bf8a5877248f1e056705f660fd2dcdb3c46b97b29a94bff9c86.mp3'
-import quizNarration1 from '../assets/quiz-audio/d746c9e6e841670c5e9404807b20032d64d78974ce248e3c94fe7c44eae30fa3.mp3'
-import quizNarration2 from '../assets/quiz-audio/e2c0b0a6bce52699b78f157affea91a7c9f80afeaa352cc5c45c98494cd402e8.mp3'
-import quizNarration3 from '../assets/quiz-audio/8fb41ea0e5637ec9be8bf4f2253a7de47cf03f7dc9ea27f294c5e9d0cdafb415.mp3'
-import quizNarration4 from '../assets/quiz-audio/e103ceeedbdc1b5e8d49e9fb3f595d1879c054da6b396ebfba24e01345921619.mp3'
-import quizNarration6 from '../assets/quiz-audio/5c4bf9451c07bd56aa36152c43fc701efd6f97ec50270a245e1503b6784cdc62.mp3'
+import grammarAudio1 from '../assets/quiz-audio/5c17a1510dc04b39a920843c125bcc07349fdcbb0a86860b042dffdd02c74c6f.mp3'
+import grammarAudio2 from '../assets/quiz-audio/2b0ae1b524b4cfbfe7762388ffbf3663850d2fae80e7cad002d5c65ad985ba40.mp3'
+import grammarAudio3 from '../assets/quiz-audio/8de95db81d0689407cf3e4f60bd17cbe9490e18b24579b67ecfeb70e0d220525.mp3'
+import grammarAudio4 from '../assets/quiz-audio/86554ddf73ff95865a15d0469ee0b027427466731aee9ae3a070b815ef7e84ec.mp3'
+import grammarAudio5 from '../assets/quiz-audio/ca4b627e6a16e1b844b1afdf37e58d9e9139c653ca7f2fcc0f94d7206f50d59f.mp3'
+import grammarAudio6 from '../assets/quiz-audio/613f0ad5c14f5bf7408a9bc2565d5d955c4673732f0646f65d4608bf2bc6e9cd.mp3'
+import grammarAudio7 from '../assets/quiz-audio/20a67dbfd2a467ff9ad5765aba14014a3ce001735b4850a1788233f4f0b3fb86.mp3'
+import grammarAudio8 from '../assets/quiz-audio/f2bdbf1e22d898323c5cbb41b47a874d44a3541d0872da81038037acd1871d74.mp3'
+import grammarAudio9 from '../assets/quiz-audio/142eb7826aa4721f1633a9549c8216155faac2131bfabaaab2ca7b6b4bc32633.mp3'
+import grammarAudio10 from '../assets/quiz-audio/b16d6d52fa1a3285b6038e8a21e27cef0fee2eaae033ba67b6242619ed6a1b84.mp3'
+import grammarAudio11 from '../assets/quiz-audio/eb98c6f9cc641d92ac2d8c3864706ac306f9b1d83e08b0c017d6844beac3cb34.mp3'
+import grammarAudio12 from '../assets/quiz-audio/dab5201e00122935ef7b1735638b01181c9ec08851b123973005d3a35d55cd74.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b2-09.json'
 import asset0 from '../assets/audio/2ffbf43cbdbd6ddf9c2bb2f44f6fd5a3a945401d3ed0ce83fb3061c5e92945c7.mp3'
@@ -31,63 +31,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-09-q01.prompt',
-      text: 'Complete the sentence. I ___ locking the door',
-      src: quiz01Prompt,
+      text: 'I remember ___ this door as a child.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b2-09-q01.completion',
-      text: 'I remember locking the door',
-      src: quizNarration1,
+      text: 'I remember painting this door as a child.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b2-09-q02.prompt',
-      text: 'Is this sentence correct? Remember to unplug the iron',
-      src: quiz92_course_b2_09_q02,
+      text: 'Remember ___ the iron before you leave tomorrow.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b2-09-q02.completion',
-      text: 'Remember to unplug the iron',
-      src: quizNarration2,
+      text: 'Remember to unplug the iron before you leave tomorrow.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b2-09-q03.prompt',
-      text: 'Choose the correct sentence. Option one: I forgot to closing the window. Option two: I forgot to close the window.',
-      src: quizEditorial20261129_03,
+      text: 'I forgot ___ the window before leaving.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b2-09-q03.completion',
-      text: 'I forgot to close the window',
-      src: quizNarration3,
+      text: 'I forgot to close the window before leaving.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b2-09-q04.prompt',
-      text: 'Complete the sentence. They remember ___ the windows',
-      src: quiz04Prompt,
+      text: 'They remember ___ the windows themselves yesterday.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b2-09-q04.completion',
-      text: 'They remember shutting the windows',
-      src: quizNarration4,
+      text: 'They remember shutting the windows themselves yesterday.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b2-09-q05.prompt',
-      text: 'Is this sentence correct? Did you remembered to lock the door?',
-      src: quiz92_course_b2_09_q05,
+      text: 'Did you ___ to lock the door?',
+      src: grammarAudio9,
     },
     {
       id: 'course-b2-09-q05.completion',
       text: 'Did you remember to lock the door?',
-      src: quizNarration6,
+      src: grammarAudio10,
     },
     {
       id: 'course-b2-09-q06.prompt',
-      text: 'Which question asks about that memory. Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task. Option one: Do you remember locking the door. Option two: Did you remember to lock the door.',
-      src: quizEditorial20261129_06,
+      text: 'I can still remember ___ the key turn that night.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b2-09-q06.completion',
-      text: 'Do you remember locking the door?',
-      src: quiz06Completion,
+      text: 'I can still remember hearing the key turn that night.',
+      src: grammarAudio12,
     },
     {
       id: 'b2-09.shadowing.01',

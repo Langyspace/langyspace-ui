@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b1-09-quiz",
+    "questions": [
+      {
+        "id": "course-b1-09-q01",
+        "prompt": "My bike was ___ last night.",
+        "options": [
+          {
+            "id": "a",
+            "text": "stole"
+          },
+          {
+            "id": "b",
+            "text": "stolen"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de was na passiva, use stolen."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de was na passiva, use stolen."
+          }
+        }
+      },
+      {
+        "id": "course-b1-09-q02",
+        "prompt": "Both wheels ___ removed yesterday.",
+        "options": [
+          {
+            "id": "a",
+            "text": "were"
+          },
+          {
+            "id": "b",
+            "text": "was"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O sujeito é both wheels, no plural."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O sujeito é both wheels, no plural."
+          }
+        }
+      },
+      {
+        "id": "course-b1-09-q03",
+        "prompt": "A similar bike has ___ found nearby.",
+        "options": [
+          {
+            "id": "a",
+            "text": "been"
+          },
+          {
+            "id": "b",
+            "text": "being"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na passiva com has, use been + particípio."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na passiva com has, use been + particípio."
+          }
+        }
+      },
+      {
+        "id": "course-b1-09-q04",
+        "prompt": "Has the owner been ___ yet?",
+        "options": [
+          {
+            "id": "a",
+            "text": "contact"
+          },
+          {
+            "id": "b",
+            "text": "contacted"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O dono recebe a ação. Use been contacted."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O dono recebe a ação. Use been contacted."
+          }
+        }
+      },
+      {
+        "id": "course-b1-09-q05",
+        "prompt": "The lights haven’t ___ recovered yet.",
+        "options": [
+          {
+            "id": "a",
+            "text": "be"
+          },
+          {
+            "id": "b",
+            "text": "been"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Mesmo na negativa, a passiva pede have been."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Mesmo na negativa, a passiva pede have been."
+          }
+        }
+      },
+      {
+        "id": "course-b1-09-q06",
+        "prompt": "Where was the bike last ___ before the theft?",
+        "options": [
+          {
+            "id": "a",
+            "text": "seen"
+          },
+          {
+            "id": "b",
+            "text": "saw"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de was na passiva, use o particípio seen."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de was na passiva, use o particípio seen."
+          }
+        }
+      }
+    ]
+  }
+}

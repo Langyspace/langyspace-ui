@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b2-09-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I remember ___ this door as a child.",
         "options": [
           {
-            "id": "b",
-            "text": "remember to"
+            "id": "a",
+            "text": "to paint"
           },
           {
-            "id": "a",
-            "text": "remember"
+            "id": "b",
+            "text": "painting"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Remember + verbo com -ing expressa a lembrança de uma ação: remember locking."
+            "title": "Acertou!",
+            "message": "As a child situa uma lembrança. Use remember painting."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Remember + verbo com -ing expressa a lembrança de uma ação: remember locking."
+            "message": "As a child situa uma lembrança. Use remember painting."
           }
-        },
-        "context": "I ___ locking the door"
+        }
       },
       {
         "id": "course-b2-09-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "Remember ___ the iron before you leave tomorrow.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "unplugging"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "to unplug"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para lembrar de fazer uma tarefa, use remember to + verbo básico."
+            "title": "Acertou!",
+            "message": "A tarefa ainda está por fazer. Use remember to unplug."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para lembrar de fazer uma tarefa, use remember to + verbo básico."
+            "message": "A tarefa ainda está por fazer. Use remember to unplug."
           }
-        },
-        "context": "Remember to unplug the iron"
+        }
       },
       {
         "id": "course-b2-09-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "I forgot ___ the window before leaving.",
         "options": [
           {
-            "id": "b",
-            "text": "I forgot to closing the window"
+            "id": "a",
+            "text": "to close"
           },
           {
-            "id": "a",
-            "text": "I forgot to close the window"
+            "id": "b",
+            "text": "to closing"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para contar uma tarefa que você esqueceu de fazer, usamos forgot to mais o verbo básico."
+            "title": "Acertou!",
+            "message": "Para uma tarefa esquecida, use forgot to close."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para contar uma tarefa que você esqueceu de fazer, usamos forgot to mais o verbo básico."
+            "message": "Para uma tarefa esquecida, use forgot to close."
           }
         }
       },
       {
         "id": "course-b2-09-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "They remember ___ the windows themselves yesterday.",
         "options": [
-          {
-            "id": "b",
-            "text": "shut"
-          },
           {
             "id": "a",
             "text": "shutting"
+          },
+          {
+            "id": "b",
+            "text": "to shut"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "A lembrança de uma ação usa remember + verbo com -ing."
+            "title": "Acertou!",
+            "message": "Yesterday situa uma lembrança passada. Use remember shutting."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "A lembrança de uma ação usa remember + verbo com -ing."
+            "message": "Yesterday situa uma lembrança passada. Use remember shutting."
           }
-        },
-        "context": "They remember ___ the windows"
+        }
       },
       {
         "id": "course-b2-09-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "Did you ___ to lock the door?",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "remembered"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "remember"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de did, o verbo principal volta para remember."
+            "title": "Acertou!",
+            "message": "Did já indica o passado. Use remember."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de did, o verbo principal volta para remember."
+            "message": "Did já indica o passado. Use remember."
           }
-        },
-        "context": "Did you remembered to lock the door?"
+        }
       },
       {
         "id": "course-b2-09-q06",
-        "prompt": "Which question asks about that memory?",
+        "prompt": "I can still remember ___ the key turn that night.",
         "options": [
           {
-            "id": "b",
-            "text": "Do you remember locking the door?"
+            "id": "a",
+            "text": "hearing"
           },
           {
-            "id": "a",
-            "text": "Did you remember to lock the door?"
+            "id": "b",
+            "text": "to hear"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Remember locking pergunta pela lembrança de uma ação passada."
+            "title": "Acertou!",
+            "message": "É a lembrança de um som daquela noite. Use remember hearing."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Remember locking pergunta pela lembrança de uma ação passada."
+            "message": "É a lembrança de um som daquela noite. Use remember hearing."
           }
-        },
-        "context": "Your friend knows the door is locked. You want to ask if they can picture the moment they turned the key, rather than whether they completed the task."
+        }
       }
     ]
   },

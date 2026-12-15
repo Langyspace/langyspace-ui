@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-07-quiz",
+    "questions": [
+      {
+        "id": "course-a1-07-q01",
+        "prompt": "Where ___ my gate?",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "are"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "My gate indica um portão. Use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "My gate indica um portão. Use is."
+          }
+        }
+      },
+      {
+        "id": "course-a1-07-q02",
+        "prompt": "How long ___ the flight?",
+        "options": [
+          {
+            "id": "a",
+            "text": "does"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para perguntar a duração, use how long is the flight."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para perguntar a duração, use how long is the flight."
+          }
+        }
+      },
+      {
+        "id": "course-a1-07-q03",
+        "prompt": "What ___ your flight number?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O número é singular. Use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O número é singular. Use is."
+          }
+        }
+      },
+      {
+        "id": "course-a1-07-q04",
+        "prompt": "Where ___ our passports?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Passports está no plural. Use are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Passports está no plural. Use are."
+          }
+        }
+      },
+      {
+        "id": "course-a1-07-q05",
+        "prompt": "What time ___ the flight to Rome?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O sujeito é the flight. Use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O sujeito é the flight. Use is."
+          }
+        }
+      },
+      {
+        "id": "course-a1-07-q06",
+        "prompt": "Where ___ my bags now?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "do"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para localizar as malas com where, use are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para localizar as malas com where, use are."
+          }
+        }
+      }
+    ]
+  }
+}

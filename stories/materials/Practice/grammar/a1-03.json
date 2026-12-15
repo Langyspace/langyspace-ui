@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-03-quiz",
+    "questions": [
+      {
+        "id": "course-a1-03-q01",
+        "prompt": "This ___ my sister.",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "are"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "This apresenta uma pessoa. Use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "This apresenta uma pessoa. Use is."
+          }
+        }
+      },
+      {
+        "id": "course-a1-03-q02",
+        "prompt": "These ___ my parents.",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "are"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "These apresenta mais de uma pessoa. Use are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "These apresenta mais de uma pessoa. Use are."
+          }
+        }
+      },
+      {
+        "id": "course-a1-03-q03",
+        "prompt": "Who ___ this?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "This pede is mesmo na pergunta."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "This pede is mesmo na pergunta."
+          }
+        }
+      },
+      {
+        "id": "course-a1-03-q04",
+        "prompt": "Are ___ your cousins?",
+        "options": [
+          {
+            "id": "a",
+            "text": "these"
+          },
+          {
+            "id": "b",
+            "text": "this"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Cousins é plural. Use these."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Cousins é plural. Use these."
+          }
+        }
+      },
+      {
+        "id": "course-a1-03-q05",
+        "prompt": "My brother ___ a teacher.",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "My brother equivale a he. Use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "My brother equivale a he. Use is."
+          }
+        }
+      },
+      {
+        "id": "course-a1-03-q06",
+        "prompt": "Who ___ they?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Quando o sujeito é they, pergunte com are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Quando o sujeito é they, pergunte com are."
+          }
+        }
+      }
+    ]
+  }
+}

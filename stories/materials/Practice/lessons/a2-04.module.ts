@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/c353626a78c7f3d1539cb5c646984e9e67f254b7f96d6d7c8fe1695c55c7bab9.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/0092978ecd8ec6e0b39be385e1049d6c4e6f06ceef2a07b906af8888f2b233e2.mp3'
-import quiz01Prompt from '../assets/quiz-audio/6e2518efe00ef160243b544643228ee6ca3b8fb62e245bc06f1be837cba280eb.mp3'
-import quiz04Prompt from '../assets/quiz-audio/8b978b548a224066b686c6ce45f99f38a59843cae0b87e5180dc830b555e8ee6.mp3'
-import quiz92_course_a2_04_q05 from '../assets/quiz-audio/d82f6545b5b47f9d182849f28d2bb8fafac577da37730ca04bba3c9e3b310596.mp3'
-import quiz92_course_a2_04_q02 from '../assets/quiz-audio/4a1e91e9b7123ed7ad9447981e033620915e9e55e618a3d59985067e0d103f26.mp3'
-import quizNarration1 from '../assets/quiz-audio/c141e2ab61218ac1ec0d00582899d8f7e1994e54e5e132e76b7cf4750f49375b.mp3'
-import quizNarration2 from '../assets/quiz-audio/61a658a3cfed101112eaed0c4dab7f5ff2bc32e772f22ef02415eb7ec4575e77.mp3'
-import quizNarration4 from '../assets/quiz-audio/47dbdd1b845d472c49783393beedf74560afcc021bfe49fd4932c3cd650737a9.mp3'
-import quizNarration5 from '../assets/quiz-audio/dac79f63a70b5e369996fc8947160d55ee43bfdebcab3ce41bd4fe81a3c1f274.mp3'
-import quizNarration6 from '../assets/quiz-audio/31fb3d2c95967c3ee6ef5599437f0ded4c4cfe2c7afaf28e3077f6517e309ff9.mp3'
-import quizNarration7 from '../assets/quiz-audio/ff0936f03f78ff9e4e656001cb21e610366b9a9a9ea3605a9787cc2b70ae8724.mp3'
+import grammarAudio1 from '../assets/quiz-audio/341d54de74efad09042fc60ff114f47df929f37be0d8c6d7c0068625d2e2ecae.mp3'
+import grammarAudio2 from '../assets/quiz-audio/1e20b627660e2028ee182ea844e7f8a9712b3f9d4502b3f3adfc2b2738237259.mp3'
+import grammarAudio3 from '../assets/quiz-audio/4b50cc76354736a8d39e7f6eacde4c18d67c39e12613d56fc9019d23e3724771.mp3'
+import grammarAudio4 from '../assets/quiz-audio/a427e95f53c5fffcb24dc112317dc795ac0b662b5d406b022cc99f54ef3fcfeb.mp3'
+import grammarAudio5 from '../assets/quiz-audio/535d867eb0459a3856b726a979d3ccbc0059ad594cb00df8c47a0fa0d77de73a.mp3'
+import grammarAudio6 from '../assets/quiz-audio/3e851f6a62ed66a02840c36bf20ed638639eb4db8a73221bdb4abb6ed3696908.mp3'
+import grammarAudio7 from '../assets/quiz-audio/21d0c7370422209bd59b4f2d363194ce4c562db5347694a1f577bea0c01f9409.mp3'
+import grammarAudio8 from '../assets/quiz-audio/20eaf2d2cb8a287ff46e1a98e24f3e19d95b8cc2a4eb74695933b524ff3971c8.mp3'
+import grammarAudio9 from '../assets/quiz-audio/3f04757e5a8d62e6b605afed4ec5d693a3e500e29be4a67371edac5cc7933dc0.mp3'
+import grammarAudio10 from '../assets/quiz-audio/79f1f259778400a02f97e491eac66e929748aed8b66f953ddfe33de35993d6c2.mp3'
+import grammarAudio11 from '../assets/quiz-audio/80e33739841f463fafdfaa4de6c8b9b3455aba3fd525c4d6ff1e2836e39e9f83.mp3'
+import grammarAudio12 from '../assets/quiz-audio/5abdbf8f8796924dea33cd90cc890df1cb19c66d403d6a700065c3ad1a91c344.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-04.json'
 import asset0 from '../assets/audio/a0ec586fde27fef1a2552cba79ef9141c8d7758c558436b8a427cbfc5125fbaa.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-04-q01.prompt',
-      text: 'Complete the sentence. I’m ___ Kim on Saturday',
-      src: quiz01Prompt,
+      text: 'I’m ___ Kim on Saturday.',
+      src: grammarAudio1,
     },
     {
       id: 'course-a2-04-q01.completion',
-      text: 'I’m meeting Kim on Saturday',
-      src: quizNarration1,
+      text: 'I’m meeting Kim on Saturday.',
+      src: grammarAudio2,
     },
     {
       id: 'course-a2-04-q02.prompt',
-      text: 'Is this sentence correct? I’m going to try yoga',
-      src: quiz92_course_a2_04_q02,
+      text: 'I’m going to ___ yoga.',
+      src: grammarAudio3,
     },
     {
       id: 'course-a2-04-q02.completion',
-      text: 'I’m going to try yoga',
-      src: quizNarration2,
+      text: 'I’m going to try yoga.',
+      src: grammarAudio4,
     },
     {
       id: 'course-a2-04-q03.prompt',
-      text: 'Choose the correct question. Option one: Do you going to the concert. Option two: Are you going to the concert.',
-      src: quizEditorial20261129_03,
+      text: 'Are you ___ to the concert?',
+      src: grammarAudio5,
     },
     {
       id: 'course-a2-04-q03.completion',
       text: 'Are you going to the concert?',
-      src: quizNarration4,
+      src: grammarAudio6,
     },
     {
       id: 'course-a2-04-q04.prompt',
-      text: 'Complete the sentence. She ___ going to join us',
-      src: quiz04Prompt,
+      text: 'She ___ going to join us.',
+      src: grammarAudio7,
     },
     {
       id: 'course-a2-04-q04.completion',
-      text: 'She isn’t going to join us',
-      src: quizNarration5,
+      text: 'She isn’t going to join us.',
+      src: grammarAudio8,
     },
     {
       id: 'course-a2-04-q05.prompt',
-      text: 'Is this sentence correct? What you are going to do on Sunday?',
-      src: quiz92_course_a2_04_q05,
+      text: 'What ___ going to do on Sunday?',
+      src: grammarAudio9,
     },
     {
       id: 'course-a2-04-q05.completion',
       text: 'What are you going to do on Sunday?',
-      src: quizNarration6,
+      src: grammarAudio10,
     },
     {
       id: 'course-a2-04-q06.prompt',
-      text: 'How do you turn down the invitation politely. Kim invites you to a concert. You want to go, but you have to work that evening. Option one: I’d love to come, but I’m busy. Option two: I’d love to coming, but I’m busy.',
-      src: quizEditorial20261129_06,
+      text: 'I’d love ___, but I have to work.',
+      src: grammarAudio11,
     },
     {
       id: 'course-a2-04-q06.completion',
-      text: 'I’d love to come, but I’m busy',
-      src: quizNarration7,
+      text: 'I’d love to come, but I have to work.',
+      src: grammarAudio12,
     },
     {
       id: 'a2-04.shadowing.01',

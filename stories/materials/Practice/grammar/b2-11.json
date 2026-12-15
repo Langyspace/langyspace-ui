@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b2-11-quiz",
+    "questions": [
+      {
+        "id": "course-b2-11-q01",
+        "prompt": "I’d suggest ___ shorter updates.",
+        "options": [
+          {
+            "id": "a",
+            "text": "to send"
+          },
+          {
+            "id": "b",
+            "text": "sending"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de suggest, use sending. O ’d representa would."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de suggest, use sending. O ’d representa would."
+          }
+        }
+      },
+      {
+        "id": "course-b2-11-q02",
+        "prompt": "We could save time ___ everyone reads the notes.",
+        "options": [
+          {
+            "id": "a",
+            "text": "provided"
+          },
+          {
+            "id": "b",
+            "text": "despite"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Provided introduz uma condição com sujeito e verbo."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Provided introduz uma condição com sujeito e verbo."
+          }
+        }
+      },
+      {
+        "id": "course-b2-11-q03",
+        "prompt": "Having ___ that, we still need time for questions.",
+        "options": [
+          {
+            "id": "a",
+            "text": "say"
+          },
+          {
+            "id": "b",
+            "text": "said"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Having said that introduz uma ressalva. Use o particípio said."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Having said that introduz uma ressalva. Use o particípio said."
+          }
+        }
+      },
+      {
+        "id": "course-b2-11-q04",
+        "prompt": "What if we ___ the new format for a week?",
+        "options": [
+          {
+            "id": "a",
+            "text": "tried"
+          },
+          {
+            "id": "b",
+            "text": "trying"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "What if we pode introduzir uma proposta com o passado tried."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "What if we pode introduzir uma proposta com o passado tried."
+          }
+        }
+      },
+      {
+        "id": "course-b2-11-q05",
+        "prompt": "We need someone responsible ___ answering questions.",
+        "options": [
+          {
+            "id": "a",
+            "text": "for"
+          },
+          {
+            "id": "b",
+            "text": "of"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A expressão é responsible for. Antes de um verbo, use a forma com ing."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A expressão é responsible for. Antes de um verbo, use a forma com ing."
+          }
+        }
+      },
+      {
+        "id": "course-b2-11-q06",
+        "prompt": "I’d be open to ___ it for a month.",
+        "options": [
+          {
+            "id": "a",
+            "text": "test"
+          },
+          {
+            "id": "b",
+            "text": "testing"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Em open to, to é preposição. Use testing."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Em open to, to é preposição. Use testing."
+          }
+        }
+      }
+    ]
+  }
+}

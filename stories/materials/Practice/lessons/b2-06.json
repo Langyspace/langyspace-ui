@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b2-06-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I need to get my screen ___ today.",
         "options": [
-          {
-            "id": "b",
-            "text": "fix"
-          },
           {
             "id": "a",
             "text": "fixed"
+          },
+          {
+            "id": "b",
+            "text": "fix"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para pedir um serviço, use get + objeto + particípio: get my screen fixed."
+            "title": "Acertou!",
+            "message": "A tela recebe o conserto. Use fixed."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para pedir um serviço, use get + objeto + particípio: get my screen fixed."
+            "message": "A tela recebe o conserto. Use fixed."
           }
-        },
-        "context": "I need to get my screen ___"
+        }
       },
       {
         "id": "course-b2-06-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "I had my phone ___ by a technician.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "repair"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "repaired"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use had + objeto + particípio para indicar um serviço feito por outra pessoa."
+            "title": "Acertou!",
+            "message": "Depois de had my phone, use repaired para o serviço feito por outra pessoa."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Use had + objeto + particípio para indicar um serviço feito por outra pessoa."
+            "message": "Depois de had my phone, use repaired para o serviço feito por outra pessoa."
           }
-        },
-        "context": "I had repaired my phone by the technician"
+        }
       },
       {
         "id": "course-b2-06-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "The phone is ___ tested now.",
         "options": [
           {
             "id": "a",
-            "text": "The phone is been tested"
+            "text": "being"
           },
           {
             "id": "b",
-            "text": "The phone is being tested"
+            "text": "been"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Uma ação passiva em andamento usa is being + particípio: is being tested."
+            "title": "Acertou!",
+            "message": "Depois de is, use being para a passiva em curso."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Uma ação passiva em andamento usa is being + particípio: is being tested."
+            "message": "Depois de is, use being para a passiva em curso."
           }
         }
       },
       {
         "id": "course-b2-06-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "The new screen has ___ fitted.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "been"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "being"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Has pede been na passiva."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Has pede been na passiva."
+          }
+        }
+      },
+      {
+        "id": "course-b2-06-q05",
+        "prompt": "Did you get the battery ___ yesterday?",
+        "options": [
+          {
+            "id": "a",
+            "text": "replace"
+          },
+          {
+            "id": "b",
+            "text": "replaced"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Uma etapa passiva já concluída usa has been + particípio: has been fitted."
+            "title": "Acertou!",
+            "message": "A bateria recebe a ação. Use replaced."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Uma etapa passiva já concluída usa has been + particípio: has been fitted."
+            "message": "A bateria recebe a ação. Use replaced."
           }
-        },
-        "context": "The new screen has ___ fitted"
-      },
-      {
-        "id": "course-b2-06-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "O did já marca o passado da pergunta, então usamos get, não got."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "O did já marca o passado da pergunta, então usamos get, não got."
-          }
-        },
-        "context": "Did you get the battery replaced?"
+        }
       },
       {
         "id": "course-b2-06-q06",
-        "prompt": "How do you describe the arrangement?",
+        "prompt": "I’m getting my phone ___ at the shop.",
         "options": [
           {
-            "id": "b",
-            "text": "I’m repairing my phone myself."
+            "id": "a",
+            "text": "repairing"
           },
           {
-            "id": "a",
-            "text": "I’m getting my phone repaired."
+            "id": "b",
+            "text": "repaired"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço."
+            "title": "Acertou!",
+            "message": "O celular recebe o serviço. Getting my phone repaired indica que alguém o conserta."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Get mais o objeto my phone e o particípio repaired indica que outra pessoa presta o serviço."
+            "message": "O celular recebe o serviço. Getting my phone repaired indica que alguém o conserta."
           }
-        },
-        "context": "Your phone is at a repair shop. A technician is doing the work for you right now."
+        }
       }
     ]
   },

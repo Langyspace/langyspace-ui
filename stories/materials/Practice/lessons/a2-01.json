@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-a2-01-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "She’s ___ coffee now.",
         "options": [
           {
             "id": "a",
-            "text": "She’s"
+            "text": "making"
           },
           {
             "id": "b",
-            "text": "She"
+            "text": "make"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "A ação está acontecendo agora, então precisamos de duas partes: is e o verbo com ing."
+            "title": "Acertou!",
+            "message": "She’s making descreve o que ela está fazendo agora."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "A ação está acontecendo agora, então precisamos de duas partes: is e o verbo com ing."
+            "message": "She’s making descreve o que ela está fazendo agora."
           }
-        },
-        "context": "___ making coffee"
+        }
       },
       {
         "id": "course-a2-01-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "She usually ___ from home.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "work"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "works"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Com she no presente simples, acrescente -s ao verbo: she works."
+            "title": "Acertou!",
+            "message": "Usually não elimina o “s” de works."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Com she no presente simples, acrescente -s ao verbo: she works."
+            "message": "Usually não elimina o “s” de works."
           }
-        },
-        "context": "She usually work from home"
+        }
       },
       {
         "id": "course-a2-01-q03",
-        "prompt": "Choose the correct question",
+        "prompt": "What ___ you usually cook?",
         "options": [
           {
             "id": "a",
-            "text": "What are you usually cook?"
+            "text": "are"
           },
           {
             "id": "b",
-            "text": "What do you usually cook?"
+            "text": "do"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para perguntar sobre rotina, use do + sujeito + verbo básico."
+            "title": "Acertou!",
+            "message": "Antes de cook, use do na pergunta."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para perguntar sobre rotina, use do + sujeito + verbo básico."
+            "message": "Antes de cook, use do na pergunta."
           }
         }
       },
       {
         "id": "course-a2-01-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "What ___ cooking?",
         "options": [
-          {
-            "id": "b",
-            "text": "you are"
-          },
           {
             "id": "a",
             "text": "are you"
+          },
+          {
+            "id": "b",
+            "text": "you are"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta direta sobre o que está acontecendo, are vem antes de you."
+            "title": "Acertou!",
+            "message": "Na pergunta direta, use are you."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta direta sobre o que está acontecendo, are vem antes de you."
+            "message": "Na pergunta direta, use are you."
           }
-        },
-        "context": "What ___ cooking?"
+        }
       },
       {
         "id": "course-a2-01-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "He doesn’t ___ TV in the morning.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "watches"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "watch"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de doesn’t, use o verbo básico: watch, sem -s."
+            "title": "Acertou!",
+            "message": "Com doesn’t, use watch."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de doesn’t, use o verbo básico: watch, sem -s."
+            "message": "Com doesn’t, use watch."
           }
-        },
-        "context": "He doesn’t watch TV in the morning"
+        }
       },
       {
         "id": "course-a2-01-q06",
-        "prompt": "Which sentence describes this temporary change?",
+        "prompt": "They usually work on Mondays, but today they’re ___ home.",
         "options": [
           {
             "id": "a",
-            "text": "They aren’t working this Monday."
+            "text": "staying"
           },
           {
             "id": "b",
-            "text": "They don’t work on Mondays."
+            "text": "stay"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Aren’t working this Monday descreve a folga nesta segunda."
+            "title": "Acertou!",
+            "message": "Usually work é a rotina. They’re staying mostra a mudança de hoje."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Aren’t working this Monday descreve a folga nesta segunda."
+            "message": "Usually work é a rotina. They’re staying mostra a mudança de hoje."
           }
-        },
-        "context": "The staff normally work on Mondays. This Monday they have the day off."
+        }
       }
     ]
   },

@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/d208bed055c21f987c16f862adcf5443a6374df36c4bb19676b133ec4d975aa6.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/23af2fc013a286c74417ebdc6a437246e5cc0b53318f3097ce58376fa56fee29.mp3'
-import quiz01Prompt from '../assets/quiz-audio/e0b16787ecb00b5d6505d6e91d933e42b38d1d9ad9b22e550e2fd657473689a5.mp3'
-import quiz04Prompt from '../assets/quiz-audio/3c8f62e67cc030bd9e359f96bbd9043f16bd1634e5e2ee409c93a9d3f1505300.mp3'
-import quiz06Completion from '../assets/quiz-audio/1b31475e035de888f10605c08fe0a9a25e01831f360b519c7c0369cf81369c94.mp3'
-import quiz92_course_b1_07_q05 from '../assets/quiz-audio/6617535c4e8e94b8483ec46b82520be235ea400a5ba0923f88eacdf2d5a12fe4.mp3'
-import quiz92_course_b1_07_q02 from '../assets/quiz-audio/3ccfe508cb05e51a2349ebd9542d6b45aabdb6088afa79ce0f2830b97236d5e5.mp3'
-import quizNarration1 from '../assets/quiz-audio/aa9102252d5605ef639fef31e46e22f7cd3ce7215b1924fff1ae462ec0356429.mp3'
-import quizNarration2 from '../assets/quiz-audio/4395f2337063711a02e9ca5d9b3af3a728d0f793dfcad498564205213edcb5cc.mp3'
-import quizNarration3 from '../assets/quiz-audio/16f94d5c5a2a53de43270c0d82d863a38f06137f55e22861fe21b77750315c17.mp3'
-import quizNarration4 from '../assets/quiz-audio/5d51e36685e5683c970a8d67007d9c31b15e0a5a49681b3bfa5f6f2e504f503f.mp3'
-import quizNarration6 from '../assets/quiz-audio/8163e1e934bf1c84cee80fb2dda3334b9159eb446e921764ae240d8cf4174d7f.mp3'
+import grammarAudio1 from '../assets/quiz-audio/820318bc62e294771475fcf40c83999464c32f4ff25023689f2a2eeccde798b1.mp3'
+import grammarAudio2 from '../assets/quiz-audio/f24cf08b5417771563933805bae31940d864cb5897da0121300b77a8e5206a0f.mp3'
+import grammarAudio3 from '../assets/quiz-audio/ffea2861ed74d030011e90d40aeec6560e419ff7d5e1615492c119c67d64c64e.mp3'
+import grammarAudio4 from '../assets/quiz-audio/e69aff5d6953aa320af7aef041de4fa8126dc1b5a96885765832838c1575349a.mp3'
+import grammarAudio5 from '../assets/quiz-audio/d34b7a479c5288383b56b5afe03579e297d666348d6e2f422adf9f2baf4d1d5c.mp3'
+import grammarAudio6 from '../assets/quiz-audio/f9ea231aa7f37991928c2a3ffbe5f49b2e65819f91e3965da3ed48aadb8fa2d7.mp3'
+import grammarAudio7 from '../assets/quiz-audio/f81f89d93557816413ba1e2593e53761f6190772348bccb235a3afaef5daddf2.mp3'
+import grammarAudio8 from '../assets/quiz-audio/def576aacc9fa020890b1b37749035e23a8f18b297c26a79a2e7d466236829bb.mp3'
+import grammarAudio9 from '../assets/quiz-audio/4b2a51a0fce35d0b23ba82cdfd82a2871f9cc231f4f8cdcc4208edb049267268.mp3'
+import grammarAudio10 from '../assets/quiz-audio/0c3dc66c980ff09e26746f86433e04a150fcf0eac94ff8f572bb10199d14bd40.mp3'
+import grammarAudio11 from '../assets/quiz-audio/151aef217879407f55dbea9f71b80671c460d56e827cf6ab9538ff5aab3cf240.mp3'
+import grammarAudio12 from '../assets/quiz-audio/b1b0841a4a1ed0cd782784add31a77e8ca69614ddb72d6559dbc927a972ec531.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-07.json'
 import asset0 from '../../Course/assets/audio/B107-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-07-q01.prompt',
-      text: 'Complete the sentence. I should have ___ earlier',
-      src: quiz01Prompt,
+      text: 'I should have ___ earlier.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b1-07-q01.completion',
-      text: 'I should have booked earlier',
-      src: quizNarration1,
+      text: 'I should have booked earlier.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b1-07-q02.prompt',
-      text: 'Is this sentence correct? We shouldn’t have chosen that connection',
-      src: quiz92_course_b1_07_q02,
+      text: 'We shouldn’t have ___ that flight.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b1-07-q02.completion',
-      text: 'We shouldn’t have chosen that connection',
-      src: quizNarration2,
+      text: 'We shouldn’t have chosen that flight.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b1-07-q03.prompt',
-      text: 'Choose the correct sentence. Option one: She should have took the direct flight. Option two: She should have taken the direct flight.',
-      src: quizEditorial20261129_03,
+      text: 'She should have ___ the direct flight.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b1-07-q03.completion',
-      text: 'She should have taken the direct flight',
-      src: quizNarration3,
+      text: 'She should have taken the direct flight.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b1-07-q04.prompt',
-      text: 'Complete the sentence. We could have ___ more time',
-      src: quiz04Prompt,
+      text: 'We could have ___ more time.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b1-07-q04.completion',
-      text: 'We could have allowed more time',
-      src: quizNarration4,
+      text: 'We could have allowed more time.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b1-07-q05.prompt',
-      text: 'Is this sentence correct? What could we had done differently?',
-      src: quiz92_course_b1_07_q05,
+      text: 'What could we ___ done differently?',
+      src: grammarAudio9,
     },
     {
       id: 'course-b1-07-q05.completion',
       text: 'What could we have done differently?',
-      src: quizNarration6,
+      src: grammarAudio10,
     },
     {
       id: 'course-b1-07-q06.prompt',
-      text: 'Which sentence expresses regret about that choice. You missed your connection. The direct flight was available, but you didn’t choose it. Option one: I shouldn’t have taken the direct flight. Option two: I should have taken the direct flight.',
-      src: quizEditorial20261129_06,
+      text: 'Booking two flights was a mistake I ___ made.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b1-07-q06.completion',
-      text: 'I should have taken the direct flight.',
-      src: quiz06Completion,
+      text: 'Booking two flights was a mistake I shouldn’t have made.',
+      src: grammarAudio12,
     },
     {
       id: 'b1-07.shadowing.01',

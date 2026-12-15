@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b1-03-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "The show had already ___ by eight.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "start"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "started"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para mostrar que um fato aconteceu antes de outro momento passado, usamos had mais o particípio."
+            "title": "Acertou!",
+            "message": "Depois de had, use started."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para mostrar que um fato aconteceu antes de outro momento passado, usamos had mais o particípio."
+            "message": "Depois de had, use started."
           }
-        },
-        "context": "The show had ___"
+        }
       },
       {
         "id": "course-b1-03-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "She realised she had ___ her wristband.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "forgot"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "forgotten"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Forgot é o passado simples; forgotten é o particípio."
+            "title": "Acertou!",
+            "message": "Depois de had, use o particípio forgotten."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Forgot é o passado simples; forgotten é o particípio."
+            "message": "Depois de had, use o particípio forgotten."
           }
-        },
-        "context": "She had forgotten her wristband"
+        }
       },
       {
         "id": "course-b1-03-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "They hadn’t ___ the time.",
         "options": [
           {
             "id": "a",
-            "text": "They hadn’t checked the time"
+            "text": "checked"
           },
           {
             "id": "b",
-            "text": "They didn’t had checked the time"
+            "text": "check"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "O had recebe o not diretamente: hadn’t."
+            "title": "Acertou!",
+            "message": "A negativa com hadn’t preserva o particípio."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "O had recebe o not diretamente: hadn’t."
+            "message": "A negativa com hadn’t preserva o particípio."
           }
         }
       },
       {
         "id": "course-b1-03-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "Where ___ they gone before the show?",
         "options": [
           {
             "id": "a",
-            "text": "Did they had"
+            "text": "had"
           },
           {
             "id": "b",
-            "text": "Had they"
+            "text": "did"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para fazer essa pergunta, colocamos had antes do sujeito."
+            "title": "Acertou!",
+            "message": "Gone pede had. Com did, seria go."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para fazer essa pergunta, colocamos had antes do sujeito."
+            "message": "Gone pede had. Com did, seria go."
           }
-        },
-        "context": "___ left before you arrived?"
+        }
       },
       {
         "id": "course-b1-03-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "The show ___ begun by the time we arrived.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "has"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "had"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use had begun para o início do show, anterior à chegada."
+            "title": "Acertou!",
+            "message": "A chegada já passou. O início veio antes."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Use had begun para o início do show, anterior à chegada."
+            "message": "A chegada já passou. O início veio antes."
           }
-        },
-        "context": "By the time we arrived, the show has begun"
+        }
       },
       {
         "id": "course-b1-03-q06",
-        "prompt": "Which sentence places the start before your arrival?",
+        "prompt": "By the time we sat down, the band had already ___ twice.",
         "options": [
           {
             "id": "a",
-            "text": "When we arrived, the show started."
+            "text": "played"
           },
           {
             "id": "b",
-            "text": "When we arrived, the show had started."
+            "text": "play"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Had started indica que o início foi anterior à chegada."
+            "title": "Acertou!",
+            "message": "Had already played indica que a banda já tinha tocado duas vezes."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Had started indica que o início foi anterior à chegada."
+            "message": "Had already played indica que a banda já tinha tocado duas vezes."
           }
-        },
-        "context": "The show began at eight. You reached your seats at a quarter past eight."
+        }
       }
     ]
   },

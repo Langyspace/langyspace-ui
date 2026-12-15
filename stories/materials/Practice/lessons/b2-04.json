@@ -8,85 +8,82 @@
     "questions": [
       {
         "id": "course-b2-04-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "Someone must have ___ it.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "move"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "moved"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Uma dedução sobre o passado usa must have mais o particípio."
+            "title": "Acertou!",
+            "message": "Must have pede moved."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Uma dedução sobre o passado usa must have mais o particípio."
+            "message": "Must have pede moved."
           }
-        },
-        "context": "Someone must have ___ it"
+        }
       },
       {
         "id": "course-b2-04-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "The receipt might have ___ left here.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "been"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "being"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para indicar que algo pode ter sido deixado antes, usamos might have been left."
+            "title": "Acertou!",
+            "message": "Para a passiva depois de have, use been."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para indicar que algo pode ter sido deixado antes, usamos might have been left."
+            "message": "Para a passiva depois de have, use been."
           }
-        },
-        "context": "The receipt might have been left earlier"
+        }
       },
       {
         "id": "course-b2-04-q03",
-        "prompt": "What follows about the old key?",
+        "prompt": "She ___ used this key because it doesn’t fit.",
         "options": [
           {
-            "id": "b",
-            "text": "She might have used that key today."
+            "id": "a",
+            "text": "can’t have"
           },
           {
-            "id": "a",
-            "text": "She can’t have used that key today."
+            "id": "b",
+            "text": "must have"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Can’t have used exclui uma hipótese passada incompatível com a troca da fechadura."
+            "title": "Acertou!",
+            "message": "A chave não serve. Can’t have descarta essa hipótese sobre o passado."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Can’t have used exclui uma hipótese passada incompatível com a troca da fechadura."
+            "message": "A chave não serve. Can’t have descarta essa hipótese sobre o passado."
           }
-        },
-        "context": "The office lock was replaced yesterday. Ana’s old key no longer fits. Someone opened the office today."
+        }
       },
       {
         "id": "course-b2-04-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "They might have ___ the spare key.",
         "options": [
           {
             "id": "a",
@@ -100,64 +97,62 @@
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Took é o passado simples, mas depois de have precisamos do particípio taken."
+            "title": "Acertou!",
+            "message": "O particípio de take é taken."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Took é o passado simples, mas depois de have precisamos do particípio taken."
+            "message": "O particípio de take é taken."
           }
-        },
-        "context": "They might have ___ the spare key"
+        }
       },
       {
         "id": "course-b2-04-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "Could someone ___ opened the window?",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "had"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "have"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta sobre o passado, use could + sujeito + have + particípio."
+            "title": "Acertou!",
+            "message": "Could pede have na forma base."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta sobre o passado, use could + sujeito + have + particípio."
+            "message": "Could pede have na forma base."
           }
-        },
-        "context": "Could someone had opened the window?"
+        }
       },
       {
         "id": "course-b2-04-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "The door must have ___ open.",
         "options": [
           {
             "id": "a",
-            "text": "The door must have been open"
+            "text": "been"
           },
           {
             "id": "b",
-            "text": "The door must have be open"
+            "text": "be"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para falar de como a porta deve ter estado, usamos must have been."
+            "title": "Acertou!",
+            "message": "Depois de have, use o particípio been."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para falar de como a porta deve ter estado, usamos must have been."
+            "message": "Depois de have, use o particípio been."
           }
         }
       }

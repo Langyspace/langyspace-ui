@@ -8,84 +8,82 @@
     "questions": [
       {
         "id": "course-a2-10-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "This hotel is cheaper ___ that one.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "that"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "than"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para comparar dois hotéis, use cheaper than."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Para comparar dois hotéis, use cheaper than."
-          }
-        },
-        "context": "This hotel is cheaper ___ that one"
-      },
-      {
-        "id": "course-a2-10-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para comparar com comfortable, usamos more comfortable."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Para comparar com comfortable, usamos more comfortable."
-          }
-        },
-        "context": "This room is more comfortable"
-      },
-      {
-        "id": "course-a2-10-q03",
-        "prompt": "Choose the correct sentence",
-        "options": [
-          {
-            "id": "b",
-            "text": "The hotel is too far away"
-          },
-          {
-            "id": "a",
-            "text": "The hotel is too much far away"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Too vem diretamente antes do adjetivo: too far."
+            "title": "Acertou!",
+            "message": "Depois de cheaper, use than."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Too vem diretamente antes do adjetivo: too far."
+            "message": "Depois de cheaper, use than."
+          }
+        }
+      },
+      {
+        "id": "course-a2-10-q02",
+        "prompt": "The beds here are ___ than ours.",
+        "options": [
+          {
+            "id": "a",
+            "text": "more comfortable"
+          },
+          {
+            "id": "b",
+            "text": "more comfortably"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para descrever as camas, use o adjetivo comfortable com more."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para descrever as camas, use o adjetivo comfortable com more."
+          }
+        }
+      },
+      {
+        "id": "course-a2-10-q03",
+        "prompt": "The hotel is ___ far away.",
+        "options": [
+          {
+            "id": "a",
+            "text": "too much"
+          },
+          {
+            "id": "b",
+            "text": "too"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Antes do adjetivo far, use too."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Antes do adjetivo far, use too."
           }
         }
       },
       {
         "id": "course-a2-10-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "Is this room ___ for you?",
         "options": [
           {
             "id": "a",
@@ -99,67 +97,64 @@
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Com um adjetivo, enough vem depois: quiet enough."
+            "title": "Acertou!",
+            "message": "Quando modifica quiet, enough vem depois."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Com um adjetivo, enough vem depois: quiet enough."
+            "message": "Quando modifica quiet, enough vem depois."
           }
-        },
-        "context": "This room is ___"
+        }
       },
       {
         "id": "course-a2-10-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "There ___ enough space for two beds.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "is"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "are"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Space é incontável neste contexto: use there is."
+            "title": "Acertou!",
+            "message": "Enough vem antes de space, que aqui é incontável e pede is."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Space é incontável neste contexto: use there is."
+            "message": "Enough vem antes de space, que aqui é incontável e pede is."
           }
-        },
-        "context": "There are enough space"
+        }
       },
       {
         "id": "course-a2-10-q06",
-        "prompt": "How do you compare the other room with yours?",
+        "prompt": "This room is ___ than ours.",
         "options": [
           {
             "id": "a",
-            "text": "This room is more smaller than ours."
+            "text": "more smaller"
           },
           {
             "id": "b",
-            "text": "This room is smaller than ours."
+            "text": "smaller"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Smaller já é comparativo; não acrescente more."
+            "title": "Acertou!",
+            "message": "Smaller já faz a comparação. Dispensa more."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Smaller já é comparativo; não acrescente more."
+            "message": "Smaller já faz a comparação. Dispensa more."
           }
-        },
-        "context": "You are standing in the room next door. Your own room fits three beds. This one only fits one."
+        }
       }
     ]
   },
@@ -242,7 +237,7 @@
   },
   "homeworkCopy": {
     "title": "Comparando lugares",
-    "first": "Resolver o quiz sobre comparativos e superlativos",
+    "first": "Resolver o quiz sobre comparações com than, too e enough",
     "shadowing": "Ouvir e repetir as frases para comparar lugares",
     "voice": "Mandar um áudio em inglês para a teacher comparando dois lugares, dizendo o que você precisa e explicando uma vantagem e uma desvantagem da sua escolha. Termine com uma pergunta"
   }

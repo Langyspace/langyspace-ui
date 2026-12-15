@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b2-03-quiz",
+    "questions": [
+      {
+        "id": "course-b2-03-q01",
+        "prompt": "If I’d ___ in Toronto, I’d live there now.",
+        "options": [
+          {
+            "id": "a",
+            "text": "stayed"
+          },
+          {
+            "id": "b",
+            "text": "stay"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O primeiro I’d significa I had. A condição está no passado."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O primeiro I’d significa I had. A condição está no passado."
+          }
+        }
+      },
+      {
+        "id": "course-b2-03-q02",
+        "prompt": "I’d ___ fluent now if I’d moved abroad as a child.",
+        "options": [
+          {
+            "id": "a",
+            "text": "be"
+          },
+          {
+            "id": "b",
+            "text": "been"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O resultado vale agora. I’d be significa I would be."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O resultado vale agora. I’d be significa I would be."
+          }
+        }
+      },
+      {
+        "id": "course-b2-03-q03",
+        "prompt": "If I were more patient, I’d have ___ longer yesterday.",
+        "options": [
+          {
+            "id": "a",
+            "text": "wait"
+          },
+          {
+            "id": "b",
+            "text": "waited"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A característica vale hoje. Para o resultado de ontem, use would have waited."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A característica vale hoje. Para o resultado de ontem, use would have waited."
+          }
+        }
+      },
+      {
+        "id": "course-b2-03-q04",
+        "prompt": "If we’d met earlier, we might ___ neighbours today.",
+        "options": [
+          {
+            "id": "a",
+            "text": "been"
+          },
+          {
+            "id": "b",
+            "text": "be"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Hoje é o resultado imaginado. Depois de might, use be."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Hoje é o resultado imaginado. Depois de might, use be."
+          }
+        }
+      },
+      {
+        "id": "course-b2-03-q05",
+        "prompt": "If I spoke French, I could have ___ that job last year.",
+        "options": [
+          {
+            "id": "a",
+            "text": "taken"
+          },
+          {
+            "id": "b",
+            "text": "took"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A oportunidade foi no passado. Could have pede taken."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A oportunidade foi no passado. Could have pede taken."
+          }
+        }
+      },
+      {
+        "id": "course-b2-03-q06",
+        "prompt": "I wouldn’t ___ here today if I hadn’t missed that flight.",
+        "options": [
+          {
+            "id": "a",
+            "text": "been"
+          },
+          {
+            "id": "b",
+            "text": "be"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O voo ficou no passado e o resultado é de hoje. Use wouldn’t be."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O voo ficou no passado e o resultado é de hoje. Use wouldn’t be."
+          }
+        }
+      }
+    ]
+  }
+}

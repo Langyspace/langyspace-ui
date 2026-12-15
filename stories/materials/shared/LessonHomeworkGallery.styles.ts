@@ -31,3 +31,11 @@ export const CopyStatus = styled.span`
   white-space: nowrap;
   pointer-events: none;
 `
+
+export const Actions = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: ${theme.spacing[2]};
+`

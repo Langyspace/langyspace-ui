@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/27280d5278154a47a336b88ad07b448ecd976877df7e118f6543be2a53fa2b03.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/721b4cd0857bcdf3117c910cf6d040534aa1600ef8c36d41f106666c92c05fc3.mp3'
-import quiz01Prompt from '../assets/quiz-audio/94ea93b315ace4d8c671ff060ff458cd99f58ff97ce8e08d6cfc86d78e04ebc5.mp3'
-import quiz04Prompt from '../assets/quiz-audio/fac1095c965ab077259ba73d1bb63668a5fba3699dd929ec14b4bee4b2960573.mp3'
-import quiz06Completion from '../assets/quiz-audio/61af927fd0bc30d97c1325333bdd228383637052fbce5df4405ea3127124150c.mp3'
-import quiz92_course_b1_01_q05 from '../assets/quiz-audio/fe7d9b36d0719ef7f902016e68775cc9280866a4c1045cee8e97af01299c2cbc.mp3'
-import quiz92_course_b1_01_q02 from '../assets/quiz-audio/8b13f7f0cb78ec205e4fe92f40401c89f6bcbc97d26fcd236f29f3503f3dd750.mp3'
-import quizNarration1 from '../assets/quiz-audio/d554d01106779ca1dc2781164a567653d3b123e2377c5168658ebd1bb12414b4.mp3'
-import quizNarration2 from '../assets/quiz-audio/b7e317628dff6ba2ab939ffb40ffd1de032287c883f8cb5853d34dafc5bfc247.mp3'
-import quizNarration3 from '../assets/quiz-audio/15075b302c6a2fa16587f05af7476cb9bba5d3bb19f837f67db4b4d5a2c40cf0.mp3'
-import quizNarration5 from '../assets/quiz-audio/72c0175e419d07bdf974e95c99d7d5445cb7f2e64b8e14192164aad7357a862c.mp3'
-import quizNarration6 from '../assets/quiz-audio/e4621b6756090ec38752d6fceec04a8c98010f87da63c376cd673b5bc2389d85.mp3'
+import grammarAudio1 from '../assets/quiz-audio/f5da9b681c9ff1008a970432652bfca5a8a6287238ed5aec4aa08ae767ed0794.mp3'
+import grammarAudio2 from '../assets/quiz-audio/5b2583d07ad5deefffffd9c6631c76addda33c7c8e68358b99606596fd3d245b.mp3'
+import grammarAudio3 from '../assets/quiz-audio/692f5e4a4187b6b52835892b77ff13b52746587e93bfc00624a8fec4a2e9624a.mp3'
+import grammarAudio4 from '../assets/quiz-audio/9250c0cfbe4e6a3a748d4792580bbae00d5145e4a802f61ebd50b7f19e70d6d6.mp3'
+import grammarAudio5 from '../assets/quiz-audio/5952ed3ac11f9ef0062e4546747a6063591cc5db0a8ed3b1f15b45e74f43e95d.mp3'
+import grammarAudio6 from '../assets/quiz-audio/48f5722412d4c4fcecd0cc5b1e755a2b44431ed839aad86456820e2c3eb9229f.mp3'
+import grammarAudio7 from '../assets/quiz-audio/c22a8d1d45188ad68bc30979a244b707341378bef3930b0f8844f433588de8b9.mp3'
+import grammarAudio8 from '../assets/quiz-audio/1797c7bff1d0d2eadbcc2eeeeea5a05e998875d7e74b11668593e1f8f7a62cde.mp3'
+import grammarAudio9 from '../assets/quiz-audio/07024f27d72d28f568e5e60937af3a7825329ca7315057e69f6b65f346c6305e.mp3'
+import grammarAudio10 from '../assets/quiz-audio/bdc208707ae97f10d177bbfa69e81c6f7805c0913d2e00ed9c001da65b6cba04.mp3'
+import grammarAudio11 from '../assets/quiz-audio/e76d7a1585ea11f684dcb9a1c9c32d453f4ff73c59e05b38abcd31a7fc012583.mp3'
+import grammarAudio12 from '../assets/quiz-audio/ab791126f171d112596108769644db26e6a6d7cd450b5c699037d798f59db92b.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-01.json'
 import asset0 from '../../Course/assets/audio/legacy-B101-D.1.mp3'
@@ -30,63 +30,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-01-q01.prompt',
-      text: 'Complete the sentence. I’ve been ___',
-      src: quiz01Prompt,
+      text: 'I’ve been ___ all morning.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b1-01-q01.completion',
-      text: 'I’ve been painting',
-      src: quizNarration1,
+      text: 'I’ve been painting all morning.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b1-01-q02.prompt',
-      text: 'Is this sentence correct? She has been cycling to work',
-      src: quiz92_course_b1_01_q02,
+      text: 'She has been ___ to work lately.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b1-01-q02.completion',
-      text: 'She has been cycling to work',
-      src: quizNarration2,
+      text: 'She has been cycling to work lately.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b1-01-q03.prompt',
-      text: 'Choose the correct sentence. Option one: I’ve send all three emails. Option two: I’ve sent all three emails.',
-      src: quizEditorial20261129_03,
+      text: 'I’ve ___ all three emails.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b1-01-q03.completion',
-      text: 'I’ve sent all three emails',
-      src: quizNarration3,
+      text: 'I’ve sent all three emails.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b1-01-q04.prompt',
-      text: 'Complete the sentence. How long ___ been baking?',
-      src: quiz04Prompt,
+      text: 'How long ___ been baking?',
+      src: grammarAudio7,
     },
     {
       id: 'course-b1-01-q04.completion',
       text: 'How long have you been baking?',
-      src: quizNarration5,
+      src: grammarAudio8,
     },
     {
       id: 'course-b1-01-q05.prompt',
-      text: 'Is this sentence correct? He’s been working here since a month',
-      src: quiz92_course_b1_01_q05,
+      text: 'He’s been working here ___ a month.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b1-01-q05.completion',
-      text: 'He’s been working here for a month',
-      src: quizNarration6,
+      text: 'He’s been working here for a month.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b1-01-q06.prompt',
-      text: 'Which update matches the progress on both rooms. The bedroom walls are dry and ready. You’re halfway through painting the hall. Option one: I’m still painting the bedroom, but I’ve finished painting the hall. Option two: I’ve finished painting the bedroom, but I’m still painting the hall.',
-      src: quizEditorial20261129_06,
+      text: 'How many rooms have you ___ so far?',
+      src: grammarAudio11,
     },
     {
       id: 'course-b1-01-q06.completion',
-      text: 'I’ve finished painting the bedroom, but I’m still painting the hall.',
-      src: quiz06Completion,
+      text: 'How many rooms have you finished so far?',
+      src: grammarAudio12,
     },
     {
       id: 'b1-01.shadowing.01',

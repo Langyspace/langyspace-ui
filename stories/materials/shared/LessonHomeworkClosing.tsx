@@ -1,4 +1,4 @@
-import { Suspense, useEffect, useState, type ComponentProps } from 'react'
+import { Suspense, useState, type ComponentProps } from 'react'
 import {
   Number,
   Prompt,
@@ -7,7 +7,10 @@ import {
 import { Stack } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import { getExposureMission } from './exposureMissions'
-import { LessonHomeworkGallery } from './LessonHomeworkGallery'
+import {
+  LessonHomeworkGallery,
+  OptionalGrammarQuiz,
+} from './LessonHomeworkGallery'
 import { ExposureSteps } from './LessonHomeworkClosing.styles'
 
 export function LessonHomeworkClosing({
@@ -24,9 +27,9 @@ export function LessonHomeworkClosing({
 }) {
   const review = mode === 'review'
   const [visitedMaterial, setVisitedMaterial] = useState<string>()
-  useEffect(() => {
-    if (review && active) setVisitedMaterial(materialKey)
-  }, [review, active, materialKey])
+  if (review && active && visitedMaterial !== materialKey) {
+    setVisitedMaterial(materialKey)
+  }
   const showActivity = !review || active || visitedMaterial === materialKey
   const eyebrow = review ? previousLessonTitle || 'Last lesson' : 'After class'
   const reviewInstruction = materialKey.startsWith('a1-')
@@ -56,6 +59,9 @@ export function LessonHomeworkClosing({
                 </Prompt>
               ))}
             </ExposureSteps>
+            {!review && (
+              <OptionalGrammarQuiz active={active} materialKey={materialKey} />
+            )}
           </Stack>
         }
       >

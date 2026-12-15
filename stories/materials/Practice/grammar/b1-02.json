@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b1-02-quiz",
+    "questions": [
+      {
+        "id": "course-b1-02-q01",
+        "prompt": "There used to ___ a cinema here.",
+        "options": [
+          {
+            "id": "a",
+            "text": "being"
+          },
+          {
+            "id": "b",
+            "text": "be"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para algo que existia, use there used to be."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para algo que existia, use there used to be."
+          }
+        }
+      },
+      {
+        "id": "course-b1-02-q02",
+        "prompt": "My neighbours used to ___ a small bakery.",
+        "options": [
+          {
+            "id": "a",
+            "text": "run"
+          },
+          {
+            "id": "b",
+            "text": "running"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O hábito antigo pede used to + verbo."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O hábito antigo pede used to + verbo."
+          }
+        }
+      },
+      {
+        "id": "course-b1-02-q03",
+        "prompt": "Did you use to ___ here?",
+        "options": [
+          {
+            "id": "a",
+            "text": "live"
+          },
+          {
+            "id": "b",
+            "text": "lived"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de did you use to, use live."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de did you use to, use live."
+          }
+        }
+      },
+      {
+        "id": "course-b1-02-q04",
+        "prompt": "We didn’t use to ___ a park nearby.",
+        "options": [
+          {
+            "id": "a",
+            "text": "having"
+          },
+          {
+            "id": "b",
+            "text": "have"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A negativa de um hábito também pede o verbo na forma base."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A negativa de um hábito também pede o verbo na forma base."
+          }
+        }
+      },
+      {
+        "id": "course-b1-02-q05",
+        "prompt": "Did the old market use to ___ here?",
+        "options": [
+          {
+            "id": "a",
+            "text": "stood"
+          },
+          {
+            "id": "b",
+            "text": "stand"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de did e use to, use stand."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de did e use to, use stand."
+          }
+        }
+      },
+      {
+        "id": "course-b1-02-q06",
+        "prompt": "This café used to ___ a post office.",
+        "options": [
+          {
+            "id": "a",
+            "text": "be"
+          },
+          {
+            "id": "b",
+            "text": "was"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Used to já situa no passado. O verbo seguinte é be."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Used to já situa no passado. O verbo seguinte é be."
+          }
+        }
+      }
+    ]
+  }
+}

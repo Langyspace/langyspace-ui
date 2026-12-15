@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b1-12-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I stay home ___ it’s quiet.",
         "options": [
-          {
-            "id": "b",
-            "text": "because of"
-          },
           {
             "id": "a",
             "text": "because"
+          },
+          {
+            "id": "b",
+            "text": "because of"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de because, podemos colocar uma oração completa, como it’s quiet."
+            "title": "Acertou!",
+            "message": "It’s quiet contém sujeito e verbo. Use because."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de because, podemos colocar uma oração completa, como it’s quiet."
+            "message": "It’s quiet contém sujeito e verbo. Use because."
           }
-        },
-        "context": "I stay home ___ it’s quiet"
+        }
       },
       {
         "id": "course-b1-12-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "I was late ___ the traffic.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "because"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "because of"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use because of antes de uma expressão nominal, como the traffic."
+            "title": "Acertou!",
+            "message": "The traffic é um grupo nominal."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Use because of antes de uma expressão nominal, como the traffic."
+            "message": "The traffic é um grupo nominal."
           }
-        },
-        "context": "I arrived late because the traffic"
+        }
       },
       {
         "id": "course-b1-12-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "I like the office ___ it’s noisy.",
         "options": [
           {
-            "id": "b",
-            "text": "Although I prefer home, I value team contact"
+            "id": "a",
+            "text": "although"
           },
           {
-            "id": "a",
-            "text": "Although of I prefer home, I value team contact"
+            "id": "b",
+            "text": "despite"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Although já liga o contraste à oração I prefer home."
+            "title": "Acertou!",
+            "message": "Depois de although cabe it’s noisy."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Although já liga o contraste à oração I prefer home."
+            "message": "Depois de although cabe it’s noisy."
           }
         }
       },
       {
         "id": "course-b1-12-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "The train was late, ___ I missed the meeting.",
         "options": [
           {
             "id": "a",
-            "text": "so because"
+            "text": "so"
           },
           {
             "id": "b",
-            "text": "so"
+            "text": "because of"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "So liga a causa ao resultado que vem depois."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "So liga a causa ao resultado que vem depois."
+          }
+        }
+      },
+      {
+        "id": "course-b1-12-q05",
+        "prompt": "The office is noisy, ___ I still focus well there.",
+        "options": [
+          {
+            "id": "a",
+            "text": "despite"
+          },
+          {
+            "id": "b",
+            "text": "but"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "So apresenta o resultado de o trem ter atrasado."
+            "title": "Acertou!",
+            "message": "But liga duas orações em contraste. Depois de despite, caberia um nome."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "So apresenta o resultado de o trem ter atrasado."
+            "message": "But liga duas orações em contraste. Depois de despite, caberia um nome."
           }
-        },
-        "context": "The train was late, ___ I missed the meeting"
-      },
-      {
-        "id": "course-b1-12-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "However liga duas frases em contraste, sem of."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "However liga duas frases em contraste, sem of."
-          }
-        },
-        "context": "The office is busy. However, I work well there"
+        }
       },
       {
         "id": "course-b1-12-q06",
-        "prompt": "Which sentence presents the noise as your reason?",
+        "prompt": "I worked from home ___ the noise at the office.",
         "options": [
           {
             "id": "a",
-            "text": "I stayed home because of the noise."
+            "text": "because"
           },
           {
             "id": "b",
-            "text": "I stayed home despite the noise."
+            "text": "because of"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Because of apresenta o motivo; despite indicaria uma dificuldade superada."
+            "title": "Acertou!",
+            "message": "The noise at the office é um grupo nominal. Use because of."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Because of apresenta o motivo; despite indicaria uma dificuldade superada."
+            "message": "The noise at the office é um grupo nominal. Use because of."
           }
-        },
-        "context": "The building work at your office was so loud that you decided to work from home."
+        }
       }
     ]
   },

@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b1-01-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I’ve been ___ all morning.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "painting"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "paint"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Have been + painting mostra atividade em curso."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Have been + painting mostra atividade em curso."
+          }
+        }
+      },
+      {
+        "id": "course-b1-01-q02",
+        "prompt": "She has been ___ to work lately.",
+        "options": [
+          {
+            "id": "a",
+            "text": "cycle"
+          },
+          {
+            "id": "b",
+            "text": "cycling"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para destacar uma atividade que vem acontecendo, usamos have been mais o verbo com ing."
+            "title": "Acertou!",
+            "message": "Has been cycling mostra uma atividade recente que se repete."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para destacar uma atividade que vem acontecendo, usamos have been mais o verbo com ing."
+            "message": "Has been cycling mostra uma atividade recente que se repete."
           }
-        },
-        "context": "I’ve been ___"
-      },
-      {
-        "id": "course-b1-01-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "O sujeito é she, então o auxiliar é has."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "O sujeito é she, então o auxiliar é has."
-          }
-        },
-        "context": "She has been cycling to work"
+        }
       },
       {
         "id": "course-b1-01-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "I’ve ___ all three emails.",
         "options": [
           {
-            "id": "b",
-            "text": "I’ve send all three emails"
+            "id": "a",
+            "text": "sent"
           },
           {
-            "id": "a",
-            "text": "I’ve sent all three emails"
+            "id": "b",
+            "text": "send"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "O particípio de send é sent: have sent."
+            "title": "Acertou!",
+            "message": "Depois de have, use sent."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "O particípio de send é sent: have sent."
+            "message": "Depois de have, use sent."
           }
         }
       },
       {
         "id": "course-b1-01-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "How long ___ been baking?",
         "options": [
           {
             "id": "a",
-            "text": "have you"
+            "text": "you have"
           },
           {
             "id": "b",
-            "text": "you have"
+            "text": "have you"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na pergunta direta, coloque have antes de you."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na pergunta direta, coloque have antes de you."
+          }
+        }
+      },
+      {
+        "id": "course-b1-01-q05",
+        "prompt": "He’s been working here ___ a month.",
+        "options": [
+          {
+            "id": "a",
+            "text": "since"
+          },
+          {
+            "id": "b",
+            "text": "for"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A month mede duração. Use for."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A month mede duração. Use for."
+          }
+        }
+      },
+      {
+        "id": "course-b1-01-q06",
+        "prompt": "How many rooms have you ___ so far?",
+        "options": [
+          {
+            "id": "a",
+            "text": "finished"
+          },
+          {
+            "id": "b",
+            "text": "finishing"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta direta, have vem antes de you."
+            "title": "Acertou!",
+            "message": "How many conta resultados. Depois de have you, use finished."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta direta, have vem antes de you."
+            "message": "How many conta resultados. Depois de have you, use finished."
           }
-        },
-        "context": "How long ___ been baking?"
-      },
-      {
-        "id": "course-b1-01-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use for com uma duração: for a month."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Use for com uma duração: for a month."
-          }
-        },
-        "context": "He’s been working here since a month"
-      },
-      {
-        "id": "course-b1-01-q06",
-        "prompt": "Which update matches the progress on both rooms?",
-        "options": [
-          {
-            "id": "a",
-            "text": "I’m still painting the bedroom, but I’ve finished painting the hall."
-          },
-          {
-            "id": "b",
-            "text": "I’ve finished painting the bedroom, but I’m still painting the hall."
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Finished destaca o resultado; still painting indica uma ação que continua."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Finished destaca o resultado; still painting indica uma ação que continua."
-          }
-        },
-        "context": "The bedroom walls are dry and ready. You’re halfway through painting the hall."
+        }
       }
     ]
   },

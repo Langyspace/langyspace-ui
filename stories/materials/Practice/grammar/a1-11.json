@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-11-quiz",
+    "questions": [
+      {
+        "id": "course-a1-11-q01",
+        "prompt": "I like ___ blue shirt.",
+        "options": [
+          {
+            "id": "a",
+            "text": "this"
+          },
+          {
+            "id": "b",
+            "text": "these"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Shirt está no singular. Use this."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Shirt está no singular. Use this."
+          }
+        }
+      },
+      {
+        "id": "course-a1-11-q02",
+        "prompt": "How much are ___ jeans?",
+        "options": [
+          {
+            "id": "a",
+            "text": "those"
+          },
+          {
+            "id": "b",
+            "text": "that"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Jeans é plural em inglês. Use those."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Jeans é plural em inglês. Use those."
+          }
+        }
+      },
+      {
+        "id": "course-a1-11-q03",
+        "prompt": "That jacket ___ too big.",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "That jacket indica uma peça. Use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "That jacket indica uma peça. Use is."
+          }
+        }
+      },
+      {
+        "id": "course-a1-11-q04",
+        "prompt": "Can I try ___ shoes on?",
+        "options": [
+          {
+            "id": "a",
+            "text": "this"
+          },
+          {
+            "id": "b",
+            "text": "these"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Shoes está no plural. Use these."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Shoes está no plural. Use these."
+          }
+        }
+      },
+      {
+        "id": "course-a1-11-q05",
+        "prompt": "Do you have ___ dress in red?",
+        "options": [
+          {
+            "id": "a",
+            "text": "that"
+          },
+          {
+            "id": "b",
+            "text": "those"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Dress está no singular. Use that."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Dress está no singular. Use that."
+          }
+        }
+      },
+      {
+        "id": "course-a1-11-q06",
+        "prompt": "How much ___ this pair of socks?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O preço é de um par. Pair é singular, então use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O preço é de um par. Pair é singular, então use is."
+          }
+        }
+      }
+    ]
+  }
+}

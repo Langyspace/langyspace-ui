@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a2-11-quiz",
+    "questions": [
+      {
+        "id": "course-a2-11-q01",
+        "prompt": "If it ___, we’ll eat inside.",
+        "options": [
+          {
+            "id": "a",
+            "text": "rain"
+          },
+          {
+            "id": "b",
+            "text": "rains"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Com it no presente simples, use rains."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Com it no presente simples, use rains."
+          }
+        }
+      },
+      {
+        "id": "course-a2-11-q02",
+        "prompt": "We’ll go hiking if the sun ___ out.",
+        "options": [
+          {
+            "id": "a",
+            "text": "comes"
+          },
+          {
+            "id": "b",
+            "text": "come"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O sujeito é the sun. Use comes."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O sujeito é the sun. Use comes."
+          }
+        }
+      },
+      {
+        "id": "course-a2-11-q03",
+        "prompt": "If it doesn’t ___, we’ll have a picnic.",
+        "options": [
+          {
+            "id": "a",
+            "text": "rain"
+          },
+          {
+            "id": "b",
+            "text": "rains"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de doesn’t, volte à forma rain."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de doesn’t, volte à forma rain."
+          }
+        }
+      },
+      {
+        "id": "course-a2-11-q04",
+        "prompt": "What ___ if the park closes?",
+        "options": [
+          {
+            "id": "a",
+            "text": "we will do"
+          },
+          {
+            "id": "b",
+            "text": "will we do"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na pergunta, will vem antes de we."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na pergunta, will vem antes de we."
+          }
+        }
+      },
+      {
+        "id": "course-a2-11-q05",
+        "prompt": "We won’t ___ outside if it’s cold.",
+        "options": [
+          {
+            "id": "a",
+            "text": "sitting"
+          },
+          {
+            "id": "b",
+            "text": "sit"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de won’t, use sit."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de won’t, use sit."
+          }
+        }
+      },
+      {
+        "id": "course-a2-11-q06",
+        "prompt": "If the buses ___ running, we can walk.",
+        "options": [
+          {
+            "id": "a",
+            "text": "stop"
+          },
+          {
+            "id": "b",
+            "text": "stops"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Buses está no plural. Use stop."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Buses está no plural. Use stop."
+          }
+        }
+      }
+    ]
+  }
+}

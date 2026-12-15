@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b1-08-quiz",
+    "questions": [
+      {
+        "id": "course-b1-08-q01",
+        "prompt": "I used to ___ to work in winter.",
+        "options": [
+          {
+            "id": "a",
+            "text": "cycle"
+          },
+          {
+            "id": "b",
+            "text": "cycling"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Um hábito antigo pede used to + forma base."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Um hábito antigo pede used to + forma base."
+          }
+        }
+      },
+      {
+        "id": "course-b1-08-q02",
+        "prompt": "I’m used to ___ in the rain now.",
+        "options": [
+          {
+            "id": "a",
+            "text": "cycle"
+          },
+          {
+            "id": "b",
+            "text": "cycling"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Am used to indica familiaridade. O verbo recebe ing."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Am used to indica familiaridade. O verbo recebe ing."
+          }
+        }
+      },
+      {
+        "id": "course-b1-08-q03",
+        "prompt": "She’s getting used to ___ up early.",
+        "options": [
+          {
+            "id": "a",
+            "text": "get"
+          },
+          {
+            "id": "b",
+            "text": "getting"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Em get used to, to é preposição. Use getting up."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Em get used to, to é preposição. Use getting up."
+          }
+        }
+      },
+      {
+        "id": "course-b1-08-q04",
+        "prompt": "We didn’t use to ___ gloves.",
+        "options": [
+          {
+            "id": "a",
+            "text": "wear"
+          },
+          {
+            "id": "b",
+            "text": "wearing"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Sem o verbo be, didn’t use to fala de um hábito passado."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Sem o verbo be, didn’t use to fala de um hábito passado."
+          }
+        }
+      },
+      {
+        "id": "course-b1-08-q05",
+        "prompt": "Are you used to ___ on the left?",
+        "options": [
+          {
+            "id": "a",
+            "text": "driving"
+          },
+          {
+            "id": "b",
+            "text": "drive"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Are you used to pergunta se isso já é familiar. Use driving."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Are you used to pergunta se isso já é familiar. Use driving."
+          }
+        }
+      },
+      {
+        "id": "course-b1-08-q06",
+        "prompt": "It took me weeks to get used to ___ alone.",
+        "options": [
+          {
+            "id": "a",
+            "text": "live"
+          },
+          {
+            "id": "b",
+            "text": "living"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Aqui a adaptação pede get used to living."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Aqui a adaptação pede get used to living."
+          }
+        }
+      }
+    ]
+  }
+}

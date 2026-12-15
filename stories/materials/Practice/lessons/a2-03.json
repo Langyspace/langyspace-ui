@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-a2-03-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I ___ waiting for the bus.",
         "options": [
-          {
-            "id": "b",
-            "text": "were"
-          },
           {
             "id": "a",
             "text": "was"
+          },
+          {
+            "id": "b",
+            "text": "were"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Com I no passado contínuo, use was + verbo com -ing."
+            "title": "Acertou!",
+            "message": "Com I no passado em andamento, use was."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Com I no passado contínuo, use was + verbo com -ing."
+            "message": "Com I no passado em andamento, use was."
           }
-        },
-        "context": "I ___ waiting for the bus"
+        }
       },
       {
         "id": "course-a2-03-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "They ___ waiting outside.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "was"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "were"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "They pede were, não was."
+            "title": "Acertou!",
+            "message": "Com they, use were."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "They pede were, não was."
+            "message": "Com they, use were."
           }
-        },
-        "context": "They was waiting outside"
+        }
       },
       {
         "id": "course-a2-03-q03",
-        "prompt": "Choose the correct question",
+        "prompt": "What ___ you doing then?",
         "options": [
           {
             "id": "a",
-            "text": "What were you doing?"
+            "text": "were"
           },
           {
             "id": "b",
-            "text": "What did you doing?"
+            "text": "did"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "No passado contínuo, a pergunta usa were + you + verbo com -ing."
+            "title": "Acertou!",
+            "message": "Doing pede were com you."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "No passado contínuo, a pergunta usa were + you + verbo com -ing."
+            "message": "Doing pede were com you."
           }
         }
       },
       {
         "id": "course-a2-03-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "I was ___ when the bus arrived.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "waiting"
           },
           {
-            "id": "a",
-            "text": "wait"
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use was waiting para a ação que já acontecia quando a chuva começou."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Use was waiting para a ação que já acontecia quando a chuva começou."
-          }
-        },
-        "context": "I was ___ when it started raining"
-      },
-      {
-        "id": "course-a2-03-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "wait"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para negar essa ação em andamento, usamos wasn’t driving."
+            "title": "Acertou!",
+            "message": "O que já estava acontecendo vem em was waiting."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para negar essa ação em andamento, usamos wasn’t driving."
+            "message": "O que já estava acontecendo vem em was waiting."
           }
-        },
-        "context": "She wasn’t driving when I called"
+        }
       },
       {
-        "id": "course-a2-03-q06",
-        "prompt": "Which sentence puts the events in the right order?",
+        "id": "course-a2-03-q05",
+        "prompt": "She wasn’t ___ when I called.",
         "options": [
           {
             "id": "a",
-            "text": "We started walking when it started raining."
+            "text": "drive"
           },
           {
             "id": "b",
-            "text": "We were walking when it started raining."
+            "text": "driving"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou."
+            "title": "Acertou!",
+            "message": "A negativa mantém o “ing”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Were walking mostra que a caminhada já estava em andamento quando a chuva começou."
+            "message": "A negativa mantém o “ing”."
           }
-        },
-        "context": "You leave home on foot at two. The first drops of rain fall at five past two."
+        }
+      },
+      {
+        "id": "course-a2-03-q06",
+        "prompt": "We were walking home when it ___ to rain.",
+        "options": [
+          {
+            "id": "a",
+            "text": "starts"
+          },
+          {
+            "id": "b",
+            "text": "started"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A caminhada já estava em curso. O início da chuva fica no passado simples."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A caminhada já estava em curso. O início da chuva fica no passado simples."
+          }
+        }
       }
     ]
   },
