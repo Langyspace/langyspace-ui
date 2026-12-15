@@ -1,4 +1,4 @@
-import grammarAudio1 from '../assets/quiz-audio/8f9b71f621ee237f66d927baf45fa397e12f88c4647566e4c831cc5456e84a90.mp3'
+import grammarAudio1 from '../assets/quiz-audio/1750f7e33171445a81b1b0369298aa7b3d938b3549217dd9df8c99300974ae75.mp3'
 import grammarAudio2 from '../assets/quiz-audio/965b6df94a0ce9b4062a5c802eff9049ac60164823de86114d1923d4e3a5f986.mp3'
 import grammarAudio3 from '../assets/quiz-audio/b776ea4bc9be2e7bef49c5046de1b2b1ad919193eb38302f871d41e452d46c35.mp3'
 import grammarAudio4 from '../assets/quiz-audio/fcbc3e3f637a65c37637e5be64473b8ee7b6ba8a004d7207065ab17a1a789bee.mp3'

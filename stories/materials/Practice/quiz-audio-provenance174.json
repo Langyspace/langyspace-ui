@@ -1455,25 +1455,26 @@
       "activityId": "course-practice-a1-02-quiz",
       "questionId": "course-a1-02-q01",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a1-02-quiz/course-a1-02-q01-8f9b71f621ee237f/prompt.mp3",
-      "sha256": "8f9b71f621ee237f66d927baf45fa397e12f88c4647566e4c831cc5456e84a90",
-      "bytes": 48526,
+      "storagePath": "quiz-audio/course-practice-a1-02-quiz/course-a1-02-q01-1750f7e33171445a/prompt.mp3",
+      "sha256": "1750f7e33171445a81b1b0369298aa7b3d938b3549217dd9df8c99300974ae75",
+      "bytes": 42674,
       "sampleRate": 44100,
-      "duration": 2.9719954648526077,
+      "duration": 2.6004761904761904,
       "timeline": [
         {
           "kind": "speech",
           "text": "What’s",
-          "cacheId": "5d0711207dd62506155c81d75bf9cfa6e0ea4b353e5938730fc486eaf757e659",
-          "requestId": "WiuMTaSWKUzfLTlMS7c0",
-          "sha256": "ba1fbf7deee60e4160f6d4d88db2e6171bc461001a5bdd1ea54da2c9ed375bed",
+          "cacheId": "3d0f5ed5732b639c67c2f1a28fac0d34b2eaf651678b675600cb3d9c8b1f6497",
+          "requestId": "2j4NlXCJiS7yXtzFXbQA",
+          "sha256": "f301a98952abcf7e5a76343511bd09262cc3f2e85ce97d8ba7f0603b7f9f784f",
           "startFrame": 0,
-          "frames": 53248
+          "frames": 36864,
+          "synthesisText": "What's"
         },
         {
           "kind": "silence",
           "ms": 650,
-          "startFrame": 53248,
+          "startFrame": 36864,
           "frames": 28665
         },
         {
@@ -1482,11 +1483,11 @@
           "cacheId": "b53f93079f4155fdce2de84208ca8be3ee1e131d3ce9ebf9bd720ea7f788f6fb",
           "requestId": "xqwoezoiyHPpVQxFAP07",
           "sha256": "dffe44ace8745ad944ae01fe6d1dc8babd6f58bc0292d16a91729e8fb6704939",
-          "startFrame": 81913,
+          "startFrame": 65529,
           "frames": 49152
         }
       ],
-      "verifiedDecodedFrames": 131065,
+      "verifiedDecodedFrames": 114681,
       "text": "What’s ___ first name?",
       "voiceId": "Nhs7eitvQWFTQBsf0yiT",
       "modelId": "eleven_multilingual_v2",
@@ -2087,25 +2088,26 @@
       "activityId": "course-practice-a1-03-quiz",
       "questionId": "course-a1-03-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a1-03-quiz/course-a1-03-q03-67dca2a4e05412eb/prompt.mp3",
-      "sha256": "67dca2a4e05412ebd7619a05006ec8c1c3257ff56183dbd3d84ac8a08a283328",
-      "bytes": 41003,
+      "storagePath": "quiz-audio/course-practice-a1-03-quiz/course-a1-03-q03-e47c0ad6306ccc24/prompt.mp3",
+      "sha256": "e47c0ad6306ccc2430355930bf86730180b652e87d0db3aad981b85819c0b9d1",
+      "bytes": 38077,
       "sampleRate": 44100,
-      "duration": 2.507596371882086,
+      "duration": 2.3218367346938775,
       "timeline": [
         {
           "kind": "speech",
           "text": "Who",
-          "cacheId": "08bf221c336a65edc8088ef0070bb1d867d0f6b78553ee2729b872dcdf6eed5e",
-          "requestId": "G8TCS03u4qLD40JBDG9J",
-          "sha256": "d6a4512a6373cb5ce8c6720c0749b8fe517f40b125cae19c4249736ea7193907",
+          "cacheId": "163562214925f5d98503424d42d9bde8447feb446ef95ead319757de9c683a17",
+          "requestId": "eWtajBAOdOMr0ZEgMoZm",
+          "sha256": "c183d9a1bf5755e432a2bd7d4ec040c8633404f9e0d735b51dafc36d0a8ab9d6",
           "startFrame": 0,
-          "frames": 43008
+          "frames": 34816,
+          "synthesisText": "Who?"
         },
         {
           "kind": "silence",
           "ms": 650,
-          "startFrame": 43008,
+          "startFrame": 34816,
           "frames": 28665
         },
         {
@@ -2114,11 +2116,11 @@
           "cacheId": "d34005e5be4b12ca0d224cdd9dc9ad1a1d3b8ea57cb6aaed608cf4682ad71fd4",
           "requestId": "89D7jOkg3xfmZm8eBGhZ",
           "sha256": "22cd4e8c3210e667efd5d4a4cdaa13ae17a4cc81e944c2a047fc03dbdd047a40",
-          "startFrame": 71673,
+          "startFrame": 63481,
           "frames": 38912
         }
       ],
-      "verifiedDecodedFrames": 110585,
+      "verifiedDecodedFrames": 102393,
       "text": "Who ___ this?",
       "voiceId": "Nhs7eitvQWFTQBsf0yiT",
       "modelId": "eleven_multilingual_v2",
@@ -2324,25 +2326,26 @@
       "activityId": "course-practice-a1-03-quiz",
       "questionId": "course-a1-03-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-a1-03-quiz/course-a1-03-q06-e4c03179d533c98b/prompt.mp3",
-      "sha256": "e4c03179d533c98b86c636b7657218f4ab8f755b6a06533f16e8a8b0021d9dcf",
-      "bytes": 41003,
+      "storagePath": "quiz-audio/course-practice-a1-03-quiz/course-a1-03-q06-9823035d8c9acaf8/prompt.mp3",
+      "sha256": "9823035d8c9acaf8e9f18ea836e04edebb6a0f600304bb4aedbfa22ed3a106fa",
+      "bytes": 38077,
       "sampleRate": 44100,
-      "duration": 2.507596371882086,
+      "duration": 2.3218367346938775,
       "timeline": [
         {
           "kind": "speech",
           "text": "Who",
-          "cacheId": "08bf221c336a65edc8088ef0070bb1d867d0f6b78553ee2729b872dcdf6eed5e",
-          "requestId": "G8TCS03u4qLD40JBDG9J",
-          "sha256": "d6a4512a6373cb5ce8c6720c0749b8fe517f40b125cae19c4249736ea7193907",
+          "cacheId": "163562214925f5d98503424d42d9bde8447feb446ef95ead319757de9c683a17",
+          "requestId": "eWtajBAOdOMr0ZEgMoZm",
+          "sha256": "c183d9a1bf5755e432a2bd7d4ec040c8633404f9e0d735b51dafc36d0a8ab9d6",
           "startFrame": 0,
-          "frames": 43008
+          "frames": 34816,
+          "synthesisText": "Who?"
         },
         {
           "kind": "silence",
           "ms": 650,
-          "startFrame": 43008,
+          "startFrame": 34816,
           "frames": 28665
         },
         {
@@ -2351,11 +2354,11 @@
           "cacheId": "494d84c1575c8ff6748dc1f0463cc430ce86c675cab929bfdcebd3b4e7641666",
           "requestId": "LKgdfiMDoneWp2K9sSHy",
           "sha256": "e8131a412e513a5d1b78931f50687f6683acf47878bc707f408a7b9a311c4a6b",
-          "startFrame": 71673,
+          "startFrame": 63481,
           "frames": 38912
         }
       ],
-      "verifiedDecodedFrames": 110585,
+      "verifiedDecodedFrames": 102393,
       "text": "Who ___ they?",
       "voiceId": "Nhs7eitvQWFTQBsf0yiT",
       "modelId": "eleven_multilingual_v2",
@@ -12632,8 +12635,8 @@
       "activityId": "course-practice-b1-01-quiz",
       "questionId": "course-b1-01-q03",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-01-quiz/course-b1-01-q03-5952ed3ac11f9ef0/prompt.mp3",
-      "sha256": "5952ed3ac11f9ef0062e4546747a6063591cc5db0a8ed3b1f15b45e74f43e95d",
+      "storagePath": "quiz-audio/course-practice-b1-01-quiz/course-b1-01-q03-029c93d0b2549958/prompt.mp3",
+      "sha256": "029c93d0b25499582799c23290b90b133e8359bc5689dd7f027bd3d4319137a2",
       "bytes": 50198,
       "sampleRate": 44100,
       "duration": 3.064875283446712,
@@ -12641,11 +12644,12 @@
         {
           "kind": "speech",
           "text": "I’ve",
-          "cacheId": "f42772d6d64d2e82df50f06c46de1892e9661b1da2ceb9eb0c2ce492696bfd25",
-          "requestId": "jNFXacIj0U6nuD6p3BVp",
-          "sha256": "4b8d3f6d7a4b459d2c9960a781cd2860600fcf02cbaed864a027118b9376eaae",
+          "cacheId": "bc423420a6f910ef56501a3059ee621202c966cf433e38c15ae6c4758df11d84",
+          "requestId": "IrLTdvpUmfVO4ll6lrH2",
+          "sha256": "99f9e8966ab93f2eb58a4f106f288ad98fa4c19caa9aa62d9bbdaa6de98efd4b",
           "startFrame": 0,
-          "frames": 32768
+          "frames": 32768,
+          "synthesisText": "I've"
         },
         {
           "kind": "silence",
@@ -13916,25 +13920,26 @@
       "activityId": "course-practice-b1-04-quiz",
       "questionId": "course-b1-04-q01",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b1-04-quiz/course-b1-04-q01-7a32ff1f6e79d6e0/prompt.mp3",
-      "sha256": "7a32ff1f6e79d6e04d1c095ee59588d8126464ebad2302482ddf2f9a31b536b4",
-      "bytes": 51452,
+      "storagePath": "quiz-audio/course-practice-b1-04-quiz/course-b1-04-q01-591d71aaaa9556a3/prompt.mp3",
+      "sha256": "591d71aaaa9556a37735a19f4d5b33f823022dd8939a6f5675d23c2682775106",
+      "bytes": 47690,
       "sampleRate": 44100,
-      "duration": 3.157755102040816,
+      "duration": 2.9255555555555555,
       "timeline": [
         {
           "kind": "speech",
           "text": "It",
-          "cacheId": "bdb664bfe4e6884ab21aa789b9d48c06b29a0bcfff97c408a30da2f0390904f8",
-          "requestId": "BL38A6SxX8TagrxvJ1BJ",
-          "sha256": "5edde8996a2d79ba8e46c67b7ca89b21b34a176f05675ee30f7e2a9eab169f2d",
+          "cacheId": "5e96f75b8bb5938431c574efdba583c23e0cd45b7eafe8efaf1417157e255f40",
+          "requestId": "ORKwoj7yjva2rjgG1XXj",
+          "sha256": "4a536a838e93dda3daa1dd3b59b1633e56f17b30b1ecdc819e8281a830455d35",
           "startFrame": 0,
-          "frames": 40960
+          "frames": 30720,
+          "synthesisText": "It."
         },
         {
           "kind": "silence",
           "ms": 650,
-          "startFrame": 40960,
+          "startFrame": 30720,
           "frames": 28665
         },
         {
@@ -13943,11 +13948,11 @@
           "cacheId": "af97b15a30489b6bdb5665c18c65139d1a20c52d88a69a123b79b7c03d374e66",
           "requestId": "vHWAQjzRSdptgrRPgRvG",
           "sha256": "b024a6b450291548668d751ccad56a69c4116f58286cdbd054b99f73822b2994",
-          "startFrame": 69625,
+          "startFrame": 59385,
           "frames": 69632
         }
       ],
-      "verifiedDecodedFrames": 139257,
+      "verifiedDecodedFrames": 129017,
       "previousSrc": "/quiz-audio/course-practice-b1-04-quiz/course-b1-04-q01-2581e2443ffc0e48/prompt.mp3",
       "text": "It ___ be Kim’s bag.",
       "voiceId": "Nhs7eitvQWFTQBsf0yiT",
@@ -22985,25 +22990,26 @@
       "activityId": "course-practice-b2-10-quiz",
       "questionId": "course-b2-10-q06",
       "kind": "prompt",
-      "storagePath": "quiz-audio/course-practice-b2-10-quiz/course-b2-10-q06-7ab05f2b2ea103fb/prompt.mp3",
-      "sha256": "7ab05f2b2ea103fb6bc11ed981d77e15e59ff7a0b71a3bbf9d683dffc998c26f",
-      "bytes": 60647,
+      "storagePath": "quiz-audio/course-practice-b2-10-quiz/course-b2-10-q06-34366d0dae6d17c2/prompt.mp3",
+      "sha256": "34366d0dae6d17c27cd053042b0586949ff2ff9e0e87a77e159a7f947cb1201d",
+      "bytes": 56885,
       "sampleRate": 44100,
-      "duration": 3.7150340136054423,
+      "duration": 3.482834467120181,
       "timeline": [
         {
           "kind": "speech",
           "text": "It",
-          "cacheId": "bdb664bfe4e6884ab21aa789b9d48c06b29a0bcfff97c408a30da2f0390904f8",
-          "requestId": "BL38A6SxX8TagrxvJ1BJ",
-          "sha256": "5edde8996a2d79ba8e46c67b7ca89b21b34a176f05675ee30f7e2a9eab169f2d",
+          "cacheId": "5e96f75b8bb5938431c574efdba583c23e0cd45b7eafe8efaf1417157e255f40",
+          "requestId": "ORKwoj7yjva2rjgG1XXj",
+          "sha256": "4a536a838e93dda3daa1dd3b59b1633e56f17b30b1ecdc819e8281a830455d35",
           "startFrame": 0,
-          "frames": 40960
+          "frames": 30720,
+          "synthesisText": "It."
         },
         {
           "kind": "silence",
           "ms": 650,
-          "startFrame": 40960,
+          "startFrame": 30720,
           "frames": 28665
         },
         {
@@ -23012,11 +23018,11 @@
           "cacheId": "0a98da4ac9a16a55dfdf7ac42b7fa81481e6a68a90798b97f7e1fb09fd018f83",
           "requestId": "nz1WyB3K0kL8mGCDchPJ",
           "sha256": "c17c49df092f474d82e26657e7cb90d68ae728b147b3122a256789d6f01130c5",
-          "startFrame": 69625,
+          "startFrame": 59385,
           "frames": 94208
         }
       ],
-      "verifiedDecodedFrames": 163833,
+      "verifiedDecodedFrames": 153593,
       "previousSrc": "/quiz-audio/course-practice-b2-10-quiz/course-b2-10-q06-acb801e102d8e3ab/prompt.mp3",
       "text": "It ___ the noise that kept me awake.",
       "voiceId": "Nhs7eitvQWFTQBsf0yiT",
