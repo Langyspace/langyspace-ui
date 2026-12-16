@@ -1,0 +1,131 @@
+{
+  "commit": "028e112fa701dd7714616508057d608a8118e970",
+  "change": "fix(quiz): preserve the question and both options after answering. The 186 course quiz explanations were condensed to one short rule each (docs/epics/quiz-feedback-layout).",
+  "verification": "For every lesson the content at the parent commit hashes to `reviewed`, the value recorded in docs/epics/quiz-editorial-complete/reviewed-homework-content.json, and differs from `condensed` only in question feedback. Checked against git history on 2026-12-16.",
+  "lessons": {
+    "a1-09": {
+      "reviewed": "def9ad41f529c82444a74822d0a5d05389ccd40ade2d8eda21b70d1d1982b016",
+      "condensed": "63e1cabca0a50abfd2b8b85cd745f4b8d628f00dfc324e2cf2e9f00b5030efc2"
+    },
+    "a1-12": {
+      "reviewed": "a3d06cca1753e1b1766ab084e502289da46813ea2da1aa5243a4e057a027e392",
+      "condensed": "b92dfbc16701c0ff463a5ffbbc8435f2c72f52c385a55f4d4097ac69bcd2453b"
+    },
+    "a2-01": {
+      "reviewed": "5e516d0ef91646ec01e032069162185de930891beae8a0b25fbaf8815cb1251c",
+      "condensed": "8b68d5aad97e25c62980b7c575c6080099d2f3021f7a66e8fec03a01f1996b08"
+    },
+    "a2-03": {
+      "reviewed": "f5d0cc311666ace803ef7cac532b17c435768819c6979e257e39fb3ee5714470",
+      "condensed": "0e0e0d456d9b8dc2f7c052c6ec693613104ff98078c5698abcd8555d7b8986c1"
+    },
+    "a2-04": {
+      "reviewed": "d3c42351b3bb30a6d70f43e6f7f72a5257004c8e74a2b9cc8ae762d88706e94c",
+      "condensed": "c02fea269cf838dc34f30dc91b0ddb7d10e6fdf6c76b395a18afc8da8fe42c2a"
+    },
+    "a2-07": {
+      "reviewed": "da623a9205ed6f1adc8220c5cd2f098ec161134398e00dc9ac7bf0ac1d5dff63",
+      "condensed": "83817c4cea30ea80f48e2f254954a09f3907e9efbd4c652a5065e424868588b4"
+    },
+    "a2-09": {
+      "reviewed": "c0c1d9f610c50c0a4dd5b632599f4fac0b1ae99ff24c87282de093a347a3ac60",
+      "condensed": "2450ee942108db6e35d1a02bf55eba7a1d67045827f6008320371d179b0da0a2"
+    },
+    "a2-10": {
+      "reviewed": "811cb29771e746e6e43ec2bdb3da999ed39c0cccfd15c6f9f29185c52df65bf3",
+      "condensed": "c764804d74e229f1339dee0979512ae6a46ce9aa8768ddc6055517324ea45d23"
+    },
+    "a2-12": {
+      "reviewed": "1b71c67b8568f648d9a557bd62b58787813f69213b363323ace6b837f9ef5964",
+      "condensed": "ce576d2ba5f844111b111e09cea31b9f70eb91be1b7842294ab10360048d9d89"
+    },
+    "b1-01": {
+      "reviewed": "04e541e4130cf861c323fc8819c3f5c60f8c4773e9ff9dfc21cf944c438c353b",
+      "condensed": "1e8ace9f32fc583d62bb18efbbbf12dae795c89fcbb08b623d0b710eceecbecf"
+    },
+    "b1-03": {
+      "reviewed": "31bd9e925a0433c9c8b0aab22b5f1ed1742226217d45545d014f9f897d8bca02",
+      "condensed": "466efbfb71e21c79ae937591ac49bc8e3177c371303762d82a006b36ae4ff71b"
+    },
+    "b1-04": {
+      "reviewed": "4a2b4fedeba879ea4bff4a42f3bd72d2c39408e1759dbee8d5e3f756f0403a58",
+      "condensed": "e6fe868265731cdf004ce731be24ed44d53433ce4c307f60f2b01a0c68b78824"
+    },
+    "b1-05": {
+      "reviewed": "daa5b28c3014f65dff32017f0a94ef4e6e26fe499b4770429aa4300b21b1dedf",
+      "condensed": "55a9340f7dae6cd2eba2e966eee4681a96ec0ff167c49428b1489c69fea38f3a"
+    },
+    "b1-07": {
+      "reviewed": "74624f5dc3cbe7117e582a7c9f81056155d157b01beec95f9269dbf2535a8a5c",
+      "condensed": "4bc94ad3171311089593859c2d0fbac3ecbb5f25bc3b800be1f374bd84f3e84c"
+    },
+    "b1-10": {
+      "reviewed": "e424b991fb693775ae32df28e5783f03fda0ffb45a0b119b95e6402e94db4bb4",
+      "condensed": "d8bb8fbc7f9548143905a54a2ca8fb23fe4f3560e98b9b0db390d700b5109a90"
+    },
+    "b1-12": {
+      "reviewed": "8a30d26d2bb2a71b75364696fe6942a2218d16cbbdebae53b2b73520c20254c5",
+      "condensed": "7d5f32d0d12702d98d517c54640812ae7384e5a95d9e81d23071e1405f58243e"
+    },
+    "b2-02": {
+      "reviewed": "328942e3c13313993ecdcea717d56525ac9f9122813540e6c66c0be3ac091056",
+      "condensed": "c658c8a4bdc299aac47a914e29b3dd0350155b35c688f80ad45a6636b694f0a9"
+    },
+    "b2-04": {
+      "reviewed": "222b350f94e73594ab63fc03c9ee23b4d6ced5addfef1e46dc8d51de82f04d18",
+      "condensed": "73ee9ebbd0c3abd64ef3c76f122c6f65df8c78a4ade5e867ec6e330fea51f225"
+    },
+    "b2-05": {
+      "reviewed": "d30f29695a3f28635ef7a0f3f92200fd8254afe912f3c151e9d791a1cc6a6174",
+      "condensed": "37d18f3bfe3fa08fb49036b7eb37007f32e5f4f234d7bdf48da3e4144ce423a2"
+    },
+    "b2-06": {
+      "reviewed": "e066b1e6be33e5e3cef651a89bacb337a2f7b8398877141fe04fc2844971e441",
+      "condensed": "d95b4a02d73326e6c52ce8d585a34b693b440192a906966bb8e680aee8759f06"
+    },
+    "b2-08": {
+      "reviewed": "fbccac0f5587c0f88737321143adc1e19236b5991f01a08e6ce922c82c336b49",
+      "condensed": "e0a2a6b83f22b7fe80cbd6757dd28a1efe61d2edb1ac0d98f4ec246b60d8b525"
+    },
+    "b2-09": {
+      "reviewed": "c79aa14375d839dbc7183ab5163bb9d753318c7530da495bb7bca267c14eec69",
+      "condensed": "03f8cfbfc1d6b570400499e50b51457d21dc83024b7833d8b995d8911182dd5f"
+    },
+    "b2-10": {
+      "reviewed": "c4e12ca440e8f6b588eb4f0d1515a84f054f1cb2dec9e4dd71e5beb792a548bb",
+      "condensed": "000664261fd15f1ccd40ef7ddd428c09a72d72a82ec897aa85b5f34124cf55d3"
+    },
+    "b2-12": {
+      "reviewed": "987ea9ec3ab86f5f4627748311453ea93cd440f0e957e91e1951ac1af5a2d24b",
+      "condensed": "3ef62369154f397827afcd39718d6024d7ffa477defa7d3b8cad0d4bac9d1935"
+    },
+    "c1-02": {
+      "reviewed": "bc974b24c0b997281099877126a3713f9af1849a2a4b8f3c71a16c6c8ada2caf",
+      "condensed": "0e9e5b7a3a3ec2e955ae2eddc4027310c09055a85244dc0355ad514562206e70"
+    },
+    "c1-03": {
+      "reviewed": "491b0b9f72aed07d0b1ab4e959ef668a712fc3359eea1ef9ddfabd82d1c19357",
+      "condensed": "28d41c88f7dfb96342a33928c4559a637322f2409386bfdcd7e96c73cdd6b1c1"
+    },
+    "c1-06": {
+      "reviewed": "701f4edd6e988da2b097574a2e516cfbc1aa539a300cd4945a8444c1f35cdcce",
+      "condensed": "7162213951bb7ae9b3fa955d4a7fd209ac4a51f0b2c23ebfa316f1b9793877e3"
+    },
+    "c1-08": {
+      "reviewed": "e489bf88e1de9dda64a0070bb4bc51df94dfa275eec6a01da9d9629806dbe776",
+      "condensed": "3330e7a83eec770ec7fca3ae536ec70970a8e3b08867d08d17a07aa1f9583bba"
+    },
+    "c1-09": {
+      "reviewed": "9de4f9d9a09111ee7459b9b8ee68f31685c9df6841ae853216e19c6ba8a7ea5a",
+      "condensed": "08d3f785201c03eee5c1ae8d5f2abcdfe490ea96a2f814540b05c63adceabd3b"
+    },
+    "c1-10": {
+      "reviewed": "16e55806eac34821582f07d72615c428d5b67fbd33b15fc6940ea599ffe3cac2",
+      "condensed": "86943bd68a5444e363161875c506a7eb30531de363fa6023f231c713bd9cf936"
+    },
+    "c1-12": {
+      "reviewed": "2b325731bf18caefaa54f5d50e68844b1d0ddba3616f36c17c9bd95ac61e57c6",
+      "condensed": "29df3c4e6b8757bac4dbe79d81cdbd51a396a3398a83ef9f2a49b05c7309e30f"
+    }
+  }
+}

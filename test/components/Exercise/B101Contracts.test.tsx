@@ -11,6 +11,10 @@ import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { GrammarTable } from '../../../src/components/InteractiveMaterial/GrammarTable'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { VoiceMessageExercise } from '../../../src/components/VoiceMessage/VoiceMessageExercise'
+import {
+  expectConcealedAnswer,
+  expectRevealedAnswer,
+} from '../../helpers/concealedAnswer'
 const stages = [
   { id: 'closed', content: '?', revealLabel: 'Closed' },
   {
@@ -167,11 +171,18 @@ describe('B1.01 shared presentation contracts', () => {
         onReveal={reveal}
       />,
     )
+    expectConcealedAnswer('have been')
+    expectConcealedAnswer('I’ve been painting.')
     await user.click(
       screen.getByRole('button', { name: 'Mostrar resposta: doing' }),
     )
     expect(reveal).toHaveBeenCalledWith('doing')
-    expect(screen.queryByText('I’ve been painting.')).not.toBeInTheDocument()
+    // Still mounted for a stable row, but hidden, inert and unannounced.
+    expectConcealedAnswer('have been')
+    expectConcealedAnswer('I’ve been painting.')
+    expect(
+      screen.queryByRole('cell', { name: /painting|have been/ }),
+    ).toBeNull()
     rerender(
       <GrammarTable
         title="Doing or done?"
@@ -182,8 +193,8 @@ describe('B1.01 shared presentation contracts', () => {
         onReveal={reveal}
       />,
     )
-    expect(screen.getByText('have been')).toBeVisible()
-    expect(screen.getByText('I’ve been painting.')).toBeVisible()
+    expectRevealedAnswer('have been')
+    expectRevealedAnswer('I’ve been painting.')
   })
   it('keeps click-first vocabulary concealed while pointing and shows its supplied phrase hint', async () => {
     const user = userEvent.setup(),

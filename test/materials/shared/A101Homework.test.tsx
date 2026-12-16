@@ -5,6 +5,8 @@ import prepared from '../../../stories/materials/Practice/lessons/a1-01.module'
 import snapshot from '../../../stories/materials/Practice/lessons/a1-01.json'
 import receipt from '../../../docs/epics/a101-countries97/source-receipt.json'
 import mediaReceipt from '../../../docs/epics/a101-countries97/media-reuse.json'
+import retakes from '../../../docs/epics/flashcard-content-20261129/pronunciation-20261130.json'
+import { withPreReviewContent } from './flashcardContentReview'
 
 it('assigns the complete existing Countries activity and preserves its original cards and media', () => {
   if (prepared.data.first.kind !== 'flashcards')
@@ -14,9 +16,10 @@ it('assigns the complete existing Countries activity and preserves its original 
   expect(title).toBe('Countries')
   expect(cards).toHaveLength(48)
   expect(new Set(cards.map((card) => card.id)).size).toBe(48)
+  // The receipt predates the documented 29–30 November review; undo exactly those edits.
   const original = snapshot.first.cards.map((card) =>
     Object.fromEntries(
-      Object.entries(card).filter(
+      Object.entries(withPreReviewContent('a1-01', card)).filter(
         ([key]) => !['audioId', 'backAudioId'].includes(key),
       ),
     ),
@@ -35,13 +38,26 @@ it('assigns the complete existing Countries activity and preserves its original 
         (item) => item.cardId === card.id && item.kind === kind,
       )!
       expect(native).toBeDefined()
+      // A documented trim of this exact recording replaces it; nothing else may differ.
+      const trimmed = retakes.files.find((file) => {
+        const sources = ('sources' in file && file.sources) || []
+        return sources.length === 1 && sources[0]!.sha256 === native.sha256
+      })
       expect(
         createHash('sha256')
           .update(readFileSync(native.localPath))
           .digest('hex'),
-      ).toBe(native.sha256)
+        native.localPath,
+      ).toBe(trimmed?.sha256 ?? native.sha256)
     }
-    expect(card.backAudioId).toBe(card.audioId) // Same manual word-audio fallback as the Student deck.
+    // Same manual word-audio fallback as the Student deck, apart from the reviewed examples.
+    expect(withPreReviewContent('a1-01', { ...card }).backAudioId).toBe(
+      card.audioId,
+    )
+    expect(
+      prepared.recordings.find((clip) => clip.id === card.backAudioId),
+      card.backAudioId,
+    ).toBeDefined()
   }
   expect(prepared.data.publishedEnvironments).toEqual(['staging', 'production'])
   expect(receipt.verifiedEnvironments.staging.levels).toContain('A1')

@@ -15,6 +15,7 @@ import type { PreparedPractice } from '../../../stories/materials/Practice/Pract
 import { resolvePracticeImage } from '../../../stories/materials/Practice/resolvePracticeImage'
 import additions from '../../../docs/epics/flashcard-content-20261129/additions.json'
 import reviewedQuizContent from '../../../docs/epics/quiz-editorial-complete/reviewed-homework-content.json'
+import condensedQuizFeedback from '../fixtures/quiz-feedback-20261130.json'
 import { withPreReviewContent } from './flashcardContentReview'
 
 const modules = import.meta.glob<{ default: PreparedPractice }>(
@@ -45,7 +46,14 @@ function withoutMedia(value: unknown, lesson = ''): unknown {
         withPreReviewContent(lesson, value as Record<string, unknown>),
       )
         .filter(
-          ([key]) => !['imageSrc', 'imageRegion', 'avatarUrl'].includes(key),
+          ([key]) =>
+            // imageSupportsPrompt is a later presentation flag for an existing picture.
+            ![
+              'imageSrc',
+              'imageRegion',
+              'avatarUrl',
+              'imageSupportsPrompt',
+            ].includes(key),
         )
         .map(([key, item]) => [key, withoutMedia(item, lesson)]),
     )
@@ -91,9 +99,26 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
     const quizUpdates: Record<string, { original: string; reviewed: string }> =
       reviewedQuizContent.lessons
     const reviewedQuiz = quizUpdates[data.key]
+    // The explanations of every reviewed quiz were then condensed in one recorded commit.
+    const condensedQuizzes: Record<
+      string,
+      { reviewed: string; condensed: string }
+    > = condensedQuizFeedback.lessons
+    const condensedQuiz = condensedQuizzes[data.key]
     if (reviewedQuiz) {
       expect(data.first.kind).toBe('quiz')
       expect(expected).toBe(reviewedQuiz.original)
+      expect(condensedQuiz?.reviewed, data.key).toBe(reviewedQuiz.reviewed)
+      if (data.first.kind === 'quiz')
+        for (const question of data.first.questions)
+          for (const feedback of Object.values(question.feedback)) {
+            expect(feedback.title.trim(), question.id).not.toBe('')
+            expect(feedback.title.length, question.id).toBeLessThanOrEqual(32)
+            expect(feedback.message.trim(), question.id).not.toBe('')
+            expect(feedback.message.length, question.id).toBeLessThanOrEqual(
+              120,
+            )
+          }
     }
     if (expected)
       expect(
@@ -106,7 +131,7 @@ it('resolves homework images and speaker portraits, with a speech bubble for the
           )
           .digest('hex'),
         data.key,
-      ).toBe(reviewedQuiz?.reviewed ?? expected)
+      ).toBe(condensedQuiz?.condensed ?? reviewedQuiz?.reviewed ?? expected)
     const cards = data.first.kind === 'flashcards' ? data.first.cards : []
     let imageCount = 0,
       visualLabelCount = 0

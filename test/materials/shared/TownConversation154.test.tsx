@@ -17,7 +17,13 @@ it('keeps the illustrated reference and three learner questions together, reveal
       }}
     />,
   )
-  expect(screen.getByRole('img')).toHaveAttribute('src', '/town.png')
+  expect(
+    screen.getByRole('img', { name: town.activities.s_personal.map.image.alt }),
+  ).toHaveAttribute('src', '/town.png')
+  // The only other picture is the origin marker on the map, not a second illustration.
+  expect(
+    screen.getAllByRole('img').map((image) => image.getAttribute('aria-label')),
+  ).toEqual([null, 'Start'])
   expect(screen.getByText('Hi! Can I help you?')).toBeVisible()
   expect(screen.getByText('Ask if there’s a café near the hotel')).toBeVisible()
   expect(screen.getByText('Ask how to get there from the hotel')).toBeVisible()

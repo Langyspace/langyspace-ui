@@ -50,6 +50,14 @@ const concept = (word: string) =>
 // HomeworkMedia131 still checks the actual current image bindings.
 function withBaselineMedia(lesson: string, card: Record<string, unknown>) {
   card = withPreReviewContent(lesson, card)
+  if ('imageSupportsPrompt' in card) {
+    // Later presentation flag: the reviewed picture may accompany the written cue.
+    // FlashcardContentReview checks its binding; it is not part of the original card.
+    expect(card.imageSupportsPrompt, String(card.id)).toBe(true)
+    card = Object.fromEntries(
+      Object.entries(card).filter(([key]) => key !== 'imageSupportsPrompt'),
+    )
+  }
   if (card.id === 'course-c1-05-at-first') {
     // Its new spoken example uses a speech bubble in place of the historical artwork.
     expect(card.imageSrc).toBeUndefined()

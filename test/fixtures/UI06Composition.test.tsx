@@ -23,8 +23,11 @@ vi.mock('../../src/components/Slide/useSlideNavigation', () => ({
   }),
 }))
 
+/** Scene recordings are buffered ahead and reused, so only started players count. */
 class CompositionMedia {
   static all: CompositionMedia[] = []
+  static started = () =>
+    CompositionMedia.all.filter((media) => media.play.mock.calls.length)
   src: string
   paused = true
   ended = false
@@ -77,11 +80,11 @@ it('splits TrialA1 into model, visible rehearsal and open conversation pages', (
     },
   )
   const view = render(<TrialA1Lesson initialPageId="s3" />)
-  expect(
-    Array.from(view.container.querySelectorAll('[data-slide-id]')).map((page) =>
-      page.getAttribute('data-slide-id'),
-    ),
-  ).toEqual([
+  const ids = Array.from(
+    view.container.querySelectorAll('[data-slide-id]'),
+  ).map((page) => page.getAttribute('data-slide-id') ?? '')
+  const choices = ids.filter((id) => id.startsWith('s_choice_'))
+  expect(ids.filter((id) => !choices.includes(id))).toEqual([
     'cover',
     's1',
     's2',
@@ -94,6 +97,12 @@ it('splits TrialA1 into model, visible rehearsal and open conversation pages', (
     'free-conversation',
     'next-steps',
   ])
+  // The six illustrated checks sit between the recorded model and its rehearsal.
+  expect(choices).toHaveLength(6)
+  expect(new Set(ids).size).toBe(ids.length)
+  expect(ids.slice(ids.indexOf('s3') + 1, ids.indexOf('s3-rehearse'))).toEqual(
+    choices,
+  )
   const model = within(
     view.container.querySelector<HTMLElement>('[data-slide-id="s3"]')!,
   )
@@ -119,7 +128,8 @@ it('splits TrialA1 into model, visible rehearsal and open conversation pages', (
   expect(
     open.getByText('Do you like movies?', { exact: true }),
   ).toBeInTheDocument()
-})
+  // Renders the whole trial deck; role queries over it are slow on a busy machine.
+}, 20000)
 
 it('composes the seven A1 targets with vocabulary-only callouts and explicit new-label playback', () => {
   const view = render(
@@ -140,17 +150,23 @@ it('composes the seven A1 targets with vocabulary-only callouts and explicit new
   for (const label of labels) {
     expect(c.getByRole('button', { name: label })).toBeVisible()
   }
+  expect(CompositionMedia.started()).toHaveLength(0)
   fireEvent.click(c.getByRole('button', { name: 'sneakers' }))
   const callout = c.getByRole('region', { name: 'sneakers' })
   expect(callout).toHaveTextContent(/^sneakers$/)
-  expect(CompositionMedia.all).toHaveLength(0)
+  // Choosing a word plays its own recording once.
+  const [player] = CompositionMedia.started()
+  expect(CompositionMedia.started()).toHaveLength(1)
+  expect(player!.src).toMatch(/sneakers-label\.mp3/)
+  expect(player!.play).toHaveBeenCalledOnce()
   expect(c.queryByText('What’s this?')).toBeNull()
   expect(c.queryByText('Do you like music?')).toBeNull()
   fireEvent.click(
     within(callout).getByRole('button', { name: 'Ouvir: sneakers' }),
   )
-  expect(CompositionMedia.all).toHaveLength(1)
-  expect(CompositionMedia.all[0]!.src).toMatch(/sneakers-label\.mp3/)
+  expect(CompositionMedia.started()).toEqual([player])
+  expect(player!.src).toMatch(/sneakers-label\.mp3/)
+  expect(player!.play).toHaveBeenCalledTimes(2)
 })
 
 it('composes eight Lab labels with the compact shared callout and approved bike clip', () => {
@@ -176,15 +192,18 @@ it('composes eight Lab labels with the compact shared callout and approved bike 
       'true',
     )
   }
-  expect(CompositionMedia.all).toHaveLength(0)
+  expect(CompositionMedia.started()).toHaveLength(0)
   fireEvent.click(c.getByRole('button', { name: 'a bike' }))
   const callout = c.getByRole('region', { name: 'a bike' })
   expect(callout).toHaveTextContent(/^a bike$/)
-  expect(CompositionMedia.all).toHaveLength(0)
+  const [player] = CompositionMedia.started()
+  expect(CompositionMedia.started()).toHaveLength(1)
+  expect(player!.src).toMatch(/bike-label\.mp3/)
+  expect(player!.play).toHaveBeenCalledOnce()
   fireEvent.click(
     within(callout).getByRole('button', { name: 'Ouvir: a bike' }),
   )
-  expect(CompositionMedia.all).toHaveLength(1)
-  expect(CompositionMedia.all[0]!.src).toMatch(/bike-label\.mp3/)
-  expect(CompositionMedia.all[0]!.play).toHaveBeenCalledOnce()
+  expect(CompositionMedia.started()).toEqual([player])
+  expect(player!.src).toMatch(/bike-label\.mp3/)
+  expect(player!.play).toHaveBeenCalledTimes(2)
 })

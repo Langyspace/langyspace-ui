@@ -75,30 +75,61 @@ describe('SceneExplorer callout placement', () => {
       placement: 'below',
     })
   })
-  it('does not place a selected callout over another object or its control', () => {
+  it('moves a selected callout off another object or its control when a vertical side is clear', () => {
+    const frame = { width: 600, height: 450 },
+      callout = { width: 220, height: 90 },
+      target = { left: 350, top: 150, width: 90, height: 90 },
+      obstacle = { left: 250, top: 20, width: 220, height: 110 }
     const layout = sceneCalloutLayout(
-      { width: 600, height: 450 },
+      frame,
+      { x: 400, y: 190 },
+      target,
+      callout,
+      [obstacle],
+    )
+    expect(layout.placement).toBe('below')
+    expect(layout.top).toBeGreaterThanOrEqual(obstacle.top + obstacle.height)
+    expect(layout.top).toBeGreaterThanOrEqual(target.top + target.height)
+    expect(layout.top + callout.height).toBeLessThanOrEqual(frame.height - 8)
+  })
+  it('stays inside the image and off its own target when neither vertical side is clear', () => {
+    // Side placements were retired with the vertical-only arrow, so a neighbour directly
+    // above a target near the bottom border can end up under the callout.
+    const frame = { width: 600, height: 450 },
+      callout = { width: 220, height: 90 },
+      target = { left: 350, top: 350, width: 90, height: 90 }
+    const layout = sceneCalloutLayout(
+      frame,
       { x: 400, y: 390 },
-      { left: 350, top: 350, width: 90, height: 90 },
-      { width: 220, height: 90 },
+      target,
+      callout,
       [{ left: 250, top: 200, width: 220, height: 140 }],
     )
-    expect(layout.placement).toBe('left')
-    expect(layout.left + 220).toBeLessThan(350)
+    expect(layout.placement).toBe('above')
+    expect(layout.gutter).toBe(0)
+    expect(layout.left).toBeGreaterThanOrEqual(8)
+    expect(layout.left + callout.width).toBeLessThanOrEqual(frame.width - 8)
+    expect(layout.top).toBeGreaterThanOrEqual(8)
+    expect(layout.top + callout.height).toBeLessThanOrEqual(target.top)
+    expect(layout.arrow).toBe(400 - layout.left)
   })
-  it('reserves space above a narrow image rather than covering its target', () => {
+  it('keeps the callout inside a narrow image without reserving space outside it', () => {
+    const frame = { width: 280, height: 210 },
+      callout = { width: 264, height: 110 }
     const layout = sceneCalloutLayout(
-      { width: 280, height: 210 },
+      frame,
       { x: 140, y: 100 },
       { left: 0, top: 0, width: 280, height: 210 },
-      { width: 264, height: 110 },
+      callout,
     )
     expect(layout).toMatchObject({
       left: 8,
-      top: -122,
-      gutter: 122,
+      top: 8,
+      gutter: 0,
       placement: 'above',
     })
+    expect(layout.left + callout.width).toBeLessThanOrEqual(frame.width - 8)
+    expect(layout.top + callout.height).toBeLessThanOrEqual(frame.height - 8)
   })
 })
 describe('SceneExplorer selected feedback', () => {
@@ -151,10 +182,12 @@ describe('SceneExplorer selected feedback', () => {
     )
     const marker = screen.getByRole('button', { name: 'a book' })
     marker.focus()
+    expect(play).not.toHaveBeenCalled()
     await user.keyboard('{Enter}')
     expect(select).toHaveBeenCalledWith('book')
     expect(marker).toHaveFocus()
-    expect(play).not.toHaveBeenCalled()
+    // Choosing a word plays its recording once; nothing plays before that.
+    expect(play).toHaveBeenCalledExactlyOnceWith('book')
     const region = screen.getByRole('region', { name: 'a book' })
     expect(region.parentElement).toContainElement(screen.getByRole('img'))
     expect(region).toHaveTextContent('a book')
@@ -164,7 +197,7 @@ describe('SceneExplorer selected feedback', () => {
       screen.queryByRole('button', { name: /resposta/ }),
     ).not.toBeInTheDocument()
     await user.click(screen.getByRole('button', { name: 'Ouvir: a book' }))
-    expect(play).toHaveBeenCalledExactlyOnceWith('book')
+    expect(play.mock.calls).toEqual([['book'], ['book']])
   })
   it('keeps an explicitly controlled comprehension question and replay together', async () => {
     const user = userEvent.setup(),

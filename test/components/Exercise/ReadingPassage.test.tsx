@@ -13,6 +13,8 @@ import { ReviewedLesson } from '../../../stories/materials/shared/ReviewedLesson
 import type { ReviewedPage } from '../../../stories/materials/shared/ReviewedLesson.types'
 import lostProperty from '../../../stories/materials/Course/lessons/b1-04.json'
 import prepared from '../../../stories/materials/Course/lessons/b1-01.module'
+import { createMatchMedia } from '../../helpers/matchMedia'
+import { showSlide } from '../../helpers/slideLayout'
 
 const page = prepared.data.pages.find(
   (p) => p.id === 's_source0',
@@ -29,7 +31,7 @@ beforeEach(() => {
       disconnect() {}
     },
   )
-  vi.stubGlobal('matchMedia', () => ({ matches: false }))
+  vi.stubGlobal('matchMedia', createMatchMedia(false))
   Object.defineProperty(Element.prototype, 'scrollTo', {
     configurable: true,
     value: vi.fn(),
@@ -80,9 +82,7 @@ it('places three interpretation questions beside the B1 reading and binds the wh
       initialPageId={page.id}
     />,
   )
-  const slide = within(
-    view.container.querySelector('[data-slide-id="s_source0"]') as HTMLElement,
-  )
+  const slide = within(showSlide(view.container, 's_source0'))
   const article = slide.getByRole('article', { name: 'A busy week at home' })
   expect(article.tagName).toBe('ARTICLE')
   expect(article.querySelectorAll('p')).toHaveLength(3)
@@ -195,9 +195,7 @@ it('lets the learner use the B1.04 reception story to answer a checking question
       initialPageId={reading.id}
     />,
   )
-  const slide = within(
-    view.container.querySelector('[data-slide-id="s_source0"]') as HTMLElement,
-  )
+  const slide = within(showSlide(view.container, 's_source0'))
   expect(
     slide.getByRole('article', { name: 'A backpack by the café table' }),
   ).toHaveTextContent('Several bags at the desk had chargers.')

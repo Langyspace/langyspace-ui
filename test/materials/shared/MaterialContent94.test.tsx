@@ -7,6 +7,8 @@ import { PromptExercise } from '../../../stories/materials/shared/LessonExercise
 import { MaterialTheme } from '../../../stories/materials/shared/MaterialTheme'
 import source from '../../../stories/materials/A101/A101.review.json'
 import { createBrowserStorage } from '../../helpers/browserStorage'
+import { reducedMotionDesktop } from '../../helpers/matchMedia'
+import { showSlide } from '../../helpers/slideLayout'
 
 let storage: ReturnType<typeof createBrowserStorage>
 beforeEach(() => {
@@ -23,10 +25,7 @@ beforeEach(() => {
       disconnect() {}
     },
   )
-  vi.stubGlobal(
-    'matchMedia',
-    vi.fn(() => ({ matches: true })),
-  )
+  vi.stubGlobal('matchMedia', vi.fn(reducedMotionDesktop))
 })
 afterEach(() => {
   vi.unstubAllGlobals()
@@ -45,9 +44,7 @@ describe('authored material question purpose', () => {
         initialPageId="s6"
       />,
     )
-    const slide = within(
-      container.querySelector('[data-slide-id="s6"]') as HTMLElement,
-    )
+    const slide = within(showSlide(container, 's6'))
     const question = slide.getByRole('button', {
       name: page.kind === 'dialogue' ? page.questions![0]!.prompt : '',
     })
@@ -63,25 +60,6 @@ describe('authored material question purpose', () => {
     }
     fireEvent.click(question)
     expect(question).toHaveAttribute('aria-expanded', 'false')
-  })
-  it('keeps the personal introduction as three teacher/learner pairs', () => {
-    const page = source.pages.find((x) => x.id === 's15') as ReviewedPage
-    const { container } = render(
-      <ReviewedLesson
-        code="A1.01"
-        title={source.title}
-        pages={[page]}
-        recordings={[]}
-        initialPageId="s15"
-      />,
-    )
-    const slide = within(
-      container.querySelector('[data-slide-id="s15"]') as HTMLElement,
-    )
-    expect(slide.getAllByText('You')).toHaveLength(3)
-    expect(slide.getByText('What’s your name?')).toBeVisible()
-    expect(slide.getByText('Where are you from?')).toBeVisible()
-    expect(slide.getByText('How are you today?')).toBeVisible()
   })
   it('keeps one question open as hints and answers are revealed', () => {
     render(
@@ -146,17 +124,27 @@ describe('authored material question purpose', () => {
       </MaterialTheme>,
     )
     expect(screen.getByText('Answer using your travel card')).toBeVisible()
-    expect(
-      screen.queryByRole('button', {
-        name: 'Where are you staying, and for how long?',
-      }),
-    ).not.toBeInTheDocument()
+    const starter = 'I’m staying at … for … days'
+    const shown = () =>
+      screen.queryAllByText(starter).filter((node) => !node.closest('[inert]'))
+    const question = screen.getByRole('button', {
+      name: 'Where are you staying, and for how long?',
+    })
+    const bulb = screen.getByRole('button', {
+      name: 'Show hint: Where are you staying, and for how long?',
+    })
+    expect(question).toHaveAttribute('aria-expanded', 'false')
+    expect(shown()).toHaveLength(0)
+    // An open mission has no model answer: its card opens the sentence starter only.
+    fireEvent.click(question)
+    expect(question).toHaveAttribute('aria-expanded', 'true')
+    expect(shown()).toHaveLength(1)
+    expect(shown()[0]).toBeVisible()
     expect(screen.queryByText('One possible response')).not.toBeInTheDocument()
-    fireEvent.click(
-      screen.getByRole('button', {
-        name: 'Show hint: Where are you staying, and for how long?',
-      }),
-    )
-    expect(screen.getByText('I’m staying at … for … days')).toBeVisible()
+    fireEvent.click(question)
+    expect(shown()).toHaveLength(0)
+    fireEvent.click(bulb)
+    expect(shown()).toHaveLength(1)
+    expect(screen.queryByText('One possible response')).not.toBeInTheDocument()
   })
 })

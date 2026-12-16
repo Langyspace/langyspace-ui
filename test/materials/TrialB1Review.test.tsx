@@ -29,6 +29,7 @@ class NativeAudio {
   pause = vi.fn(() => {
     this.paused = true
   })
+  getAttribute = (name: string) => (name === 'src' ? this.src || null : null)
   removeAttribute = vi.fn(() => {
     this.src = ''
   })
@@ -55,11 +56,12 @@ const page = (container: HTMLElement, id: string) =>
 
 it('places mutual introductions after the B1/B2 cover and preserves the remaining pages', () => {
   const view = render(<TrialB1Lesson />)
-  expect(
-    Array.from(view.container.querySelectorAll('[data-slide-id]'), (node) =>
-      node.getAttribute('data-slide-id'),
-    ),
-  ).toEqual([
+  const ids = Array.from(
+    view.container.querySelectorAll('[data-slide-id]'),
+    (node) => node.getAttribute('data-slide-id') ?? '',
+  )
+  const choices = ids.filter((id) => id.startsWith('s_choice_'))
+  expect(ids.filter((id) => !choices.includes(id))).toEqual([
     'cover',
     'introduce-yourself',
     's2',
@@ -68,6 +70,12 @@ it('places mutual introductions after the B1/B2 cover and preserves the remainin
     'free-conversation',
     'next-steps',
   ])
+  // The six illustrated checks follow the recorded dialogue they revise.
+  expect(choices).toHaveLength(6)
+  expect(new Set(ids).size).toBe(ids.length)
+  expect(ids.slice(ids.indexOf('s3') + 1, ids.indexOf('s3') + 7)).toEqual(
+    choices,
+  )
   expect(
     page(view.container, 'cover').getByText('B1 / B2 · Trial lesson'),
   ).toBeVisible()
@@ -121,12 +129,19 @@ it('plays all eight dialogue turns in order with highlighting, translation and a
     name: `Play dialogue: ${content.dialogue.title}`,
   })
   expect(play).toBeEnabled()
+  const started = () =>
+    NativeAudio.all.filter((media) => media.play.mock.calls.length)
+  expect(started()).toHaveLength(0)
   fireEvent.click(play)
+  // The player that received the click carries every turn; later turns never open another.
+  const audio = started()[0]!
+  expect(content.dialogue.lines).toHaveLength(8)
   for (let i = 1; i <= 8; i++) {
-    const audio = NativeAudio.all.find((media) =>
-      media.src.endsWith(`D.${i}.mp3`),
-    )!
-    expect(audio.play).toHaveBeenCalledOnce()
+    expect(audio.src.endsWith(`D.${i}.mp3`), `turn ${i}: ${audio.src}`).toBe(
+      true,
+    )
+    expect(audio.play).toHaveBeenCalledTimes(i)
+    expect(started()).toEqual([audio])
     expect(play).toHaveAttribute('data-playback-state', 'playing')
     expect(
       dialogue
