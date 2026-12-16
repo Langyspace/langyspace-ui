@@ -9,6 +9,9 @@ const meta = {
 export default meta
 type Story = StoryObj<typeof meta>
 export const Christmas: Story = {}
-export const Replay: Story = { args: { initialPageId: 'watch-3' } }
+export const Vocabulary: Story = { args: { initialPageId: 'vocabulary' } }
+export const WarmUp: Story = { args: { initialPageId: 'lights' } }
+export const Video: Story = { args: { initialPageId: 'video' } }
+export const Questions: Story = { args: { initialPageId: 'questions' } }
 export const Retell: Story = { args: { initialPageId: 'retell' } }
 export const Personal: Story = { args: { initialPageId: 'personal' } }
