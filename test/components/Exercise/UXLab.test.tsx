@@ -17,6 +17,10 @@ import { BranchingConversation } from '../../../src/components/InteractiveMateri
 import { VideoExercise } from '../../../src/components/InteractiveMaterial/VideoExercise'
 import { OralReview } from '../../../src/components/InteractiveMaterial/OralReview'
 import { OralReviewResult } from '../../../src/components/InteractiveMaterial/OralReviewResult'
+import {
+  expectConcealedAnswer,
+  expectRevealedAnswer,
+} from '../../helpers/concealedAnswer'
 const noop = () => {}
 const interview = {
   title: 'Receptionist',
@@ -51,7 +55,7 @@ const results = {
   onClear: noop,
 }
 describe('UX Lab contracts', () => {
-  it('keeps grammar answers out of the DOM until the consumer reveals a row', () => {
+  it('keeps grammar answers hidden, inert and unannounced until the consumer reveals a row', () => {
     const onReveal = vi.fn()
     const props = {
       title: 'Affirmative',
@@ -62,12 +66,19 @@ describe('UX Lab contracts', () => {
       onReveal,
     }
     const { rerender } = render(<GrammarTable {...props} />)
-    expect(screen.queryByText('Private example.')).toBeNull()
+    // The answer stays mounted to hold the row size, never readable or announced.
+    expectConcealedAnswer('Private example.')
+    expectConcealedAnswer('am')
+    expect(screen.queryByRole('cell', { name: /Private example/ })).toBeNull()
     fireEvent.click(screen.getByRole('button', { name: 'Mostrar resposta: i' }))
     expect(onReveal).toHaveBeenCalledWith('i')
-    expect(screen.queryByText('Private example.')).toBeNull()
+    expectConcealedAnswer('Private example.')
     rerender(<GrammarTable {...props} revealedIds={['i']} />)
-    expect(screen.getByText('Private example.')).toBeVisible()
+    expectRevealedAnswer('Private example.')
+    expectRevealedAnswer('am')
+    expect(
+      screen.queryByRole('button', { name: 'Mostrar resposta: i' }),
+    ).toBeNull()
   })
   it('delegates dialing and keypad actions without progressing or grading', () => {
     const onCall = vi.fn(),
@@ -136,7 +147,11 @@ describe('UX Lab contracts', () => {
     rerender(<GapFillExercise {...props} optionsVisible />)
     fireEvent.click(screen.getByRole('button', { name: 'A is' }))
     expect(onSelect).toHaveBeenCalledWith('g', 'is')
-    expect(screen.getByLabelText('Lacuna 1')).toHaveTextContent('___')
+    // The gap is a drawn line and stays open until the consumer supplies the answer.
+    expect(screen.getByLabelText('Lacuna 1')).toBeEmptyDOMElement()
+    expect(screen.getByLabelText('Lacuna 1').parentElement).toHaveTextContent(
+      /^She\s+a student\.$/,
+    )
   })
   it('reports role-play and scene ids while retaining supplied completion state', () => {
     const onStepToggle = vi.fn(),
@@ -284,7 +299,7 @@ describe('UX Lab contracts', () => {
       />,
     )
     expect(screen.getByRole('timer')).toHaveTextContent('0:45')
-    fireEvent.click(screen.getByRole('button', { name: 'Começar rodada 1' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Start' }))
     expect(onToggle).toHaveBeenCalledOnce()
     expect(screen.getByRole('timer')).toHaveTextContent('0:45')
     unmount()
@@ -529,7 +544,13 @@ describe('material exercise states and accessibility', () => {
       expect(
         screen.getByRole('button', { name: 'Mostrar resposta: you' }),
       ).toBeDisabled()
-      expect(screen.queryByText('You are ready.')).toBeNull()
+      expectConcealedAnswer('You are ready.')
+      expectConcealedAnswer('Você está pronta.')
+      rerender(<GrammarTable {...props} hiddenAnswers onPlay={play} />)
+      // A concealed example offers no playable control either.
+      expect(
+        screen.queryByRole('button', { name: 'Listen to the example' }),
+      ).toBeNull()
     },
   )
   it('retains filled gaps and prevents unavailable options from dispatching', () => {
@@ -675,7 +696,7 @@ describe('material exercise states and accessibility', () => {
     )
     expect(screen.getByRole('timer')).toHaveTextContent('0:00')
     expect(screen.getByText('2 min')).toBeVisible()
-    expect(screen.getByRole('button', { name: 'Parar' })).toBeVisible()
+    expect(screen.getByRole('button', { name: 'Pause' })).toBeVisible()
     rerender(
       <FluencyTimer
         {...props}
@@ -694,7 +715,7 @@ describe('material exercise states and accessibility', () => {
         running={false}
       />,
     )
-    fireEvent.click(screen.getByRole('button', { name: 'Recomeçar' }))
+    fireEvent.click(screen.getByRole('button', { name: 'Restart' }))
     expect(reset).toHaveBeenCalledOnce()
     rerender(
       <FluencyTimer
@@ -705,7 +726,7 @@ describe('material exercise states and accessibility', () => {
         running={false}
       />,
     )
-    expect(screen.getByText('Nenhuma rodada.')).toBeVisible()
+    expect(screen.getByText('No rounds.')).toBeVisible()
     expect(screen.getByRole('button')).toBeDisabled()
   })
   it('submits edited conversation text, blocks ended forms and delegates restart', () => {

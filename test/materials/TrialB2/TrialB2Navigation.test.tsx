@@ -8,6 +8,7 @@ import {
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createBrowserStorage } from '../../helpers/browserStorage'
 import { TrialB2Lesson } from '../../../stories/materials/TrialB2/TrialB2Lesson'
+import { reducedMotionDesktop } from '../../helpers/matchMedia'
 
 let browserStorage: ReturnType<typeof createBrowserStorage>
 beforeEach(() => {
@@ -20,10 +21,8 @@ beforeEach(() => {
       disconnect() {}
     },
   )
-  vi.stubGlobal(
-    'matchMedia',
-    vi.fn(() => ({ matches: true })),
-  )
+  // Notes exist only in the desktop header; a compact viewport hides them.
+  vi.stubGlobal('matchMedia', vi.fn(reducedMotionDesktop))
 })
 afterEach(() => {
   vi.unstubAllGlobals()

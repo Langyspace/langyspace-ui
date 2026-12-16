@@ -145,8 +145,12 @@ it('replaces the final repeated tasks while preserving the trial opening, practi
     's3-independent',
     's4',
     's5',
+    // The bounded video and the free conversation were added before the ending.
+    's_video_comedy',
+    'free-conversation',
     'next-steps',
   ])
+  expect(order.at(-1)).toBe('next-steps')
   render(<TrialA1Comic />)
   expect(screen.getByText('You')).toBeVisible()
   expect(screen.queryByText('Yes, I do / No, I don’t')).not.toBeInTheDocument()

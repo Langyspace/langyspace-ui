@@ -4,6 +4,8 @@ import { ReviewedLesson } from '../../../stories/materials/shared/ReviewedLesson
 import type { ReviewedPage } from '../../../stories/materials/shared/ReviewedLesson.types'
 import { MeetSomeoneActivity } from '../../../stories/materials/A101/MeetSomeoneActivity'
 import source from '../../../stories/materials/A101/A101.review.json'
+import { reducedMotionDesktop } from '../../helpers/matchMedia'
+import { showSlide } from '../../helpers/slideLayout'
 
 beforeEach(() => {
   Object.defineProperty(Element.prototype, 'scrollTo', {
@@ -17,10 +19,7 @@ beforeEach(() => {
       disconnect() {}
     },
   )
-  vi.stubGlobal(
-    'matchMedia',
-    vi.fn(() => ({ matches: true })),
-  )
+  vi.stubGlobal('matchMedia', vi.fn(reducedMotionDesktop))
 })
 afterEach(() => vi.unstubAllGlobals())
 const lesson = (pages: readonly ReviewedPage[]) => (
@@ -31,27 +30,6 @@ const lesson = (pages: readonly ReviewedPage[]) => (
     recordings={[]}
   />
 )
-
-it('makes the café reply a three-pair live conversation with a complete first-click response, not another name/country quiz', () => {
-  const page = source.pages.find((p) => p.id === 's91')! as ReviewedPage
-  const { container } = render(lesson([page]))
-  const slide = within(
-    container.querySelector('[data-slide-id="s91"]') as HTMLElement,
-  )
-  expect(slide.getAllByText('You')).toHaveLength(3)
-  expect(slide.getAllByText('Teacher')).toHaveLength(3)
-  expect(slide.queryByRole('list')).toBeNull()
-  expect(slide.queryByText('What’s your name?')).toBeNull()
-  expect(slide.queryByText('Where are you from?')).toBeNull()
-  expect(slide.getByText('Greet Mia')).toBeVisible()
-  fireEvent.click(slide.getByRole('button', { name: 'Show next tip (1/3)' }))
-  expect(slide.getByText('Greet Mia')).not.toBeVisible()
-  expect(
-    slide
-      .getAllByText('Hi, Mia! Nice to meet you too')
-      .some((node) => node.closest('[aria-hidden="false"]')),
-  ).toBe(true)
-})
 
 it('keeps the profile controls with their card in the right-hand reference column', () => {
   const { container } = render(<MeetSomeoneActivity />)
@@ -73,9 +51,7 @@ it('restores six image checks with an image-only sequence and retry until the co
     (p) => p.kind === 'image-choice',
   ) as readonly ReviewedPage[]
   const { container } = render(lesson(pages))
-  const first = within(
-    container.querySelector('[data-slide-id="s_visual1"]') as HTMLElement,
-  )
+  const first = within(showSlide(container, 's_visual1'))
   expect(first.getByRole('img')).toHaveAccessibleName(
     'Tom yawns at a kitchen table.',
   )

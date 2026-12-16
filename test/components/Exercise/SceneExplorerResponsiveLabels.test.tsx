@@ -81,9 +81,11 @@ describe('Scene responsive labeled vocabulary', () => {
     expect(book).not.toHaveTextContent('a book')
     expect(getComputedStyle(book).width).toBe('44px')
     expect(getComputedStyle(book).height).toBe('44px')
+    expect(play).not.toHaveBeenCalled()
     await user.click(book)
     expect(select).toHaveBeenLastCalledWith('a book')
-    expect(play).not.toHaveBeenCalled()
+    // Each click on a word plays its recording exactly once.
+    expect(play).toHaveBeenCalledExactlyOnceWith('a book')
     const callout = screen.getByRole('region', { name: 'a book' })
     expect(callout).toHaveTextContent(/^a book$/)
     expect(screen.queryByText('A practice question')).not.toBeInTheDocument()
@@ -91,13 +93,15 @@ describe('Scene responsive labeled vocabulary', () => {
     await user.click(
       within(callout).getByRole('button', { name: 'Ouvir: a book' }),
     )
-    expect(play).toHaveBeenCalledExactlyOnceWith('a book')
+    expect(play.mock.calls).toEqual([['a book'], ['a book']])
     await user.click(screen.getByRole('button', { name: 'a dog' }))
     expect(screen.getAllByRole('region')).toHaveLength(1)
     expect(screen.getByRole('region', { name: 'a dog' })).toBeVisible()
-    expect(play).toHaveBeenCalledOnce()
+    expect(play.mock.calls).toEqual([['a book'], ['a book'], ['a dog']])
     await user.click(screen.getByRole('button', { name: 'a dog' }))
     expect(screen.queryByRole('region')).not.toBeInTheDocument()
+    expect(play).toHaveBeenCalledTimes(4)
+    expect(play).toHaveBeenLastCalledWith('a dog')
   })
 
   it('lets controlled undefined and toggle-off override older local selection', async () => {
@@ -107,6 +111,7 @@ describe('Scene responsive labeled vocabulary', () => {
     const { rerender } = render(
       <SceneExplorer {...props} onSelect={select} onPlayHotspot={play} />,
     )
+    expect(play).not.toHaveBeenCalled()
     await user.click(screen.getByRole('button', { name: 'a book' }))
     expect(screen.getByRole('region', { name: 'a book' })).toBeVisible()
     rerender(
@@ -139,7 +144,8 @@ describe('Scene responsive labeled vocabulary', () => {
       />,
     )
     expect(screen.queryByRole('region')).not.toBeInTheDocument()
-    expect(play).not.toHaveBeenCalled()
+    // Only the two clicks played; selection changed through props stays silent.
+    expect(play.mock.calls).toEqual([['a book'], ['a dog']])
   })
 
   it('keeps wide one-click audio and the same focused button through narrow/wide resize', async () => {

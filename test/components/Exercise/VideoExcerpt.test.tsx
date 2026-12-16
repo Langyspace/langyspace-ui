@@ -15,6 +15,7 @@ import type {
 } from '../../../src/internal/youtubeApi.types'
 import { MaterialVideoPage } from '../../../stories/materials/shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../../../stories/materials/shared/isUpcomingLessonPage'
+import type { ReviewedPage } from '../../../stories/materials/shared/ReviewedLesson.types'
 import source from '../../../stories/materials/A101/A101.review.json'
 import firstDay from '../../../stories/materials/DevFirstDay/DevFirstDay.video.json'
 
@@ -208,7 +209,9 @@ it('ignores late API resolution after the owning page unmounts', async () => {
 })
 
 it('keeps the authored video questions and answers while withholding written hints', async () => {
-  const page = source.pages.find((entry) => entry.id === 's_video_intro')
+  const page = (source.pages as readonly ReviewedPage[]).find(
+    (entry) => entry.id === 's_video_intro',
+  )
   if (page?.kind !== 'video') throw new Error('Expected the authored video')
   render(<MaterialVideoPage content={page} active />)
   const questions = screen.getByRole('complementary', { name: 'Questions' })

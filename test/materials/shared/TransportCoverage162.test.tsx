@@ -1,4 +1,4 @@
-import { fireEvent, render, screen } from '@testing-library/react'
+import { fireEvent, render, screen, within } from '@testing-library/react'
 import { expect, it } from 'vitest'
 import { CourseActivity } from '../../../stories/materials/Course/CourseActivity'
 import lesson from '../../../stories/materials/Course/lessons/c1-09.json'
@@ -52,8 +52,22 @@ it('keeps existing comparison facts in their own image captions without repeatin
     />,
   )
   expect(screen.getAllByRole('img')).toHaveLength(2)
-  expect(screen.getByText(/Place: Gym/)).toBeVisible()
-  expect(screen.getByText(/Place: Home/)).toBeVisible()
-  expect(screen.queryByText('Gym', { exact: true })).toBeNull()
-  expect(screen.queryByText('Morning', { exact: true })).toBeNull()
+  const options = routine.activities.s_mission.options
+  expect(options.map((option) => option.facts[0]!.value)).toEqual([
+    'Gym',
+    'Home',
+  ])
+  for (const option of options) {
+    const picture = screen
+      .getByRole('img', { name: option.title })
+      .closest('figure')!
+    for (const fact of option.facts) {
+      // Label and value sit under their own picture and nowhere else.
+      expect(within(picture).getByText(fact.value)).toBeVisible()
+      expect(
+        within(picture).getByText(fact.value).parentElement,
+      ).toHaveTextContent(fact.label + fact.value)
+      expect(screen.getAllByText(fact.value)).toHaveLength(1)
+    }
+  }
 })

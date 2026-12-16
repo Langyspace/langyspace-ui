@@ -10,6 +10,7 @@ import { theme } from '../../../src/foundations/theme/theme'
 import { materialDarkTheme } from '../../../src/foundations/theme/materialDarkTheme'
 import { LessonShell } from '../../../stories/materials/shared/LessonShell'
 import { feedbackSoundsEnabled } from '../../../src/internal/feedbackSounds'
+import { createMatchMedia } from '../../helpers/matchMedia'
 
 const scrollToDescriptor = Object.getOwnPropertyDescriptor(
   HTMLElement.prototype,
@@ -23,10 +24,7 @@ beforeEach(() => {
       disconnect() {}
     },
   )
-  vi.stubGlobal(
-    'matchMedia',
-    vi.fn(() => ({ matches: false })),
-  )
+  vi.stubGlobal('matchMedia', vi.fn(createMatchMedia(false)))
   Object.defineProperty(HTMLElement.prototype, 'scrollTo', {
     configurable: true,
     value: vi.fn(),
