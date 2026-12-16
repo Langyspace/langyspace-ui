@@ -85,6 +85,24 @@ const missions: Partial<Record<string, ExposureMission>> = {
         .PodcastMissionVisual,
     })),
   },
+  'extra-friends-a201': {
+    title: 'Find a funny moment',
+    instruction:
+      'Watch a short scene in English. What is someone doing now? What do they usually do?',
+    reviewInstruction: 'Tell me about the scene. What makes it funny?',
+    steps: {
+      lang: 'pt-BR',
+      items: [
+        'Escolha uma cena curta de uma série que você conhece.',
+        'Pause em um momento engraçado e descreva a ação com “Right now, …”.',
+        'Compare com um hábito ou uma preferência da personagem. Comece com “Usually, …”.',
+      ],
+    },
+    Visual: lazy(async () => ({
+      default: (await import('../Course/SeriesMissionVisual'))
+        .SeriesMissionVisual,
+    })),
+  },
   'extra-dev-study': {
     title: 'Find two short viral videos',
     instruction:

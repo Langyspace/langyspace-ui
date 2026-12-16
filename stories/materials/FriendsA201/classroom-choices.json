@@ -1,0 +1,92 @@
+[
+  {
+    "id": "lights",
+    "title": "What is he holding right now?",
+    "instruction": "Describe what you can see.",
+    "image": {
+      "src": "extra-friends-a201-choice-lights",
+      "alt": "A man holds up a string of colorful bulbs."
+    },
+    "options": [
+      "He holds the lights every year.",
+      "He’s holding the lights.",
+      "He’s hanging a star."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "coat",
+    "title": "What does she usually wear in winter?",
+    "instruction": "She wears this coat every winter. Talk about her routine.",
+    "image": {
+      "src": "extra-friends-a201-choice-coat",
+      "alt": "A woman arrives in a red coat over a sweater."
+    },
+    "options": [
+      "She’s wearing a red coat today.",
+      "She usually wear a red coat.",
+      "She usually wears a red coat."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "star",
+    "title": "How do you ask about the star right now?",
+    "instruction": "Ask about the action in the picture.",
+    "image": {
+      "src": "extra-friends-a201-choice-star",
+      "alt": "A woman puts a star on top of a tree."
+    },
+    "options": [
+      "Is she putting the star on the tree?",
+      "Does she put the star on every year?",
+      "Is she puts the star on the tree?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "preference",
+    "title": "Which lights does he prefer?",
+    "instruction": "He likes the white ones best. Describe his preference.",
+    "image": {
+      "src": "extra-friends-a201-choice-preference",
+      "alt": "A man picks white lights out of a box."
+    },
+    "options": [
+      "He’s preferring white lights.",
+      "He prefers white lights.",
+      "He’s holding white lights."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "watch",
+    "title": "How do you ask about her evenings?",
+    "instruction": "Find out what she usually watches after dinner.",
+    "image": {
+      "src": "extra-friends-a201-choice-watch",
+      "alt": "A woman smiles at a holiday show on TV."
+    },
+    "options": [
+      "What does she usually watch?",
+      "What is she watching now?",
+      "What does she usually watches?"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "boots",
+    "title": "Is she wearing her usual black boots?",
+    "instruction": "Look at her feet and answer about today.",
+    "image": {
+      "src": "extra-friends-a201-choice-boots",
+      "alt": "A woman walks through the snow in yellow boots."
+    },
+    "options": [
+      "No, she doesn’t wear boots in winter.",
+      "Yes, she’s wearing black boots.",
+      "No, she’s wearing yellow boots."
+    ],
+    "correctIndex": 2
+  }
+]
