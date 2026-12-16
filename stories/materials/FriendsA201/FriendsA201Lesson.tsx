@@ -1,7 +1,10 @@
+import { useCallback, useRef } from 'react'
+import { VideoExercise } from '../../../src/components/InteractiveMaterial/VideoExercise'
+import { ChristmasVocabulary } from './ChristmasVocabulary'
+import { Questions } from './Questions'
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
-import { MaterialVideoPage } from '../shared/MaterialVideoPage'
 import { isUpcomingLessonPage } from '../shared/isUpcomingLessonPage'
 import { LessonHomeworkClosing } from '../shared/LessonHomeworkClosing'
 import { LessonNotes } from '../shared/LessonNotes'
@@ -11,7 +14,7 @@ import { useLessonPage } from '../shared/useLessonPage'
 import { Stage } from '../shared/Lesson.styles'
 import { classroomChoiceSlides } from '../shared/classroomChoiceSlides'
 import { Retell, PersonalPractice, SwitchRoles, QuickGuide } from './Activities'
-import { watches } from './video'
+import { video } from './video'
 import cover from './assets/cover.webp'
 import choices from './classroom-choices.json'
 
@@ -21,7 +24,7 @@ const pictures = import.meta.glob<string>(
   { eager: true, query: '?url', import: 'default' },
 )
 const practice = classroomChoiceSlides(choices, pictures, {
-  eyebrow: 'Now or usually?',
+  eyebrow: 'Warm-up · Now or usually?',
 })
 const pages = [
   {
@@ -41,22 +44,16 @@ const pages = [
       />
     ),
   },
-  ...watches.map((content, i) => ({
-    id: 'watch-' + (i + 1),
-    label: content.title,
-    content: (active: boolean, preload: boolean) => (
-      <MaterialVideoPage content={content} active={active} preload={preload} />
-    ),
-  })),
   {
-    id: 'retell',
-    label: 'Can you explain the joke?',
-    content: (active: boolean, preload: boolean) => (
-      <Retell active={active} preload={preload} />
-    ),
+    id: 'vocabulary',
+    label: 'Christmas vocabulary',
+    content: <ChristmasVocabulary />,
   },
-  { id: 'grammar', label: 'Right now or usually?', content: <QuickGuide /> },
   ...practice,
+  { id: 'video', label: 'Monica’s Christmas Tree · Video', content: null },
+  { id: 'questions', label: 'What’s happening?', content: null },
+  { id: 'retell', label: 'Can you explain the joke?', content: <Retell /> },
+  { id: 'grammar', label: 'Right now or usually?', content: <QuickGuide /> },
   { id: 'personal', label: 'What about you?', content: <PersonalPractice /> },
   { id: 'switch', label: 'Switch roles', content: <SwitchRoles /> },
   {
@@ -69,9 +66,7 @@ const pages = [
   {
     id: 'homework',
     label: 'Find a funny moment',
-    content: (active: boolean) => (
-      <LessonHomeworkClosing materialKey={materialKey} active={active} />
-    ),
+    content: null,
   },
 ]
 const ids = pages.map((page) => page.id)
@@ -82,6 +77,21 @@ export default function FriendsA201Lesson({
   initialPageId?: string
 }) {
   const [pageId, setPageId] = useLessonPage(initialPageId, materialKey, ids)
+  // One player serves the whole lesson. Preserve it paused while the questions are open.
+  const pendingReplay = useRef<number | undefined>(undefined)
+  const onPlayFromChange = useCallback(
+    (playFrom: ((seconds: number) => void) | undefined) => {
+      if (!playFrom || pendingReplay.current === undefined) return
+      const seconds = pendingReplay.current
+      pendingReplay.current = undefined
+      playFrom(seconds)
+    },
+    [],
+  )
+  const replay = (seconds: number) => {
+    pendingReplay.current = seconds
+    setPageId('video')
+  }
   const storageKey = 'langy-notes:' + materialKey
   const notes = useLessonNotesPopup(storageKey, pageId)
   return (
@@ -89,16 +99,57 @@ export default function FriendsA201Lesson({
       <MaterialSlideDeck
         materialKey={materialKey}
         label="EXTRA (A2.01) F.R.I.E.N.D.S Present Simple x Continuous"
-        pages={pages.map(({ id, label, content }) => ({
-          id,
-          label,
-          content:
-            typeof content === 'function'
-              ? content(pageId === id, isUpcomingLessonPage(ids, pageId, id))
-              : content,
-        }))}
+        pages={pages.map((page) => {
+          switch (page.id) {
+            case 'video':
+              return {
+                ...page,
+                content: (
+                  <SlidePage
+                    eyebrow="Watch"
+                    title="Monica’s Christmas Tree"
+                    density="compact"
+                    width={{ mediaAspectRatio: 16 / 9 }}
+                    instruction="Watch once. Look at the two sides of the tree and notice what Monica does at the end."
+                  >
+                    <VideoExercise
+                      title={null}
+                      aria-label="Video"
+                      youtube={video}
+                      active={pageId === 'video'}
+                      preload={
+                        pageId === 'questions' ||
+                        isUpcomingLessonPage(ids, pageId, 'video')
+                      }
+                      onPlayFromChange={onPlayFromChange}
+                      presentation="inline"
+                      playbackControls="replay-only"
+                      labels={{ replay: 'Recomeçar' }}
+                    />
+                  </SlidePage>
+                ),
+              }
+            case 'questions':
+              return { ...page, content: <Questions onReplay={replay} /> }
+            case 'homework':
+              return {
+                ...page,
+                content: (
+                  <LessonHomeworkClosing
+                    materialKey={materialKey}
+                    active={pageId === 'homework'}
+                  />
+                ),
+              }
+            default:
+              return page
+          }
+        })}
         pageId={pageId}
-        onPageChange={setPageId}
+        onPageChange={(id) => {
+          if (id !== 'video') pendingReplay.current = undefined
+          setPageId(id)
+        }}
         overlay={
           <LessonNotes
             storageKey={storageKey}

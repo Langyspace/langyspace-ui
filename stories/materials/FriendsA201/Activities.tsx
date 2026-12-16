@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Button } from '../../../src/components/Button/Button'
 import { Checkbox } from '../../../src/components/Checkbox/Checkbox'
 import { GrammarTable } from '../../../src/components/InteractiveMaterial/GrammarTable'
-import { VideoExercise } from '../../../src/components/InteractiveMaterial/VideoExercise'
+import { WarmImage } from '../shared/Lesson.styles'
 import {
   Row,
   Stack,
@@ -13,7 +13,7 @@ import {
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import { DevStudyOralPractice } from '../DevStudy131/DevStudy131Exercises'
 import { topics, interview } from './conversation'
-import { video } from './video'
+import cover from './assets/cover.webp'
 
 const expressions = [
   ['decorate the tree', 'decorar a árvore'],
@@ -26,21 +26,15 @@ const expressions = [
   ['prefer', 'preferir'],
 ] as const
 
-export function Retell({
-  active,
-  preload,
-}: {
-  active: boolean
-  preload: boolean
-}) {
+export function Retell() {
   const [picked, setPicked] = useState<string[]>([])
   const [translation, setTranslation] = useState<string>()
   return (
     <SlidePage
       density="compact"
-      eyebrow="03 · Tell it again"
+      eyebrow="Tell it again"
       title="Can you explain the joke?"
-      instruction="Watch again. Choose four expressions and tell the story. Tap a phrase for its meaning."
+      instruction="Choose four expressions and tell the story in your own words. Tap a phrase for its meaning."
       questionsTitle={
         <span aria-live="polite">Expressions · {picked.length}/4</span>
       }
@@ -78,15 +72,9 @@ export function Retell({
       }
     >
       <Stack>
-        <VideoExercise
-          title={null}
-          aria-label="Video"
-          youtube={video}
-          active={active}
-          preload={preload}
-          presentation="inline"
-          playbackControls="replay-only"
-          labels={{ replay: 'Recomeçar' }}
+        <WarmImage
+          src={cover}
+          alt="Colorful lights on one side of the tree and neat bows on the other."
         />
         <Surface>
           <Paragraph>
@@ -112,7 +100,7 @@ export function PersonalPractice() {
     <SlidePage
       width="conversation"
       density="compact"
-      eyebrow="04 · Your turn"
+      eyebrow="Your turn"
       title="What about you?"
       instruction="Choose a topic. Compare now with your usual routine and give one extra detail."
     >
@@ -150,7 +138,7 @@ export function SwitchRoles() {
     <SlidePage
       width="conversation"
       density="compact"
-      eyebrow="04 · Your turn"
+      eyebrow="Your turn"
       title="Switch roles"
       instruction="Ask your teacher about clothes, decorations, friends or TV. Listen and ask one more question."
     >

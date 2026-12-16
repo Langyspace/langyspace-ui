@@ -1,6 +1,7 @@
 import { expect, it } from 'vitest'
 import catalog from '../../../stories/materials/Standalone/catalog.json'
-import { watches } from '../../../stories/materials/FriendsA201/video'
+import { vocabulary } from '../../../stories/materials/FriendsA201/vocabulary'
+import { questions, video } from '../../../stories/materials/FriendsA201/video'
 import {
   topics,
   interview,
@@ -20,16 +21,20 @@ it('keeps the Christmas alternative independent of the regular A2.01', () => {
     sequence: 1,
     title: 'What Are You Doing?',
   })
+  expect(video.videoId).toBe('CotW36ApEto')
+  expect(questions).toHaveLength(9)
+  expect(questions.every((item) => item.cue && item.answer)).toBe(true)
   expect(
-    watches.flatMap((w) =>
-      w.items.map((i) => i.answerSeconds).filter((x) => x !== undefined),
-    ),
+    questions.map((item) => item.answerSeconds).filter((x) => x !== undefined),
   ).toEqual([6, 18, 24, 30, 41, 36])
-  for (const w of watches) {
-    expect(w.video.videoId).toBe('CotW36ApEto')
-    expect(w.items).toHaveLength(3)
-    expect(w.items.every((i) => i.cue && i.answer)).toBe(true)
-  }
+  expect(new Set(vocabulary.map((item) => item.label)).size).toBe(11)
+  expect(vocabulary.every((item) => item.example && item.translation)).toBe(
+    true,
+  )
+  expect(choices).toHaveLength(6)
+  expect(
+    choices.every((item) => item.image.src && item.options.length === 3),
+  ).toBe(true)
   expect(topics).toHaveLength(5)
   for (const topic of topics) expect(topic.turns).toHaveLength(3)
   expect(interview).toHaveLength(3)
