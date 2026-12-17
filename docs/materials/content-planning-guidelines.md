@@ -37,6 +37,10 @@ Para praticar parentesco e profissão no A1.03, a aluna pode primeiro identifica
 
 Ao variar uma conversa guiada, mantenha coerentes o diálogo, as lacunas, as perguntas de compreensão e as gravações. Uma pergunta factual precisa de uma pista verificável na cena ou na fala. Reserve a resposta pessoal para a etapa de uso livre.
 
+Na A1.01, as duas páginas chamadas “Introduce someone” pedem ações diferentes. Na primeira, a aluna prepara uma apresentação. Na segunda, precisa ouvir e corrigir um detalhe sobre a pessoa. Cubra as instruções e verifique se os títulos distinguem as tarefas. Depois esconda o modelo e confirme que a aluna consegue começar. Ao preencher as lacunas, teste uma resposta curta e outra longa. A pontuação deve continuar junto da fala, sem vírgula duplicada ou desalinhada.
+
+Antes de uma escuta de soletração, dê um motivo para ouvir. Na A1.02, a aluna pode soletrar o próprio nome para entrar numa lista. Depois, ela ouve outro sobrenome e identifica a pessoa na lista. Experimente a passagem com uma palavra conhecida e outra nova. Confira se a aluna sabe qual informação precisa recuperar antes de apertar o botão de áudio.
+
 Se a tarefa for formular uma resposta antes de ouvir o modelo, deixe a pergunta disponível. No A1.03, a aluna ouve Kim perguntar “Is she a teacher?”, responde como Ana e depois confere “No, she isn’t. She’s a cook.” Teste a primeira tentativa com a lacuna fechada. A tradução e a gravação da resposta devem aparecer no momento de conferência. Em atividades de escuta e repetição, o modelo pode vir primeiro.
 
 ### O que cada personagem consegue ver e fazer
@@ -47,6 +51,8 @@ Revise cada imagem na resolução original e no tamanho em que aparece na aula. 
 - Imagine a cena pelos olhos de quem lê. Em A2.11, os dois viajantes precisam ver o diagrama e alcançar o ponto indicado. Em B1.10, a turista deve conseguir ler o mapa. Se a aluna também precisa ver o conteúdo, enquadre de lado ou por cima do ombro. Se a personagem mostra o mapa a outra pessoa, deixe esse gesto claro.
 - Confira o contato dos pés com o chão, o apoio no assento, a direção do olhar e as barreiras físicas. Uma mão apontando para um objeto atrás de um vidro deve ficar do lado correto. Preserve a orientação de letras, setas e percursos ao ajustar a composição.
 - Planeje onde o contador e os botões ficarão sobre a arte. Em A2.09, o marcador “5/6” cobriu parte do rosto do rapaz na cena da bicicleta. Reserve uma área de fundo nesse canto ao compor a imagem. Abra o exercício no computador e no celular, antes e depois de selecionar uma resposta. Confira se os rostos, os gestos e as pistas necessárias continuam visíveis com os controles na tela.
+
+Compare a pista visual com a conclusão que a atividade permite. Em B2.04, as pegadas molhadas sustentam “Someone must have walked through here recently”. A resposta continua válida nos dois sentidos do percurso. Se a atividade exigir deduzir que alguém entrou, confira a direção dos pés e onde o rastro começa. Em fotos, mapas ou álbuns, identifique quem está olhando e quem está mostrando o objeto antes de decidir se a orientação está correta.
 
 ### A mesma imagem em várias aulas
 
@@ -75,6 +81,17 @@ Além de abrir o arquivo da aula, reproduza o ponto de entrada relatado. No Teac
 | Continuidade da aula                      | Confira se a professora consegue voltar à aula ou ao catálogo, abrir o próximo material e apresentar sem perder o contexto.                                                         |
 
 No teste de A2.04, abra “Are you doing anything on Saturday?” pelo material sugerido, com um clique simples. A professora deve conseguir voltar à aula correta com as anotações preservadas. Teste separadamente a abertura intencional de outra guia e o botão do Meet. Quando o comportamento depender do navegador ou do aplicativo instalado, registre separadamente o que o vídeo mostra, o que foi reproduzido e o que ainda exige teste no aparelho. Documente a correção de navegação no Teacher para que outras aulas usem o mesmo comportamento.
+
+## Como registrar o resultado da revisão
+
+Localize a mensagem original pelo material, exercício e ação. Use a legenda do grupo de revisão de materiais na mensagem que descreve o problema. Se uma captura só ilustra o relato, mantenha o status no texto que identifica a tarefa.
+
+- 🟡 **Pendente.** O relato está em análise, em correção ou aguardando publicação. Uma prévia aprovada continua nesta etapa.
+- 🟢 **Publicado.** A correção entrou em produção. Confira a versão e o exercício que a pessoa de fato usa. Uma imagem corrigida no Teacher pode ainda estar desatualizada no cartão do Student.
+- ⚫ **Validado.** Quem revisa repetiu o percurso na versão publicada e confirmou que funcionou. Por exemplo, para uma falha no primeiro clique, abrir a aula e tocar a fala uma vez antes de testar a repetição.
+- ⚪ **Para conversar em reunião.** A equipe precisa decidir como seguir. Um exemplo é discutir se vale variar uma missão de imersão que pode se repetir entre trilhas.
+
+Quando uma mensagem reúne duas falhas, acompanhe cada uma separadamente e mantenha a pendência enquanto faltar uma delas. Confira o resultado no próprio relato e preserve as reações das demais pessoas. Registre a aula, o teste que demonstrou a correção e o que ainda falta em um controle interno, sem copiar conversas para o guia.
 
 ## Revisão do dever na aula seguinte
 
