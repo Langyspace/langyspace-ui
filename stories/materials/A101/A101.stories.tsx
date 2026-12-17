@@ -233,8 +233,36 @@ export const DialogueGapsOnPhone: Story = {
         ),
       )
     }
-    const height = gaps[0]!.getBoundingClientRect().height
-    for (const gap of gaps) {
+    const translations = within(page).getAllByRole('button', {
+      name: /^Translation for /,
+    })
+    await expect(translations).toHaveLength(6)
+    const translation = translations[0]!
+    const firstGap = gaps[0]!
+    await expect(
+      firstGap.parentElement?.closest('button, [role="button"]'),
+    ).toBeNull()
+    await expect(translation).toHaveAttribute('aria-expanded', 'false')
+    translation.focus()
+    await userEvent.tab()
+    await expect(firstGap).toHaveFocus()
+    await userEvent.keyboard('{Enter}')
+    await expect(firstGap).toHaveAttribute('aria-expanded', 'true')
+    await expect(translation).toHaveAttribute('aria-expanded', 'false')
+
+    translation.focus()
+    await userEvent.keyboard(' ')
+    await expect(translation).toHaveAttribute('aria-expanded', 'true')
+    const translatedLine = page.ownerDocument.getElementById(
+      translation.getAttribute('aria-controls')!,
+    )
+    await waitFor(() => expect(translatedLine).toBeVisible())
+    await expect(firstGap).toHaveAttribute('aria-expanded', 'true')
+    await userEvent.click(translation)
+    await expect(translation).toHaveAttribute('aria-expanded', 'false')
+
+    const height = firstGap.getBoundingClientRect().height
+    for (const gap of Array.from(gaps).slice(1)) {
       gap.scrollIntoView({ block: 'nearest' })
       await userEvent.click(gap)
       await expect(gap).toHaveAttribute('aria-expanded', 'true')

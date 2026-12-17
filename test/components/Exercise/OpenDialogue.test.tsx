@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { fireEvent, render, screen } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { expect, it, vi } from 'vitest'
 import { LearningDialogue } from '../../../src/components/Exercise/LearningDialogue'
 import { MaterialPersonalDialogue } from '../../../stories/materials/shared/MaterialPersonalDialogue'
@@ -24,7 +25,8 @@ vi.mock('../../../stories/materials/shared/MaterialLearnerContext', () => ({
   useMaterialLearner: () => identities.learner,
 }))
 
-function OpenExample() {
+function OpenExample({ translate = false }: { translate?: boolean }) {
+  const [translatedIds, setTranslatedIds] = useState<string[]>([])
   const [gapValues, setGaps] = useState<Record<string, string>>({})
   return (
     <LearningDialogue
@@ -34,6 +36,7 @@ function OpenExample() {
           speaker: 'You',
           side: 'end',
           content: 'I’m from …',
+          translation: 'Eu sou de …',
           parts: [
             'I’m from ',
             { kind: 'open', id: 'country', label: 'Country' },
@@ -43,6 +46,8 @@ function OpenExample() {
         },
       ]}
       gapValues={gapValues}
+      translatedIds={translatedIds}
+      onTranslate={translate ? (id) => setTranslatedIds([id]) : undefined}
       onGapChange={(id, value) => setGaps((old) => ({ ...old, [id]: value }))}
     />
   )
@@ -66,6 +71,29 @@ it('accepts arbitrary personal answers and keeps fixed reveal gaps as a separate
   expect(screen.queryByRole('status')).toBeNull()
   expect(screen.queryByRole('audio')).toBeNull()
 })
+it('lets the learner type in a translated line and open its translation separately', async () => {
+  const user = userEvent.setup()
+  render(<OpenExample translate />)
+  const translation = screen.getByRole('button', {
+    name: 'Translation for You, line 1',
+  })
+  const input = screen.getByRole('textbox', { name: 'You: Country' })
+  expect(input.closest('button, [role="button"]')).toBeNull()
+  await user.tab()
+  expect(translation).toHaveFocus()
+  await user.tab()
+  expect(input).toHaveFocus()
+  await user.keyboard('Brazil and Japan{Enter}')
+  expect(input).toHaveValue('Brazil and Japan')
+  expect(translation).toHaveAttribute('aria-expanded', 'false')
+  await user.tab({ shift: true })
+  expect(translation).toHaveFocus()
+  await user.keyboard('{Enter}')
+  expect(translation).toHaveAttribute('aria-expanded', 'true')
+  expect(screen.getByText('Eu sou de …')).toBeVisible()
+  expect(input).toHaveValue('Brazil and Japan')
+})
+
 it('binds both participant identities, preserves independent gaps and clears answers on participant replacement', () => {
   const lines = conversation.someone as readonly MaterialPersonalDialogueTurn[]
   const view = render(<MaterialPersonalDialogue lines={lines} />)

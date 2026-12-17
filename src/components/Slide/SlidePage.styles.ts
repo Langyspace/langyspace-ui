@@ -1,8 +1,6 @@
 import {
   compactDialogue,
   compactQuestionPanels,
-  gapDialogue,
-  scrollableDialoguePanel,
 } from './CompactQuestionView.styles'
 import { styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
@@ -16,6 +14,10 @@ import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import type { SlidePageProps } from './SlidePage.types'
 
 const recipe = resolveSlideTheme
+const questionsDialogue =
+  "[data-question-view='questions'] > [data-reference-panel] > [data-learning-dialogue]"
+const gapDialogue =
+  '[data-slide-native-scroll] > [data-learning-dialogue]:only-child [data-dialogue-gap]'
 
 export const Root = styled.div.withConfig({
   componentId: 'lsui-sc-slide-page',
@@ -72,11 +74,20 @@ export const Root = styled.div.withConfig({
     [data-slide-fit] &:has([data-question-view] [data-inline-video]) {
       justify-content: center;
     }
-    [data-slide-fit] &:has(${compactDialogue}) {
+    [data-slide-fit]
+      &:has(${compactDialogue}, ${questionsDialogue}, ${gapDialogue}) {
       min-height: 0;
       justify-content: center;
-      [data-slide-body]:has(> ${gapDialogue}) > [data-slide-native-scroll] {
-        ${scrollableDialoguePanel}
+      [data-slide-body]:has(> ${gapDialogue}) > [data-slide-native-scroll],
+      [data-question-view]:has(
+          > [data-reference-panel] > [data-learning-dialogue]
+        )
+        > :is([data-reference-panel], [data-question-panel]) {
+        min-height: 0;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        padding: ${theme.spacing[1]};
       }
       [data-slide-columns] {
         min-height: 0;
@@ -268,7 +279,7 @@ export const Exercise = styled.div`
   min-width: 0;
 `
 
-/** On phones each dialogue panel scrolls independently below the fixed selector. */
+/** Dialogue and its comprehension stay together; neither column has an inner scrollbar. */
 export const Conversation = styled.div<{
   $alignment: 'start' | 'center' | 'stretch'
 }>`

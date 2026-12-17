@@ -103,12 +103,14 @@ Para o dever de imersão, mostre a missão que a aluna vai experimentar durante 
 - **Flashcards:** pelo menos 20 palavras ou expressões distintas e úteis; tradução, exemplo natural e mídia correspondente. Quando houver áudio de frente/verso, a frente toca a palavra e o verso o exemplo, não o mesmo arquivo de palavra nos dois lados. Não aumentar a quantidade com plurais, flexões ou exemplos quase iguais. A introdução de vocabulário da aula mantém seu mínimo próprio de 6 itens.
 - **Reuso:** procurar primeiro conjuntos temáticos de TI, países, frutas, roupas e outros já existentes. Reutilizar apenas quando significado, nível, imagem e áudio corresponderem. Não vincular um deck B2 como substituto de uma prática B1 removendo a trava de nível.
 - **Shadowing:** frases úteis para a situação, tradução e personagem com nome, retrato e sotaque real da gravação. Preservar a distribuição 70% americano / 30% outros sotaques do curso regular, por atividade; extras podem reutilizar gravações válidas sem forçar uma porcentagem artificial em cada aula.
-- **Quiz, quando pertinente:** praticar a gramática ensinada, variar lacunas/julgamentos/escolhas e narrar os enunciados relevantes. Explicação em português claro. Não oferecer a resposta pronta no enunciado nem fazer todas as questões com a mesma mecânica.
+- **Quiz, quando pertinente:** praticar a gramática ensinada, variar lacunas/julgamentos/escolhas e narrar os enunciados relevantes. [Teste as duas opções do quiz](content-planning-guidelines.md#feedback-de-gramática-com-duas-opções) com e sem som. No acerto, ligue a pista à regra. No erro, explique o que a escolha mudaria. No A1, traduza a pista e use um contraste curto. Confira o exemplo também nos quizzes livres da mesma regra e nas duas larguras de tela. Não oferecer a resposta pronta no enunciado nem fazer todas as questões com a mesma mecânica.
 - **Áudio à professora:** pedir uma produção útil sobre o tema; orientar duração e começos de fala. A tela de WhatsApp é uma orientação, não um envio ou uma terceira atividade salva no portal.
 
 Para deveres do portal, planejar os IDs e os destinos antes da entrega. Escrever `homeworkCopy` com três tarefas curtas em português; o encerramento usa uma única ação Copy homework, com dois links resolvidos desses IDs e a orientação de áudio para a teacher. Uma prévia funcionando localmente não significa atividade cadastrada. O [plano de ampliação dos conjuntos antigos](../epics/dev-first-day95/homework/expansion-plan20.md) registra separadamente o que ainda falta cumprir no mínimo de 20.
 
 ## 7. Reutilizar e conferir a mídia certa
+
+Nos quizzes com áudio, [teste a passagem de uma questão para a seguinte](content-planning-guidelines.md#narração-ao-avançar-no-quiz) pelo botão **Próxima**. Inclua A1.10 Q2 e A1.12 Q5 com rede lenta e falha transitória. Confira o que se ouve antes e depois da escolha, a reprodução manual e o cancelamento de falas atrasadas. Registre a escuta e os eventos separadamente.
 
 Quando uma arte mudar, [confira onde a cena e seus recortes são usados](content-planning-guidelines.md#a-mesma-imagem-em-várias-aulas). Compare a imagem no slide, nos flashcards vinculados e nos recortes vizinhos antes de aprovar a troca.
 
@@ -124,7 +126,7 @@ Cada áudio novo, substituído ou vinculado a outro conteúdo passa pela [triage
 
 ## 8. Revisar localmente e lançar uma entrega coerente
 
-Em atividades com áudio ou vídeo, [alterne entre a mídia e as perguntas](content-planning-guidelines.md#posição-das-abas-de-mídia-e-perguntas) em um celular alto e outro baixo. Confira se o dedo pode voltar ao mesmo botão sem procurar o seletor de novo. Nos [diálogos com perguntas ou lacunas](content-planning-guidelines.md#diálogos-com-perguntas-ou-lacunas-no-celular), revele as respostas e abra as traduções. Confira o tamanho das letras e o acesso à última fala.
+Em atividades com áudio ou vídeo, [alterne entre a mídia e as perguntas](content-planning-guidelines.md#posição-das-abas-de-mídia-e-perguntas) em um celular alto e outro baixo. Confira se o dedo pode voltar ao mesmo botão sem procurar o seletor de novo. Nos [diálogos com perguntas ou lacunas](content-planning-guidelines.md#diálogos-com-perguntas-ou-lacunas-no-celular), revele as respostas e abra as traduções. Confira o tamanho das letras e o acesso à última fala. Quando houver lacunas dentro da fala, use a mesma revisão para testar foco, toque e ações independentes da tradução e da resposta.
 
 Teste a abertura do material [a partir da aula agendada e do catálogo](content-planning-guidelines.md#teste-do-percurso-da-professora). Registre onde ele abriu, se a sessão foi mantida e como a professora voltou à aula. Ao corrigir um problema repetível, [atualize a regra e seu teste](content-planning-guidelines.md#como-manter-este-guia) na mesma entrega.
 
