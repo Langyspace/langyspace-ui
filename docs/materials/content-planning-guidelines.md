@@ -37,6 +37,8 @@ Para praticar parentesco e profissão no A1.03, a aluna pode primeiro identifica
 
 Ao variar uma conversa guiada, mantenha coerentes o diálogo, as lacunas, as perguntas de compreensão e as gravações. Uma pergunta factual precisa de uma pista verificável na cena ou na fala. Reserve a resposta pessoal para a etapa de uso livre.
 
+Se a tarefa for formular uma resposta antes de ouvir o modelo, deixe a pergunta disponível. No A1.03, a aluna ouve Kim perguntar “Is she a teacher?”, responde como Ana e depois confere “No, she isn’t. She’s a cook.” Teste a primeira tentativa com a lacuna fechada. A tradução e a gravação da resposta devem aparecer no momento de conferência. Em atividades de escuta e repetição, o modelo pode vir primeiro.
+
 ### O que cada personagem consegue ver e fazer
 
 Revise cada imagem na resolução original e no tamanho em que aparece na aula. Nas sequências, confira todos os quadros. Anote o número do quadro e a ação pretendida para localizar a imagem certa mesmo quando a ordem mudar.
@@ -44,6 +46,7 @@ Revise cada imagem na resolução original e no tamanho em que aparece na aula. 
 - Siga cada braço do ombro ao punho. Confira a posição do polegar em relação à palma e identifique quem segura ou aponta cada objeto. Verifique a mão junto ao queixo, como em A2.10, e a palma aberta em B2.07. Se as duas mãos estiverem ocupadas, a bolsa, o papel ou o telefone precisam de outro apoio visível.
 - Imagine a cena pelos olhos de quem lê. Em A2.11, os dois viajantes precisam ver o diagrama e alcançar o ponto indicado. Em B1.10, a turista deve conseguir ler o mapa. Se a aluna também precisa ver o conteúdo, enquadre de lado ou por cima do ombro. Se a personagem mostra o mapa a outra pessoa, deixe esse gesto claro.
 - Confira o contato dos pés com o chão, o apoio no assento, a direção do olhar e as barreiras físicas. Uma mão apontando para um objeto atrás de um vidro deve ficar do lado correto. Preserve a orientação de letras, setas e percursos ao ajustar a composição.
+- Planeje onde o contador e os botões ficarão sobre a arte. Em A2.09, o marcador “5/6” cobriu parte do rosto do rapaz na cena da bicicleta. Reserve uma área de fundo nesse canto ao compor a imagem. Abra o exercício no computador e no celular, antes e depois de selecionar uma resposta. Confira se os rostos, os gestos e as pistas necessárias continuam visíveis com os controles na tela.
 
 ### A mesma imagem em várias aulas
 
