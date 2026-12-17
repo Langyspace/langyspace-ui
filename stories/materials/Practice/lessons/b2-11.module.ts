@@ -4,7 +4,7 @@ import scene173_b2_11_2 from '../assets/native-scene173/4c9c3e23412de79d70196783
 import scene173_b2_11_3 from '../assets/native-scene173/db780c87f4c63cdff16d6906be9f68630e8f8dfe13e907becdca822f3b09b8cd.webp'
 import scene173_b2_11_4 from '../assets/native-scene173/bb7f403a6d83a7ad14e07e75a24015e1f5dbd56ee77bbd913d7b077ae124c1ae.webp'
 import scene173_b2_11_5 from '../assets/native-scene173/ac98fb8a2668fb558fba9769213265019e21cb212b587e30a63ace61ad1213c3.webp'
-import scene173_c1_06_0 from '../assets/native-scene173/57c4eb6e8fdc8eb1b7431f4cd5fb887dbccc45f2ec6237d4f3668c65c738c13f.webp'
+import scene173_c1_06_0 from '../assets/native-scene173/ac8cfdfecfeedfd625cc1017e9c499dc6b9a397aceb95b7bd612c4474b34d90d.webp'
 import scene173_c1_06_4 from '../assets/native-scene173/32861a478ea0806bc4cee4d36a1d62137c0c3293f7573a5009033a8262f6bc6a.webp'
 import scene173_c1_06_5 from '../assets/native-scene173/adaa278dfa9cd360187b2c9bd953556d7f363897c48ed1c39b2e0e3e3fda5b09.webp'
 import scene173_c1_07_1 from '../assets/native-scene173/3e51f43e0d17e407eb36e30e94a24e34660429674d229154562bad9ea1a44d20.webp'
@@ -277,7 +277,7 @@ const prepared: PreparedPractice = {
       scene173_c1_08_3,
     '/flashcards-transparent/course-practice/native-scene173/4c9c3e23412de79d70196783cbb9bb403db9512068ccfd265e4b2a78f6540b7d/image.webp':
       scene173_b2_11_2,
-    '/flashcards-transparent/course-practice/native-scene173/57c4eb6e8fdc8eb1b7431f4cd5fb887dbccc45f2ec6237d4f3668c65c738c13f/image.webp':
+    '/flashcards-transparent/course-practice/native-scene173/ac8cfdfecfeedfd625cc1017e9c499dc6b9a397aceb95b7bd612c4474b34d90d/image.webp':
       scene173_c1_06_0,
     '/flashcards-transparent/course-practice/native-scene173/5f0a6eea7095e90444bec7d32d025b0c436a3397dc53fb88aab679ba4ba4d840/image.webp':
       scene173_b2_11_0,
