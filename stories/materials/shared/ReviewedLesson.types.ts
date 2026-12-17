@@ -15,6 +15,8 @@ export interface ReviewedTurn {
   /** Exact original recording text when display punctuation differs. */
   audioText?: string
   translation?: string
+  /** Optional translation that preserves the unanswered gap. */
+  unrevealedTranslation?: string
   parts?: readonly (string | { id: string; answer: string })[]
   cue?: string
   hint?: string
@@ -100,6 +102,8 @@ export type ReviewedPage = PageBase &
         kind: 'dialogue'
         lines: readonly ReviewedTurn[]
         questions?: readonly ReviewedPrompt[]
+        /** Gap turns reveal their model audio and translation after an oral attempt. */
+        supportAfterGaps?: boolean
       }
     | {
         kind: 'listening'
@@ -206,6 +210,7 @@ export interface ReviewedDialogueProps {
   lines: readonly ReviewedTurn[]
   speech: ReviewedSpeech
   guidance?: boolean
+  supportAfterGaps?: boolean
 }
 export interface ReviewedPageContentProps {
   sharedVideo?: { title: string; imageUrl: string; onOpen: () => void }
