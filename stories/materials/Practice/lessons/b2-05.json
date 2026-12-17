@@ -8,7 +8,7 @@
     "questions": [
       {
         "id": "course-b2-05-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "We needn’t have ___ twice.",
         "options": [
           {
             "id": "a",
@@ -22,142 +22,137 @@
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio."
+            "title": "Acertou!",
+            "message": "Needn’t have pede o particípio paid."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Quando a ação aconteceu e foi desnecessária, usamos needn’t have mais o particípio."
+            "message": "Needn’t have pede o particípio paid."
           }
-        },
-        "context": "We needn’t have ___ twice"
+        }
       },
       {
         "id": "course-b2-05-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "We didn’t need to ___ in advance.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "booked"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "book"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de didn’t need to, usamos o verbo básico book."
+            "title": "Acertou!",
+            "message": "Didn’t need to pede o verbo base."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de didn’t need to, usamos o verbo básico book."
+            "message": "Didn’t need to pede o verbo base."
           }
-        },
-        "context": "We didn’t need to booked in advance"
+        }
       },
       {
         "id": "course-b2-05-q03",
-        "prompt": "Which sentence sticks to the known facts?",
+        "prompt": "We ___ a deposit, so we paid nothing.",
         "options": [
           {
-            "id": "b",
-            "text": "My colleague didn’t need to pay a deposit."
+            "id": "a",
+            "text": "didn’t need to pay"
           },
           {
-            "id": "a",
-            "text": "My colleague needn’t have paid a deposit."
+            "id": "b",
+            "text": "needn’t have paid"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Didn’t need to informa que o pagamento era opcional."
+            "title": "Acertou!",
+            "message": "Paid nothing exclui needn’t have paid, que pressupõe que houve pagamento."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Didn’t need to informa que o pagamento era opcional."
+            "message": "Paid nothing exclui needn’t have paid, que pressupõe que houve pagamento."
           }
-        },
-        "context": "There was no deposit requirement. You don’t know whether your colleague paid one anyway."
+        }
       },
       {
         "id": "course-b2-05-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "I needn’t have ___ breakfast.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "bought"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "buy"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Com needn’t have, use o particípio bought."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Com needn’t have, use o particípio bought."
+          }
+        }
+      },
+      {
+        "id": "course-b2-05-q05",
+        "prompt": "We ___ pay in advance, but we did.",
+        "options": [
+          {
+            "id": "a",
+            "text": "needn’t have"
+          },
+          {
+            "id": "b",
+            "text": "didn’t need to"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de needn’t have, use o particípio bought, não buy."
+            "title": "Acertou!",
+            "message": "Didn’t need to pay permite que o pagamento tenha ocorrido. Aqui, but we did confirma."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de needn’t have, use o particípio bought, não buy."
+            "message": "Didn’t need to pay permite que o pagamento tenha ocorrido. Aqui, but we did confirma."
           }
-        },
-        "context": "I needn’t have ___ breakfast"
-      },
-      {
-        "id": "course-b2-05-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Didn’t need to indica ausência de obrigação, sem afirmar se a ação aconteceu."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Didn’t need to indica ausência de obrigação, sem afirmar se a ação aconteceu."
-          }
-        },
-        "context": "We didn’t need to pay in advance, but we chose to"
+        }
       },
       {
         "id": "course-b2-05-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Did she ___ to pay twice?",
         "options": [
           {
-            "id": "b",
-            "text": "She didn’t needed to pay twice"
+            "id": "a",
+            "text": "needed"
           },
           {
-            "id": "a",
-            "text": "She didn’t need to pay twice"
+            "id": "b",
+            "text": "need"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de didn’t, use need na forma básica: didn’t need to pay."
+            "title": "Acertou!",
+            "message": "Na pergunta com did, use need sem ed."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de didn’t, use need na forma básica: didn’t need to pay."
+            "message": "Na pergunta com did, use need sem ed."
           }
         }
       }

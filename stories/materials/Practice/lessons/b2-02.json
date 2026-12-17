@@ -8,85 +8,82 @@
     "questions": [
       {
         "id": "course-b2-02-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I’ll have ___ by Friday.",
         "options": [
           {
             "id": "a",
-            "text": "finished"
-          },
-          {
-            "id": "b",
             "text": "finish"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para indicar algo concluído até um momento futuro, usamos will have mais o particípio."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Para indicar algo concluído até um momento futuro, usamos will have mais o particípio."
-          }
-        },
-        "context": "I’ll have ___ by Friday"
-      },
-      {
-        "id": "course-b2-02-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "finished"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Uma ação em andamento no futuro usa will be + verbo com -ing."
+            "title": "Acertou!",
+            "message": "Depois de will have, use finished."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Uma ação em andamento no futuro usa will be + verbo com -ing."
+            "message": "Depois de will have, use finished."
           }
-        },
-        "context": "At ten, I’ll be hand over the packs"
+        }
       },
       {
-        "id": "course-b2-02-q03",
-        "prompt": "Which update matches the schedule?",
+        "id": "course-b2-02-q02",
+        "prompt": "At ten I’ll be ___ over the packs.",
         "options": [
           {
             "id": "a",
-            "text": "At noon, we’ll still be printing the packs."
+            "text": "handing"
           },
           {
             "id": "b",
-            "text": "By noon, we’ll have printed the packs."
+            "text": "hand"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Will still be printing situa a impressão em andamento ao meio-dia."
+            "title": "Acertou!",
+            "message": "Will be handing mostra a entrega em andamento."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Will still be printing situa a impressão em andamento ao meio-dia."
+            "message": "Will be handing mostra a entrega em andamento."
           }
-        },
-        "context": "Printing runs from eleven until two. The client has asked what to expect at noon."
+        }
+      },
+      {
+        "id": "course-b2-02-q03",
+        "prompt": "At noon we’ll still ___ printing the packs.",
+        "options": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "be"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Still be printing indica que a impressão continuará ao meio-dia."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Still be printing indica que a impressão continuará ao meio-dia."
+          }
+        }
       },
       {
         "id": "course-b2-02-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "Will ___ checked everything by then?",
         "options": [
           {
             "id": "a",
@@ -100,64 +97,62 @@
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta, will vem antes do sujeito e have fica depois dele."
+            "title": "Acertou!",
+            "message": "Na pergunta, use will + sujeito + have."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta, will vem antes do sujeito e have fica depois dele."
+            "message": "Na pergunta, use will + sujeito + have."
           }
-        },
-        "context": "Will ___ checked everything by then?"
+        }
       },
       {
         "id": "course-b2-02-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "We’ll finish on time provided the brief ___ unchanged.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "remains"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "remaining"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Provided introduz uma condição com sujeito e verbo."
+            "title": "Acertou!",
+            "message": "A condição precisa de um verbo conjugado. The brief pede remains."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Provided introduz uma condição com sujeito e verbo."
+            "message": "A condição precisa de um verbo conjugado. The brief pede remains."
           }
-        },
-        "context": "We’ll finish provided the brief stays the same"
+        }
       },
       {
         "id": "course-b2-02-q06",
-        "prompt": "Choose the correct sentence",
+        "prompt": "We’ll be ready as long as the client ___ it.",
         "options": [
           {
-            "id": "b",
-            "text": "We’ll be ready as long as the client approves it"
+            "id": "a",
+            "text": "approves"
           },
           {
-            "id": "a",
-            "text": "We’ll be ready as long as the client approve it"
+            "id": "b",
+            "text": "approving"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "The client é singular: no presente simples, use approves."
+            "title": "Acertou!",
+            "message": "A condição com as long as precisa de verbo conjugado. Use approves."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "The client é singular: no presente simples, use approves."
+            "message": "A condição com as long as precisa de verbo conjugado. Use approves."
           }
         }
       }

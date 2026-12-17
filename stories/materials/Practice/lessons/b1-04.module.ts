@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/6a59e84aec3c5b96f8a8ad65e57fb7ada39d292a331f8c631d47a00d4907b73f.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/4b1da5426113ac6cdc9949d282190ddece231436c06722013775269cbe4538c0.mp3'
-import quiz01Prompt from '../assets/quiz-audio/2581e2443ffc0e4867d0971ce3ae58d40f0ffcba8c750d779706db9a8867b38c.mp3'
-import quiz04Prompt from '../assets/quiz-audio/b5b642a5e1038c6dc4dcfe0563dd5c145b92ee71a5463a11c94c9b14c87c35f4.mp3'
-import quiz92_course_b1_04_q05 from '../assets/quiz-audio/7687ae2f02e92ca116c04e52feca93f4156b8f398f62a7e54c5b5347bc9ebafe.mp3'
-import quiz92_course_b1_04_q02 from '../assets/quiz-audio/9d5927fa4948ca6cbd79e9c7e63646d31c13817eb61d24321034bfdb097efda1.mp3'
-import quizNarration1 from '../assets/quiz-audio/a3f34b14233e2b2625702d7820c07ea68f6076a67e9bf96d0856d461e0596351.mp3'
-import quizNarration2 from '../assets/quiz-audio/d66b32af76d0a473a575bab9fe61e33c20fc281dd8e7a1cee8601cd2ee763f9e.mp3'
-import quizNarration3 from '../assets/quiz-audio/d9729726fee1431ff7779962d6f4aff51d8b25cc9b2413bd28381ba022dae794.mp3'
-import quizNarration5 from '../assets/quiz-audio/b793d998886f3f63bb417f8cb782d3b96faac45b8e6e2d2c4cf28664ec83b05a.mp3'
-import quizNarration6 from '../assets/quiz-audio/074851f0888bf3481a22b30f3985a54b54087a32d1ad1b506beafa1fdd3ea0b6.mp3'
-import quizNarration7 from '../assets/quiz-audio/b9842cc84bbc78311eb944b3e8d456478f998f43fb0e30e703e7cd84a88785c1.mp3'
+import grammarAudio1 from '../assets/quiz-audio/591d71aaaa9556a37735a19f4d5b33f823022dd8939a6f5675d23c2682775106.mp3'
+import grammarAudio2 from '../assets/quiz-audio/ab98e8db9441a03c2d8d128ac19ed266b9f80f331020b45cfe697dee2fa5eb79.mp3'
+import grammarAudio3 from '../assets/quiz-audio/95aebb305c0bfb30fca47d6e2b749c5c6a5a5bde4b52600f5ce3d93024c59a53.mp3'
+import grammarAudio4 from '../assets/quiz-audio/1bb4f23265d311c658b63a4913fb204ac26b8ac9c8e6c0bcb47511ed3ae59f52.mp3'
+import grammarAudio5 from '../assets/quiz-audio/b9f698fc432212db1fb64454dafd500bf8b0a0ab42c0fc394292d94f2d161cfe.mp3'
+import grammarAudio6 from '../assets/quiz-audio/2c89935eda62cc12402a7ae60952889ae5048f8d416a6834073a2cfcbd8ba340.mp3'
+import grammarAudio7 from '../assets/quiz-audio/f1182c8e88d2ea1144c051fad8dd614448cda42f7c783fe4cc6ba1b776478ca4.mp3'
+import grammarAudio8 from '../assets/quiz-audio/8efe1bce406949bf60e6a061de40351cd963c3390d63fe47904833dcc40a9475.mp3'
+import grammarAudio9 from '../assets/quiz-audio/ee5a9a3fc40450bd770dc98eccb7544bfec022134dbce24ee2262f5643c2611e.mp3'
+import grammarAudio10 from '../assets/quiz-audio/b881c5df1e3defaefb4d52ec4ca7b8b15ec083b96d0b2e268d0f19a3f3eab56e.mp3'
+import grammarAudio11 from '../assets/quiz-audio/390836f8f2a9b04044c4c9ca1fef90ce53c008ede8ed0b77f01d0a013749f909.mp3'
+import grammarAudio12 from '../assets/quiz-audio/075f288f68a25aaf6c1fcf830a79903dfc4a2810d8d64df682e3562379fc041a.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-04.json'
 import asset0 from '../../Course/assets/audio/B104-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-04-q01.prompt',
-      text: 'Complete the sentence. It ___ be Kim’s bag',
-      src: quiz01Prompt,
+      text: 'It ___ be Kim’s bag.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b1-04-q01.completion',
-      text: 'It must be Kim’s bag',
-      src: quizNarration1,
+      text: 'It must be Kim’s bag.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b1-04-q02.prompt',
-      text: 'Is this sentence correct? The pass might belong to Leo',
-      src: quiz92_course_b1_04_q02,
+      text: 'This pass might ___ to Leo.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b1-04-q02.completion',
-      text: 'The pass might belong to Leo',
-      src: quizNarration2,
+      text: 'This pass might belong to Leo.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b1-04-q03.prompt',
-      text: 'Choose the correct sentence. Option one: It can’t be the bag she described. Option two: It can’t is the bag she described.',
-      src: quizEditorial20261129_03,
+      text: 'It can’t ___ the right bag.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b1-04-q03.completion',
-      text: 'It can’t be the bag she described',
-      src: quizNarration3,
+      text: 'It can’t be the right bag.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b1-04-q04.prompt',
-      text: 'Complete the sentence. Could this ___ your charger?',
-      src: quiz04Prompt,
+      text: 'Could this ___ your charger?',
+      src: grammarAudio7,
     },
     {
       id: 'course-b1-04-q04.completion',
       text: 'Could this be your charger?',
-      src: quizNarration5,
+      src: grammarAudio8,
     },
     {
       id: 'course-b1-04-q05.prompt',
-      text: 'Is this sentence correct? The phone must needs charging',
-      src: quiz92_course_b1_04_q05,
+      text: 'The phone must ___ charging.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b1-04-q05.completion',
-      text: 'The phone must need charging',
-      src: quizNarration6,
+      text: 'The phone must need charging.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b1-04-q06.prompt',
-      text: 'How do you suggest a possibility without claiming strong evidence. You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned. Option one: The owner might be travelling. Option two: The owner must be travelling.',
-      src: quizEditorial20261129_06,
+      text: 'That ___ be my bag because I left mine at home.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b1-04-q06.completion',
-      text: 'The owner might be travelling',
-      src: quizNarration7,
+      text: 'That can’t be my bag because I left mine at home.',
+      src: grammarAudio12,
     },
     {
       id: 'b1-04.shadowing.01',

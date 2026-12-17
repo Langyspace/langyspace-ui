@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a2-02-quiz",
+    "questions": [
+      {
+        "id": "course-a2-02-q01",
+        "prompt": "We ___ to the beach last Saturday.",
+        "options": [
+          {
+            "id": "a",
+            "text": "went"
+          },
+          {
+            "id": "b",
+            "text": "go"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Last Saturday situa a ação no passado. Go vira went."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Last Saturday situa a ação no passado. Go vira went."
+          }
+        }
+      },
+      {
+        "id": "course-a2-02-q02",
+        "prompt": "What did you ___ there?",
+        "options": [
+          {
+            "id": "a",
+            "text": "did"
+          },
+          {
+            "id": "b",
+            "text": "do"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O primeiro did já marca o passado. Use do."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O primeiro did já marca o passado. Use do."
+          }
+        }
+      },
+      {
+        "id": "course-a2-02-q03",
+        "prompt": "The waves ___ huge.",
+        "options": [
+          {
+            "id": "a",
+            "text": "were"
+          },
+          {
+            "id": "b",
+            "text": "was"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Waves é plural. Use were."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Waves é plural. Use were."
+          }
+        }
+      },
+      {
+        "id": "course-a2-02-q04",
+        "prompt": "I didn’t ___ in the sea.",
+        "options": [
+          {
+            "id": "a",
+            "text": "swim"
+          },
+          {
+            "id": "b",
+            "text": "swam"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de didn’t, use swim."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de didn’t, use swim."
+          }
+        }
+      },
+      {
+        "id": "course-a2-02-q05",
+        "prompt": "My friends ___ volleyball yesterday.",
+        "options": [
+          {
+            "id": "a",
+            "text": "play"
+          },
+          {
+            "id": "b",
+            "text": "played"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Play é regular. No passado, acrescente ed."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Play é regular. No passado, acrescente ed."
+          }
+        }
+      },
+      {
+        "id": "course-a2-02-q06",
+        "prompt": "How ___ your weekend?",
+        "options": [
+          {
+            "id": "a",
+            "text": "were"
+          },
+          {
+            "id": "b",
+            "text": "was"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Weekend é singular. Pergunte com was."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Weekend é singular. Pergunte com was."
+          }
+        }
+      }
+    ]
+  }
+}

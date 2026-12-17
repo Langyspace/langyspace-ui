@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-06-quiz",
+    "questions": [
+      {
+        "id": "course-a1-06-q01",
+        "prompt": "I ___ a cat.",
+        "options": [
+          {
+            "id": "a",
+            "text": "has"
+          },
+          {
+            "id": "b",
+            "text": "have"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para falar do que você tem, diga I have."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para falar do que você tem, diga I have."
+          }
+        }
+      },
+      {
+        "id": "course-a1-06-q02",
+        "prompt": "My dog ___ a red bed.",
+        "options": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "has"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "My dog equivale a it. Use has."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "My dog equivale a it. Use has."
+          }
+        }
+      },
+      {
+        "id": "course-a1-06-q03",
+        "prompt": "We ___ two bedrooms.",
+        "options": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "has"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Com we, use have."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Com we, use have."
+          }
+        }
+      },
+      {
+        "id": "course-a1-06-q04",
+        "prompt": "Does your flat ___ a balcony?",
+        "options": [
+          {
+            "id": "a",
+            "text": "has"
+          },
+          {
+            "id": "b",
+            "text": "have"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de does, use have."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de does, use have."
+          }
+        }
+      },
+      {
+        "id": "course-a1-06-q05",
+        "prompt": "My cat doesn’t ___ a bed.",
+        "options": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "has"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Doesn’t pede a forma base have."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Doesn’t pede a forma base have."
+          }
+        }
+      },
+      {
+        "id": "course-a1-06-q06",
+        "prompt": "The cats in my house ___ long tails.",
+        "options": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "has"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O sujeito é cats, no plural. House não muda o verbo."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O sujeito é cats, no plural. House não muda o verbo."
+          }
+        }
+      }
+    ]
+  }
+}

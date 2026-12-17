@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-02-quiz",
+    "questions": [
+      {
+        "id": "course-a1-02-q01",
+        "prompt": "What’s ___ first name?",
+        "options": [
+          {
+            "id": "a",
+            "text": "you"
+          },
+          {
+            "id": "b",
+            "text": "your"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Antes de first name, use your."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Antes de first name, use your."
+          }
+        }
+      },
+      {
+        "id": "course-a1-02-q02",
+        "prompt": "This is ___ phone number.",
+        "options": [
+          {
+            "id": "a",
+            "text": "my"
+          },
+          {
+            "id": "b",
+            "text": "I"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "My vem antes de phone number. I é sujeito."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "My vem antes de phone number. I é sujeito."
+          }
+        }
+      },
+      {
+        "id": "course-a1-02-q03",
+        "prompt": "How do ___ spell your name?",
+        "options": [
+          {
+            "id": "a",
+            "text": "you"
+          },
+          {
+            "id": "b",
+            "text": "your"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Quem faz a ação é you. Your fica antes de name."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Quem faz a ação é you. Your fica antes de name."
+          }
+        }
+      },
+      {
+        "id": "course-a1-02-q04",
+        "prompt": "Is ___ last name Silva?",
+        "options": [
+          {
+            "id": "a",
+            "text": "you"
+          },
+          {
+            "id": "b",
+            "text": "your"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O sobrenome é seu. Use your last name."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O sobrenome é seu. Use your last name."
+          }
+        }
+      },
+      {
+        "id": "course-a1-02-q05",
+        "prompt": "I spell ___ name with a Y.",
+        "options": [
+          {
+            "id": "a",
+            "text": "my"
+          },
+          {
+            "id": "b",
+            "text": "I"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O nome vem depois da lacuna. Use my."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O nome vem depois da lacuna. Use my."
+          }
+        }
+      },
+      {
+        "id": "course-a1-02-q06",
+        "prompt": "What ___ your last name?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Last name é singular. Pergunte com is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Last name é singular. Pergunte com is."
+          }
+        }
+      }
+    ]
+  }
+}

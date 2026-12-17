@@ -1,15 +1,15 @@
-import quizEditorial20261129_03 from '../assets/quiz-audio/edfffb40a6c9dd069452e605104f36346c017bc5c38621a017d8cd508617831d.mp3'
-import quizEditorial20261129_06 from '../assets/quiz-audio/a7d373033ab8c0a84e479a2988a9d77378d64ed686c943f6222de56c0193055d.mp3'
-import quiz01Prompt from '../assets/quiz-audio/93dfcfaab74071b2eeb7fa2fbc92d3d55bc6220d4f34e1e58e8f8021bd5b5de7.mp3'
-import quiz03Completion from '../assets/quiz-audio/d23da48e912cff816b461089a01dc028d8cacabfb10a642e000b645438a3b812.mp3'
-import quiz04Prompt from '../assets/quiz-audio/ce9c94329fffcd16e767a2078dacc0b5e9783942a7b09e838854829de947901d.mp3'
-import quiz92_course_b2_05_q05 from '../assets/quiz-audio/90bb4ca1b5de672e00f954de6054fc625c428cc99961b1152d0e839348e1c6fa.mp3'
-import quiz92_course_b2_05_q02 from '../assets/quiz-audio/8818f64d481c030b1e8f7b5a61f3d246d5003d7b1bc9bce4b6abed88e676730f.mp3'
-import quizNarration1 from '../assets/quiz-audio/bcad9ca2352548e9c4b4e0fa4c42404b4abfc16dd1ec1873dd80698e5a09e20b.mp3'
-import quizNarration2 from '../assets/quiz-audio/b6ab0d208bb97144b94b71fcac3485b7ed383423530ad49c428c753d18b8989f.mp3'
-import quizNarration5 from '../assets/quiz-audio/6fc1f545721cd4b2224543104a5dbb11d2b355733c1ec018cacd458aea402704.mp3'
-import quizNarration6 from '../assets/quiz-audio/2e99a254ae70e1cd95fbadb320c6939c2afa385af2a536f05e1c763c46a2631a.mp3'
-import quizNarration7 from '../assets/quiz-audio/bf52685822ed07b13358b5c20db56c1c923477bb26e53a3748e84fc07faa51e9.mp3'
+import grammarAudio1 from '../assets/quiz-audio/62ea29204182fc91067667e06fea23e7640768c755d79e1dcab6c18a3e99b38e.mp3'
+import grammarAudio2 from '../assets/quiz-audio/13ccf7fec10782ce2f72fd06c049d82745760bdbe80e0e95f30153316e150725.mp3'
+import grammarAudio3 from '../assets/quiz-audio/23cad919967017a626a2ddac6c6280c23ebe6d7c6d52543e2e5911c8c2e6e507.mp3'
+import grammarAudio4 from '../assets/quiz-audio/2af31673d67685bd25ea435dde3787bfd74a573890b197dfa750964a036b9625.mp3'
+import grammarAudio5 from '../assets/quiz-audio/39379528e030ea149a646b8f8d36d1e4515a8b2bf2fb002b57428cf72511a6f4.mp3'
+import grammarAudio6 from '../assets/quiz-audio/5bb50339c744943abe73e640be7c9d96f58aed67e08de3c6bcb3a3db6ab568ae.mp3'
+import grammarAudio7 from '../assets/quiz-audio/c2115be22ff6ae6564486fe11b2f60098b0887f2ba05d95dcbeaa5dd97b9a4c0.mp3'
+import grammarAudio8 from '../assets/quiz-audio/39e3b53adb71e8887b4e82a12ff38e4022a854f2c7f4609100941a1e023a2d74.mp3'
+import grammarAudio9 from '../assets/quiz-audio/e0986626980e3b691782c2b6b6923713edee04a186c78233fbf6522c801cb6aa.mp3'
+import grammarAudio10 from '../assets/quiz-audio/bda07d4c1bfbe4d9cf2b7aa02d982679bfcee687e97e9249ec1d8f184a0359c8.mp3'
+import grammarAudio11 from '../assets/quiz-audio/d5cbf57ccf3b6d22e5711bf186e6daf825cb5f97983b1af7762ab33306ac7e96.mp3'
+import grammarAudio12 from '../assets/quiz-audio/309e2dc0069699846d54c98f35dfb8a87858ef610bbe95a9f7e8bfe0f9af737d.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b2-05.json'
 import asset0 from '../../Course/assets/audio/B205-D81.1.mp3'
@@ -31,63 +31,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-05-q01.prompt',
-      text: 'Complete the sentence. We needn’t have ___ twice',
-      src: quiz01Prompt,
+      text: 'We needn’t have ___ twice.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b2-05-q01.completion',
-      text: 'We needn’t have paid twice',
-      src: quizNarration1,
+      text: 'We needn’t have paid twice.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b2-05-q02.prompt',
-      text: 'Is this sentence correct? We didn’t need to booked in advance',
-      src: quiz92_course_b2_05_q02,
+      text: 'We didn’t need to ___ in advance.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b2-05-q02.completion',
-      text: 'We didn’t need to book in advance',
-      src: quizNarration2,
+      text: 'We didn’t need to book in advance.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b2-05-q03.prompt',
-      text: 'Which sentence sticks to the known facts. There was no deposit requirement. You don’t know whether your colleague paid one anyway. Option one: My colleague didn’t need to pay a deposit. Option two: My colleague needn’t have paid a deposit.',
-      src: quizEditorial20261129_03,
+      text: 'We ___ a deposit, so we paid nothing.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b2-05-q03.completion',
-      text: 'My colleague didn’t need to pay a deposit.',
-      src: quiz03Completion,
+      text: 'We didn’t need to pay a deposit, so we paid nothing.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b2-05-q04.prompt',
-      text: 'Complete the sentence. I needn’t have ___ breakfast',
-      src: quiz04Prompt,
+      text: 'I needn’t have ___ breakfast.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b2-05-q04.completion',
-      text: 'I needn’t have bought breakfast',
-      src: quizNarration5,
+      text: 'I needn’t have bought breakfast.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b2-05-q05.prompt',
-      text: 'Is this sentence correct? We didn’t need to pay in advance, but we chose to',
-      src: quiz92_course_b2_05_q05,
+      text: 'We ___ pay in advance, but we did.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b2-05-q05.completion',
-      text: 'We didn’t need to pay in advance, but we chose to',
-      src: quizNarration6,
+      text: 'We didn’t need to pay in advance, but we did.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b2-05-q06.prompt',
-      text: 'Choose the correct sentence. Option one: She didn’t needed to pay twice. Option two: She didn’t need to pay twice.',
-      src: quizEditorial20261129_06,
+      text: 'Did she ___ to pay twice?',
+      src: grammarAudio11,
     },
     {
       id: 'course-b2-05-q06.completion',
-      text: 'She didn’t need to pay twice',
-      src: quizNarration7,
+      text: 'Did she need to pay twice?',
+      src: grammarAudio12,
     },
     {
       id: 'b2-05.shadowing.01',

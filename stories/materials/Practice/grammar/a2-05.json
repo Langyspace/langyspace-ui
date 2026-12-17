@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a2-05-quiz",
+    "questions": [
+      {
+        "id": "course-a2-05-q01",
+        "prompt": "I’ll ___ that bag for you.",
+        "options": [
+          {
+            "id": "a",
+            "text": "carrying"
+          },
+          {
+            "id": "b",
+            "text": "carry"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Uma oferta com I’ll pede carry na forma base."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Uma oferta com I’ll pede carry na forma base."
+          }
+        }
+      },
+      {
+        "id": "course-a2-05-q02",
+        "prompt": "We’re going to ___ a van tomorrow.",
+        "options": [
+          {
+            "id": "a",
+            "text": "rent"
+          },
+          {
+            "id": "b",
+            "text": "renting"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para o plano, use going to rent."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para o plano, use going to rent."
+          }
+        }
+      },
+      {
+        "id": "course-a2-05-q03",
+        "prompt": "Will you ___ the door for me?",
+        "options": [
+          {
+            "id": "a",
+            "text": "to hold"
+          },
+          {
+            "id": "b",
+            "text": "hold"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "No pedido com will, use hold sem to."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "No pedido com will, use hold sem to."
+          }
+        }
+      },
+      {
+        "id": "course-a2-05-q04",
+        "prompt": "She ___ going to help us move.",
+        "options": [
+          {
+            "id": "a",
+            "text": "does"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Going to pede uma forma de be. Com she, use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Going to pede uma forma de be. Com she, use is."
+          }
+        }
+      },
+      {
+        "id": "course-a2-05-q05",
+        "prompt": "I won’t ___ you wait.",
+        "options": [
+          {
+            "id": "a",
+            "text": "make"
+          },
+          {
+            "id": "b",
+            "text": "making"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Won’t recebe o verbo na forma base."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Won’t recebe o verbo na forma base."
+          }
+        }
+      },
+      {
+        "id": "course-a2-05-q06",
+        "prompt": "Who’s going to ___ the boxes upstairs?",
+        "options": [
+          {
+            "id": "a",
+            "text": "take"
+          },
+          {
+            "id": "b",
+            "text": "takes"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Mesmo numa pergunta com who, going to pede take."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Mesmo numa pergunta com who, going to pede take."
+          }
+        }
+      }
+    ]
+  }
+}

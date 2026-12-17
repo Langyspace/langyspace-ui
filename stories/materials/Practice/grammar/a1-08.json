@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-08-quiz",
+    "questions": [
+      {
+        "id": "course-a1-08-q01",
+        "prompt": "Can I ___ a towel, please?",
+        "options": [
+          {
+            "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
+            "text": "to have"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Can I vem antes de have sem to."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Can I vem antes de have sem to."
+          }
+        }
+      },
+      {
+        "id": "course-a1-08-q02",
+        "prompt": "Can you ___ me, please?",
+        "options": [
+          {
+            "id": "a",
+            "text": "help"
+          },
+          {
+            "id": "b",
+            "text": "helping"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de can you, use help."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de can you, use help."
+          }
+        }
+      },
+      {
+        "id": "course-a1-08-q03",
+        "prompt": "I can’t ___ the door.",
+        "options": [
+          {
+            "id": "a",
+            "text": "to open"
+          },
+          {
+            "id": "b",
+            "text": "open"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na negativa com can’t, o verbo continua sem to."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na negativa com can’t, o verbo continua sem to."
+          }
+        }
+      },
+      {
+        "id": "course-a1-08-q04",
+        "prompt": "Can we ___ in now?",
+        "options": [
+          {
+            "id": "a",
+            "text": "checking"
+          },
+          {
+            "id": "b",
+            "text": "check"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para pedir para fazer o check-in, use can we check in."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para pedir para fazer o check-in, use can we check in."
+          }
+        }
+      },
+      {
+        "id": "course-a1-08-q05",
+        "prompt": "My key ___ work.",
+        "options": [
+          {
+            "id": "a",
+            "text": "doesn’t"
+          },
+          {
+            "id": "b",
+            "text": "don’t"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "My key equivale a it. Use doesn’t."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "My key equivale a it. Use doesn’t."
+          }
+        }
+      },
+      {
+        "id": "course-a1-08-q06",
+        "prompt": "Can someone ___ my bag upstairs?",
+        "options": [
+          {
+            "id": "a",
+            "text": "takes"
+          },
+          {
+            "id": "b",
+            "text": "take"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Mesmo com someone, can pede take sem s."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Mesmo com someone, can pede take sem s."
+          }
+        }
+      }
+    ]
+  }
+}

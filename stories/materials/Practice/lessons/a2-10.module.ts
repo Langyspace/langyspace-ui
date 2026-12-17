@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/05834b204bc3f8ca09eaab66e5d877b44bfc61966aa911445faa6ec889e370d3.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/85a124eb9f3735137f790925157ed465fe74934e99b58926ce7cdd1ec00fb50c.mp3'
-import quiz01Prompt from '../assets/quiz-audio/0573fc3a9008b0df30314f3f8bf1136eada1b78b502af53f2ee734118948cca0.mp3'
-import quiz04Prompt from '../assets/quiz-audio/872f9b5b3a0849183db858e9d2b57f5ef73d7a5373c4c2742f81da6eb27b31b9.mp3'
-import quiz92_course_a2_10_q05 from '../assets/quiz-audio/00e9c70412b4e67933d409a8183c15e792e62105cb07abdb15d4f8528839570f.mp3'
-import quiz92_course_a2_10_q02 from '../assets/quiz-audio/6a3e7f04d09035151f1c7502c780c1fc42950cb46c30ed24065a2abd0aa15810.mp3'
-import quizNarration1 from '../assets/quiz-audio/834c226572f0a12eb7518243ab2bda176f3143128fc3f85cf2a9ca7dc05695b0.mp3'
-import quizNarration2 from '../assets/quiz-audio/8753b8644ce1ba263447fd0bfddec427e9965a6201c84b44a80c2b1392e21ebd.mp3'
-import quizNarration3 from '../assets/quiz-audio/4fed516ad12617dee90ce1d45a3f44167306614d559da7ce77937f1d68fbbfbf.mp3'
-import quizNarration4 from '../assets/quiz-audio/c05747853685f53cfd88a5f45852be6cdf679ff5e818be55108378f8da8f2a9f.mp3'
-import quizNarration5 from '../assets/quiz-audio/d868a93dcd3cce5122f9ea08edf3065c75206fe2ffa2b6ccd26295993cc41b49.mp3'
-import quizNarration6 from '../assets/quiz-audio/469eee3e3c82d55a3b4e91b517f15d66e243bce122c947408b0b4f9e233c2ea7.mp3'
+import grammarAudio1 from '../assets/quiz-audio/6f7dcad735438dd02f6917a4de5f70bff8bd9266055416e6e769639b7a900511.mp3'
+import grammarAudio2 from '../assets/quiz-audio/189d3d5e3275128593654ed5af63c0579ce39ae46a2ec677668677923cc47ea4.mp3'
+import grammarAudio3 from '../assets/quiz-audio/69d0de1cd20f58577ccf02082d02a431af034c075d8075a605123a65c6e490f9.mp3'
+import grammarAudio4 from '../assets/quiz-audio/9c1737ca096ec9364feb35d138c77ba4b53a59dd4f0ad65934b96828f8abcd70.mp3'
+import grammarAudio5 from '../assets/quiz-audio/04a4875ea3885e60449d61b10fd47146105a87ac6379e933e02293d480bb3546.mp3'
+import grammarAudio6 from '../assets/quiz-audio/4f27345346c2e0dfb1ca32446ee06878d10625ea093f12aa0c1c46f950eb68af.mp3'
+import grammarAudio7 from '../assets/quiz-audio/ec83311df43716c750d6a4b9180b935e9d952b4d41c253e4cafb8f26c53f78a1.mp3'
+import grammarAudio8 from '../assets/quiz-audio/ca98f3103d09bd19910585a9f3d8bbf3e8fcc72c65accb6e84becdeaa910ab5e.mp3'
+import grammarAudio9 from '../assets/quiz-audio/85cb5b1eaf452099d4296f608241d97f755698b47235d14e0eff879d938b14b4.mp3'
+import grammarAudio10 from '../assets/quiz-audio/3609213a367d5f2d7cc5971186c96218859099eba34bb8af209fef5dd85e17e0.mp3'
+import grammarAudio11 from '../assets/quiz-audio/1ca2d48f54a7fca6cbf60456af6cbd0f766a09a177c2ae47afbe0361a0b3786a.mp3'
+import grammarAudio12 from '../assets/quiz-audio/d61111e7e04ceb2f2c6b3ef3d53a801abdfe0c4fb24951d1adbc88b01ff58aa8.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-10.json'
 import asset0 from '../../Course/assets/audio/A210-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-10-q01.prompt',
-      text: 'Complete the sentence. This hotel is cheaper ___ that one',
-      src: quiz01Prompt,
+      text: 'This hotel is cheaper ___ that one.',
+      src: grammarAudio1,
     },
     {
       id: 'course-a2-10-q01.completion',
-      text: 'This hotel is cheaper than that one',
-      src: quizNarration1,
+      text: 'This hotel is cheaper than that one.',
+      src: grammarAudio2,
     },
     {
       id: 'course-a2-10-q02.prompt',
-      text: 'Is this sentence correct? This room is more comfortable',
-      src: quiz92_course_a2_10_q02,
+      text: 'The beds here are ___ than ours.',
+      src: grammarAudio3,
     },
     {
       id: 'course-a2-10-q02.completion',
-      text: 'This room is more comfortable',
-      src: quizNarration2,
+      text: 'The beds here are more comfortable than ours.',
+      src: grammarAudio4,
     },
     {
       id: 'course-a2-10-q03.prompt',
-      text: 'Choose the correct sentence. Option one: The hotel is too far away. Option two: The hotel is too much far away.',
-      src: quizEditorial20261129_03,
+      text: 'The hotel is ___ far away.',
+      src: grammarAudio5,
     },
     {
       id: 'course-a2-10-q03.completion',
-      text: 'The hotel is too far away',
-      src: quizNarration3,
+      text: 'The hotel is too far away.',
+      src: grammarAudio6,
     },
     {
       id: 'course-a2-10-q04.prompt',
-      text: 'Complete the sentence. This room is ___',
-      src: quiz04Prompt,
+      text: 'Is this room ___ for you?',
+      src: grammarAudio7,
     },
     {
       id: 'course-a2-10-q04.completion',
-      text: 'This room is quiet enough',
-      src: quizNarration4,
+      text: 'Is this room quiet enough for you?',
+      src: grammarAudio8,
     },
     {
       id: 'course-a2-10-q05.prompt',
-      text: 'Is this sentence correct? There are enough space',
-      src: quiz92_course_a2_10_q05,
+      text: 'There ___ enough space for two beds.',
+      src: grammarAudio9,
     },
     {
       id: 'course-a2-10-q05.completion',
-      text: 'There is enough space',
-      src: quizNarration5,
+      text: 'There is enough space for two beds.',
+      src: grammarAudio10,
     },
     {
       id: 'course-a2-10-q06.prompt',
-      text: 'How do you compare the other room with yours. You are standing in the room next door. Your own room fits three beds. This one only fits one. Option one: This room is more smaller than ours. Option two: This room is smaller than ours.',
-      src: quizEditorial20261129_06,
+      text: 'This room is ___ than ours.',
+      src: grammarAudio11,
     },
     {
       id: 'course-a2-10-q06.completion',
-      text: 'This room is smaller than ours',
-      src: quizNarration6,
+      text: 'This room is smaller than ours.',
+      src: grammarAudio12,
     },
     {
       id: 'a2-10.shadowing.01',

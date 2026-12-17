@@ -8,84 +8,82 @@
     "questions": [
       {
         "id": "course-a2-04-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I’m ___ Kim on Saturday.",
         "options": [
-          {
-            "id": "b",
-            "text": "meet"
-          },
           {
             "id": "a",
             "text": "meeting"
+          },
+          {
+            "id": "b",
+            "text": "meet"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Um encontro marcado pode usar am + verbo com -ing: am meeting."
+            "title": "Acertou!",
+            "message": "I’m meeting pode descrever compromisso marcado."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Um encontro marcado pode usar am + verbo com -ing: am meeting."
+            "message": "I’m meeting pode descrever compromisso marcado."
           }
-        },
-        "context": "I’m ___ Kim on Saturday"
+        }
       },
       {
         "id": "course-a2-04-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "I’m going to ___ yoga.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "trying"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Going to apresenta a intenção, e o verbo seguinte fica na forma básica."
-          }
-        },
-        "context": "I’m going to try yoga"
-      },
-      {
-        "id": "course-a2-04-q03",
-        "prompt": "Choose the correct question",
-        "options": [
-          {
-            "id": "a",
-            "text": "Do you going to the concert?"
-          },
-          {
-            "id": "b",
-            "text": "Are you going to the concert?"
+            "text": "try"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Em perguntas no presente contínuo, use are + you + verbo com -ing."
+            "title": "Acertou!",
+            "message": "O plano com going to pede try."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Em perguntas no presente contínuo, use are + you + verbo com -ing."
+            "message": "O plano com going to pede try."
+          }
+        }
+      },
+      {
+        "id": "course-a2-04-q03",
+        "prompt": "Are you ___ to the concert?",
+        "options": [
+          {
+            "id": "a",
+            "text": "go"
+          },
+          {
+            "id": "b",
+            "text": "going"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Are you going pode perguntar sobre um compromisso marcado."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Are you going pode perguntar sobre um compromisso marcado."
           }
         }
       },
       {
         "id": "course-a2-04-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "She ___ going to join us.",
         "options": [
           {
             "id": "a",
@@ -99,67 +97,64 @@
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para negar essa intenção, colocamos not no verbo be: isn’t going to."
+            "title": "Acertou!",
+            "message": "Going to precisa de uma forma de be. Use isn’t."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para negar essa intenção, colocamos not no verbo be: isn’t going to."
+            "message": "Going to precisa de uma forma de be. Use isn’t."
           }
-        },
-        "context": "She ___ going to join us"
+        }
       },
       {
         "id": "course-a2-04-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "What ___ going to do on Sunday?",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "you are"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "are you"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta sobre uma intenção, coloque are antes de you: are you going to do."
+            "title": "Acertou!",
+            "message": "Na pergunta direta, use are you."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta sobre uma intenção, coloque are antes de you: are you going to do."
+            "message": "Na pergunta direta, use are you."
           }
-        },
-        "context": "What you are going to do on Sunday?"
+        }
       },
       {
         "id": "course-a2-04-q06",
-        "prompt": "How do you turn down the invitation politely?",
+        "prompt": "I’d love ___, but I have to work.",
         "options": [
           {
-            "id": "b",
-            "text": "I’d love to come, but I’m busy."
+            "id": "a",
+            "text": "to come"
           },
           {
-            "id": "a",
-            "text": "I’d love to coming, but I’m busy."
+            "id": "b",
+            "text": "coming"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come."
+            "title": "Acertou!",
+            "message": "I’d love to come mostra que você gostaria de ir."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para dizer que gostaria de ir, use I’d love to seguido da forma básica come."
+            "message": "I’d love to come mostra que você gostaria de ir."
           }
-        },
-        "context": "Kim invites you to a concert. You want to go, but you have to work that evening."
+        }
       }
     ]
   },

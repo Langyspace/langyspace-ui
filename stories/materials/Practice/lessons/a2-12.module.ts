@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/287b661a9dd9daad487fb2ab76689ec1d19bfe29f696953c82b0d261a2262ffe.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/22ea59f642a43a73fa300dbefb2c57e31fe98c37d55dc9fa8b3d4a4533068411.mp3'
-import quiz01Prompt from '../assets/quiz-audio/4f01c4cee4f0f782f83d5a25fd3e6c8a345155361b4769d01630386b0508bfa0.mp3'
-import quiz04Prompt from '../assets/quiz-audio/6c3b77d1cd752b9bd98131e873e040e3e65ed144e9d8135fc9c59a5fff701535.mp3'
-import quiz06Completion from '../assets/quiz-audio/48ee17f9194c066bfc8b28270a7599342d6a9360a0f417d7d103765c2b9a1844.mp3'
-import quiz92_course_a2_12_q05 from '../assets/quiz-audio/1efb56750f8b3b02a56930213a72cc3cf2c3287eeb8d0f4643214ab05a485601.mp3'
-import quiz92_course_a2_12_q02 from '../assets/quiz-audio/4daa59d59df76b0e6a95a95fe915f1fd70e7b1a8766c17b01644d4e8f897d18a.mp3'
-import quizNarration1 from '../assets/quiz-audio/8468233f8fad27f7bfba5bb60e57341842cb9d005c40c6e7a25d044f2607baec.mp3'
-import quizNarration2 from '../assets/quiz-audio/f274021c12d8c1ce015b908c24f6d3819638017570b7ddb65404051e2ce61f77.mp3'
-import quizNarration3 from '../assets/quiz-audio/a95e43c0d3056d55d6ffcc39e87ef00ec04353ba3401ff8d67375bca5b408b78.mp3'
-import quizNarration4 from '../assets/quiz-audio/ced54048931bb89ece8d62959b9df41520e9304a92dec18374f66ae50751675a.mp3'
-import quizNarration5 from '../assets/quiz-audio/abc13e57dc1be0465a42d077afe1ca598772ae44df864f1567679ecae52346f1.mp3'
+import grammarAudio1 from '../assets/quiz-audio/404d329c03f04f0cb41ede7893b819739c31d128247dc5d5e1d2d5167ed2815e.mp3'
+import grammarAudio2 from '../assets/quiz-audio/7536562ba2e6077fe2eaec6dcff32f1b15b35cebc96162ec2b3c9a98696df6ba.mp3'
+import grammarAudio3 from '../assets/quiz-audio/6a836ae53eaa2db015ce1ee0d23e3aa99fbaf2c0fe20734c82987315a94e41ba.mp3'
+import grammarAudio4 from '../assets/quiz-audio/b255d379fc6757468b5e1e03ee968759165ef7e9541c610a9280ba150c8d5c2c.mp3'
+import grammarAudio5 from '../assets/quiz-audio/d8313629e9fc0292812ee36d98b633ae539144b93bc2a015e24a213e7eca1e14.mp3'
+import grammarAudio6 from '../assets/quiz-audio/c0fc0de798f75054903a8b3e2c1c10def7e98cec8a3ecf3d40c3c0b00ca4dc92.mp3'
+import grammarAudio7 from '../assets/quiz-audio/b44d79d1e3579c5da015dad3540690be42e77669df4db74d1392a6fc226fb1ef.mp3'
+import grammarAudio8 from '../assets/quiz-audio/6c1f9b839fedbfe9e373570e1ca018f7e5e8c47905035d8a2fc3b1ae61f76a2e.mp3'
+import grammarAudio9 from '../assets/quiz-audio/b3ed81ff1299528fef031d9ff71c04cf7be280b883ba805f4a734fbeee9ba1ee.mp3'
+import grammarAudio10 from '../assets/quiz-audio/1e2883ea876204bd9afebc1ac0ee250a8ae1f51299c133a228fb14a56b029dfa.mp3'
+import grammarAudio11 from '../assets/quiz-audio/e79306b0c0f36b3de72eed8eb2d947eca4d42f457362a6783310dda975db1325.mp3'
+import grammarAudio12 from '../assets/quiz-audio/4eebc57e807bdaad2e520145dcef6b1f56c10358c52728498a0eb3f391187c78.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-12.json'
 import asset0 from '../assets/audio/23b6302120e5a3a9883a776d4e59952e138d6d7cee874a8a22ac83d94f638f71.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-12-q01.prompt',
-      text: 'Complete the sentence. How about ___ on Friday?',
-      src: quiz01Prompt,
+      text: 'How about ___ on Friday?',
+      src: grammarAudio1,
     },
     {
       id: 'course-a2-12-q01.completion',
       text: 'How about meeting on Friday?',
-      src: quizNarration1,
+      src: grammarAudio2,
     },
     {
       id: 'course-a2-12-q02.prompt',
-      text: 'Is this sentence correct? Why don’t we book a table?',
-      src: quiz92_course_a2_12_q02,
+      text: 'Why don’t we ___ a table?',
+      src: grammarAudio3,
     },
     {
       id: 'course-a2-12-q02.completion',
       text: 'Why don’t we book a table?',
-      src: quizNarration2,
+      src: grammarAudio4,
     },
     {
       id: 'course-a2-12-q03.prompt',
-      text: 'Choose the correct sentence. Option one: Let’s to check the time first. Option two: Let’s check the time first.',
-      src: quizEditorial20261129_03,
+      text: 'Let’s ___ the time first.',
+      src: grammarAudio5,
     },
     {
       id: 'course-a2-12-q03.completion',
-      text: 'Let’s check the time first',
-      src: quizNarration3,
+      text: 'Let’s check the time first.',
+      src: grammarAudio6,
     },
     {
       id: 'course-a2-12-q04.prompt',
-      text: 'Complete the sentence. That ___ good',
-      src: quiz04Prompt,
+      text: 'That ___ good.',
+      src: grammarAudio7,
     },
     {
       id: 'course-a2-12-q04.completion',
-      text: 'That sounds good',
-      src: quizNarration4,
+      text: 'That sounds good.',
+      src: grammarAudio8,
     },
     {
       id: 'course-a2-12-q05.prompt',
-      text: 'Is this sentence correct? I’d love join you',
-      src: quiz92_course_a2_12_q05,
+      text: 'I’d love ___ you.',
+      src: grammarAudio9,
     },
     {
       id: 'course-a2-12-q05.completion',
-      text: 'I’d love to join you',
-      src: quizNarration5,
+      text: 'I’d love to join you.',
+      src: grammarAudio10,
     },
     {
       id: 'course-a2-12-q06.prompt',
-      text: 'What do you say. A friend asks what to do on Saturday evening. You’d like to share a meal. Option one: How about having dinner on Saturday. Option two: How about have dinner on Saturday.',
-      src: quizEditorial20261129_06,
+      text: 'Let’s ___ too late on Saturday.',
+      src: grammarAudio11,
     },
     {
       id: 'course-a2-12-q06.completion',
-      text: 'How about having dinner on Saturday?',
-      src: quiz06Completion,
+      text: 'Let’s not eat too late on Saturday.',
+      src: grammarAudio12,
     },
     {
       id: 'a2-12.shadowing.01',

@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-05-quiz",
+    "questions": [
+      {
+        "id": "course-a1-05-q01",
+        "prompt": "I ___ bananas.",
+        "options": [
+          {
+            "id": "a",
+            "text": "likes"
+          },
+          {
+            "id": "b",
+            "text": "like"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Com I, use like."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Com I, use like."
+          }
+        }
+      },
+      {
+        "id": "course-a1-05-q02",
+        "prompt": "She ___ fresh tomatoes.",
+        "options": [
+          {
+            "id": "a",
+            "text": "like"
+          },
+          {
+            "id": "b",
+            "text": "likes"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na afirmativa com she, use likes."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na afirmativa com she, use likes."
+          }
+        }
+      },
+      {
+        "id": "course-a1-05-q03",
+        "prompt": "Do you ___ grapes?",
+        "options": [
+          {
+            "id": "a",
+            "text": "like"
+          },
+          {
+            "id": "b",
+            "text": "likes"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de do you, o verbo fica sem s."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de do you, o verbo fica sem s."
+          }
+        }
+      },
+      {
+        "id": "course-a1-05-q04",
+        "prompt": "My dad doesn’t ___ onions.",
+        "options": [
+          {
+            "id": "a",
+            "text": "like"
+          },
+          {
+            "id": "b",
+            "text": "likes"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de doesn’t, volte a like."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de doesn’t, volte a like."
+          }
+        }
+      },
+      {
+        "id": "course-a1-05-q05",
+        "prompt": "How much ___ these apples?",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "are"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Aqui a pergunta é sobre o preço de várias maçãs. Use are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Aqui a pergunta é sobre o preço de várias maçãs. Use are."
+          }
+        }
+      },
+      {
+        "id": "course-a1-05-q06",
+        "prompt": "What fruit ___ your sister like?",
+        "options": [
+          {
+            "id": "a",
+            "text": "does"
+          },
+          {
+            "id": "b",
+            "text": "do"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Your sister equivale a she. Use does e mantenha like."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Your sister equivale a she. Use does e mantenha like."
+          }
+        }
+      }
+    ]
+  }
+}

@@ -8,7 +8,82 @@
     "questions": [
       {
         "id": "course-b1-10-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "Could you tell me where ___ on this map?",
+        "options": [
+          {
+            "id": "a",
+            "text": "is the exit"
+          },
+          {
+            "id": "b",
+            "text": "the exit is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na pergunta interna, use the exit is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na pergunta interna, use the exit is."
+          }
+        }
+      },
+      {
+        "id": "course-b1-10-q02",
+        "prompt": "Do you know if ___ included?",
+        "options": [
+          {
+            "id": "a",
+            "text": "is the tour"
+          },
+          {
+            "id": "b",
+            "text": "the tour is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de if, use a ordem de afirmativa."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de if, use a ordem de afirmativa."
+          }
+        }
+      },
+      {
+        "id": "course-b1-10-q03",
+        "prompt": "Do you know when ___ today?",
+        "options": [
+          {
+            "id": "a",
+            "text": "it closes"
+          },
+          {
+            "id": "b",
+            "text": "does it close"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na pergunta interna, use it closes sem does."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na pergunta interna, use it closes sem does."
+          }
+        }
+      },
+      {
+        "id": "course-b1-10-q04",
+        "prompt": "Where ___ on this map?",
         "options": [
           {
             "id": "a",
@@ -19,147 +94,67 @@
             "text": "is the exit"
           }
         ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta indireta, use sujeito + verbo: the exit is."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Na pergunta indireta, use sujeito + verbo: the exit is."
-          }
-        },
-        "context": "Could you tell me where ___?"
-      },
-      {
-        "id": "course-b1-10-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de if, a parte interna mantém a ordem the tour is included."
+            "title": "Acertou!",
+            "message": "Na pergunta direta, is vem antes de the exit."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de if, a parte interna mantém a ordem the tour is included."
-          }
-        },
-        "context": "Do you know if is the tour included?"
-      },
-      {
-        "id": "course-b1-10-q03",
-        "prompt": "Choose the correct question",
-        "options": [
-          {
-            "id": "b",
-            "text": "Do you know when the museum closes?"
-          },
-          {
-            "id": "a",
-            "text": "Do you know when does the museum close?"
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Dentro da pergunta indireta, usamos when the museum closes."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Dentro da pergunta indireta, usamos when the museum closes."
+            "message": "Na pergunta direta, is vem antes de the exit."
           }
         }
       },
       {
-        "id": "course-b1-10-q04",
-        "prompt": "Complete the sentence",
-        "options": [
-          {
-            "id": "a",
-            "text": "the cloakroom is"
-          },
-          {
-            "id": "b",
-            "text": "is the cloakroom"
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta direta, is vem antes do sujeito: is the cloakroom."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Na pergunta direta, is vem antes do sujeito: is the cloakroom."
-          }
-        },
-        "context": "Where ___?"
-      },
-      {
         "id": "course-b1-10-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "Could you tell me where ___ leave my bag?",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "I can"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "can I"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na parte interna da pergunta, o sujeito I vem antes de can."
+            "title": "Acertou!",
+            "message": "Dentro de where I can, o sujeito vem antes do modal."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na parte interna da pergunta, o sujeito I vem antes de can."
+            "message": "Dentro de where I can, o sujeito vem antes do modal."
           }
-        },
-        "context": "Could you tell me where I can leave my bag?"
+        }
       },
       {
         "id": "course-b1-10-q06",
-        "prompt": "How do you ask politely about availability?",
+        "prompt": "Do you know if ___ available?",
         "options": [
           {
             "id": "a",
-            "text": "Do you know if are tickets available?"
+            "text": "tickets are"
           },
           {
             "id": "b",
-            "text": "Do you know if tickets are available?"
+            "text": "are tickets"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de if, a pergunta indireta mantém a ordem tickets are available."
+            "title": "Acertou!",
+            "message": "Dentro da pergunta, use tickets are."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de if, a pergunta indireta mantém a ordem tickets are available."
+            "message": "Dentro da pergunta, use tickets are."
           }
-        },
-        "context": "You’re at the ticket desk and you don’t know whether any tickets are left."
+        }
       }
     ]
   },

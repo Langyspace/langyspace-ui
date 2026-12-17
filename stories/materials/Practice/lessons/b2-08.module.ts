@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/a3a559f1c6d5ffaf6a5a90dd9dcdd7f79a90d0c4f6cb32059b4b8a7bb0daae06.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/c0e60fb8f8959643479d7a8c4a2acb6c5d28e4eb32a60ae9dc7707589c7314e2.mp3'
-import quiz01Prompt from '../assets/quiz-audio/7e92fb4d383f2e6ac937133e3c5c2b13f5cf02d182b50e576bcc60bca99cf623.mp3'
-import quiz04Prompt from '../assets/quiz-audio/db28a81b4ecc660d3eb1da6d86c6afbd7146de086f54b9ac9680185ef4573bb5.mp3'
-import quiz06Completion from '../assets/quiz-audio/5693826d7d634866e2f3d2d99608e3fc6f231f567a3f796729e1c61ca0d31115.mp3'
-import quiz92_course_b2_08_q05 from '../assets/quiz-audio/2a4797e6906fc9c5f916197cc15befeae7f69bb5d58bd23d976caa47398e23d1.mp3'
-import quiz92_course_b2_08_q02 from '../assets/quiz-audio/ca075fa8bfd1021438e0931e38bd87bf4d1ebaf71af7094295c95ad4acd8d5fe.mp3'
-import quizNarration1 from '../assets/quiz-audio/5ec201d208b0846d211d9bc5115abd475983945dbbca61f5978a191d76873a14.mp3'
-import quizNarration2 from '../assets/quiz-audio/4124ba54a4747c9fc2b41bcbecd15d3398345da73151714046f287e812190db8.mp3'
-import quizNarration3 from '../assets/quiz-audio/5876ef674d975197a35ea3efad28063e77370add15288c8c6787900f29e6137d.mp3'
-import quizNarration4 from '../assets/quiz-audio/0999f63961ed0afbaf1839bd1f50eff46e94178c8f3341cdb152e25d16e1f5f5.mp3'
-import quizNarration5 from '../assets/quiz-audio/126a5982027de4ac82225aa89c5e0840d69367bbe0f22564da1764e121ca7edd.mp3'
+import grammarAudio1 from '../assets/quiz-audio/3e76ea3a78cdf3bfdc1f70cfd3c2f1d883831e7450c83c35532ae73d6de30b4f.mp3'
+import grammarAudio2 from '../assets/quiz-audio/792311fa8638372f92d9ba737bf48f6c97bc1514cb8542ed4f89e3352adacb23.mp3'
+import grammarAudio3 from '../assets/quiz-audio/d0b3171ffbeb62336c213a3180e9ee016a9b91605468ad1bcf05b2c5ba3b2d3d.mp3'
+import grammarAudio4 from '../assets/quiz-audio/342ba9199757855de05d3aff1f70f0766a6781c080403162f6d0e699079b3de3.mp3'
+import grammarAudio5 from '../assets/quiz-audio/4cbb454e3652876174194aa5bbcc1e8ffcdf334a6a5d489581b483570c0c514e.mp3'
+import grammarAudio6 from '../assets/quiz-audio/b55cff2d7c40bc522550f35741609d0d76c7a4ca248b57dbc4272273317c01ef.mp3'
+import grammarAudio7 from '../assets/quiz-audio/660922f69296c8913c223f6b42fef4fbe455478803df1785c42972bd64ac1868.mp3'
+import grammarAudio8 from '../assets/quiz-audio/f6f950a1a34795d11c4faae4b8b12ad16651e4116c14c54a848c70dd90589818.mp3'
+import grammarAudio9 from '../assets/quiz-audio/595a2c25cbffb5d6284e4198a5930cf6cee8f0c6f66ab5417244d1c5804ad288.mp3'
+import grammarAudio10 from '../assets/quiz-audio/ac43951bb6175a37d5edc06211b696e5068b3e3f9536834b1cda989f501a0db6.mp3'
+import grammarAudio11 from '../assets/quiz-audio/2fb36d0b36f077b1007ffc53ae321a3f4913a6dc42dfe164da753d359ca450e2.mp3'
+import grammarAudio12 from '../assets/quiz-audio/5693826d7d634866e2f3d2d99608e3fc6f231f567a3f796729e1c61ca0d31115.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b2-08.json'
 import asset0 from '../../Course/assets/audio/B208-D81.1.mp3'
@@ -31,63 +31,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-08-q01.prompt',
-      text: 'Complete the sentence. The person ___ lives here works from home',
-      src: quiz01Prompt,
+      text: 'The person ___ lives here works from home.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b2-08-q01.completion',
-      text: 'The person who lives here works from home',
-      src: quizNarration1,
+      text: 'The person who lives here works from home.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b2-08-q02.prompt',
-      text: 'Is this sentence correct? The flat that has a balcony is available',
-      src: quiz92_course_b2_08_q02,
+      text: 'The flat that ___ a balcony is available.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b2-08-q02.completion',
-      text: 'The flat that has a balcony is available',
-      src: quizNarration2,
+      text: 'The flat that has a balcony is available.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b2-08-q03.prompt',
-      text: 'Choose the correct sentence. Option one: Flat C, which has a balcony, is available. Option two: Flat C, that has a balcony, is available.',
-      src: quizEditorial20261129_03,
+      text: 'Flat C, ___ has a balcony, is available.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b2-08-q03.completion',
-      text: 'Flat C, which has a balcony, is available',
-      src: quizNarration3,
+      text: 'Flat C, which has a balcony, is available.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b2-08-q04.prompt',
-      text: 'Complete the sentence. The flats that ___ a study cost more',
-      src: quiz04Prompt,
+      text: 'The flats that ___ a study cost more.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b2-08-q04.completion',
-      text: 'The flats that have a study cost more',
-      src: quizNarration4,
+      text: 'The flats that have a study cost more.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b2-08-q05.prompt',
-      text: 'Is this sentence correct? The flat has a study, what makes working easier',
-      src: quiz92_course_b2_08_q05,
+      text: 'There’s a study, ___ makes work easier.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b2-08-q05.completion',
-      text: 'The flat has a study, which makes working easier',
-      src: quizNarration5,
+      text: 'There’s a study, which makes work easier.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b2-08-q06.prompt',
-      text: 'Which punctuation presents that detail as an aside. You have one sister. Readers already know who she is; working from home is an extra detail. Option one: My sister, who works from home, needs a study. Option two: My sister who works from home needs a study.',
-      src: quizEditorial20261129_06,
+      text: 'My sister, ___ works from home, needs a study.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b2-08-q06.completion',
       text: 'My sister, who works from home, needs a study.',
-      src: quiz06Completion,
+      src: grammarAudio12,
     },
     {
       id: 'b2-08.shadowing.01',

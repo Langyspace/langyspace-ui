@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync } from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import ts from 'typescript'
@@ -83,7 +83,16 @@ export function validateGrammarQuizSource(catalog) {
   for (const activityId of activities) {
     const match = /^course-practice-([a-z0-9-]+)-quiz$/.exec(activityId)
     assert(match, activityId)
-    const stem = path.join(practice, 'lessons', match[1])
+    const extra = path.join(practice, 'grammar', match[1])
+    const stem = existsSync(extra + '.json')
+      ? extra
+      : path.join(practice, 'lessons', match[1])
+    if (stem === extra) {
+      const original = readJson(
+        path.join(practice, 'lessons', match[1] + '.json'),
+      )
+      assert.equal(original.first.kind, 'flashcards', activityId)
+    }
     const { first } = readJson(stem + '.json')
     assert.equal(first.id, activityId)
     assert.equal(first.kind, 'quiz')
@@ -144,7 +153,34 @@ export function validateGrammarQuizSource(catalog) {
           updated.timeline.reduce((frames, item) => frames + item.frames, 0),
           id,
         )
-        if (kind === 'prompt' && question.context?.includes('___')) {
+        if (question.prompt.includes('___')) {
+          const [before, after] = question.prompt.split('___')
+          const correct = question.options.find(
+            (o) => o.id === question.correctOptionId,
+          ).text
+          const text =
+            kind === 'prompt'
+              ? question.prompt
+              : question.prompt.replace('___', correct)
+          assert.equal(clip.text, text, id)
+          const expected =
+            kind === 'prompt'
+              ? [before.trim(), 650, after.trim().replace(/^[,;:\s]+/, '')]
+              : [text]
+          assert.deepEqual(
+            updated.timeline.map((item) =>
+              item.kind === 'speech' ? item.text : item.ms,
+            ),
+            expected,
+            id,
+          )
+          assert.equal(updated.voiceId, 'Nhs7eitvQWFTQBsf0yiT', id)
+          assert.equal(updated.modelId, 'eleven_multilingual_v2', id)
+        }
+        if (
+          kind === 'prompt' &&
+          (question.context?.includes('___') || question.prompt.includes('___'))
+        ) {
           assert(
             updated.timeline.some(
               (part) => part.kind === 'silence' && part.frames > 0,

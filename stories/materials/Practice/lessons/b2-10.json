@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b2-10-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "What I ___ is a quiet room.",
         "options": [
           {
-            "id": "b",
-            "text": "What"
+            "id": "a",
+            "text": "need"
           },
           {
-            "id": "a",
-            "text": "What do"
+            "id": "b",
+            "text": "needs"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Essa construção começa com what I need, na ordem de uma afirmação."
+            "title": "Acertou!",
+            "message": "Em what I need, o verbo concorda com I."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Essa construção começa com what I need, na ordem de uma afirmação."
+            "message": "Em what I need, o verbo concorda com I."
           }
-        },
-        "context": "___ I need is a quiet room"
+        }
       },
       {
         "id": "course-b2-10-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "It was the lift ___ woke me.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "what"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "that"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para destacar o que causou o problema, usamos it was e depois ligamos o restante com that."
+            "title": "Acertou!",
+            "message": "Depois do foco the lift, use that."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para destacar o que causou o problema, usamos it was e depois ligamos o restante com that."
+            "message": "Depois do foco the lift, use that."
           }
-        },
-        "context": "It was the lift what woke me"
+        }
       },
       {
         "id": "course-b2-10-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "I did ___ for a change.",
         "options": [
           {
             "id": "a",
-            "text": "I did asked for a change"
+            "text": "asked"
           },
           {
             "id": "b",
-            "text": "I did ask for a change"
+            "text": "ask"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Did dá ênfase e já marca o passado: use ask, não asked."
+            "title": "Acertou!",
+            "message": "Did dá ênfase e pede a forma base."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Did dá ênfase e já marca o passado: use ask, não asked."
+            "message": "Did dá ênfase e pede a forma base."
           }
         }
       },
       {
         "id": "course-b2-10-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "What disturbed me ___ the noise.",
         "options": [
-          {
-            "id": "b",
-            "text": "were"
-          },
           {
             "id": "a",
             "text": "was"
+          },
+          {
+            "id": "b",
+            "text": "were"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "O foco é o barulho, uma coisa singular: use it was."
+            "title": "Acertou!",
+            "message": "What disturbed me funciona como sujeito singular aqui."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "O foco é o barulho, uma coisa singular: use it was."
+            "message": "What disturbed me funciona como sujeito singular aqui."
           }
-        },
-        "context": "What disturbed me ___ the noise"
+        }
       },
       {
         "id": "course-b2-10-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "She did ___ the problem at reception.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "explained"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois do did enfático, use explain na forma básica."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Depois do did enfático, use explain na forma básica."
-          }
-        },
-        "context": "She did explain the problem at reception"
-      },
-      {
-        "id": "course-b2-10-q06",
-        "prompt": "Which sentence puts the emphasis in the right place?",
-        "options": [
-          {
-            "id": "a",
-            "text": "It was me that the noise kept awake."
-          },
-          {
-            "id": "b",
-            "text": "It was the noise that kept me awake."
+            "text": "explain"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Em it was … that, o termo destacado responde à informação que falta: the noise."
+            "title": "Acertou!",
+            "message": "O did de ênfase já marca o passado. Use explain."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Em it was … that, o termo destacado responde à informação que falta: the noise."
+            "message": "O did de ênfase já marca o passado. Use explain."
           }
-        },
-        "context": "Reception knows you were the guest who lost sleep. They assume the light was the cause. Correct what kept you awake."
+        }
+      },
+      {
+        "id": "course-b2-10-q06",
+        "prompt": "It ___ the noise that kept me awake.",
+        "options": [
+          {
+            "id": "a",
+            "text": "was"
+          },
+          {
+            "id": "b",
+            "text": "were"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na construção de foco com it no passado, use it was."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na construção de foco com it no passado, use it was."
+          }
+        }
       }
     ]
   },

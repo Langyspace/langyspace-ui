@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/e81599c65d21ff34364418683835692e977fb2eef6dac02ec94ca2d59d2a8189.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/9943f50c24b537ef50601b0cf4d6a7d31f237e6a4e08179982a34deb19872354.mp3'
-import quiz01Prompt from '../assets/quiz-audio/3705fc544bc4fb349e5293261f26035051ed88bce1509a054995dec4769ff8c4.mp3'
-import quiz04Prompt from '../assets/quiz-audio/de1c58328b794dd90b75d5d6920a4a149fa4b906730daecbd42b69f6f7487e1e.mp3'
-import quiz92_course_b1_12_q05 from '../assets/quiz-audio/65463651e41b2bf4594b376f1e2aad1934db1e64de2c508d1422b065a508ae06.mp3'
-import quiz92_course_b1_12_q02 from '../assets/quiz-audio/43168670eec5c4dce594c51d0cc92e5e2c287ed7d40f875f48ec2bbb2b8dac09.mp3'
-import quizNarration1 from '../assets/quiz-audio/fef2bea7f2a5acb9a99c8654277bc48973a35572d0d70657468086890d552c23.mp3'
-import quizNarration2 from '../assets/quiz-audio/3fcfe8b5e12881e94e2ffa2dced036bdc5836351e5bf1320e2b439df3d496e2b.mp3'
-import quizNarration3 from '../assets/quiz-audio/37d8637242a4923794d2a9ea0039f68e635997b553038fcae028d2edea4ee1dd.mp3'
-import quizNarration4 from '../assets/quiz-audio/ae70003e862ceae3dc222e955e1cf69ae5b5278d0f690ceaf9f757ebad817e71.mp3'
-import quizNarration5 from '../assets/quiz-audio/e43d30731250c71d7f5ad5dbf832fda5cf085d64c9dfb8ce4cae9f52fdb92b3c.mp3'
-import quizNarration6 from '../assets/quiz-audio/c0e9b9f6391f134a5f824bed808a306ab5dae0ef6c8dcd20f6ad7f78d2cb3403.mp3'
+import grammarAudio1 from '../assets/quiz-audio/f744985b9c54117e107d5005b1400103a51247a0b6a1324d65521d53c1a8bb90.mp3'
+import grammarAudio2 from '../assets/quiz-audio/3711ad5891bfbacd9fa556f2749fa58c3e9c04f7f629a7cf7e7f4c596478f031.mp3'
+import grammarAudio3 from '../assets/quiz-audio/7546b2bd65203bea925d147d70e44ea55b3687c283133e6a3978ff5e0e8a0401.mp3'
+import grammarAudio4 from '../assets/quiz-audio/843122d544c6ec92bf6c68dd631e30a61f248ff6a966d3da1626ca59463346c5.mp3'
+import grammarAudio5 from '../assets/quiz-audio/9c89c9b913e87015e0c085045cb4ca5f0bc3008ea4329c839b15fb347a2b7456.mp3'
+import grammarAudio6 from '../assets/quiz-audio/e87c07d2232bfc6d338072efc3492f9b40875aa99b2922c738894859572513fb.mp3'
+import grammarAudio7 from '../assets/quiz-audio/3689ae9a70a531b02ff664cfa8dec690cb67bb49c474dc11e3e140ddca4bdcb1.mp3'
+import grammarAudio8 from '../assets/quiz-audio/2864c5b7d4fbabb536b75b140c0687e671e3a5b522eb8bae9c2c2646ec889bd0.mp3'
+import grammarAudio9 from '../assets/quiz-audio/7f0ab6c7548fec859d5cf12f4431d29fa896fe039285792f4ec08033a34333e0.mp3'
+import grammarAudio10 from '../assets/quiz-audio/5966c2661676a3aa79cc1dfeaebe967abe7a57df4000d9c1879449ab5900fb4c.mp3'
+import grammarAudio11 from '../assets/quiz-audio/55fd970b636b9a46b6eaf361b5a45ab388a3d5ce3a75d37659577467e3791a7b.mp3'
+import grammarAudio12 from '../assets/quiz-audio/216015819bac0580fe895cb59f8c2c26c80d9e617617c9319d13175aff630cc5.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b1-12.json'
 import asset0 from '../../Course/assets/audio/B112-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b1-12-q01.prompt',
-      text: 'Complete the sentence. I stay home ___ it’s quiet',
-      src: quiz01Prompt,
+      text: 'I stay home ___ it’s quiet.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b1-12-q01.completion',
-      text: 'I stay home because it’s quiet',
-      src: quizNarration1,
+      text: 'I stay home because it’s quiet.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b1-12-q02.prompt',
-      text: 'Is this sentence correct? I arrived late because the traffic',
-      src: quiz92_course_b1_12_q02,
+      text: 'I was late ___ the traffic.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b1-12-q02.completion',
-      text: 'I arrived late because of the traffic',
-      src: quizNarration2,
+      text: 'I was late because of the traffic.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b1-12-q03.prompt',
-      text: 'Choose the correct sentence. Option one: Although I prefer home, I value team contact. Option two: Although of I prefer home, I value team contact.',
-      src: quizEditorial20261129_03,
+      text: 'I like the office ___ it’s noisy.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b1-12-q03.completion',
-      text: 'Although I prefer home, I value team contact',
-      src: quizNarration3,
+      text: 'I like the office although it’s noisy.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b1-12-q04.prompt',
-      text: 'Complete the sentence. The train was late, ___ I missed the meeting',
-      src: quiz04Prompt,
+      text: 'The train was late, ___ I missed the meeting.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b1-12-q04.completion',
-      text: 'The train was late, so I missed the meeting',
-      src: quizNarration4,
+      text: 'The train was late, so I missed the meeting.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b1-12-q05.prompt',
-      text: 'Is this sentence correct? The office is busy. However, I work well there',
-      src: quiz92_course_b1_12_q05,
+      text: 'The office is noisy, ___ I still focus well there.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b1-12-q05.completion',
-      text: 'The office is busy. However, I work well there',
-      src: quizNarration5,
+      text: 'The office is noisy, but I still focus well there.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b1-12-q06.prompt',
-      text: 'Which sentence presents the noise as your reason. The building work at your office was so loud that you decided to work from home. Option one: I stayed home because of the noise. Option two: I stayed home despite the noise.',
-      src: quizEditorial20261129_06,
+      text: 'I worked from home ___ the noise at the office.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b1-12-q06.completion',
-      text: 'I stayed home because of the noise',
-      src: quizNarration6,
+      text: 'I worked from home because of the noise at the office.',
+      src: grammarAudio12,
     },
     {
       id: 'b1-12.shadowing.01',

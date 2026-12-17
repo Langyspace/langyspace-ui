@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b1-11-quiz",
+    "questions": [
+      {
+        "id": "course-b1-11-q01",
+        "prompt": "The woman ___ is dancing with Leo is my aunt.",
+        "options": [
+          {
+            "id": "a",
+            "text": "who"
+          },
+          {
+            "id": "b",
+            "text": "which"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A palavra se refere a uma pessoa e é sujeito de is dancing."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A palavra se refere a uma pessoa e é sujeito de is dancing."
+          }
+        }
+      },
+      {
+        "id": "course-b1-11-q02",
+        "prompt": "I love the song ___ they’re playing.",
+        "options": [
+          {
+            "id": "a",
+            "text": "who"
+          },
+          {
+            "id": "b",
+            "text": "that"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Song é uma coisa. Use that."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Song é uma coisa. Use that."
+          }
+        }
+      },
+      {
+        "id": "course-b1-11-q03",
+        "prompt": "This is the club ___ we first met.",
+        "options": [
+          {
+            "id": "a",
+            "text": "where"
+          },
+          {
+            "id": "b",
+            "text": "which"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "We first met já tem sujeito e verbo. Where indica o lugar."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "We first met já tem sujeito e verbo. Where indica o lugar."
+          }
+        }
+      },
+      {
+        "id": "course-b1-11-q04",
+        "prompt": "The club ___ opened last week is packed.",
+        "options": [
+          {
+            "id": "a",
+            "text": "which"
+          },
+          {
+            "id": "b",
+            "text": "where"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O clube é o sujeito de opened. Use which."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O clube é o sujeito de opened. Use which."
+          }
+        }
+      },
+      {
+        "id": "course-b1-11-q05",
+        "prompt": "The guests who ___ upstairs are my cousins.",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "are"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Who retoma guests, no plural. Use are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Who retoma guests, no plural. Use are."
+          }
+        }
+      },
+      {
+        "id": "course-b1-11-q06",
+        "prompt": "That’s the jacket ___ I borrowed from Leo.",
+        "options": [
+          {
+            "id": "a",
+            "text": "who"
+          },
+          {
+            "id": "b",
+            "text": "which"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O objeto de borrowed é uma coisa. Use which."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O objeto de borrowed é uma coisa. Use which."
+          }
+        }
+      }
+    ]
+  }
+}

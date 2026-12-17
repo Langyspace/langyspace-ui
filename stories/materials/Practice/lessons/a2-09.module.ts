@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/db3e5750137ed8ede42e3d70c9c37928785d5c79963172b637573fd95930d668.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/ac171a9b7b64cde440afa20f157dadc6faab233b4167f046d8c0a4a75285f36b.mp3'
-import quiz01Prompt from '../assets/quiz-audio/4b72b999562b5de1e84cc7a7b78b064b3acc6e9517ffe96fc2474b8f7d3b7da1.mp3'
-import quiz04Prompt from '../assets/quiz-audio/ea2740007c23e068ea2f23e7e0cff3f4973ae720ea8b5e494e2cf782e9e09876.mp3'
-import quiz06Completion from '../assets/quiz-audio/bde528033f48c18b68aac5432003e8f1cda2c3df355c321ba12e87c84863e056.mp3'
-import quiz92_course_a2_09_q05 from '../assets/quiz-audio/f0a42f85384199bd813a73d1514312cfcf87d6974f0871cf027aee8f2f4990bd.mp3'
-import quiz92_course_a2_09_q02 from '../assets/quiz-audio/db8b320e87dac6d1d3f11f0fe66ef16dbb37760bd939c038778cb4b186ba1ca3.mp3'
-import quizNarration1 from '../assets/quiz-audio/cfdc76cfb242e29d22d7645dba8f4541df979c4b82c22654e698f1f7f4fda9fb.mp3'
-import quizNarration2 from '../assets/quiz-audio/fa4437cd1bfebb3063c11944756dec987d8634f318957cfe2e17dedebc8e55cc.mp3'
-import quizNarration4 from '../assets/quiz-audio/13466172f953ac2ecd9ef769067d0ae268a7e023adf4e6c4801db7461efdbe1e.mp3'
-import quizNarration5 from '../assets/quiz-audio/e5b60b0498a694601d73d9d4fd143adb6e6a4e7cd35be8a4c87dd32471e3a3fa.mp3'
-import quizNarration6 from '../assets/quiz-audio/b51076069e367b5e107e65627dd247fc9690ddfcbfbb167d0d8c0d2a50b36857.mp3'
+import grammarAudio1 from '../assets/quiz-audio/366c99bb5d22e319774c59720816810ed1509989be23f2f8d5f1a2b7c04d11ea.mp3'
+import grammarAudio2 from '../assets/quiz-audio/27e8c5ea6973effe802f08466457e00c73ae4675d448c30a156529f9e527cac9.mp3'
+import grammarAudio3 from '../assets/quiz-audio/b45c81e0e967ad0a6d099182a4bc442101574e4986559bbd97988c6faac960a7.mp3'
+import grammarAudio4 from '../assets/quiz-audio/0933c114aaf5453e8e1a54921f00c6102417cee9e553e507fa1430168ab71293.mp3'
+import grammarAudio5 from '../assets/quiz-audio/2f42e570d4ef69ab05c683dd04bd26ed6d45bc7fc469efc58ad7357a99cb955a.mp3'
+import grammarAudio6 from '../assets/quiz-audio/34cfa9d4fe05cf0aa5da5892ccf6be20301900d6145b8bcd954574ab7cecc2b3.mp3'
+import grammarAudio7 from '../assets/quiz-audio/f5e226cf3a91119d4b5a2e2a6fdb476abdc867e203dfca1d1d66cecea1248ebd.mp3'
+import grammarAudio8 from '../assets/quiz-audio/a1ec581013c050451a00b4bdd6cd6abf27163257fbeaf0b615871a7685886b09.mp3'
+import grammarAudio9 from '../assets/quiz-audio/f7b7056d6bdadbcc0840c1c6674a5ca803d651efd0881c9e88aa2c5c0f5fb3b5.mp3'
+import grammarAudio10 from '../assets/quiz-audio/547581f9338d36fdba606505baa4addd453e17c2bd904ce9c724068fbd52f113.mp3'
+import grammarAudio11 from '../assets/quiz-audio/d69873be3d70d556a14991ead99a4222ce580bea7dfbaf077de39a078fb0b42b.mp3'
+import grammarAudio12 from '../assets/quiz-audio/89b885142a67e6d4b6e0f8fb3023ac9e0c07c7a544ba8c700f961b7a4b47074d.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-09.json'
 import asset0 from '../../Course/assets/audio/A209-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-09-q01.prompt',
-      text: 'Complete the sentence. I’ve lived here ___ 2022',
-      src: quiz01Prompt,
+      text: 'I’ve lived here ___ 2022.',
+      src: grammarAudio1,
     },
     {
       id: 'course-a2-09-q01.completion',
-      text: 'I’ve lived here since 2022',
-      src: quizNarration1,
+      text: 'I’ve lived here since 2022.',
+      src: grammarAudio2,
     },
     {
       id: 'course-a2-09-q02.prompt',
-      text: 'Is this sentence correct? She’s worked here since three years',
-      src: quiz92_course_a2_09_q02,
+      text: 'She’s worked here ___ three years.',
+      src: grammarAudio3,
     },
     {
       id: 'course-a2-09-q02.completion',
-      text: 'She’s worked here for three years',
-      src: quizNarration2,
+      text: 'She’s worked here for three years.',
+      src: grammarAudio4,
     },
     {
       id: 'course-a2-09-q03.prompt',
-      text: 'Choose the correct question. Option one: How long you have lived here. Option two: How long have you lived here.',
-      src: quizEditorial20261129_03,
+      text: 'How long ___ lived here?',
+      src: grammarAudio5,
     },
     {
       id: 'course-a2-09-q03.completion',
       text: 'How long have you lived here?',
-      src: quizNarration4,
+      src: grammarAudio6,
     },
     {
       id: 'course-a2-09-q04.prompt',
-      text: 'Complete the sentence. When did you ___ here?',
-      src: quiz04Prompt,
+      text: 'When did you ___ here?',
+      src: grammarAudio7,
     },
     {
       id: 'course-a2-09-q04.completion',
       text: 'When did you move here?',
-      src: quizNarration5,
+      src: grammarAudio8,
     },
     {
       id: 'course-a2-09-q05.prompt',
-      text: 'Is this sentence correct? I moved here in 2022',
-      src: quiz92_course_a2_09_q05,
+      text: 'I ___ here in 2022.',
+      src: grammarAudio9,
     },
     {
       id: 'course-a2-09-q05.completion',
-      text: 'I moved here in 2022',
-      src: quizNarration6,
+      text: 'I moved here in 2022.',
+      src: grammarAudio10,
     },
     {
       id: 'course-a2-09-q06.prompt',
-      text: 'How do you describe how long you’ve been neighbours. You moved next door to Kim in May and you still live there. Option one: We’ve been neighbours since May. Option two: We’ve been neighbours for May.',
-      src: quizEditorial20261129_06,
+      text: 'We’ve been neighbours ___ I moved here.',
+      src: grammarAudio11,
     },
     {
       id: 'course-a2-09-q06.completion',
-      text: 'We’ve been neighbours since May.',
-      src: quiz06Completion,
+      text: 'We’ve been neighbours since I moved here.',
+      src: grammarAudio12,
     },
     {
       id: 'a2-09.shadowing.01',

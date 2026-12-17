@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/73eb142a03041c7341a309b4c6a70c5b72dc688b6c6104d943ee379aca2b8b10.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/6461170b5319d2d29117da9774dcaaf507ea00d99f924033b0cd256d37268f54.mp3'
-import quiz01Prompt from '../assets/quiz-audio/e9618cca9c2e2f8061ddba78a0bc66af1866450e820049d3257f6a29ee434a46.mp3'
-import quiz04Prompt from '../assets/quiz-audio/64a580b169181946707cb093567ad406e2abd20db6d73890c1a0aab5760126d8.mp3'
-import quiz06Completion from '../assets/quiz-audio/b767f2608e434b71301cb92ac8f0da831f4cbd3df456705128f57b6bf16637de.mp3'
-import quiz92_course_a2_03_q05 from '../assets/quiz-audio/4e24071879e96c4f53249cda205fcf38e3e9d64aeae5c2a97eec5e1c04cfc917.mp3'
-import quiz92_course_a2_03_q02 from '../assets/quiz-audio/52fc982d70328e084c60a97d3193065b923ecdb9dae54617633e42d48c014c01.mp3'
-import quizNarration1 from '../assets/quiz-audio/dfa78331c7e9fc637468ea04948e36b1f43dd2b916e60f3ef225794e2251193e.mp3'
-import quizNarration2 from '../assets/quiz-audio/0eeb00e2cf5d57ab4a43fc2d7a2695c22f905bc0fbfa09083d82f164b7522db1.mp3'
-import quizNarration4 from '../assets/quiz-audio/d0cd725b8001c828f4cbbf21caf55f95283b3852617426be93fc3a75eef932f1.mp3'
-import quizNarration5 from '../assets/quiz-audio/04694c599982f2052a400a723ae8b2c79400c0842c4d86cc9818235647e973da.mp3'
-import quizNarration6 from '../assets/quiz-audio/52d8e741a1ab3f976c565a7be84733dd7ed66f0dfdd8f03bddd11c5f09412f24.mp3'
+import grammarAudio1 from '../assets/quiz-audio/3db7a9e6f6a2905b7617b9b1712addb61d5ae3c37357a1bc7322a23030bb62af.mp3'
+import grammarAudio2 from '../assets/quiz-audio/402db552e2cfccb81e19e23c8761d6a246d27d8be4cff907e701b5de417838d9.mp3'
+import grammarAudio3 from '../assets/quiz-audio/270345c3214d24fc64ac1692e0d1198ad108f9223edfcf0fa7b3c6e1abe75715.mp3'
+import grammarAudio4 from '../assets/quiz-audio/ed75b3e6dde792307db23f6b1f4a5495cca83a5b05c999ca38f65e90495eab23.mp3'
+import grammarAudio5 from '../assets/quiz-audio/0da099c2050512879710a3430d9bde6ecc154f2b231e3b202717aa6846369d0b.mp3'
+import grammarAudio6 from '../assets/quiz-audio/422cc3348d362c835b65b08a0dc082c4ce3a72b980e7ae58f36b0137a7dcc028.mp3'
+import grammarAudio7 from '../assets/quiz-audio/b42e3b67732099863d4cfa1ef87eea71f2fcf6e4a7fd19308a82517803920d32.mp3'
+import grammarAudio8 from '../assets/quiz-audio/1ca4a8e06ab23378ebe5b15650248182b8068efd4ce294031ebdcc94f77bc3e0.mp3'
+import grammarAudio9 from '../assets/quiz-audio/54de44c738c32b210fd4f34b8643c96c41e913fd62e27412aebe7c69883802c9.mp3'
+import grammarAudio10 from '../assets/quiz-audio/54a828bff8f086ee57f47e56fa51e90476783f045664d303f8e23f8c17f72f05.mp3'
+import grammarAudio11 from '../assets/quiz-audio/e7f3fdad7ff9877174f2ed21a6b6158503771af4c8f406bda9d2a367fedc409b.mp3'
+import grammarAudio12 from '../assets/quiz-audio/398426a84bfeb6b0b3c6b718a40fa341752df6c4f30115ff8c5ea17f51c82189.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-03.json'
 import asset0 from '../../Course/assets/audio/A203-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-03-q01.prompt',
-      text: 'Complete the sentence. I ___ waiting for the bus',
-      src: quiz01Prompt,
+      text: 'I ___ waiting for the bus.',
+      src: grammarAudio1,
     },
     {
       id: 'course-a2-03-q01.completion',
-      text: 'I was waiting for the bus',
-      src: quizNarration1,
+      text: 'I was waiting for the bus.',
+      src: grammarAudio2,
     },
     {
       id: 'course-a2-03-q02.prompt',
-      text: 'Is this sentence correct? They was waiting outside',
-      src: quiz92_course_a2_03_q02,
+      text: 'They ___ waiting outside.',
+      src: grammarAudio3,
     },
     {
       id: 'course-a2-03-q02.completion',
-      text: 'They were waiting outside',
-      src: quizNarration2,
+      text: 'They were waiting outside.',
+      src: grammarAudio4,
     },
     {
       id: 'course-a2-03-q03.prompt',
-      text: 'Choose the correct question. Option one: What were you doing. Option two: What did you doing.',
-      src: quizEditorial20261129_03,
+      text: 'What ___ you doing then?',
+      src: grammarAudio5,
     },
     {
       id: 'course-a2-03-q03.completion',
-      text: 'What were you doing?',
-      src: quizNarration4,
+      text: 'What were you doing then?',
+      src: grammarAudio6,
     },
     {
       id: 'course-a2-03-q04.prompt',
-      text: 'Complete the sentence. I was ___ when it started raining',
-      src: quiz04Prompt,
+      text: 'I was ___ when the bus arrived.',
+      src: grammarAudio7,
     },
     {
       id: 'course-a2-03-q04.completion',
-      text: 'I was waiting when it started raining',
-      src: quizNarration5,
+      text: 'I was waiting when the bus arrived.',
+      src: grammarAudio8,
     },
     {
       id: 'course-a2-03-q05.prompt',
-      text: 'Is this sentence correct? She wasn’t driving when I called',
-      src: quiz92_course_a2_03_q05,
+      text: 'She wasn’t ___ when I called.',
+      src: grammarAudio9,
     },
     {
       id: 'course-a2-03-q05.completion',
-      text: 'She wasn’t driving when I called',
-      src: quizNarration6,
+      text: 'She wasn’t driving when I called.',
+      src: grammarAudio10,
     },
     {
       id: 'course-a2-03-q06.prompt',
-      text: 'Which sentence puts the events in the right order. You leave home on foot at two. The first drops of rain fall at five past two. Option one: We started walking when it started raining. Option two: We were walking when it started raining.',
-      src: quizEditorial20261129_06,
+      text: 'We were walking home when it ___ to rain.',
+      src: grammarAudio11,
     },
     {
       id: 'course-a2-03-q06.completion',
-      text: 'We were walking when it started raining.',
-      src: quiz06Completion,
+      text: 'We were walking home when it started to rain.',
+      src: grammarAudio12,
     },
     {
       id: 'a2-03.shadowing.01',

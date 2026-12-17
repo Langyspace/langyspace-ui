@@ -1,4 +1,7 @@
-import { LessonHomeworkGallery } from '../../../stories/materials/shared/LessonHomeworkGallery'
+import {
+  LessonHomeworkGallery,
+  OptionalGrammarQuiz,
+} from '../../../stories/materials/shared/LessonHomeworkGallery'
 import { act, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import {
@@ -97,5 +100,43 @@ describe('Student material audience', () => {
     fireEvent.click(screen.getByRole('button', { name: 'student' }))
     expect(open).not.toHaveBeenCalled()
     expect(post).not.toHaveBeenCalled()
+  })
+})
+
+describe('Optional grammar on the last teacher page', () => {
+  it('keeps the assigned activities intact and models the correct sentence after an error', async () => {
+    trackCompactViewport(false)
+    render(
+      <MaterialTheme>
+        <OptionalGrammarQuiz materialKey="a1-02" active />
+      </MaterialTheme>,
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Extra quiz' }))
+    expect(
+      await screen.findByRole(
+        'button',
+        { name: 'Ouvir o enunciado' },
+        { timeout: 5000 },
+      ),
+    ).toBeTruthy()
+    expect(screen.queryByText(/complete the sentence/i)).toBeNull()
+    fireEvent.click(screen.getByText('you'))
+    expect(await screen.findByText('What’s your first name?')).toBeTruthy()
+    expect(
+      screen.getByRole('button', { name: 'Ouvir a frase correta' }),
+    ).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: 'Fechar' }))
+    expect(screen.queryByRole('dialog')).toBeNull()
+  })
+  it('does not duplicate assigned quizzes or expose extensions in learner materials', () => {
+    const { rerender } = render(
+      <OptionalGrammarQuiz materialKey="a1-09" active />,
+    )
+    expect(screen.queryByText('Extra quiz')).toBeNull()
+    rerender(<OptionalGrammarQuiz materialKey="a1-01" active />)
+    expect(screen.getByText('Extra quiz')).toBeTruthy()
+    history.replaceState(null, '', '/?audience=student')
+    rerender(<OptionalGrammarQuiz materialKey="a1-02" active />)
+    expect(screen.queryByText('Extra quiz')).toBeNull()
   })
 })

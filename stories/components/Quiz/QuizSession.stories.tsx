@@ -101,7 +101,6 @@ function HomeworkPreview({
           counter: `Questão ${questionIndex + 1} de ${lesson.first.questions.length}`,
           detail: 'Gramática',
           prompt: question.prompt,
-          context: question.context,
           narrationAction: (
             <IconButton
               variant="brand"

@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/5cfba576cb0b544c5f9917fe0c91aa1c9ddc9f49dce262a150f10ad87cc47121.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/09e70d5e766c05f16605c28e05a4586cf0a6de49b46fb103d185b42b4bb00730.mp3'
-import quiz01Prompt from '../assets/quiz-audio/90c571916bb6984e47c7f3d8ea41116054b7ea78096127e762908c6703bc0542.mp3'
-import quiz04Prompt from '../assets/quiz-audio/32c4300c4609cf1c65cff068bf838c2f307d4098be6f4410366827a5bc875080.mp3'
-import quiz06Completion from '../assets/quiz-audio/7f41487f73b0f2c39066cb0635acd596fe901b5f4ce75d0cd34cabb0121e5b32.mp3'
-import quiz92_course_a2_01_q05 from '../assets/quiz-audio/8db653d2a6ca8d28eced33a161a94f8846032cecb5260a6db44e62372a23004e.mp3'
-import quiz92_course_a2_01_q02 from '../assets/quiz-audio/d8843b2f509f832f1e7b5f263dc6716e464a7a02955b636299ac5d09b5d13213.mp3'
-import quizNarration1 from '../assets/quiz-audio/4caac02f64412371da694554b853d6967e21a6a46d7c9470b79f9ef41b474c3f.mp3'
-import quizNarration2 from '../assets/quiz-audio/ecf3a88d6b055f7aacb68d976126d6c3436d0a1b5e9b78197929c4b7b8c1b063.mp3'
-import quizNarration4 from '../assets/quiz-audio/9844306a02189d6870e6e27dbe7c005f79ee3e5c4d0708c3eb0f34d0f0d2c7b0.mp3'
-import quizNarration5 from '../assets/quiz-audio/f70ee40f6e33acbd68e5ec4077247e8459c6c8f98eca19414d5fa2d356a1a4c3.mp3'
-import quizNarration6 from '../assets/quiz-audio/0d7c9103300a3f5e348fdc9e8f14958fe48aae60f3263ca9aa7e54dd4daac20a.mp3'
+import grammarAudio1 from '../assets/quiz-audio/255cfc6d32a1de05e7d46c2ecdcc6c43eae5652433fed66a178ab7f9a51665f9.mp3'
+import grammarAudio2 from '../assets/quiz-audio/38c6e19e115987f7c201ddced37f34771f6785fae9ffe73067de0f4eb8d2ff60.mp3'
+import grammarAudio3 from '../assets/quiz-audio/4435ac5f7f2719adb4e3ab37ebd704e618cdbd4f934640659b69180bee214a42.mp3'
+import grammarAudio4 from '../assets/quiz-audio/e275592d18e8852ad79629667cdd8f2704bb790836f0f4d24281ea91a1326489.mp3'
+import grammarAudio5 from '../assets/quiz-audio/cbe318cb3be66f3b0e2515058212a007c83a903bcf93b54baa4316cd6b954482.mp3'
+import grammarAudio6 from '../assets/quiz-audio/e2f105d83d57e4f139eedbb8f1e5e999efd5621204316ba0cfe43b1e09afe64a.mp3'
+import grammarAudio7 from '../assets/quiz-audio/e7ee35c19be5524d74c1322229c821c322ff1dfece4113fe2716f658d2ee57c9.mp3'
+import grammarAudio8 from '../assets/quiz-audio/a0c836df61782b7fe366dd010e0356e248541c6b67da73f5c9da027d5f17e014.mp3'
+import grammarAudio9 from '../assets/quiz-audio/f1ba0368596173b7cf20d22d6dca5ffada7c487ba20a1147178cb632c73891eb.mp3'
+import grammarAudio10 from '../assets/quiz-audio/e870acfea1abe21a57ac69d0fce6e48321231ee19d554bf785c3642b5d407fd8.mp3'
+import grammarAudio11 from '../assets/quiz-audio/b4bd3c1e780a313bd040639c6934004889f01884b25c46e895187f32096555dd.mp3'
+import grammarAudio12 from '../assets/quiz-audio/5471cc034fea146b61dd4a677642196d356ad37d27ff527bca34ac64e0dc81f1.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-01.json'
 import asset0 from '../../Course/assets/audio/legacy-A201-a201.dialogue.anna-ben.01.mp3'
@@ -25,63 +25,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-01-q01.prompt',
-      text: 'Complete the sentence. ___ making coffee',
-      src: quiz01Prompt,
+      text: 'She’s ___ coffee now.',
+      src: grammarAudio1,
     },
     {
       id: 'course-a2-01-q01.completion',
-      text: 'She’s making coffee',
-      src: quizNarration1,
+      text: 'She’s making coffee now.',
+      src: grammarAudio2,
     },
     {
       id: 'course-a2-01-q02.prompt',
-      text: 'Is this sentence correct? She usually work from home',
-      src: quiz92_course_a2_01_q02,
+      text: 'She usually ___ from home.',
+      src: grammarAudio3,
     },
     {
       id: 'course-a2-01-q02.completion',
-      text: 'She usually works from home',
-      src: quizNarration2,
+      text: 'She usually works from home.',
+      src: grammarAudio4,
     },
     {
       id: 'course-a2-01-q03.prompt',
-      text: 'Choose the correct question. Option one: What are you usually cook. Option two: What do you usually cook.',
-      src: quizEditorial20261129_03,
+      text: 'What ___ you usually cook?',
+      src: grammarAudio5,
     },
     {
       id: 'course-a2-01-q03.completion',
       text: 'What do you usually cook?',
-      src: quizNarration4,
+      src: grammarAudio6,
     },
     {
       id: 'course-a2-01-q04.prompt',
-      text: 'Complete the sentence. What ___ cooking?',
-      src: quiz04Prompt,
+      text: 'What ___ cooking?',
+      src: grammarAudio7,
     },
     {
       id: 'course-a2-01-q04.completion',
       text: 'What are you cooking?',
-      src: quizNarration5,
+      src: grammarAudio8,
     },
     {
       id: 'course-a2-01-q05.prompt',
-      text: 'Is this sentence correct? He doesn’t watch TV in the morning',
-      src: quiz92_course_a2_01_q05,
+      text: 'He doesn’t ___ TV in the morning.',
+      src: grammarAudio9,
     },
     {
       id: 'course-a2-01-q05.completion',
-      text: 'He doesn’t watch TV in the morning',
-      src: quizNarration6,
+      text: 'He doesn’t watch TV in the morning.',
+      src: grammarAudio10,
     },
     {
       id: 'course-a2-01-q06.prompt',
-      text: 'Which sentence describes this temporary change. The staff normally work on Mondays. This Monday they have the day off. Option one: They aren’t working this Monday. Option two: They don’t work on Mondays.',
-      src: quizEditorial20261129_06,
+      text: 'They usually work on Mondays, but today they’re ___ home.',
+      src: grammarAudio11,
     },
     {
       id: 'course-a2-01-q06.completion',
-      text: 'They aren’t working this Monday.',
-      src: quiz06Completion,
+      text: 'They usually work on Mondays, but today they’re staying home.',
+      src: grammarAudio12,
     },
     { id: 'a2-01.shadowing.01', text: 'Hey! What are you doing?', src: asset0 },
     {

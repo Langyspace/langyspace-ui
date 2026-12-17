@@ -8,7 +8,7 @@
     "questions": [
       {
         "id": "course-a1-09-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "There ___ a café.",
         "options": [
           {
             "id": "a",
@@ -22,144 +22,139 @@
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Estamos falando de um café só, então usamos there is."
+            "title": "Acertou!",
+            "message": "“A café” significa “uma cafeteria”. Para indicar que há uma só, usamos “there is”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Estamos falando de um café só, então usamos there is."
+            "message": "“Are” serviria para várias cafeterias. “A café” indica uma só, então use “there is”."
           }
-        },
-        "context": "There ___ a café"
+        }
       },
       {
         "id": "course-a1-09-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "There ___ two banks here.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "is"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "are"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Two banks é plural: use there are."
+            "title": "Acertou!",
+            "message": "“Two banks” significa “dois bancos”. Como são dois, usamos o plural “there are”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Two banks é plural: use there are."
+            "message": "“Is” combina com “one bank” (um banco). Com “two banks” (dois bancos), use o plural “there are”."
           }
-        },
-        "context": "There is two banks"
+        }
       },
       {
         "id": "course-a1-09-q03",
-        "prompt": "Choose the correct question",
+        "prompt": "Is there ___ pharmacy near here?",
         "options": [
           {
             "id": "a",
-            "text": "Does there be a pharmacy near here?"
+            "text": "a"
           },
           {
             "id": "b",
-            "text": "Is there a pharmacy near here?"
+            "text": "an"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para perguntar se existe uma farmácia por perto, começamos com Is there."
+            "title": "Acertou!",
+            "message": "Em is there a pharmacy, o som de f pede a."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para perguntar se existe uma farmácia por perto, começamos com Is there."
+            "message": "Em is there a pharmacy, o som de f pede a."
           }
         }
       },
       {
         "id": "course-a1-09-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "How many cafés ___ there on this street?",
         "options": [
           {
             "id": "a",
-            "text": "Are"
+            "text": "is"
           },
           {
             "id": "b",
-            "text": "Is"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Como a pergunta fala de dois cafés, usamos Are there."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Como a pergunta fala de dois cafés, usamos Are there."
-          }
-        },
-        "context": "___ there two cafés on this street?"
-      },
-      {
-        "id": "course-a1-09-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para dar uma direção, use o verbo direto: turn, sem to."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Para dar uma direção, use o verbo direto: turn, sem to."
-          }
-        },
-        "context": "Turn right at the bank"
-      },
-      {
-        "id": "course-a1-09-q06",
-        "prompt": "What do you tell your friend?",
-        "options": [
-          {
-            "id": "a",
-            "text": "There are a park near the hotel."
-          },
-          {
-            "id": "b",
-            "text": "There’s a park near the hotel."
+            "text": "are"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Use there’s, a forma curta de there is, para dizer que existe um parque."
+            "title": "Acertou!",
+            "message": "“How many cafés” significa “quantas cafeterias”. Como “cafés” está no plural, perguntamos com “are there”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Use there’s, a forma curta de there is, para dizer que existe um parque."
+            "message": "“Is” combina com “a café” (uma cafeteria). Para perguntar quantas cafeterias há, use o plural “are there”."
           }
-        },
-        "context": "Your friend is at the hotel and wants a place to walk. The map shows one park nearby."
+        }
+      },
+      {
+        "id": "course-a1-09-q05",
+        "prompt": "Turn ___ at the bank.",
+        "options": [
+          {
+            "id": "a",
+            "text": "to right"
+          },
+          {
+            "id": "b",
+            "text": "right"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para virar à direita, diga turn right. At the bank mostra o ponto da virada."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para virar à direita, diga turn right. At the bank mostra o ponto da virada."
+          }
+        }
+      },
+      {
+        "id": "course-a1-09-q06",
+        "prompt": "There ___ any parks near the hotel.",
+        "options": [
+          {
+            "id": "a",
+            "text": "aren’t"
+          },
+          {
+            "id": "b",
+            "text": "isn’t"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "“Parks” significa “parques”. Mesmo para dizer que não há nenhum, usamos o plural “there aren’t”."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "“Isn’t” combina com “a park” (um parque). “Parks” (parques) está no plural, então use “there aren’t”."
+          }
+        }
       }
     ]
   },

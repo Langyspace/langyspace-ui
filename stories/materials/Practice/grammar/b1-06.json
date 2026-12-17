@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-b1-06-quiz",
+    "questions": [
+      {
+        "id": "course-b1-06-q01",
+        "prompt": "If I took the job, I’d ___ closer to work.",
+        "options": [
+          {
+            "id": "a",
+            "text": "move"
+          },
+          {
+            "id": "b",
+            "text": "moved"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "I’d significa I would aqui. Use move."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "I’d significa I would aqui. Use move."
+          }
+        }
+      },
+      {
+        "id": "course-b1-06-q02",
+        "prompt": "What would you ___ in my position?",
+        "options": [
+          {
+            "id": "a",
+            "text": "do"
+          },
+          {
+            "id": "b",
+            "text": "did"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Would pede a forma base do."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Would pede a forma base do."
+          }
+        }
+      },
+      {
+        "id": "course-b1-06-q03",
+        "prompt": "If the pay ___ better, I’d accept.",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "were"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Were apresenta o salário melhor como hipótese."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Were apresenta o salário melhor como hipótese."
+          }
+        }
+      },
+      {
+        "id": "course-b1-06-q04",
+        "prompt": "I wouldn’t take the job if it ___ longer hours.",
+        "options": [
+          {
+            "id": "a",
+            "text": "meant"
+          },
+          {
+            "id": "b",
+            "text": "mean"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na hipótese com wouldn’t, o passado de mean é meant."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na hipótese com wouldn’t, o passado de mean é meant."
+          }
+        }
+      },
+      {
+        "id": "course-b1-06-q05",
+        "prompt": "If I were you, I’d ___ about training.",
+        "options": [
+          {
+            "id": "a",
+            "text": "asked"
+          },
+          {
+            "id": "b",
+            "text": "ask"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "No conselho com I’d, use ask."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "No conselho com I’d, use ask."
+          }
+        }
+      },
+      {
+        "id": "course-b1-06-q06",
+        "prompt": "Would you ___ if they offered you a promotion?",
+        "options": [
+          {
+            "id": "a",
+            "text": "moved"
+          },
+          {
+            "id": "b",
+            "text": "move"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Would pede a forma base move. Na condição, usamos offered."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Would pede a forma base move. Na condição, usamos offered."
+          }
+        }
+      }
+    ]
+  }
+}

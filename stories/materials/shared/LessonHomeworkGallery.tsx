@@ -1,3 +1,5 @@
+import { ThemeProvider } from 'styled-components'
+import { theme } from '../../../src/foundations/theme/theme'
 import { isStudentMaterialView } from './materialAudience'
 import { returnToMaterialCatalog } from './materialCatalogNavigation'
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
@@ -9,6 +11,7 @@ import { ShadowingSession } from '../../../src/components/Shadowing/ShadowingSes
 import { ShadowingWord } from '../../../src/components/Shadowing/ShadowingWord'
 import { QuizSession } from '../../../src/components/Quiz/QuizSession'
 import { PracticeResultPanel } from '../../../src/components/PracticeResultPanel/PracticeResultPanel'
+import { Dialog } from '../../../src/components/Dialog/Dialog'
 import { Button } from '../../../src/components/Button/Button'
 import { QuizBlank } from '../../../src/components/Quiz/QuizBlank'
 import { IconButton } from '../../../src/components/IconButton/IconButton'
@@ -39,7 +42,9 @@ function PreparedHomework({
   prepared,
   active,
   mode,
+  quizOnly = false,
 }: HomeworkPresentation & {
+  quizOnly?: boolean
   prepared: PreparedPractice
 }) {
   const { data, recordings, images } = prepared
@@ -55,11 +60,12 @@ function PreparedHomework({
   const correction = useRef<ReturnType<typeof setTimeout> | undefined>(
     undefined,
   )
+  const stopPlayback = audio.stop
   const stop = useCallback(() => {
     if (correction.current !== undefined) clearTimeout(correction.current)
     correction.current = undefined
-    audio.stop()
-  }, [audio.stop])
+    stopPlayback()
+  }, [stopPlayback])
   useEffect(() => {
     if (!active) stop()
     return stop
@@ -103,6 +109,13 @@ function PreparedHomework({
   const question =
       first.kind === 'quiz' ? first.questions[firstIndex] : undefined,
     selected = question ? answers[question.id] : undefined
+  const gap = question?.prompt.includes('___')
+  const solution =
+    question && gap && selected
+      ? question.options.find(
+          (option) => option.id === question.correctOptionId,
+        )?.text
+      : undefined
   const phrase = data.shadowing.phrases[phraseIndex]!
   const speaker = data.shadowing.speakers.find(
     (person) => person.id === phrase.speakerId,
@@ -218,21 +231,26 @@ function PreparedHomework({
         question={{
           level: data.code.split('.')[0]!,
           counter: `Questão ${firstIndex + 1} de ${first.questions.length}`,
-          detail: 'Gramática · 6 min',
-          prompt: gapText(question.prompt),
+          detail: gap ? 'Gramática · 4 min' : 'Gramática · 6 min',
+          prompt: solution
+            ? question.prompt.replace('___', solution)
+            : gapText(question.prompt),
           context: question.context ? gapText(question.context) : undefined,
-          narrationAction: action(question.id + '.prompt', 'Ouvir o enunciado'),
+          narrationAction: solution
+            ? undefined
+            : action(question.id + '.prompt', 'Ouvir o enunciado'),
           options: question.options.map((option) => ({
             id: option.id,
             label: option.text,
             disabled: !!selected,
             state: !selected
               ? 'default'
-              : selected === option.id
-                ? option.id === question.correctOptionId
-                  ? 'correct'
-                  : 'wrong'
-                : 'dim',
+              : option.id === question.correctOptionId &&
+                  (gap || selected === option.id)
+                ? 'correct'
+                : selected === option.id
+                  ? 'wrong'
+                  : 'dim',
             feedbackOutcome:
               option.id === question.correctOptionId ? 'correct' : 'wrong',
           })),
@@ -279,7 +297,9 @@ function PreparedHomework({
                 onClick: advanceFirst,
               }
             : undefined,
-          hint: <p className="hint">Escolha a melhor resposta</p>,
+          hint: gap ? undefined : (
+            <p className="hint">Escolha a melhor resposta</p>
+          ),
         }}
       >
         {(audio.errorId === question.id + '.prompt' ||
@@ -309,6 +329,7 @@ function PreparedHomework({
         />
       </QuizSession>
     ) : null
+  if (quizOnly) return firstView
   const voice = data.voice
   return (
     <Common.Stack>
@@ -420,10 +441,19 @@ function PreparedHomework({
         ]}
       />
       {mode !== 'review' && (
-        <HomeworkCopyAction
-          message={homeworkMessage(data, origin)}
-          active={active}
-        />
+        <S.Actions>
+          <HomeworkCopyAction
+            message={homeworkMessage(data, origin)}
+            active={active}
+          />
+          {first.kind === 'flashcards' && (
+            <OptionalGrammarQuiz
+              materialKey={data.key}
+              active={active}
+              onOpen={stop}
+            />
+          )}
+        </S.Actions>
       )}
     </Common.Stack>
   )
@@ -431,19 +461,100 @@ function PreparedHomework({
 const loaders = import.meta.glob<{ default: PreparedPractice }>(
   '../Practice/lessons/*.module.ts',
 )
-const views = Object.fromEntries(
-  Object.entries(loaders).map(([path, load]) => [
-    path.split('/').at(-1)!.replace('.module.ts', ''),
-    lazy(async () => {
-      const { default: prepared } = await load()
-      return {
-        default: (props: HomeworkPresentation) => (
-          <PreparedHomework prepared={prepared} {...props} />
-        ),
-      }
-    }),
+const buildViews = (modules: typeof loaders, quizOnly = false) =>
+  Object.fromEntries(
+    Object.entries(modules).map(([path, load]) => [
+      path.split('/').at(-1)!.replace('.module.ts', ''),
+      lazy(async () => {
+        const { default: prepared } = await load()
+        return {
+          default: (props: HomeworkPresentation) => (
+            <PreparedHomework
+              prepared={prepared}
+              quizOnly={quizOnly}
+              {...props}
+            />
+          ),
+        }
+      }),
+    ]),
+  )
+const views = buildViews(loaders)
+const optional = buildViews(
+  import.meta.glob<{ default: PreparedPractice }>([
+    '../Practice/grammar/*.module.ts',
+    '../Practice/lessons/a1-12.module.ts',
+    '../Practice/lessons/a2-01.module.ts',
   ]),
+  true,
 )
+
+/** Teacher-only extension. Keep the assigned tasks, copied links and student catalog unchanged. */
+export function OptionalGrammarQuiz({
+  materialKey,
+  active,
+  onOpen,
+}: {
+  materialKey: string
+  active: boolean
+  onOpen?: () => void
+}) {
+  if (!active || isStudentMaterialView() || !optional[materialKey]) return null
+  return (
+    <GrammarDialog
+      key={materialKey}
+      materialKey={materialKey}
+      onOpen={onOpen}
+    />
+  )
+}
+
+function GrammarDialog({
+  materialKey,
+  onOpen,
+}: {
+  materialKey: string
+  onOpen?: () => void
+}) {
+  const Quiz = optional[materialKey]!
+  const [open, setOpen] = useState(false)
+  const trigger = useRef<HTMLButtonElement>(null)
+  return (
+    <>
+      <Button
+        ref={trigger}
+        size="sm"
+        variant="secondary"
+        onClick={() => {
+          onOpen?.()
+          setOpen(true)
+        }}
+      >
+        Extra quiz
+      </Button>
+      {open && (
+        <ThemeProvider theme={theme}>
+          <Dialog
+            open
+            title="Extra quiz"
+            size="md"
+            closeLabel="Fechar"
+            returnFocusRef={trigger}
+            onClose={() => setOpen(false)}
+          >
+            <Suspense
+              fallback={
+                <Common.Hint role="status">Loading your quiz…</Common.Hint>
+              }
+            >
+              <Quiz active />
+            </Suspense>
+          </Dialog>
+        </ThemeProvider>
+      )}
+    </>
+  )
+}
 export const hasLessonHomework = (key: string) => !!views[key]
 export function LessonHomeworkGallery({
   materialKey,

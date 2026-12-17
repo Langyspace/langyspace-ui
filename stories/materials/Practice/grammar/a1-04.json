@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-04-quiz",
+    "questions": [
+      {
+        "id": "course-a1-04-q01",
+        "prompt": "I get up ___ seven.",
+        "options": [
+          {
+            "id": "a",
+            "text": "on"
+          },
+          {
+            "id": "b",
+            "text": "at"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para uma hora marcada, use at."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para uma hora marcada, use at."
+          }
+        }
+      },
+      {
+        "id": "course-a1-04-q02",
+        "prompt": "She ___ work at nine.",
+        "options": [
+          {
+            "id": "a",
+            "text": "starts"
+          },
+          {
+            "id": "b",
+            "text": "start"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "She pede starts no presente afirmativo."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "She pede starts no presente afirmativo."
+          }
+        }
+      },
+      {
+        "id": "course-a1-04-q03",
+        "prompt": "We play football ___ Fridays.",
+        "options": [
+          {
+            "id": "a",
+            "text": "on"
+          },
+          {
+            "id": "b",
+            "text": "in"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Antes de dias da semana, use on."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Antes de dias da semana, use on."
+          }
+        }
+      },
+      {
+        "id": "course-a1-04-q04",
+        "prompt": "He doesn’t ___ on Sundays.",
+        "options": [
+          {
+            "id": "a",
+            "text": "works"
+          },
+          {
+            "id": "b",
+            "text": "work"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Doesn’t já marca a terceira pessoa. Use work."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Doesn’t já marca a terceira pessoa. Use work."
+          }
+        }
+      },
+      {
+        "id": "course-a1-04-q05",
+        "prompt": "I study ___ the morning.",
+        "options": [
+          {
+            "id": "a",
+            "text": "at"
+          },
+          {
+            "id": "b",
+            "text": "in"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para o período da manhã, diga in the morning."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para o período da manhã, diga in the morning."
+          }
+        }
+      },
+      {
+        "id": "course-a1-04-q06",
+        "prompt": "My class starts ___ six on Mondays.",
+        "options": [
+          {
+            "id": "a",
+            "text": "at"
+          },
+          {
+            "id": "b",
+            "text": "in"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Use at para a hora e on para o dia."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Use at para a hora e on para o dia."
+          }
+        }
+      }
+    ]
+  }
+}

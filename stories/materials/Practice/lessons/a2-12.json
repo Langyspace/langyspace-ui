@@ -8,84 +8,82 @@
     "questions": [
       {
         "id": "course-a2-12-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "How about ___ on Friday?",
         "options": [
           {
             "id": "a",
-            "text": "meeting"
+            "text": "meet"
           },
           {
             "id": "b",
-            "text": "meet"
+            "text": "meeting"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para sugerir uma ação depois de how about, usamos o verbo com ing."
+            "title": "Acertou!",
+            "message": "Com verbo depois de how about, use a forma com ing."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para sugerir uma ação depois de how about, usamos o verbo com ing."
+            "message": "Com verbo depois de how about, use a forma com ing."
           }
-        },
-        "context": "How about ___ on Friday?"
+        }
       },
       {
         "id": "course-a2-12-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "Why don’t we ___ a table?",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "book"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "to book"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de why don’t we, o verbo fica na forma básica."
+            "title": "Acertou!",
+            "message": "Depois de why don’t we, use book sem to."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de why don’t we, o verbo fica na forma básica."
+            "message": "Depois de why don’t we, use book sem to."
           }
-        },
-        "context": "Why don’t we book a table?"
+        }
       },
       {
         "id": "course-a2-12-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "Let’s ___ the time first.",
         "options": [
           {
-            "id": "b",
-            "text": "Let’s to check the time first"
+            "id": "a",
+            "text": "check"
           },
           {
-            "id": "a",
-            "text": "Let’s check the time first"
+            "id": "b",
+            "text": "to check"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de let’s, use o verbo básico, sem to: check."
+            "title": "Acertou!",
+            "message": "Let’s pede a forma base."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de let’s, use o verbo básico, sem to: check."
+            "message": "Let’s pede a forma base."
           }
         }
       },
       {
         "id": "course-a2-12-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "That ___ good.",
         "options": [
           {
             "id": "a",
@@ -99,67 +97,64 @@
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "That é singular, então o verbo fica sounds."
+            "title": "Acertou!",
+            "message": "That é singular. Use sounds."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "That é singular, então o verbo fica sounds."
+            "message": "That é singular. Use sounds."
           }
-        },
-        "context": "That ___ good"
+        }
       },
       {
         "id": "course-a2-12-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "I’d love ___ you.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "join"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "to join"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para dizer que gostaria muito de participar, a combinação é would love to mais o verbo."
+            "title": "Acertou!",
+            "message": "Would love pede to antes do verbo."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para dizer que gostaria muito de participar, a combinação é would love to mais o verbo."
+            "message": "Would love pede to antes do verbo."
           }
-        },
-        "context": "I’d love join you"
+        }
       },
       {
         "id": "course-a2-12-q06",
-        "prompt": "What do you say?",
+        "prompt": "Let’s ___ too late on Saturday.",
         "options": [
           {
             "id": "a",
-            "text": "How about having dinner on Saturday?"
+            "text": "not eat"
           },
           {
             "id": "b",
-            "text": "How about have dinner on Saturday?"
+            "text": "don’t eat"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de how about, uma ação aparece na forma com -ing, como having dinner."
+            "title": "Acertou!",
+            "message": "Para sugerir que algo não seja feito, use let’s not + verbo."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de how about, uma ação aparece na forma com -ing, como having dinner."
+            "message": "Para sugerir que algo não seja feito, use let’s not + verbo."
           }
-        },
-        "context": "A friend asks what to do on Saturday evening. You’d like to share a meal."
+        }
       }
     ]
   },

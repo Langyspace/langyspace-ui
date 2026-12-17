@@ -8,7 +8,7 @@
     "questions": [
       {
         "id": "course-b2-08-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "The person ___ lives here works from home.",
         "options": [
           {
             "id": "a",
@@ -22,70 +22,68 @@
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para identificar uma pessoa na oração relativa, use who."
+            "title": "Acertou!",
+            "message": "Para uma pessoa, use who."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para identificar uma pessoa na oração relativa, use who."
+            "message": "Para uma pessoa, use who."
           }
-        },
-        "context": "The person ___ lives here works from home"
+        }
       },
       {
         "id": "course-b2-08-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "The flat that ___ a balcony is available.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "have"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "O that já ocupa o lugar do sujeito dentro da oração."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "O that já ocupa o lugar do sujeito dentro da oração."
-          }
-        },
-        "context": "The flat that has a balcony is available"
-      },
-      {
-        "id": "course-b2-08-q03",
-        "prompt": "Choose the correct sentence",
-        "options": [
-          {
-            "id": "b",
-            "text": "Flat C, which has a balcony, is available"
-          },
-          {
-            "id": "a",
-            "text": "Flat C, that has a balcony, is available"
+            "text": "has"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Em uma oração relativa entre vírgulas sobre uma coisa, use which, não that."
+            "title": "Acertou!",
+            "message": "That retoma the flat, no singular."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Em uma oração relativa entre vírgulas sobre uma coisa, use which, não that."
+            "message": "That retoma the flat, no singular."
+          }
+        }
+      },
+      {
+        "id": "course-b2-08-q03",
+        "prompt": "Flat C, ___ has a balcony, is available.",
+        "options": [
+          {
+            "id": "a",
+            "text": "which"
+          },
+          {
+            "id": "b",
+            "text": "that"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O detalhe entre vírgulas pede which para uma coisa."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O detalhe entre vírgulas pede which para uma coisa."
           }
         }
       },
       {
         "id": "course-b2-08-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "The flats that ___ a study cost more.",
         "options": [
           {
             "id": "a",
@@ -99,67 +97,64 @@
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "O verbo se refere a flats, no plural: use have."
+            "title": "Acertou!",
+            "message": "That retoma the flats, no plural."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "O verbo se refere a flats, no plural: use have."
+            "message": "That retoma the flats, no plural."
           }
-        },
-        "context": "The flats that ___ a study cost more"
+        }
       },
       {
         "id": "course-b2-08-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "There’s a study, ___ makes work easier.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "what"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "which"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para comentar a ideia anterior inteira, use which, não what."
+            "title": "Acertou!",
+            "message": "Which pode retomar a ideia anterior."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para comentar a ideia anterior inteira, use which, não what."
+            "message": "Which pode retomar a ideia anterior."
           }
-        },
-        "context": "The flat has a study, what makes working easier"
+        }
       },
       {
         "id": "course-b2-08-q06",
-        "prompt": "Which punctuation presents that detail as an aside?",
+        "prompt": "My sister, ___ works from home, needs a study.",
         "options": [
           {
-            "id": "b",
-            "text": "My sister, who works from home, needs a study."
+            "id": "a",
+            "text": "who"
           },
           {
-            "id": "a",
-            "text": "My sister who works from home needs a study."
+            "id": "b",
+            "text": "that"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "As duas vírgulas separam um comentário sobre a irmã já identificada."
+            "title": "Acertou!",
+            "message": "O comentário entre vírgulas sobre uma pessoa pede who."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "As duas vírgulas separam um comentário sobre a irmã já identificada."
+            "message": "O comentário entre vírgulas sobre uma pessoa pede who."
           }
-        },
-        "context": "You have one sister. Readers already know who she is; working from home is an extra detail."
+        }
       }
     ]
   },

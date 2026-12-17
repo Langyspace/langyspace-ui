@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/27f68a733c1f98dfb2a2dd17f35e68bf855568c3b6a6a81517a9f4948439329a.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/b346619ddad8eefd07776b7bcc9169c48ed8eadccc37c82c72767e1587c0a7fc.mp3'
-import quiz01Prompt from '../assets/quiz-audio/4c8f53065d20d0d288eef7ab48a03a2585691b450db8f012c8e0570c37962c0d.mp3'
-import quiz04Prompt from '../assets/quiz-audio/1026b23679bb46bb7b30ae7c3682f41041c6c3af4c332fb09350a8781888ca2c.mp3'
-import quiz92_course_b2_06_q05 from '../assets/quiz-audio/194956c7667e9c8fd639987ef02aa0458cc63ed4e0b83e66f08b38bdc12afba5.mp3'
-import quiz92_course_b2_06_q02 from '../assets/quiz-audio/bfd07f7cb49ec9028fe3a39caa659334371a09f4eb50b7ef5491a478a233e161.mp3'
-import quizNarration1 from '../assets/quiz-audio/a065df792a38b7bb65b093111159379f9bf7f7b2ac3d6ca9eee9fe367fe620a6.mp3'
-import quizNarration2 from '../assets/quiz-audio/3269d4f4d0e21d0a2a56aeb6a1c94f07428d9e974bb83547292e2d2ff0a987d8.mp3'
-import quizNarration3 from '../assets/quiz-audio/3e0b47e4ad76959fdc97f1dd19cf6bdce275e9804caae3ab8203c83fe99ab5b7.mp3'
-import quizNarration4 from '../assets/quiz-audio/3ce917728c9a967b2bd30be1fba475fb539478d577cdf844283e6018953f6873.mp3'
-import quizNarration6 from '../assets/quiz-audio/8bb8b0fc28d856c102a923063e1a8e236a50cd115bc7ac2c030a9b03e28c8f42.mp3'
-import quizNarration7 from '../assets/quiz-audio/313c9ec9dc1463e1553a40fdfd9e422f98f73fcf5dbce2b92bd43e26cf37cff6.mp3'
+import grammarAudio1 from '../assets/quiz-audio/5a6ce25417ba41be113b06929bd5e6c827cc745c4823924318ddcea9dddb5ef8.mp3'
+import grammarAudio2 from '../assets/quiz-audio/1e9e8ab7b189b43d8bbdbbfa82ef15f15d4f6808df28e4edbb80235aa19b6fdc.mp3'
+import grammarAudio3 from '../assets/quiz-audio/3a90998968bfa4853063c1bd6c4fde6b390d7261594fb1013a9dfc7df1759a8f.mp3'
+import grammarAudio4 from '../assets/quiz-audio/e44bce70c3fa332e9ce1f07acf4f8ee7f3de0b093ddd2a6bbd2fbce59b62bac8.mp3'
+import grammarAudio5 from '../assets/quiz-audio/1ce5870f62b85ffe13dd33754ede21b9a00e3149c57a20fb7d209b8d96667df7.mp3'
+import grammarAudio6 from '../assets/quiz-audio/6e6ed9030e48b597aded8880130edd34e0c7dcc96fbead8c44ed04fa15029305.mp3'
+import grammarAudio7 from '../assets/quiz-audio/5879469b935241d06b7d73d4b9d7a51e057b3ba6b4c0f55b28288f37fc3a795c.mp3'
+import grammarAudio8 from '../assets/quiz-audio/8397b45168d672f41b61f3a55a6b26d77b09e98efc35a08adbdbe66088b62add.mp3'
+import grammarAudio9 from '../assets/quiz-audio/cef40b270d76334468053173c8ee80bf8facd114bcb90d21a28ae006f924687e.mp3'
+import grammarAudio10 from '../assets/quiz-audio/5a6a5325d06d4430f68962af331203a2d0aa87283317a7bc65ac491b222a7532.mp3'
+import grammarAudio11 from '../assets/quiz-audio/770a923fd3a28061716859c5bf76a7b266cde7d9720efa9ad740f15bd2fe1e40.mp3'
+import grammarAudio12 from '../assets/quiz-audio/7caa9b81df95bae152ad8eed1ceb87fc95cc01ce0d112518715070854a96410a.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b2-06.json'
 import asset0 from '../assets/audio/3d65c0d127824abef0c42f3d982997f7b86b06e1b615e82efa443feb861f104a.mp3'
@@ -31,63 +31,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-06-q01.prompt',
-      text: 'Complete the sentence. I need to get my screen ___',
-      src: quiz01Prompt,
+      text: 'I need to get my screen ___ today.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b2-06-q01.completion',
-      text: 'I need to get my screen fixed',
-      src: quizNarration1,
+      text: 'I need to get my screen fixed today.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b2-06-q02.prompt',
-      text: 'Is this sentence correct? I had repaired my phone by the technician',
-      src: quiz92_course_b2_06_q02,
+      text: 'I had my phone ___ by a technician.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b2-06-q02.completion',
-      text: 'I had my phone repaired',
-      src: quizNarration2,
+      text: 'I had my phone repaired by a technician.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b2-06-q03.prompt',
-      text: 'Choose the correct sentence. Option one: The phone is been tested. Option two: The phone is being tested.',
-      src: quizEditorial20261129_03,
+      text: 'The phone is ___ tested now.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b2-06-q03.completion',
-      text: 'The phone is being tested',
-      src: quizNarration3,
+      text: 'The phone is being tested now.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b2-06-q04.prompt',
-      text: 'Complete the sentence. The new screen has ___ fitted',
-      src: quiz04Prompt,
+      text: 'The new screen has ___ fitted.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b2-06-q04.completion',
-      text: 'The new screen has been fitted',
-      src: quizNarration4,
+      text: 'The new screen has been fitted.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b2-06-q05.prompt',
-      text: 'Is this sentence correct? Did you get the battery replaced?',
-      src: quiz92_course_b2_06_q05,
+      text: 'Did you get the battery ___ yesterday?',
+      src: grammarAudio9,
     },
     {
       id: 'course-b2-06-q05.completion',
-      text: 'Did you get the battery replaced?',
-      src: quizNarration6,
+      text: 'Did you get the battery replaced yesterday?',
+      src: grammarAudio10,
     },
     {
       id: 'course-b2-06-q06.prompt',
-      text: 'How do you describe the arrangement. Your phone is at a repair shop. A technician is doing the work for you right now. Option one: I’m repairing my phone myself. Option two: I’m getting my phone repaired.',
-      src: quizEditorial20261129_06,
+      text: 'I’m getting my phone ___ at the shop.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b2-06-q06.completion',
-      text: 'I’m getting my phone repaired',
-      src: quizNarration7,
+      text: 'I’m getting my phone repaired at the shop.',
+      src: grammarAudio12,
     },
     {
       id: 'b2-06.shadowing.01',

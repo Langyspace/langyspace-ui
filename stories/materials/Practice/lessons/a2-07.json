@@ -8,7 +8,7 @@
     "questions": [
       {
         "id": "course-a2-07-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "She ___ to book the grill.",
         "options": [
           {
             "id": "a",
@@ -22,144 +22,139 @@
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
+            "title": "Acertou!",
             "message": "Com she, have to vira has to."
           },
           "wrong": {
             "title": "Veja a regra.",
             "message": "Com she, have to vira has to."
           }
-        },
-        "context": "She ___ to book the grill"
+        }
       },
       {
         "id": "course-a2-07-q02",
-        "prompt": "Is this sentence correct?",
+        "prompt": "We don’t ___ to bring chairs.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "has"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "have"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na expressão don’t have to, o to continua antes da ação."
+            "title": "Acertou!",
+            "message": "Don’t pede have."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na expressão don’t have to, o to continua antes da ação."
+            "message": "Don’t pede have."
           }
-        },
-        "context": "We don’t have to bring chairs"
+        }
       },
       {
         "id": "course-a2-07-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "You mustn’t ___ the pool at night.",
         "options": [
           {
             "id": "a",
-            "text": "You mustn’t use the pool at night"
+            "text": "to use"
           },
           {
             "id": "b",
-            "text": "You mustn’t to use the pool at night"
+            "text": "use"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de mustn’t, use o verbo básico, sem to."
+            "title": "Acertou!",
+            "message": "Depois de mustn’t, use a forma base."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de mustn’t, use o verbo básico, sem to."
+            "message": "Depois de mustn’t, use a forma base."
           }
         }
       },
       {
         "id": "course-a2-07-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "Does she ___ to book it?",
         "options": [
           {
             "id": "a",
+            "text": "have"
+          },
+          {
+            "id": "b",
             "text": "has"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "O auxiliar does já marca a terceira pessoa."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "O auxiliar does já marca a terceira pessoa."
+          }
+        }
+      },
+      {
+        "id": "course-a2-07-q05",
+        "prompt": "They ___ leave by ten.",
+        "options": [
+          {
+            "id": "a",
+            "text": "have to"
           },
           {
             "id": "b",
             "text": "have"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de does, use have, sem a marca de terceira pessoa de has."
+            "title": "Acertou!",
+            "message": "Para indicar obrigação antes de leave, use have to."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de does, use have, sem a marca de terceira pessoa de has."
+            "message": "Para indicar obrigação antes de leave, use have to."
           }
-        },
-        "context": "Does she ___ to book it?"
-      },
-      {
-        "id": "course-a2-07-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para dizer que existe uma obrigação, usamos have to antes da ação."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Para dizer que existe uma obrigação, usamos have to antes da ação."
-          }
-        },
-        "context": "They have leave by ten"
+        }
       },
       {
         "id": "course-a2-07-q06",
-        "prompt": "Which sentence gives the rule?",
+        "prompt": "Helping is optional, so Ben ___ help.",
         "options": [
           {
             "id": "a",
-            "text": "He mustn’t clean the pool."
+            "text": "mustn’t"
           },
           {
             "id": "b",
-            "text": "He doesn’t have to clean the pool."
+            "text": "doesn’t have to"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Doesn’t have to indica que a tarefa é opcional."
+            "title": "Acertou!",
+            "message": "Optional dá escolha. Mustn’t indicaria proibição."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Doesn’t have to indica que a tarefa é opcional."
+            "message": "Optional dá escolha. Mustn’t indicaria proibição."
           }
-        },
-        "context": "Cleaning the pool is optional for Ben. He can help if he wants."
+        }
       }
     ]
   },

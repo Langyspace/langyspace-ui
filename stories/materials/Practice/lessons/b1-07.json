@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b1-07-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "I should have ___ earlier.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "book"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "booked"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para avaliar uma decisão passada, usamos should have mais o particípio."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Para avaliar uma decisão passada, usamos should have mais o particípio."
-          }
-        },
-        "context": "I should have ___ earlier"
-      },
-      {
-        "id": "course-b1-07-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "O modal shouldn’t é seguido de have, não had."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "O modal shouldn’t é seguido de have, não had."
-          }
-        },
-        "context": "We shouldn’t have chosen that connection"
-      },
-      {
-        "id": "course-b1-07-q03",
-        "prompt": "Choose the correct sentence",
-        "options": [
-          {
-            "id": "a",
-            "text": "She should have took the direct flight"
-          },
-          {
-            "id": "b",
-            "text": "She should have taken the direct flight"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de should have, use o particípio taken, não took."
+            "title": "Acertou!",
+            "message": "Depois de should have, use booked."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de should have, use o particípio taken, não took."
+            "message": "Depois de should have, use booked."
+          }
+        }
+      },
+      {
+        "id": "course-b1-07-q02",
+        "prompt": "We shouldn’t have ___ that flight.",
+        "options": [
+          {
+            "id": "a",
+            "text": "chose"
+          },
+          {
+            "id": "b",
+            "text": "chosen"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Chose é passado simples. Com have, use chosen."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Chose é passado simples. Com have, use chosen."
+          }
+        }
+      },
+      {
+        "id": "course-b1-07-q03",
+        "prompt": "She should have ___ the direct flight.",
+        "options": [
+          {
+            "id": "a",
+            "text": "taken"
+          },
+          {
+            "id": "b",
+            "text": "took"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de have, use taken. Took é passado simples."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de have, use taken. Took é passado simples."
           }
         }
       },
       {
         "id": "course-b1-07-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "We could have ___ more time.",
         "options": [
           {
             "id": "a",
-            "text": "allowed"
-          },
-          {
-            "id": "b",
             "text": "allowing"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Uma alternativa possível no passado usa could have mais o particípio."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Uma alternativa possível no passado usa could have mais o particípio."
-          }
-        },
-        "context": "We could have ___ more time"
-      },
-      {
-        "id": "course-b1-07-q05",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "allowed"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta, a ordem é could, sujeito, have e particípio."
+            "title": "Acertou!",
+            "message": "Could have allowed mostra uma alternativa passada."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta, a ordem é could, sujeito, have e particípio."
+            "message": "Could have allowed mostra uma alternativa passada."
           }
-        },
-        "context": "What could we had done differently?"
+        }
       },
       {
-        "id": "course-b1-07-q06",
-        "prompt": "Which sentence expresses regret about that choice?",
+        "id": "course-b1-07-q05",
+        "prompt": "What could we ___ done differently?",
         "options": [
           {
-            "id": "b",
-            "text": "I shouldn’t have taken the direct flight."
+            "id": "a",
+            "text": "have"
           },
           {
-            "id": "a",
-            "text": "I should have taken the direct flight."
+            "id": "b",
+            "text": "had"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Should have taken avalia como melhor uma opção que você deixou de escolher."
+            "title": "Acertou!",
+            "message": "Could pede have na forma base antes de done."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Should have taken avalia como melhor uma opção que você deixou de escolher."
+            "message": "Could pede have na forma base antes de done."
           }
-        },
-        "context": "You missed your connection. The direct flight was available, but you didn’t choose it."
+        }
+      },
+      {
+        "id": "course-b1-07-q06",
+        "prompt": "Booking two flights was a mistake I ___ made.",
+        "options": [
+          {
+            "id": "a",
+            "text": "shouldn’t have"
+          },
+          {
+            "id": "b",
+            "text": "should have"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A pessoa lamenta o erro. Use shouldn’t have made."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A pessoa lamenta o erro. Use shouldn’t have made."
+          }
+        }
       }
     ]
   },
@@ -242,7 +237,7 @@
   },
   "homeworkCopy": {
     "title": "Uma decisão de viagem",
-    "first": "Resolver o quiz sobre should have e shouldn't have",
+    "first": "Resolver o quiz sobre should have, shouldn’t have e could have em decisões de viagem",
     "shadowing": "Ouvir e repetir as frases para avaliar decisões passadas",
     "voice": "Mandar um áudio em inglês para a teacher avaliando uma decisão de viagem que não deu certo e explicando o que faria a seguir. Termine com uma pergunta"
   }

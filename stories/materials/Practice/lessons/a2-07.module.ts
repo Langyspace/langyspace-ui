@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/3b31abbbab757755bbb57344c1a6df2e13ff2a01754729fc96062eae70eff831.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/1ca16ddb0d93966a0cc9cd4e36e678161ec9420efad6dad106195379eddab1f3.mp3'
-import quiz01Prompt from '../assets/quiz-audio/cb9a62d3f726f6815091a931281bfd0a2f1530d44828095bdfe09121d4c05aa4.mp3'
-import quiz04Prompt from '../assets/quiz-audio/b228712a2d14c28da29ba2b8f0f0a34e65eb3d915c7ad60f4e06806566a8b10a.mp3'
-import quiz92_course_a2_07_q05 from '../assets/quiz-audio/b810c77a38a0135428bdbff11e0293e47b593f733729a195cb4c5bfc1a9d10c5.mp3'
-import quiz92_course_a2_07_q02 from '../assets/quiz-audio/07c268871ca26d268bad7f46425de8712015f16b5e61c8d1507899ae205b0870.mp3'
-import quizNarration1 from '../assets/quiz-audio/58bf6a9667062f5d881d0327b7095fecd6ccf459427569aef126b581d1d92937.mp3'
-import quizNarration2 from '../assets/quiz-audio/5e9a638db005879a9ed9e1b7d45092b6a5039ada72e8c77faa30065c0a4fea2d.mp3'
-import quizNarration3 from '../assets/quiz-audio/92bc887c31c1fb3eaca2bfd94c4b965446c21a60b820c7cb7199f1125d48412e.mp3'
-import quizNarration5 from '../assets/quiz-audio/0425250a4c354135e2cd5afbf9e559eaa9ffb6b33610be20789f03bb14fdf99b.mp3'
-import quizNarration6 from '../assets/quiz-audio/347aaf390af7dcd6e1e68c860c29777d85a5813b724a56360e653834f4b1c94a.mp3'
-import quizNarration7 from '../assets/quiz-audio/ae598e52c541326bb73dcbfae42e5b07fbd9c9190c88bef5a222fd61a38558f5.mp3'
+import grammarAudio1 from '../assets/quiz-audio/7515ce2a76c19193bf5d744966086b4c4e6097842ac75f36753f3c438549d3b2.mp3'
+import grammarAudio2 from '../assets/quiz-audio/cb272de5c4ce5aef6f05a7d2693e2cf591da38cac7fa079325d06eee814b8543.mp3'
+import grammarAudio3 from '../assets/quiz-audio/9af262c6929e9c7d730edf388c0611394b456842951e0b15b2f4b9984241205a.mp3'
+import grammarAudio4 from '../assets/quiz-audio/865725050e7afc4e6963de0a2ecfe91b95c40e15b5a00254543ab56baf59ad40.mp3'
+import grammarAudio5 from '../assets/quiz-audio/1e4c5d6d8540a0dcbf5740245df454b5169916176165958ea38e7ff202070605.mp3'
+import grammarAudio6 from '../assets/quiz-audio/d00fef0a6697d122de964d5979a6592e476e3fa92e51a3fb556c3ca893b32708.mp3'
+import grammarAudio7 from '../assets/quiz-audio/f087ed0cbf4a87a0d773ed4a0ffca7094c635d09079a1f5ebd1361adc67692f3.mp3'
+import grammarAudio8 from '../assets/quiz-audio/f54a66642af1ed2100f71f73cfbd46094dd5da59fc8b80ea3025508a1a7b2bf9.mp3'
+import grammarAudio9 from '../assets/quiz-audio/7e2f321174ebe5b7613aceb9ec982ae0168efa004c2111f7c6e90a8770968e7f.mp3'
+import grammarAudio10 from '../assets/quiz-audio/de208f3dbdaaec6d9d1ba9cabd609aef4db6a4f2808e7112cd038ca3b3d830e5.mp3'
+import grammarAudio11 from '../assets/quiz-audio/4fd6bec9fd1d499b9722826ad7579b9b75142c21ab893c2aac340db7d3609c70.mp3'
+import grammarAudio12 from '../assets/quiz-audio/44668926688e0386a8771ee70a3ce5c4ffd5392a3aa0daec5fa18c5be9cc0294.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './a2-07.json'
 import asset0 from '../../Course/assets/audio/A207-D81.1.mp3'
@@ -27,63 +27,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-a2-07-q01.prompt',
-      text: 'Complete the sentence. She ___ to book the grill',
-      src: quiz01Prompt,
+      text: 'She ___ to book the grill.',
+      src: grammarAudio1,
     },
     {
       id: 'course-a2-07-q01.completion',
-      text: 'She has to book the grill',
-      src: quizNarration1,
+      text: 'She has to book the grill.',
+      src: grammarAudio2,
     },
     {
       id: 'course-a2-07-q02.prompt',
-      text: 'Is this sentence correct? We don’t have to bring chairs',
-      src: quiz92_course_a2_07_q02,
+      text: 'We don’t ___ to bring chairs.',
+      src: grammarAudio3,
     },
     {
       id: 'course-a2-07-q02.completion',
-      text: 'We don’t have to bring chairs',
-      src: quizNarration2,
+      text: 'We don’t have to bring chairs.',
+      src: grammarAudio4,
     },
     {
       id: 'course-a2-07-q03.prompt',
-      text: 'Choose the correct sentence. Option one: You mustn’t use the pool at night. Option two: You mustn’t to use the pool at night.',
-      src: quizEditorial20261129_03,
+      text: 'You mustn’t ___ the pool at night.',
+      src: grammarAudio5,
     },
     {
       id: 'course-a2-07-q03.completion',
-      text: 'You mustn’t use the pool at night',
-      src: quizNarration3,
+      text: 'You mustn’t use the pool at night.',
+      src: grammarAudio6,
     },
     {
       id: 'course-a2-07-q04.prompt',
-      text: 'Complete the sentence. Does she ___ to book it?',
-      src: quiz04Prompt,
+      text: 'Does she ___ to book it?',
+      src: grammarAudio7,
     },
     {
       id: 'course-a2-07-q04.completion',
       text: 'Does she have to book it?',
-      src: quizNarration5,
+      src: grammarAudio8,
     },
     {
       id: 'course-a2-07-q05.prompt',
-      text: 'Is this sentence correct? They have leave by ten',
-      src: quiz92_course_a2_07_q05,
+      text: 'They ___ leave by ten.',
+      src: grammarAudio9,
     },
     {
       id: 'course-a2-07-q05.completion',
-      text: 'They have to leave by ten',
-      src: quizNarration6,
+      text: 'They have to leave by ten.',
+      src: grammarAudio10,
     },
     {
       id: 'course-a2-07-q06.prompt',
-      text: 'Which sentence gives the rule. Cleaning the pool is optional for Ben. He can help if he wants. Option one: He mustn’t clean the pool. Option two: He doesn’t have to clean the pool.',
-      src: quizEditorial20261129_06,
+      text: 'Helping is optional, so Ben ___ help.',
+      src: grammarAudio11,
     },
     {
       id: 'course-a2-07-q06.completion',
-      text: 'He doesn’t have to clean the pool',
-      src: quizNarration7,
+      text: 'Helping is optional, so Ben doesn’t have to help.',
+      src: grammarAudio12,
     },
     {
       id: 'a2-07.shadowing.01',

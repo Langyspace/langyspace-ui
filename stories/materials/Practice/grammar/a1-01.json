@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a1-01-quiz",
+    "questions": [
+      {
+        "id": "course-a1-01-q01",
+        "prompt": "I ___ from Brazil.",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "am"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para falar de onde você é, use I am from."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para falar de onde você é, use I am from."
+          }
+        }
+      },
+      {
+        "id": "course-a1-01-q02",
+        "prompt": "My name ___ Leo.",
+        "options": [
+          {
+            "id": "a",
+            "text": "is"
+          },
+          {
+            "id": "b",
+            "text": "are"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "My name indica um nome. Use is."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "My name indica um nome. Use is."
+          }
+        }
+      },
+      {
+        "id": "course-a1-01-q03",
+        "prompt": "How ___ you today?",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Na pergunta com you, use are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Na pergunta com you, use are."
+          }
+        }
+      },
+      {
+        "id": "course-a1-01-q04",
+        "prompt": "I ___ not tired today.",
+        "options": [
+          {
+            "id": "a",
+            "text": "do"
+          },
+          {
+            "id": "b",
+            "text": "am"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "A negativa de I am é I am not."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "A negativa de I am é I am not."
+          }
+        }
+      },
+      {
+        "id": "course-a1-01-q05",
+        "prompt": "Where ___ she from?",
+        "options": [
+          {
+            "id": "a",
+            "text": "does"
+          },
+          {
+            "id": "b",
+            "text": "is"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para perguntar a origem com she, use is she from."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para perguntar a origem com she, use is she from."
+          }
+        }
+      },
+      {
+        "id": "course-a1-01-q06",
+        "prompt": "My friends and I ___ excited.",
+        "options": [
+          {
+            "id": "a",
+            "text": "are"
+          },
+          {
+            "id": "b",
+            "text": "am"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "My friends and I equivale a we. Use are."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "My friends and I equivale a we. Use are."
+          }
+        }
+      }
+    ]
+  }
+}

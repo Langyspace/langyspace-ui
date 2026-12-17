@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b1-04-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "It ___ be Kim’s bag.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "must"
           },
           {
-            "id": "a",
-            "text": "must to"
-          }
-        ],
-        "correctOptionId": "b",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de must, usamos o verbo básico."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Depois de must, usamos o verbo básico."
-          }
-        },
-        "context": "It ___ be Kim’s bag"
-      },
-      {
-        "id": "course-b1-04-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "must to"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de might, use o verbo básico: belong, sem -s."
+            "title": "Acertou!",
+            "message": "Must vem seguido de be sem to."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de might, use o verbo básico: belong, sem -s."
+            "message": "Must vem seguido de be sem to."
           }
-        },
-        "context": "The pass might belong to Leo"
+        }
+      },
+      {
+        "id": "course-b1-04-q02",
+        "prompt": "This pass might ___ to Leo.",
+        "options": [
+          {
+            "id": "a",
+            "text": "belong"
+          },
+          {
+            "id": "b",
+            "text": "belongs"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Mesmo com pass no singular, might pede belong."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Mesmo com pass no singular, might pede belong."
+          }
+        }
       },
       {
         "id": "course-b1-04-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "It can’t ___ the right bag.",
         "options": [
           {
-            "id": "b",
-            "text": "It can’t be the bag she described"
+            "id": "a",
+            "text": "is"
           },
           {
-            "id": "a",
-            "text": "It can’t is the bag she described"
+            "id": "b",
+            "text": "be"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de can’t, precisamos da forma básica be."
+            "title": "Acertou!",
+            "message": "Can’t pede a forma base be."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de can’t, precisamos da forma básica be."
+            "message": "Can’t pede a forma base be."
           }
         }
       },
       {
         "id": "course-b1-04-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "Could this ___ your charger?",
         "options": [
-          {
-            "id": "b",
-            "text": "is"
-          },
           {
             "id": "a",
             "text": "be"
+          },
+          {
+            "id": "b",
+            "text": "is"
           }
         ],
         "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Na pergunta, could vem antes do sujeito, mas o verbo seguinte continua be."
+            "title": "Acertou!",
+            "message": "Depois de could e do sujeito, use be."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na pergunta, could vem antes do sujeito, mas o verbo seguinte continua be."
+            "message": "Depois de could e do sujeito, use be."
           }
-        },
-        "context": "Could this ___ your charger?"
+        }
       },
       {
         "id": "course-b1-04-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "The phone must ___ charging.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "needs"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "need"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de must, use need, sem -s, mesmo com sujeito singular."
+            "title": "Acertou!",
+            "message": "Must pede need sem s."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de must, use need, sem -s, mesmo com sujeito singular."
+            "message": "Must pede need sem s."
           }
-        },
-        "context": "The phone must needs charging"
+        }
       },
       {
         "id": "course-b1-04-q06",
-        "prompt": "How do you suggest a possibility without claiming strong evidence?",
+        "prompt": "That ___ be my bag because I left mine at home.",
         "options": [
           {
             "id": "a",
-            "text": "The owner might be travelling."
+            "text": "must"
           },
           {
             "id": "b",
-            "text": "The owner must be travelling."
+            "text": "can’t"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Might indica possibilidade; o cartão não justifica a certeza expressa por must."
+            "title": "Acertou!",
+            "message": "Se a minha ficou em casa, posso descartar essa possibilidade com can’t."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Might indica possibilidade; o cartão não justifica a certeza expressa por must."
+            "message": "Se a minha ficou em casa, posso descartar essa possibilidade com can’t."
           }
-        },
-        "context": "You find a suitcase with a boarding pass. You don’t know whether its owner is travelling or has already returned."
+        }
       }
     ]
   },

@@ -1,0 +1,158 @@
+{
+  "first": {
+    "kind": "quiz",
+    "id": "course-practice-a2-06-quiz",
+    "questions": [
+      {
+        "id": "course-a2-06-q01",
+        "prompt": "My back ___ every time I bend down.",
+        "options": [
+          {
+            "id": "a",
+            "text": "hurt"
+          },
+          {
+            "id": "b",
+            "text": "hurts"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "No presente, my back está no singular. Use hurts."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "No presente, my back está no singular. Use hurts."
+          }
+        }
+      },
+      {
+        "id": "course-a2-06-q02",
+        "prompt": "Both my feet ___ after work.",
+        "options": [
+          {
+            "id": "a",
+            "text": "hurt"
+          },
+          {
+            "id": "b",
+            "text": "hurts"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Feet é o plural de foot. Use hurt."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Feet é o plural de foot. Use hurt."
+          }
+        }
+      },
+      {
+        "id": "course-a2-06-q03",
+        "prompt": "I’d like to ___ an appointment.",
+        "options": [
+          {
+            "id": "a",
+            "text": "make"
+          },
+          {
+            "id": "b",
+            "text": "making"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "I’d like to pede o verbo na forma base."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "I’d like to pede o verbo na forma base."
+          }
+        }
+      },
+      {
+        "id": "course-a2-06-q04",
+        "prompt": "When did the pain ___ yesterday?",
+        "options": [
+          {
+            "id": "a",
+            "text": "started"
+          },
+          {
+            "id": "b",
+            "text": "start"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Did já indica o passado. Use start."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Did já indica o passado. Use start."
+          }
+        }
+      },
+      {
+        "id": "course-a2-06-q05",
+        "prompt": "Could you ___ the time, please?",
+        "options": [
+          {
+            "id": "a",
+            "text": "confirm"
+          },
+          {
+            "id": "b",
+            "text": "to confirm"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Depois de could you, use confirm sem to."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Depois de could you, use confirm sem to."
+          }
+        }
+      },
+      {
+        "id": "course-a2-06-q06",
+        "prompt": "My appointment is ___ half past three.",
+        "options": [
+          {
+            "id": "a",
+            "text": "on"
+          },
+          {
+            "id": "b",
+            "text": "at"
+          }
+        ],
+        "correctOptionId": "b",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Para o horário da consulta, use at."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Para o horário da consulta, use at."
+          }
+        }
+      }
+    ]
+  }
+}

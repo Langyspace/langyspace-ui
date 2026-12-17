@@ -8,158 +8,153 @@
     "questions": [
       {
         "id": "course-b1-05-q01",
-        "prompt": "Complete the sentence",
+        "prompt": "He ___ me the time.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "told"
           },
           {
-            "id": "a",
+            "id": "b",
             "text": "told to"
+          }
+        ],
+        "correctOptionId": "a",
+        "feedback": {
+          "correct": {
+            "title": "Acertou!",
+            "message": "Tell recebe a pessoa diretamente. Use told me."
+          },
+          "wrong": {
+            "title": "Veja a regra.",
+            "message": "Tell recebe a pessoa diretamente. Use told me."
+          }
+        }
+      },
+      {
+        "id": "course-b1-05-q02",
+        "prompt": "She ___ she was busy.",
+        "options": [
+          {
+            "id": "a",
+            "text": "told"
+          },
+          {
+            "id": "b",
+            "text": "said"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Com tell, a pessoa que recebeu a informação vem diretamente depois: told me."
+            "title": "Acertou!",
+            "message": "Com told, precisaríamos indicar a quem ela falou."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Com tell, a pessoa que recebeu a informação vem diretamente depois: told me."
+            "message": "Com told, precisaríamos indicar a quem ela falou."
           }
-        },
-        "context": "He ___ me the time"
-      },
-      {
-        "id": "course-b1-05-q02",
-        "prompt": "Is this sentence correct?",
-        "options": [
-          {
-            "id": "a",
-            "text": "Yes, it’s correct"
-          },
-          {
-            "id": "b",
-            "text": "No, it needs a change"
-          }
-        ],
-        "correctOptionId": "a",
-        "feedback": {
-          "correct": {
-            "title": "Isso mesmo!",
-            "message": "Say não recebe a pessoa diretamente: use said ou said to me."
-          },
-          "wrong": {
-            "title": "Veja a regra.",
-            "message": "Say não recebe a pessoa diretamente: use said ou said to me."
-          }
-        },
-        "context": "She said she was busy"
+        }
       },
       {
         "id": "course-b1-05-q03",
-        "prompt": "Choose the correct sentence",
+        "prompt": "He asked us ___ a key.",
         "options": [
           {
-            "id": "b",
-            "text": "He asked us leave a key"
+            "id": "a",
+            "text": "leave"
           },
           {
-            "id": "a",
-            "text": "He asked us to leave a key"
+            "id": "b",
+            "text": "to leave"
           }
         ],
-        "correctOptionId": "a",
+        "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para transmitir um pedido, usamos asked, a pessoa e to mais o verbo."
+            "title": "Acertou!",
+            "message": "O pedido é asked us to leave."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para transmitir um pedido, usamos asked, a pessoa e to mais o verbo."
+            "message": "O pedido é asked us to leave."
           }
         }
       },
       {
         "id": "course-b1-05-q04",
-        "prompt": "Complete the sentence",
+        "prompt": "She asked me ___ early.",
         "options": [
           {
-            "id": "b",
+            "id": "a",
             "text": "not to call"
           },
           {
-            "id": "a",
-            "text": "to not calling"
+            "id": "b",
+            "text": "not call"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Para transmitir um pedido negativo, a construção ensinada é asked me not to mais o verbo básico."
+            "title": "Acertou!",
+            "message": "Em pedidos negativos, use not to + verbo."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Para transmitir um pedido negativo, a construção ensinada é asked me not to mais o verbo básico."
+            "message": "Em pedidos negativos, use not to + verbo."
           }
-        },
-        "context": "She asked me ___ early"
+        }
       },
       {
         "id": "course-b1-05-q05",
-        "prompt": "Is this sentence correct?",
+        "prompt": "He said he would ___ on Thursday.",
         "options": [
           {
             "id": "a",
-            "text": "Yes, it’s correct"
+            "text": "came"
           },
           {
             "id": "b",
-            "text": "No, it needs a change"
+            "text": "come"
           }
         ],
         "correctOptionId": "b",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Depois de would, o verbo fica na forma básica."
+            "title": "Acertou!",
+            "message": "Depois de would, use come."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Depois de would, o verbo fica na forma básica."
+            "message": "Depois de would, use come."
           }
-        },
-        "context": "He said he would came on Thursday"
+        }
       },
       {
         "id": "course-b1-05-q06",
-        "prompt": "How do you report the news?",
+        "prompt": "Kim ___ Ana that the key was ready.",
         "options": [
           {
-            "id": "b",
-            "text": "Kim told Ana that the key was ready."
+            "id": "a",
+            "text": "told"
           },
           {
-            "id": "a",
-            "text": "Kim said Ana that the key was ready."
+            "id": "b",
+            "text": "said"
           }
         ],
-        "correctOptionId": "b",
+        "correctOptionId": "a",
         "feedback": {
           "correct": {
-            "title": "Isso mesmo!",
-            "message": "Tell recebe a pessoa diretamente, por isso a forma é told Ana."
+            "title": "Acertou!",
+            "message": "Use told Ana. Com said, seria preciso incluir to antes de Ana."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Tell recebe a pessoa diretamente, por isso a forma é told Ana."
+            "message": "Use told Ana. Com said, seria preciso incluir to antes de Ana."
           }
-        },
-        "context": "Ana didn’t know whether the key was ready. Kim gave her the good news."
+        }
       }
     ]
   },

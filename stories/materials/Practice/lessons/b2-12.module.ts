@@ -1,15 +1,15 @@
-import quizEditorial20261129_06 from '../assets/quiz-audio/cc44a75472927fae9c10d272986fb3dddc6ac6a7bf8b46df3c0f40ab39c2ee07.mp3'
-import quizEditorial20261129_03 from '../assets/quiz-audio/404d0d6a7a3364be19d8c0c378a677eca5e1996e2b9216c11eaa0f00f358ee12.mp3'
-import quiz01Prompt from '../assets/quiz-audio/3faff9d06dd17ce71afcc4bdcc23e6b0445f70abb7da6ba96bd8b752e512e986.mp3'
-import quiz04Prompt from '../assets/quiz-audio/89d06ff8fa9360f844c2c9b75d2b8177ffeed3d1d8c43892f0aeb8b07e01351c.mp3'
-import quiz06Completion from '../assets/quiz-audio/ba8c8d0f0f6a1cd27cc8d64865ff0f62189cdc850f7b133d2c3ca8762347f91e.mp3'
-import quiz92_course_b2_12_q05 from '../assets/quiz-audio/d33e6d57f85851ec7c6ff57d6300a94d5bd96d6852dd8f6396da7f27ca0b6143.mp3'
-import quiz92_course_b2_12_q02 from '../assets/quiz-audio/461cac836ad73a5127c65670abea283317df3ee5986ba74fd562587c03a6cb70.mp3'
-import quizNarration1 from '../assets/quiz-audio/edf3f430ef015d2e612aef34917eb767503621739f7c5f8c853f741e261f8663.mp3'
-import quizNarration2 from '../assets/quiz-audio/347f9cef43ed01fcf3aba88f935cec15965e0ade5e3a67cdf5d539fd07b52267.mp3'
-import quizNarration3 from '../assets/quiz-audio/f932294acf81f18188e9a0f820d598e7009c79520140fba8b807054a32371822.mp3'
-import quizNarration4 from '../assets/quiz-audio/61a8946e94bae2b339f8af24b859988984458f770944390a7cac6ee9d77f7743.mp3'
-import quizNarration5 from '../assets/quiz-audio/d51e9b5e80aca8bdc199b6ece5bc0971da665da15e924148614728e183ebe4b8.mp3'
+import grammarAudio1 from '../assets/quiz-audio/ec1f029043e43f1def88aca3856c28d310595bf4b7176d3f9d19447951c06f57.mp3'
+import grammarAudio2 from '../assets/quiz-audio/8261b99b58d1bbc267124d6f9c327b38713d7fa42c960e9c35107a72c91b4655.mp3'
+import grammarAudio3 from '../assets/quiz-audio/6f3f3ef8c1b4e3f8fa3fa805f7fe868c02841dc1981e8ff62c201de54d96d958.mp3'
+import grammarAudio4 from '../assets/quiz-audio/9cb31cc0bd050b8b95b8bb679e19941f40ee3fe857b4361e7c6288ef121f1c2a.mp3'
+import grammarAudio5 from '../assets/quiz-audio/27c7d2ba7ab7bc54ea9deb64dc027113040281c16ed261552d2ce3f410ed496c.mp3'
+import grammarAudio6 from '../assets/quiz-audio/4090f0d13e32b18420bd40c1c0e413caa46a469b298e262c72d70f515728ed6c.mp3'
+import grammarAudio7 from '../assets/quiz-audio/60e689e335af88b7c24bef460187fb7e85d959afc0026500225b0522a5f705d8.mp3'
+import grammarAudio8 from '../assets/quiz-audio/2bbb4e9e2e403d79b19ebe63c643d310f0362fbbebe4bef90fc6361a6e2915a6.mp3'
+import grammarAudio9 from '../assets/quiz-audio/f5fafca6f07ed103aeb0abfa784b05cc4b68659159c6a5c669e5ea208fe80270.mp3'
+import grammarAudio10 from '../assets/quiz-audio/7df705e89a7a51400dedadc3df8eb781d498ee48e69d9464b8852e6ca17fb532.mp3'
+import grammarAudio11 from '../assets/quiz-audio/851f91bae2ece8db20cd693d5283eac30a3a3d2ce23125123ffcc70e83fdde63.mp3'
+import grammarAudio12 from '../assets/quiz-audio/d24d79f6f1bc0bbf00bdc13facd31636ba1c097a9c2455b38d06ce4693281019.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b2-12.json'
 import asset0 from '../assets/audio/37d681e38127601727ac9cd8e2a8baf08401c931e4ffb44c475054502163511e.mp3'
@@ -31,63 +31,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-12-q01.prompt',
-      text: 'Complete the sentence. ___ the noise, I could concentrate',
-      src: quiz01Prompt,
+      text: 'I could concentrate ___ the noise.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b2-12-q01.completion',
-      text: 'Despite the noise, I could concentrate',
-      src: quizNarration1,
+      text: 'I could concentrate despite the noise.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b2-12-q02.prompt',
-      text: 'Is this sentence correct? Although phones distract, they can help',
-      src: quiz92_course_b2_12_q02,
+      text: 'Phones can help ___ they sometimes distract us.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b2-12-q02.completion',
-      text: 'Although phones distract, they can help',
-      src: quizNarration2,
+      text: 'Phones can help although they sometimes distract us.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b2-12-q03.prompt',
-      text: 'Choose the correct sentence. Option one: Despite using headphones, she heard the alerts. Option two: Despite use headphones, she heard the alerts.',
-      src: quizEditorial20261129_03,
+      text: 'She heard the alert despite ___ headphones.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b2-12-q03.completion',
-      text: 'Despite using headphones, she heard the alerts',
-      src: quizNarration3,
+      text: 'She heard the alert despite wearing headphones.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b2-12-q04.prompt',
-      text: 'Complete the sentence. Messages distract, ___ a reading tool can help',
-      src: quiz04Prompt,
+      text: 'Some apps distract us, ___ others help us read.',
+      src: grammarAudio7,
     },
     {
       id: 'course-b2-12-q04.completion',
-      text: 'Messages distract, whereas a reading tool can help',
-      src: quizNarration4,
+      text: 'Some apps distract us, whereas others help us read.',
+      src: grammarAudio8,
     },
     {
       id: 'course-b2-12-q05.prompt',
-      text: 'Is this sentence correct? While of I support the rule, I’d allow an exception',
-      src: quiz92_course_b2_12_q05,
+      text: 'I’d allow an exception ___ supporting the rule.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b2-12-q05.completion',
-      text: 'While I support the rule, I’d allow an exception',
-      src: quizNarration5,
+      text: 'I’d allow an exception despite supporting the rule.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b2-12-q06.prompt',
-      text: 'Which sentence presents consistency as the point you concede. You support a consistent school rule. A student needs a medical device, so you accept an exception. Option one: Although consistency matters, I’d allow a medical exception. Option two: Because consistency matters, I’d allow a medical exception.',
-      src: quizEditorial20261129_06,
+      text: 'I’d allow an exception ___ consistency matters.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b2-12-q06.completion',
-      text: 'Although consistency matters, I’d allow a medical exception.',
-      src: quiz06Completion,
+      text: 'I’d allow an exception even though consistency matters.',
+      src: grammarAudio12,
     },
     {
       id: 'b2-12.shadowing.01',

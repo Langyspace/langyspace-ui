@@ -1,15 +1,15 @@
-import quizEditorial20261129_03 from '../assets/quiz-audio/68836e483aae061110f74a47dcdeeec554a5e3150b96fed0d6a675421cb527ee.mp3'
-import quizEditorial20261129_06 from '../assets/quiz-audio/600ff33d3e04fbae09adfd84c5e01cf4dd01fab287c912e6285b298a2266046c.mp3'
-import quiz01Prompt from '../assets/quiz-audio/2a96d9046b9f77288049bc57887181a1fb8e70e434adaec4002fa2a3e289795b.mp3'
-import quiz03Completion from '../assets/quiz-audio/c7f6947eaf712aee15aa712c9b4dca9733218d85259de16d5d3d475b801f8d84.mp3'
-import quiz04Prompt from '../assets/quiz-audio/58a132ddf7c27592d0c796c23c77994dd1b5131ae5b3e2e1c96d1b8fd9b63057.mp3'
-import quiz92_course_b2_02_q05 from '../assets/quiz-audio/c09622146c739998f435e9367587b02cffacba02085399d4166631297a537a50.mp3'
-import quiz92_course_b2_02_q02 from '../assets/quiz-audio/fdf9fec5e5a7a3485899906738fd5cd058aa5717fa21a4d15ccf8b5c60dc868f.mp3'
-import quizNarration1 from '../assets/quiz-audio/16f5479e815f669ac33224f38c027dd25c21303687da1d3421fad6077ac9735c.mp3'
-import quizNarration2 from '../assets/quiz-audio/2774b93069c3c2a669e718efe513dfb23775e25092af938b9543ad6b96d6cf3b.mp3'
-import quizNarration5 from '../assets/quiz-audio/5928f01c6836a6deb901dc16cf8e4890acef05bf361a321a5bff0ac39c041f8c.mp3'
-import quizNarration6 from '../assets/quiz-audio/5c030ff71ec0d3e1531a95acb9020756a868da4667cc13ba319c2434708738bc.mp3'
-import quizNarration7 from '../assets/quiz-audio/aaec274c2c848fcabbf62f339504e152acde17fbde68a89e9a91f6f16b4df616.mp3'
+import grammarAudio1 from '../assets/quiz-audio/49ed147f53df3aece6e95017cd5168862dcdaf4c3ebf29b673b84a6e0f862d2a.mp3'
+import grammarAudio2 from '../assets/quiz-audio/28a62d711a0d1a64e1b568c48d10d95ada652a0fc524923e6971c2c34cf8ffba.mp3'
+import grammarAudio3 from '../assets/quiz-audio/f52375ed987da0adb267ef5ec0511208a3a50f91f67c0fb2f9d1167a6379e627.mp3'
+import grammarAudio4 from '../assets/quiz-audio/a155ed9cb5b8f004d5bb2030198b9809db71be17d802e2ecb080a03e33f1dbe7.mp3'
+import grammarAudio5 from '../assets/quiz-audio/565ac204ae8efcdb87251463ed52f490bf3bcd6a1ed182cf3aba2423e6e3dcd3.mp3'
+import grammarAudio6 from '../assets/quiz-audio/82a9b5ec853a57fadf66c468788e8f40ccbc9471aec40bd2ff87ddce271690d1.mp3'
+import grammarAudio7 from '../assets/quiz-audio/cc22b45b4b8aebc428c653634a4ebc298c3ba8599dd3130c5553dacd52b8aa33.mp3'
+import grammarAudio8 from '../assets/quiz-audio/528ce0319fe052803d25b075838ff008a03fee381116580dbc6598b6a2e8c37d.mp3'
+import grammarAudio9 from '../assets/quiz-audio/d77bc069de97946aa453940edf36c06f4801adc3c5d991fd4c4fd7f1776e8616.mp3'
+import grammarAudio10 from '../assets/quiz-audio/b9b41948270f95e00e7c1846678c09912dbfd45d83add34ed76526478350c778.mp3'
+import grammarAudio11 from '../assets/quiz-audio/8ae2b500d962adb1d3aca60aed7d5b23365ded82f39c8c9c0bb189a82d49d4df.mp3'
+import grammarAudio12 from '../assets/quiz-audio/f7fb64564951bf72c7beab3b627899d9cd820b7e35a2814a802a8cab1110cc2b.mp3'
 import type { PreparedPractice } from '../Practice.types'
 import data from './b2-02.json'
 import asset0 from '../../Course/assets/audio/B202-D81.1.mp3'
@@ -31,63 +31,63 @@ const prepared: PreparedPractice = {
   recordings: [
     {
       id: 'course-b2-02-q01.prompt',
-      text: 'Complete the sentence. I’ll have ___ by Friday',
-      src: quiz01Prompt,
+      text: 'I’ll have ___ by Friday.',
+      src: grammarAudio1,
     },
     {
       id: 'course-b2-02-q01.completion',
-      text: 'I’ll have finished by Friday',
-      src: quizNarration1,
+      text: 'I’ll have finished by Friday.',
+      src: grammarAudio2,
     },
     {
       id: 'course-b2-02-q02.prompt',
-      text: 'Is this sentence correct? At ten, I’ll be hand over the packs',
-      src: quiz92_course_b2_02_q02,
+      text: 'At ten I’ll be ___ over the packs.',
+      src: grammarAudio3,
     },
     {
       id: 'course-b2-02-q02.completion',
-      text: 'At ten, I’ll be handing over the packs',
-      src: quizNarration2,
+      text: 'At ten I’ll be handing over the packs.',
+      src: grammarAudio4,
     },
     {
       id: 'course-b2-02-q03.prompt',
-      text: 'Which update matches the schedule. Printing runs from eleven until two. The client has asked what to expect at noon. Option one: At noon, we’ll still be printing the packs. Option two: By noon, we’ll have printed the packs.',
-      src: quizEditorial20261129_03,
+      text: 'At noon we’ll still ___ printing the packs.',
+      src: grammarAudio5,
     },
     {
       id: 'course-b2-02-q03.completion',
-      text: 'At noon, we’ll still be printing the packs.',
-      src: quiz03Completion,
+      text: 'At noon we’ll still be printing the packs.',
+      src: grammarAudio6,
     },
     {
       id: 'course-b2-02-q04.prompt',
-      text: 'Complete the sentence. Will ___ checked everything by then?',
-      src: quiz04Prompt,
+      text: 'Will ___ checked everything by then?',
+      src: grammarAudio7,
     },
     {
       id: 'course-b2-02-q04.completion',
       text: 'Will you have checked everything by then?',
-      src: quizNarration5,
+      src: grammarAudio8,
     },
     {
       id: 'course-b2-02-q05.prompt',
-      text: 'Is this sentence correct? We’ll finish provided the brief stays the same',
-      src: quiz92_course_b2_02_q05,
+      text: 'We’ll finish on time provided the brief ___ unchanged.',
+      src: grammarAudio9,
     },
     {
       id: 'course-b2-02-q05.completion',
-      text: 'We’ll finish provided the brief stays the same',
-      src: quizNarration6,
+      text: 'We’ll finish on time provided the brief remains unchanged.',
+      src: grammarAudio10,
     },
     {
       id: 'course-b2-02-q06.prompt',
-      text: 'Choose the correct sentence. Option one: We’ll be ready as long as the client approves it. Option two: We’ll be ready as long as the client approve it.',
-      src: quizEditorial20261129_06,
+      text: 'We’ll be ready as long as the client ___ it.',
+      src: grammarAudio11,
     },
     {
       id: 'course-b2-02-q06.completion',
-      text: 'We’ll be ready as long as the client approves it',
-      src: quizNarration7,
+      text: 'We’ll be ready as long as the client approves it.',
+      src: grammarAudio12,
     },
     {
       id: 'b2-02.shadowing.01',
