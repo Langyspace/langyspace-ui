@@ -21,6 +21,9 @@ export const Switch = styled(SegmentedControl<'reference' | 'questions'>)`
 export const compactDialogue =
   "[data-question-view='reference'] > [data-reference-panel] > [data-learning-dialogue]"
 
+// Measure overlapping media panels together. Dialogues keep their own scroll pane.
+const mediaLayout = ':is(:has([data-inline-video]), [data-listens] > *)'
+
 /** Keep both panels mounted for media, form values and revealed answers. */
 export const compactQuestionPanels = css`
   @container (max-width: ${theme.breakpoints.sm}) {
@@ -42,18 +45,36 @@ export const compactQuestionPanels = css`
           padding: ${theme.spacing[1]};
         }
       }
+      &${mediaLayout} {
+        > [data-reference-panel],
+        > [data-question-panel] {
+          grid-area: 2 / 1;
+          align-self: start;
+        }
+      }
       > ${Switch} {
         display: inline-flex;
         justify-self: center;
       }
     }
     [data-slide-fit]
-      &[data-question-view='questions']
+      &[data-question-view]
       > [data-question-panel]
-      > [data-section-label],
+      > [data-section-label] {
+      display: none;
+    }
     [data-slide-fit] &[data-question-view='reference'] > [data-question-panel],
     [data-slide-fit]
       &[data-question-view='questions']
+      > [data-reference-panel] {
+      visibility: hidden;
+      pointer-events: none;
+    }
+    [data-slide-fit]
+      &:not(${mediaLayout})[data-question-view='reference']
+      > [data-question-panel],
+    [data-slide-fit]
+      &:not(${mediaLayout})[data-question-view='questions']
       > [data-reference-panel] {
       display: none;
     }

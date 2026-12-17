@@ -172,6 +172,53 @@ export const PresentBe: Story = {
 export const Listening: Story = {
   args: { initialPageId: 's9', learnerName: 'Carla' },
 }
+const checkMediaSwitch: Story['play'] = async ({ canvasElement, args }) => {
+  const page = canvasElement.querySelector<HTMLElement>(
+    `[data-slide-id="${args.initialPageId}"]`,
+  )!
+  const activity = within(page)
+  const media = page.querySelector<HTMLElement>('[data-reference-panel]')!
+  const questions = page.querySelector<HTMLElement>('[data-question-panel]')!
+  const tabs = activity.queryByRole('group', { name: 'Exercise view' })
+  if (!tabs) {
+    await expect(media).toBeVisible()
+    await expect(questions).toBeVisible()
+    return
+  }
+  await document.fonts.ready
+  const settle = () =>
+    new Promise<void>((done) =>
+      requestAnimationFrame(() => requestAnimationFrame(() => done())),
+    )
+  await settle()
+  const origin = tabs.getBoundingClientRect()
+  const heading = page.querySelector('h2, h1')!
+  const top = heading.getBoundingClientRect().top
+  for (const name of ['Questions', /^(Audio|Video)$/]) {
+    const button = within(tabs).getByRole('button', { name })
+    await userEvent.click(button)
+    await settle()
+    await expect(button).toHaveAttribute('aria-pressed', 'true')
+    await expect(name === 'Questions' ? questions : media).toBeVisible()
+    await expect(name === 'Questions' ? media : questions).not.toBeVisible()
+    const current = tabs.getBoundingClientRect()
+    await expect(Math.abs(current.top - origin.top)).toBeLessThan(1)
+    await expect(Math.abs(current.height - origin.height)).toBeLessThan(1)
+    await expect(
+      Math.abs(heading.getBoundingClientRect().top - top),
+    ).toBeLessThan(1)
+  }
+}
+export const ListeningOnPhone: Story = {
+  ...Listening,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  play: checkMediaSwitch,
+}
+export const WatchAndTalkOnPhone: Story = {
+  args: { initialPageId: 's_video_intro' },
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  play: checkMediaSwitch,
+}
 export const Homework: Story = {
   name: 'Use YouTube in English',
   args: { initialPageId: 's13' },

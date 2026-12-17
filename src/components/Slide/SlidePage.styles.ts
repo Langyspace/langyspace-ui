@@ -67,8 +67,7 @@ export const Root = styled.div.withConfig({
     [data-slide-fit] &:has([data-question-view]) {
       justify-content: flex-start;
     }
-    [data-slide-fit]
-      &:has([data-question-view='reference'] [data-inline-video]) {
+    [data-slide-fit] &:has([data-question-view] [data-inline-video]) {
       justify-content: center;
     }
     [data-slide-fit] &:has(${compactDialogue}) {

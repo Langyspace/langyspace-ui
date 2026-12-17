@@ -82,6 +82,12 @@ Além de abrir o arquivo da aula, reproduza o ponto de entrada relatado. No Teac
 
 No teste de A2.04, abra “Are you doing anything on Saturday?” pelo material sugerido, com um clique simples. A professora deve conseguir voltar à aula correta com as anotações preservadas. Teste separadamente a abertura intencional de outra guia e o botão do Meet. Quando o comportamento depender do navegador ou do aplicativo instalado, registre separadamente o que o vídeo mostra, o que foi reproduzido e o que ainda exige teste no aparelho. Documente a correção de navegação no Teacher para que outras aulas usem o mesmo comportamento.
 
+### Posição das abas de mídia e perguntas
+
+A professora precisa conseguir voltar ao vídeo ou ao áudio com o dedo no mesmo lugar. No celular, reserve o espaço do maior painel e mantenha estáveis o título, a escala e o seletor. O painel oculto fica fora da navegação por teclado. No computador, confira os dois painéis lado a lado.
+
+Use dois exemplos da A1.01. Em *Listen and answer* (página 25), alterne **Audio → Questions → Audio**. Em *Watch and answer* (página 27), alterne **Video → Questions → Video**. Compare o topo do título, a altura dos botões e a posição do seletor em uma tela alta e outra baixa, com as mesmas perguntas. Repita depois de abrir uma dica. Se o título muda de altura na tela, investigue o alinhamento. Se a letra e os botões também mudam de tamanho, confira a escala usada para encaixar a página. Teste o vídeo carregado e confira se a última pergunta continua ao alcance.
+
 ## Como registrar o resultado da revisão
 
 Localize a mensagem original pelo material, exercício e ação. Use a legenda do grupo de revisão de materiais na mensagem que descreve o problema. Se uma captura só ilustra o relato, mantenha o status no texto que identifica a tarefa.

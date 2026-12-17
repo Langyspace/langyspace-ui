@@ -254,7 +254,7 @@ export const FitContent = styled.div<{ $scale: number; $answerSpace: number }>`
   /* Short phones need enough line length before fitting questions to a single page. */
   @container (max-width: ${theme.breakpoints.xs}) and (max-height: ${theme.viewportHeights.sm}) {
     &:has([data-question-view]):not(
-        :has([data-question-view='reference'] [data-inline-video]),
+        :has([data-question-view] [data-inline-video]),
         :has(${compactDialogue})
       ) {
       width: 130%;

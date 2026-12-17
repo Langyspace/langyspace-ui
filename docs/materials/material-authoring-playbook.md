@@ -124,6 +124,8 @@ Cada áudio novo, substituído ou vinculado a outro conteúdo passa pela [triage
 
 ## 8. Revisar localmente e lançar uma entrega coerente
 
+Em atividades com áudio ou vídeo, [alterne entre a mídia e as perguntas](content-planning-guidelines.md#posição-das-abas-de-mídia-e-perguntas) em um celular alto e outro baixo. Confira se o dedo pode voltar ao mesmo botão sem procurar o seletor de novo.
+
 Teste a abertura do material [a partir da aula agendada e do catálogo](content-planning-guidelines.md#teste-do-percurso-da-professora). Registre onde ele abriu, se a sessão foi mantida e como a professora voltou à aula. Ao corrigir um problema repetível, [atualize a regra e seu teste](content-planning-guidelines.md#como-manter-este-guia) na mesma entrega.
 
 Durante a revisão página por página, aplicar o feedback e manter um resumo atual do resultado, separado do histórico de tentativas. [Atualizar o status no relato original](content-planning-guidelines.md#como-registrar-o-resultado-da-revisão) ao confirmar a publicação e novamente quando a pessoa testar a alteração em aula. Se o relato reúne vários pontos, conferir cada um antes de avançar o status. Não repetir build, export, publicação ou auditoria de todo o catálogo a cada comentário.
