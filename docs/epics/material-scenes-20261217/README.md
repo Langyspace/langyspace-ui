@@ -17,7 +17,7 @@ As imagens vieram da ferramenta integrada image_gen com o prompt literal Langy v
 
 - Em A1.09, a funcionária atende em balcão aberto. As duas mãos que participam da troca estão visíveis e separadas.
 - Em A2.05, o motorista apoia o braço na janela. A porta encobre o volante e só o encosto do banco fica atrás dele.
-- Em A2.09, os dois adultos estão em lados opostos da bicicleta. É possível ver os quatro sapatos, o descanso e as duas rodas sobre a calçada.
+- Em A2.09, os dois adultos estão em lados opostos da bicicleta. É possível ver os quatro sapatos, o descanso e as duas rodas sobre a calçada. A área livre de céu no canto superior esquerdo recebe o marcador 5/6 sem cobrir as pessoas.
 - Em C1.06, Ana compara o custo de morar perto do trabalho com o deslocamento de quem mora longe. Os prédios e as moedas se apoiam na mesa. Os braços ficam abaixo da mesa.
 
 Os três quadros de múltipla escolha passaram de 1536 × 1024 para 1200 × 800 com `cwebp -resize 1200 800 -q 93 -m 6`. Todos conservam o quadro completo e a proporção original.
@@ -32,7 +32,7 @@ Abri os três cartões no celular simulado da página de dever no leitor em desk
 
 ## Evidências e validação
 
-A [comparação no leitor da biblioteca](../../../.github/evidence/material-scenes-20261217/) tem 16 pares nas dimensões e nos estados da tabela. A captura usa Chromium com tema escuro, zoom padrão, animações desativadas, dados locais e a mesma seleção antes e depois. A árvore Git de `stories/materials` passou de `ad96036b7030595958be189ac1561cde066c4bd4` para `ee04a526e791f2f2d8b2b99ea8fccf87b5f14c42`. A alteração posterior da base em `a76a0192` afeta apenas documentação.
+A [comparação no leitor da biblioteca](../../../.github/evidence/material-scenes-20261217/) tem 16 pares nas dimensões e nos estados da tabela. A captura usa Chromium com tema escuro, zoom padrão, animações desativadas, dados locais e a mesma seleção antes e depois. A árvore Git de `stories/materials` passou de `ad96036b7030595958be189ac1561cde066c4bd4` para `80170528dcd46af9f6bb07e6c68e5035253db844`. A alteração posterior da base em `a76a0192` afeta apenas documentação.
 
 Os cinco testes de `ClassroomChoices`, `FlashcardsMinimum124` e `HomeworkMedia131` passaram. O leitor abriu as quatro páginas nos dois tamanhos, exibiu as três alternativas, mostrou a seleção correta e revelou o exemplo do primeiro item de vocabulário.
 
