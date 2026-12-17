@@ -396,9 +396,10 @@
       "id": "s72",
       "kind": "dialogue",
       "title": "Complete the conversation",
-      "instruction": "You are Ana and Teacher is Kim. Say the missing words as you practise, swap roles, then answer the questions",
+      "instruction": "You are Ana. Listen to Kim and complete your lines aloud. Check the gaps, then answer the questions",
       "minutes": 2,
       "eyebrow": "Guided conversation",
+      "supportAfterGaps": true,
       "lines": [
         {
           "id": "G.1",
@@ -412,6 +413,7 @@
           "speaker": "Ana",
           "text": "This is my sister, Bia",
           "translation": "Essa é minha irmã, Bia",
+          "unrevealedTranslation": "Essa é …, Bia",
           "parts": [
             "This is ",
             {
@@ -427,14 +429,6 @@
           "speaker": "Kim",
           "text": "Is she a teacher?",
           "translation": "Ela é professora?",
-          "parts": [
-            "",
-            {
-              "id": "A103.gap.2",
-              "answer": "Is"
-            },
-            " she a teacher?"
-          ],
           "audioText": "Is she a teacher?"
         },
         {
@@ -442,13 +436,13 @@
           "speaker": "Ana",
           "text": "No, she isn’t. She’s a cook",
           "translation": "Não. Ela é cozinheira",
+          "unrevealedTranslation": "Não. Ela é …",
           "parts": [
-            "No, she ",
+            "No, she isn’t. She’s ",
             {
               "id": "A103.gap.3",
-              "answer": "isn’t"
-            },
-            ". She’s a cook"
+              "answer": "a cook"
+            }
           ],
           "audioText": "No, she isn’t. She’s a cook."
         },
@@ -457,14 +451,6 @@
           "speaker": "Kim",
           "text": "Where is she from?",
           "translation": "De onde ela é?",
-          "parts": [
-            "",
-            {
-              "id": "A103.gap.4",
-              "answer": "Where"
-            },
-            " is she from?"
-          ],
           "audioText": "Where is she from?"
         },
         {
@@ -472,6 +458,7 @@
           "speaker": "Ana",
           "text": "She’s from Recife",
           "translation": "Ela é de Recife",
+          "unrevealedTranslation": "Ela é … Recife",
           "parts": [
             "She’s ",
             {
@@ -486,29 +473,30 @@
       "questions": [
         {
           "id": "bia",
-          "prompt": "What’s Bia’s job?",
-          "hint": "She’s a …",
-          "answer": "Bia is a cook"
+          "prompt": "Does Ana introduce one person or two?",
+          "hint": "Look at Ana’s first answer.",
+          "answer": "Ana introduces one person, her sister Bia."
         },
         {
           "id": "s72.q98.2",
-          "prompt": "Who is Bia?",
-          "hint": "She’s Ana’s …",
-          "answer": "Bia is Ana’s sister"
+          "prompt": "Is Kim right about Bia’s job?",
+          "hint": "Listen for Ana’s yes or no.",
+          "answer": "No. Bia is a cook."
         },
         {
           "id": "s72.q98.3",
-          "prompt": "Where is Bia from?",
-          "hint": "She’s from …",
-          "answer": "Bia is from Recife"
+          "prompt": "Which question does Kim ask about Bia’s city?",
+          "hint": "Listen for the question word for a place.",
+          "answer": "Kim asks, “Where is she from?”"
         }
-      ]
+      ],
+      "teacherNotes": "Read or play Kim’s questions. Pause for Ana’s reply. Recall Bia’s family link and job from the family picture. Reveal each gap after the learner tries. The Portuguese hint keeps the gap. Ana’s audio and full translation are optional checks. After the dialogue, use the questions to check who Ana introduced, what Kim got wrong and how Kim asked about a city."
     },
     {
       "id": "s11",
       "kind": "introductions",
       "title": "Introduce someone",
-      "instruction": "Choose someone in Ana’s family. Introduce them, adding a job or a city",
+      "instruction": "You are Ana. Show Kim your family photo. Introduce one person or your parents and add a job or a city",
       "minutes": 6,
       "eyebrow": "Practice",
       "image": {
@@ -530,14 +518,14 @@
             },
             {
               "label": "Family",
-              "value": "Ana’s brother"
+              "value": "My brother"
             },
             {
               "label": "Job",
               "value": "student"
             }
           ],
-          "hint": "Start with “This is my brother…”. Add his job"
+          "hint": "Start with “This is my …”. Add Leo’s job"
         },
         {
           "id": "bia",
@@ -545,11 +533,11 @@
           "xPercent": 68.6,
           "yPercent": 77,
           "introduction": "This is my sister, Bia.",
-          "detail": "She’s a cook. She’s from Recife",
+          "detail": "She’s a cook",
           "facts": [
             {
               "label": "Family",
-              "value": "Ana’s sister"
+              "value": "My sister"
             },
             {
               "label": "Job",
@@ -560,11 +548,11 @@
               "value": "Recife"
             }
           ],
-          "hint": "Start with “This is my sister…”. Add her job or city"
+          "hint": "Start with “This is my …”. Add Bia’s job or city"
         },
         {
           "id": "parents",
-          "label": "Ana’s parents",
+          "label": "My parents",
           "xPercent": 41.5,
           "yPercent": 38,
           "introduction": "These are my parents.",
@@ -572,10 +560,10 @@
           "facts": [
             {
               "label": "Family",
-              "value": "Ana’s parents"
+              "value": "My parents"
             },
             {
-              "label": "Mother’s job",
+              "label": "My mother’s job",
               "value": "doctor"
             },
             {
@@ -583,10 +571,10 @@
               "value": "Recife"
             }
           ],
-          "hint": "Use “These are…” for two people. Add their city"
+          "hint": "Use “These are my …”. Add their city"
         }
       ],
-      "teacherNotes": "The learner speaks as Ana. Choose Leo, Bia and the parents in any order; the facts are always visible. Ask for an introduction and one detail. The optional model combines the same facts, without a secret goal or guessing. No new personal information is required."
+      "teacherNotes": "Set the role before choosing: “You are Ana. I’m looking at your family photo.” Ask “Who’s this?” for Leo or Bia and “Who are they?” for the parents. Let Ana introduce the person or pair and add one known fact. Reveal the tip or model only if needed. Keep “my” in Ana’s reply and “your” when you ask."
     },
     {
       "id": "s10",

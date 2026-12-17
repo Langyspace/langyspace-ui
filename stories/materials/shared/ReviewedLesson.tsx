@@ -122,7 +122,12 @@ function Questions({
   )
 }
 
-function Dialogue({ lines, speech, guidance = false }: ReviewedDialogueProps) {
+function Dialogue({
+  lines,
+  speech,
+  guidance = false,
+  supportAfterGaps = false,
+}: ReviewedDialogueProps) {
   const [translated, setTranslated] = useState<string[]>([])
   const [revealed, setRevealed] = useState<string[]>([])
   const [level, setLevel] = useState<'cue' | 'hint' | 'full'>('cue')
@@ -130,20 +135,33 @@ function Dialogue({ lines, speech, guidance = false }: ReviewedDialogueProps) {
     <LearningDialogue
       density="compact"
       guidance={guidance ? { level, onChange: setLevel } : undefined}
-      lines={lines.map((line) => ({
-        ...line,
-        content: line.text,
-        avatarUrl: characterPortrait(line.speaker),
-        side:
-          line.speaker === 'Kim'
-            ? 'start'
-            : line.speaker === 'Ana'
-              ? 'end'
-              : line.speaker === lines[0]?.speaker
-                ? 'start'
-                : 'end',
-        audioLabel: guidance ? undefined : `Listen to ${line.speaker}`,
-      }))}
+      lines={lines.map((line) => {
+        const awaitingReveal =
+          supportAfterGaps &&
+          line.parts?.some(
+            (part) => typeof part !== 'string' && !revealed.includes(part.id),
+          )
+        return {
+          ...line,
+          content: line.text,
+          avatarUrl: characterPortrait(line.speaker),
+          side:
+            line.speaker === 'Kim'
+              ? 'start'
+              : line.speaker === 'Ana'
+                ? 'end'
+                : line.speaker === lines[0]?.speaker
+                  ? 'start'
+                  : 'end',
+          translation: awaitingReveal
+            ? line.unrevealedTranslation
+            : line.translation,
+          audioLabel:
+            guidance || awaitingReveal
+              ? undefined
+              : `Listen to ${line.speaker}`,
+        }
+      })}
       translatedIds={translated}
       onTranslate={
         guidance ? undefined : (id) => setTranslated((ids) => toggle(ids, id))
@@ -160,6 +178,7 @@ function Dialogue({ lines, speech, guidance = false }: ReviewedDialogueProps) {
       revealedGapIds={revealed}
       onRevealGap={(id, lineId) => {
         setRevealed((ids) => (ids.includes(id) ? ids : [...ids, id]))
+        if (supportAfterGaps) return
         const line = lines.find((x) => x.id === lineId)
         if (line) speech.speak([recordingLine(line)])
       }}
@@ -385,7 +404,13 @@ function PageContent({
       </Common.Stack>
     )
   if (page.kind === 'dialogue')
-    return <Dialogue lines={page.lines} speech={speech} />
+    return (
+      <Dialogue
+        lines={page.lines}
+        speech={speech}
+        supportAfterGaps={page.supportAfterGaps}
+      />
+    )
   if (page.kind === 'listening')
     return (
       <ThemeProvider
@@ -645,7 +670,7 @@ export function ReviewedLesson({
                   ),
                 }
               const lines =
-                page.kind === 'dialogue'
+                page.kind === 'dialogue' && !page.supportAfterGaps
                   ? page.lines.map(recordingLine)
                   : page.titleAudio
               const playing = lines?.some((x) => x.id === speech.playingId)
