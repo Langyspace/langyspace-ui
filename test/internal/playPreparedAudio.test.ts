@@ -1,13 +1,22 @@
 import { describe, expect, it, vi } from 'vitest'
 import { setMaterialErrorReporter } from '../../src/internal/materialErrorReporting'
-import { playPreparedAudio } from '../../src/internal/playPreparedAudio'
+import {
+  pausePreparedAudio,
+  playPreparedAudio,
+} from '../../src/internal/playPreparedAudio'
 const fixture = () => {
   const audio = {
     currentTime: 0,
+    duration: 7,
+    ended: false,
+    seeking: false,
     paused: true,
     error: null as { code: number } | null,
     onerror: null as (() => void) | null,
     play: vi.fn(() => Promise.resolve()),
+    pause: vi.fn(() => {
+      audio.paused = true
+    }),
     load: vi.fn(() => {
       audio.error = null
       audio.currentTime = 0
@@ -76,19 +85,116 @@ describe('Owned native media recovery', () => {
     expect(f.audio.play).toHaveBeenCalledTimes(2)
     expect(f.onFailure).toHaveBeenCalledOnce()
   })
-  it('reports a late media error once instead of reloading already heard speech', async () => {
+  it('recovers a network failure after playback starts at the same position', async () => {
     const f = fixture()
     playPreparedAudio(f.element, f)
     await settle()
     f.audio.currentTime = 1.25
     f.audio.error = { code: 2 }
+    f.audio.play.mockImplementationOnce(() => {
+      expect(f.audio.currentTime).toBe(1.25)
+      return Promise.resolve()
+    })
+
     f.audio.onerror?.()
+    await settle()
+
+    expect(f.audio.load).toHaveBeenCalledOnce()
+    expect(f.audio.play).toHaveBeenCalledTimes(2)
+    expect(f.onStarted).toHaveBeenCalledOnce()
+    expect(f.onFailure).not.toHaveBeenCalled()
+  })
+
+  it('reports a persistent network failure during one recovery without playing again', async () => {
+    const f = fixture()
+    const report = vi.fn()
+    const unregister = setMaterialErrorReporter(report)
+    try {
+      playPreparedAudio(f.element, f)
+      await settle()
+      f.audio.currentTime = 1.25
+      f.audio.error = { code: 2 }
+      f.audio.onerror?.()
+      await settle()
+      f.audio.error = { code: 2 }
+      f.audio.onerror?.()
+      f.audio.onerror?.()
+
+      expect(f.audio.load).toHaveBeenCalledOnce()
+      expect(f.audio.play).toHaveBeenCalledTimes(2)
+      expect(f.onFailure).toHaveBeenCalledOnce()
+      expect(report).toHaveBeenCalledExactlyOnceWith(
+        expect.objectContaining({
+          code: 'audio_playback_failed',
+          mediaCode: 2,
+          retried: true,
+          started: true,
+        }),
+      )
+    } finally {
+      unregister()
+    }
+  })
+
+  it('shares the recovery limit between preload and a later network failure', async () => {
+    const f = fixture()
+    playPreparedAudio(f.element, f)
+    f.audio.error = { code: 2 }
     f.audio.onerror?.()
-    expect(f.audio.load).not.toHaveBeenCalled()
-    expect(f.audio.play).toHaveBeenCalledOnce()
-    expect(f.audio.currentTime).toBe(1.25)
+    await settle()
+    f.audio.currentTime = 1.25
+    f.audio.error = { code: 2 }
+    f.audio.onerror?.()
+
+    expect(f.audio.load).toHaveBeenCalledOnce()
+    expect(f.audio.play).toHaveBeenCalledTimes(2)
     expect(f.onFailure).toHaveBeenCalledOnce()
   })
+
+  it.each([
+    { currentTime: 1.25, error: { code: 3 } },
+    { currentTime: 0, error: { code: 2 } },
+    { currentTime: 1.25, seeking: true, error: { code: 2 } },
+  ])(
+    'does not reload without a valid recovery position and a network error',
+    async (state) => {
+      const f = fixture()
+      playPreparedAudio(f.element, f)
+      await settle()
+      Object.assign(f.audio, state)
+      f.audio.onerror?.()
+
+      expect(f.audio.load).not.toHaveBeenCalled()
+      expect(f.audio.currentTime).toBe(state.currentTime)
+      expect(f.onFailure).toHaveBeenCalledOnce()
+    },
+  )
+
+  it.each(['pause', 'end'])(
+    'ignores a queued error after %s',
+    async (action) => {
+      const f = fixture()
+      const report = vi.fn()
+      const unregister = setMaterialErrorReporter(report)
+      try {
+        playPreparedAudio(f.element, f)
+        await settle()
+        f.audio.currentTime = 1.25
+        if (action === 'pause') pausePreparedAudio(f.element)
+        else f.audio.ended = true
+        f.audio.error = { code: 2 }
+        f.audio.onerror?.()
+
+        expect(f.audio.load).not.toHaveBeenCalled()
+        expect(f.audio.currentTime).toBe(1.25)
+        expect(f.onFailure).not.toHaveBeenCalled()
+        expect(report).not.toHaveBeenCalled()
+      } finally {
+        unregister()
+      }
+    },
+  )
+
   it('does not rewind progressed playback while its first play promise is still pending', async () => {
     const f = fixture()
     let reject!: (e: Error) => void
@@ -199,8 +305,9 @@ describe('Owned native media recovery', () => {
     expect(f.audio.play).toHaveBeenCalledOnce()
     expect(f.onFailure).not.toHaveBeenCalled()
   })
-  it('reports permission denial honestly without repeated autoplay attempts', async () => {
+  it('reports permission denial on an explicit replay without autoplay attempts', async () => {
     const f = fixture()
+    f.audio.ended = true
     f.audio.play.mockRejectedValueOnce(
       new DOMException('gesture required', 'NotAllowedError'),
     )

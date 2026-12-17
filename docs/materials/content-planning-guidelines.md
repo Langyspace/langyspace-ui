@@ -70,6 +70,12 @@ Para palavras como “bus”, “bike” e “great” ou contrações como “I
 
 Registre se houve demora para começar, palavra incompleta, travamento ou fala rápida. Em “wait for the bus”, por exemplo, confira se “wait” é audível antes do restante da expressão. Mesmo quando o navegador informa que tocou o arquivo até o fim, ainda é preciso escutar o trecho. Se o relato acontecer só em um aparelho, peça um teste nesse aparelho com uma palavra e uma ação bem definidas.
 
+### Interrupção de rede durante a fala
+
+O player pode recuperar uma única vez por acionamento. Se a rede falhar depois que a fala já começou e o player tiver uma posição válida, a recuperação mantém a posição da faixa. A pausa intencional, a troca de faixa e a saída da página cancelam a reprodução anterior. Se a falha persistir na faixa ativa, o player exibe e registra o erro.
+
+Na revisão, provoque uma interrupção depois de ouvir o início, com a rede restabelecida e depois com a falha persistente. Confira o ponto de retomada, se o início se repetiu e se a faixa chegou ao fim. Repita com pausa, troca de faixa e saída da página. Registre a aula, o slide, o áudio, a posição e a duração, a mensagem e o resultado da requisição. `readyState: 4` indica uma estimativa do navegador e não comprova que a fala terminou. Quando o relato envolver uma aula compartilhada, escute também do lado de quem recebe o compartilhamento.
+
 ### Teste do percurso da professora
 
 Além de abrir o arquivo da aula, reproduza o ponto de entrada relatado. No Teacher, faça o percurso **Aula agendada → Aula → Materiais sugeridos → Abrir** e compare com a abertura pelo catálogo. Teste o retorno à aula de origem. Use uma conta de teste e registre o navegador, o sistema, o modo de abertura e o que aconteceu em cada etapa.

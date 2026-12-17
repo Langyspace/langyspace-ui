@@ -116,6 +116,8 @@ Quando uma arte mudar, [confira onde a cena e seus recortes são usados](content
 
 Nas falas curtas, [compare a gravação, o primeiro clique e a repetição](content-planning-guidelines.md#palavras-curtas-no-primeiro-clique) antes de decidir entre corrigir o player e substituir a gravação.
 
+Ao mudar o player, use a [verificação de interrupção de rede durante a fala](content-planning-guidelines.md#interrupção-de-rede-durante-a-fala) no diálogo e em outro consumidor do mesmo fluxo. Confira também um primeiro clique e uma repetição em rede normal. Na prévia, percorra a entrada relatada no Teacher e registre separadamente a escuta quando a aula for compartilhada.
+
 Congelar texto exibido, texto exato de áudio, personagem e ID antes de gerar. Procurar reuso por texto, provider, voz e arquivo válido. Preservar gravações boas; não regenerar para ajustar pontuação, layout ou quantidade de páginas. Nova geração registra parâmetros reais e proveniência; montagens registram suas fontes, sem request-id fictício.
 
 Quando houver português falado, marque a palavra ou frase conforme a [regra de idiomas de voz](audio-review.md#português-falado-nos-materiais). Defina a voz e o modelo a partir das verificações de idioma da ElevenLabs e confirme a frase inteira por escuta antes de reaproveitar a gravação.
