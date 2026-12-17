@@ -76,6 +76,8 @@ O player pode recuperar uma única vez por acionamento. Se a rede falhar depois 
 
 Na revisão, provoque uma interrupção depois de ouvir o início, com a rede restabelecida e depois com a falha persistente. Confira o ponto de retomada, se o início se repetiu e se a faixa chegou ao fim. Repita com pausa, troca de faixa e saída da página. Registre a aula, o slide, o áudio, a posição e a duração, a mensagem e o resultado da requisição. `readyState: 4` indica uma estimativa do navegador e não comprova que a fala terminou. Quando o relato envolver uma aula compartilhada, escute também do lado de quem recebe o compartilhamento.
 
+No iframe do Teacher, saia do slide enquanto o áudio toca. Repita depois de interromper a rede, enquanto a tentativa de retomada ainda aguarda resposta. Confirme que a faixa anterior para, que a página de destino fica em silêncio antes do próximo acionamento e que o Teacher descarta o erro atrasado da faixa anterior. Confira tanto o aviso quanto a telemetria. Acione uma gravação na página de destino ou na próxima página com áudio e confira que ela toca até o fim.
+
 ### Teste do percurso da professora
 
 Além de abrir o arquivo da aula, reproduza o ponto de entrada relatado. No Teacher, faça o percurso **Aula agendada → Aula → Materiais sugeridos → Abrir** e compare com a abertura pelo catálogo. Teste o retorno à aula de origem. Use uma conta de teste e registre o navegador, o sistema, o modo de abertura e o que aconteceu em cada etapa.
