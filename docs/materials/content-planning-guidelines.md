@@ -861,3 +861,11 @@ Em `There ___ two windows here.`, com _is_ e _are_, escreva duas mensagens disti
 | is      | “Is” não combina com “two windows” (duas janelas). No plural, use “there are”. Para uma só, “there is one window”. |
 
 No teste de autoria, faça as duas tentativas com o som desligado e confira se a aluna consegue explicar o que mudou de uma janela para duas. A frase completa aparece depois da escolha, junto das duas opções e de uma única explicação. No celular, confira a última linha e o botão de avançar. Repita com o som ligado para comparar a frase ouvida com a corrigida. Procure a mesma regra nos quizzes livres e nos de aula. Em perguntas, negativas e expressões de quantidade, use a ordem e a forma que cabem naquela frase.
+
+### Narração ao avançar no quiz
+
+Com o som ligado, **Próxima** deve iniciar a própria frase antes da escolha. O preparo do próximo enunciado fica silencioso. Responder ou avançar cancela o áudio que perdeu o contexto. Se a mídia falhar, confira a recuperação da fala ainda pendente e o botão de ouvir novamente. Se o navegador recusar a reprodução automática, o alto-falante continua disponível. O quiz permanece utilizável com rede indisponível.
+
+Abra o quiz pelo Portal e avance de **A1.10 Q1 para Q2** e de **A1.12 Q4 para Q5**. Ouça o enunciado com a lacuna e, depois da escolha, a frase completa. Repita com a opção errada, cache frio e quente, rede lenta e uma falha HTTP 503 seguida de recuperação. Com atraso, responda cedo ou avance enquanto o áudio está pendente. Confira que o áudio antigo fica em silêncio e que o alto-falante funciona na questão ativa.
+
+Registre o toque e os eventos `playing`, pausa, erro e fim por questão. Ouça também o arquivo e a reprodução no aparelho da aluna. Rede lenta e falha transitória reproduzidas em laboratório ajudam a testar a recuperação. Para atribuir a causa à sessão real, é preciso registrar a transição naquela sessão. [Critérios e regressão do Student](https://github.com/Langyspace/langyspace-student/blob/abc3d78da6558fddb3d6c5b611e8bdb61b501cc2/docs/quiz-audio.md).

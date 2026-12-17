@@ -124,6 +124,8 @@ Cada áudio novo, substituído ou vinculado a outro conteúdo passa pela [triage
 
 ## 8. Revisar localmente e lançar uma entrega coerente
 
+Nos quizzes com áudio, [teste a passagem de uma questão para a seguinte](content-planning-guidelines.md#narração-ao-avançar-no-quiz) pelo botão **Próxima**. Inclua A1.10 Q2 e A1.12 Q5 com rede lenta e falha transitória. Confira o que se ouve antes e depois da escolha, a reprodução manual e o cancelamento de falas atrasadas. Registre a escuta e os eventos separadamente.
+
 Teste a abertura do material [a partir da aula agendada e do catálogo](content-planning-guidelines.md#teste-do-percurso-da-professora). Registre onde ele abriu, se a sessão foi mantida e como a professora voltou à aula. Ao corrigir um problema repetível, [atualize a regra e seu teste](content-planning-guidelines.md#como-manter-este-guia) na mesma entrega.
 
 Durante a revisão página por página, aplicar o feedback e manter um resumo atual do resultado, separado do histórico de tentativas. [Atualizar o status no relato original](content-planning-guidelines.md#como-registrar-o-resultado-da-revisão) ao confirmar a publicação e novamente quando a pessoa testar a alteração em aula. Se o relato reúne vários pontos, conferir cada um antes de avançar o status. Não repetir build, export, publicação ou auditoria de todo o catálogo a cada comentário.
