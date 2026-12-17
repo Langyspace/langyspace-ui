@@ -1591,7 +1591,7 @@
         "reconsider a decision"
       ],
       "asset": "c1-06-vocabulary173.webp",
-      "sha256": "083a3667b68d7a9bd242a4dc8e3eae32b7c7e829783a692ebefbb3d47ffbc3f2",
+      "sha256": "f8a619a4433e286de716e56611a4c3acd3d4b77ad68d0d24dfb88af09e678c53",
       "generatedPngSha256": "5eaa29b485e47566e3a490bc3a6268265881c6560f6430f5aff66dd7234e0ffc",
       "prompt": "docs/materials/prompts/contextual-vocabulary173/c1-06.txt",
       "windows": [
@@ -1650,7 +1650,23 @@
           "sourceAspectRatio": 1.5
         }
       ],
-      "promptFileSha256": "d212fed239f43335d9f94a3b9168d4be7b74bac8b5fff502c123b571021dab5f"
+      "promptFileSha256": "d212fed239f43335d9f94a3b9168d4be7b74bac8b5fff502c123b571021dab5f",
+      "bytes": 1231404,
+      "replacement": {
+        "sourceCommit": "3ae69f5ca45d43d5088a5600d2430932491a0b0e",
+        "sourceSha256": "083a3667b68d7a9bd242a4dc8e3eae32b7c7e829783a692ebefbb3d47ffbc3f2",
+        "sourceWindowsUnchanged": [1, 2, 3, 4, 5],
+        "index": 0,
+        "itemId": "C106-V81.0",
+        "provider": "built-in image_gen",
+        "originalDimensions": "1254x1254",
+        "original": "exec-d9500db0-848b-476c-b8d8-1d2eb9809008.png",
+        "originalSha256": "96010ae3c066e37ae8991854ceaebf34709daac09c72a8f0ba44a7f42cbc174b",
+        "originalPath": "docs/epics/material-scenes-20261217/originals/exec-d9500db0-848b-476c-b8d8-1d2eb9809008.png",
+        "originalBytes": 1930943,
+        "prompt": "LANGY SPACE — SOFTLY MODELED ANIMATED ILLUSTRATION — TEXT-ONLY V1.8\nCreate a new STYLIZED 3D ANIMATED-CHARACTER ILLUSTRATION with restrained shallow volume and a clean, almost flat composition. Build deliberately designed illustrated facial shapes: a small simple modeled nose, smooth refined adult oval face with a gently tapered jaw, modest cheek volume, clean eyelid curves, moderately enlarged expressive almond-shaped eyes with distinct brown iris, small pupil and visible white sclera, tapered simplified eyebrows, and a simple natural mouth. Keep mature adult proportions and a normal neck. Skin is smooth matte illustrated color with broad gentle shading, not photographic skin. Render selective tactile detail in hair and cloth while keeping the face visibly simplified. Hair consists of irregular naturally shaped locks or small defined curls, not spheres. Use soft diffuse daylight, subdued contact shadows, calm pastel grounds, meaningful Langy pink/blue/black accents, natural object colors, and a small number of large readable shapes. The image must look like a designed animated illustration, not a realistic person painted from a photo, and not an inflated plastic toy. No pores, fine facial wrinkles, photorealistic skin, glossy highlights, dramatic lighting or camera effects. Show only the one requested person/action/object and indispensable evidence against a simple supporting backdrop. No decorative objects, secondary actions, decorative plants unrelated to the teaching target, extra people, text, symbols, frames, UI or logos. A plant that is the taught object or is indispensable to the requested action (for example ONE potted herb for gardening) is allowed, in exactly the requested quantity. Keep essential anatomy and objects complete and physically coherent. The written subject description supplies the character identity and pedagogical meaning. No image input is used.\n\nA single SQUARE 1:1 full-bleed illustration for the English phrase “a trade-off” between a cheaper apartment farther from work and a costlier apartment closer to work. One adult Brazilian decision-maker, Ana, with medium brown skin, natural dark tight curls and small gold hoop earrings, wearing a dusty-pink collared blouse. She is seated behind a light wooden desk looking down thoughtfully as she compares the cost of the two housing options. Center her full head and shoulders above a simple physical tabletop scale model. Her only two arms rest low in her lap completely behind the solid desk, no hands visible, nothing touches her chin. On the left of the desk model is a small blue apartment building with balconies, a SHORT stack of two gold coins in front of it. On the far right is a similarly sized pink apartment building with balconies and a TALL stack of seven gold coins. Right beside the pink building is a single slightly taller blue glass office tower where she works, with a tiny door and rows of windows. A simple gently curving gray model road across the table separates the cheaper blue building far on the left from the expensive pink building directly next to her workplace on the right. The two coin stacks and unequal distances must be instantly readable in a small picture. Objects stand firmly on the desk. Full scene with a soft grey-blue office wall. No other objects, other people, text, letters, money symbols, labels, floating graphics or panels. Keep her curls and the entire model well inside all four edges.",
+        "processing": "cwebp resize 505 by 505, lossless WebP. Pack the resulting cell at (3,3) in the decoded source atlas and encode losslessly. The other five windows, all gutters and margins are pixel-identical to source."
+      }
     },
     {
       "lesson": "c1-07",
