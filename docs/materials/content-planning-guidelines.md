@@ -12,6 +12,55 @@ O rodapé compartilhado dos materiais mostra a página atual e o total no canto 
 
 Quando houver ajustes, reapresentar a etapa em revisão e aguardar a aprovação explícita para avançar.
 
+## Revisão com exemplos de aula
+
+Em 17/12/2026, a revisão do grupo Melhoria Material apontou cinco verificações para as próximas aulas. Aplique cada uma na etapa em que ainda é fácil corrigir o problema. Os exemplos ilustram a decisão pedagógica de uma aula específica.
+
+### Quem fala e de quem se fala
+
+Leia o enunciado com a ajuda fechada. A aluna precisa saber quem ela representa, com quem fala e o que deve dizer. Se duas respostas corretas em inglês dependerem de assumir papéis diferentes, explicite o papel antes de pedir a fala.
+
+Na atividade de família do A1.03, escolha uma perspectiva e mantenha os pronomes coerentes.
+
+| Objetivo                     | Instrução visível                                                     | Resposta possível ao escolher Leo        |
+| ---------------------------- | --------------------------------------------------------------------- | ---------------------------------------- |
+| Falar como Ana               | You are Ana. Introduce someone in your family. Add their job or city. | This is my brother, Leo. He’s a student. |
+| Falar sobre a família de Ana | Introduce someone in Ana’s family. Say how they’re related to Ana.    | This is Leo. He’s Ana’s brother.         |
+
+Escolha uma das duas instruções. Confirme se a ficha, o nome no balão, a pista, o modelo, a tradução, o áudio e as notas da professora sustentam a mesma leitura. Se a atividade pedir troca de papéis, indique o momento da troca. Mostre a primeira tela a alguém com a ajuda fechada e peça a primeira frase. Se for preciso explicar a quem “my” se refere, revise o enunciado.
+
+### Repetição com uma nova decisão
+
+No plano, anote o que a aluna faz em cada rodada e qual informação ela precisa recuperar. Compare duas atividades seguidas. Se ela puder repetir a estratégia inteira trocando só um nome, uma cidade ou uma lacuna, mude a ação ou o apoio disponível. Preserve a repetição intencional de escuta e pronúncia quando esse for o objetivo.
+
+Para praticar parentesco e profissão no A1.03, a aluna pode primeiro identificar a pessoa ao ouvir uma descrição. Depois, a professora pergunta “Is Bia a teacher?” e a aluna consulta a ficha para corrigir o engano. Por fim, a aluna escolhe uma pessoa e a apresenta sem a frase pronta. Mantêm-se o vocabulário e o nível. A progressão vai de reconhecer a informação a usá-la por conta própria.
+
+Ao variar uma conversa guiada, mantenha coerentes o diálogo, as lacunas, as perguntas de compreensão e as gravações. Uma pergunta factual precisa de uma pista verificável na cena ou na fala. Reserve a resposta pessoal para a etapa de uso livre.
+
+### O que cada personagem consegue ver e fazer
+
+Revise cada imagem na resolução original e no tamanho em que aparece na aula. Nas sequências, confira todos os quadros. Anote o número do quadro e a ação pretendida para localizar a imagem certa mesmo quando a ordem mudar.
+
+- Siga cada braço do ombro ao punho. Confira a posição do polegar em relação à palma e identifique quem segura ou aponta cada objeto. Verifique a mão junto ao queixo, como em A2.10, e a palma aberta em B2.07. Se as duas mãos estiverem ocupadas, a bolsa, o papel ou o telefone precisam de outro apoio visível.
+- Imagine a cena pelos olhos de quem lê. Em A2.11, os dois viajantes precisam ver o diagrama e alcançar o ponto indicado. Em B1.10, a turista deve conseguir ler o mapa. Se a aluna também precisa ver o conteúdo, enquadre de lado ou por cima do ombro. Se a personagem mostra o mapa a outra pessoa, deixe esse gesto claro.
+- Confira o contato dos pés com o chão, o apoio no assento, a direção do olhar e as barreiras físicas. Uma mão apontando para um objeto atrás de um vidro deve ficar do lado correto. Preserve a orientação de letras, setas e percursos ao ajustar a composição.
+
+### Palavras curtas no primeiro clique
+
+Para palavras como “bus”, “bike” e “great” ou contrações como “I’d”, escute o início e o fim da gravação isolada. Abra a página sem ter tocado o áudio e compare o primeiro clique, a repetição e a sequência com o exemplo. Se a fala estiver íntegra no arquivo e o corte só aparecer na primeira execução, investigue o carregamento e a troca de áudio antes de gravar outra vez. Se a própria gravação estiver cortada, corrija a origem e confira os pontos que reutilizam o arquivo. Registre a escuta conforme a [revisão de áudio](audio-review.md).
+
+### Teste do percurso da professora
+
+Além de abrir o arquivo da aula, reproduza o ponto de entrada relatado. No Teacher, faça o percurso **Aula agendada → Aula → Materiais sugeridos → Abrir** e compare com a abertura pelo catálogo. Teste o retorno à aula de origem. Use uma conta de teste e registre o navegador, o sistema, o modo de abertura e o que aconteceu em cada etapa.
+
+| Verificação                               | Evidência que distingue os casos                                                                                                                                                    |
+| ----------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Guia do navegador ou janela do aplicativo | Observe a barra de abas antes e depois do clique, se havia “Abrir no app” e se a janela original continua aberta. Repita no navegador e no aplicativo instalado quando disponíveis. |
+| Perfil e sessão                           | Confira se a mesma conta de teste continua conectada e se a aula certa abre. Uma janela sem abas, sozinha, não comprova mudança de perfil.                                          |
+| Continuidade da aula                      | Confira se a professora consegue voltar à aula ou ao catálogo, abrir o próximo material e apresentar sem perder o contexto.                                                         |
+
+No teste de A2.04, abra “Are you doing anything on Saturday?” pelo material sugerido, com um clique simples. A professora deve conseguir voltar à aula correta com as anotações preservadas. Teste separadamente a abertura intencional de outra guia e o botão do Meet. Quando o comportamento depender do navegador ou do aplicativo instalado, registre separadamente o que o vídeo mostra, o que foi reproduzido e o que ainda exige teste no aparelho. Documente a correção de navegação no Teacher para que outras aulas usem o mesmo comportamento.
+
 ## Revisão do dever na aula seguinte
 
 Sempre que uma aula passar um dever de casa, a aula seguinte da mesma sequência dedica o **segundo slide, logo após a capa**, a retomar aquele dever. A professora deve reconhecer na tela exatamente o que propôs. Use a mesma fonte de conteúdo e a mesma composição do encerramento anterior:
@@ -344,6 +393,8 @@ Nos exercícios de vocabulário com figuras, o termo, o exemplo e a tradução r
 20. **Notas e revisão:** orientações adicionais da professora ficam no Notes protegido ou no plano. Não ocupar a apresentação com roteiro docente. Não executar rodadas extensas de testes ou QA por causa deste guia; a usuária conduz os testes finais conforme a política atual de entrega.
 
 ## Como manter este guia
+
+Ao receber feedback, identifique aula, página, ação e resultado observado. Confira a versão em uso antes de editar. Registre a regra reaproveitável na seção correspondente, com um exemplo e um teste que falharia no caso original. Inclua a etapa no [roteiro de criação](material-authoring-playbook.md) quando ela mudar a rotina de autoria. Na revisão seguinte, procure a regra existente e refine-a em vez de duplicá-la. Guarde responsáveis, conversas e pendências no acompanhamento da entrega.
 
 A cada revisão, incorporar automaticamente as novas regras gerais aprendidas com feedback da usuária e correções de causa identificada. Atualizar este arquivo e o dono canônico do componente na mesma entrega. Registrar data, origem e alcance; distinguir regra geral de escolha específica da aula. Preservar decisões anteriores compatíveis e documentar uma exceção quando houver motivo pedagógico. A atualização do guia não dispara revisões de materiais fora do lote, novas gerações de mídia, publicação em produção ou automações.
 

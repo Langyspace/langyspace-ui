@@ -14,6 +14,8 @@ Campos de resposta usam `materialInputAttributes` para desativar o preenchimento
 
 Antes de aprovar o roteiro, [ensaie a conversa com duas respostas diferentes](content-planning-guidelines.md#revisar-a-conversa-com-a-tela-compartilhada), incluindo uma negativa. Confira se a professora consegue continuar a partir do que vê naquela página.
 
+Com a ajuda fechada, peça a primeira fala e confirme de quem é a voz na atividade. Ao revisar duas práticas seguidas, descreva o que muda na tarefa da aluna. Use os [exemplos de papel e progressão do A1.03](content-planning-guidelines.md#quem-fala-e-de-quem-se-fala) para conferir as instruções antes de gravar.
+
 ## 2. Escrever um plano que dê para imaginar
 
 Planejar página por página, com o texto exato e a interação, antes de gerar mídia. Usar este formato curto:
@@ -25,6 +27,8 @@ Planejar página por página, com o texto exato e a interação, antes de gerar 
 | Visual         | Monitor claro com cadeado, Access denied, customer-portal e e-mail de trabalho                                 |
 | Professora     | Can you open the customer-portal repository?                                                                   |
 | Aluna          | Explain the error and ask for access using your work email                                                     |
+| Papel          | A aluna é a nova integrante e pede acesso ao colega. A professora faz o papel do colega.                       |
+| Progressão     | A aluna identifica a mensagem de erro e depois explica o bloqueio ao colega sem ler uma fala pronta.           |
 | Dica           | I can’t open… / Could you give…?                                                                               |
 | Segundo clique | I can’t open the customer-portal repository — could you give dev@example.com access?                           |
 | Ação           | Uma lâmpada no rodapé da coluna: dica → exemplo completo → orientação inicial                                  |
@@ -78,6 +82,8 @@ Escolher o título pela dinâmica e pelo objetivo em [exercise-title-patterns.md
 
 ## 5. Usar imagens que expliquem a tarefa
 
+Antes de aprovar cada cena, [confira mãos, apoios e orientação dos objetos](content-planning-guidelines.md#o-que-cada-personagem-consegue-ver-e-fazer) no arquivo original e no slide. Quem olha um mapa ou aponta uma rota precisa conseguir ver o que está indicando.
+
 No vocabulário de objetos e lugares, ilustrar primeiro a palavra, não a frase de exemplo. O alvo deve ser reconhecível sem ler a legenda. Não adicionar uma personagem pensando, olhando a hora ou segurando outro objeto quando isso transformar “grill”, “pool” ou “bike” numa ação ambígua. Pessoas entram quando a relação ou a ação for o alvo real. Preservar o prompt canônico literal; mudar apenas o brief de assunto/composição.
 
 Priorizar uma cena contextual a ícones abstratos quando as palavras pertencerem a um mesmo ambiente. Um POV de mesa pode reunir tarefa, acesso, bloqueio, prazo, atualização e feedback; o exemplo explica o conceito de trabalho, sem transformar “laptop” em sinônimo de “blocker”. Cada ponto deve ter uma evidência reconhecível, não uma posição arbitrária.
@@ -104,6 +110,8 @@ Para deveres do portal, planejar os IDs e os destinos antes da entrega. Escrever
 
 ## 7. Reutilizar e conferir a mídia certa
 
+Nas falas curtas, [compare a gravação, o primeiro clique e a repetição](content-planning-guidelines.md#palavras-curtas-no-primeiro-clique) antes de decidir entre corrigir o player e substituir a gravação.
+
 Congelar texto exibido, texto exato de áudio, personagem e ID antes de gerar. Procurar reuso por texto, provider, voz e arquivo válido. Preservar gravações boas; não regenerar para ajustar pontuação, layout ou quantidade de páginas. Nova geração registra parâmetros reais e proveniência; montagens registram suas fontes, sem request-id fictício.
 
 Quando houver português falado, marque a palavra ou frase conforme a [regra de idiomas de voz](audio-review.md#português-falado-nos-materiais). Defina a voz e o modelo a partir das verificações de idioma da ElevenLabs e confirme a frase inteira por escuta antes de reaproveitar a gravação.
@@ -113,6 +121,8 @@ No clique do vocabulário, tocar palavra e exemplo com espaço natural. Manter u
 Cada áudio novo, substituído ou vinculado a outro conteúdo passa pela [triagem de áudio](audio-review.md) antes do export publicável. Escutar o arquivo e o uso real na aula, registrar a revisão humana vinculada ao hash e repetir a triagem se o áudio ou o vínculo mudar.
 
 ## 8. Revisar localmente e lançar uma entrega coerente
+
+Teste a abertura do material [a partir da aula agendada e do catálogo](content-planning-guidelines.md#teste-do-percurso-da-professora). Registre onde ele abriu, se a sessão foi mantida e como a professora voltou à aula. Ao corrigir um problema repetível, [atualize a regra e seu teste](content-planning-guidelines.md#como-manter-este-guia) na mesma entrega.
 
 Durante a revisão página por página, aplicar o feedback e manter um resumo atual do resultado, separado do histórico de tentativas. Não repetir build, export, publicação ou auditoria de todo o catálogo a cada comentário.
 
