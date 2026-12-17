@@ -23,11 +23,11 @@
         "feedback": {
           "correct": {
             "title": "Acertou!",
-            "message": "Um café pede there is."
+            "message": "“A café” significa “uma cafeteria”. Para indicar que há uma só, usamos “there is”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Um café pede there is."
+            "message": "“Are” serviria para várias cafeterias. “A café” indica uma só, então use “there is”."
           }
         }
       },
@@ -48,11 +48,11 @@
         "feedback": {
           "correct": {
             "title": "Acertou!",
-            "message": "Two banks pede are."
+            "message": "“Two banks” significa “dois bancos”. Como são dois, usamos o plural “there are”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Two banks pede are."
+            "message": "“Is” combina com “one bank” (um banco). Com “two banks” (dois bancos), use o plural “there are”."
           }
         }
       },
@@ -98,11 +98,11 @@
         "feedback": {
           "correct": {
             "title": "Acertou!",
-            "message": "Cafés está no plural. Use are there."
+            "message": "“How many cafés” significa “quantas cafeterias”. Como “cafés” está no plural, perguntamos com “are there”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Cafés está no plural. Use are there."
+            "message": "“Is” combina com “a café” (uma cafeteria). Para perguntar quantas cafeterias há, use o plural “are there”."
           }
         }
       },
@@ -148,11 +148,11 @@
         "feedback": {
           "correct": {
             "title": "Acertou!",
-            "message": "Na negativa com parks, use there aren’t."
+            "message": "“Parks” significa “parques”. Mesmo para dizer que não há nenhum, usamos o plural “there aren’t”."
           },
           "wrong": {
             "title": "Veja a regra.",
-            "message": "Na negativa com parks, use there aren’t."
+            "message": "“Isn’t” combina com “a park” (um parque). “Parks” (parques) está no plural, então use “there aren’t”."
           }
         }
       }
