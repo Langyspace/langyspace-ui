@@ -103,6 +103,7 @@ export function SlidePage({
               </Styled.ConversationText>
               <Styled.Questions
                 data-question-panel=""
+                data-slide-native-scroll="true"
                 aria-label={
                   typeof questionsTitle === 'string'
                     ? questionsTitle
@@ -122,7 +123,9 @@ export function SlidePage({
               </Styled.Questions>
             </Styled.Conversation>
           ) : (
-            <Styled.Exercise>{children}</Styled.Exercise>
+            <Styled.Exercise data-slide-native-scroll="true">
+              {children}
+            </Styled.Exercise>
           )}
         </Styled.Body>
       </Styled.Content>

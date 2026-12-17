@@ -1,6 +1,8 @@
 import {
   compactDialogue,
   compactQuestionPanels,
+  gapDialogue,
+  scrollableDialoguePanel,
 } from './CompactQuestionView.styles'
 import { styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
@@ -67,13 +69,15 @@ export const Root = styled.div.withConfig({
     [data-slide-fit] &:has([data-question-view]) {
       justify-content: flex-start;
     }
-    [data-slide-fit]
-      &:has([data-question-view='reference'] [data-inline-video]) {
+    [data-slide-fit] &:has([data-question-view] [data-inline-video]) {
       justify-content: center;
     }
     [data-slide-fit] &:has(${compactDialogue}) {
       min-height: 0;
       justify-content: center;
+      [data-slide-body]:has(> ${gapDialogue}) > [data-slide-native-scroll] {
+        ${scrollableDialoguePanel}
+      }
       [data-slide-columns] {
         min-height: 0;
       }
@@ -264,7 +268,7 @@ export const Exercise = styled.div`
   min-width: 0;
 `
 
-/** Dialogue and its comprehension stay together; neither column has an inner scrollbar. */
+/** On phones each dialogue panel scrolls independently below the fixed selector. */
 export const Conversation = styled.div<{
   $alignment: 'start' | 'center' | 'stretch'
 }>`

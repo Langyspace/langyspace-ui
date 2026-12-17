@@ -37,6 +37,10 @@ Para praticar parentesco e profissão no A1.03, a aluna pode primeiro identifica
 
 Ao variar uma conversa guiada, mantenha coerentes o diálogo, as lacunas, as perguntas de compreensão e as gravações. Uma pergunta factual precisa de uma pista verificável na cena ou na fala. Reserve a resposta pessoal para a etapa de uso livre.
 
+Na A1.01, as duas páginas chamadas “Introduce someone” pedem ações diferentes. Na primeira, a aluna prepara uma apresentação. Na segunda, precisa ouvir e corrigir um detalhe sobre a pessoa. Cubra as instruções e verifique se os títulos distinguem as tarefas. Depois esconda o modelo e confirme que a aluna consegue começar. Ao preencher as lacunas, teste uma resposta curta e outra longa. A pontuação deve continuar junto da fala, sem vírgula duplicada ou desalinhada.
+
+Antes de uma escuta de soletração, dê um motivo para ouvir. Na A1.02, a aluna pode soletrar o próprio nome para entrar numa lista. Depois, ela ouve outro sobrenome e identifica a pessoa na lista. Experimente a passagem com uma palavra conhecida e outra nova. Confira se a aluna sabe qual informação precisa recuperar antes de apertar o botão de áudio.
+
 Se a tarefa for formular uma resposta antes de ouvir o modelo, deixe a pergunta disponível. No A1.03, a aluna ouve Kim perguntar “Is she a teacher?”, responde como Ana e depois confere “No, she isn’t. She’s a cook.” Teste a primeira tentativa com a lacuna fechada. A tradução e a gravação da resposta devem aparecer no momento de conferência. Em atividades de escuta e repetição, o modelo pode vir primeiro.
 
 ### O que cada personagem consegue ver e fazer
@@ -48,6 +52,8 @@ Revise cada imagem na resolução original e no tamanho em que aparece na aula. 
 - Confira o contato dos pés com o chão, o apoio no assento, a direção do olhar e as barreiras físicas. Uma mão apontando para um objeto atrás de um vidro deve ficar do lado correto. Preserve a orientação de letras, setas e percursos ao ajustar a composição.
 - Planeje onde o contador e os botões ficarão sobre a arte. Em A2.09, o marcador “5/6” cobriu parte do rosto do rapaz na cena da bicicleta. Reserve uma área de fundo nesse canto ao compor a imagem. Abra o exercício no computador e no celular, antes e depois de selecionar uma resposta. Confira se os rostos, os gestos e as pistas necessárias continuam visíveis com os controles na tela.
 
+Compare a pista visual com a conclusão que a atividade permite. Em B2.04, as pegadas molhadas sustentam “Someone must have walked through here recently”. A resposta continua válida nos dois sentidos do percurso. Se a atividade exigir deduzir que alguém entrou, confira a direção dos pés e onde o rastro começa. Em fotos, mapas ou álbuns, identifique quem está olhando e quem está mostrando o objeto antes de decidir se a orientação está correta.
+
 ### A mesma imagem em várias aulas
 
 Antes de trocar uma ilustração, siga o caminho da cena original até cada atividade que a utiliza. Algumas atividades usam apenas um recorte e dão outro nome ao arquivo. Procure também pela referência do recorte no registro de origem da mídia.
@@ -55,6 +61,8 @@ Antes de trocar uma ilustração, siga o caminho da cena original até cada ativ
 No vocabulário de C1.06, a primeira cena representa “a trade-off”. O mesmo recorte aparece em flashcards de B2.03, B2.11 e C1.07. Abra a cena em cada uma dessas atividades e confira se a imagem continua explicando a expressão no contexto da frase. Se um dos sentidos exigir outra cena, separe a ilustração dessa atividade.
 
 Quando o arquivo reunir várias cenas, compare os recortes antes e depois. A mão corrigida precisa aparecer inteira na aula e no cartão. Confira se as cenas vizinhas preservam o enquadramento e se os cartões apontam para a arte revisada. Em uma correção apenas visual, preserve o texto, o áudio, os identificadores e o progresso da aluna.
+
+Antes de publicar um lote, compare a lista de aulas, capas, ilustrações e áudios com a versão que as professoras usam. Uma contagem igual de aulas pode esconder a troca de uma arte. Na revisão de 17/12, por exemplo, a capa prevista era B2.07. A mudança adicional em C1.03 revelou que o primeiro pacote perderia correções anteriores. Investigue cada diferença fora do pedido, preserve o conteúdo aprovado e repita a comparação no pacote final.
 
 ### Palavras curtas no primeiro clique
 
@@ -73,6 +81,29 @@ Além de abrir o arquivo da aula, reproduza o ponto de entrada relatado. No Teac
 | Continuidade da aula                      | Confira se a professora consegue voltar à aula ou ao catálogo, abrir o próximo material e apresentar sem perder o contexto.                                                         |
 
 No teste de A2.04, abra “Are you doing anything on Saturday?” pelo material sugerido, com um clique simples. A professora deve conseguir voltar à aula correta com as anotações preservadas. Teste separadamente a abertura intencional de outra guia e o botão do Meet. Quando o comportamento depender do navegador ou do aplicativo instalado, registre separadamente o que o vídeo mostra, o que foi reproduzido e o que ainda exige teste no aparelho. Documente a correção de navegação no Teacher para que outras aulas usem o mesmo comportamento.
+
+### Posição das abas de mídia e perguntas
+
+A professora precisa conseguir voltar ao vídeo ou ao áudio com o dedo no mesmo lugar. No celular, reserve o espaço do maior painel e mantenha estáveis o título, a escala e o seletor. O painel oculto fica fora da navegação por teclado. No computador, confira os dois painéis lado a lado.
+
+Use dois exemplos da A1.01. Em *Listen and answer* (página 25), alterne **Audio → Questions → Audio**. Em *Watch and answer* (página 27), alterne **Video → Questions → Video**. Compare o topo do título, a altura dos botões e a posição do seletor em uma tela alta e outra baixa, com as mesmas perguntas. Repita depois de abrir uma dica. Se o título muda de altura na tela, investigue o alinhamento. Se a letra e os botões também mudam de tamanho, confira a escala usada para encaixar a página. Teste o vídeo carregado e confira se a última pergunta continua ao alcance.
+
+### Diálogos com perguntas ou lacunas no celular
+
+Em *Practise the conversation* da A1.01 (página 17), alterne **Dialogue → Questions → Dialogue** e abra a última dica. Mantenha o título e o seletor no mesmo lugar. Se o diálogo ocupar mais espaço que as perguntas, use uma área comum e permita rolar o painel ativo até o fim. Com o teclado, confira que o foco segue pelo painel visível.
+
+Em *Complete the conversation* (página 20), compare o tamanho do texto e dos controles com o do diálogo anterior. Uma reserva de espaço para seis traduções fechadas pode encolher a atividade inteira e deixar um vazio abaixo dela. Confira a largura útil antes de abrir as lacunas, com as seis respostas visíveis e com as traduções abertas. Em telas baixas, a última fala deve ficar ao alcance pela rolagem da conversa, sem mudar a página da aula. No computador, compare a disposição inicial e o tamanho dos controles com a versão aprovada.
+
+## Como registrar o resultado da revisão
+
+Localize a mensagem original pelo material, exercício e ação. Use a legenda do grupo de revisão de materiais na mensagem que descreve o problema. Se uma captura só ilustra o relato, mantenha o status no texto que identifica a tarefa.
+
+- 🟡 **Pendente.** O relato está em análise, em correção ou aguardando publicação. Uma prévia aprovada continua nesta etapa.
+- 🟢 **Publicado.** A correção entrou em produção. Confira a versão e o exercício que a pessoa de fato usa. Uma imagem corrigida no Teacher pode ainda estar desatualizada no cartão do Student.
+- ⚫ **Validado.** Quem revisa repetiu o percurso na versão publicada e confirmou que funcionou. Por exemplo, para uma falha no primeiro clique, abrir a aula e tocar a fala uma vez antes de testar a repetição.
+- ⚪ **Para conversar em reunião.** A equipe precisa decidir como seguir. Um exemplo é discutir se vale variar uma missão de imersão que pode se repetir entre trilhas.
+
+Quando uma mensagem reúne duas falhas, acompanhe cada uma separadamente e mantenha a pendência enquanto faltar uma delas. Confira o resultado no próprio relato e preserve as reações das demais pessoas. Registre a aula, o teste que demonstrou a correção e o que ainda falta em um controle interno, sem copiar conversas para o guia.
 
 ## Revisão do dever na aula seguinte
 
@@ -825,7 +856,20 @@ Usar _Verb To Be: Am, Is, Are_ como referência de utilidade: escolher uma forma
 - **Sem som:** a tarefa, a frase avaliada e os fatos necessários ficam visíveis antes de responder. Não depender de uma imagem não fornecida, uma aula anterior ou um áudio para obter o dado que decide a resposta.
 - **Com narração:** ler a instrução e o contexto completo. Inserir silêncio digital de 650ms na posição da lacuna, preservando os dois lados da frase. Não pronunciar “blank”, sublinhados ou a forma correta isolada antes da escolha. Em escolhas entre frases completas, ler ambas em ordem neutra, sem marcar a correta. Em julgamentos de correção, ler a frase que será julgada; só após responder entra a frase corrigida.
 - **Gabarito:** provar por que uma alternativa atende à tarefa e a outra não. Posse não comprova habilidade; aparência não comprova intenção. Preferência, obrigação e decisão precisam estar declaradas. Se duas formas são possíveis, explicitar o foco de sentido ou o registro; se ainda houver ambiguidade, trocar o distrator. Não transformar uma preferência de estilo em erro universal.
-- **Explicação:** escrever português claro e conciso, relacionando forma e sentido ao exemplo. Preferir uma frase curta (até120 caracteres nas questões de curso revisadas), sem repetir a resposta completa já visível nas alternativas. Preservar enunciado e ambas as opções após responder. Não apresentar uma recomendação de saúde como regra de língua; atribuir o conselho ao contexto da atividade e corrigir afirmações factuais inadequadas.
+- **Explicação:** escrever português claro e conciso, relacionando forma e sentido ao exemplo. Preferir uma frase curta (até 120 caracteres nas questões de curso revisadas), sem repetir a resposta completa já visível nas alternativas. Preservar enunciado e ambas as opções após responder. Não apresentar uma recomendação de saúde como regra de língua; atribuir o conselho ao contexto da atividade e corrigir afirmações factuais inadequadas.
 - **Publicação:** preservar IDs e progresso. Vincular cada decisão editorial ao hash de instrução, contexto, alternativas, gabarito, feedback e referências de mídia. Validar IDs e textos distintos, frase e lacuna completas, versão que conserva ordem, transcript correspondente, bytes de áudio e pausa medida. Qualquer edição invalida o recibo até nova revisão. Áudio ausente ou pendente bloqueia publicação. As guardas estruturais do writer complementam essa revisão; não substituem o julgamento semântico nem a aprovação visual humana.
 
-Fonte dos quizzes temáticos: Student, content/quizzes/thematic-reviewed.json. A revisão das 186 questões do curso permanece na autoria do UI PR85. A entrega local reúne as duas fontes, registra cobertura e distingue gravações prontas de pendentes. Preparação local, atualização de staging e publicação de produção são estados separados.
+A autoria dos quizzes livres fica em `langyspace-student/content/quizzes/thematic-reviewed.json`. A dos quizzes de aula fica em `stories/materials/Practice/lessons` ou `stories/materials/Practice/grammar` na revisão correspondente. Compare as questões com o catálogo de publicação do Student e siga `docs/quiz-feedback.md` nesse repositório. Registre separadamente a revisão local, a homologação e a confirmação em produção.
+
+### Feedback de gramática com duas opções
+
+Antes da escolha, mostre a frase com a pista e as duas opções. Guarde a explicação para depois da resposta. No A1, traduza só o trecho que decide a resposta. No acerto, ligue a pista à forma escolhida. No erro, explique por que a alternativa marcada não se encaixa e mostre onde ela funcionaria. Mude apenas o necessário no exemplo de contraste. Se o aluno ainda precisar adivinhar o sentido da pista, reescreva a mensagem.
+
+Em `There ___ two windows here.`, com _is_ e _are_, escreva duas mensagens distintas, cada uma com até 120 caracteres além do título.
+
+| Escolha | Mensagem exibida depois do título                                                                                  |
+| ------- | ------------------------------------------------------------------------------------------------------------------ |
+| are     | “Two windows” significa “duas janelas”. No plural, use “there are”. Para uma só, diga “there is one window”.       |
+| is      | “Is” não combina com “two windows” (duas janelas). No plural, use “there are”. Para uma só, “there is one window”. |
+
+No teste de autoria, faça as duas tentativas com o som desligado e confira se a aluna consegue explicar o que mudou de uma janela para duas. A frase completa aparece depois da escolha, junto das duas opções e de uma única explicação. No celular, confira a última linha e o botão de avançar. Repita com o som ligado para comparar a frase ouvida com a corrigida. Procure a mesma regra nos quizzes livres e nos de aula. Em perguntas, negativas e expressões de quantidade, use a ordem e a forma que cabem naquela frase.
