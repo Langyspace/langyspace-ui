@@ -151,12 +151,23 @@ export function WorkSamples() {
   )
 }
 
-export function FeedbackPractice({
-  kind,
-}: {
-  kind: 'performance' | 'manager' | 'next'
-}) {
-  const [path, setPath] = useState('0')
+const SceneStack = styled.div`
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+`
+
+const ScenePanel = styled.div`
+  grid-area: 1 / 1;
+  align-self: start;
+  min-width: 0;
+  &[inert] {
+    visibility: hidden;
+  }
+`
+
+type FeedbackKind = 'performance' | 'manager' | 'next'
+
+function feedbackScene(kind: FeedbackKind, path: string) {
   const alternate = path === '1'
   const index = kind === 'performance' ? 6 : kind === 'manager' ? 7 : 8
   let record, turns: OralTurn[], options: string[]
@@ -319,13 +330,41 @@ export function FeedbackPractice({
       ),
     ]
   }
+  return { index, options, record, turns }
+}
+
+export function FeedbackPractice({ kind }: { kind: FeedbackKind }) {
+  const [path, setPath] = useState('0')
+  const { index, options, record, turns } = feedbackScene(kind, '0')
+  const scenes = options.map((_, option) =>
+    option === 0 ? turns : feedbackScene(kind, String(option)).turns,
+  )
   return (
     <SlidePage
       eyebrow="Your one-on-one"
       {...data.pages[index]!}
       density="compact"
       questionsTitle={null}
-      questions={<DevStudyOralPractice key={path} turns={turns} />}
+      questions={
+        <SceneStack>
+          {scenes.map((scene, index) => {
+            const active = path === String(index)
+            return (
+              <ScenePanel
+                key={options[index]}
+                inert={!active}
+                aria-hidden={!active}
+              >
+                <DevStudyOralPractice
+                  key={active ? 'active' : 'inactive'}
+                  turns={scene}
+                  reserveSupport
+                />
+              </ScenePanel>
+            )
+          })}
+        </SceneStack>
+      }
     >
       {record}
       <OptionRow>

@@ -5,6 +5,7 @@ import choiceImage3 from '../assets/b2-01-choice-delay.webp'
 import choiceImage4 from '../assets/b2-01-choice-help.webp'
 import choiceImage5 from '../assets/b2-01-choice-end.webp'
 import contextual161 from '../assets/b2-01-vocabulary161.webp'
+import batteryVocabularyImage from '../assets/b2-01-vocabulary-battery.webp'
 import data from './b2-01.json'
 import type { PreparedCourseData } from '../Course.types'
 import type { CourseLessonData } from '../Course.types'
@@ -118,6 +119,7 @@ const prepared: PreparedCourseData = {
     'b2-01-choice-end': choiceImage5,
 
     'b2-01-vocabulary161': contextual161,
+    'b2-01-vocabulary-battery': batteryVocabularyImage,
     'b2-01-vocabulary81': i0,
   },
 }

@@ -1,5 +1,6 @@
 import { hideLastRevealedWord } from '../shared/lessonState'
 import { useState } from 'react'
+import { styled } from 'styled-components'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
 import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
@@ -12,14 +13,31 @@ import { characterPortrait } from '../shared/characterPortraits'
 import { LoginDemoScreen } from '../DevFirstDay/DevWork'
 import source from './DevStudy131.content.json'
 import atlas from './assets/vocabulary-atlas131.webp'
+import tutorial from './assets/dev-study-vocabulary-tutorial.webp'
+import documentation from './assets/dev-study-vocabulary-documentation.webp'
 import type {
   DevStudyOralPracticeProps,
   DevStudyRecordedProps,
   DevStudyReferenceProps,
 } from './DevStudy131.types'
 
+const SupportLayers = styled.span`
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  > span {
+    grid-area: 1 / 1;
+    align-self: center;
+  }
+  > [aria-hidden='true'] {
+    visibility: hidden;
+  }
+`
+
 /** Product data and identities; the library owns every control and bubble. */
-export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
+export function DevStudyOralPractice({
+  turns,
+  reserveSupport = false,
+}: DevStudyOralPracticeProps) {
   const teacher = useMaterialTeacher()
   const [step, setStep] = useState(0)
   const totalSteps = turns.length * 2
@@ -47,6 +65,7 @@ export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
       }
       lines={turns.flatMap((turn, index) => {
         const level = Math.min(2, Math.max(0, step - index * 2))
+        const responses = [turn.cue, turn.hint, turn.model]
         return [
           {
             id: turn.id + '-teacher',
@@ -61,13 +80,27 @@ export function DevStudyOralPractice({ turns }: DevStudyOralPracticeProps) {
             speaker: 'You',
             participant: 'learner' as const,
             side: 'end' as const,
-            content:
-              level === 2 ? turn.model : level === 1 ? turn.hint : turn.cue,
+            content: reserveSupport ? (
+              <SupportLayers>
+                {responses.map((response, index) => (
+                  <span key={index} aria-hidden={level !== index}>
+                    {response}
+                  </span>
+                ))}
+              </SupportLayers>
+            ) : (
+              responses[level]
+            ),
           },
         ]
       })}
     />
   )
+}
+
+const vocabularySceneImages: Readonly<Record<string, string>> = {
+  'dev-study131.0': tutorial,
+  'dev-study131.1': documentation,
 }
 
 export function DevStudyVocabulary({ speech }: DevStudyRecordedProps) {
@@ -83,16 +116,19 @@ export function DevStudyVocabulary({ speech }: DevStudyRecordedProps) {
         imageAspectRatio={1}
         revealOnHover={false}
         revealVariant="tooltip"
-        items={source.vocabulary.map((item) => ({
-          id: item.audioId,
-          word: item.word,
-          translation: item.translation,
-          example: item.example,
-          initialHint: item.initialHint,
-          imageUrl: atlas,
-          imageRegion: item.imageRegion,
-          imageAlt: `A learning situation showing ${item.word}`,
-        }))}
+        items={source.vocabulary.map((item) => {
+          const scene = vocabularySceneImages[item.id]
+          return {
+            id: item.audioId,
+            word: item.word,
+            translation: item.translation,
+            example: item.example,
+            initialHint: item.initialHint,
+            imageUrl: scene ?? atlas,
+            imageRegion: scene ? undefined : item.imageRegion,
+            imageAlt: `A learning situation showing ${item.word}`,
+          }
+        })}
         revealedIds={revealed}
         showInitial={initial}
         controls={{

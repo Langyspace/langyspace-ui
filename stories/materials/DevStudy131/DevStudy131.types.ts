@@ -12,6 +12,7 @@ export interface DevStudyOralTurn {
 }
 export interface DevStudyOralPracticeProps {
   turns: readonly DevStudyOralTurn[]
+  reserveSupport?: boolean
 }
 export type DevStudySpeech = ReturnType<typeof useRecordedAudio>
 export interface DevStudyRecordedProps {
