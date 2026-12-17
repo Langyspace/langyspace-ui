@@ -1,0 +1,40 @@
+{
+  "baseline": "4785a93f062ac5f35c39a8d44e2531a0450a4768",
+  "beforeCourseTree": "44775b6d23f5a83eada8a0c637c37e8e548824a2",
+  "afterCourseTree": "4867280449488c0fcb3c2c55f9c552e0b30ca047",
+  "viewports": [
+    "1366x768",
+    "390x844",
+    "844x390"
+  ],
+  "route": "stories/materials/Standalone/index.html?studentPortalOrigin=https://student.langy.space&page={page}#{lesson}",
+  "capture": "Chromium, deviceScaleFactor 1, reduced motion, initial state",
+  "assertions": "Decoded source dimensions, WebP bytes, unchanged image bounds, contain fit and three options for each Speaking Practice slide.",
+  "test": "ClassroomChoices.test.ts (2/2)",
+  "scenes": [
+    {
+      "lesson": "a2-10",
+      "page": "s_choice_distance",
+      "beforeSha256": "17e34bb87a48c3e0165a3266042a8726285350aa7c2ec4d38f642b76e946e70b",
+      "afterSha256": "bccc5d26a7beab7c45842c6435d81c571f326613efd277e83838bd06aa2efd69"
+    },
+    {
+      "lesson": "a2-11",
+      "page": "s_choice_confirm",
+      "beforeSha256": "528eb14e777372e030c94376cae8d571d91a18b29003b18999bad0cc30330fba",
+      "afterSha256": "572d8c895eed7d0506ff1807d9a3a82dea8295f5ac36412207c16e7359240486"
+    },
+    {
+      "lesson": "b1-10",
+      "page": "s_choice_museum",
+      "beforeSha256": "e32e6d9efc2364605be6474d355ca682beabd7d845a6b44206ec21b5e4170848",
+      "afterSha256": "03d01a3a916ed3f2df81becd74a1bcf33abd5888799edf6e7f577b8332198ba8"
+    },
+    {
+      "lesson": "b2-07",
+      "page": "s1",
+      "beforeSha256": "a41d384486bb929d791dc75c75cbbc64187e0265a033f7c530785cecd27123ea",
+      "afterSha256": "a4a0cb7f836b0ae8a29e782d045583a585d84ec19c5c2f53792e9486ce2eca85"
+    }
+  ]
+}
