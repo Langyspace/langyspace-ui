@@ -132,7 +132,7 @@ Antes de lançar, verificar o escopo alterado: instrução compreensível, fonte
 
 Para cadastrar exercícios, usar a API oficial, preservar IDs e progressos e confirmar o payload salvo e as mídias exatas. Considerar normalizações documentadas do backend no payload esperado; diante de uma escrita incerta, reconciliar por leitura antes de repetir. Só habilitar o link do ambiente confirmado. Staging não habilita produção.
 
-Para o material, seguir o export/adoção e o coordenador de publicação do repositório, preservando o catálogo e as capas existentes. Uma entrega consolidada evita publicar versões intermediárias. Separar os estados:
+Para o material, seguir o export/adoção e o coordenador de publicação do repositório. [Compare o pacote final com o catálogo em uso](content-planning-guidelines.md#a-mesma-imagem-em-várias-aulas) por identificador e conteúdo dos arquivos. Liste as alterações esperadas e confira as demais antes de publicar. Uma entrega consolidada evita publicar versões intermediárias. Separar os estados:
 
 | Estado               | Evidência necessária                                                                                            |
 | -------------------- | --------------------------------------------------------------------------------------------------------------- |

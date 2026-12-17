@@ -56,6 +56,8 @@ No vocabulário de C1.06, a primeira cena representa “a trade-off”. O mesmo 
 
 Quando o arquivo reunir várias cenas, compare os recortes antes e depois. A mão corrigida precisa aparecer inteira na aula e no cartão. Confira se as cenas vizinhas preservam o enquadramento e se os cartões apontam para a arte revisada. Em uma correção apenas visual, preserve o texto, o áudio, os identificadores e o progresso da aluna.
 
+Antes de publicar um lote, compare a lista de aulas, capas, ilustrações e áudios com a versão que as professoras usam. Uma contagem igual de aulas pode esconder a troca de uma arte. Na revisão de 17/12, por exemplo, a capa prevista era B2.07. A mudança adicional em C1.03 revelou que o primeiro pacote perderia correções anteriores. Investigue cada diferença fora do pedido, preserve o conteúdo aprovado e repita a comparação no pacote final.
+
 ### Palavras curtas no primeiro clique
 
 Para palavras como “bus”, “bike” e “great” ou contrações como “I’d”, escute o início e o fim da gravação isolada. Abra a página sem ter tocado o áudio e compare o primeiro clique, a repetição e a sequência com o exemplo. Se a fala estiver íntegra no arquivo e o corte só aparecer na primeira execução, investigue o carregamento e a troca de áudio antes de gravar outra vez. Se a própria gravação estiver cortada, corrija a origem e confira os pontos que reutilizam o arquivo. Registre a escuta conforme a [revisão de áudio](audio-review.md).
