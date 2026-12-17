@@ -110,6 +110,8 @@ Para deveres do portal, planejar os IDs e os destinos antes da entrega. Escrever
 
 ## 7. Reutilizar e conferir a mídia certa
 
+Nos quizzes com áudio, [teste a passagem de uma questão para a seguinte](content-planning-guidelines.md#narração-ao-avançar-no-quiz) pelo botão **Próxima**. Inclua A1.10 Q2 e A1.12 Q5 com rede lenta e falha transitória. Confira o que se ouve antes e depois da escolha, a reprodução manual e o cancelamento de falas atrasadas. Registre a escuta e os eventos separadamente.
+
 Quando uma arte mudar, [confira onde a cena e seus recortes são usados](content-planning-guidelines.md#a-mesma-imagem-em-várias-aulas). Compare a imagem no slide, nos flashcards vinculados e nos recortes vizinhos antes de aprovar a troca.
 
 Nas falas curtas, [compare a gravação, o primeiro clique e a repetição](content-planning-guidelines.md#palavras-curtas-no-primeiro-clique) antes de decidir entre corrigir o player e substituir a gravação.
@@ -123,8 +125,6 @@ No clique do vocabulário, tocar palavra e exemplo com espaço natural. Manter u
 Cada áudio novo, substituído ou vinculado a outro conteúdo passa pela [triagem de áudio](audio-review.md) antes do export publicável. Escutar o arquivo e o uso real na aula, registrar a revisão humana vinculada ao hash e repetir a triagem se o áudio ou o vínculo mudar.
 
 ## 8. Revisar localmente e lançar uma entrega coerente
-
-Nos quizzes com áudio, [teste a passagem de uma questão para a seguinte](content-planning-guidelines.md#narração-ao-avançar-no-quiz) pelo botão **Próxima**. Inclua A1.10 Q2 e A1.12 Q5 com rede lenta e falha transitória. Confira o que se ouve antes e depois da escolha, a reprodução manual e o cancelamento de falas atrasadas. Registre a escuta e os eventos separadamente.
 
 Teste a abertura do material [a partir da aula agendada e do catálogo](content-planning-guidelines.md#teste-do-percurso-da-professora). Registre onde ele abriu, se a sessão foi mantida e como a professora voltou à aula. Ao corrigir um problema repetível, [atualize a regra e seu teste](content-planning-guidelines.md#como-manter-este-guia) na mesma entrega.
 
