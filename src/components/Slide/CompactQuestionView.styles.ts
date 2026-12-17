@@ -17,12 +17,21 @@ export const Switch = styled(SegmentedControl<'reference' | 'questions'>)`
   }
 `
 
-// A recorded conversation can scroll in its own pane while the lesson controls stay visible.
-export const compactDialogue =
-  "[data-question-view='reference'] > [data-reference-panel] > [data-learning-dialogue]"
+// A dialogue can scroll without resizing the title, controls or question selector.
+const pairedDialogue = '[data-reference-panel] > [data-learning-dialogue]'
+export const gapDialogue =
+  '[data-slide-native-scroll] > [data-learning-dialogue]:only-child [data-dialogue-gap]'
+export const compactDialogue = `[data-question-view] > ${pairedDialogue}, ${gapDialogue}`
+export const scrollableDialoguePanel = css`
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  padding: ${theme.spacing[1]};
+`
 
-// Measure overlapping media panels together. Dialogues keep their own scroll pane.
-const mediaLayout = ':is(:has([data-inline-video]), [data-listens] > *)'
+// A shared grid row keeps the switch in place when the two panels differ in height.
+const pairedLayout = `:is(:has([data-inline-video]), [data-listens] > *, :has(> ${pairedDialogue}))`
 
 /** Keep both panels mounted for media, form values and revealed answers. */
 export const compactQuestionPanels = css`
@@ -32,24 +41,19 @@ export const compactQuestionPanels = css`
       align-items: start;
       align-content: start;
       gap: ${theme.spacing[3]};
-      &[data-question-view='reference']:has(
-          > [data-reference-panel] > [data-learning-dialogue]
-        ) {
-        grid-template-rows: auto minmax(0, 1fr);
-        > [data-reference-panel] {
-          align-self: stretch;
-          min-height: 0;
-          overflow-y: auto;
-          overscroll-behavior: contain;
-          scrollbar-width: thin;
-          padding: ${theme.spacing[1]};
-        }
-      }
-      &${mediaLayout} {
+      &${pairedLayout} {
         > [data-reference-panel],
         > [data-question-panel] {
           grid-area: 2 / 1;
           align-self: start;
+        }
+      }
+      &:has(> ${pairedDialogue}) {
+        grid-template-rows: auto minmax(0, 1fr);
+        > [data-reference-panel],
+        > [data-question-panel] {
+          align-self: stretch;
+          ${scrollableDialoguePanel}
         }
       }
       > ${Switch} {
@@ -71,10 +75,10 @@ export const compactQuestionPanels = css`
       pointer-events: none;
     }
     [data-slide-fit]
-      &:not(${mediaLayout})[data-question-view='reference']
+      &:not(${pairedLayout})[data-question-view='reference']
       > [data-question-panel],
     [data-slide-fit]
-      &:not(${mediaLayout})[data-question-view='questions']
+      &:not(${pairedLayout})[data-question-view='questions']
       > [data-reference-panel] {
       display: none;
     }

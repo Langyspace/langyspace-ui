@@ -124,7 +124,7 @@ Cada áudio novo, substituído ou vinculado a outro conteúdo passa pela [triage
 
 ## 8. Revisar localmente e lançar uma entrega coerente
 
-Em atividades com áudio ou vídeo, [alterne entre a mídia e as perguntas](content-planning-guidelines.md#posição-das-abas-de-mídia-e-perguntas) em um celular alto e outro baixo. Confira se o dedo pode voltar ao mesmo botão sem procurar o seletor de novo.
+Em atividades com áudio ou vídeo, [alterne entre a mídia e as perguntas](content-planning-guidelines.md#posição-das-abas-de-mídia-e-perguntas) em um celular alto e outro baixo. Confira se o dedo pode voltar ao mesmo botão sem procurar o seletor de novo. Nos [diálogos com perguntas ou lacunas](content-planning-guidelines.md#diálogos-com-perguntas-ou-lacunas-no-celular), revele as respostas e abra as traduções. Confira o tamanho das letras e o acesso à última fala.
 
 Teste a abertura do material [a partir da aula agendada e do catálogo](content-planning-guidelines.md#teste-do-percurso-da-professora). Registre onde ele abriu, se a sessão foi mantida e como a professora voltou à aula. Ao corrigir um problema repetível, [atualize a regra e seu teste](content-planning-guidelines.md#como-manter-este-guia) na mesma entrega.
 

@@ -88,6 +88,12 @@ A professora precisa conseguir voltar ao vídeo ou ao áudio com o dedo no mesmo
 
 Use dois exemplos da A1.01. Em *Listen and answer* (página 25), alterne **Audio → Questions → Audio**. Em *Watch and answer* (página 27), alterne **Video → Questions → Video**. Compare o topo do título, a altura dos botões e a posição do seletor em uma tela alta e outra baixa, com as mesmas perguntas. Repita depois de abrir uma dica. Se o título muda de altura na tela, investigue o alinhamento. Se a letra e os botões também mudam de tamanho, confira a escala usada para encaixar a página. Teste o vídeo carregado e confira se a última pergunta continua ao alcance.
 
+### Diálogos com perguntas ou lacunas no celular
+
+Em *Practise the conversation* da A1.01 (página 17), alterne **Dialogue → Questions → Dialogue** e abra a última dica. Mantenha o título e o seletor no mesmo lugar. Se o diálogo ocupar mais espaço que as perguntas, use uma área comum e permita rolar o painel ativo até o fim. Com o teclado, confira que o foco segue pelo painel visível.
+
+Em *Complete the conversation* (página 20), compare o tamanho do texto e dos controles com o do diálogo anterior. Uma reserva de espaço para seis traduções fechadas pode encolher a atividade inteira e deixar um vazio abaixo dela. Confira a largura útil antes de abrir as lacunas, com as seis respostas visíveis e com as traduções abertas. Em telas baixas, a última fala deve ficar ao alcance pela rolagem da conversa, sem mudar a página da aula. No computador, compare a disposição inicial e o tamanho dos controles com a versão aprovada.
+
 ## Como registrar o resultado da revisão
 
 Localize a mensagem original pelo material, exercício e ação. Use a legenda do grupo de revisão de materiais na mensagem que descreve o problema. Se uma captura só ilustra o relato, mantenha o status no texto que identifica a tarefa.

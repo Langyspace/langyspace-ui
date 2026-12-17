@@ -172,7 +172,7 @@ export const PresentBe: Story = {
 export const Listening: Story = {
   args: { initialPageId: 's9', learnerName: 'Carla' },
 }
-const checkMediaSwitch: Story['play'] = async ({ canvasElement, args }) => {
+const checkActivitySwitch: Story['play'] = async ({ canvasElement, args }) => {
   const page = canvasElement.querySelector<HTMLElement>(
     `[data-slide-id="${args.initialPageId}"]`,
   )!
@@ -194,7 +194,7 @@ const checkMediaSwitch: Story['play'] = async ({ canvasElement, args }) => {
   const origin = tabs.getBoundingClientRect()
   const heading = page.querySelector('h2, h1')!
   const top = heading.getBoundingClientRect().top
-  for (const name of ['Questions', /^(Audio|Video)$/]) {
+  for (const name of ['Questions', /^(Audio|Video|Dialogue)$/]) {
     const button = within(tabs).getByRole('button', { name })
     await userEvent.click(button)
     await settle()
@@ -209,15 +209,48 @@ const checkMediaSwitch: Story['play'] = async ({ canvasElement, args }) => {
     ).toBeLessThan(1)
   }
 }
+export const DialogueOnPhone: Story = {
+  ...Dialogue,
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  play: checkActivitySwitch,
+}
+export const DialogueGapsOnPhone: Story = {
+  args: { initialPageId: 's8' },
+  globals: { viewport: { value: 'mobile1', isRotated: false } },
+  play: async ({ canvasElement }) => {
+    const page = canvasElement.querySelector<HTMLElement>(
+      '[data-slide-id="s8"]',
+    )!
+    const gaps = page.querySelectorAll<HTMLButtonElement>('[data-dialogue-gap]')
+    await expect(gaps).toHaveLength(6)
+    await document.fonts.ready
+    const heading = page.querySelector('h2')!
+    const width = page.getBoundingClientRect().width
+    if (width <= 600) {
+      await waitFor(() =>
+        expect(heading.getBoundingClientRect().width).toBeGreaterThan(
+          width * 0.85,
+        ),
+      )
+    }
+    const height = gaps[0]!.getBoundingClientRect().height
+    for (const gap of gaps) {
+      gap.scrollIntoView({ block: 'nearest' })
+      await userEvent.click(gap)
+      await expect(gap).toHaveAttribute('aria-expanded', 'true')
+      await expect(gap.getBoundingClientRect().height).toBeCloseTo(height, 0)
+    }
+  },
+}
 export const ListeningOnPhone: Story = {
   ...Listening,
   globals: { viewport: { value: 'mobile1', isRotated: false } },
-  play: checkMediaSwitch,
+  play: checkActivitySwitch,
 }
 export const WatchAndTalkOnPhone: Story = {
   args: { initialPageId: 's_video_intro' },
   globals: { viewport: { value: 'mobile1', isRotated: false } },
-  play: checkMediaSwitch,
+  play: checkActivitySwitch,
 }
 export const Homework: Story = {
   name: 'Use YouTube in English',

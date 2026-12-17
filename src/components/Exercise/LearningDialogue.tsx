@@ -202,6 +202,7 @@ export function LearningDialogue({
                 />
               ) : (
                 <Gap.DialogueGap
+                  data-dialogue-gap=""
                   key={part.id}
                   type="button"
                   variant="text"
