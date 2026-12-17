@@ -82,6 +82,22 @@ Além de abrir o arquivo da aula, reproduza o ponto de entrada relatado. No Teac
 
 No teste de A2.04, abra “Are you doing anything on Saturday?” pelo material sugerido, com um clique simples. A professora deve conseguir voltar à aula correta com as anotações preservadas. Teste separadamente a abertura intencional de outra guia e o botão do Meet. Quando o comportamento depender do navegador ou do aplicativo instalado, registre separadamente o que o vídeo mostra, o que foi reproduzido e o que ainda exige teste no aparelho. Documente a correção de navegação no Teacher para que outras aulas usem o mesmo comportamento.
 
+### Posição das abas de mídia e perguntas
+
+A professora precisa conseguir voltar ao vídeo ou ao áudio com o dedo no mesmo lugar. No celular, reserve o espaço do maior painel e mantenha estáveis o título, a escala e o seletor. O painel oculto fica fora da navegação por teclado. No computador, confira os dois painéis lado a lado.
+
+Use dois exemplos da A1.01. Em _Listen and answer_ (página 25), alterne **Audio → Questions → Audio**. Em _Watch and answer_ (página 27), alterne **Video → Questions → Video**. Compare o topo do título, a altura dos botões e a posição do seletor em uma tela alta e outra baixa, com as mesmas perguntas. Repita depois de abrir uma dica. Se o título muda de altura na tela, investigue o alinhamento. Se a letra e os botões também mudam de tamanho, confira a escala usada para encaixar a página. Teste o vídeo carregado e confira se a última pergunta continua ao alcance.
+
+### Diálogos com perguntas ou lacunas no celular
+
+Em _Practise the conversation_ da A1.01 (página 17), alterne **Dialogue → Questions → Dialogue** e abra a última dica. Mantenha o título e o seletor no mesmo lugar. Se o diálogo ocupar mais espaço que as perguntas, use uma área comum e permita rolar o painel ativo até o fim. Com o teclado, confira que o foco segue pelo painel visível.
+
+Em _Complete the conversation_ (página 20), compare o tamanho do texto e dos controles com o do diálogo anterior. Uma reserva de espaço para seis traduções fechadas pode encolher a atividade inteira e deixar um vazio abaixo dela. Confira a largura útil antes de abrir as lacunas, com as seis respostas visíveis e com as traduções abertas. Em telas baixas, a última fala deve ficar ao alcance pela rolagem da conversa, sem mudar a página da aula. No computador, compare a disposição inicial e o tamanho dos controles com a versão aprovada.
+
+Quando a fala contém lacunas, mantenha tradução e lacuna como controles irmãos. A tradução conserva o toque na área da fala. Campo de resposta, botão de revelar e áudio mantêm nomes e alvos próprios. O foco da tradução aparece na fala e o estado aberto indica qual texto em português ficou visível.
+
+Na regressão, use **Tab** para ir da tradução à lacuna e **Enter** para revelar a resposta ou digite no campo. A tradução deve permanecer fechada. Volte à tradução, abra e feche com **Espaço** e confira que a resposta continua preenchida. No celular, toque primeiro na lacuna e depois no texto da fala. Repita até a última tradução e role até o fim para conferir que o rodapé fica abaixo dela. Uma auditoria de acessibilidade deve passar com os dois controles disponíveis ao mesmo tempo.
+
 ## Como registrar o resultado da revisão
 
 Localize a mensagem original pelo material, exercício e ação. Use a legenda do grupo de revisão de materiais na mensagem que descreve o problema. Se uma captura só ilustra o relato, mantenha o status no texto que identifica a tarefa.

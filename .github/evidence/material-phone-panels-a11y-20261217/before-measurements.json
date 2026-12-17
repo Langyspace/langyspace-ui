@@ -1,0 +1,602 @@
+{
+  "expected": "00ab8d91b5f956afb179ffc81cce47e0b6bbeae8",
+  "records": [
+    {
+      "id": "s6",
+      "width": 390,
+      "height": 844,
+      "first": {
+        "heading": [
+          16,
+          160.4,
+          358,
+          50.6
+        ],
+        "tabs": [
+          88.5,
+          274.2,
+          213,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "second": {
+        "heading": [
+          16,
+          160.4,
+          358,
+          50.6
+        ],
+        "tabs": [
+          88.2,
+          274.2,
+          213.7,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "back": {
+        "heading": [
+          16,
+          160.4,
+          358,
+          50.6
+        ],
+        "tabs": [
+          88.5,
+          274.2,
+          213,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "id": "s8",
+      "width": 390,
+      "height": 844,
+      "first": {
+        "heading": [
+          16,
+          168,
+          358,
+          50.6
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "translated": {
+        "heading": [
+          16,
+          97.6,
+          358,
+          50.6
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "nested": 6,
+      "prose": [
+        120.15625,
+        333.03125,
+        "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" class=\"sc-6fm890-4 bfvhLN\"><button data-dialogue-gap=\"\" aria-expan"
+      ],
+      "proseOpened": true,
+      "bottom": {
+        "text": "Estou bem, obrigada! Estou muito feliz hoje!",
+        "bounds": {
+          "top": 736.828125,
+          "bottom": 776.015625,
+          "left": 72,
+          "right": 282
+        },
+        "panel": {
+          "top": 211.375,
+          "bottom": 784,
+          "left": 16,
+          "right": 374
+        },
+        "footer": {
+          "top": 800,
+          "bottom": 844,
+          "left": 0,
+          "right": 390
+        },
+        "topNav": {
+          "top": 0,
+          "bottom": 56,
+          "left": 0,
+          "right": 390
+        },
+        "visibleTop": 211.375,
+        "visibleBottom": 784,
+        "fullyVisible": true,
+        "scrollTop": 98,
+        "scrollRange": 98
+      }
+    },
+    {
+      "id": "s9",
+      "width": 390,
+      "height": 844,
+      "first": {
+        "heading": [
+          16,
+          80.8,
+          358,
+          25.3
+        ],
+        "tabs": [
+          99.9,
+          169.3,
+          190.3,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "second": {
+        "heading": [
+          16,
+          80.8,
+          358,
+          25.3
+        ],
+        "tabs": [
+          99.4,
+          169.3,
+          191.2,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "back": {
+        "heading": [
+          16,
+          80.8,
+          358,
+          25.3
+        ],
+        "tabs": [
+          99.9,
+          169.3,
+          190.3,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "id": "s_video_intro",
+      "width": 390,
+      "height": 844,
+      "first": {
+        "heading": [
+          16,
+          201.7,
+          358,
+          25.3
+        ],
+        "tabs": [
+          100.4,
+          290.1,
+          189.3,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "second": {
+        "heading": [
+          16,
+          201.7,
+          358,
+          25.3
+        ],
+        "tabs": [
+          100,
+          290.1,
+          190,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "back": {
+        "heading": [
+          16,
+          201.7,
+          358,
+          25.3
+        ],
+        "tabs": [
+          100.4,
+          290.1,
+          189.3,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "id": "s6",
+      "width": 320,
+      "height": 568,
+      "first": {
+        "heading": [
+          16,
+          80.8,
+          288,
+          59.8
+        ],
+        "tabs": [
+          53.5,
+          219.4,
+          213,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "second": {
+        "heading": [
+          16,
+          80.8,
+          288,
+          59.8
+        ],
+        "tabs": [
+          53.2,
+          219.4,
+          213.7,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "back": {
+        "heading": [
+          16,
+          80.8,
+          288,
+          59.8
+        ],
+        "tabs": [
+          53.5,
+          219.4,
+          213,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "id": "s8",
+      "width": 320,
+      "height": 568,
+      "first": {
+        "heading": [
+          16,
+          97.6,
+          288,
+          59.8
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "translated": {
+        "heading": [
+          16,
+          97.6,
+          288,
+          59.8
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "nested": 6,
+      "prose": [
+        120.4140625,
+        287.453125,
+        "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" class=\"sc-6fm890-4 bfvhLN\"><button data-dialogue-gap=\"\" aria-expan"
+      ],
+      "proseOpened": true,
+      "bottom": {
+        "text": "Estou bem, obrigada! Estou muito feliz hoje!",
+        "bounds": {
+          "top": 444.546875,
+          "bottom": 503.328125,
+          "left": 72,
+          "right": 212
+        },
+        "panel": {
+          "top": 236.15625,
+          "bottom": 512,
+          "left": 16,
+          "right": 304
+        },
+        "footer": {
+          "top": 524,
+          "bottom": 568,
+          "left": 0,
+          "right": 320
+        },
+        "topNav": {
+          "top": 0,
+          "bottom": 56,
+          "left": 0,
+          "right": 320
+        },
+        "visibleTop": 236.15625,
+        "visibleBottom": 512,
+        "fullyVisible": true,
+        "scrollTop": 583,
+        "scrollRange": 583
+      }
+    },
+    {
+      "id": "s9",
+      "width": 320,
+      "height": 568,
+      "first": {
+        "heading": [
+          12.3,
+          75.1,
+          295.4,
+          23
+        ],
+        "tabs": [
+          86.8,
+          143.6,
+          146.3,
+          33.8
+        ],
+        "scale": 0.769231,
+        "horizontalOverflow": false
+      },
+      "second": {
+        "heading": [
+          12.3,
+          75.1,
+          295.4,
+          23
+        ],
+        "tabs": [
+          86.4,
+          143.6,
+          147.1,
+          33.8
+        ],
+        "scale": 0.769231,
+        "horizontalOverflow": false
+      },
+      "back": {
+        "heading": [
+          12.3,
+          75.1,
+          295.4,
+          23
+        ],
+        "tabs": [
+          86.8,
+          143.6,
+          146.3,
+          33.8
+        ],
+        "scale": 0.769231,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "id": "s_video_intro",
+      "width": 320,
+      "height": 568,
+      "first": {
+        "heading": [
+          16,
+          81.4,
+          288,
+          29.9
+        ],
+        "tabs": [
+          65.4,
+          170.4,
+          189.3,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "second": {
+        "heading": [
+          16,
+          81.4,
+          288,
+          29.9
+        ],
+        "tabs": [
+          65,
+          170.4,
+          190,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "back": {
+        "heading": [
+          16,
+          81.4,
+          288,
+          29.9
+        ],
+        "tabs": [
+          65.4,
+          170.4,
+          189.3,
+          44
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      }
+    },
+    {
+      "id": "s6",
+      "width": 1366,
+      "height": 768,
+      "first": {
+        "heading": [
+          163,
+          170.6,
+          1040,
+          40
+        ],
+        "tabs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "desktop": "both panels visible"
+    },
+    {
+      "id": "s8",
+      "width": 1366,
+      "height": 768,
+      "first": {
+        "heading": [
+          383,
+          134.3,
+          600,
+          40
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "translated": {
+        "heading": [
+          383,
+          134.3,
+          600,
+          40
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "nested": 6,
+      "prose": [
+        803.09375,
+        272.71875,
+        "<div role=\"button\" tabindex=\"0\" aria-expanded=\"false\" class=\"sc-6fm890-4 bfvhLN\"><button data-dialogue-gap=\"\" aria-expan"
+      ],
+      "proseOpened": true,
+      "bottom": {
+        "text": "Estou bem, obrigada! Estou muito feliz hoje!",
+        "bounds": {
+          "top": 662.125,
+          "bottom": 681.71875,
+          "left": 439,
+          "right": 785.203125
+        },
+        "panel": {
+          "top": 253.53125,
+          "bottom": 685.8125,
+          "left": 383,
+          "right": 983
+        },
+        "footer": {
+          "top": 712,
+          "bottom": 752,
+          "left": 16,
+          "right": 1350
+        },
+        "topNav": {
+          "top": 0,
+          "bottom": 56,
+          "left": 0,
+          "right": 1366
+        },
+        "visibleTop": 253.53125,
+        "visibleBottom": 685.8125,
+        "fullyVisible": true,
+        "scrollTop": 0,
+        "scrollRange": 0
+      }
+    },
+    {
+      "id": "s9",
+      "width": 1366,
+      "height": 768,
+      "first": {
+        "heading": [
+          163,
+          91.1,
+          1040,
+          38.9
+        ],
+        "tabs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "desktop": "both panels visible"
+    },
+    {
+      "id": "s_video_intro",
+      "width": 1366,
+      "height": 768,
+      "first": {
+        "heading": [
+          163,
+          166.1,
+          1040,
+          38.9
+        ],
+        "tabs": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "scale": 1,
+        "horizontalOverflow": false
+      },
+      "desktop": "both panels visible"
+    }
+  ],
+  "playback": [
+    {
+      "id": "s6",
+      "width": 390,
+      "height": 844,
+      "label": "Listen to Ana",
+      "status": "playing",
+      "src": "/interactive-materials/assets/D110.1-CUQDoau1.mp3",
+      "duration": 1.578957
+    },
+    {
+      "id": "s9",
+      "width": 390,
+      "height": 844,
+      "label": "Listen again",
+      "status": "playing",
+      "src": "/interactive-materials/assets/L80.1-C4qFpsVi.mp3",
+      "duration": 13.328254
+    }
+  ],
+  "failures": []
+}

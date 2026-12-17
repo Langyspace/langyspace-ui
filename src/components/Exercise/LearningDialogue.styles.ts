@@ -135,7 +135,31 @@ export const Translate = styled(Pressable)`
   ${textAction}
 `
 export const RichTranslate = styled.div`
-  ${textAction}
+  position: relative;
+  isolation: isolate;
+  > ${Translate} {
+    position: absolute;
+    inset: 0;
+  }
+  /* Keep the native action behind the prose and its independent controls. */
+  > div {
+    position: relative;
+    pointer-events: none;
+    :is(
+      a[href],
+      button,
+      input,
+      select,
+      textarea,
+      label,
+      summary,
+      [role='button'],
+      [tabindex],
+      [contenteditable]:not([contenteditable='false'])
+    ) {
+      pointer-events: auto;
+    }
+  }
 `
 export const Translation = styled.div`
   [data-measuring-answers] &[hidden] {

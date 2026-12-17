@@ -17,9 +17,13 @@ export const Switch = styled(SegmentedControl<'reference' | 'questions'>)`
   }
 `
 
-// A recorded conversation can scroll in its own pane while the lesson controls stay visible.
+// Keep the existing reference-panel selector available to consumers.
 export const compactDialogue =
   "[data-question-view='reference'] > [data-reference-panel] > [data-learning-dialogue]"
+const pairedDialogue = '[data-reference-panel] > [data-learning-dialogue]'
+
+// A shared grid row keeps the switch in place when the two panels differ in height.
+const pairedLayout = `:is(:has([data-inline-video]), [data-listens] > *, :has(> ${pairedDialogue}))`
 
 /** Keep both panels mounted for media, form values and revealed answers. */
 export const compactQuestionPanels = css`
@@ -29,17 +33,18 @@ export const compactQuestionPanels = css`
       align-items: start;
       align-content: start;
       gap: ${theme.spacing[3]};
-      &[data-question-view='reference']:has(
-          > [data-reference-panel] > [data-learning-dialogue]
-        ) {
+      &${pairedLayout} {
+        > [data-reference-panel],
+        > [data-question-panel] {
+          grid-area: 2 / 1;
+          align-self: start;
+        }
+      }
+      &:has(> ${pairedDialogue}) {
         grid-template-rows: auto minmax(0, 1fr);
-        > [data-reference-panel] {
+        > [data-reference-panel],
+        > [data-question-panel] {
           align-self: stretch;
-          min-height: 0;
-          overflow-y: auto;
-          overscroll-behavior: contain;
-          scrollbar-width: thin;
-          padding: ${theme.spacing[1]};
         }
       }
       > ${Switch} {
@@ -48,12 +53,23 @@ export const compactQuestionPanels = css`
       }
     }
     [data-slide-fit]
-      &[data-question-view='questions']
+      &[data-question-view]
       > [data-question-panel]
-      > [data-section-label],
+      > [data-section-label] {
+      display: none;
+    }
     [data-slide-fit] &[data-question-view='reference'] > [data-question-panel],
     [data-slide-fit]
       &[data-question-view='questions']
+      > [data-reference-panel] {
+      visibility: hidden;
+      pointer-events: none;
+    }
+    [data-slide-fit]
+      &:not(${pairedLayout})[data-question-view='reference']
+      > [data-question-panel],
+    [data-slide-fit]
+      &:not(${pairedLayout})[data-question-view='questions']
       > [data-reference-panel] {
       display: none;
     }

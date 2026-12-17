@@ -1,7 +1,7 @@
 import { materialInputAttributes } from '../../internal/materialInputAttributes'
 import { Avatar } from '../Avatar/Avatar'
 import { VocabularyControls } from './VocabularyControls'
-import { Fragment, useState } from 'react'
+import { Fragment, useId, useState } from 'react'
 import * as Gap from './LearningDialogueGap.styles'
 import { IconButton } from '../IconButton/IconButton'
 import * as Styled from './LearningDialogue.styles'
@@ -16,8 +16,10 @@ function DialogueAction({
   label,
   expanded,
   pressed,
+  controls,
+  richLabel,
   onActivate,
-}: LearningDialogueActionProps) {
+}: LearningDialogueActionProps & { controls?: string; richLabel?: string }) {
   const text = (
     <>
       {content}
@@ -28,6 +30,7 @@ function DialogueAction({
     'aria-label': label,
     'aria-expanded': expanded,
     'aria-pressed': pressed,
+    'aria-controls': controls,
   }
   if (typeof content === 'string' || typeof content === 'number')
     return (
@@ -36,26 +39,14 @@ function DialogueAction({
       </Styled.Translate>
     )
   return (
-    <Styled.RichTranslate
-      role="button"
-      tabIndex={0}
-      {...accessibility}
-      onClick={(event) => {
-        const control = (event.target as Element).closest?.(
-          'button, a, input, select, textarea, [role="button"]',
-        )
-        if (control && control !== event.currentTarget) return
-        onActivate()
-      }}
-      onKeyDown={(event) => {
-        if (event.target !== event.currentTarget) return
-        if (event.key === 'Enter' || event.key === ' ') {
-          event.preventDefault()
-          onActivate()
-        }
-      }}
-    >
-      {text}
+    <Styled.RichTranslate>
+      <Styled.Translate
+        type="button"
+        {...accessibility}
+        aria-label={label ?? richLabel}
+        onClick={onActivate}
+      />
+      <div>{text}</div>
     </Styled.RichTranslate>
   )
 }
@@ -83,6 +74,7 @@ export function LearningDialogue({
   ...props
 }: LearningDialogueProps) {
   const [failedLearnerAvatar, setFailedLearnerAvatar] = useState<string>()
+  const dialogueId = useId()
   const learnerName = learnerIdentity?.firstName.trim().split(/\s+/u)[0]
   const learnerPhoto = learnerIdentity?.avatarUrl.trim()
   const hasLearner = Boolean(
@@ -133,6 +125,7 @@ export function LearningDialogue({
     >
       {lines.map((line, index) => {
         const nextLine = lines[index + 1]
+        const translationId = `${dialogueId}-translation-${index}`
         const hasSupport = Boolean(
           (levelGuidance || sequential) && (line.cue || line.hint),
         )
@@ -202,6 +195,7 @@ export function LearningDialogue({
                 />
               ) : (
                 <Gap.DialogueGap
+                  data-dialogue-gap=""
                   key={part.id}
                   type="button"
                   variant="text"
@@ -274,6 +268,8 @@ export function LearningDialogue({
                   <DialogueAction
                     content={content}
                     expanded={translatedIds?.includes(line.id) ?? false}
+                    controls={translationId}
+                    richLabel={`Translation for ${speaker}, line ${index + 1}`}
                     onActivate={() => onTranslate(line.id)}
                   />
                 ) : (
@@ -283,6 +279,7 @@ export function LearningDialogue({
               {line.translation &&
               (onTranslate || translatedIds?.includes(line.id)) ? (
                 <Styled.Translation
+                  id={translationId}
                   data-progressive-support=""
                   hidden={!translatedIds?.includes(line.id)}
                 >

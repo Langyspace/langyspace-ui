@@ -6,6 +6,11 @@ import { IconButton } from '../IconButton/IconButton'
 import { compactDialogue } from './CompactQuestionView.styles'
 
 const recipe = resolveSlideTheme
+const fittedDialogue = [
+  compactDialogue,
+  "[data-question-view='questions'] > [data-reference-panel] > [data-learning-dialogue]",
+  '[data-slide-native-scroll] > [data-learning-dialogue]:only-child [data-dialogue-gap]',
+].join(', ')
 
 export const HeaderIconButton = styled(IconButton)`
   flex-shrink: 0;
@@ -247,15 +252,15 @@ export const FitContent = styled.div<{ $scale: number; $answerSpace: number }>`
   transform-origin: top center;
   --slide-answer-space: ${(p) => p.$answerSpace}px;
   @container (max-width: ${theme.breakpoints.sm}) {
-    &:has(${compactDialogue}) {
+    &:has(${fittedDialogue}) {
       height: calc(100cqh - ${(p) => recipe(p).headerHeight});
     }
   }
   /* Short phones need enough line length before fitting questions to a single page. */
   @container (max-width: ${theme.breakpoints.xs}) and (max-height: ${theme.viewportHeights.sm}) {
     &:has([data-question-view]):not(
-        :has([data-question-view='reference'] [data-inline-video]),
-        :has(${compactDialogue})
+        :has([data-question-view] [data-inline-video]),
+        :has(${fittedDialogue})
       ) {
       width: 130%;
       align-self: center;
