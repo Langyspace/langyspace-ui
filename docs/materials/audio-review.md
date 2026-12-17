@@ -6,6 +6,12 @@ Cada gravação nova, substituída ou associada a outro conteúdo passa por esta
 2. **Escutar no material.** Uma pessoa registra a escuta do arquivo final e confirma que o botão da página certa toca a gravação no primeiro clique e na repetição. Escutar palavras e exemplos juntos e diálogos ou sequências em ordem, com volume suficiente para uso em aula. Se o problema foi observado em outro navegador, repetir lá.
 3. **Vincular o registro à revisão.** Gerar os alvos a partir do commit que contém o candidato, registrar quem escutou, a data e as páginas testadas. Comitar o registro junto à entrega. Mudanças de arquivo ou de vínculo geram outro hash, que precisa corresponder ao que foi escutado.
 
+## Quando a palavra toca, mas soa estranha
+
+Separe a reprodução da pronúncia. Anote se o áudio começou no primeiro clique e se foi até o fim. Depois, compare a palavra isolada com a mesma palavra na frase. Em A1.07, escute “bus” e depois “The bus is outside”. Localize qual ocorrência soa estranha e descreva o que ouviu. Uma palavra dita rapidamente dentro da frase pode soar diferente da forma isolada.
+
+Se a dúvida persistir, peça a uma professora que escute as duas ocorrências e confira os sons, o ritmo e a naturalidade para o nível da turma. Registre separadamente o resultado técnico e a avaliação da fala. A conclusão de uma reprodução pelo navegador não comprova a qualidade da pronúncia. Se precisar refazer o trecho, confira também a frase completa e as outras atividades que usam a gravação.
+
 ## Português falado nos materiais
 
 Antes de escolher a voz, indique as palavras faladas em português. Cadastre nomes e termos recorrentes em [portuguese-audio-terms.json](portuguese-audio-terms.json). Para uma fala com português que o glossário ainda não cobre, registre `audioLocales: ["en", "pt-BR"]` nos dados ou na proveniência da gravação antes de gerar. Para uma gravação inteira em português brasileiro, use `audioLocales: ["pt-BR"]`. A indicação descreve o áudio e preserva o texto exibido para a aluna.
