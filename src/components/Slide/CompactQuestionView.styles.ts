@@ -17,18 +17,10 @@ export const Switch = styled(SegmentedControl<'reference' | 'questions'>)`
   }
 `
 
-// A dialogue can scroll without resizing the title, controls or question selector.
+// Keep the existing reference-panel selector available to consumers.
+export const compactDialogue =
+  "[data-question-view='reference'] > [data-reference-panel] > [data-learning-dialogue]"
 const pairedDialogue = '[data-reference-panel] > [data-learning-dialogue]'
-export const gapDialogue =
-  '[data-slide-native-scroll] > [data-learning-dialogue]:only-child [data-dialogue-gap]'
-export const compactDialogue = `[data-question-view] > ${pairedDialogue}, ${gapDialogue}`
-export const scrollableDialoguePanel = css`
-  min-height: 0;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  padding: ${theme.spacing[1]};
-`
 
 // A shared grid row keeps the switch in place when the two panels differ in height.
 const pairedLayout = `:is(:has([data-inline-video]), [data-listens] > *, :has(> ${pairedDialogue}))`
@@ -53,7 +45,6 @@ export const compactQuestionPanels = css`
         > [data-reference-panel],
         > [data-question-panel] {
           align-self: stretch;
-          ${scrollableDialoguePanel}
         }
       }
       > ${Switch} {

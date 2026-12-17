@@ -86,13 +86,17 @@ No teste de A2.04, abra “Are you doing anything on Saturday?” pelo material 
 
 A professora precisa conseguir voltar ao vídeo ou ao áudio com o dedo no mesmo lugar. No celular, reserve o espaço do maior painel e mantenha estáveis o título, a escala e o seletor. O painel oculto fica fora da navegação por teclado. No computador, confira os dois painéis lado a lado.
 
-Use dois exemplos da A1.01. Em *Listen and answer* (página 25), alterne **Audio → Questions → Audio**. Em *Watch and answer* (página 27), alterne **Video → Questions → Video**. Compare o topo do título, a altura dos botões e a posição do seletor em uma tela alta e outra baixa, com as mesmas perguntas. Repita depois de abrir uma dica. Se o título muda de altura na tela, investigue o alinhamento. Se a letra e os botões também mudam de tamanho, confira a escala usada para encaixar a página. Teste o vídeo carregado e confira se a última pergunta continua ao alcance.
+Use dois exemplos da A1.01. Em _Listen and answer_ (página 25), alterne **Audio → Questions → Audio**. Em _Watch and answer_ (página 27), alterne **Video → Questions → Video**. Compare o topo do título, a altura dos botões e a posição do seletor em uma tela alta e outra baixa, com as mesmas perguntas. Repita depois de abrir uma dica. Se o título muda de altura na tela, investigue o alinhamento. Se a letra e os botões também mudam de tamanho, confira a escala usada para encaixar a página. Teste o vídeo carregado e confira se a última pergunta continua ao alcance.
 
 ### Diálogos com perguntas ou lacunas no celular
 
-Em *Practise the conversation* da A1.01 (página 17), alterne **Dialogue → Questions → Dialogue** e abra a última dica. Mantenha o título e o seletor no mesmo lugar. Se o diálogo ocupar mais espaço que as perguntas, use uma área comum e permita rolar o painel ativo até o fim. Com o teclado, confira que o foco segue pelo painel visível.
+Em _Practise the conversation_ da A1.01 (página 17), alterne **Dialogue → Questions → Dialogue** e abra a última dica. Mantenha o título e o seletor no mesmo lugar. Se o diálogo ocupar mais espaço que as perguntas, use uma área comum e permita rolar o painel ativo até o fim. Com o teclado, confira que o foco segue pelo painel visível.
 
-Em *Complete the conversation* (página 20), compare o tamanho do texto e dos controles com o do diálogo anterior. Uma reserva de espaço para seis traduções fechadas pode encolher a atividade inteira e deixar um vazio abaixo dela. Confira a largura útil antes de abrir as lacunas, com as seis respostas visíveis e com as traduções abertas. Em telas baixas, a última fala deve ficar ao alcance pela rolagem da conversa, sem mudar a página da aula. No computador, compare a disposição inicial e o tamanho dos controles com a versão aprovada.
+Em _Complete the conversation_ (página 20), compare o tamanho do texto e dos controles com o do diálogo anterior. Uma reserva de espaço para seis traduções fechadas pode encolher a atividade inteira e deixar um vazio abaixo dela. Confira a largura útil antes de abrir as lacunas, com as seis respostas visíveis e com as traduções abertas. Em telas baixas, a última fala deve ficar ao alcance pela rolagem da conversa, sem mudar a página da aula. No computador, compare a disposição inicial e o tamanho dos controles com a versão aprovada.
+
+Quando a fala contém lacunas, mantenha tradução e lacuna como controles irmãos. A tradução conserva o toque na área da fala. Campo de resposta, botão de revelar e áudio mantêm nomes e alvos próprios. O foco da tradução aparece na fala e o estado aberto indica qual texto em português ficou visível.
+
+Na regressão, use **Tab** para ir da tradução à lacuna e **Enter** para revelar a resposta ou digite no campo. A tradução deve permanecer fechada. Volte à tradução, abra e feche com **Espaço** e confira que a resposta continua preenchida. No celular, toque primeiro na lacuna e depois no texto da fala. Repita até a última tradução e role até o fim para conferir que o rodapé fica abaixo dela. Uma auditoria de acessibilidade deve passar com os dois controles disponíveis ao mesmo tempo.
 
 ## Como registrar o resultado da revisão
 
@@ -873,3 +877,11 @@ Em `There ___ two windows here.`, com _is_ e _are_, escreva duas mensagens disti
 | is      | “Is” não combina com “two windows” (duas janelas). No plural, use “there are”. Para uma só, “there is one window”. |
 
 No teste de autoria, faça as duas tentativas com o som desligado e confira se a aluna consegue explicar o que mudou de uma janela para duas. A frase completa aparece depois da escolha, junto das duas opções e de uma única explicação. No celular, confira a última linha e o botão de avançar. Repita com o som ligado para comparar a frase ouvida com a corrigida. Procure a mesma regra nos quizzes livres e nos de aula. Em perguntas, negativas e expressões de quantidade, use a ordem e a forma que cabem naquela frase.
+
+### Narração ao avançar no quiz
+
+Com o som ligado, **Próxima** deve iniciar a própria frase antes da escolha. O preparo do próximo enunciado fica silencioso. Responder ou avançar cancela o áudio que perdeu o contexto. Se a mídia falhar, confira a recuperação da fala ainda pendente e o botão de ouvir novamente. Se o navegador recusar a reprodução automática, o alto-falante continua disponível. O quiz permanece utilizável com rede indisponível.
+
+Abra o quiz pelo Portal e avance de **A1.10 Q1 para Q2** e de **A1.12 Q4 para Q5**. Ouça o enunciado com a lacuna e, depois da escolha, a frase completa. Repita com a opção errada, cache frio e quente, rede lenta e uma falha HTTP 503 seguida de recuperação. Com atraso, responda cedo ou avance enquanto o áudio está pendente. Confira que o áudio antigo fica em silêncio e que o alto-falante funciona na questão ativa.
+
+Registre o toque e os eventos `playing`, pausa, erro e fim por questão. Ouça também o arquivo e a reprodução no aparelho da aluna. Rede lenta e falha transitória reproduzidas em laboratório ajudam a testar a recuperação. Para atribuir a causa à sessão real, é preciso registrar a transição naquela sessão. [Critérios e regressão do Student](https://github.com/Langyspace/langyspace-student/blob/abc3d78da6558fddb3d6c5b611e8bdb61b501cc2/docs/quiz-audio.md).
