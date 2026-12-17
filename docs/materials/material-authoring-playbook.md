@@ -110,6 +110,8 @@ Para deveres do portal, planejar os IDs e os destinos antes da entrega. Escrever
 
 ## 7. Reutilizar e conferir a mídia certa
 
+Quando uma arte mudar, [confira onde a cena e seus recortes são usados](content-planning-guidelines.md#a-mesma-imagem-em-várias-aulas). Compare a imagem no slide, nos flashcards vinculados e nos recortes vizinhos antes de aprovar a troca.
+
 Nas falas curtas, [compare a gravação, o primeiro clique e a repetição](content-planning-guidelines.md#palavras-curtas-no-primeiro-clique) antes de decidir entre corrigir o player e substituir a gravação.
 
 Congelar texto exibido, texto exato de áudio, personagem e ID antes de gerar. Procurar reuso por texto, provider, voz e arquivo válido. Preservar gravações boas; não regenerar para ajustar pontuação, layout ou quantidade de páginas. Nova geração registra parâmetros reais e proveniência; montagens registram suas fontes, sem request-id fictício.

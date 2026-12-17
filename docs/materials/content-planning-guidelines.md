@@ -14,7 +14,7 @@ Quando houver ajustes, reapresentar a etapa em revisão e aguardar a aprovação
 
 ## Revisão com exemplos de aula
 
-Em 17/12/2026, a revisão do grupo Melhoria Material apontou cinco verificações para as próximas aulas. Aplique cada uma na etapa em que ainda é fácil corrigir o problema. Os exemplos ilustram a decisão pedagógica de uma aula específica.
+A revisão de materiais de 17/12/2026 trouxe seis verificações para as próximas aulas. Aplique cada uma na etapa em que ainda é fácil corrigir o problema. Os exemplos ilustram a decisão pedagógica de uma aula específica.
 
 ### Quem fala e de quem se fala
 
@@ -45,9 +45,19 @@ Revise cada imagem na resolução original e no tamanho em que aparece na aula. 
 - Imagine a cena pelos olhos de quem lê. Em A2.11, os dois viajantes precisam ver o diagrama e alcançar o ponto indicado. Em B1.10, a turista deve conseguir ler o mapa. Se a aluna também precisa ver o conteúdo, enquadre de lado ou por cima do ombro. Se a personagem mostra o mapa a outra pessoa, deixe esse gesto claro.
 - Confira o contato dos pés com o chão, o apoio no assento, a direção do olhar e as barreiras físicas. Uma mão apontando para um objeto atrás de um vidro deve ficar do lado correto. Preserve a orientação de letras, setas e percursos ao ajustar a composição.
 
+### A mesma imagem em várias aulas
+
+Antes de trocar uma ilustração, siga o caminho da cena original até cada atividade que a utiliza. Algumas atividades usam apenas um recorte e dão outro nome ao arquivo. Procure também pela referência do recorte no registro de origem da mídia.
+
+No vocabulário de C1.06, a primeira cena representa “a trade-off”. O mesmo recorte aparece em flashcards de B2.03, B2.11 e C1.07. Abra a cena em cada uma dessas atividades e confira se a imagem continua explicando a expressão no contexto da frase. Se um dos sentidos exigir outra cena, separe a ilustração dessa atividade.
+
+Quando o arquivo reunir várias cenas, compare os recortes antes e depois. A mão corrigida precisa aparecer inteira na aula e no cartão. Confira se as cenas vizinhas preservam o enquadramento e se os cartões apontam para a arte revisada. Em uma correção apenas visual, preserve o texto, o áudio, os identificadores e o progresso da aluna.
+
 ### Palavras curtas no primeiro clique
 
 Para palavras como “bus”, “bike” e “great” ou contrações como “I’d”, escute o início e o fim da gravação isolada. Abra a página sem ter tocado o áudio e compare o primeiro clique, a repetição e a sequência com o exemplo. Se a fala estiver íntegra no arquivo e o corte só aparecer na primeira execução, investigue o carregamento e a troca de áudio antes de gravar outra vez. Se a própria gravação estiver cortada, corrija a origem e confira os pontos que reutilizam o arquivo. Registre a escuta conforme a [revisão de áudio](audio-review.md).
+
+Registre se houve demora para começar, palavra incompleta, travamento ou fala rápida. Em “wait for the bus”, por exemplo, confira se “wait” é audível antes do restante da expressão. Mesmo quando o navegador informa que tocou o arquivo até o fim, ainda é preciso escutar o trecho. Se o relato acontecer só em um aparelho, peça um teste nesse aparelho com uma palavra e uma ação bem definidas.
 
 ### Teste do percurso da professora
 
