@@ -1,4 +1,5 @@
 export type MaterialKey =
+  | 'extra-friends-a201'
   | 'extra-dev-tech-event'
   | 'extra-dev-study'
   | 'extra-dev-interviews'

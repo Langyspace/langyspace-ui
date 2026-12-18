@@ -83,8 +83,8 @@ function expectImage(url: string | undefined, label: string) {
 }
 
 it('resolves homework images and speaker portraits, with a speech bubble for the abstract C1.05 card', () => {
-  expect(currentCatalog).toHaveLength(70)
-  expect(catalog).toHaveLength(71)
+  expect(currentCatalog).toHaveLength(71)
+  expect(catalog).toHaveLength(72)
   expect(practices.size).toBe(68)
   const rows = catalog.map((material) => {
     const practice = practices.get(material.key)
