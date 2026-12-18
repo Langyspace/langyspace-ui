@@ -30,6 +30,8 @@ export interface ScheduleCalendarEvent {
   durationMinutes: number
   timeLabel: string
   title: string
+  /** Shorter alternatives in preferred order for narrow grid cells. Keep label complete. */
+  compactTitles?: readonly string[]
   label: string
   detail?: string
   badge?: string
@@ -53,6 +55,8 @@ export interface ScheduleCalendarLabels {
 
 export interface ScheduleCalendarProps {
   view: 'week' | 'month'
+  /** Size all seven columns to their parent when the grid sits next to navigation. */
+  fitGrid?: boolean
   labels?: Partial<ScheduleCalendarLabels>
   days: readonly ScheduleCalendarDay[]
   events: readonly ScheduleCalendarEvent[]
@@ -66,5 +70,5 @@ export interface ScheduleCalendarProps {
 
 export type ScheduleCalendarBodyProps = Omit<
   ScheduleCalendarProps,
-  'navigation' | 'view'
+  'navigation' | 'view' | 'fitGrid'
 >

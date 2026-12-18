@@ -298,3 +298,28 @@ describe('ScheduleCalendar', () => {
     )
   })
 })
+
+it('keeps the complete accessible name and event id when custom grid titles are available', () => {
+  const onOpenEvent = vi.fn()
+  const event = {
+    ...fixture.events[0]!,
+    title: 'Maria Fernanda',
+    compactTitles: ['Maria', 'MF'],
+    label: 'Maria Fernanda de Albuquerque Nogueira · 10h',
+  }
+  render(
+    <ScheduleCalendar
+      {...fixture}
+      fitGrid
+      events={[event]}
+      onOpenEvent={onOpenEvent}
+    />,
+  )
+  const buttons = screen.getAllByLabelText(event.label)
+  expect(buttons[0]).toHaveAttribute('title', event.label)
+  expect(
+    buttons[0]?.querySelector('[data-title-candidate]')?.parentElement,
+  ).toHaveAttribute('aria-hidden', 'true')
+  fireEvent.click(buttons[0]!)
+  expect(onOpenEvent).toHaveBeenCalledWith(event.id)
+})

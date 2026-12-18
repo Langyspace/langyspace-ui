@@ -40,6 +40,8 @@ Cuidados: Contém as grades largas, preserva overscroll e limites do shell. O pr
 
 ## ScheduleCalendar
 
+Com `fitGrid`, a semana e o mês distribuem as sete colunas na largura do painel. Para formatos estreitos, passe `compactTitles` no evento com alternativas da mais informativa à mais curta. O componente tenta primeiro `title` e reavalia quando a célula ou as fontes mudam. Mantenha `label` completo para leitores de tela e para consulta pelo ponteiro. Na agenda móvel, o título pode ocupar mais de uma linha.
+
 Calendário composto com semana, mês e agenda compacta para telas estreitas. A navegação e os corpos são componentes React privados explícitos.
 
 Contrato: view, days, events, slots, navigation e onOpenEvent; onSlotClick/onSlotSelection e timeRange quando há seleção de horários. Datas e IDs já vêm preparados pelo produto.

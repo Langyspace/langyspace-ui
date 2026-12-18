@@ -4,6 +4,8 @@ import { createRef } from 'react'
 import { renderToString } from 'react-dom/server'
 import { styled } from 'styled-components'
 import { describe, expect, it, vi } from 'vitest'
+import { useHoverPreview } from '../../../src/components/OperationalList/useHoverPreview'
+import { OperationalIdentity } from '../../../src/components/OperationalList/ListRow'
 import { OperationalList } from '../../../src/components/OperationalList/OperationalList'
 import type {
   OperationalListColumn,
@@ -140,6 +142,61 @@ describe('OperationalList', () => {
     await user.click(screen.getByRole('button', { name: 'Editar Bia Souza' }))
 
     expect(onCommandNavigate).toHaveBeenCalledOnce()
+  })
+
+  it('opens the row once, without stealing clicks on secondary actions or text selection', async () => {
+    const user = userEvent.setup()
+    const navigate = vi.fn()
+    const secondary = vi.fn()
+    render(
+      <main tabIndex={-1}>
+        <OperationalList
+          aria-label="Pessoas"
+          columns={[
+            {
+              id: 'status',
+              label: 'Status',
+              render: (person) => (
+                <>
+                  {person.status}
+                  <button type="button" onClick={secondary}>
+                    Contato
+                  </button>
+                </>
+              ),
+            },
+          ]}
+          getItemKey={(person) => person.id}
+          items={people.slice(0, 1)}
+          primaryColumn={{
+            label: 'Pessoa',
+            render: (person) => ({
+              title: person.name,
+              navigation: { label: 'Abrir cadastro', onNavigate: navigate },
+            }),
+          }}
+        />
+      </main>,
+    )
+    const cell = screen.getByRole('cell')
+    const primary = screen.getByRole('button', { name: 'Abrir cadastro' })
+    await user.click(cell)
+    expect(navigate).toHaveBeenCalledOnce()
+    expect(primary).toHaveFocus()
+    await user.keyboard('{Enter}')
+    expect(navigate).toHaveBeenCalledTimes(2)
+    await user.click(screen.getByText('Contato'))
+    expect(secondary).toHaveBeenCalledOnce()
+    const selection = vi.spyOn(document, 'getSelection').mockReturnValue({
+      isCollapsed: false,
+      anchorNode: cell,
+    } as unknown as Selection)
+    try {
+      cell.click()
+    } finally {
+      selection.mockRestore()
+    }
+    expect(navigate).toHaveBeenCalledTimes(2)
   })
 
   it('uses controlled sort semantics and keeps non-sortable headers static', async () => {
@@ -377,4 +434,93 @@ describe('OperationalList', () => {
       'lsui-sc-operational-list',
     )
   })
+})
+
+it('reveals a directory identity by keyboard and dismisses it without stealing focus', async () => {
+  const user = userEvent.setup()
+  const open = vi.fn()
+  render(
+    <OperationalList
+      aria-label="Pessoas"
+      variant="directory"
+      columns={columns}
+      items={people}
+      getItemKey={(item) => item.id}
+      primaryColumn={{
+        label: 'Pessoa',
+        render: (person) => ({
+          title: person.name,
+          description: '(00) 90000-0000',
+          preview: person.name + ' Martins',
+          navigation: {
+            label: 'Abrir ' + person.name + ' Martins',
+            onNavigate: open,
+          },
+        }),
+      }}
+    />,
+  )
+  const trigger = screen.getByRole('button', { name: 'Abrir Ana Lima Martins' })
+  expect(screen.queryByRole('tooltip')).toBeNull()
+  await user.tab()
+  expect(screen.getByRole('tooltip').textContent).toBe('Ana Lima Martins')
+  await user.keyboard('{Escape}')
+  expect(screen.queryByRole('tooltip')).toBeNull()
+  expect(document.activeElement).toBe(trigger)
+  await user.keyboard('{Enter}')
+  expect(open).toHaveBeenCalledOnce()
+})
+
+it('shares the directory preview in a standalone identity with independent controls', async () => {
+  const user = userEvent.setup()
+  const onNavigate = vi.fn()
+  render(
+    <OperationalIdentity
+      title="Maria Eduarda"
+      description="90000-0000"
+      preview="Maria Eduarda Silva"
+      navigation={{ label: 'Abrir Maria Eduarda Silva', onNavigate }}
+    />,
+  )
+  const action = screen.getByRole('button', {
+    name: 'Abrir Maria Eduarda Silva',
+  })
+  await user.tab()
+  expect(action).toHaveFocus()
+  expect(screen.getByRole('tooltip')).toHaveTextContent('Maria Eduarda Silva')
+  await user.keyboard('{Escape}')
+  expect(screen.queryByRole('tooltip')).toBeNull()
+  await user.keyboard('{Enter}')
+  expect(onNavigate).toHaveBeenCalledTimes(1)
+})
+
+it('allows pointer travel, keeps the control stable and consumes only the first Escape', async () => {
+  function Example() {
+    const { triggerProps, preview } = useHoverPreview('Maria Eduarda Alves')
+    return (
+      <>
+        <button {...triggerProps}>Maria Eduarda</button>
+        {preview}
+      </>
+    )
+  }
+  const user = userEvent.setup()
+  const keydown = vi.fn()
+  document.addEventListener('keydown', keydown)
+  try {
+    render(<Example />)
+    const control = screen.getByRole('button', { name: 'Maria Eduarda' })
+    await user.hover(control)
+    const tip = await screen.findByRole('tooltip')
+    await user.hover(tip)
+    expect(control).toHaveAccessibleDescription('Maria Eduarda Alves')
+    expect(control.textContent).toBe('Maria Eduarda')
+    await user.keyboard('{Escape}')
+    expect(screen.queryByRole('tooltip')).toBeNull()
+    expect(keydown).not.toHaveBeenCalled()
+    await user.keyboard('{Escape}')
+    expect(keydown).toHaveBeenCalledOnce()
+  } finally {
+    document.removeEventListener('keydown', keydown)
+  }
 })

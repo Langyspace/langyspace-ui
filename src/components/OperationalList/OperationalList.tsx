@@ -11,6 +11,7 @@ export function OperationalList<Item>({
   'aria-labelledby': ariaLabelledby,
   columns,
   density = 'regular',
+  variant = 'default',
   emptyState,
   footer,
   getActions,
@@ -66,6 +67,7 @@ export function OperationalList<Item>({
     <Styled.Root
       {...nativeProps}
       data-density={density}
+      data-variant={variant}
       data-ui-operational-list="true"
       ref={ref}
     >

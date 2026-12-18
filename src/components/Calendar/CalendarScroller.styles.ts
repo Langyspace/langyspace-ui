@@ -13,6 +13,6 @@ export const Root = styled.div.withConfig({
   background: ${theme.colors.palette.white};
   overflow-x: auto;
   overflow-y: auto;
-  overscroll-behavior: contain;
+  overscroll-behavior-x: contain;
   -webkit-overflow-scrolling: touch;
 `

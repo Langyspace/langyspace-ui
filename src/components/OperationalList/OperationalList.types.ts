@@ -33,6 +33,8 @@ export type OperationalListNavigation =
 export interface OperationalListPrimaryContent {
   description?: ReactNode
   leading?: ReactNode
+  /** Read-only secondary information for a navigable title. Always provide a full navigation label. */
+  preview?: ReactNode
   meta?: ReactNode
   navigation?: OperationalListNavigation
   title: ReactNode
@@ -92,6 +94,8 @@ export type OperationalListProps<Item> = NativeRootProps &
   AccessibleName & {
     columns: readonly OperationalListColumn<Item>[]
     density?: OperationalListDensity
+    /** Borderless contact rows with a single identity and secondary details. */
+    variant?: 'default' | 'directory'
     emptyState?: ReactNode
     footer?: ReactNode
     getActions?: (

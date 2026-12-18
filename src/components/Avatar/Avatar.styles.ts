@@ -31,7 +31,33 @@ const sizeStyles = {
   `,
 } satisfies Record<AvatarSize, ReturnType<typeof css>>
 
+const softTone = (background: string, foreground: string) => css`
+  border-color: transparent;
+  background: ${background};
+  color: ${foreground};
+  font-weight: ${theme.typography.fontWeight.semibold};
+`
 const toneStyles = {
+  aqua: softTone(
+    theme.colors.palette.accent.aquaSoft,
+    theme.semantic.foreground.secondary,
+  ),
+  rose: softTone(
+    theme.colors.palette.extended.rose50,
+    theme.colors.palette.extended.pink800,
+  ),
+  sand: softTone(
+    theme.colors.palette.extended.orange50,
+    theme.colors.palette.extended.amber900,
+  ),
+  sky: softTone(
+    theme.semantic.status.info.background,
+    theme.semantic.status.info.foreground,
+  ),
+  stone: softTone(
+    theme.colors.palette.neutral[200],
+    theme.semantic.foreground.secondary,
+  ),
   neutral: css`
     border-color: ${theme.semantic.border.default};
     color: ${theme.colors.text.primary};
