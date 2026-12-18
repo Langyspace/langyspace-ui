@@ -1,6 +1,6 @@
 import { reportMaterialError } from './materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { playPreparedAudio } from './playPreparedAudio'
+import { pausePreparedAudio, playPreparedAudio } from './playPreparedAudio'
 import { resetPreparedAudio, usePreparedAudio } from './usePreparedAudio'
 import type {
   PreparedRecording,
@@ -143,7 +143,7 @@ export function useRecordedAudio(
       })
       setPaused(false)
     } else {
-      audio.pause()
+      pausePreparedAudio(audio)
       setPaused(true)
     }
   }

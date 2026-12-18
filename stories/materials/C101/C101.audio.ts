@@ -1,6 +1,7 @@
 import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
+  pausePreparedAudio,
   playPreparedAudio,
   resetPreparedAudio,
   usePreparedAudio,
@@ -76,7 +77,7 @@ export function useC101Audio() {
         onFailure: () => setError('The recording could not play. Try again.'),
       })
     } else {
-      element.current.pause()
+      pausePreparedAudio(element.current)
       setPaused(true)
     }
   }

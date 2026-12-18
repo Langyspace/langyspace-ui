@@ -2,6 +2,7 @@ import { reportMaterialError } from '../../../src/internal/materialErrorReportin
 import { useCallback, useEffect, useRef, useState } from 'react'
 import provenance from './audio-provenance.json'
 import {
+  pausePreparedAudio,
   playPreparedAudio,
   resetPreparedAudio,
   usePreparedAudio,
@@ -101,7 +102,7 @@ export function useLessonSpeech() {
       })
       setPaused(false)
     } else {
-      audio.pause()
+      pausePreparedAudio(audio)
       setPaused(true)
     }
   }
