@@ -1,6 +1,7 @@
 import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
+  pausePreparedAudio,
   playPreparedAudio,
   resetPreparedAudio,
   usePreparedAudio,
@@ -90,7 +91,7 @@ export function useB201Speech(): LessonSpeech {
         onFailure: () => setError('Audio unavailable. Try again.'),
       })
     } else {
-      audio.pause()
+      pausePreparedAudio(audio)
       setPaused(true)
     }
   }

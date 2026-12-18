@@ -1,6 +1,7 @@
 import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import {
+  pausePreparedAudio,
   playPreparedAudio,
   resetPreparedAudio,
   usePreparedAudio,
@@ -99,7 +100,7 @@ export function useB101Audio() {
         onFailure: () => setError('Could not resume the audio. Try again.'),
       })
     } else {
-      audio.pause()
+      pausePreparedAudio(audio)
       setPaused(true)
     }
   }

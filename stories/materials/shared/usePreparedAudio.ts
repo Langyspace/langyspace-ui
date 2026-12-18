@@ -3,4 +3,7 @@ export {
   usePreparedAudio,
 } from '../../../src/internal/usePreparedAudio'
 
-export { playPreparedAudio } from '../../../src/internal/playPreparedAudio'
+export {
+  pausePreparedAudio,
+  playPreparedAudio,
+} from '../../../src/internal/playPreparedAudio'
