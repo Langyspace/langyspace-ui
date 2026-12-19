@@ -6,13 +6,20 @@ function measureExpandedContent(
   element: HTMLElement,
   body: HTMLElement | null,
 ) {
-  if (!body?.querySelector('[data-question-list], [data-progressive-support]'))
+  if (!body) return { height: element.scrollHeight, answerSpace: 0 }
+
+  const questionLists = body.querySelectorAll('[data-question-list]')
+  const hasQuestionLists = questionLists.length > 0
+  if (!hasQuestionLists && !body.querySelector('[data-progressive-support]'))
     return { height: element.scrollHeight, answerSpace: 0 }
 
-  // Measure each hidden hint and answer at its real width, then reserve only one per list.
-  element.setAttribute('data-measuring-answers', 'all')
+  // Find the tallest hint or answer at each visible list's rendered width.
+  element.setAttribute(
+    'data-measuring-answers',
+    hasQuestionLists ? 'all' : 'progressive',
+  )
   const longestSupports: HTMLElement[] = []
-  for (const list of body.querySelectorAll('[data-question-list]')) {
+  for (const list of questionLists) {
     let longest: HTMLElement | undefined
     let maxHeight = 0
     for (const support of list.querySelectorAll<HTMLElement>(
@@ -27,7 +34,8 @@ function measureExpandedContent(
   }
   for (const support of longestSupports)
     support.setAttribute('data-measure-support', '')
-  element.setAttribute('data-measuring-answers', '')
+  if (hasQuestionLists)
+    element.setAttribute('data-measuring-answers', 'questions')
   const answerSpace = Math.ceil(
     parseFloat(getComputedStyle(body).height) || body.offsetHeight,
   )
