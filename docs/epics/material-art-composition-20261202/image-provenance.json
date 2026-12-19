@@ -1,0 +1,261 @@
+{
+  "provider": "built-in image_gen",
+  "canonicalPrompt": "docs/materials/prompts/langy-illustration-v1.8.txt",
+  "canonicalPromptSha256": "fb257d5a454e97e9e811d1b9f714b8e6f1c1a462058fe3962af01ec0d3d72489",
+  "imageReferences": 0,
+  "processing": "Proportional resize and WebP export.",
+  "assets": [
+    {
+      "asset": "stories/materials/Course/assets/b1-02-choice-walk.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "b42ccd937c232648fb4f860b5d73e7ec42b598c729198e46116a1368266971de",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-6464256c-86e2-47b0-b771-6025e3eca021.png",
+      "originalSha256": "77f45d8134213c0ea44e9b6807f8d0d24d16bc8c36ed1d9fa3374afe7bf64d97",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "9ffbfd5718cfddeb1c8a2475e507d296b6f7bed0d31adef92efe52506217bf67",
+      "promptFile": "stories/materials/Course/b1-02-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/Course/assets/b2-01-choice-phone.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "b682c402e0c46d6e40d0db2bc80b1267c2fa1709da31ed86796f5c8bb0f70917",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-6e6ddea0-4736-484e-a50f-c5fe25bf1bdf.png",
+      "originalSha256": "1d851bdff91b0e94ae890ce89f8408c219c209cc783ec5ee41ef9719f282534c",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "d1810ae25af074d261ded238d6638785c0601361eed9db92aab54af2a2bad18e",
+      "promptFile": "stories/materials/Course/b2-01-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/Course/assets/b2-02-choice-slip.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "d911dd7f73d7ad0c544d16403468d13f880db740a44c115a966dded0e627ee60",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-cddf98b7-cce7-4ed5-b678-a807fedda5f0.png",
+      "originalSha256": "c94eb88bedd64c4b4496eed73615b97ce320fa41aaf9590132ce7e1c40a6df89",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "43aad9cb3e5d498f1f4cb1e02177ca24a76aa05e1ae2395bde8b15b8c4a0eab3",
+      "promptFile": "stories/materials/Course/b2-02-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/C101/assets/c1-01-choice-pace.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "9e3859e4c5387390fd387d0436af2c725ee856db67e5283e2ef12458e5fefdf3",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-e40ac050-8e84-437f-9cfa-0fb3373c8aea.png",
+      "originalSha256": "31c44da2253ff40c3d4f6af8a09bcd1a4fd72a18acaa3a38ece30acccdd1806b",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "14c5fcefeeb3456eebeb1063825fb80c5157a79720a07ada50ecb569612588c7",
+      "promptFile": "stories/materials/C101/c1-01-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/C101/assets/c1-01-choice-intent.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "bd5dcc1f35ece961490083775947d8a17836b327c64abe3c8bedf3bf938ed580",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-3d83c18e-5936-4735-a5e4-b90443477807.png",
+      "originalSha256": "71cbe3c931d5d569e72712fa77b27a46edaf008b4f59d58de0124ddc98dd40c1",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "beaa33f30310c5499efd25a1481c23dd575b69b3919694e03513cecfc98a1492",
+      "promptFile": "stories/materials/C101/c1-01-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/C101/assets/c1-01-choice-reply.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "da97817bdb7037ce39667d05bf5adeeda5d7a27e678c58107031cf1fc4588061",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-f32c447e-ff86-42dd-80dc-0dc66b4fc316.png",
+      "originalSha256": "b80265a62094d2e9ab7f69356b25e6f73a8b0f23917a0a12dc184dbd683d55dc",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "135538ce3eccdae668ae7bd2c87560991167e8ed92963219c79a35b5165d0a2c",
+      "promptFile": "stories/materials/C101/c1-01-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/Course/assets/c1-02-choice-should.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "8dae599baf5daf8368d3484e7a0dfc72c4f912623cd627edeb255253b4e72e9e",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-3404a49f-9f04-4e54-92af-8aa7215aca24.png",
+      "originalSha256": "efb47fbf60f53dfca1596252f60e50bbdb43dc8e981a201e2bed7db4a837dde0",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "51a0278175aee022eec21350b1228bf07a0098a2efde5585e98263d4c726215d",
+      "promptFile": "stories/materials/Course/c1-02-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/Course/assets/c1-03-choice-source.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "5d477ba23eda0d4890a353a6d45c302d678ea213b13fd8a1b60e4e4f68dd3b4b",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-3877c137-08c1-4c9d-b59a-b9c6021b8858.png",
+      "originalSha256": "19fcc06cd32cd943bf42af63b5f0b1173e51534fc85e726755c05ca407bdf2e3",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "93ee49749cceda8f937f713b26c307853f08159ec81d283ee0cc4bc6c89bc61f",
+      "promptFile": "stories/materials/Course/c1-03-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/Course/assets/c1-03-choice-conditional.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "d9adfa17641485853190a2c7b25f7f1d5fb3a0cd653fc7313d688be9691c62b6",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-2168b2d2-d58d-4123-92bd-4e3d59460427.png",
+      "originalSha256": "7f182409b3310b1dadab10a96d2ed915bd93f8023419dbf231bfd8c5652df0e5",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "0d33117de7dad35b824ddec26899ca1158e622f7b65c6c3d7ed6cb266de4ebc1",
+      "promptFile": "stories/materials/Course/c1-03-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/DevSupport/assets/extra-dev-support-choice-steps.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "c5fd1cfa83d7eb1237424888a5b1f33e7869e94c2aa2c3dcfa64e6447d362e68",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-a3113ff0-c2be-4e87-8c4a-c63179828012.png",
+      "originalSha256": "e44243bcdf4bca8c1949609d447f878f68d531ef8543304e75def360ce12faa9",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "eb9cfae4201f038c660d919897e409f0c515c26c2043987a60f6ed7b69ab5ddc",
+      "promptFile": "stories/materials/DevSupport/choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/DevSupport/assets/extra-dev-support-choice-handover.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "6f01cd4cb51497d732fea204a5695653b02e8dce5634e8cbacadb52d16cf796d",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-d80ca036-8c71-446d-a15b-a45f3fbd0783.png",
+      "originalSha256": "a37299964c80c07db8752de0838d541682e75f973906bb886509d3a16c3383bd",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "ff1d9e461e81887cbbf97035496b15c6deb76587a568d0301ea2e0edac0898ae",
+      "promptFile": "stories/materials/DevSupport/choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/DevOneOnOne/assets/extra-dev-one-on-one-choice-progress.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "0e634ee3680dbd645af8484d91dc997f3368e47b6ced1ef4fd339f6ed6c20e5f",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-e1a54423-9863-437f-9fda-49d2217ad15d.png",
+      "originalSha256": "27b3440eee4d2a6be156e386a73f26fc2619c1ce795766e1ef6c2ec7f5eb6654",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "091f02fa0298661abaa495be2205660ff4c65e581c9d7af42a2a473ad1a2d79a",
+      "promptFile": "stories/materials/DevOneOnOne/choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/DevStudy131/assets/dev-study-vocabulary-tutorial.webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "55def1da1b3ee0482c160af16023179f1ca06acff2c649172c4ba7b8ff769242",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-413fb7ab-fca6-4a0e-9b2c-d68c963d4eaa.png",
+      "originalSha256": "981f938b71a96d24539738c6a50bd468d0e639e137c7504cae8be4d5a55e277c",
+      "prompt": "LANGY SPACE — SOFTLY MODELED ANIMATED ILLUSTRATION — TEXT-ONLY V1.8\nCreate a new STYLIZED 3D ANIMATED-CHARACTER ILLUSTRATION with restrained shallow volume and a clean, almost flat composition. Build deliberately designed illustrated facial shapes: a small simple modeled nose, smooth refined adult oval face with a gently tapered jaw, modest cheek volume, clean eyelid curves, moderately enlarged expressive almond-shaped eyes with distinct brown iris, small pupil and visible white sclera, tapered simplified eyebrows, and a simple natural mouth. Keep mature adult proportions and a normal neck. Skin is smooth matte illustrated color with broad gentle shading, not photographic skin. Render selective tactile detail in hair and cloth while keeping the face visibly simplified. Hair consists of irregular naturally shaped locks or small defined curls, not spheres. Use soft diffuse daylight, subdued contact shadows, calm pastel grounds, meaningful Langy pink/blue/black accents, natural object colors, and a small number of large readable shapes. The image must look like a designed animated illustration, not a realistic person painted from a photo, and not an inflated plastic toy. No pores, fine facial wrinkles, photorealistic skin, glossy highlights, dramatic lighting or camera effects. Show only the one requested person/action/object and indispensable evidence against a simple supporting backdrop. No decorative objects, secondary actions, decorative plants unrelated to the teaching target, extra people, text, symbols, frames, UI or logos. A plant that is the taught object or is indispensable to the requested action (for example ONE potted herb for gardening) is allowed, in exactly the requested quantity. Keep essential anatomy and objects complete and physically coherent. The written subject description supplies the character identity and pedagogical meaning. No image input is used.\n\nSquare 1:1, one illustration filling one existing Vocabulary tile for the phrase ‘a tutorial’. Original characters are Ana at left, warm medium skin, shoulder-length loose dark-brown curls, pink crew-neck top, and Kim beside her, a Korean adult woman with fair warm skin and sleek jaw-length black bob parted to the side, in Langy medium blue. Seated on the same side of one pale wood desk, follow the same tutorial together on ONE open laptop facing them. View from slightly behind and higher, both faces in recognisable partial profile. The keyboard is nearest them, touchpad below the keyboard, display facing them and visible from the over-shoulder view. Three simple sequential picture tiles joined by thin blue connectors show a code-like abstract motif, blocks, and result. Kim's extended index finger points directly to the second tile, Ana looks there, arms anatomically natural. Minimal pastel blue backdrop, no dialogue or letters, everyone comfortably in frame.",
+      "sourceSize": {
+        "width": 1254,
+        "height": 1254
+      },
+      "previousSha256": null
+    },
+    {
+      "asset": "stories/materials/DevStudy131/assets/dev-study-vocabulary-documentation.webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "4461800d61e4c2671ea226caaeab1990bab69697c6a2d901958a9bc5315f52ce",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-ec34ddbe-3a59-4107-8e84-19195cfe378d.png",
+      "originalSha256": "4577bd2e8eca7bc83d43d90e8a24c00a4e9efd76fafe0574e1566a8f4c6c897d",
+      "prompt": "LANGY SPACE — SOFTLY MODELED ANIMATED ILLUSTRATION — TEXT-ONLY V1.8\nCreate a new STYLIZED 3D ANIMATED-CHARACTER ILLUSTRATION with restrained shallow volume and a clean, almost flat composition. Build deliberately designed illustrated facial shapes: a small simple modeled nose, smooth refined adult oval face with a gently tapered jaw, modest cheek volume, clean eyelid curves, moderately enlarged expressive almond-shaped eyes with distinct brown iris, small pupil and visible white sclera, tapered simplified eyebrows, and a simple natural mouth. Keep mature adult proportions and a normal neck. Skin is smooth matte illustrated color with broad gentle shading, not photographic skin. Render selective tactile detail in hair and cloth while keeping the face visibly simplified. Hair consists of irregular naturally shaped locks or small defined curls, not spheres. Use soft diffuse daylight, subdued contact shadows, calm pastel grounds, meaningful Langy pink/blue/black accents, natural object colors, and a small number of large readable shapes. The image must look like a designed animated illustration, not a realistic person painted from a photo, and not an inflated plastic toy. No pores, fine facial wrinkles, photorealistic skin, glossy highlights, dramatic lighting or camera effects. Show only the one requested person/action/object and indispensable evidence against a simple supporting backdrop. No decorative objects, secondary actions, decorative plants unrelated to the teaching target, extra people, text, symbols, frames, UI or logos. A plant that is the taught object or is indispensable to the requested action (for example ONE potted herb for gardening) is allowed, in exactly the requested quantity. Keep essential anatomy and objects complete and physically coherent. The written subject description supplies the character identity and pedagogical meaning. No image input is used.\n\nSquare 1:1, one illustration filling one existing Vocabulary tile for the word ‘documentation’. Ana, warm medium skin, shoulder-length loose chocolate brown curls, pink crew-neck top, consulting an open ring-bound blue reference book at a light wood desk. Over-the-shoulder medium shot from slightly behind Ana on the left; show her profile clearly as her eyes look down-right at the book. Its two pages are face-up, fully resting flat, spine runs towards her, top page edges away from Ana, the reader and viewer share the orientation. Simple diagrams and decorative horizontal rules, with pink and blue tabs on the side. A small laptop rests open at far right, slightly angled so the keyboard faces Ana, as a quiet secondary object. Ana's hands rest naturally at the page edge or beneath her chin. Pale Langy pink backdrop, no text, book is the clear focus.",
+      "sourceSize": {
+        "width": 1254,
+        "height": 1254
+      },
+      "previousSha256": null
+    },
+    {
+      "asset": "stories/materials/Course/assets/b2-01-vocabulary-battery.webp",
+      "width": 768,
+      "height": 768,
+      "sha256": "5fe6c2c6395f92d0cc6d32169bae82f5326e1b1fc6190c35ff4bd831d9989443",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-3e33df4f-73e5-4657-9850-76a16207102b.png",
+      "originalSha256": "86f32cc60410dfa21bc7db75f54fffb2f7acc10bcc74ee2754dfe5f2e6fa0bf0",
+      "prompt": "LANGY SPACE — SOFTLY MODELED ANIMATED ILLUSTRATION — TEXT-ONLY V1.8\nCreate a new STYLIZED 3D ANIMATED-CHARACTER ILLUSTRATION with restrained shallow volume and a clean, almost flat composition. Build deliberately designed illustrated facial shapes: a small simple modeled nose, smooth refined adult oval face with a gently tapered jaw, modest cheek volume, clean eyelid curves, moderately enlarged expressive almond-shaped eyes with distinct brown iris, small pupil and visible white sclera, tapered simplified eyebrows, and a simple natural mouth. Keep mature adult proportions and a normal neck. Skin is smooth matte illustrated color with broad gentle shading, not photographic skin. Render selective tactile detail in hair and cloth while keeping the face visibly simplified. Hair consists of irregular naturally shaped locks or small defined curls, not spheres. Use soft diffuse daylight, subdued contact shadows, calm pastel grounds, meaningful Langy pink/blue/black accents, natural object colors, and a small number of large readable shapes. The image must look like a designed animated illustration, not a realistic person painted from a photo, and not an inflated plastic toy. No pores, fine facial wrinkles, photorealistic skin, glossy highlights, dramatic lighting or camera effects. Show only the one requested person/action/object and indispensable evidence against a simple supporting backdrop. No decorative objects, secondary actions, decorative plants unrelated to the teaching target, extra people, text, symbols, frames, UI or logos. A plant that is the taught object or is indispensable to the requested action (for example ONE potted herb for gardening) is allowed, in exactly the requested quantity. Keep essential anatomy and objects complete and physically coherent. The written subject description supplies the character identity and pedagogical meaning. No image input is used.\n\nSquare 1:1 classroom vocabulary tile: run out of battery. Camera looks down diagonally from just above and behind Ana's left shoulder so we can clearly see the left side of her face and the same paper map and phone display she sees. Adult Brazilian Ana has warm medium skin and shoulder-length loose dark brown curls, pink cardigan, navy backpack and off-white top, outdoors on a quiet city pavement with soft blue and pink facades. On a low stone ledge directly in front of her rests a folded printed tourist map, printed side up. Her left hand rests on the visible route in the middle of the map and her head and eyes tilt down to exactly that point. Her separate right hand holds one normal 14 cm smartphone safely to the side of the map, visibly smaller than her hand and her face, screen up showing a tiny simple near-empty battery icon with red sliver on dark screen. Include her head, shoulders, forearms, hands and props at natural scale, with a loose crop and all essential features away from the border.",
+      "sourceSize": {
+        "width": 1254,
+        "height": 1254
+      },
+      "previousSha256": null
+    },
+    {
+      "asset": "stories/materials/Course/assets/c1-03-cover81.webp",
+      "width": 1280,
+      "height": 854,
+      "sha256": "d9c957adbfdb60054e5ada6627676167c407e57d725bc94c22b51056a951fc7f",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-27847094-2807-4beb-bd62-cb17e1be3a3b.png",
+      "originalSha256": "a4f0b6c43d7a96d0c8d581c06b0e147a3733fa8754e51e0c68ac8c9053fecbd1",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "4922e3b46bc1bfbb8bdafdcd52d964b677be6be11bc3abab589b82758aad7d45",
+      "promptFile": "stories/materials/Course/image-provenance81.json"
+    },
+    {
+      "asset": "stories/materials/Course/assets/c1-02-choice-next.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1fb750b694b4729176aeaba007535ed55709e04f270749f763acf26a20b501a5",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-740f6b52-8ced-491f-9ef8-9fed69f1e125.png",
+      "originalSha256": "a95bf68142fbed84ad996487eeae587a6d27615c1ad980d5dbd4814fa1d5a1c0",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "aa74932b4f26fc45a1730764700cb4380b83707500d515612f7b510eac0a471c",
+      "promptFile": "stories/materials/Course/c1-02-choice-image-provenance.json"
+    },
+    {
+      "asset": "stories/materials/Course/assets/c1-03-choice-checks.webp",
+      "width": 1200,
+      "height": 800,
+      "sha256": "c7f5bc1b0d75baa31abdf4bb4c25d8b4bd0d3aff42daca2024782e198e2025a0",
+      "original": "/Users/margaridamartins/.codex/generated_images/01a2388d-2e03-75f2-b68c-8e32a96bc624/exec-3e09fdb6-5602-48b3-a325-2472b00f827f.png",
+      "originalSha256": "121e5e237fbc898ad68ba59293aff7a7424e30bbc54c255821a2b06ed035d3a3",
+      "sourceSize": {
+        "width": 1536,
+        "height": 1024
+      },
+      "previousSha256": "aaad86ddd1469cf9c6e087ab5249ea18797329bfa0917339e2df4893fc3738a5",
+      "promptFile": "stories/materials/Course/c1-03-choice-image-provenance.json"
+    }
+  ]
+}
