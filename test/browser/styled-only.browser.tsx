@@ -413,7 +413,10 @@ it('preserves finite chart, progress, calendar and Swiper measures under consume
       </Composition.CalendarSurface>
     </>,
   )
-  const bars = screen.getByTestId('composed-chart').querySelectorAll('span')
+  const bars = screen
+    .getByTestId('composed-chart')
+    .querySelectorAll(':scope > [role="img"] > [aria-hidden="true"] > span')
+  expect(bars).toHaveLength(2)
   expect(getComputedStyle(bars[0]!).height).toBe('88px')
   expect(getComputedStyle(bars[1]!).height).toBe('176px')
   const progress = screen.getByTestId('composed-progress')
