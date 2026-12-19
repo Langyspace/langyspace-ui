@@ -19,6 +19,7 @@ export function GrammarTable({
   emptyMessage = 'Nenhum exemplo.',
   ...props
 }: GrammarTableProps) {
+  const showVerbColumn = columns.verb && layout !== 'patterns'
   return (
     <Styled.Root as="section" {...props}>
       {explanation}
@@ -26,13 +27,13 @@ export function GrammarTable({
         <Styled.Table
           $tone={tone}
           $captionHidden={captionVisibility === 'screen-reader'}
-          $patterns={layout === 'patterns'}
+          $layout={layout}
         >
           <caption>{title}</caption>
           <thead>
             <tr>
               <th scope="col">{columns.subject}</th>
-              {columns.verb && layout === 'columns' ? (
+              {showVerbColumn ? (
                 <th scope="col" data-verb="true">
                   {columns.verb}
                 </th>
@@ -70,7 +71,7 @@ export function GrammarTable({
                   <th scope="row">
                     <span>{row.subject}</span>
                   </th>
-                  {columns.verb && layout === 'columns' ? (
+                  {showVerbColumn ? (
                     <td data-verb="true">
                       {hiddenAnswers ? (
                         <Styled.AnswerContent

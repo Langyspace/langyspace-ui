@@ -3,6 +3,7 @@ import { theme } from '../../foundations/theme/theme'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { Pressable } from '../Pressable'
 import * as Common from './Material.shared.styles'
+import type { GrammarTableProps } from './GrammarTable.types'
 export const Root = styled(Common.Stack).withConfig({
   componentId: 'lsui-sc-grammar-table',
 })`
@@ -18,7 +19,7 @@ export const Wrap = styled.div`
 export const Table = styled.table<{
   $tone: 'affirmative' | 'negative' | 'question'
   $captionHidden: boolean
-  $patterns: boolean
+  $layout: NonNullable<GrammarTableProps['layout']>
 }>`
   --grammar-ink: ${(p) => (p.$tone === 'negative' ? (resolveTheme(p).semantic?.status.danger.foreground ?? theme.semantic.status.danger.foreground) : p.$tone === 'question' ? (resolveTheme(p).semantic?.status.info.foreground ?? theme.semantic.status.info.foreground) : (resolveTheme(p).semantic?.status.success.foreground ?? theme.semantic.status.success.foreground))};
   --grammar-surface: ${(p) => (p.$tone === 'negative' ? (resolveTheme(p).semantic?.status.danger.background ?? theme.semantic.status.danger.background) : p.$tone === 'question' ? (resolveTheme(p).semantic?.status.info.background ?? theme.semantic.status.info.background) : (resolveTheme(p).semantic?.status.success.background ?? theme.semantic.status.success.background))};
@@ -77,7 +78,7 @@ export const Table = styled.table<{
     border-bottom: 0;
   }
   ${(p) =>
-    p.$patterns &&
+    p.$layout !== 'columns' &&
     css`
       tbody th {
         width: 25%;
@@ -86,6 +87,50 @@ export const Table = styled.table<{
           border-radius: 0;
           color: inherit;
           background: transparent;
+        }
+      }
+    `}
+  ${(p) =>
+    p.$layout === 'comparison' &&
+    css`
+      table-layout: fixed;
+      font-size: ${theme.typography.fontSize.md};
+      line-height: ${theme.typography.lineHeight.snug};
+
+      th,
+      td {
+        vertical-align: top;
+        overflow-wrap: anywhere;
+      }
+      thead th {
+        color: ${Common.recipe(p).foreground};
+        font: inherit;
+        font-weight: ${theme.typography.fontWeight.bold};
+        text-transform: none;
+        letter-spacing: normal;
+      }
+      thead th:first-child,
+      tbody th {
+        width: 21%;
+      }
+      td[data-verb] {
+        color: inherit;
+        font-weight: inherit;
+      }
+      th + th,
+      th + td,
+      td + td {
+        border-inline-start: 1px solid ${Common.recipe(p).border};
+      }
+      @media (max-width: ${theme.breakpoints.sm}) {
+        font-size: ${theme.typography.fontSize.sm};
+        th,
+        td {
+          padding-inline: ${theme.spacing[2]};
+        }
+        thead th:first-child,
+        tbody th {
+          width: 28%;
         }
       }
     `}

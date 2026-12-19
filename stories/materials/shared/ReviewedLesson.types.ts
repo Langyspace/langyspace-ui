@@ -1,5 +1,6 @@
 import type { SceneHotspot } from '../../../src/components/InteractiveMaterial/SceneExplorer.types'
 import type { VocabularyItem } from '../../../src/components/Exercise/VocabularyGrid.types'
+import type { VocabularyGridProps } from '../../../src/components/Exercise/VocabularyGrid.types'
 import type { GrammarTableProps } from '../../../src/components/InteractiveMaterial/GrammarTable.types'
 import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
 import type { PictureImageProps } from '../../../src/internal/PictureImage.types'
@@ -61,7 +62,7 @@ export type ReviewedPage = PageBase &
         isolated?: boolean
         alignHeading?: boolean
         imageAspectRatio?: number
-        examplePlacement?: 'label' | 'footer'
+        examplePlacement?: VocabularyGridProps['examplePlacement']
         columns?: 2 | 3 | 4
       }
     | {

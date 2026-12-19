@@ -77,39 +77,48 @@ it('resets individual reveals and hints in the actual lesson vocabulary, and all
   expect(screen.getByText(item.example)).toBeVisible()
 })
 
-it('reveals the usage example only on the explicit word click, keeps it stable after pointer exit and plays once', () => {
-  const play = vi.fn()
-  function Example() {
-    const [revealed, setRevealed] = useState<string[]>([])
-    return (
-      <VocabularyGrid
-        items={[item]}
-        imageVariant="scene"
-        density="regular"
-        imageAspectRatio={1}
-        imageFit="contain"
-        activeId="busy"
-        revealedIds={revealed}
-        revealVariant="tooltip"
-        onReveal={(id) => setRevealed([id])}
-        onPlay={play}
-      />
-    )
-  }
-  render(<Example />)
-  const button = screen.getByRole('button', {
-    name: /A person facing unfinished work/,
-  })
-  expect(screen.getByText(item.example)).not.toBeVisible()
-  fireEvent.pointerEnter(button)
-  expect(screen.getByText(item.example)).not.toBeVisible()
-  fireEvent.click(button)
-  expect(screen.getByText(item.example)).toBeVisible()
-  expect(play).toHaveBeenCalledExactlyOnceWith('busy')
-  fireEvent.pointerLeave(button)
-  expect(screen.getByText(item.example)).toBeVisible()
-  expect(button).toHaveAttribute('aria-expanded', 'true')
-})
+it.each(['label', 'below-image'] as const)(
+  'reveals the %s example only on click, keeps it visible after pointer exit and plays once',
+  (examplePlacement) => {
+    const play = vi.fn()
+    function Example() {
+      const [revealed, setRevealed] = useState<string[]>([])
+      return (
+        <VocabularyGrid
+          items={[item]}
+          imageVariant="scene"
+          density="regular"
+          imageAspectRatio={1}
+          imageFit="contain"
+          examplePlacement={examplePlacement}
+          activeId="busy"
+          revealedIds={revealed}
+          revealVariant="tooltip"
+          onReveal={(id) => setRevealed([id])}
+          onPlay={play}
+        />
+      )
+    }
+    render(<Example />)
+    const button = screen.getByRole('button', {
+      name: /A person facing unfinished work/,
+    })
+    expect(screen.getByText(item.example)).not.toBeVisible()
+    expect(button).not.toHaveAccessibleDescription(item.example)
+    expect(screen.getByText(item.example).closest('[inert]')).not.toBeNull()
+    fireEvent.pointerEnter(button)
+    expect(screen.getByText(item.example)).not.toBeVisible()
+    fireEvent.click(button)
+    expect(screen.getByText(item.example)).toBeVisible()
+    expect(play).toHaveBeenCalledExactlyOnceWith('busy')
+    fireEvent.pointerLeave(button)
+    expect(screen.getByText(item.example)).toBeVisible()
+    expect(button).toHaveAttribute('aria-expanded', 'true')
+    if (examplePlacement === 'below-image') {
+      expect(button).toHaveAccessibleDescription(item.example)
+    }
+  },
+)
 
 it('does not expose the example with only a first-letter hint, and shows it with showAll', () => {
   const view = render(

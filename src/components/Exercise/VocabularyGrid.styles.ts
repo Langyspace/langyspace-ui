@@ -56,10 +56,17 @@ export const Vocabulary = styled.div.withConfig({
     box-sizing: border-box;
     scrollbar-width: thin;
   }
+  &[data-vocabulary-below-image] {
+    grid-auto-rows: 1fr;
+  }
   @container (max-width: ${theme.breakpoints.sm}) {
     ${(p) => centeredRows(p.$reference ? 4 : p.$native || p.$columns === 4 ? 2 : (p.$columns ?? 2), p.$count)}
     &[data-vocabulary-image-grid] {
       ${(p) => centeredRows(2, p.$count)}
+    }
+    &[data-vocabulary-below-image] {
+      ${(p) => centeredRows(p.$columns ?? 2, p.$count)}
+      gap: ${theme.spacing[2]};
     }
   }
 `
@@ -139,6 +146,28 @@ export const Word = styled(Pressable)<{
       height: auto;
       min-height: 0;
       aspect-ratio: auto;
+
+      &[data-vocabulary-caption-below] {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto 1fr;
+        align-items: start;
+        align-self: stretch;
+
+        > :first-child {
+          border-end-start-radius: 0;
+          border-end-end-radius: 0;
+        }
+
+        > :nth-child(n + 2) {
+          grid-area: 2 / 1;
+          background: transparent;
+        }
+
+        > [inert] {
+          visibility: hidden;
+        }
+      }
 
       &[data-vocabulary-balloon] {
         display: grid;
@@ -387,6 +416,13 @@ export const WordExample = styled.span`
   font-size: ${theme.typography.fontSize.sm};
   font-weight: ${theme.typography.fontWeight.medium};
   line-height: 1.35;
+
+  [data-vocabulary-caption-below] & {
+    min-block-size: 2lh;
+    @container (max-width: ${theme.breakpoints.sm}) {
+      font-size: ${theme.typography.fontSize.xs};
+    }
+  }
 `
 
 export const VocabularySection = styled.div`
