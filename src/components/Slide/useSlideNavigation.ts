@@ -8,6 +8,30 @@ import {
   useSlideGestures,
 } from './useSlideGestures'
 
+function shouldIgnoreSlideKey(event: KeyboardEvent<HTMLDivElement>) {
+  if (
+    event.defaultPrevented ||
+    event.altKey ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey
+  )
+    return true
+  if (
+    event.target instanceof Element &&
+    event.target.closest(SLIDE_EDITABLE_SELECTOR)
+  )
+    return true
+  if (
+    hasNativeSlideScroll(event.target) &&
+    ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(
+      event.key,
+    )
+  )
+    return true
+  return false
+}
+
 export function useSlideNavigation({
   pages,
   pageId,
@@ -198,7 +222,9 @@ export function useSlideNavigation({
         }
       }
     }
-    const onScroll = () => update()
+    const onScroll = () => {
+      update()
+    }
     viewport.addEventListener('scroll', onScroll, { passive: true })
     const observer = new ResizeObserver(() => {
       const geometry = readPageGeometry()
@@ -253,26 +279,7 @@ export function useSlideNavigation({
   }, [pageId, idsKey, observedId, goToIndex])
 
   const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
-    if (
-      event.defaultPrevented ||
-      event.altKey ||
-      event.ctrlKey ||
-      event.metaKey ||
-      event.shiftKey
-    )
-      return
-    if (
-      event.target instanceof Element &&
-      event.target.closest(SLIDE_EDITABLE_SELECTOR)
-    )
-      return
-    if (
-      hasNativeSlideScroll(event.target) &&
-      ['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End'].includes(
-        event.key,
-      )
-    )
-      return
+    if (shouldIgnoreSlideKey(event)) return
     if (event.key === 'Home' || event.key === 'End') {
       event.preventDefault()
       goToIndex(
