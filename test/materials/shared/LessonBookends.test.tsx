@@ -103,3 +103,25 @@ it.each(['trial-a1-a2', 'trial-b1', 'trial-b2'])(
     expect(document.querySelector('input, textarea, audio')).toBeNull()
   },
 )
+
+it('requires a matching archived preview and leaves the published catalog authoritative', () => {
+  const unknown = 'missing-preview'
+  const previewCover = {
+    key: 'another-lesson',
+    code: 'B1 Tech',
+    title: 'Archived',
+    levels: ['B1'],
+    coverSource: 'stories/materials/Frontend/assets/catalog-cover40.webp',
+  }
+  expect(() =>
+    render(<LessonOpening materialKey={unknown} previewCover={previewCover} />),
+  ).toThrow('Missing lesson cover: missing-preview')
+  const first = catalog[0]!
+  render(
+    <LessonOpening
+      materialKey={first.key}
+      previewCover={{ ...previewCover, key: first.key }}
+    />,
+  )
+  expect(screen.getByRole('heading', { name: first.title })).toBeInTheDocument()
+})

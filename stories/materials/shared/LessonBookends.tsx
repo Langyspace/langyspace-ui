@@ -42,10 +42,13 @@ const goals: Readonly<Record<string, string>> = {
 
 export function LessonOpening({
   materialKey,
+  previewCover,
   closing = false,
   children,
 }: LessonOpeningProps) {
-  const entry = catalog.find((item) => item.key === materialKey)
+  const entry =
+    catalog.find((item) => item.key === materialKey) ??
+    (previewCover?.key === materialKey ? previewCover : undefined)
   if (!entry) throw new Error(`Missing lesson cover: ${materialKey}`)
   const src =
     covers['../' + entry.coverSource.replace('stories/materials/', '')]

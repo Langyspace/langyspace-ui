@@ -26,7 +26,10 @@ import { useFrontendAudio } from './useFrontendAudio'
 import { order, content, review, yourWork } from './Frontend.data'
 import type { FrontendLessonProps } from './Frontend.types'
 import * as S from './Frontend.styles'
-export function FrontendLesson({ initialPageId }: FrontendLessonProps) {
+export function FrontendLesson({
+  initialPageId,
+  previewCover,
+}: FrontendLessonProps) {
   const [pageId, setPageId] = useLessonPage(
       initialPageId,
       'tema-frontend',
@@ -222,7 +225,12 @@ export function FrontendLesson({ initialPageId }: FrontendLessonProps) {
           if (next !== pageId) media.stop()
           setPageId(next)
         }}
-        pages={withLessonOpeningPages('tema-frontend', pages)}
+        pages={withLessonOpeningPages(
+          'tema-frontend',
+          pages,
+          'cover',
+          previewCover,
+        )}
         previousPageLabel="Back"
         overlay={
           <LessonNotes

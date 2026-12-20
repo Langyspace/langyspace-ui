@@ -4,7 +4,17 @@ const meta = {
   title: 'Materials/Frontend',
   component: FrontendLesson,
   parameters: { layout: 'fullscreen' },
-  args: { initialPageId: 's1' },
+  // Last catalog entry before a8fe8dbf. Keep this archive out of both live catalogs.
+  args: {
+    initialPageId: 's1',
+    previewCover: {
+      key: 'tema-frontend',
+      code: 'B1 Tech',
+      title: 'Tech · Frontend',
+      levels: ['B1'],
+      coverSource: 'stories/materials/Frontend/assets/catalog-cover40.webp',
+    },
+  },
 } satisfies Meta<typeof FrontendLesson>
 export default meta
 type Story = StoryObj<typeof meta>
