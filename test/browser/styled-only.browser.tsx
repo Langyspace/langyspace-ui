@@ -413,7 +413,12 @@ it('preserves finite chart, progress, calendar and Swiper measures under consume
       </Composition.CalendarSurface>
     </>,
   )
-  const bars = screen.getByTestId('composed-chart').querySelectorAll('span')
+  // Each bar also contains a span for its value. Measure the two series, not the labels.
+  const bars = screen
+    .getByRole('img', { name: 'Dia: 1, 2. Série local' })
+    .querySelectorAll(':scope > [aria-hidden="true"] > span')
+  expect(bars).toHaveLength(2)
+  expect(Array.from(bars, (bar) => bar.textContent)).toEqual(['1', '2'])
   expect(getComputedStyle(bars[0]!).height).toBe('88px')
   expect(getComputedStyle(bars[1]!).height).toBe('176px')
   const progress = screen.getByTestId('composed-progress')

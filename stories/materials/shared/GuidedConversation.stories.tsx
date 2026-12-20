@@ -51,18 +51,21 @@ export const B2Rehearsal: Story = {
 export const SupportAndTransfer: Story = {
   play: async ({ canvasElement }) => {
     const c = within(canvasElement)
-    await userEvent.click(c.getByRole('button', { name: '2. Ensaio' }))
-    await userEvent.click(c.getByRole('button', { name: /Ver apoio:/ }))
+    await userEvent.click(c.getByRole('button', { name: '2. Rehearse' }))
+    await userEvent.click(c.getByRole('button', { name: /Phrase support:/ }))
     await expect(
       c.getByText('Yes, I do. / No, I don’t. And you?'),
     ).toBeVisible()
-    await userEvent.click(c.getByRole('button', { name: 'Próximo turno' }))
-    await expect(c.getByRole('button', { name: /Ver apoio:/ })).toHaveAttribute(
-      'aria-expanded',
-      'false',
+    await userEvent.click(c.getByRole('button', { name: 'Next turn' }))
+    await expect(
+      c.getByRole('button', { name: /Phrase support:/ }),
+    ).toHaveAttribute('aria-expanded', 'false')
+    await userEvent.click(
+      c.getByRole('button', { name: '3. Without the script' }),
     )
-    await userEvent.click(c.getByRole('button', { name: '3. Sem roteiro' }))
     await expect(c.getByText(a1.independentInstruction)).toBeVisible()
-    await expect(c.queryByRole('button', { name: /Ver apoio:/ })).toBeNull()
+    await expect(
+      c.queryByRole('button', { name: /Phrase support:/ }),
+    ).toBeNull()
   },
 }

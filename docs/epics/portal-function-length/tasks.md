@@ -6,4 +6,6 @@
 - [x] Extract and review SceneExplorer measurements and callouts.
 - [x] Extract and review slide keyboard navigation.
 - [x] Verify length limits, test results and rendered parity.
-- [ ] Review the final change and deliver the tested revision.
+- [x] Review the final change and deliver the tested revision.
+- [x] Compare reported CI failures against the base and repair stale test and API metadata.
+- [ ] Resolve outstanding accessibility, cover and architecture findings before a package release.
