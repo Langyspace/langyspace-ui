@@ -5,19 +5,7 @@ import * as Styled from './IconButton.styles'
 import type {
   IconButtonControlProps,
   IconButtonProps,
-  IconButtonVariant,
 } from './IconButton.types'
-import type { ActionVariant } from '../../foundations/actions/types'
-
-const actionVariants = {
-  brand: 'brand',
-  danger: 'tertiary',
-  disclosure: 'secondary',
-  inverse: 'inverse',
-  neutral: 'secondary',
-  subtle: 'tertiary',
-  success: 'success',
-} as const satisfies Record<IconButtonVariant, ActionVariant>
 
 export function IconButton({
   feedbackSound,
@@ -39,7 +27,7 @@ export function IconButton({
 export function IconButtonControl({
   children,
   loading = false,
-  shape = 'circle',
+  shape,
   size = 'md',
   type = 'button',
   variant = 'neutral',
@@ -50,12 +38,16 @@ export function IconButtonControl({
       {...props}
       {...(loading && { 'aria-busy': true, disabled: true })}
       type={type}
-      $density="regular"
-      $fullWidth={false}
       $iconVariant={variant}
-      $shape={shape === 'circle' ? 'pill' : 'rounded'}
+      $shape={shape}
       $size={size}
-      $variant={actionVariants[variant]}
+      $variant={
+        variant === 'danger' || variant === 'subtle'
+          ? 'tertiary'
+          : variant === 'disclosure' || variant === 'neutral'
+            ? 'secondary'
+            : variant
+      }
       data-loading={loading ? 'true' : undefined}
       data-size={size}
     >

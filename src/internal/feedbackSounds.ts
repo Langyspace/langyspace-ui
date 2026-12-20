@@ -1,4 +1,7 @@
-import { feedbackSoundDesign as design } from '../foundations/audio/feedbackSoundDesign'
+import {
+  feedbackSoundDesign as design,
+  hintNote,
+} from '../foundations/audio/feedbackSoundDesign'
 import type {
   FeedbackSoundKind,
   RouletteFeedbackSequence,
@@ -177,46 +180,81 @@ function scheduleSamples(
   }
 }
 
-function scheduleNotes(
-  notes: typeof design.hint | typeof design.correct | typeof design.wrong,
-): ScheduleFeedback {
+type Note = (
+  typeof design.correct | typeof design.wrong | typeof design.hint
+)[number]
+
+function scheduleNote(
+  audio: AudioContext,
+  bus: GainNode,
+  sources: AudioScheduledSourceNode[],
+  at: number,
+  duration: number,
+  frequency: number,
+  onEnd: () => void,
+) {
+  for (const harmonic of [1, 2]) {
+    const oscillator = audio.createOscillator()
+    const envelope = audio.createGain()
+    const { gain } = envelope
+
+    const end = at + duration
+    const peak = design.peak * (harmonic === 1 ? 1 : design.harmonicGain)
+    oscillator.type = 'sine'
+    oscillator.frequency.value = frequency * harmonic
+    gain.setValueAtTime(0, at)
+    gain.linearRampToValueAtTime(peak, at + design.attackSeconds)
+    gain.exponentialRampToValueAtTime(peak * 0.35, end - design.releaseSeconds)
+    gain.linearRampToValueAtTime(0, end)
+    oscillator.connect(envelope)
+    envelope.connect(bus)
+    sources.push(oscillator)
+    oscillator.onended = () => {
+      oscillator.disconnect()
+      envelope.disconnect()
+      onEnd()
+    }
+    oscillator.start(at)
+    oscillator.stop(end)
+  }
+}
+function scheduleNotes(notes: readonly Note[]): ScheduleFeedback {
   return (audio, bus, sources, finish) => {
     const start = audio.currentTime
     let remaining = notes.length * 2
-    for (const { start: offset, duration, frequency } of notes) {
-      for (const harmonic of [1, 2]) {
-        const oscillator = audio.createOscillator()
-        const envelope = audio.createGain()
-        const { gain } = envelope
-        const at = start + offset
-        const end = at + duration
-        const peak = design.peak * (harmonic === 1 ? 1 : design.harmonicGain)
-        oscillator.type = 'sine'
-        oscillator.frequency.value = frequency * harmonic
-        gain.setValueAtTime(0, at)
-        gain.linearRampToValueAtTime(peak, at + design.attackSeconds)
-        gain.exponentialRampToValueAtTime(
-          peak * 0.35,
-          end - design.releaseSeconds,
-        )
-        gain.linearRampToValueAtTime(0, end)
-        oscillator.connect(envelope)
-        envelope.connect(bus)
-        sources.push(oscillator)
-        oscillator.onended = () => {
-          oscillator.disconnect()
-          envelope.disconnect()
-          if (--remaining === 0) finish()
-        }
-        oscillator.start(at)
-        oscillator.stop(end)
-      }
+    const onEnd = () => {
+      if (--remaining === 0) finish()
     }
+    for (const note of notes)
+      scheduleNote(
+        audio,
+        bus,
+        sources,
+        start + note.start,
+        note.duration,
+        note.frequency,
+        onEnd,
+      )
   }
 }
 
+// The standalone control uses a single note. Keep the sequence loop and
+// the other earcons out of consumers that only import this action.
 export function playHint() {
-  void play('hint', design.hintGain, scheduleNotes(design.hint))
+  void play('hint', design.hintGain, (audio, bus, sources, finish) => {
+    let remaining = 2
+    scheduleNote(
+      audio,
+      bus,
+      sources,
+      audio.currentTime + hintNote.start,
+      hintNote.duration,
+      hintNote.frequency,
+      () => {
+        if (--remaining === 0) finish()
+      },
+    )
+  })
 }
 
 export function playTone(outcome: 'hint' | 'correct' | 'wrong') {

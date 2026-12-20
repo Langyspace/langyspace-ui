@@ -1,3 +1,5 @@
+export const hintNote = { frequency: 587.33, start: 0, duration: 0.15 } as const
+
 /** Product earcons, not clinically optimized frequencies. See choice-feedback41/sound-study.md. */
 export const feedbackSoundDesign = {
   volume: 0.4,
@@ -11,7 +13,7 @@ export const feedbackSoundDesign = {
   ],
   /** Quiet neutral acknowledgement: one soft note, no success/failure contour. */
   hintGain: 0.38,
-  hint: [{ frequency: 587.33, start: 0, duration: 0.15 }],
+  hint: [hintNote],
   /** Filtered air with a full bell-shaped fade, rather than a percussive note. */
   questionGain: 0.16,
   question: { duration: 0.18, highPassHz: 180, lowPassHz: 900 },

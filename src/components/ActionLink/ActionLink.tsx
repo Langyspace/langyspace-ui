@@ -17,7 +17,6 @@ export function ActionLink({
       {...props}
       $density={density}
       $fullWidth={fullWidth}
-      $shape="pill"
       $size={size}
       $variant={variant}
       data-density={density}

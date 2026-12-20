@@ -2,17 +2,13 @@ import { css, styled } from 'styled-components'
 import type { ExecutionContext } from 'styled-components'
 import { actionRecipe, actionStates } from '../../foundations/actions/recipe'
 import { Pressable } from '../Pressable'
-import type {
-  ActionRecipeStyleProps,
-  ActionShape,
-} from '../../foundations/actions/types'
+import type { ActionRecipeStyleProps } from '../../foundations/actions/types'
 import type { IconButtonVariant } from './IconButton.types'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { theme as defaultTheme } from '../../foundations/theme/theme'
 
 interface IconButtonStyleProps extends ActionRecipeStyleProps {
   $iconVariant: IconButtonVariant
-  $shape: ActionShape
 }
 
 const slideAccent = (context: ExecutionContext) =>

@@ -98,6 +98,35 @@ afterEach(() => {
 const latest = () => AudioContextFixture.all.at(-1)!
 
 describe('Shared hint earcon', () => {
+  it('schedules both harmonics from the standalone button and releases the bus after the last one', () => {
+    render(
+      <IconButton aria-label="Hint" feedbackSound="hint">
+        <svg />
+      </IconButton>,
+    )
+    fireEvent.click(screen.getByRole('button', { name: 'Hint' }))
+    const context = latest()
+    expect(context.oscillators).toHaveLength(2)
+    const bus = context.gains[0]!
+    expect(bus.gain.value).toBe(design.volume * design.hintGain)
+    const [note] = design.hint
+    for (const [index, oscillator] of context.oscillators.entries()) {
+      expect(oscillator.frequency.value).toBe(note.frequency * (index + 1))
+      expect(oscillator.start).toHaveBeenCalledWith(
+        context.currentTime + note.start,
+      )
+      expect(oscillator.stop).toHaveBeenCalledWith(
+        context.currentTime + note.start + note.duration,
+      )
+    }
+    context.oscillators[1]!.onended!()
+    expect(bus.disconnect).not.toHaveBeenCalled()
+    context.oscillators[0]!.onended!()
+    expect(bus.disconnect).toHaveBeenCalledOnce()
+    stopFeedbackSounds()
+    expect(bus.gain.cancelScheduledValues).not.toHaveBeenCalled()
+  })
+
   it('plays once for the canonical hint action, never hover or a disabled hint, and acknowledges the model eye too', () => {
     const onHint = vi.fn()
     const onModel = vi.fn()

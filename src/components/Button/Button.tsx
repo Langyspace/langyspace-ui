@@ -26,7 +26,6 @@ export function Button({
       type={type}
       $density={density}
       $fullWidth={fullWidth}
-      $shape="pill"
       $size={size}
       $variant={isText ? 'primary' : variant}
       $textVariant={isText ? variant : undefined}

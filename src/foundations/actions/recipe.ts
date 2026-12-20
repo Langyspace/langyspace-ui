@@ -83,29 +83,20 @@ function variantStyles(context: ExecutionContext & ActionRecipeStyleProps) {
       }
     `
   }
-  if (variant === 'tertiary') {
-    const { tertiary } = buttons
-    return css`
-      border-color: transparent;
-      color: ${tertiary.color};
-      background-color: ${tertiary.background};
-      box-shadow: none;
-      &:hover:not(:disabled):not([aria-disabled='true']) {
-        background-color: ${tertiary.backgroundHover};
-      }
-      &:active:not(:disabled):not([aria-disabled='true']) {
-        background-color: ${tertiary.backgroundActive};
-      }
-    `
-  }
   const value = buttons[variant]
   const secondary = variant === 'secondary'
+  const filled = variant === 'tertiary' ? undefined : buttons[variant]
   return css`
-    border: ${value.border};
-    border-color: ${value.borderColor};
+    ${
+      filled &&
+      css`
+        border: ${filled.border};
+      `
+    }
+    border-color: ${filled ? filled.borderColor : 'transparent'};
     color: ${value.color};
     background-color: ${value.background};
-    box-shadow: ${value.shadow};
+    box-shadow: ${filled ? filled.shadow : 'none'};
     &:hover:not(:disabled):not([aria-disabled='true']) {
       ${
         secondary &&
@@ -113,8 +104,13 @@ function variantStyles(context: ExecutionContext & ActionRecipeStyleProps) {
           color: ${buttons.secondary.colorHover};
         `
       }
-      border-color: ${secondary ? buttons.secondary.borderColorHover : value.backgroundHover};
-      box-shadow: ${value.shadowHover};
+      ${
+        filled &&
+        css`
+          border-color: ${secondary ? buttons.secondary.borderColorHover : value.backgroundHover};
+          box-shadow: ${filled.shadowHover};
+        `
+      }
       background-color: ${value.backgroundHover};
     }
     &:active:not(:disabled):not([aria-disabled='true']) {
@@ -144,7 +140,7 @@ export const actionRecipe = css<ActionRecipeStyleProps>`
   margin: 0;
   border-style: solid;
   border-width: 1px;
-  border-radius: ${(context) => (context.$shape === 'pill' ? (resolveTheme(context).radius?.pill ?? defaultTheme.radius.pill) : (resolveTheme(context).radius?.xl ?? defaultTheme.radius.xl))};
+  border-radius: ${(context) => (context.$shape !== 'rounded' ? (resolveTheme(context).radius?.pill ?? defaultTheme.radius.pill) : (resolveTheme(context).radius?.xl ?? defaultTheme.radius.xl))};
   appearance: none;
   font: inherit;
   && {
