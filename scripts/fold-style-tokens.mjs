@@ -9,6 +9,24 @@ export function foldStyleTokens({ types: t }) {
   return {
     name: 'fold-static-style-tokens',
     visitor: {
+      // babel-plugin-styled-components records the last matching named import.
+      // Visiting styled first keeps css and keyframes recognizable regardless of
+      // author import order. The module, names and execution order stay intact.
+      Program(path) {
+        for (const item of path.get('body')) {
+          if (
+            !item.isImportDeclaration() ||
+            item.node.source.value !== 'styled-components'
+          )
+            continue
+          const names = item.node.specifiers
+          const index = names.findIndex(
+            (s) => t.isImportSpecifier(s) && s.imported.name === 'styled',
+          )
+          const first = names.findIndex((s) => t.isImportSpecifier(s))
+          if (index > first) names.splice(first, 0, ...names.splice(index, 1))
+        }
+      },
       TaggedTemplateExpression(path) {
         let tag = path.node.tag
         while (t.isCallExpression(tag) || t.isMemberExpression(tag))

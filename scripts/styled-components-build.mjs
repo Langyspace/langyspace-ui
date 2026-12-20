@@ -7,6 +7,21 @@ import { compactJSXAnnotations } from './compact-jsx-annotations.mjs'
 // Public owners already declare stable componentId values.
 export function styledComponentsBuild() {
   return [
+    {
+      name: 'es-library-production-minifier',
+      // Use one ES library output format for the package and standalone
+      // consumer entries. Vite retains pure annotations in library mode.
+      config({ build }) {
+        if (!build?.lib || (build.minify != null && build.minify !== true))
+          return
+        return {
+          build: {
+            minify: 'terser',
+            terserOptions: { ecma: 2020, compress: { passes: 3 } },
+          },
+        }
+      },
+    },
     babel({
       include: /[/\\](?:src|stories)[/\\].*\.[jt]sx?$/,
       plugins: [

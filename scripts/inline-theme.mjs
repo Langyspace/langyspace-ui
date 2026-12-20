@@ -9,8 +9,8 @@ const themeFile = resolve(
 )
 const themeImport = /(?:^|\/)theme\/theme$|^\.\/theme$/
 
-function loadTheme() {
-  const { outputText } = ts.transpileModule(readFileSync(themeFile, 'utf8'), {
+function loadTokens(file) {
+  const { outputText } = ts.transpileModule(readFileSync(file, 'utf8'), {
     compilerOptions: {
       module: ts.ModuleKind.CommonJS,
       target: ts.ScriptTarget.ES2022,
@@ -20,17 +20,45 @@ function loadTheme() {
 
   vm.runInNewContext(outputText, { exports: module.exports, module })
 
-  return module.exports.theme
+  return module.exports
 }
 
 // Components read `theme.a.b` for clarity; the package ships the resolved values
 // so each component keeps only the tokens it uses instead of the whole theme.
 export function inlineTheme({ types: t }) {
-  const theme = loadTheme()
+  const { theme } = loadTokens(themeFile)
+  const alphaFile = resolve(themeFile, '../alpha.ts')
+  const { alpha } = loadTokens(alphaFile)
 
   return {
     name: 'inline-langy-theme',
     visitor: {
+      // Resolve only the owned pure helper with constant arguments. Components
+      // computing opacity or reading live theme overrides keep the original call.
+      CallExpression(path, state) {
+        const { callee, arguments: args } = path.node
+        if (
+          !t.isIdentifier(callee) ||
+          args.length !== 2 ||
+          !t.isStringLiteral(args[0]) ||
+          !t.isNumericLiteral(args[1])
+        )
+          return
+        const binding = path.scope.getBinding(callee.name)?.path
+        if (
+          !binding?.isImportSpecifier() ||
+          binding.node.imported.name !== 'alpha'
+        )
+          return
+        const source = binding.parentPath.node.source.value
+        if (
+          !state.filename ||
+          !source.startsWith('.') ||
+          resolve(state.filename, '..', source + '.ts') !== alphaFile
+        )
+          return
+        path.replaceWith(t.stringLiteral(alpha(args[0].value, args[1].value)))
+      },
       ImportDeclaration(path, state) {
         if (!themeImport.test(path.node.source.value)) return
         if (state.filename === themeFile) return

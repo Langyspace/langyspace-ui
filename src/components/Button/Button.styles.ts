@@ -1,12 +1,9 @@
 import { css, styled } from 'styled-components'
-import { actionRecipe } from '../../foundations/actions/recipe'
+import { actionRecipe, actionStates } from '../../foundations/actions/recipe'
 import { Pressable } from '../Pressable'
 import type { ActionRecipeStyleProps } from '../../foundations/actions/types'
 import type { ButtonTextVariant } from './Button.types'
-import {
-  resolveButtonsTheme,
-  resolveTheme,
-} from '../../foundations/theme/resolveTheme'
+import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { theme as defaultTheme } from '../../foundations/theme/theme'
 import type { ExecutionContext } from 'styled-components'
 
@@ -14,16 +11,14 @@ interface ButtonStyleProps extends ActionRecipeStyleProps {
   $textVariant?: ButtonTextVariant
 }
 
-const textColors = (context: ExecutionContext) => ({
-  text:
-    resolveTheme(context).colors?.text.primary ??
-    defaultTheme.colors.text.primary,
-  'text-subtle':
-    resolveTheme(context).colors?.text.muted ?? defaultTheme.colors.text.muted,
-  'text-danger':
-    resolveTheme(context).colors?.feedback.danger ??
-    defaultTheme.colors.feedback.danger,
-})
+function textColor(context: ExecutionContext & ButtonStyleProps) {
+  const { colors } = resolveTheme(context)
+  if (context.$textVariant === 'text-danger')
+    return colors?.feedback.danger ?? defaultTheme.colors.feedback.danger
+  if (context.$textVariant === 'text-subtle')
+    return colors?.text.muted ?? defaultTheme.colors.text.muted
+  return colors?.text.primary ?? defaultTheme.colors.text.primary
+}
 
 const textRecipe = css<ButtonStyleProps>`
   display: inline-flex;
@@ -38,9 +33,9 @@ const textRecipe = css<ButtonStyleProps>`
   padding: 0;
   text-align: left;
   cursor: pointer;
-  color: ${({ $textVariant, ...context }) => textColors(context)[$textVariant ?? 'text']};
-  font-weight: ${({ $textVariant, ...context }) =>
-    $textVariant === 'text-subtle'
+  color: ${textColor};
+  font-weight: ${(context) =>
+    context.$textVariant === 'text-subtle'
       ? (resolveTheme(context).typography?.fontWeight.medium ??
         defaultTheme.typography.fontWeight.medium)
       : (resolveTheme(context).typography?.fontWeight.semibold ??
@@ -71,21 +66,8 @@ const textRecipe = css<ButtonStyleProps>`
   }
 `
 
-const actionStates = css`
-  &:disabled {
-    opacity: ${(context) => resolveButtonsTheme(context).base.disabledOpacity};
-    cursor: default;
-  }
-
-  &[data-loading='true'] {
-    opacity: 1;
-    cursor: wait;
-  }
-`
-
 export const Button = styled(Pressable).withConfig({
   componentId: 'lsui-sc-button',
 })<ButtonStyleProps>`
-  ${({ $textVariant }) => ($textVariant ? textRecipe : actionRecipe)}
-  ${({ $textVariant }) => !$textVariant && actionStates}
+  ${({ $textVariant }) => ($textVariant ? textRecipe : [actionRecipe, actionStates])}
 `

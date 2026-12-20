@@ -1,8 +1,12 @@
-import { playFeedbackSound } from '../../internal/feedbackSounds'
+import { playHint } from '../../internal/feedbackSounds'
 import { IconSlot } from '../../internal/IconSlot/IconSlot'
 import { Spinner } from '../Spinner/Spinner'
 import * as Styled from './IconButton.styles'
-import type { IconButtonProps, IconButtonVariant } from './IconButton.types'
+import type {
+  IconButtonControlProps,
+  IconButtonProps,
+  IconButtonVariant,
+} from './IconButton.types'
 import type { ActionVariant } from '../../foundations/actions/types'
 
 const actionVariants = {
@@ -16,24 +20,34 @@ const actionVariants = {
 } as const satisfies Record<IconButtonVariant, ActionVariant>
 
 export function IconButton({
-  children,
-  loading = false,
   feedbackSound,
   onClick,
+  ...props
+}: IconButtonProps) {
+  return (
+    <IconButtonControl
+      {...props}
+      onClick={(event) => {
+        onClick?.(event)
+        if (!event.defaultPrevented && feedbackSound) playHint()
+      }}
+    />
+  )
+}
+
+// Silent owners can share the control without importing the synthesizer.
+export function IconButtonControl({
+  children,
+  loading = false,
   shape = 'circle',
   size = 'md',
   type = 'button',
   variant = 'neutral',
   ...props
-}: IconButtonProps) {
+}: IconButtonControlProps) {
   return (
     <Styled.IconButton
       {...props}
-      onClick={(event) => {
-        onClick?.(event)
-        if (!event.defaultPrevented && feedbackSound)
-          playFeedbackSound(feedbackSound)
-      }}
       {...(loading && { 'aria-busy': true, disabled: true })}
       type={type}
       $density="regular"

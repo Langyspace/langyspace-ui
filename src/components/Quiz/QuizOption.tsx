@@ -1,7 +1,7 @@
 import * as Styled from './QuizOption.styles'
 import { QuizResponseMark } from '../../internal/QuizResponseMark/QuizResponseMark'
 import type { QuizOptionProps } from './QuizOption.types'
-import { playFeedbackSound } from '../../internal/feedbackSounds'
+import { playTone } from '../../internal/feedbackSounds'
 
 export function QuizOption({
   children,
@@ -25,7 +25,7 @@ export function QuizOption({
       onClick={(event) => {
         onClick?.(event)
         if (!event.defaultPrevented && feedbackOutcome)
-          playFeedbackSound(feedbackOutcome)
+          playTone(feedbackOutcome)
       }}
     >
       {letter != null ? <Styled.Letter>{letter}</Styled.Letter> : null}

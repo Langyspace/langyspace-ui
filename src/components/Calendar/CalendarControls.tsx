@@ -1,5 +1,5 @@
 import { Button } from '../Button/Button'
-import { IconButton } from '../IconButton/IconButton'
+import { IconButtonControl } from '../IconButton/IconButton'
 import * as Styled from './CalendarControls.styles'
 import type { CalendarControlsProps } from './CalendarControls.types'
 
@@ -16,7 +16,11 @@ export function CalendarControls({
 }: CalendarControlsProps) {
   return (
     <Styled.Container role="group" aria-label={groupLabel}>
-      <IconButton aria-label={previousLabel} type="button" onClick={onPrevious}>
+      <IconButtonControl
+        aria-label={previousLabel}
+        type="button"
+        onClick={onPrevious}
+      >
         <svg
           aria-hidden="true"
           width="16"
@@ -30,8 +34,8 @@ export function CalendarControls({
         >
           <path d="m15 18-6-6 6-6" />
         </svg>
-      </IconButton>
-      <IconButton aria-label={nextLabel} type="button" onClick={onNext}>
+      </IconButtonControl>
+      <IconButtonControl aria-label={nextLabel} type="button" onClick={onNext}>
         <svg
           aria-hidden="true"
           width="16"
@@ -45,7 +49,7 @@ export function CalendarControls({
         >
           <path d="m9 18 6-6-6-6" />
         </svg>
-      </IconButton>
+      </IconButtonControl>
       <Button
         density="compact"
         size="sm"

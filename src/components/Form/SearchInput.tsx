@@ -1,6 +1,6 @@
 import { useRef } from 'react'
 import type { SVGProps } from 'react'
-import { IconButton } from '../IconButton/IconButton'
+import { IconButtonControl } from '../IconButton/IconButton'
 import { useMergedRef } from '../../internal/useMergedRef'
 import { CompoundControl } from './CompoundControl'
 import * as Styled from './SearchInput.styles'
@@ -84,7 +84,7 @@ export function SearchInput({
       surface={surface}
       trailing={
         onClear && clearLabel && hasValue ? (
-          <IconButton
+          <IconButtonControl
             aria-label={clearLabel}
             disabled={disabled}
             size="sm"
@@ -95,7 +95,7 @@ export function SearchInput({
             }}
           >
             <CloseIcon />
-          </IconButton>
+          </IconButtonControl>
         ) : null
       }
     >

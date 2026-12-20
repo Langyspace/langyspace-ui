@@ -30,3 +30,6 @@ export type IconButtonProps = NativeIconButtonProps &
     size?: IconButtonSize
     variant?: IconButtonVariant
   }
+
+/** Internal composition for controls that never play an earcon. */
+export type IconButtonControlProps = IconButtonProps & { feedbackSound?: never }

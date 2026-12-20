@@ -13,8 +13,6 @@ export default defineConfig({
     react(),
   ],
   build: {
-    minify: 'terser',
-    terserOptions: { ecma: 2020, compress: { passes: 3 } },
     lib: {
       entry: {
         form: 'src/form.ts',
@@ -32,7 +30,20 @@ export default defineConfig({
         'react/jsx-runtime',
         'styled-components',
       ],
-      output: { chunkFileNames: 'chunks/[name].js' },
+      output: {
+        chunkFileNames: 'chunks/[name].js',
+        // Keep the portal entry cacheable independently of lesson changes.
+        // Shared dependencies must stay shared, including the audio registry.
+        codeSplitting: {
+          groups: [
+            {
+              name: 'lessons',
+              test: /[/\\]src[/\\](?:materials\.ts$|components[/\\](?:Slide|InteractiveMaterial|Exercise|VoiceMessage)[/\\])/,
+              entriesAware: true,
+            },
+          ],
+        },
+      },
     },
   },
 })
