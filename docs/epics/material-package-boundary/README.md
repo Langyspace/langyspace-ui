@@ -126,14 +126,25 @@ catalogs and package in place. The code still lives in this repository.
    `node --test scripts/package-asset-urls.node-test.mjs scripts/measure-package-graph.node-test.mjs scripts/fold-style-tokens.node-test.mjs`.
 5. Compare using the same minifier when attributing savings. The original
    standalone ES entries used Vite defaults. Both library and entries now
-   use production Terser. The transitive index measured 129,810 to 128,912
-   bytes gzip. The three-entry inventory measured 168,895 to 168,048.
+   use production Terser. The transitive index measured 129,810 to 128,906
+   bytes gzip. The three-entry inventory measured 168,895 to 168,042.
    The form graph alone grew from 2,791 to 2,794 bytes. These are local
    measurements on Node 24.16.0 and Vite 8.2.2.
 
 ### Outstanding decisions and checks
 
-The budget gate remains red for actions. Preserve the 4,200-byte gzip limit.
+All 34 configured groups passed at `54dc36bd`. The actions fixture has
+only five bytes of gzip headroom at 4,195 of 4,200. Use the same Node and
+lockfile before comparing. Keep this check separate from the 5,398-byte
+consumer of the complete compiled package. The latter includes additional
+shared modules and has its own image retention checks.
+
+Default controls share the pill radius. Only the rounded shape uses the
+alternate radius. Check custom themes and both shapes when changing the
+recipe. The single-note hint and sequences use the same oscillator function.
+Keep the standalone hint independent of the other notes and disconnect its
+audio bus only after both harmonics have ended.
+
 The 38 historical Storybook cases were replayed. Twenty-eight passed.
 Eight need color-contrast review and two require a focus decision for
 scrollable areas in A1.05. Keep their accessibility assertions active.

@@ -234,10 +234,15 @@ para identificar os consumidores e as verificações de compatibilidade.
   Revise os dois movimentos de revelação até 14/04/2027. Verifique a duração
   finita e a alternativa de movimento reduzido antes de renovar a classificação.
 - O [controle de áudio](src/internal/feedbackSounds.ts) compartilha contexto,
-  volume, cancelamento e interrupção durante gravações. Valide o estado mudo,
+  volume, cancelamento e interrupção durante gravações. A dica usa apenas
+  [uma nota](src/foundations/audio/feedbackSoundDesign.ts) com dois harmônicos.
+  Confirme a desconexão após o último harmônico. Valide o estado mudo,
   a interação deliberada e o cancelamento com
   `pnpm exec vitest run --project unit test/internal/hintFeedbackSound.test.tsx`.
 - Gere `dist` com `pnpm run build` antes de `pnpm run test:bundle`.
+  A entrada `actions` tem só cinco bytes de folga em gzip na revisão
+  `54dc36bd`. Em caso de regressão, compare primeiro as versões de Node e
+  as dependências fixadas, depois o código e a saída do minificador.
   O relatório `.local/quality/bundle-report.json` mede a entrada principal
   e as entradas de consumidores declaradas em [limites](quality/budgets.json).
   Registre bytes originais e gzip. Para conferir o peso total, execute também
