@@ -1,4 +1,4 @@
-import type { VocabularyItem } from '../../../src/components/Exercise/VocabularyGrid.types'
+import type { VocabularyItem } from '@langyspace/ui'
 export interface A101LessonProps {
   studentPortalOrigin?: string
   initialPageId?: string

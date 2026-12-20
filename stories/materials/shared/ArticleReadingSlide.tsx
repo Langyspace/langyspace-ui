@@ -1,4 +1,4 @@
-import type { SlidePageProps } from '../../../src/components/Slide/SlidePage.types'
+import type { SlidePageProps } from '@langyspace/ui'
 import { Page } from './ArticleReadingSlide.styles'
 
 export function ArticleReadingSlide({

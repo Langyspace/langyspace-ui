@@ -1,10 +1,10 @@
 import { PromptExercise } from '../shared/LessonExercises'
 import { useState } from 'react'
 import { CharacterDialogue as LearningDialogue } from '../shared/CharacterPortraits.styles'
-import { GrammarTable } from '../../../src/components/InteractiveMaterial/GrammarTable'
+import { GrammarTable } from '@langyspace/ui'
 import { content, ana, kim, toggle, paintingScene } from './B101.data'
 import type { SpeechSectionProps } from './B101.types'
-import { RolePlayExercise } from '../../../src/components/InteractiveMaterial/RolePlayExercise'
+import { RolePlayExercise } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 export function DialogueSection({
   part,

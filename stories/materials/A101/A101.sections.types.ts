@@ -1,4 +1,4 @@
-import type { VocabularyItem } from '../../../src/components/Exercise/VocabularyGrid.types'
+import type { VocabularyItem } from '@langyspace/ui'
 import type { WarmUpData, SpeechLine } from './A101.types'
 export interface VocabularySectionProps {
   items: readonly VocabularyItem[]

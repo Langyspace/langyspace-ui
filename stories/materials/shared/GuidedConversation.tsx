@@ -1,5 +1,5 @@
 import { useId, useState } from 'react'
-import { Button } from '../../../src/components/Button/Button'
+import { Button } from '@langyspace/ui'
 import { CharacterDialogue } from './CharacterPortraits.styles'
 import { LessonHint } from './LessonHint'
 import * as Common from './Lesson.styles'

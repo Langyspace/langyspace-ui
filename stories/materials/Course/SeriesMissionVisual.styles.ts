@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 
 export const PhoneScene = styled.figure`
   position: relative;

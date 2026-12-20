@@ -1,5 +1,5 @@
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
-import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
+import { SlidePage } from '@langyspace/ui'
+import type { SlideDeckPage } from '@langyspace/ui'
 import { ChoiceExercise } from './LessonExercises'
 import type { ClassroomChoice } from './classroomChoiceSlides.types'
 

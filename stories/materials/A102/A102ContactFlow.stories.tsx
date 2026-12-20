@@ -4,7 +4,7 @@ import {
   VoiceMessageChallenge,
 } from './A102.sections'
 import { MaterialTheme } from '../shared/MaterialTheme'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 import { A102Lesson } from './A102Lesson'
 
 const meta = {

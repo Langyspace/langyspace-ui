@@ -1,4 +1,4 @@
-import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
+import type { SlideDeckPage } from '@langyspace/ui'
 import { LessonHomeworkClosing } from './LessonHomeworkClosing'
 import { hasLessonHomework } from './LessonHomeworkGallery'
 import { getExposureMission } from './exposureMissions'

@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 import { Row, Stack, Surface } from './Lesson.styles'
 
 export const Root = styled(Stack)`

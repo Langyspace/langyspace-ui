@@ -1,8 +1,8 @@
 import { useCallback, useRef, useState } from 'react'
-import { IconButton } from '../../../src/components/IconButton/IconButton'
+import { IconButton } from '@langyspace/ui'
 import { useQuestionView } from '../../../src/components/Slide/useQuestionView'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
-import { VideoExercise } from '../../../src/components/InteractiveMaterial/VideoExercise'
+import { SlidePage } from '@langyspace/ui'
+import { VideoExercise } from '@langyspace/ui'
 import { PromptExercise } from './LessonExercises'
 import type { MaterialVideoPageProps } from './MaterialVideoPage.types'
 

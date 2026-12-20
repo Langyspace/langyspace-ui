@@ -1,4 +1,4 @@
-import type { VoiceMessageLabels } from '../../../src/components/VoiceMessage/VoiceMessageExercise.types'
+import type { VoiceMessageLabels } from '@langyspace/ui'
 
 /** Shared English actions for the canonical per-recording transcript control. */
 export const voiceMessageTranscriptLabels = {

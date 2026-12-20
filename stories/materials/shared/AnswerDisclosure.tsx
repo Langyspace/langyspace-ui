@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import type { ReactNode } from 'react'
-import { RevealCard } from '../../../src/components/Exercise/RevealCard'
+import { RevealCard } from '@langyspace/ui'
 
 export function AnswerDisclosure({
   answer,

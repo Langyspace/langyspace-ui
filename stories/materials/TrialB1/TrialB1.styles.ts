@@ -1,9 +1,9 @@
 import { LessonHint } from '../shared/LessonHint'
 import { styled } from 'styled-components'
-import { ChoiceCard } from '../../../src/components/ChoiceCard/ChoiceCard'
-import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
-import { LearningDialogue } from '../../../src/components/Exercise/LearningDialogue'
-import { theme } from '../../../src/foundations/theme/theme'
+import { ChoiceCard } from '@langyspace/ui'
+import { SceneExplorer } from '@langyspace/ui'
+import { LearningDialogue } from '@langyspace/ui'
+import { theme } from '@langyspace/ui'
 import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 
 export const Stack = styled.div`

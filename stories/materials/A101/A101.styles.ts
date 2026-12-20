@@ -3,17 +3,17 @@ import {
   recipe,
   Number as MaterialNumber,
 } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { theme } from '../../../src/foundations/theme/theme'
-import { Button } from '../../../src/components/Button/Button'
-import { ChoiceCard } from '../../../src/components/ChoiceCard/ChoiceCard'
-import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
+import { theme } from '@langyspace/ui'
+import { Button } from '@langyspace/ui'
+import { ChoiceCard } from '@langyspace/ui'
+import { ExercisePanel } from '@langyspace/ui'
 import { Split as ExerciseSplit } from '../../../src/components/Exercise/ExercisePanel.styles'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
+import { VocabularyGrid } from '@langyspace/ui'
 import {
   regularVocabularyMaxWidth,
   WordCaption,
 } from '../../../src/components/Exercise/VocabularyGrid.styles'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 import { Content as SlideContent } from '../../../src/components/Slide/SlidePage.styles'
 export { WarmupPage } from '../shared/WarmupPage.styles'
 export const Stage = styled.div`

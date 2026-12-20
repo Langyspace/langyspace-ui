@@ -1,4 +1,4 @@
-import type { VideoExerciseProps } from '../../../src/components/InteractiveMaterial/VideoExercise.types'
+import type { VideoExerciseProps } from '@langyspace/ui'
 import type { PromptExerciseProps } from './LessonExercises.types'
 
 export interface MaterialVideoPageContent {

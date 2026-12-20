@@ -1,5 +1,5 @@
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
-import { QuestionList } from '../../../src/components/Exercise/QuestionList'
+import { SlidePage } from '@langyspace/ui'
+import { QuestionList } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
 import { portraits } from './practice'

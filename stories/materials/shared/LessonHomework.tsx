@@ -2,8 +2,8 @@ import { reportMaterialError } from '../../../src/internal/materialErrorReportin
 import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { bindStudentDestinations } from './studentDestinations'
 import { useEffect, useRef, useState } from 'react'
-import { Button } from '../../../src/components/Button/Button'
-import { TextareaInput } from '../../../src/components/Form/TextareaInput'
+import { Button } from '@langyspace/ui'
+import { TextareaInput } from '@langyspace/ui'
 import * as S from './Lesson.styles'
 export function LessonHomework({
   lesson,

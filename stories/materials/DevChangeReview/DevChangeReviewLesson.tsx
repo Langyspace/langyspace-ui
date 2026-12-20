@@ -3,8 +3,8 @@ import {
   insertClassroomChoicesAfter,
 } from '../shared/classroomChoiceSlides'
 import choiceData from './classroom-choices.json'
-import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import type { SlideDeckPage } from '@langyspace/ui'
+import { SlidePage } from '@langyspace/ui'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { MaterialVideoPage } from '../shared/MaterialVideoPage'

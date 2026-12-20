@@ -1,6 +1,6 @@
 import styled from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { theme } from '@langyspace/ui'
+import { SlidePage } from '@langyspace/ui'
 
 export const Page = styled(SlidePage)`
   @container (max-width: ${theme.breakpoints.sm}) {

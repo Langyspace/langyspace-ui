@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
-import { Button } from '../../../src/components/Button/Button'
+import { SlidePage } from '@langyspace/ui'
+import { Button } from '@langyspace/ui'
 import { DevOralReply } from '../DevFirstDay/DevGuidedCall'
 import { ResetForm, PortalPhone } from './SupportVisual'
 import * as S from './SupportVisual.styles'

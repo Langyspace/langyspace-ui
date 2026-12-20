@@ -1,3 +1,4 @@
+import { materialEntrypoints } from './material-entrypoints.mjs'
 import { build } from 'vite'
 import { materialOpeningBootstrap } from './material-opening-bootstrap.mjs'
 import { projectStudentMaterials } from './project-student-materials.mjs'
@@ -59,6 +60,7 @@ const audit = await auditStyling({
 })
 if (audit.failures.length) throw new Error('materials_styling_audit_failed')
 await build({
+  resolve: { alias: materialEntrypoints },
   configFile: false,
   root: resolve(root, 'stories/materials/Standalone'),
   base: './',

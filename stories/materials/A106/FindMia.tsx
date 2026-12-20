@@ -1,6 +1,6 @@
 import { useState } from 'react'
-import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
-import { RolePlayExercise } from '../../../src/components/InteractiveMaterial/RolePlayExercise'
+import { SceneExplorer } from '@langyspace/ui'
+import { RolePlayExercise } from '@langyspace/ui'
 import { PromptExercise } from '../shared/LessonExercises'
 import room from './assets/scene-find-mia81.webp'
 const pets = [

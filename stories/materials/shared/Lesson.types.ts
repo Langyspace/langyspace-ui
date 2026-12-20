@@ -2,7 +2,7 @@ import type { Ref } from 'react'
 import type {
   SlideDeckPage,
   SlideDeckProps,
-} from '../../../src/components/Slide/SlideDeck.types'
+} from '@langyspace/ui'
 import type { useLessonSpeech } from './useLessonSpeech'
 export interface HomeworkDestinationProps {
   studentPortalOrigin?: string

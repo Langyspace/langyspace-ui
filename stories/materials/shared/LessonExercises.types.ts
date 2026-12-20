@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
-import type { QuestionListProps } from '../../../src/components/Exercise/QuestionList.types'
-import type { VocabularyItem } from '../../../src/components/Exercise/VocabularyGrid.types'
+import type { QuestionListProps } from '@langyspace/ui'
+import type { VocabularyItem } from '@langyspace/ui'
 import type { PictureImageProps } from '../../../src/internal/PictureImage.types'
 
 export interface VocabularyExerciseProps {

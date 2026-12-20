@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import { ThemeProvider } from 'styled-components'
-import { Button } from '../../../src/components/Button/Button'
-import { Dialog } from '../../../src/components/Dialog/Dialog'
-import { KeyValueList } from '../../../src/components/Details/KeyValueList'
-import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
+import { Button } from '@langyspace/ui'
+import { Dialog } from '@langyspace/ui'
+import { KeyValueList } from '@langyspace/ui'
+import { ExercisePanel } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 import source from './DevInterviews131.content.json'
 
 export function InterviewReference() {

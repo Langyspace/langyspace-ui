@@ -2,10 +2,10 @@ import type {
   AuthoredLessonPage,
   ReviewedPrompt,
 } from '../shared/ReviewedLesson.types'
-import type { RouteMapProps } from '../../../src/components/InteractiveMaterial/RouteMap.types'
-import type { QuestionRouletteTopic } from '../../../src/components/Exercise/QuestionRoulette.types'
+import type { RouteMapProps } from '@langyspace/ui'
+import type { QuestionRouletteTopic } from '@langyspace/ui'
 import type { GuidedScenarioCase } from '../shared/GuidedScenario.types'
-import type { SceneHotspot } from '../../../src/components/InteractiveMaterial/SceneExplorer.types'
+import type { SceneHotspot } from '@langyspace/ui'
 export interface CourseOption {
   pictures?: readonly { id: string; label: string; index: number }[]
   /** Standalone image key for a comparison option with no shared atlas. */

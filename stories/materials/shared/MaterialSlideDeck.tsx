@@ -1,4 +1,4 @@
-import type { SlideDeckProps } from '../../../src/components/Slide/SlideDeck.types'
+import type { SlideDeckProps } from '@langyspace/ui'
 import { MaterialTheme } from './MaterialTheme'
 import { useMaterialThemeToggle } from './MaterialAppearanceContext'
 import * as Styled from './LessonDeck.styles'

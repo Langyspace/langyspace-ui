@@ -1,7 +1,7 @@
 import { classroomChoiceSlides } from '../shared/classroomChoiceSlides'
 import choiceData from './classroom-choices.json'
 import { useEffect, useState } from 'react'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
+import { VocabularyGrid } from '@langyspace/ui'
 import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
 import { CourseActivity } from '../Course/CourseActivity'
 import { TrialPreviewLesson } from '../shared/TrialPreviewLesson'

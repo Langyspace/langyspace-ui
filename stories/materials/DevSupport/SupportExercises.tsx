@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
-import { InterviewSimulation } from '../../../src/components/InteractiveMaterial/InterviewSimulation'
+import { VocabularyGrid } from '@langyspace/ui'
+import { InterviewSimulation } from '@langyspace/ui'
 import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
 import { useMaterialLearner } from '../shared/MaterialLearnerContext'

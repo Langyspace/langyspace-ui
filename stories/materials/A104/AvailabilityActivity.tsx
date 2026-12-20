@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { CalendarDay } from '../../../src/components/Calendar/CalendarElements'
-import { RolePlayExercise } from '../../../src/components/InteractiveMaterial/RolePlayExercise'
+import { RolePlayExercise } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { MaterialQuestions } from '../shared/MaterialQuestions'
 

@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
 export const Photo = styled.figure`
   position: relative;

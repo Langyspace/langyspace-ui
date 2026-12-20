@@ -1,4 +1,4 @@
-import type { SceneHotspot } from '../../../src/components/InteractiveMaterial/SceneExplorer.types'
+import type { SceneHotspot } from '@langyspace/ui'
 import type { TrialIntroductionCopy } from '../shared/TrialIntroduction.types'
 export interface TrialB1Content {
   revision: string

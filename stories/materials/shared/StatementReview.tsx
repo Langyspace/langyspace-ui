@@ -1,8 +1,8 @@
 import { useId, useState } from 'react'
-import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
-import { QuizOption } from '../../../src/components/Quiz/QuizOption'
-import { QuizQuestion } from '../../../src/components/Quiz/QuizQuestion'
-import { QuizPromptHeader } from '../../../src/components/Quiz/QuizPromptHeader'
+import { ExercisePanel } from '@langyspace/ui'
+import { QuizOption } from '@langyspace/ui'
+import { QuizQuestion } from '@langyspace/ui'
+import { QuizPromptHeader } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import type { StatementReviewProps } from './StatementReview.types'
 

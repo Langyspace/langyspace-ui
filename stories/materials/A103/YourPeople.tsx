@@ -1,7 +1,7 @@
 import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { useState } from 'react'
-import { Button } from '../../../src/components/Button/Button'
-import { TextInput } from '../../../src/components/Form/TextInput'
+import { Button } from '@langyspace/ui'
+import { TextInput } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import * as Styled from './A103.styles'
 

@@ -1,6 +1,6 @@
 import { css, styled } from 'styled-components'
-import { ChoiceCard } from '../../../src/components/ChoiceCard/ChoiceCard'
-import { theme } from '../../../src/foundations/theme/theme'
+import { ChoiceCard } from '@langyspace/ui'
+import { theme } from '@langyspace/ui'
 import { resolveTheme } from '../../../src/foundations/theme/resolveTheme'
 import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
 import { Stack } from '../shared/Lesson.styles'

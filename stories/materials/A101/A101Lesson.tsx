@@ -1,6 +1,6 @@
 import { ReviewedLesson } from '../shared/ReviewedLesson'
 import type { ReviewedPage } from '../shared/ReviewedLesson.types'
-import { PictureStrip } from '../../../src/components/Exercise/PictureStrip'
+import { PictureStrip } from '@langyspace/ui'
 import { CountryFeelingRoleplay } from './CountryFeelingRoleplay'
 import { MaterialPersonalDialogue } from '../shared/MaterialPersonalDialogue'
 import type { MaterialPersonalDialogueTurn } from '../shared/MaterialPersonalDialogue.types'

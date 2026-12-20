@@ -1,4 +1,4 @@
-import type { SlideDeckProps } from '../../../src/components/Slide/SlideDeck.types'
+import type { SlideDeckProps } from '@langyspace/ui'
 import type { LessonShellProps } from '../shared/Lesson.types'
 export interface WarmUpProps {
   index: number

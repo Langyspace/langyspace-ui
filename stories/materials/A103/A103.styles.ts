@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 
 export const Worksheet = styled.div`

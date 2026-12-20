@@ -1,5 +1,5 @@
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
-import { RolePlayExercise } from '../../../src/components/InteractiveMaterial/RolePlayExercise'
+import { VocabularyGrid } from '@langyspace/ui'
+import { RolePlayExercise } from '@langyspace/ui'
 import { MaterialQuestions } from '../shared/MaterialQuestions'
 import { produce, scene } from './A105.data'
 

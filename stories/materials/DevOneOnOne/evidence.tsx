@@ -1,8 +1,8 @@
 import styled from 'styled-components'
-import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
-import { SegmentedControl } from '../../../src/components/SegmentedControl/SegmentedControl'
+import { ExercisePanel } from '@langyspace/ui'
+import { SegmentedControl } from '@langyspace/ui'
 import { DevStudyOralPractice } from '../DevStudy131/DevStudy131Exercises'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 import { useState } from 'react'
 import data from './content.json'
 

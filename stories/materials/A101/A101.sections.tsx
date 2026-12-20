@@ -4,12 +4,12 @@ import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
 import { VocabularyControls } from '../shared/VocabularyControls'
 import { PromptExercise } from '../shared/LessonExercises'
 import { useEffect, useRef, useState } from 'react'
-import { FluencyTimer } from '../../../src/components/InteractiveMaterial/FluencyTimer'
-import { QuizOption } from '../../../src/components/Quiz/QuizOption'
-import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
+import { FluencyTimer } from '@langyspace/ui'
+import { QuizOption } from '@langyspace/ui'
+import { ExercisePanel } from '@langyspace/ui'
 import { CharacterDialogue as LearningDialogue } from '../shared/CharacterPortraits.styles'
-import { RevealCard } from '../../../src/components/Exercise/RevealCard'
-import { MatchPairs } from '../../../src/components/Exercise/MatchPairs'
+import { RevealCard } from '@langyspace/ui'
+import { MatchPairs } from '@langyspace/ui'
 import {
   lesson,
   conversationAnswers,

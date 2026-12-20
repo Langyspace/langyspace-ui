@@ -1,6 +1,6 @@
 import type { HomeworkVoiceNoteProps } from '../shared/HomeworkVoiceNote.types'
 import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
-import type { PictureRegion } from '../../../src/internal/PictureImage.types'
+import type { PictureRegion } from '@langyspace/ui'
 export interface PracticeCard {
   id: string
   word: string

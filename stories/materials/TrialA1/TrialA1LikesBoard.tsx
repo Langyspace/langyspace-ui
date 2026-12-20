@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ImageSortBoard } from '../../../src/components/Exercise/ImageSortBoard'
+import { ImageSortBoard } from '@langyspace/ui'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { content, likeItems } from './TrialA1.data'

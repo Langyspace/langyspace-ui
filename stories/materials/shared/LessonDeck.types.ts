@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import type { SlidePageProps } from '../../../src/components/Slide/SlidePage.types'
+import type { SlidePageProps } from '@langyspace/ui'
 
 export interface MaterialLessonPage {
   id: string

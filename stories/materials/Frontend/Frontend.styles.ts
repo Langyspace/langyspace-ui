@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
 import { Stack, Surface, Hero } from '../shared/Lesson.styles'
 export * from '../shared/Lesson.styles'

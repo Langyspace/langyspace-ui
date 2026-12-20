@@ -1,5 +1,5 @@
-import { LearningDialogue } from '../../../src/components/Exercise/LearningDialogue'
-import type { LearningDialogueProps } from '../../../src/components/Exercise/LearningDialogue.types'
+import { LearningDialogue } from '@langyspace/ui'
+import type { LearningDialogueProps } from '@langyspace/ui'
 import { useMaterialLearner } from './MaterialLearnerContext'
 
 /** Bind product context once; canonical UI remains independent of auth, scheduling and iframes. */

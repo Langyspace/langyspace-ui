@@ -5,7 +5,7 @@ import {
   PromptQuestion,
 } from '../../../src/components/Exercise/PromptList.styles'
 import { Stack } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 import { getExposureMission } from './exposureMissions'
 import { LessonHomeworkGallery } from './LessonHomeworkGallery'
 import { ExposureSteps } from './LessonHomeworkClosing.styles'

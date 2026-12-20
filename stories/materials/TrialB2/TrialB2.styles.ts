@@ -1,8 +1,8 @@
-import { ChoiceCard } from '../../../src/components/ChoiceCard/ChoiceCard'
-import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
+import { ChoiceCard } from '@langyspace/ui'
+import { SceneExplorer } from '@langyspace/ui'
 import { LessonHint } from '../shared/LessonHint'
 import { createGlobalStyle, styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 import { resolveSlideTheme as recipe } from '../../../src/foundations/theme/resolveSlideTheme'
 
 export const Root = styled.div`

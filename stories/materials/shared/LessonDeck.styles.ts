@@ -1,6 +1,6 @@
 import { styled } from 'styled-components'
-import { SlideDeck } from '../../../src/components/Slide/SlideDeck'
-import { theme } from '../../../src/foundations/theme/theme'
+import { SlideDeck } from '@langyspace/ui'
+import { theme } from '@langyspace/ui'
 import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 
 export const Stage = styled.div`

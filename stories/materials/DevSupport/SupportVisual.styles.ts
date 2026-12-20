@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
+import { theme } from '@langyspace/ui'
 
 /** Simulated application content; frame, dialogue, activities and controls belong to the UI Library. */
 export const App = styled.div`

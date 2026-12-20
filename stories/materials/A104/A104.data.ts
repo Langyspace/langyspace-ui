@@ -1,6 +1,6 @@
 import source from './A104.source'
 import manifest from './image-scenes.json'
-import type { VocabularyItem } from '../../../src/components/Exercise/VocabularyGrid.types'
+import type { VocabularyItem } from '@langyspace/ui'
 
 export { source }
 const assets = import.meta.glob('./assets/*.{webp,png}', {

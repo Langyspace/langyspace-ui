@@ -1,4 +1,4 @@
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 import { DialogueTitle } from '../shared/DialogueTitle'
 import { RecordedDialoguePlaybackControl } from '../shared/RecordedDialoguePlayback'
 import { conversationRecordings } from '../shared/conversationRecordings'

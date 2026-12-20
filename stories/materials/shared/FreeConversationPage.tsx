@@ -1,7 +1,7 @@
 import exerciseHeadings from './exerciseHeadings.json'
-import { MeetingFrame } from '../../../src/components/Device/MeetingFrame'
+import { MeetingFrame } from '@langyspace/ui'
 import type { FreeConversationPageProps } from './FreeConversationPage.types'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 import teacherScene from './assets/free-conversation-teacher63.webp'
 import learnerScene from './assets/free-conversation-learner63.webp'
 

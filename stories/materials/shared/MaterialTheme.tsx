@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react'
 import { useMemo, useState } from 'react'
 import { ThemeProvider } from 'styled-components'
-import { materialDarkTheme } from '../../../src/foundations/theme/materialDarkTheme'
-import { theme } from '../../../src/foundations/theme/theme'
+import { materialDarkTheme } from '@langyspace/ui'
+import { theme } from '@langyspace/ui'
 import {
   MaterialAppearanceContext,
   useMaterialAppearance,

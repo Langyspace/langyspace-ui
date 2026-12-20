@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
+import { SceneExplorer } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { usePracticePlayback } from '../shared/usePracticePlayback'
 import { devRecordings } from './DevFirstDay.recordings'

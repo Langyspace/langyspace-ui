@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { MobileFrame } from '../../../src/components/Device/MobileFrame'
+import { MobileFrame } from '@langyspace/ui'
 import { countryFeelingPeople } from './countryFeelingPeople'
 import { handheldPhone } from './handheldPhone'
 import * as S from './FriendPhotoChallenge.styles'

@@ -1,6 +1,6 @@
 import { hideLastRevealedWord } from '../shared/lessonState'
 import { useState } from 'react'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
+import { VocabularyGrid } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { usePracticePlayback } from '../shared/usePracticePlayback'
 import { interviewRecordings } from './DevInterviews131.recordings'

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { SlideNotesWindow } from '../../../src/components/Slide/SlideNotesWindow'
+import { SlideNotesWindow } from '@langyspace/ui'
 import { MaterialTheme } from '../shared/MaterialTheme'
 import type {
   MaterialNotesEditorModel,

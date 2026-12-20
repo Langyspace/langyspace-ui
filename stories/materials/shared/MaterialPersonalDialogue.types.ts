@@ -1,4 +1,4 @@
-import type { LearningDialogueLine } from '../../../src/components/Exercise/LearningDialogue.types'
+import type { LearningDialogueLine } from '@langyspace/ui'
 
 export interface MaterialPersonalDialogueTurn {
   id: string

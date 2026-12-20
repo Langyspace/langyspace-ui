@@ -1,7 +1,7 @@
 import { classroomChoiceSlides } from '../shared/classroomChoiceSlides'
 import choiceData from './classroom-choices.json'
 import { useState } from 'react'
-import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
+import { SceneExplorer } from '@langyspace/ui'
 import { TrialPreviewLesson } from '../shared/TrialPreviewLesson'
 import { useSceneAudio } from '../shared/useSceneAudio'
 import type { TrialB1Content, TrialB1LessonProps } from './TrialB1.types'

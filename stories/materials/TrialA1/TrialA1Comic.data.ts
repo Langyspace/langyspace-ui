@@ -1,4 +1,4 @@
-import type { ComicPanel } from '../../../src/components/Exercise/ComicRolePlay.types'
+import type { ComicPanel } from '@langyspace/ui'
 import meeting from './assets/comic-01-meeting.webp'
 import introductions from './assets/comic-02-introductions.webp'
 import interests from './assets/comic-03-interests.webp'

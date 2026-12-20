@@ -1,4 +1,4 @@
-import { Button } from '../../../src/components/Button/Button'
+import { Button } from '@langyspace/ui'
 import {
   withLessonOpeningPages,
   withLessonOpeningPageIds,
@@ -8,7 +8,7 @@ import { useLessonNotesPopup } from '../shared/useLessonNotesPopup'
 
 import { DialoguePlaybackAction } from '../shared/DialoguePlaybackAction'
 import { DialogueTitle } from '../shared/DialogueTitle'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 import { MaterialSlideDeck } from '../shared/MaterialSlideDeck'
 import { LessonNotes } from '../shared/LessonNotes'
 import { LessonNotesTrigger } from '../shared/LessonNotesTrigger'

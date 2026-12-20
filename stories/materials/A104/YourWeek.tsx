@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Button } from '../../../src/components/Button/Button'
+import { Button } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import * as Styled from './A104.styles'
 

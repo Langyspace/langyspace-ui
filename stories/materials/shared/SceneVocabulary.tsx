@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { SceneExplorer } from '../../../src/components/InteractiveMaterial/SceneExplorer'
+import { SceneExplorer } from '@langyspace/ui'
 import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import type { ReviewedPage, ReviewedSpeech } from './ReviewedLesson.types'

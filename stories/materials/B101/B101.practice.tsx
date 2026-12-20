@@ -2,10 +2,10 @@ import { useState } from 'react'
 import { useVocabularyAudio } from '../shared/useVocabularyAudio'
 import { vocabularyRecordings } from './B101.vocabularyAudio'
 import { StatementReview } from '../shared/StatementReview'
-import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
+import { ExercisePanel } from '@langyspace/ui'
+import { VocabularyGrid } from '@langyspace/ui'
 import { CharacterDialogue as LearningDialogue } from '../shared/CharacterPortraits.styles'
-import { QuizOption } from '../../../src/components/Quiz/QuizOption'
+import { QuizOption } from '@langyspace/ui'
 import {
   content,
   vocabulary,

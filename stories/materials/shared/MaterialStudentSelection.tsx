@@ -1,7 +1,7 @@
 import { isStudentMaterialView } from './materialAudience'
 import { createContext, useContext, useEffect, useState } from 'react'
-import { ActionMenu } from '../../../src/components/ActionMenu/ActionMenu'
-import { Avatar } from '../../../src/components/Avatar/Avatar'
+import { ActionMenu } from '@langyspace/ui'
+import { Avatar } from '@langyspace/ui'
 import { useCompactMaterialViewport } from './useCompactMaterialViewport'
 import type {
   MaterialStudentSelection,

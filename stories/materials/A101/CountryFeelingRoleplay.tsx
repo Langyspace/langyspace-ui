@@ -1,4 +1,4 @@
-import { PictureStrip } from '../../../src/components/Exercise/PictureStrip'
+import { PictureStrip } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import type { CountryFeelingRoleplayProps } from './CountryFeelingRoleplay.types'
 import { FriendPhotoChallenge } from './FriendPhotoChallenge'

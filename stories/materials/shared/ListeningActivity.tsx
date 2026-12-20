@@ -1,6 +1,6 @@
 import { voiceMessageTranscriptLabels } from './voiceMessageLabels'
 import { useState } from 'react'
-import { VoiceMessageExercise } from '../../../src/components/VoiceMessage/VoiceMessageExercise'
+import { VoiceMessageExercise } from '@langyspace/ui'
 import { PromptExercise } from './LessonExercises'
 import type { ListeningActivityProps } from './LessonActivities.types'
 

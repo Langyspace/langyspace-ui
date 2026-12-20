@@ -1,6 +1,6 @@
 import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
 import { useState } from 'react'
-import { Button } from '../../../src/components/Button/Button'
+import { Button } from '@langyspace/ui'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 import { ChoiceExercise, DialogueExercise } from '../shared/LessonExercises'
 import { useMaterialSpeech } from '../shared/useMaterialSpeech'

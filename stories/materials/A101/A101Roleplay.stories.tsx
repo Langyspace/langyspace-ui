@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { CountryFeelingRoleplay } from './CountryFeelingRoleplay'
 import { MaterialTheme } from '../shared/MaterialTheme'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
+import { SlidePage } from '@langyspace/ui'
 
 const meta = {
   title: 'Materials/A1.01/Visual roleplay',

@@ -1,8 +1,8 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
 import { useState } from 'react'
 import { MaterialTheme } from '../shared/MaterialTheme'
-import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
-import { RolePlayExercise } from '../../../src/components/InteractiveMaterial/RolePlayExercise'
+import { VocabularyGrid } from '@langyspace/ui'
+import { RolePlayExercise } from '@langyspace/ui'
 import { produce, scene } from './A105.data'
 import { A105Lesson } from './A105Lesson'
 const meta = {

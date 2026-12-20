@@ -1,6 +1,6 @@
 import { styled } from 'styled-components'
-import { theme } from '../../../src/foundations/theme/theme'
-import { Button } from '../../../src/components/Button/Button'
+import { theme } from '@langyspace/ui'
+import { Button } from '@langyspace/ui'
 import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
 
 export const CalendarScroll = styled.div`

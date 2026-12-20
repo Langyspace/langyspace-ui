@@ -1,12 +1,12 @@
-import { QuestionList } from '../../../src/components/Exercise/QuestionList'
+import { QuestionList } from '@langyspace/ui'
 import {
   Number,
   Prompt,
   PromptQuestion,
 } from '../../../src/components/Exercise/PromptList.styles'
 import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
-import type { SlideDeckPage } from '../../../src/components/Slide/SlideDeck.types'
+import { SlidePage } from '@langyspace/ui'
+import type { SlideDeckPage } from '@langyspace/ui'
 import { YouTubeVideoPreview } from '../A101/YouTubeVideoPreview'
 import { FreeConversationPage } from '../shared/FreeConversationPage'
 import { ExposureSteps } from '../shared/LessonHomeworkClosing.styles'

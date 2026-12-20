@@ -1,6 +1,6 @@
 import { styled } from 'styled-components'
-import { Button } from '../../../src/components/Button/Button'
-import { theme } from '../../../src/foundations/theme/theme'
+import { Button } from '@langyspace/ui'
+import { theme } from '@langyspace/ui'
 import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
 
 export const Root = styled.div`

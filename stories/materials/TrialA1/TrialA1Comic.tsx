@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ComicRolePlay } from '../../../src/components/Exercise/ComicRolePlay'
+import { ComicRolePlay } from '@langyspace/ui'
 import { useMaterialLearner } from '../shared/MaterialLearnerContext'
 import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
 import { comicPanels } from './TrialA1Comic.data'
