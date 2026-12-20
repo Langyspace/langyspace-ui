@@ -1,6 +1,7 @@
 import { createTheme } from './createTheme'
 // Updated Claude shared theme,17 November2026; immutable source hashes in the epic.
-export const materialDarkTheme = createTheme({
+// Merging these static tokens creates a new object without mutating the base.
+export const materialDarkTheme = /*#__PURE__*/ createTheme({
   slides: {
     canvas: '#0B0B0C',
     surface: '#1A1A1C',

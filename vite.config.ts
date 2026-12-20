@@ -1,3 +1,4 @@
+import { packageAssetUrls } from './scripts/package-asset-urls.mjs'
 import { materialEntrypoints } from './scripts/material-entrypoints.mjs'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
@@ -10,6 +11,7 @@ export default defineConfig({
   plugins: [
     { ...materialOpeningBootstrap(), apply: 'serve' },
     styledComponentsBuild(),
+    packageAssetUrls(),
     react(),
   ],
   build: {
