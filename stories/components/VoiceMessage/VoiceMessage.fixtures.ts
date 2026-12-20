@@ -1,7 +1,7 @@
 import type {
   VoiceMessageExerciseProps,
   VoiceMessageQuestion,
-} from '../../../src/components/VoiceMessage/VoiceMessageExercise.types'
+} from '@langyspace/ui'
 import { kim } from '../../materials/shared/characterPortraits'
 import source from './assets/kim-demo.mp3'
 

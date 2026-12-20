@@ -1,56 +1,50 @@
 // Dedicated entry for lesson authors. Keep portal exports independent.
 export { materialProfile } from './material-profile'
-export * as MaterialLayout from './material-layout'
+export * as MaterialLayout from './components/InteractiveMaterial/materialLayout'
 export * as MeetingLayout from './meeting-layout'
 export {
   CalendarDay,
   CalendarMonthGrid,
 } from './components/Calendar/CalendarElements'
-export { Split as ExerciseSplit } from './components/Exercise/ExercisePanel.styles'
-export type { DialogueGapStyleProps } from './components/Exercise/LearningDialogue.types'
 export {
+  ExerciseSplit,
   DialogueGap,
   DialogueGapAnswer,
-} from './components/Exercise/LearningDialogueGap.styles'
-export {
-  Number as PromptNumber,
+  PromptNumber,
   Prompt,
   PromptQuestion,
   PromptList,
-} from './components/Exercise/PromptList.styles'
-export { VocabularyControls } from './components/Exercise/VocabularyControls'
-export { Controls as VocabularyControlGroup } from './components/Exercise/VocabularyControls.styles'
-export {
+  VocabularyControlGroup,
   WordCaption,
   regularVocabularyMaxWidth,
-} from './components/Exercise/VocabularyGrid.styles'
-export { FlashcardSessionPreview } from './components/Flashcard/FlashcardSessionPreview.styles'
+} from './components/Exercise/lessonParts'
+export type { DialogueGapStyleProps } from './components/Exercise/LearningDialogue.types'
+export { VocabularyControls } from './components/Exercise/VocabularyControls'
+export { FlashcardSessionPreview } from './components/Flashcard/lessonParts'
 export { ConnectionSignal } from './components/InteractiveMaterial/ConnectionSignal'
 export {
   Bar as MeetingBar,
   Control as MeetingControl,
   Name as MeetingName,
-} from './components/InteractiveMaterial/InterviewSimulation.styles'
+} from './components/InteractiveMaterial/meetingFrameParts'
 export {
-  Number as MaterialNumber,
-  recipe as materialRecipe,
-  Surface as MaterialSurface,
-  Stack as MaterialStack,
-} from './components/InteractiveMaterial/Material.shared.styles'
+  MaterialNumber,
+  materialRecipe,
+  MaterialSurface,
+  MaterialStack,
+} from './components/InteractiveMaterial/lessonParts'
 export { SimulationIcon } from './components/InteractiveMaterial/SimulationIcon'
 export { SlideAudioAction } from './components/Slide/SlideAudioAction'
 export {
-  Content as SlideContent,
-  Header as SlideHeader,
-} from './components/Slide/SlidePage.styles'
+  SlideContent,
+  SlideHeader,
+  SlideTitleAction,
+  SlideTitleText,
+  SlideTitleRoot,
+} from './components/Slide/lessonParts'
 export { SlideTitle } from './components/Slide/SlideTitle'
-export {
-  Action as SlideTitleAction,
-  Text as SlideTitleText,
-  Title as SlideTitleTitle,
-} from './components/Slide/SlideTitle.styles'
 export { useQuestionView } from './components/Slide/useQuestionView'
-export { Phone as VoicePhone } from './components/VoiceMessage/VoiceMessageExercise.styles'
+export { Phone as VoicePhone } from './components/VoiceMessage/phoneFrameParts'
 export { applicationPhone } from './foundations/layout/applicationPhone'
 export { slidePairedTracks } from './foundations/layout/slideColumns'
 export type { SlideColumns } from './foundations/layout/slideColumns'

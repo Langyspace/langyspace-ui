@@ -2,4 +2,4 @@ export {
   Meet,
   Main,
   Self,
-} from './components/InteractiveMaterial/InterviewSimulation.styles'
+} from './components/InteractiveMaterial/meetingFrameParts'

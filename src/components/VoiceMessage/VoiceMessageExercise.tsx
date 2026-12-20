@@ -12,7 +12,11 @@ import {
 import * as Styled from './VoiceMessageExercise.styles'
 import type { VoiceMessageExerciseProps } from './VoiceMessageExercise.types'
 import { playFeedbackSound } from '../../internal/feedbackSounds'
-import { QuestionsTitle } from '../Slide/SlidePage.styles'
+import { QuestionsTitle } from '../Slide/questionPanels'
+
+const noAdditionalAudios: NonNullable<
+  VoiceMessageExerciseProps['additionalAudios']
+> = []
 
 function VoiceMessageContent({
   contact,
@@ -20,7 +24,7 @@ function VoiceMessageContent({
   attachment,
   videoAttachment,
   audio,
-  additionalAudios = [],
+  additionalAudios = noAdditionalAudios,
   questions,
   questionHeading,
   onAnswer,
@@ -162,7 +166,9 @@ function VoiceMessageContent({
               onClick={() => {
                 conversationRef.current
                   ?.querySelectorAll('audio')
-                  .forEach((element) => element.pause())
+                  .forEach((element) => {
+                    element.pause()
+                  })
                 videoAttachment.onOpen()
               }}
             >
@@ -276,7 +282,7 @@ function VoiceMessageContent({
               disabled={!active || media.status !== 'ended'}
               onClick={() => {
                 setFollowUpStarted(true)
-                void media.toggle()
+                media.toggle()
               }}
             >
               {replayActionLabel}

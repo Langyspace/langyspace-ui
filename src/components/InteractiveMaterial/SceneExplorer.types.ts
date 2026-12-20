@@ -59,19 +59,11 @@ export interface SceneExplorerProps extends Omit<
   }>
 }
 
-export interface SceneImageGeometry {
-  left: number
-  top: number
-  width: number
-  height: number
+/** Pixel measurements from the scene viewport, independent of presentation props. */
+export type SceneTargetRect = Pick<DOMRect, 'left' | 'top' | 'width' | 'height'>
+export interface SceneImageGeometry extends SceneTargetRect {
   frameWidth: number
   frameHeight: number
-}
-export interface SceneTargetRect {
-  left: number
-  top: number
-  width: number
-  height: number
 }
 export interface SceneCalloutLayout {
   left: number

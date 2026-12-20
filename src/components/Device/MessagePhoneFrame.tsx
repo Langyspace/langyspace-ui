@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react'
-import * as Phone from '../VoiceMessage/VoiceMessageExercise.styles'
+import * as Phone from '../VoiceMessage/phoneFrameParts'
 import * as Styled from './MessagePhoneFrame.styles'
 import type { MessagePhoneFrameProps } from './MessagePhoneFrame.types'
 
@@ -15,12 +15,12 @@ export function MessagePhoneFrame({
   composerAction,
   ...props
 }: MessagePhoneFrameProps) {
-  const viewport = useRef<HTMLDivElement>(null)
-  const messages = useRef<HTMLDivElement>(null)
+  const viewportRef = useRef<HTMLDivElement>(null)
+  const messagesRef = useRef<HTMLDivElement>(null)
   const [contentScale, setContentScale] = useState(1)
   useLayoutEffect(() => {
-    const host = viewport.current
-    const body = messages.current
+    const host = viewportRef.current
+    const body = messagesRef.current
     if (contentSizing !== 'fit' || !host || !body) return
     const measure = () => {
       const height = host.clientHeight
@@ -33,7 +33,9 @@ export function MessagePhoneFrame({
     const observer = new ResizeObserver(measure)
     observer.observe(host)
     observer.observe(body)
-    return () => observer.disconnect()
+    return () => {
+      observer.disconnect()
+    }
   }, [contentSizing, children])
   return (
     <Styled.Root
@@ -85,9 +87,9 @@ export function MessagePhoneFrame({
         data-slide-native-scroll={contentSizing === 'natural' || undefined}
       >
         {contentSizing === 'fit' ? (
-          <Styled.FitViewport ref={viewport} data-message-fit="true">
+          <Styled.FitViewport ref={viewportRef} data-message-fit="true">
             <Styled.FitMessages
-              ref={messages}
+              ref={messagesRef}
               $scale={contentScale}
               data-message-fit-content="true"
             >

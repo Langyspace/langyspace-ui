@@ -148,3 +148,21 @@ describe('public component manifest', () => {
     expect(packageJson.files).not.toContain('quality')
   })
 })
+
+it('tracks the authoring components separately from portal consumers', async () => {
+  const { materialAuthoringContracts: contract } =
+    await import('./component-manifest')
+  const api = await import('@langyspace/ui/materials')
+  const story = readFileSync(resolve(root, contract.story), 'utf8')
+  await access(resolve(root, contract.documentation))
+  await access(resolve(root, contract.test))
+  for (const [name, owner, consumer] of contract.components) {
+    await access(resolve(root, 'src', owner + '.tsx'))
+    await access(resolve(root, 'src', owner + '.types.ts'))
+    expect(api[name], name).toBeDefined()
+    expect(story).toContain(name)
+    expect(
+      readFileSync(resolve(root, 'stories/materials', consumer), 'utf8'),
+    ).toContain(name)
+  }
+})

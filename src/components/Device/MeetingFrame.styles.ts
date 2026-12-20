@@ -1,6 +1,6 @@
 import { styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
-import * as Meeting from '../InteractiveMaterial/InterviewSimulation.styles'
+import * as Meeting from '../InteractiveMaterial/meetingFrameParts'
 
 export const Root = styled(Meeting.Meet).withConfig({
   componentId: 'lsui-sc-meeting-frame',
@@ -105,7 +105,7 @@ export const Name = styled(Meeting.Name)`
 export {
   Bar as Controls,
   Control,
-} from '../InteractiveMaterial/InterviewSimulation.styles'
+} from '../InteractiveMaterial/meetingFrameParts'
 
 export const GroupStage = styled.div<{ $shared: boolean }>`
   position: relative;
@@ -196,7 +196,7 @@ export const Caption = styled.div`
 `
 
 // Restore the reviewed caption overlay for a single speaker, above the video and clear of the learner inset.
-export { Caption as OverlayCaption } from '../InteractiveMaterial/InterviewSimulation.styles'
+export { Caption as OverlayCaption } from '../InteractiveMaterial/meetingFrameParts'
 
 /** Two caption rows remain inside the image; the learner sits below and right. */
 export const CaptionStack = styled.div<{ $hasInset?: boolean }>`

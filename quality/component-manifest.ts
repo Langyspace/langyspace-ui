@@ -5990,3 +5990,46 @@ export const publicComponentContracts = [
     },
   },
 ] as const satisfies readonly ComponentContract[]
+
+// The authoring entry reuses component implementations. Keep these out of the
+// portal entry and check each owner, props file and real lesson consumer.
+export const materialAuthoringContracts = {
+  entry: '@langyspace/ui/materials',
+  documentation: 'docs/epics/material-package-boundary/README.md',
+  test: 'test/materials/Authoring.test.tsx',
+  story: 'stories/integration/MaterialAuthoring.stories.tsx',
+  components: [
+    [
+      'CalendarDay',
+      'components/Calendar/CalendarElements',
+      'A104/AvailabilityActivity.tsx',
+    ],
+    [
+      'CalendarMonthGrid',
+      'components/Calendar/CalendarElements',
+      'shared/ReviewedLesson.tsx',
+    ],
+    [
+      'VocabularyControls',
+      'components/Exercise/VocabularyControls',
+      'A201/A201.practice.tsx',
+    ],
+    [
+      'ConnectionSignal',
+      'components/InteractiveMaterial/ConnectionSignal',
+      'shared/LessonPractice.tsx',
+    ],
+    [
+      'SimulationIcon',
+      'components/InteractiveMaterial/SimulationIcon',
+      'A201/PodcastMissionVisual.tsx',
+    ],
+    [
+      'SlideAudioAction',
+      'components/Slide/SlideAudioAction',
+      'shared/DialoguePlaybackAction.tsx',
+    ],
+    ['SlideTitle', 'components/Slide/SlideTitle', 'shared/DialogueTitle.tsx'],
+    ['PictureImage', 'internal/PictureImage', 'shared/LessonExercises.tsx'],
+  ],
+} as const

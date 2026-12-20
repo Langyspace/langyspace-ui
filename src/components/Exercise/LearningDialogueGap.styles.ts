@@ -4,7 +4,7 @@ import { TextInput } from '../Form/TextInput'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { theme } from '../../foundations/theme/theme'
 import { revealContentMotion } from '../../foundations/motion/reveal'
-import { recipe } from '../InteractiveMaterial/Material.shared.styles'
+import { resolveSlideTheme as recipe } from '../../foundations/theme/resolveSlideTheme'
 import type {
   DialogueGapStyleProps,
   DialogueOpenGapStyleProps,

@@ -4,7 +4,7 @@ import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import {
   Phone,
   Conversation,
-} from '../VoiceMessage/VoiceMessageExercise.styles'
+} from '../VoiceMessage/phoneFrameParts'
 
 /** Shares the listening phone recipe, including theme, proportions and chrome. */
 export const Root = styled(Phone).withConfig({

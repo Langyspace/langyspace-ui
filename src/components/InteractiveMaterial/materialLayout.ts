@@ -10,4 +10,4 @@ export {
   Tag,
   Chip,
   Paragraph,
-} from './components/InteractiveMaterial/Material.shared.styles'
+} from './Material.shared.styles'

@@ -1,8 +1,6 @@
 import { useState } from 'react'
-import { SlideDeck } from '../../../src/components/Slide/SlideDeck'
-import { SlidePage } from '../../../src/components/Slide/SlidePage'
-import { VoiceMessageExercise } from '../../../src/components/VoiceMessage/VoiceMessageExercise'
-import type { VoiceMessageExerciseProps } from '../../../src/components/VoiceMessage/VoiceMessageExercise.types'
+import { SlideDeck, SlidePage, VoiceMessageExercise } from '@langyspace/ui'
+import type { VoiceMessageExerciseProps } from '@langyspace/ui'
 import { initial, questions } from './VoiceMessage.fixtures'
 
 export function VoiceMessageDemo(props: Partial<VoiceMessageExerciseProps>) {
