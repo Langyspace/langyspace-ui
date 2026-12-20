@@ -84,6 +84,8 @@ export interface LearningDialogueProps extends Omit<
 
 /** Internal text action; rich content may contain its own independent controls. */
 export interface LearningDialogueActionProps {
+  controls?: string
+  richLabel?: string
   content: ReactNode
   completed?: boolean
   label?: string

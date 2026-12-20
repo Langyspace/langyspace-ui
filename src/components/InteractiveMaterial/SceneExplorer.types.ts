@@ -80,3 +80,7 @@ export interface SceneCalloutLayout {
   placement: 'above' | 'below' | 'left' | 'right'
   arrow: number
 }
+
+export interface ScenePanelLayout extends SceneCalloutLayout {
+  bottom?: number
+}

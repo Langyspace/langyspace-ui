@@ -2,26 +2,5 @@
   "schemaVersion": 1,
   "limitLines": 300,
   "policy": "A runtime function may have at most 300 lines. Functions above it when the limit started are recorded with their current size and may only shrink.",
-  "functions": [
-    {
-      "file": "src/components/Exercise/LearningDialogue.tsx",
-      "lines": 344,
-      "name": "LearningDialogue"
-    },
-    {
-      "file": "src/components/Exercise/VocabularyGrid.tsx",
-      "lines": 340,
-      "name": "VocabularyGrid"
-    },
-    {
-      "file": "src/components/InteractiveMaterial/SceneExplorer.tsx",
-      "lines": 453,
-      "name": "SceneExplorer"
-    },
-    {
-      "file": "src/components/Slide/useSlideNavigation.ts",
-      "lines": 303,
-      "name": "useSlideNavigation"
-    }
-  ]
+  "functions": []
 }

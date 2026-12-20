@@ -5,6 +5,75 @@ import { PictureImage } from '../../internal/PictureImage'
 import * as Styled from './VocabularyGrid.styles'
 import { formatVocabularyHint } from './VocabularyGrid.utils'
 import type { VocabularyGridProps } from './VocabularyGrid.types'
+function useVocabularySelection(
+  revealedIds: VocabularyGridProps['revealedIds'],
+  showAll: boolean,
+  controls: VocabularyGridProps['controls'],
+) {
+  const [hovered, setHovered] = useState<string>()
+  const [selectedExampleId, setSelectedExampleId] = useState<string>()
+  const clickedCardRef = useRef<HTMLButtonElement | null>(null)
+  useLayoutEffect(() => {
+    const card = clickedCardRef.current
+    clickedCardRef.current = null
+    const grid = card?.parentElement
+    if (!card || !grid || grid.scrollHeight <= grid.clientHeight) return
+    const picture = card.getBoundingClientRect()
+    const viewport = grid.getBoundingClientRect()
+    const scale = viewport.height / grid.offsetHeight
+    if (!scale) return
+    // Keep the new caption in view without scrolling the surrounding lesson or iframe.
+    if (picture.top < viewport.top || picture.height >= viewport.height) {
+      grid.scrollTop += (picture.top - viewport.top) / scale
+    } else if (picture.bottom > viewport.bottom) {
+      grid.scrollTop += (picture.bottom - viewport.bottom) / scale
+    }
+  }, [revealedIds, selectedExampleId, showAll])
+  const vocabularyControls = controls ? (
+    <VocabularyControls
+      {...controls}
+      onReset={
+        controls.onReset
+          ? () => {
+              setHovered(undefined)
+              setSelectedExampleId(undefined)
+              controls.onReset?.()
+            }
+          : undefined
+      }
+    />
+  ) : null
+
+  return {
+    hovered,
+    setHovered,
+    selectedExampleId,
+    setSelectedExampleId,
+    clickedCardRef,
+    vocabularyControls,
+  }
+}
+
+function renderExampleCaption(
+  captionId: string,
+  selectedExample: VocabularyGridProps['items'][number] | undefined,
+) {
+  return (
+    <Styled.SelectedExample id={captionId} role="status" aria-live="polite">
+      {selectedExample ? (
+        <>
+          <b>{selectedExample.word}</b>
+          {selectedExample.example ? (
+            <>
+              <span aria-hidden="true">·</span>
+              <span>{selectedExample.example}</span>
+            </>
+          ) : null}
+        </>
+      ) : null}
+    </Styled.SelectedExample>
+  )
+}
 export function VocabularyGrid({
   items,
   controls,
@@ -30,25 +99,14 @@ export function VocabularyGrid({
   markRevealed = false,
   ...props
 }: VocabularyGridProps) {
-  const [hovered, setHovered] = useState<string>()
-  const [selectedExampleId, setSelectedExampleId] = useState<string>()
-  const clickedCardRef = useRef<HTMLButtonElement | null>(null)
-  useLayoutEffect(() => {
-    const card = clickedCardRef.current
-    clickedCardRef.current = null
-    const grid = card?.parentElement
-    if (!card || !grid || grid.scrollHeight <= grid.clientHeight) return
-    const picture = card.getBoundingClientRect()
-    const viewport = grid.getBoundingClientRect()
-    const scale = viewport.height / grid.offsetHeight
-    if (!scale) return
-    // Keep the new caption in view without scrolling the surrounding lesson or iframe.
-    if (picture.top < viewport.top || picture.height >= viewport.height) {
-      grid.scrollTop += (picture.top - viewport.top) / scale
-    } else if (picture.bottom > viewport.bottom) {
-      grid.scrollTop += (picture.bottom - viewport.bottom) / scale
-    }
-  }, [revealedIds, selectedExampleId, showAll])
+  const {
+    hovered,
+    setHovered,
+    selectedExampleId,
+    setSelectedExampleId,
+    clickedCardRef,
+    vocabularyControls,
+  } = useVocabularySelection(revealedIds, showAll, controls)
   const captionId = useId()
   const sharedExample =
     examplePlacement === 'footer' && interaction === 'reveal'
@@ -61,20 +119,6 @@ export function VocabularyGrid({
           (showAll || revealedIds.includes(item.id)),
       )
     : undefined
-  const vocabularyControls = controls ? (
-    <VocabularyControls
-      {...controls}
-      onReset={
-        controls.onReset
-          ? () => {
-              setHovered(undefined)
-              setSelectedExampleId(undefined)
-              controls.onReset?.()
-            }
-          : undefined
-      }
-    />
-  ) : null
   return (
     <Styled.VocabularySection>
       <Styled.Vocabulary
@@ -320,23 +364,7 @@ export function VocabularyGrid({
           $columns={columns}
           $regularScene={imageVariant === 'scene' && density === 'regular'}
         >
-          <Styled.SelectedExample
-            id={captionId}
-            role="status"
-            aria-live="polite"
-          >
-            {selectedExample ? (
-              <>
-                <b>{selectedExample.word}</b>
-                {selectedExample.example ? (
-                  <>
-                    <span aria-hidden="true">·</span>
-                    <span>{selectedExample.example}</span>
-                  </>
-                ) : null}
-              </>
-            ) : null}
-          </Styled.SelectedExample>
+          {renderExampleCaption(captionId, selectedExample)}
           {vocabularyControls}
         </Styled.ExampleFooter>
       ) : controls ? (
