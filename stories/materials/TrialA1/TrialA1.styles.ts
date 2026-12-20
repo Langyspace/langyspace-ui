@@ -1,8 +1,6 @@
 import { css, styled } from 'styled-components'
-import { ChoiceCard } from '@langyspace/ui'
-import { theme } from '@langyspace/ui'
-import { resolveTheme } from '../../../src/foundations/theme/resolveTheme'
-import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
+import { ChoiceCard, theme } from '@langyspace/ui'
+import { resolveTheme, resolveSlideTheme } from '@langyspace/ui/materials'
 import { Stack } from '../shared/Lesson.styles'
 export const Greeting = styled(ChoiceCard)`
   gap: ${theme.spacing[4]};

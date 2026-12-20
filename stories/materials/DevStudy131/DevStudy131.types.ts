@@ -1,4 +1,4 @@
-import type { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
+import type { useRecordedAudio } from '@langyspace/ui/materials'
 
 export interface DevStudy131LessonProps {
   initialPageId?: string

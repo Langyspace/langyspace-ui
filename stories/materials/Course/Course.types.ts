@@ -2,8 +2,7 @@ import type {
   AuthoredLessonPage,
   ReviewedPrompt,
 } from '../shared/ReviewedLesson.types'
-import type { RouteMapProps } from '@langyspace/ui'
-import type { QuestionRouletteTopic } from '@langyspace/ui'
+import type { RouteMapProps, QuestionRouletteTopic } from '@langyspace/ui'
 import type { GuidedScenarioCase } from '../shared/GuidedScenario.types'
 import type { SceneHotspot } from '@langyspace/ui'
 export interface CourseOption {
@@ -89,6 +88,6 @@ export interface CourseLessonProps {
 
 export interface PreparedCourseData {
   data: CourseLessonData
-  recordings: readonly import('../../../src/internal/useRecordedAudio.types').PreparedRecording[]
+  recordings: readonly import('@langyspace/ui/materials').PreparedRecording[]
   images: Readonly<Record<string, string>>
 }

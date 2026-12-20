@@ -3,15 +3,15 @@ import { useVocabularyAudio } from '../shared/useVocabularyAudio'
 import { vocabularyRecordings } from './B201.vocabularyAudio'
 import { expressionRecordings } from './B201.expressionAudio'
 import { StatementReview } from '../shared/StatementReview'
-import { ExercisePanel } from '@langyspace/ui'
-import { VocabularyGrid } from '@langyspace/ui'
-import { MatchPairs } from '@langyspace/ui'
+import { ExercisePanel, VocabularyGrid, MatchPairs } from '@langyspace/ui'
 import { CharacterDialogue as LearningDialogue } from '../shared/CharacterPortraits.styles'
-import { QuizOption } from '@langyspace/ui'
-import { GrammarTable } from '@langyspace/ui'
-import { RolePlayExercise } from '@langyspace/ui'
-import { KeyValueList } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  QuizOption,
+  GrammarTable,
+  RolePlayExercise,
+  KeyValueList,
+} from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import type { CorrectionItem } from '../shared/Lesson.types'
 import type {
   WarmUpProps,

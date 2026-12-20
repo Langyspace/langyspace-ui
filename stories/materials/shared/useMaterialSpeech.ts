@@ -1,5 +1,5 @@
-import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import { useRecordedAudio } from '@langyspace/ui/materials'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 
 const EMPTY_RECORDINGS: readonly PreparedRecording[] = []
 

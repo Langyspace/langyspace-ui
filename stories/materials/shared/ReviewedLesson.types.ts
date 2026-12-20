@@ -1,12 +1,16 @@
-import type { SceneHotspot } from '@langyspace/ui'
-import type { VocabularyItem } from '@langyspace/ui'
-import type { GrammarTableProps } from '@langyspace/ui'
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
-import type { PictureImageProps } from '../../../src/internal/PictureImage.types'
-import type { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
+import type {
+  SceneHotspot,
+  VocabularyItem,
+  GrammarTableProps,
+} from '@langyspace/ui'
+import type {
+  PreparedRecording,
+  PictureImageProps,
+  useRecordedAudio,
+} from '@langyspace/ui/materials'
 import type { ReactNode } from 'react'
 import type { MaterialVideoPageContent } from './MaterialVideoPage.types'
-import type { SlideColumns } from '../../../src/foundations/layout/slideColumns'
+import type { SlideColumns } from '@langyspace/ui/materials'
 
 export interface ReviewedTurn {
   id: string

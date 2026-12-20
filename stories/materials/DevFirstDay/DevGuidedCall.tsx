@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react'
 import { ThemeProvider } from 'styled-components'
 import { theme } from '@langyspace/ui'
-import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
-import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  VocabularyControls,
+  SimulationIcon,
+  MaterialLayout as Common,
+} from '@langyspace/ui/materials'
 import { InterviewSimulation } from '@langyspace/ui'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
 import { useMaterialLearner } from '../shared/MaterialLearnerContext'

@@ -1,5 +1,7 @@
-import type { RecordedAudioLine } from '../../../src/internal/useRecordedAudio.types'
-import type { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
+import type {
+  RecordedAudioLine,
+  useRecordedAudio,
+} from '@langyspace/ui/materials'
 export interface A102LessonProps {
   initialPageId?: string
   learnerName?: string

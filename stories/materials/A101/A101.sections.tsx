@@ -1,15 +1,12 @@
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { LessonPracticePlan } from '../shared/LessonBookends'
 import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
 import { VocabularyControls } from '../shared/VocabularyControls'
 import { PromptExercise } from '../shared/LessonExercises'
 import { useEffect, useRef, useState } from 'react'
-import { FluencyTimer } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
+import { FluencyTimer, QuizOption, ExercisePanel } from '@langyspace/ui'
 import { CharacterDialogue as LearningDialogue } from '../shared/CharacterPortraits.styles'
-import { RevealCard } from '@langyspace/ui'
-import { MatchPairs } from '@langyspace/ui'
+import { RevealCard, MatchPairs } from '@langyspace/ui'
 import {
   lesson,
   conversationAnswers,

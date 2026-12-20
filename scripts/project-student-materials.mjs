@@ -1,3 +1,4 @@
+import { materialEntrypoints } from './material-entrypoints.mjs'
 import { createServer } from 'vite'
 import { readFile, writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
@@ -6,6 +7,7 @@ import { resolve } from 'node:path'
 export async function projectStudentMaterials(root, catalog) {
   const server = await createServer({
     configFile: false,
+    resolve: { alias: materialEntrypoints },
     root,
     server: { middlewareMode: true },
     appType: 'custom',

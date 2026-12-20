@@ -1,1 +1,1 @@
-export { SlideAudioAction as DialoguePlaybackAction } from '../../../src/components/Slide/SlideAudioAction'
+export { SlideAudioAction as DialoguePlaybackAction } from '@langyspace/ui/materials'

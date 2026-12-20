@@ -1,7 +1,6 @@
 import type { ReactNode } from 'react'
-import type { QuestionListProps } from '@langyspace/ui'
-import type { VocabularyItem } from '@langyspace/ui'
-import type { PictureImageProps } from '../../../src/internal/PictureImage.types'
+import type { QuestionListProps, VocabularyItem } from '@langyspace/ui'
+import type { PictureImageProps } from '@langyspace/ui/materials'
 
 export interface VocabularyExerciseProps {
   items: readonly VocabularyItem[]

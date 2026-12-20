@@ -1,10 +1,12 @@
 import { LessonHint } from '../shared/LessonHint'
 import { styled } from 'styled-components'
-import { ChoiceCard } from '@langyspace/ui'
-import { SceneExplorer } from '@langyspace/ui'
-import { LearningDialogue } from '@langyspace/ui'
-import { theme } from '@langyspace/ui'
-import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  ChoiceCard,
+  SceneExplorer,
+  LearningDialogue,
+  theme,
+} from '@langyspace/ui'
+import { materialRecipe as recipe } from '@langyspace/ui/materials'
 
 export const Stack = styled.div`
   display: flex;

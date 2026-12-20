@@ -1,4 +1,4 @@
-import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
+import { reportMaterialError } from '@langyspace/ui/materials'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import provenance from './audio-provenance.json'
 import {

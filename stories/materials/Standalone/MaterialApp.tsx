@@ -7,7 +7,7 @@ import { MaterialStudentSelectionProvider } from '../shared/MaterialStudentSelec
 import { MaterialTeacherProvider } from '../shared/MaterialTeacherContext'
 import { NotesHostProvider } from '../shared/NotesHostContext'
 import { MaterialTheme } from '../shared/MaterialTheme'
-import { MaterialOpening } from '../../../packages/material-opening/index.mjs'
+import { MaterialOpening } from '@langyspace/material-opening'
 import { Suspense, useEffect } from 'react'
 import { MaterialView } from './MaterialViews'
 import type { MaterialViewProps, MaterialReadyProps } from './MaterialApp.types'

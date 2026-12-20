@@ -1,17 +1,17 @@
-import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
+import { materialInputAttributes } from '@langyspace/ui/materials'
 import { useState } from 'react'
 import { ThemeProvider } from 'styled-components'
-import { theme } from '@langyspace/ui'
-import { TaskBoard } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
+import { theme, TaskBoard, ExercisePanel } from '@langyspace/ui'
 import type { ExercisePanelProps } from '@langyspace/ui'
-import { KeyValueList } from '@langyspace/ui'
-import { StatusChip } from '@langyspace/ui'
-import { Button } from '@langyspace/ui'
-import { SegmentedControl } from '@langyspace/ui'
-import { TextInput } from '@langyspace/ui'
-import { FieldRoot } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  KeyValueList,
+  StatusChip,
+  Button,
+  SegmentedControl,
+  TextInput,
+  FieldRoot,
+} from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 
 import { useMaterialLearner } from '../shared/MaterialLearnerContext'
 import priyaPortrait from '../Practice/assets/characters/priya-nair.webp'

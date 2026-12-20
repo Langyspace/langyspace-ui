@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { ImageSortBoard } from '@langyspace/ui'
-import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  VocabularyControls,
+  MaterialLayout as Common,
+} from '@langyspace/ui/materials'
 import { content, likeItems } from './TrialA1.data'
 
 export function LikesBoardSection() {

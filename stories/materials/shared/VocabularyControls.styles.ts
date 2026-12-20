@@ -1,1 +1,1 @@
-export { Controls } from '../../../src/components/Exercise/VocabularyControls.styles'
+export { VocabularyControlGroup as Controls } from '@langyspace/ui/materials'

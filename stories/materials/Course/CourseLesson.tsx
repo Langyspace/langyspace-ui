@@ -7,7 +7,7 @@ import type {
 import { CourseActivity } from './CourseActivity'
 import type { CourseLessonProps, PreparedCourseData } from './Course.types'
 import { characterPortrait } from '../shared/characterPortraits'
-import { MaterialOpening } from '../../../packages/material-opening/index.mjs'
+import { MaterialOpening } from '@langyspace/material-opening'
 
 function PreparedLesson({
   prepared,

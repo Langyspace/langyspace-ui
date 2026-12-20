@@ -1,7 +1,6 @@
 import { voiceMessageTranscriptLabels } from '../shared/voiceMessageLabels'
 import { ThemeProvider } from 'styled-components'
-import { VoiceMessageExercise } from '@langyspace/ui'
-import { QuestionList } from '@langyspace/ui'
+import { VoiceMessageExercise, QuestionList } from '@langyspace/ui'
 import { portraits } from './practice'
 import { lessonVoiceMessageTheme } from '../shared/deviceTheme'
 import { recordings } from './recordings'

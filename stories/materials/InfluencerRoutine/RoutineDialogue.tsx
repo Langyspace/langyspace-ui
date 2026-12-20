@@ -1,7 +1,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { SlidePage } from '@langyspace/ui'
-import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  useRecordedAudio,
+  MaterialLayout as Common,
+} from '@langyspace/ui/materials'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
 import { characterPortrait } from '../shared/characterPortraits'
 import { PromptExercise } from '../shared/LessonExercises'

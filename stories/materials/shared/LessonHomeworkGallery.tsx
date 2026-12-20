@@ -2,16 +2,17 @@ import { isStudentMaterialView } from './materialAudience'
 import { returnToMaterialCatalog } from './materialCatalogNavigation'
 import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import { Fragment } from 'react'
-import { DeviceGallery } from '@langyspace/ui'
-import { MobileFrame } from '@langyspace/ui'
-import { FlashcardSessionPreview } from '../../../src/components/Flashcard/FlashcardSessionPreview.styles'
-import { ShadowingSession } from '@langyspace/ui'
-import { ShadowingWord } from '@langyspace/ui'
-import { QuizSession } from '@langyspace/ui'
-import { PracticeResultPanel } from '@langyspace/ui'
-import { Button } from '@langyspace/ui'
-import { QuizBlank } from '@langyspace/ui'
-import { IconButton } from '@langyspace/ui'
+import { DeviceGallery, MobileFrame } from '@langyspace/ui'
+import { FlashcardSessionPreview } from '@langyspace/ui/materials'
+import {
+  ShadowingSession,
+  ShadowingWord,
+  QuizSession,
+  PracticeResultPanel,
+  Button,
+  QuizBlank,
+  IconButton,
+} from '@langyspace/ui'
 import { HomeworkCopyAction } from './HomeworkCopyAction'
 import { homeworkMessage } from './homeworkMessage'
 import { HomeworkVoiceNote } from './HomeworkVoiceNote'
@@ -19,7 +20,7 @@ import { usePracticePlayback } from './usePracticePlayback'
 import { useMaterialPracticeOrigin } from './MaterialPracticeContext'
 import type { PreparedPractice } from '../Practice/Practice.types'
 import { resolvePracticeImage } from '../Practice/resolvePracticeImage'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import * as S from './LessonHomeworkGallery.styles'
 
 const gapText = (text: string) =>

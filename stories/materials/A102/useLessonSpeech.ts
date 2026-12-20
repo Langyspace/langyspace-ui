@@ -1,4 +1,4 @@
-import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
+import { useRecordedAudio } from '@langyspace/ui/materials'
 import { prepareMaterialRecordings } from '../shared/prepareMaterialRecordings'
 import provenance from './audio-provenance.json'
 const assets = import.meta.glob('./assets/audio/*.mp3', {

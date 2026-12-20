@@ -316,7 +316,7 @@ try {
   if (
     installedPackageJson.sideEffects !== false ||
     JSON.stringify(Object.keys(installedPackageJson.exports).sort()) !==
-      JSON.stringify(['.', './audit', './eslint', './form']) ||
+      JSON.stringify(['.', './audit', './eslint', './form', './materials']) ||
     installedPackageJson.bin?.['langyspace-ui-audit'] !== './audit/cli.mjs' ||
     installedPackageJson.peerDependencies?.react !== '>=19 <20' ||
     installedPackageJson.peerDependencies?.['react-dom'] !== '>=19 <20' ||
@@ -328,6 +328,21 @@ try {
     throw new Error('installed_package_contract_mismatch')
   }
 
+  run(
+    'node',
+    [
+      '--input-type=module',
+      '--eval',
+      `
+      import assert from 'node:assert/strict'
+      import { MaterialLayout, MeetingLayout, useRecordedAudio, materialProfile } from '@langyspace/ui/materials'
+      assert.ok(MaterialLayout.Stack && MeetingLayout.Meet)
+      assert.equal(typeof useRecordedAudio, 'function')
+      assert.ok(materialProfile.startsWith('data:image/png'))
+    `,
+    ],
+    consumerDirectory,
+  )
   run(
     'node',
     ['--input-type=module', '--eval', "await import('@langyspace/ui/form')"],

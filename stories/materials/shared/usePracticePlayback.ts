@@ -1,6 +1,6 @@
-import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
+import { reportMaterialError } from '@langyspace/ui/materials'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 import { playPreparedAudio, resetPreparedAudio } from './usePreparedAudio'
 
 /** Preview transport only: exact prepared clips, no learner progress or fallback speech. */

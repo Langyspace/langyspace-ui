@@ -3,12 +3,14 @@ import { PromptExercise } from '../shared/LessonExercises'
 import { StatementReview } from '../shared/StatementReview'
 import { useVocabularyAudio } from '../shared/useVocabularyAudio'
 import { vocabularyRecordings } from './C101.vocabularyAudio'
-import { ExercisePanel } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import { MinimalPairExercise } from '@langyspace/ui'
-import { GrammarTable } from '@langyspace/ui'
+import {
+  ExercisePanel,
+  QuizOption,
+  MinimalPairExercise,
+  GrammarTable,
+} from '@langyspace/ui'
 import { CharacterDialogue as LearningDialogue } from '../shared/CharacterPortraits.styles'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { toggleId } from '../shared/lessonState'
 import { ana, kim } from '../shared/characterPortraits'
 import content from './C101.content.json'

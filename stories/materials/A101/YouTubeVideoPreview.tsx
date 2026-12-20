@@ -1,6 +1,8 @@
 import type { ReactNode } from 'react'
-import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
-import langyProfile from '../../../src/assets/brand/profile.png'
+import {
+  SimulationIcon,
+  materialProfile as langyProfile,
+} from '@langyspace/ui/materials'
 import videoPoster from '../DevFirstDay/assets/cover95.png'
 import { handheldPhone } from './handheldPhone'
 import * as S from './YouTubeVideoPreview.styles'

@@ -1,7 +1,6 @@
 import { styled } from 'styled-components'
-import { SlideDeck } from '@langyspace/ui'
-import { theme } from '@langyspace/ui'
-import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { SlideDeck, theme } from '@langyspace/ui'
+import { materialRecipe as recipe } from '@langyspace/ui/materials'
 
 export const Stage = styled.div`
   height: 100dvh;

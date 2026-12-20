@@ -2,15 +2,17 @@ import { LessonPracticePlan } from '../shared/LessonBookends'
 import { MeetingExample } from '../shared/MeetingExample'
 import { VocabularyControls } from '../shared/VocabularyControls'
 import { useState } from 'react'
-import { IconButton } from '@langyspace/ui'
-import { VocabularyGrid } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import { GrammarTable } from '@langyspace/ui'
-import { SceneExplorer } from '@langyspace/ui'
+import {
+  IconButton,
+  VocabularyGrid,
+  ExercisePanel,
+  QuizOption,
+  GrammarTable,
+  SceneExplorer,
+} from '@langyspace/ui'
 import { CharacterDialogue } from '../shared/CharacterPortraits.styles'
 import { PromptExercise } from '../shared/LessonExercises'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import {
   content,
   vocabulary,

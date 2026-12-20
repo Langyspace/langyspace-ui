@@ -1,7 +1,6 @@
 import { styled } from 'styled-components'
-import { Button } from '@langyspace/ui'
-import { theme } from '@langyspace/ui'
-import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
+import { Button, theme } from '@langyspace/ui'
+import { resolveSlideTheme } from '@langyspace/ui/materials'
 
 export const Artwork = styled.img`
   display: block;

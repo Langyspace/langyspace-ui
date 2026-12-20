@@ -1,10 +1,10 @@
 import { QuestionList } from '@langyspace/ui'
 import {
-  Number,
+  PromptNumber as Number,
   Prompt,
   PromptQuestion,
-} from '../../../src/components/Exercise/PromptList.styles'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+  MaterialLayout as Common,
+} from '@langyspace/ui/materials'
 import { SlidePage } from '@langyspace/ui'
 import type { SlideDeckPage } from '@langyspace/ui'
 import { YouTubeVideoPreview } from '../A101/YouTubeVideoPreview'

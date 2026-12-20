@@ -1,5 +1,7 @@
-import type { LearningDialogueLine } from '@langyspace/ui'
-import type { RolePlayExerciseProps } from '@langyspace/ui'
+import type {
+  LearningDialogueLine,
+  RolePlayExerciseProps,
+} from '@langyspace/ui'
 
 export interface GuidedScenarioCase {
   id: string

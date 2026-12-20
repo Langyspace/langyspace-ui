@@ -1,4 +1,4 @@
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 
 /** Normalize provenance locations at the product boundary; matching still requires exact ID/text. */
 export function prepareMaterialRecordings(

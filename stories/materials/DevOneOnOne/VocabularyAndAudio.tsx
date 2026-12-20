@@ -1,10 +1,12 @@
 import { useState } from 'react'
 import styled, { ThemeProvider } from 'styled-components'
-import { SlidePage } from '@langyspace/ui'
-import { QuestionList } from '@langyspace/ui'
-import { VocabularyGrid } from '@langyspace/ui'
-import { VoiceMessageExercise } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  SlidePage,
+  QuestionList,
+  VocabularyGrid,
+  VoiceMessageExercise,
+} from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
 import { characterPortrait } from '../shared/characterPortraits'
 import { usePracticePlayback } from '../shared/usePracticePlayback'

@@ -1,4 +1,4 @@
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 import requests from './audio-request.json'
 
 const files = import.meta.glob<string>('./assets/audio/*.mp3', {

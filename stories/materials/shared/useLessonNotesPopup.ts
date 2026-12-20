@@ -1,4 +1,4 @@
-import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
+import { reportMaterialError } from '@langyspace/ui/materials'
 import { isStudentMaterialView } from './materialAudience'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { useNotesCapability } from './NotesHostContext'

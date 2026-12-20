@@ -1,7 +1,6 @@
 import { styled } from 'styled-components'
-import { theme } from '@langyspace/ui'
-import { Button } from '@langyspace/ui'
-import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { theme, Button } from '@langyspace/ui'
+import { materialRecipe as recipe } from '@langyspace/ui/materials'
 
 export const CalendarScroll = styled.div`
   max-width: 100%;

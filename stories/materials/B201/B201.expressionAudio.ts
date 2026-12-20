@@ -1,4 +1,4 @@
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 import provenance from './expression-audio-provenance.json'
 const assets = import.meta.glob('./assets/expressions/*.mp3', {
   eager: true,

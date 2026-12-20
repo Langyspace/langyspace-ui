@@ -1,9 +1,9 @@
-import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
-import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
+import {
+  reportMaterialError,
+  materialInputAttributes,
+} from '@langyspace/ui/materials'
 import { useEffect, useRef, useState } from 'react'
-import { Button } from '@langyspace/ui'
-import { Dialog } from '@langyspace/ui'
-import { TextareaInput } from '@langyspace/ui'
+import { Button, Dialog, TextareaInput } from '@langyspace/ui'
 import type { HomeworkCopyActionProps } from './HomeworkCopyAction.types'
 import * as S from './LessonHomeworkGallery.styles'
 

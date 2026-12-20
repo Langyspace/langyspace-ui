@@ -1,11 +1,13 @@
 import { PromptExercise } from '../shared/LessonExercises'
 import { VocabularyControls } from '../shared/VocabularyControls'
 import { useState } from 'react'
-import { Button } from '@langyspace/ui'
-import { VocabularyGrid } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import { MinimalPairExercise } from '@langyspace/ui'
+import {
+  Button,
+  VocabularyGrid,
+  ExercisePanel,
+  QuizOption,
+  MinimalPairExercise,
+} from '@langyspace/ui'
 import { content, image, vocabulary } from './Frontend.data'
 import type { AudioProps, IndexedAudioProps } from './Frontend.types'
 import * as S from './Frontend.styles'

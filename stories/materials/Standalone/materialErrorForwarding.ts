@@ -1,4 +1,4 @@
-import { setMaterialErrorReporter } from '../../../src/internal/materialErrorReporting'
+import { setMaterialErrorReporter } from '@langyspace/ui/materials'
 import { isStudentMaterialView } from '../shared/materialAudience'
 
 export function startMaterialErrorForwarding(

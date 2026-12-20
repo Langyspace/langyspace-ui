@@ -16,7 +16,11 @@ export default defineConfig({
     minify: 'terser',
     terserOptions: { ecma: 2020, compress: { passes: 3 } },
     lib: {
-      entry: { form: 'src/form.ts', index: 'src/index.ts' },
+      entry: {
+        form: 'src/form.ts',
+        index: 'src/index.ts',
+        materials: 'src/materials.ts',
+      },
       fileName: (_format, entryName) => `${entryName}.js`,
       formats: ['es'],
     },

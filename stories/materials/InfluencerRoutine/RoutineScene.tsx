@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { SceneExplorer } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { useSceneAudio } from '../shared/useSceneAudio'
 import { routineRecordings } from './InfluencerRoutine.recordings'
 import type { RoutineSceneProps } from './InfluencerRoutine.types'

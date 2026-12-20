@@ -1,6 +1,5 @@
-import { KeyValueList } from '@langyspace/ui'
-import { RolePlayExercise } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { KeyValueList, RolePlayExercise } from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { MaterialQuestions } from '../shared/MaterialQuestions'
 export function FeedbackActivity() {
   return (

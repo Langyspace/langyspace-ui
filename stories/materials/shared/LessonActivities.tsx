@@ -1,11 +1,13 @@
-import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
-import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
+import {
+  reportMaterialError,
+  materialInputAttributes,
+} from '@langyspace/ui/materials'
 import { bindStudentDestinations } from './studentDestinations'
 import { GrammarTable } from '@langyspace/ui'
 import { PromptExercise } from './LessonExercises'
 import { useState } from 'react'
 import { Button } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { useMaterialSpeech } from './useMaterialSpeech'
 import * as Styled from './LessonActivities.styles'
 import type {

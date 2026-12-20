@@ -1,6 +1,5 @@
 import { styled } from 'styled-components'
-import { MobileFrame } from '@langyspace/ui'
-import { theme } from '@langyspace/ui'
+import { MobileFrame, theme } from '@langyspace/ui'
 
 const palette = theme.colors.palette
 

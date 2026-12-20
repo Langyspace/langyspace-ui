@@ -1,6 +1,6 @@
 import { styled } from 'styled-components'
 import { theme } from '@langyspace/ui'
-import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
+import { resolveSlideTheme } from '@langyspace/ui/materials'
 
 export const Questions = styled.div`
   display: grid;

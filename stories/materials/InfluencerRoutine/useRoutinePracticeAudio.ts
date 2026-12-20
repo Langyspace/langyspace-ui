@@ -1,6 +1,6 @@
-import { reportMaterialError } from '../../../src/internal/materialErrorReporting'
+import { reportMaterialError } from '@langyspace/ui/materials'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { playPreparedAudio } from '../../../src/internal/playPreparedAudio'
+import { playPreparedAudio } from '@langyspace/ui/materials'
 import { routineRecordings } from './InfluencerRoutine.recordings'
 
 /** One native player across both previews: leaving/changing activity always cancels the previous clip. */

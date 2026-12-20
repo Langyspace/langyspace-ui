@@ -1,4 +1,4 @@
-import { materialEntrypoints } from './material-entrypoints.mjs'
+import { materialEntrypoints, lessonImports } from './material-entrypoints.mjs'
 import { build } from 'vite'
 import { materialOpeningBootstrap } from './material-opening-bootstrap.mjs'
 import { projectStudentMaterials } from './project-student-materials.mjs'
@@ -66,6 +66,7 @@ await build({
   base: './',
   publicDir: false,
   plugins: [
+    lessonImports(),
     ...(reuseDirectory
       ? [
           {

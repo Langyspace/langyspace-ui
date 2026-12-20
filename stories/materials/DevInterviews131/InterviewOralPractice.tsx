@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
+import { VocabularyControls } from '@langyspace/ui/materials'
 import { MaterialLearningDialogue } from '../shared/MaterialLearningDialogue'
 import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
 import practice from './DevInterviews131.practice.json'

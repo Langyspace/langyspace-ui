@@ -1,7 +1,7 @@
 import { useState } from 'react'
-import { CalendarDay } from '../../../src/components/Calendar/CalendarElements'
+import { CalendarDay } from '@langyspace/ui/materials'
 import { RolePlayExercise } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { MaterialQuestions } from '../shared/MaterialQuestions'
 
 const days = ['Tue', 'Thu'] as const

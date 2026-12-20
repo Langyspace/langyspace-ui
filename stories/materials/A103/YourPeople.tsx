@@ -1,8 +1,7 @@
-import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
+import { materialInputAttributes } from '@langyspace/ui/materials'
 import { useState } from 'react'
-import { Button } from '@langyspace/ui'
-import { TextInput } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { Button, TextInput } from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import * as Styled from './A103.styles'
 
 const labels = ['Nome', 'Quem é', 'Profissão ou de onde é']

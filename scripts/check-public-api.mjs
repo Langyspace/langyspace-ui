@@ -33,6 +33,13 @@ async function collectExports(path) {
 
   for (const statement of sourceFile.statements) {
     if (!ts.isExportDeclaration(statement)) continue
+    if (
+      statement.exportClause &&
+      ts.isNamespaceExport(statement.exportClause)
+    ) {
+      exportsByKind.values.push(statement.exportClause.name.text)
+      continue
+    }
     if (!statement.exportClause || !ts.isNamedExports(statement.exportClause))
       continue
 
@@ -52,6 +59,7 @@ async function collectExports(path) {
 const exportsByKind = await collectExports('src/index.ts')
 const formExports = await collectExports('src/form.ts')
 
+const materialExports = await collectExports('src/materials.ts')
 const declarationFiles = (
   await collectDeclarations(resolve(root, 'dist'))
 ).sort()
@@ -72,7 +80,8 @@ const report = `${JSON.stringify(
     declarations,
     entrypoint: exportsByKind,
     formEntrypoint: formExports,
-    schemaVersion: 2,
+    materialsEntrypoint: materialExports,
+    schemaVersion: 3,
   },
   null,
   2,

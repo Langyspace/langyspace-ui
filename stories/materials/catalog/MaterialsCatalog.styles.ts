@@ -1,8 +1,6 @@
 import { styled } from 'styled-components'
-import { theme } from '@langyspace/ui'
-import { CardLink } from '@langyspace/ui'
-import { Card } from '@langyspace/ui'
-import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { theme, CardLink, Card } from '@langyspace/ui'
+import { materialRecipe as recipe } from '@langyspace/ui/materials'
 
 export const Page = styled.main`
   min-height: 100dvh;

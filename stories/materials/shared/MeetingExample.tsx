@@ -1,4 +1,4 @@
-import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
+import { SimulationIcon } from '@langyspace/ui/materials'
 import { CharacterAvatar } from './CharacterPortraits.styles'
 import * as S from './MeetingExample.styles'
 import type { MeetingExampleProps } from './MeetingExample.types'

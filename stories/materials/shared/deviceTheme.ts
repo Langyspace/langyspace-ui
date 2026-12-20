@@ -1,6 +1,6 @@
 import type { DefaultTheme } from 'styled-components'
 import { theme } from '@langyspace/ui'
-import { resolveTheme } from '../../../src/foundations/theme/resolveTheme'
+import { resolveTheme } from '@langyspace/ui/materials'
 export const withVoiceMessageLayout =
   (layout: {
     contentWidth: string

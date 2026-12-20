@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Button } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import * as Styled from './A104.styles'
 
 const days = ['seg', 'ter', 'qua', 'qui', 'sex', 'sáb', 'dom']

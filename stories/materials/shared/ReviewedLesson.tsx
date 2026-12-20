@@ -9,28 +9,26 @@ import { LessonHomeworkClosing } from './LessonHomeworkClosing'
 import { hasLessonHomework } from './LessonHomeworkGallery'
 import { getExposureMission } from './exposureMissions'
 import { LessonPracticePlan } from './LessonBookends'
-import { KeyValueList } from '@langyspace/ui'
-import { RevealCard } from '@langyspace/ui'
-import {
-  CalendarDay,
-  CalendarMonthGrid,
-} from '../../../src/components/Calendar/CalendarElements'
+import { KeyValueList, RevealCard } from '@langyspace/ui'
+import { CalendarDay, CalendarMonthGrid } from '@langyspace/ui/materials'
 import type { RevealGuidanceLevel } from '@langyspace/ui'
 import { useState } from 'react'
 import { ThemeProvider } from 'styled-components'
-import { ExercisePanel } from '@langyspace/ui'
-import { PictureStrip } from '@langyspace/ui'
-import { VocabularyGrid } from '@langyspace/ui'
+import { ExercisePanel, PictureStrip, VocabularyGrid } from '@langyspace/ui'
 import { MaterialVideoPage } from './MaterialVideoPage'
 import { MaterialLearningDialogue as LearningDialogue } from './MaterialLearningDialogue'
-import { SceneExplorer } from '@langyspace/ui'
-import { Avatar } from '@langyspace/ui'
-import { GrammarTable } from '@langyspace/ui'
-import { RolePlayExercise } from '@langyspace/ui'
-import { VoiceMessageExercise } from '@langyspace/ui'
-import { SlidePage } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { useRecordedAudio } from '../../../src/internal/useRecordedAudio'
+import {
+  SceneExplorer,
+  Avatar,
+  GrammarTable,
+  RolePlayExercise,
+  VoiceMessageExercise,
+  SlidePage,
+} from '@langyspace/ui'
+import {
+  MaterialLayout as Common,
+  useRecordedAudio,
+} from '@langyspace/ui/materials'
 import { MaterialSlideDeck } from './MaterialSlideDeck'
 import { ChoiceExercise, PromptExercise } from './LessonExercises'
 import { MaterialQuestions } from './MaterialQuestions'

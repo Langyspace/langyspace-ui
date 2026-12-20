@@ -1,10 +1,7 @@
 import { useState } from 'react'
 import { ThemeProvider } from 'styled-components'
-import { Button } from '@langyspace/ui'
-import { Dialog } from '@langyspace/ui'
-import { KeyValueList } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { Button, Dialog, KeyValueList, ExercisePanel } from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { theme } from '@langyspace/ui'
 import source from './DevInterviews131.content.json'
 

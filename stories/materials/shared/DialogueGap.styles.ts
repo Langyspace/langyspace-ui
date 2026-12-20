@@ -1,4 +1,1 @@
-export {
-  DialogueGap,
-  DialogueGapAnswer,
-} from '../../../src/components/Exercise/LearningDialogueGap.styles'
+export { DialogueGap, DialogueGapAnswer } from '@langyspace/ui/materials'

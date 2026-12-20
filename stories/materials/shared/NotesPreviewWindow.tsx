@@ -2,9 +2,11 @@ import { useState } from 'react'
 import { flushSync } from 'react-dom'
 import { createRoot } from 'react-dom/client'
 import { StyleSheetManager, ThemeProvider } from 'styled-components'
-import { SlideNotesWindow } from '@langyspace/ui'
-import { materialDarkTheme } from '@langyspace/ui'
-import { GlobalStyles } from '@langyspace/ui'
+import {
+  SlideNotesWindow,
+  materialDarkTheme,
+  GlobalStyles,
+} from '@langyspace/ui'
 import { FontStyles } from '../Standalone/Standalone.styles'
 import type { NotesProps } from './Lesson.types'
 

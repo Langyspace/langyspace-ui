@@ -1,8 +1,7 @@
 import content from './A201.content.json'
 import sceneManifest from './image-scenes.json'
 import { ana, kim, leo, raj } from '../shared/characterPortraits'
-import type { VocabularyItem } from '@langyspace/ui'
-import type { SceneHotspot } from '@langyspace/ui'
+import type { VocabularyItem, SceneHotspot } from '@langyspace/ui'
 
 export { content }
 export const order = [

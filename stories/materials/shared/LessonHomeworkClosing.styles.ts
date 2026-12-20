@@ -1,6 +1,5 @@
 import { styled } from 'styled-components'
-import { PromptList } from '../../../src/components/Exercise/PromptList.styles'
-import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
+import { PromptList, resolveSlideTheme } from '@langyspace/ui/materials'
 
 export const ExposureSteps = styled(PromptList)`
   color: ${(p) => resolveSlideTheme(p).foreground};

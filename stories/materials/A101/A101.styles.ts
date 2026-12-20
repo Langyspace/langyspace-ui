@@ -1,20 +1,17 @@
 import { styled } from 'styled-components'
 import {
-  recipe,
-  Number as MaterialNumber,
-} from '../../../src/components/InteractiveMaterial/Material.shared.styles'
-import { theme } from '@langyspace/ui'
-import { Button } from '@langyspace/ui'
-import { ChoiceCard } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
-import { Split as ExerciseSplit } from '../../../src/components/Exercise/ExercisePanel.styles'
+  materialRecipe as recipe,
+  MaterialNumber,
+} from '@langyspace/ui/materials'
+import { theme, Button, ChoiceCard, ExercisePanel } from '@langyspace/ui'
+import { ExerciseSplit } from '@langyspace/ui/materials'
 import { VocabularyGrid } from '@langyspace/ui'
 import {
   regularVocabularyMaxWidth,
   WordCaption,
-} from '../../../src/components/Exercise/VocabularyGrid.styles'
+} from '@langyspace/ui/materials'
 import { SlidePage } from '@langyspace/ui'
-import { Content as SlideContent } from '../../../src/components/Slide/SlidePage.styles'
+import { SlideContent } from '@langyspace/ui/materials'
 export { WarmupPage } from '../shared/WarmupPage.styles'
 export const Stage = styled.div`
   height: 100dvh;

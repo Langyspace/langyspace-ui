@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { materialCatalogLinkRel } from '../shared/materialCatalogNavigation'
-import { Button } from '@langyspace/ui'
-import { SearchInput } from '@langyspace/ui'
+import { Button, SearchInput } from '@langyspace/ui'
 import * as Styled from './MaterialsCatalog.styles'
 import type { MaterialsCatalogProps } from './MaterialsCatalog.types'
 

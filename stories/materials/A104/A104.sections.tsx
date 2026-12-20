@@ -1,7 +1,6 @@
 import { useState } from 'react'
-import { Button } from '@langyspace/ui'
-import { RolePlayExercise } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { Button, RolePlayExercise } from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import {
   ChoiceExercise,
   DialogueExercise,

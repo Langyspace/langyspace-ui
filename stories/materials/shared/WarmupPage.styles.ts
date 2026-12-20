@@ -1,6 +1,6 @@
 import { styled } from 'styled-components'
 import { SlidePage } from '@langyspace/ui'
-import { Header } from '../../../src/components/Slide/SlidePage.styles'
+import { SlideHeader as Header } from '@langyspace/ui/materials'
 import { theme } from '@langyspace/ui'
 
 /** Keep the introduction and warm-up media/options on the same centered column. */

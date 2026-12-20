@@ -1,14 +1,15 @@
-import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
+import { materialInputAttributes } from '@langyspace/ui/materials'
 import { voiceMessageTranscriptLabels } from '../shared/voiceMessageLabels'
 import { ana, kim, leo } from '../shared/characterPortraits'
 import { useRef, useState } from 'react'
 import { ThemeProvider } from 'styled-components'
-import { Button } from '@langyspace/ui'
-import { TextInput } from '@langyspace/ui'
+import { Button, TextInput } from '@langyspace/ui'
 import { MaterialLearningDialogue as LearningDialogue } from '../shared/MaterialLearningDialogue'
-import { VoiceMessageExercise } from '@langyspace/ui'
-import { InterviewSimulation } from '@langyspace/ui'
-import { RolePlayExercise } from '@langyspace/ui'
+import {
+  VoiceMessageExercise,
+  InterviewSimulation,
+  RolePlayExercise,
+} from '@langyspace/ui'
 import { withVoiceMessageLayout } from '../shared/deviceTheme'
 import {
   content,

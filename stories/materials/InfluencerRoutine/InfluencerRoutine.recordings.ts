@@ -1,5 +1,5 @@
 import manifest from './audio-provenance.json'
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 
 const files = import.meta.glob('./assets/audio/*.mp3', {
   eager: true,

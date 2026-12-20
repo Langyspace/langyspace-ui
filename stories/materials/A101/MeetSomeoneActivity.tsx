@@ -1,8 +1,6 @@
 import { useState } from 'react'
-import { Avatar } from '@langyspace/ui'
-import { KeyValueList } from '@langyspace/ui'
-import { RolePlayExercise } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { Avatar, KeyValueList, RolePlayExercise } from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { MaterialQuestions } from '../shared/MaterialQuestions'
 import { ana, kim } from '../shared/characterPortraits'
 

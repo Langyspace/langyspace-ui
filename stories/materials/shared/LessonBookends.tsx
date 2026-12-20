@@ -1,12 +1,16 @@
 import courseGoals from '../Course/course-goals81.json'
 import type { ReactNode } from 'react'
-import { SlidePage } from '@langyspace/ui'
-import { MobileFrame } from '@langyspace/ui'
-import { MessagePhoneFrame } from '@langyspace/ui'
-import { MessageBubble } from '@langyspace/ui'
-import { Avatar } from '@langyspace/ui'
-import langyProfile from '../../../src/assets/brand/profile.png'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  SlidePage,
+  MobileFrame,
+  MessagePhoneFrame,
+  MessageBubble,
+  Avatar,
+} from '@langyspace/ui'
+import {
+  materialProfile as langyProfile,
+  MaterialLayout as Common,
+} from '@langyspace/ui/materials'
 import catalog from '../Standalone/catalog.json'
 import type { LessonOpeningProps } from './LessonBookends.types'
 

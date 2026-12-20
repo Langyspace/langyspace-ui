@@ -1,10 +1,8 @@
 import { ThemeProvider } from 'styled-components'
-import { Avatar } from '@langyspace/ui'
-import { MessagePhoneFrame } from '@langyspace/ui'
-import { MessageBubble } from '@langyspace/ui'
+import { Avatar, MessagePhoneFrame, MessageBubble } from '@langyspace/ui'
 import { useMaterialTeacher } from './MaterialTeacherContext'
 import { withVoiceMessageLayout } from './deviceTheme'
-import { applicationPhone } from '../../../src/foundations/layout/applicationPhone'
+import { applicationPhone } from '@langyspace/ui/materials'
 import type { HomeworkVoiceNoteProps } from './HomeworkVoiceNote.types'
 import * as S from './HomeworkVoiceNote.styles'
 const messageTheme = withVoiceMessageLayout({

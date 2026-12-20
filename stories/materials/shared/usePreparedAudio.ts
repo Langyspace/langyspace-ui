@@ -1,9 +1,3 @@
-export {
-  resetPreparedAudio,
-  usePreparedAudio,
-} from '../../../src/internal/usePreparedAudio'
+export { resetPreparedAudio, usePreparedAudio } from '@langyspace/ui/materials'
 
-export {
-  pausePreparedAudio,
-  playPreparedAudio,
-} from '../../../src/internal/playPreparedAudio'
+export { pausePreparedAudio, playPreparedAudio } from '@langyspace/ui/materials'

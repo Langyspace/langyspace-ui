@@ -1,14 +1,13 @@
 import { characterPortrait } from './characterPortraits'
 import { VocabularyControls } from './VocabularyControls'
 import { useState } from 'react'
-import { VocabularyGrid } from '@langyspace/ui'
-import { QuestionList } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
+import { VocabularyGrid, QuestionList, ExercisePanel } from '@langyspace/ui'
 import { MaterialLearningDialogue as LearningDialogue } from './MaterialLearningDialogue'
-import { GapFillExercise } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import { PictureImage } from '../../../src/internal/PictureImage'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { GapFillExercise, QuizOption } from '@langyspace/ui'
+import {
+  PictureImage,
+  MaterialLayout as Common,
+} from '@langyspace/ui/materials'
 import * as Styled from './LessonExercises.styles'
 import { useMaterialSpeech } from './useMaterialSpeech'
 import type {

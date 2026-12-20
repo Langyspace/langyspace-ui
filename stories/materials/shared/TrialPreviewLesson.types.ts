@@ -1,7 +1,7 @@
 import type { SlideDeckPage } from '@langyspace/ui'
 import type { ReactNode } from 'react'
 import type { SlidePageProps } from '@langyspace/ui'
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 import type { TrialIntroductionCopy } from './TrialIntroduction.types'
 import type { MaterialVideoPageContent } from './MaterialVideoPage.types'
 export interface TrialPreviewDialogue {

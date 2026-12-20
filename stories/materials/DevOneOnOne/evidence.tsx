@@ -1,6 +1,5 @@
 import styled from 'styled-components'
-import { ExercisePanel } from '@langyspace/ui'
-import { SegmentedControl } from '@langyspace/ui'
+import { ExercisePanel, SegmentedControl } from '@langyspace/ui'
 import { DevStudyOralPractice } from '../DevStudy131/DevStudy131Exercises'
 import { SlidePage } from '@langyspace/ui'
 import { useState } from 'react'

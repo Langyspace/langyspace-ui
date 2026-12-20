@@ -1,4 +1,4 @@
-import { materialInputAttributes } from '../../../src/internal/materialInputAttributes'
+import { materialInputAttributes } from '@langyspace/ui/materials'
 import { LessonHint } from '../shared/LessonHint'
 import { LessonPracticePlan } from '../shared/LessonBookends'
 import { useMaterialTeacher } from '../shared/MaterialTeacherContext'
@@ -6,15 +6,17 @@ import { useEffect, useRef, useState } from 'react'
 import { ThemeProvider } from 'styled-components'
 import { VocabularyGrid } from '@langyspace/ui'
 import { MaterialLearningDialogue as LearningDialogue } from '../shared/MaterialLearningDialogue'
-import { GrammarTable } from '@langyspace/ui'
-import { CallSimulation } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
-import { FluencyTimer } from '@langyspace/ui'
-import { KeyValueList } from '@langyspace/ui'
-import { FieldRoot } from '@langyspace/ui'
-import { TextInput } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  GrammarTable,
+  CallSimulation,
+  ExercisePanel,
+  FluencyTimer,
+  KeyValueList,
+  FieldRoot,
+  TextInput,
+  QuizOption,
+} from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import { withVoiceMessageLayout } from '../shared/deviceTheme'
 import {
   numbers,

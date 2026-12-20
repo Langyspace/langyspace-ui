@@ -1,7 +1,6 @@
 import { styled } from 'styled-components'
 import { theme } from '@langyspace/ui'
-import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
-import { slidePairedTracks } from '../../../src/foundations/layout/slideColumns'
+import { resolveSlideTheme, slidePairedTracks } from '@langyspace/ui/materials'
 export const Stage = styled.div`
   position: relative;
   height: 100dvh;

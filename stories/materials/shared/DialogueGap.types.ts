@@ -1,1 +1,1 @@
-export type { DialogueGapStyleProps } from '../../../src/components/Exercise/LearningDialogue.types'
+export type { DialogueGapStyleProps } from '@langyspace/ui/materials'

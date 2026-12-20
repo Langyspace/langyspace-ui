@@ -1,14 +1,16 @@
 import type { Meta, StoryObj } from '@storybook/react-vite'
-import { Button } from '@langyspace/ui'
-import { TextInput } from '@langyspace/ui'
-import { TextareaInput } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import { QuizFeedback } from '@langyspace/ui'
-import { ChoiceCard } from '@langyspace/ui'
-import { MaterialLearningDialogue as LearningDialogue } from './MaterialLearningDialogue'
-import { VoiceMessageDemo } from '../../components/VoiceMessage/VoiceMessageDemo'
-import { MaterialTheme } from './MaterialTheme'
-import * as S from './Lesson.styles'
+import {
+  Button,
+  TextInput,
+  TextareaInput,
+  QuizOption,
+  QuizFeedback,
+  ChoiceCard,
+} from '@langyspace/ui'
+import { MaterialLearningDialogue as LearningDialogue } from '../materials/shared/MaterialLearningDialogue'
+import { VoiceMessageDemo } from '../components/VoiceMessage/VoiceMessageDemo'
+import { MaterialTheme } from '../materials/shared/MaterialTheme'
+import * as S from '../materials/shared/Lesson.styles'
 function ThemePreview() {
   return (
     <MaterialTheme>

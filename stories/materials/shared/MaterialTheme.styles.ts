@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
+import { resolveSlideTheme } from '@langyspace/ui/materials'
 export const MaterialRoot = styled.div<{ $mode: 'dark' | 'light' }>`
   width: 100%;
   min-width: 0;

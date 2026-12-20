@@ -5,7 +5,7 @@ import { GrammarTable } from '@langyspace/ui'
 import { content, ana, kim, toggle, paintingScene } from './B101.data'
 import type { SpeechSectionProps } from './B101.types'
 import { RolePlayExercise } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 export function DialogueSection({
   part,
   speech,

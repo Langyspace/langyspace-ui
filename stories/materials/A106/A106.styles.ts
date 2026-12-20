@@ -1,9 +1,9 @@
 import { styled } from 'styled-components'
 import { theme } from '@langyspace/ui'
 import {
-  recipe,
-  Surface,
-} from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+  materialRecipe as recipe,
+  MaterialSurface as Surface,
+} from '@langyspace/ui/materials'
 
 export const Scene = styled.img`
   width: 100%;

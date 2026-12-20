@@ -1,9 +1,7 @@
 import { useState } from 'react'
-import { RolePlayExercise } from '@langyspace/ui'
-import { KeyValueList } from '@langyspace/ui'
-import { ChoiceCard } from '@langyspace/ui'
+import { RolePlayExercise, KeyValueList, ChoiceCard } from '@langyspace/ui'
 import { CharacterDialogue } from './CharacterPortraits.styles'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import type { GuidedScenarioProps } from './GuidedScenario.types'
 
 /** Lesson data adapter. Scene, facts, choices, bubbles and assistance all remain library components. */

@@ -669,7 +669,12 @@
     "dist/internal/usePreparedAudio.d.ts": "fc563777fef51a2229585040dbc1306624a792a899ea9e52babc8fa04651e25f",
     "dist/internal/useRecordedAudio.d.ts": "c5ab359429b61db100f0cc7432efcc3cdda6f6e1627da984d8b5eff95526ca9b",
     "dist/internal/useRecordedAudio.types.d.ts": "560deae41d74162b2f03467b4543b35857af935ee7314981e7fbc11cd4956713",
-    "dist/internal/youtubeApi.types.d.ts": "4ac04253aafa41fc4c3ed8e655675400d394bfdcaa02d5be55c923cd84d88ad9"
+    "dist/internal/youtubeApi.types.d.ts": "4ac04253aafa41fc4c3ed8e655675400d394bfdcaa02d5be55c923cd84d88ad9",
+    "dist/material-layout.d.ts": "0f1c3b92d500ede6536bf0dd56820fe56a0b8d5adf1e3d844913127cb65e8a91",
+    "dist/material-profile.d.ts": "670c693197a557c509401c1cdcec95aba897f788bb000d7215f11fe0272c24ae",
+    "dist/material-theme.d.ts": "b6a4b885897a026f5bca86809ce03ffdff2d746a3c133ee69f4c6c7fce267853",
+    "dist/materials.d.ts": "a1993259f144aec3f563fc885247fa9be7c10a00cbbff7cb63ab050e0fe642e3",
+    "dist/meeting-layout.d.ts": "466e60f563c1475f842188c7df4441d4ce0e562c2c22b47c33973b62e7a29e6b"
   },
   "entrypoint": {
     "types": [
@@ -1183,5 +1188,64 @@
       "ControlledField"
     ]
   },
-  "schemaVersion": 2
+  "materialsEntrypoint": {
+    "types": [
+      "DialogueGapStyleProps",
+      "PictureImageProps",
+      "PreparedRecording",
+      "RecordedAudioLine",
+      "SlideColumns"
+    ],
+    "values": [
+      "CalendarDay",
+      "CalendarMonthGrid",
+      "ConnectionSignal",
+      "DialogueGap",
+      "DialogueGapAnswer",
+      "ExerciseSplit",
+      "FlashcardSessionPreview",
+      "MaterialLayout",
+      "MaterialNumber",
+      "MaterialStack",
+      "MaterialSurface",
+      "MeetingBar",
+      "MeetingControl",
+      "MeetingLayout",
+      "MeetingName",
+      "PictureImage",
+      "Prompt",
+      "PromptList",
+      "PromptNumber",
+      "PromptQuestion",
+      "SimulationIcon",
+      "SlideAudioAction",
+      "SlideContent",
+      "SlideHeader",
+      "SlideTitle",
+      "SlideTitleAction",
+      "SlideTitleText",
+      "SlideTitleTitle",
+      "VocabularyControlGroup",
+      "VocabularyControls",
+      "VoicePhone",
+      "WordCaption",
+      "applicationPhone",
+      "materialInputAttributes",
+      "materialProfile",
+      "materialRecipe",
+      "pausePreparedAudio",
+      "playPreparedAudio",
+      "regularVocabularyMaxWidth",
+      "reportMaterialError",
+      "resetPreparedAudio",
+      "resolveSlideTheme",
+      "resolveTheme",
+      "setMaterialErrorReporter",
+      "slidePairedTracks",
+      "usePreparedAudio",
+      "useQuestionView",
+      "useRecordedAudio"
+    ]
+  },
+  "schemaVersion": 3
 }

@@ -37,3 +37,41 @@ test('removing a dependency cannot pay for a new one', () => {
   assert.deepEqual(additions([key('Card')], []), [])
   assert.deepEqual(additions([key('Card')], [key('Label')]), [key('Label')])
 })
+
+test('keeps the lesson package portable across checkouts', () => {
+  assert.deepEqual(
+    read(`
+    import { MaterialLayout } from '@langyspace/ui/materials'
+    import { MaterialOpening } from '@langyspace/material-opening'
+    import { page } from '../shared/page'
+  `),
+    [],
+  )
+  assert.equal(
+    read("import { Button } from '@langyspace/ui/dist/index'").length,
+    1,
+  )
+  assert.equal(read("import { example } from '../../fixtures'").length, 1)
+  assert.equal(
+    read("import { a } from '@langyspace/ui/materials/private'").length,
+    1,
+  )
+})
+
+test('source builds resolve only public bindings and preserve aliases and order', async () => {
+  const { lessonImports } = await import('./material-entrypoints.mjs')
+  const { transform } = lessonImports()
+  const code = `import { Button as CTA, theme } from '@langyspace/ui'
+export { MaterialLayout as Layout } from '@langyspace/ui/materials'
+const copy = 'do not change @langyspace/ui'`
+  const result = transform(code, file)
+  assert.ok(result.includes('Button as CTA'))
+  assert.ok(result.indexOf('Button as CTA') < result.indexOf('theme'))
+  assert.ok(result.includes('export * as Layout'))
+  assert.ok(result.includes("const copy = 'do not change @langyspace/ui'"))
+  assert.throws(
+    () => transform("import { Unknown } from '@langyspace/ui'", file),
+    /Unlisted UI export/,
+  )
+  assert.equal(transform(code, '/repo/src/portal.tsx'), undefined)
+})

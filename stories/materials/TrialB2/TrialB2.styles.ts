@@ -1,9 +1,8 @@
-import { ChoiceCard } from '@langyspace/ui'
-import { SceneExplorer } from '@langyspace/ui'
+import { ChoiceCard, SceneExplorer } from '@langyspace/ui'
 import { LessonHint } from '../shared/LessonHint'
 import { createGlobalStyle, styled } from 'styled-components'
 import { theme } from '@langyspace/ui'
-import { resolveSlideTheme as recipe } from '../../../src/foundations/theme/resolveSlideTheme'
+import { resolveSlideTheme as recipe } from '@langyspace/ui/materials'
 
 export const Root = styled.div`
   position: relative;

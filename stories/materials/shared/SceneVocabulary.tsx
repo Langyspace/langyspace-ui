@@ -1,7 +1,9 @@
 import { useState } from 'react'
 import { SceneExplorer } from '@langyspace/ui'
-import { VocabularyControls } from '../../../src/components/Exercise/VocabularyControls'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  VocabularyControls,
+  MaterialLayout as Common,
+} from '@langyspace/ui/materials'
 import type { ReviewedPage, ReviewedSpeech } from './ReviewedLesson.types'
 
 export function SceneVocabulary({

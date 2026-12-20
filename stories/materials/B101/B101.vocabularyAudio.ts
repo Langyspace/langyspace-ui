@@ -1,4 +1,4 @@
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 import type { ReviewedClipRecord } from '../shared/ReviewedLesson.types'
 import provenance from './vocabulary-audio-provenance.json'
 const assets = import.meta.glob('./assets/vocabulary/*.mp3', {

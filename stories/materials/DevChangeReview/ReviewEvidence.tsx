@@ -1,12 +1,14 @@
 import type { ReactNode } from 'react'
 import { ThemeProvider } from 'styled-components'
-import { theme } from '@langyspace/ui'
-import { Button } from '@langyspace/ui'
-import { Avatar } from '@langyspace/ui'
-import { StatusChip } from '@langyspace/ui'
-import { KeyValueList } from '@langyspace/ui'
-import { ExercisePanel } from '@langyspace/ui'
-import * as M from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  theme,
+  Button,
+  Avatar,
+  StatusChip,
+  KeyValueList,
+  ExercisePanel,
+} from '@langyspace/ui'
+import { MaterialLayout as M } from '@langyspace/ui/materials'
 import { portraits } from './practice'
 
 const moments = [

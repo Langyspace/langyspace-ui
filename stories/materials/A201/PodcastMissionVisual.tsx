@@ -1,4 +1,4 @@
-import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
+import { SimulationIcon } from '@langyspace/ui/materials'
 import phone from './assets/podcast-mission-phone.webp'
 import cover from './assets/podcast-mission-cover.webp'
 import * as S from './PodcastMissionVisual.styles'

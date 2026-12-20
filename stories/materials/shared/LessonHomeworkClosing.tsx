@@ -1,10 +1,10 @@
 import { Suspense, useEffect, useState, type ComponentProps } from 'react'
 import {
-  Number,
+  PromptNumber as Number,
   Prompt,
   PromptQuestion,
-} from '../../../src/components/Exercise/PromptList.styles'
-import { Stack } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+  MaterialStack as Stack,
+} from '@langyspace/ui/materials'
 import { SlidePage } from '@langyspace/ui'
 import { getExposureMission } from './exposureMissions'
 import { LessonHomeworkGallery } from './LessonHomeworkGallery'

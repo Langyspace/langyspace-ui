@@ -1,9 +1,11 @@
 import { useId, useState } from 'react'
-import { ExercisePanel } from '@langyspace/ui'
-import { QuizOption } from '@langyspace/ui'
-import { QuizQuestion } from '@langyspace/ui'
-import { QuizPromptHeader } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import {
+  ExercisePanel,
+  QuizOption,
+  QuizQuestion,
+  QuizPromptHeader,
+} from '@langyspace/ui'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import type { StatementReviewProps } from './StatementReview.types'
 
 /** Content and evaluation stay in the adapter; layout, choices and feedback use library owners. */

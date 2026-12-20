@@ -1,12 +1,13 @@
 import { styled } from 'styled-components'
-import { Button } from '@langyspace/ui'
-import { SlidePage } from '@langyspace/ui'
-import { Content } from '../../../src/components/Slide/SlidePage.styles'
+import { Button, SlidePage } from '@langyspace/ui'
+import { SlideContent as Content } from '@langyspace/ui/materials'
 import { VoiceMessageExercise } from '@langyspace/ui'
-import { Phone } from '../../../src/components/VoiceMessage/VoiceMessageExercise.styles'
-import { regularVocabularyMaxWidth } from '../../../src/components/Exercise/VocabularyGrid.styles'
+import {
+  VoicePhone as Phone,
+  regularVocabularyMaxWidth,
+} from '@langyspace/ui/materials'
 import { theme } from '@langyspace/ui'
-import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { materialRecipe as recipe } from '@langyspace/ui/materials'
 
 export { WarmupPage } from '../shared/WarmupPage.styles'
 

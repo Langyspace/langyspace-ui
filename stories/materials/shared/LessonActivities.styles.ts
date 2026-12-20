@@ -1,6 +1,6 @@
 import { styled } from 'styled-components'
 import { theme } from '@langyspace/ui'
-import { recipe } from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { materialRecipe as recipe } from '@langyspace/ui/materials'
 
 export const TableScroll = styled.div`
   width: 100%;

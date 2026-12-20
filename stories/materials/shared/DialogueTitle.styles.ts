@@ -1,5 +1,5 @@
 export {
-  Title,
-  Text as Tail,
-  Action,
-} from '../../../src/components/Slide/SlideTitle.styles'
+  SlideTitleTitle as Title,
+  SlideTitleText as Tail,
+  SlideTitleAction as Action,
+} from '@langyspace/ui/materials'

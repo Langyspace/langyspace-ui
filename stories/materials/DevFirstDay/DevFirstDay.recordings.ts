@@ -1,4 +1,4 @@
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 import audio0 from './assets/audio/V.0.mp3'
 import audio1 from './assets/audio/V.1.mp3'
 import audio2 from './assets/audio/V.2.mp3'

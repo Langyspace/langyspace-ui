@@ -1,6 +1,6 @@
 import w141clip0 from './assets/audio/W141.1.mp3'
 import w141clip1 from './assets/audio/W141.2.mp3'
-import type { PreparedRecording } from '../../../src/internal/useRecordedAudio.types'
+import type { PreparedRecording } from '@langyspace/ui/materials'
 import clip0 from './assets/audio/V.0.mp3'
 import clip1 from './assets/audio/VE.0.mp3'
 import clip2 from './assets/audio/VS.0.mp3'

@@ -1,5 +1,5 @@
 import { PictureStrip } from '@langyspace/ui'
-import * as Common from '../../../src/components/InteractiveMaterial/Material.shared.styles'
+import { MaterialLayout as Common } from '@langyspace/ui/materials'
 import type { CountryFeelingRoleplayProps } from './CountryFeelingRoleplay.types'
 import { FriendPhotoChallenge } from './FriendPhotoChallenge'
 import { countryFeelingPeople } from './countryFeelingPeople'

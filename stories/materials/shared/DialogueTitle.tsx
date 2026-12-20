@@ -1,1 +1,1 @@
-export { SlideTitle as DialogueTitle } from '../../../src/components/Slide/SlideTitle'
+export { SlideTitle as DialogueTitle } from '@langyspace/ui/materials'

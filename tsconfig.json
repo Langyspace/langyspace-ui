@@ -10,7 +10,13 @@
     "moduleDetection": "force",
     "moduleResolution": "Bundler",
     "noEmit": true,
-    "paths": { "@langyspace/ui": ["./src/index.ts"] },
+    "paths": {
+      "@langyspace/ui": ["./src/index.ts"],
+      "@langyspace/ui/materials": ["./src/materials.ts"],
+      "@langyspace/material-opening": [
+        "./packages/material-opening/index.d.mts"
+      ]
+    },
     "noFallthroughCasesInSwitch": true,
     "noUncheckedSideEffectImports": true,
     "noUnusedLocals": true,

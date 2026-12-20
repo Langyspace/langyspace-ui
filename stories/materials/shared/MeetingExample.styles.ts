@@ -1,5 +1,5 @@
 import { styled } from 'styled-components'
-import * as Meeting from '../../../src/components/InteractiveMaterial/InterviewSimulation.styles'
+import { MeetingLayout as Meeting } from '@langyspace/ui/materials'
 
 export const Frame = styled(Meeting.Meet)`
   margin: 0;
@@ -22,7 +22,7 @@ export const Self = styled(Meeting.Self)`
   }
 `
 export {
-  Name,
-  Bar as Controls,
-  Control,
-} from '../../../src/components/InteractiveMaterial/InterviewSimulation.styles'
+  MeetingName as Name,
+  MeetingBar as Controls,
+  MeetingControl as Control,
+} from '@langyspace/ui/materials'

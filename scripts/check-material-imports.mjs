@@ -65,7 +65,12 @@ export function sourceImports(file, code, base = root) {
         : path.startsWith('@/')
           ? 'src/' + path.slice(2)
           : path.replace(/^\//, '')
-    if (target.startsWith('src/'))
+    const privatePackage =
+      path.startsWith('@langyspace/ui/') &&
+      !['@langyspace/ui/materials', '@langyspace/ui/form'].includes(path)
+    const escapesLessons =
+      path.startsWith('.') && !target.startsWith('stories/materials/')
+    if (target.startsWith('src/') || privatePackage || escapesLessons)
       found.push(consumer + ' -> ' + target + '#' + name)
   })
   return found

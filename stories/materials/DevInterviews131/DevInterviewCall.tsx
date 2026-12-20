@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ThemeProvider } from 'styled-components'
 import { InterviewSimulation } from '@langyspace/ui'
-import { SimulationIcon } from '../../../src/components/InteractiveMaterial/SimulationIcon'
+import { SimulationIcon } from '@langyspace/ui/materials'
 import { theme } from '@langyspace/ui'
 import { LoginDemoScreen } from '../DevFirstDay/DevWork'
 import { useMaterialLearner } from '../shared/MaterialLearnerContext'

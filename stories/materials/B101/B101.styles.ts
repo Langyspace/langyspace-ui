@@ -1,7 +1,7 @@
 export * from '../shared/Lesson.styles'
 import { styled } from 'styled-components'
 import { theme } from '@langyspace/ui'
-import { resolveSlideTheme } from '../../../src/foundations/theme/resolveSlideTheme'
+import { resolveSlideTheme } from '@langyspace/ui/materials'
 import { SlidePage } from '@langyspace/ui'
 export const Page = styled(SlidePage)`
   h2 em {
