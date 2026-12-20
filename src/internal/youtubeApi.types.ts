@@ -14,8 +14,9 @@ export interface YouTubeApi {
     element: HTMLElement,
     options: {
       videoId: string
-      width: string
-      height: string
+      // The embedded player fills the measured exercise frame in both axes.
+      width: '100%'
+      height: '100%'
       playerVars: Record<string, string | number>
       events: {
         onReady: (event: { target: YouTubePlayer }) => void

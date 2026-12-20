@@ -1,3 +1,4 @@
+import { multilineChoice } from '../../foundations/actions/materialActions'
 import { styled } from 'styled-components'
 import { Button } from '../Button/Button'
 import { theme } from '../../foundations/theme/theme'
@@ -57,11 +58,7 @@ export const Save = styled(Button)`
 `
 export const Choice = styled(Button)`
   width: 100%;
-  height: auto;
-  justify-content: flex-start;
-  min-height: 40px;
-  white-space: normal;
-  text-align: start;
+  ${multilineChoice}
 `
 export const Choices = styled.div`
   display: grid;

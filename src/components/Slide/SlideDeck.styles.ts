@@ -1,3 +1,8 @@
+import {
+  toolbarToggle,
+  pageControl,
+  navigationBack,
+} from '../../foundations/actions/materialActions'
 import { styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
@@ -14,11 +19,7 @@ const fittedDialogue = [
 
 export const HeaderIconButton = styled(IconButton)`
   flex-shrink: 0;
-  color: ${(p) => recipe(p).muted};
-  background: transparent;
-  &[aria-pressed='true'] {
-    color: ${(p) => recipe(p).foreground};
-  }
+  ${toolbarToggle}
 `
 
 export const PageNavigation = styled.div`
@@ -61,13 +62,7 @@ export const PageCount = styled.span`
 
 export const FirstPageButton = styled(IconButton)`
   pointer-events: auto;
-  border: 1px solid ${(p) => recipe(p).border};
-  background: ${(p) => recipe(p).surface};
-  color: ${(p) => recipe(p).foreground};
-  &:focus-visible {
-    outline: 3px solid ${(p) => recipe(p).accent};
-    outline-offset: 2px;
-  }
+  ${pageControl}
 `
 
 export const Root = styled.div.withConfig({
@@ -121,37 +116,7 @@ export const Navigation = styled.nav`
 
 export const BackButton = styled(Button)`
   flex-shrink: 0;
-  white-space: nowrap;
-  font-family: ${theme.typography.fontFamily.sans};
-  line-height: 1.4;
-  height: 36px;
-  min-height: 36px;
-  padding: 0 14px 0 10px;
-  gap: ${theme.spacing[1]};
-  border: 1.5px solid ${(p) => recipe(p).border};
-  font-size: ${theme.typography.fontSize.sm};
-  font-weight: ${theme.typography.fontWeight.bold};
-  &&:hover:not(:disabled),
-  &&:active:not(:disabled) {
-    transform: none;
-    background: ${(p) => recipe(p).surface};
-    border-color: ${(p) => recipe(p).foreground};
-  }
-  &:focus-visible {
-    outline: 3px solid ${(p) => recipe(p).accent};
-    outline-offset: 2px;
-    box-shadow: none;
-  }
-  svg {
-    width: 18px;
-    height: 18px;
-  }
-  @media (max-width: ${(p) => recipe(p).compactBreakpoint}) {
-    height: 32px;
-    min-height: 32px;
-    padding: 0 ${theme.spacing[3]} 0 ${theme.spacing[2]};
-    font-size: 0.8125rem;
-  }
+  ${navigationBack}
 `
 
 export const Actions = styled.div`

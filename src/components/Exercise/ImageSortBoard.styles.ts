@@ -1,3 +1,4 @@
+import { groupChoice } from '../../foundations/actions/materialActions'
 import { css, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
@@ -97,25 +98,7 @@ export const Column = styled.section<{ $bank: boolean; $target: boolean }>`
 export const GroupButton = styled(Button)`
   width: 100%;
   justify-content: center;
-  font-family: ${theme.typography.fontFamily.sans};
-  color: ${(p) => resolveSlideTheme(p).foreground};
-  border-color: ${(p) => resolveSlideTheme(p).border};
-  background: ${(p) => resolveSlideTheme(p).canvas};
-  [data-preference='negative'] &&,
-  [data-preference='negative'] &&:hover:not(:disabled) {
-    background: ${theme.semantic.status.danger.background};
-    border-color: ${theme.semantic.status.danger.foreground};
-    color: ${theme.semantic.status.danger.foreground};
-  }
-  [data-preference='positive'] &&,
-  [data-preference='positive'] &&:hover:not(:disabled) {
-    background: ${theme.semantic.status.success.background};
-    border-color: ${theme.semantic.status.success.foreground};
-    color: ${theme.semantic.status.success.foreground};
-  }
-  &:disabled {
-    opacity: 1;
-  }
+  ${groupChoice}
 `
 export const Items = styled.div<{ $bank: boolean }>`
   display: grid;

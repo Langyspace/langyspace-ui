@@ -1,3 +1,4 @@
+import { wheelTrigger } from '../../foundations/actions/materialActions'
 import { keyframes, styled } from 'styled-components'
 import { theme } from '../../foundations/theme/theme'
 import { resolveSlideTheme as recipe } from '../../foundations/theme/resolveSlideTheme'
@@ -124,17 +125,7 @@ export const Spin = styled(Button)`
   position: absolute;
   inset: calc(50% - ${theme.spacing[8]}) auto auto
     calc(50% - ${theme.spacing[8]});
-  border-radius: ${theme.radius.circle};
-  width: ${theme.spacing[16]};
-  height: ${theme.spacing[16]};
-  min-height: ${theme.spacing[16]};
-  padding: ${theme.spacing[1]};
-  font-size: ${theme.typography.fontSize.sm};
-  line-height: ${theme.typography.lineHeight.tight};
-  white-space: normal;
-  box-shadow:
-    0 0 0 ${theme.spacing[1]} ${(p) => recipe(p).canvas},
-    0 0 0 calc(${theme.spacing[1]} + 2px) ${(p) => recipe(p).border};
+  ${wheelTrigger}
 `
 export const Panel = styled.div`
   display: flex;

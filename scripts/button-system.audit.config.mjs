@@ -22,6 +22,20 @@ export default defineAuditConfig({
   ],
   allowedDomainMotion: [
     {
+      owner: 'Exercise presentation',
+      path: 'src/components/Exercise/QuestionRoulette.styles.ts',
+      reason:
+        'A finite entrance for the selected question after a draw. Reduced motion disables the entrance and wheel transition.',
+      expiresAt: '2027-04-14',
+    },
+    {
+      owner: 'UI foundations',
+      path: 'src/foundations/motion/reveal.ts',
+      reason:
+        'Finite opacity and answer entrances after a user action preserve the reserved space. Reduced motion disables both animations.',
+      expiresAt: '2027-04-14',
+    },
+    {
       owner: 'Flashcard pronunciation presentation',
       path: 'src/components/Flashcard/FlashcardAudioButton.styles.ts',
       reason:

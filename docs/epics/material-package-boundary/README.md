@@ -94,3 +94,20 @@ The targeted tests used simulated media. No source asset was changed.
   authorize a package release, a repository move, or a portal deployment.
   Preserve the catalog, notices, opening package and media links during the
   eventual move. Revert the candidate as a unit if consumer tests regress.
+
+## Stage 4 · local maintenance plan
+
+Start from `13880b6b`. Keep the same markup, accessible names, feedback,
+themes, interaction states and public entry points. Keep the limits in
+`quality/budgets.json` and the audit engine intact.
+
+1. Reproduce the eleven findings. Give the eight material action recipes one
+   owner in foundations. Restrict player dimensions to its actual embed mode.
+   Document the finite reveal motion and verify reduced motion independently.
+2. Measure the seven consumer bundles and the entry file. Check the transitive
+   entry graph as well so moving code alone cannot count as a saving.
+3. Compare keyboard focus, hover, pressed and disabled states, light and dark
+   themes at phone and desktop widths with identical fixtures. Retain the
+   baseline images, test versions, failures and any release blockers.
+4. Keep package publication, product adoption, destination selection and
+   owner approval separate from this local comparison.
