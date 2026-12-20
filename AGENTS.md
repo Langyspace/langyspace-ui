@@ -183,3 +183,9 @@ load it for simple read-only answers or isolated documentation.
 ## Validation proportionality — owner feedback 24 November 2026
 
 For content counts, copy and small lesson adjustments, use one authorship check and a focused representative interaction/layout check. Reuse passing evidence when relevant inputs are unchanged. Do not recapture every material, repeat full catalog visual matrices or rebuild/redeploy intermediate refinements by default. A general content review does not itself justify a general UI audit. Expand validation only for a concrete unresolved risk; keep future fixes prompt-sized.
+
+## Maintenance references
+
+Use only documented package entry points in lessons. Verify the reader with both entry points and the separate opening package. Record local preview results separately from package publication.
+
+[Local checks and code ownership](README.md#manutenção-e-verificação-local)

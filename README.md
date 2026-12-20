@@ -6,7 +6,7 @@ A versão **4.4.0** acrescenta a aula B1.01, cartões de revelação progressiva
 
 ## Instalação
 
-Após a publicação e conferência do checksum, instale o artefato imutável da release 4.4.0:
+O exemplo abaixo usa a versão histórica 4.4.0 e cobre a entrada principal. Para uma instalação atual, verifique a versão fixada no produto e o checksum da publicação correspondente. A versão 4.4.0 não contém a entrada de autoria das lições.
 
 ```bash
 pnpm add styled-components@^6.4.0 '@langyspace/ui@https://github.com/Langyspace/langyspace-ui/releases/download/v4.4.0/langyspace-ui-4.4.0.tgz'
@@ -196,3 +196,32 @@ the official package release.
 `Materials/B1.01` adds the 17-screen “What have you been doing?” catalog composition, contextual scenes and progressive clue cards. Its content, speech and controlled exercise state remain outside the package. See [the B1.01 review handoff](docs/epics/b101-material/release.md). This feature requires a new approved library release before consumer adoption.
 
 `QuestionRoulette` draws oral prompts without repeats, with a topic wheel and optional speaking support. Consumers own the question bank and level; see [the contract](docs/components/question-roulette.md).
+
+## Manutenção e verificação local
+
+O [ponto de entrada principal](src/index.ts) atende aos portais.
+O [contrato das lições](src/materials.ts) reúne os recursos de autoria em
+`@langyspace/ui/materials`. Ele só estará disponível externamente em uma versão
+que contenha essa entrada. A ordem de registro dos estilos importa. Preserve
+os módulos de áudio e o tratamento de erros compartilhados.
+
+- `node scripts/check-material-imports.mjs` identifica caminhos que impedem
+  separar as lições. O inventário deve permanecer vazio.
+- `node --test scripts/check-material-imports.node-test.mjs` verifica as formas
+  de importação e os limites entre pacotes.
+- Para conferir a API, gere o pacote isoladamente com `pnpm run build` e
+  use `pnpm run check:api`. Compare o relatório anterior antes de aceitar
+  declarações novas.
+- `pnpm run test:package` verifica as declarações compiladas nas lições e, em
+  seguida, instala o pacote em um consumidor temporário. Para verificar apenas
+  a separação, execute `node scripts/check-material-consumer.mjs` após o build.
+  O verificador recusa dependências transitivas dos fontes privados da biblioteca.
+- Para comparar os catálogos, gere uma prévia local com
+  `node scripts/build-materials.mjs --preview --out .local/reader-check`.
+  Use uma pasta exclusiva, pois o gerador esvazia o destino. A prévia tem
+  origem marcada como local e não serve para publicação.
+
+Consulte [o histórico da separação](docs/epics/material-package-boundary/README.md)
+para identificar os consumidores e as verificações de compatibilidade.
+
+Veja também [as orientações para agentes](AGENTS.md).
