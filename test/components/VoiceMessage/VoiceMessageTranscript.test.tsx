@@ -133,6 +133,12 @@ it('keeps transcript overrides independent per recording and resets only a repla
   const secondary = screen.getByRole('button', {
     name: 'Show transcript (2/2)',
   })
+  expect(
+    screen.getByRole('region', { name: 'Transcript (1/2)' }),
+  ).toContainElement(primary)
+  expect(
+    screen.getByRole('region', { name: 'Transcript (2/2)' }),
+  ).toContainElement(secondary)
   expect(primary).toHaveTextContent(/^Transcript$/)
   expect(secondary).toHaveTextContent(/^Transcript$/)
   expect(primary.getAttribute('aria-controls')).not.toBe(

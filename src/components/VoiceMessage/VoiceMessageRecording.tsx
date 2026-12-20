@@ -115,7 +115,7 @@ export function VoiceMessageRecording({
           }
           disabled={!audio.src || !active}
           onClick={() => {
-            void media.toggle()
+            media.toggle()
           }}
         >
           <svg
@@ -166,7 +166,7 @@ export function VoiceMessageRecording({
         id={`${id}-transcript`}
         aria-live="polite"
         role="region"
-        aria-label={labels.transcript}
+        aria-label={labels.transcriptRegion ?? labels.transcript}
       >
         {canToggleTranscript ? (
           <>
@@ -215,7 +215,7 @@ export function VoiceMessageRecording({
             disabled={!active}
             variant="text-danger"
             onClick={() => {
-              void media.toggle()
+              media.toggle()
               playRef.current?.focus({ preventScroll: true })
             }}
           >

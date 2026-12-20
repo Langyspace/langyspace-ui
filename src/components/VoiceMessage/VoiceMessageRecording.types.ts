@@ -10,7 +10,7 @@ export interface RecordingProps {
   contact: VoiceMessageExerciseProps['contact']
   active: boolean
   media: ReturnType<typeof useVoiceMessageAudio>
-  labels: VoiceMessageLabels
+  labels: VoiceMessageLabels & { transcriptRegion?: string }
   transcriptReveal: NonNullable<VoiceMessageExerciseProps['transcriptReveal']>
   transcriptToggle: boolean
   followUpStarted: boolean

@@ -32,6 +32,7 @@ export function GapFillExercise({
             {item.before}
             {item.answer ?? (
               <Styled.Gap
+                role="img"
                 $active={activeId === item.id}
                 aria-label={`${text.gap} ${index + 1}`}
               />
