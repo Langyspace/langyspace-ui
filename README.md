@@ -244,6 +244,11 @@ para identificar os consumidores e as verificações de compatibilidade.
   `node scripts/measure-package-graph.mjs` em cada revisão, com o mesmo Node.
   Conte cada arquivo compartilhado uma vez. Uma entrada menor pode depender
   de arquivos adicionais.
+- Com o pacote compilado e todas as imagens no destino, execute
+  `node scripts/check-compiled-consumers.mjs`. O consumidor só de controles
+  deve excluir as imagens de marca e do dispositivo. O consumidor ilustrado
+  deve continuar incluindo SVG e WebP. O teste detecta uma diferença que a
+  medição direta dos fontes não cobre.
 - A lição Frontend retirada do catálogo mantém uma capa apenas para a
   [prévia do Storybook](stories/materials/Frontend/Frontend.stories.tsx).
   A abertura publicada continua dependente de uma chave válida no catálogo.

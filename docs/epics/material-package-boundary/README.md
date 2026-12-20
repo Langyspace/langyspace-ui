@@ -83,31 +83,63 @@ first two states of A1.01, A2.01 and the change-review lesson. This comparison
 covers 24 pairs. It does not cover physical playback or all lessons.
 The targeted tests used simulated media. No source asset was changed.
 
-## Remaining work
+## Stage 4 · architecture, package output and local review
 
-- The architecture audit fell from 22 findings to 11. Eight involve canonical
-  button styles, two are unclassified motion and one flags a string height
-  required by the YouTube player type. Keep the existing rules and budgets.
-- The package size check still fails. Evaluate the total imported graph before
-  proposing a size change. A smaller index alone can reflect a shared chunk.
-- Keep the approved live UI and existing package in place. The tests do not
-  authorize a package release, a repository move, or a portal deployment.
-  Preserve the catalog, notices, opening package and media links during the
-  eventual move. Revert the candidate as a unit if consumer tests regress.
+Use `13880b6b` as the start of this stage. Keep the approved live UI,
+catalogs and package in place. The code still lives in this repository.
 
-## Stage 4 · local maintenance plan
+### Ownership and verification
 
-Start from `13880b6b`. Keep the same markup, accessible names, feedback,
-themes, interaction states and public entry points. Keep the limits in
-`quality/budgets.json` and the audit engine intact.
+- The button system audit now has zero findings across 683 source files.
+  Eight overrides moved to private material recipes in foundations.
+  The player declarations match the embedded 100% dimensions. Two finite
+  pedagogical reveals have time-limited domain classifications. Recheck
+  the owner, expiry and reduced-motion behavior by 2027-04-14.
+- Run `pnpm run test:button-system`, then
+  `pnpm exec vitest run --project unit test/foundations/materialMotion.test.ts`.
+  Preserve the 12 audit rule fixtures and the negative configuration cases.
+- The sound engine owns cancellation, the active context, mute and media
+  priority. Silent actions use the same internal control without the audio
+  generator. Check interruption, rapid playback, visibility and mute whenever
+  changing the scheduling functions.
+- A lesson with several voice messages has a unique transcript region for
+  each recording. The visible controls keep their original text. The archived
+  Frontend example may supply its own original cover to Storybook only.
+  Missing production catalog keys still fail.
 
-1. Reproduce the eleven findings. Give the eight material action recipes one
-   owner in foundations. Restrict player dimensions to its actual embed mode.
-   Document the finite reveal motion and verify reduced motion independently.
-2. Measure the seven consumer bundles and the entry file. Check the transitive
-   entry graph as well so moving code alone cannot count as a saving.
-3. Compare keyboard focus, hover, pressed and disabled states, light and dark
-   themes at phone and desktop widths with identical fixtures. Retain the
-   baseline images, test versions, failures and any release blockers.
-4. Keep package publication, product adoption, destination selection and
-   owner approval separate from this local comparison.
+### Measuring the package
+
+1. Build with the locked dependencies and run `pnpm run check:api`,
+   `pnpm run test:bundle` and `pnpm run test:package`. Preserve the existing
+   limits in `quality/budgets.json` and compare the emitted declarations.
+2. Run `node scripts/measure-package-graph.mjs` on both revisions. Pass an
+   absolute dist directory when comparing a preserved build. Compare the
+   entry, its static dependencies and all JavaScript files separately.
+   Count the gzip size of each unique file once per graph.
+3. Run `node scripts/check-compiled-consumers.mjs`. Build from the complete
+   package with its external images. A controls-only import should drop all
+   six image references. The illustrated consumer must retain its SVGs and
+   WebP. An incomplete copy of dist can give a false saving.
+4. The build marks only known Vite-generated local URL initializers as pure
+   and leaves mixed expressions and unknown URLs alone. Recheck output shape
+   after a toolchain upgrade. Run
+   `node --test scripts/package-asset-urls.node-test.mjs scripts/measure-package-graph.node-test.mjs scripts/fold-style-tokens.node-test.mjs`.
+5. Compare using the same minifier when attributing savings. The original
+   standalone ES entries used Vite defaults. Both library and entries now
+   use production Terser. The transitive index measured 129,810 to 128,912
+   bytes gzip. The three-entry inventory measured 168,895 to 168,048.
+   The form graph alone grew from 2,791 to 2,794 bytes. These are local
+   measurements on Node 24.16.0 and Vite 8.2.2.
+
+### Outstanding decisions and checks
+
+The budget gate remains red for actions. Preserve the 4,200-byte gzip limit.
+The 38 historical Storybook cases were replayed. Twenty-eight passed.
+Eight need color-contrast review and two require a focus decision for
+scrollable areas in A1.05. Keep their accessibility assertions active.
+
+Human review, consumer adoption and package publication are separate steps.
+Before relocating lessons, decide repository ownership, publish a version
+that includes the authoring entry and verify consumers against that version.
+Preserve the opening package, notices, media, catalog projection and cache
+order. Revert the candidate as a unit if consumer tests regress.
