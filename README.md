@@ -224,4 +224,29 @@ os módulos de áudio e o tratamento de erros compartilhados.
 Consulte [o histórico da separação](docs/epics/material-package-boundary/README.md)
 para identificar os consumidores e as verificações de compatibilidade.
 
+### Ações, áudio e tamanho do pacote
+
+- As [receitas de ações dos materiais](src/foundations/actions/materialActions.ts)
+  concentram os estilos pedagógicos que complementam `Button` e `IconButton`.
+  Preserve os contêineres de posição nos componentes. Execute
+  `pnpm run test:button-system` e confira a data das classificações de movimento
+  em [configuração da auditoria](scripts/button-system.audit.config.mjs).
+  Revise os dois movimentos de revelação até 14/04/2027. Verifique a duração
+  finita e a alternativa de movimento reduzido antes de renovar a classificação.
+- O [controle de áudio](src/internal/feedbackSounds.ts) compartilha contexto,
+  volume, cancelamento e interrupção durante gravações. Valide o estado mudo,
+  a interação deliberada e o cancelamento com
+  `pnpm exec vitest run --project unit test/internal/hintFeedbackSound.test.tsx`.
+- Gere `dist` com `pnpm run build` antes de `pnpm run test:bundle`.
+  O relatório `.local/quality/bundle-report.json` mede a entrada principal
+  e as entradas de consumidores declaradas em [limites](quality/budgets.json).
+  Registre bytes originais e gzip. Para conferir o peso total, execute também
+  `node scripts/measure-package-graph.mjs` em cada revisão, com o mesmo Node.
+  Conte cada arquivo compartilhado uma vez. Uma entrada menor pode depender
+  de arquivos adicionais.
+- A lição Frontend retirada do catálogo mantém uma capa apenas para a
+  [prévia do Storybook](stories/materials/Frontend/Frontend.stories.tsx).
+  A abertura publicada continua dependente de uma chave válida no catálogo.
+  Confira os dois caminhos em [testes das aberturas](test/materials/shared/LessonBookends.test.tsx).
+
 Veja também [as orientações para agentes](AGENTS.md).

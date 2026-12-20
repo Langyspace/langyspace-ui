@@ -186,6 +186,12 @@ For content counts, copy and small lesson adjustments, use one authorship check 
 
 ## Maintenance references
 
+Compare both entry budgets and the transitive package graph using the README
+procedure. Record the minifier, Node version and measured byte counts. Keep
+the approved budgets, export surface and story accessibility checks intact.
+Review finite motion classifications against the reduced motion tests and
+their expiry dates. A local comparison leaves human approval pending.
+
 Use only documented package entry points in lessons. Verify the reader with both entry points and the separate opening package. Record local preview results separately from package publication.
 
 [Local checks and code ownership](README.md#manutenção-e-verificação-local)
