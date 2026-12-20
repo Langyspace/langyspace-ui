@@ -48,6 +48,13 @@ jobs:
             node scripts/check-material-audio-review.mjs
           fi
 
+      - name: Keep lesson dependencies on the public UI interface
+        env:
+          MATERIAL_IMPORT_BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          node --test scripts/check-material-imports.node-test.mjs
+          node scripts/check-material-imports.mjs
+
       - name: Validate architecture and source contracts
         run: |
           node --test scripts/publish-release.node-test.mjs scripts/check-material-audio-review.node-test.mjs scripts/check-material-voice-languages.node-test.mjs
