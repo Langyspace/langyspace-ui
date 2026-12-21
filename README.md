@@ -196,3 +196,11 @@ the official package release.
 `Materials/B1.01` adds the 17-screen “What have you been doing?” catalog composition, contextual scenes and progressive clue cards. Its content, speech and controlled exercise state remain outside the package. See [the B1.01 review handoff](docs/epics/b101-material/release.md). This feature requires a new approved library release before consumer adoption.
 
 `QuestionRoulette` draws oral prompts without repeats, with a topic wheel and optional speaking support. Consumers own the question bank and level; see [the contract](docs/components/question-roulette.md).
+
+### Detalhes sob demanda
+
+Use `useHoverPreview(conteudo)` para detalhes breves de um controle com foco.
+Aplique `triggerProps` ao botão ou link e renderize `preview` ao lado dele.
+O balão mantém o texto do controle estável e fecha com Escape, rolagem ou saída do foco.
+O clique continua abrindo o destino. Mantenha os dados essenciais acessíveis por toque no destino.
+Em `OperationalList`, passe o conteúdo por `primaryColumn.render().preview`.

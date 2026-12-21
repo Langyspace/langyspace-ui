@@ -230,3 +230,19 @@ Apresentação de sete contagens com destaque do item ativo e descrição acess�
 Contrato: items com id/label/value/active e atributos/ref de div.
 
 Cuidados: A UI calcula apenas a escala visual; data atual, agregação e regra de presença continuam no produto. Não consultar calendário nem inferir negócio no gráfico.
+
+### Diretórios de pessoas
+
+Use `OperationalList variant="directory"` para identificar uma pessoa e comparar poucos atributos.
+A partir de 45 rem de largura útil, os cabeçalhos e as linhas ficam alinhados na mesma tabela.
+Em larguras menores os detalhes ficam abaixo da identidade. A variante padrão não muda.
+Use `primaryColumn.render` com `title` curto, `description` para o identificador visível, `leading`
+para um Avatar e `navigation.label` com o nome completo. O campo opcional `preview` apresenta
+texto complementar ao passar o mouse ou focar pelo teclado. Escape o dispensa. Um toque abre
+o destino imediatamente. Mantenha dados essenciais também no destino e evite ações no tooltip.
+A aparência usa as escalas de espaço, texto, fundo, raio e sombra de `foundations/theme`.
+
+As cores suaves de `Avatar` (`aqua`, `rose`, `sand`, `sky` e `stone`) distinguem iniciais em diretórios.
+Mantenha a mesma cor na lista e no detalhe. Não use a cor para indicar a situação da pessoa.
+
+Em uma tabela com seleção em lote própria, use `OperationalIdentity` dentro da célula da pessoa. Recebe as propriedades de `OperationalListPrimaryContent`. O texto acessível de navegação deve identificar a pessoa e o registro. Mantenha a identificação principal disponível por toque na tela de detalhe.

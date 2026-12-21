@@ -1,3 +1,4 @@
+import { EventTitle } from './EventTitle'
 import { useMemo, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import { CalendarWeekGrid } from './CalendarElements'
@@ -195,7 +196,7 @@ export function WeekView({
                   }}
                 >
                   <Styled.EventTime>{event.timeLabel}</Styled.EventTime>
-                  <Styled.EventName>{event.title}</Styled.EventName>
+                  <EventTitle event={event} />
                   {height > 50 && event.detail && (
                     <Styled.EventDetail>{event.detail}</Styled.EventDetail>
                   )}

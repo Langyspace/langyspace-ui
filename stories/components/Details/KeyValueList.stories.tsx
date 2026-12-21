@@ -84,3 +84,29 @@ export const MaterialContact: Story = {
     ),
   ],
 }
+
+export const LongInlineValues: Story = {
+  args: {
+    density: 'compact',
+    items: [
+      { id: 'nome', label: 'Aluno', value: 'Heitor Samuel Ribeiro dos Santos' },
+      { id: 'valor', label: 'Valor', value: 'R$ 320,00' },
+      {
+        id: 'verificacao',
+        label: 'Última verificação',
+        value: 'Banco de exemplo · 12:30',
+      },
+      {
+        id: 'observacao',
+        label: 'Observação',
+        value:
+          'O pagamento ainda está em análise. Consulte o histórico para ver os detalhes.',
+      },
+      {
+        id: 'id',
+        label: 'Identificador',
+        value: 'registro_de_exemplo_0123456789_0123456789_0123456789',
+      },
+    ],
+  },
+}

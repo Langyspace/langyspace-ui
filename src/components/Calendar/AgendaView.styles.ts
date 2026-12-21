@@ -10,7 +10,6 @@ export const Root = styled.div`
     min-height: 0;
     gap: ${theme.spacing[3]};
     overflow-y: auto;
-    overscroll-behavior-y: contain;
   }
 `
 

@@ -4,6 +4,10 @@ import {
   TimelineEvent,
   CalendarEvent,
 } from './CalendarElements'
+import {
+  CalendarMonthGridRoot,
+  CalendarWeekGridRoot,
+} from './CalendarElements.styles'
 import { Pressable } from '../Pressable'
 import { theme } from '../../foundations/theme/theme'
 
@@ -16,6 +20,22 @@ export const Root = styled.section.withConfig({
   height: 100%;
   min-width: 0;
   min-height: 0;
+  &[data-fit-grid] {
+    container: schedule / inline-size;
+    ${CalendarWeekGridRoot} {
+      min-width: 0;
+      grid-template-columns: 3.5rem repeat(7, minmax(0, 1fr));
+    }
+    ${CalendarMonthGridRoot} {
+      min-width: 0;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      @container schedule (max-width: 58rem) {
+        > div {
+          padding-inline: ${theme.spacing[1]};
+        }
+      }
+    }
+  }
 `
 
 export const Desktop = styled.div`
@@ -118,6 +138,12 @@ export const Event = styled(TimelineEvent)<{
     outline: 3px solid ${theme.semantic.foreground.brand};
     outline-offset: -3px;
   }
+  [data-fit-grid] & {
+    @container schedule (max-width: 58rem) {
+      padding-inline: ${theme.spacing[1]};
+      gap: 2px;
+    }
+  }
   &[data-compact='true'] {
     display: flex;
     align-items: center;
@@ -154,6 +180,10 @@ export const MonthWeekdays = styled.div`
   display: grid;
   grid-template-columns: repeat(7, minmax(7.5rem, 1fr));
   min-width: 52.5rem;
+  [data-fit-grid] & {
+    min-width: 0;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
   background: ${theme.colors.palette.neutral[200]};
 `
 
@@ -178,7 +208,54 @@ export const MonthEvents = styled.div`
   }
 `
 
+export const Candidates = styled.span`
+  position: absolute;
+  width: 0;
+  height: 0;
+  visibility: hidden;
+  overflow: hidden;
+  pointer-events: none;
+  > span {
+    display: block;
+    width: max-content;
+    white-space: nowrap;
+  }
+`
+
 export const MonthEvent = styled(CalendarEvent)`
+  &[data-adaptive='true'] {
+    border-inline-start: 3px solid ${theme.semantic.border.strong};
+    row-gap: 2px;
+    column-gap: ${theme.spacing[1]};
+    padding: ${theme.spacing[1]} ${theme.spacing[2]};
+    justify-items: start;
+    color: ${theme.colors.text.primary};
+    background: ${theme.colors.palette.neutral[200]};
+    &[data-tone='success'] {
+      border-inline-start-color: ${theme.semantic.status.success.indicator};
+      color: ${theme.semantic.status.success.foreground};
+      background: ${theme.semantic.status.success.background};
+    }
+    &[data-tone='muted'] {
+      color: ${theme.colors.text.muted};
+      border-inline-start-color: ${theme.colors.palette.neutral[500]};
+      text-decoration: line-through;
+    }
+    @container schedule (max-width: 45rem) {
+      padding-inline: ${theme.spacing[1]};
+      column-gap: 4px;
+    }
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    ${EventName} {
+      grid-column: 1 / -1;
+      justify-self: stretch;
+      min-width: 0;
+    }
+    ${EventTime} {
+      grid-column: 1;
+    }
+  }
   width: 100%;
   min-height: 1.5rem;
   overflow: hidden;
@@ -192,6 +269,10 @@ export const Badge = styled.span`
   flex-shrink: 0;
   padding: 0 ${theme.spacing[1]};
   border: 1px solid currentColor;
+  @container schedule (max-width: 45rem) {
+    padding: 0;
+    border: 0;
+  }
   border-radius: ${'0.25rem'};
   font-size: 0.625rem;
   font-weight: ${theme.typography.fontWeight.semibold};

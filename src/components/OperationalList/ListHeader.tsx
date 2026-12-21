@@ -55,7 +55,7 @@ export function OperationalHeader({
         ))}
         {hasActions ? (
           <Styled.ActionsHeader id={`${idPrefix}-column-actions`} scope="col">
-            {actionsLabel}
+            <Styled.ActionsLabel>{actionsLabel}</Styled.ActionsLabel>
           </Styled.ActionsHeader>
         ) : null}
       </Styled.HeaderRow>

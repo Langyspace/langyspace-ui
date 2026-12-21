@@ -24,7 +24,16 @@ const meta = {
     size: { control: 'inline-radio', options: ['xs', 'sm', 'md', 'lg', 'xl'] },
     tone: {
       control: 'inline-radio',
-      options: ['neutral', 'brand', 'inverse'],
+      options: [
+        'neutral',
+        'brand',
+        'inverse',
+        'aqua',
+        'rose',
+        'sand',
+        'sky',
+        'stone',
+      ],
     },
   },
   component: Avatar,
@@ -150,4 +159,14 @@ export const LongNamedIdentity: Story = {
     size: 'sm',
   },
   tags: ['visual-review', 'layout-boundary'],
+}
+
+export const DirectoryColors: Story = {
+  render: () => (
+    <StoryRow>
+      {(['aqua', 'rose', 'sand', 'sky', 'stone'] as const).map((tone) => (
+        <Avatar initials="ME" tone={tone} key={tone} />
+      ))}
+    </StoryRow>
+  ),
 }

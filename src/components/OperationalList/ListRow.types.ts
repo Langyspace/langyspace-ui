@@ -34,5 +34,17 @@ export interface RowProps {
 
 export interface PrimaryNavigationProps {
   navigation: OperationalListNavigation
+  previewId?: string
   title: ReactNode
+}
+
+export interface PreviewPosition {
+  left: number
+  edge: number
+  above: boolean
+}
+
+export interface RowIdentityProps {
+  primary: OperationalListPrimaryContent
+  previewId: string
 }

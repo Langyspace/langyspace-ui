@@ -549,3 +549,46 @@ export const FiftyRows: Story = {
     await waitFor(() => expect(body.getAllByRole('menu')).toHaveLength(1))
   },
 }
+
+export const Directory: Story = {
+  tags: ['layout-boundary', 'visual-review'],
+  render: () => (
+    <Page>
+      <StoryContainer>
+        <OperationalList
+          aria-label="Contatos"
+          variant="directory"
+          columns={[leadColumns[0], leadColumns[2]]}
+          items={queueItems}
+          getItemKey={(item) => item.id}
+          primaryColumn={{
+            label: 'Pessoa',
+            render: (item, index) => ({
+              title: item.name,
+              description: `+55 00 90000-000${index + 1}`,
+              leading: (
+                <Avatar
+                  initials={item.name
+                    .split(' ')
+                    .map((part) => part.charAt(0))
+                    .join('')}
+                />
+              ),
+              preview: (
+                <>
+                  {item.name} Fernandes de Almeida
+                  <br />
+                  +55 00 90000-000{index + 1}
+                </>
+              ),
+              navigation: {
+                label: `Abrir ${item.name} Fernandes de Almeida`,
+                onNavigate: () => undefined,
+              },
+            }),
+          }}
+        />
+      </StoryContainer>
+    </Page>
+  ),
+}
