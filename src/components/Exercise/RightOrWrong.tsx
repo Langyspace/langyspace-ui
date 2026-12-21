@@ -47,7 +47,6 @@ export function RightOrWrong({
                     key={value}
                     letter={value === 'right' ? '✓' : '✗'}
                     layout="inline"
-                    density="compact"
                     state={
                       solved
                         ? value === choice

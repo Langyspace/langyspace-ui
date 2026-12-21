@@ -214,59 +214,33 @@ export const DialogueOnPhone: Story = {
   globals: { viewport: { value: 'mobile1', isRotated: false } },
   play: checkActivitySwitch,
 }
-export const DialogueGapsOnPhone: Story = {
+export const RightOrWrongOnPhone: Story = {
   args: { initialPageId: 's8' },
   globals: { viewport: { value: 'mobile1', isRotated: false } },
   play: async ({ canvasElement }) => {
     const page = canvasElement.querySelector<HTMLElement>(
       '[data-slide-id="s8"]',
     )!
-    const gaps = page.querySelectorAll<HTMLButtonElement>('[data-dialogue-gap]')
-    await expect(gaps).toHaveLength(6)
-    await document.fonts.ready
-    const heading = page.querySelector('h2')!
-    const width = page.getBoundingClientRect().width
-    if (width <= 600) {
-      await waitFor(() =>
-        expect(heading.getBoundingClientRect().width).toBeGreaterThan(
-          width * 0.85,
-        ),
-      )
-    }
-    const translations = within(page).getAllByRole('button', {
-      name: /^Translation for /,
-    })
-    await expect(translations).toHaveLength(6)
-    const translation = translations[0]!
-    const firstGap = gaps[0]!
+    const list = within(page).getByRole('list', { name: 'Right or wrong?' })
+    const items = within(list).getAllByRole('listitem')
+    await expect(items).toHaveLength(7)
+    const first = within(items[0]!)
+    await expect(first.queryByText('I’m from Brazil.')).toBeNull()
+    await userEvent.click(first.getByRole('button', { name: /Right$/ }))
+    await expect(first.getByRole('status')).toHaveTextContent('Try again.')
+    await expect(first.getByRole('button', { name: /Wrong$/ })).toBeEnabled()
+    await userEvent.click(first.getByRole('button', { name: /Wrong$/ }))
+    await expect(first.getByText('I’m from Brazil.')).toBeVisible()
+    await expect(first.getByRole('button', { name: /Right$/ })).toBeDisabled()
+    await expect(first.getByRole('button', { name: /Wrong$/ })).toBeDisabled()
     await expect(
-      firstGap.parentElement?.closest('button, [role="button"]'),
-    ).toBeNull()
-    await expect(translation).toHaveAttribute('aria-expanded', 'false')
-    translation.focus()
-    await userEvent.tab()
-    await expect(firstGap).toHaveFocus()
-    await userEvent.keyboard('{Enter}')
-    await expect(firstGap).toHaveAttribute('aria-expanded', 'true')
-    await expect(translation).toHaveAttribute('aria-expanded', 'false')
-
-    translation.focus()
-    await userEvent.keyboard(' ')
-    await expect(translation).toHaveAttribute('aria-expanded', 'true')
-    const translatedLine = page.ownerDocument.getElementById(
-      translation.getAttribute('aria-controls')!,
-    )
-    await waitFor(() => expect(translatedLine).toBeVisible())
-    await expect(firstGap).toHaveAttribute('aria-expanded', 'true')
-    await userEvent.click(translation)
-    await expect(translation).toHaveAttribute('aria-expanded', 'false')
-
-    const height = firstGap.getBoundingClientRect().height
-    for (const gap of Array.from(gaps).slice(1)) {
-      gap.scrollIntoView({ block: 'nearest' })
-      await userEvent.click(gap)
-      await expect(gap).toHaveAttribute('aria-expanded', 'true')
-      await expect(gap.getBoundingClientRect().height).toBeCloseTo(height, 0)
+      first.getByRole('button', { name: 'Listen: I’m from Brazil.' }),
+    ).toBeVisible()
+    for (const item of items.slice(1, 6)) {
+      item.scrollIntoView({ block: 'nearest' })
+      await expect(
+        within(item).getByRole('button', { name: /Right$/ }),
+      ).toBeEnabled()
     }
   },
 }
