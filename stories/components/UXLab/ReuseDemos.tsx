@@ -3,6 +3,8 @@ import { ExercisePanel } from '../../../src/components/Exercise/ExercisePanel'
 import { QuizOption } from '../../../src/components/Quiz/QuizOption'
 import { QuizFeedback } from '../../../src/components/Quiz/QuizFeedback'
 import { RevealCard } from '../../../src/components/Exercise/RevealCard'
+import { RightOrWrong } from '../../../src/components/Exercise/RightOrWrong'
+import type { RightOrWrongChoice } from '../../../src/components/Exercise/RightOrWrong.types'
 import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { LearningDialogue } from '../../../src/components/Exercise/LearningDialogue'
 import { GuessWho, DialogueQuestions } from '../../materials/A101/A101.sections'
@@ -318,65 +320,42 @@ export function YourTurnDemo() {
   )
 }
 export function RightOrWrongDemo() {
-  const [answers, setAnswers] = useState<Record<string, boolean>>({})
-  const [own, setOwn] = useState(false)
+  const [choices, setChoices] = useState<
+    Record<string, RightOrWrongChoice | undefined>
+  >({})
   const speech = useLabSpeech()
+  const rows = data.a101Corrections.map((row, index) => ({
+    id: String(index),
+    sentence: row.s,
+    correctChoice: ('ok' in row && row.ok === true
+      ? 'right'
+      : 'wrong') as RightOrWrongChoice,
+    correction: 'a' in row ? row.a : undefined,
+    reason: row.why,
+    model: ('a' in row ? row.a : row.s) ?? row.s,
+  }))
   return (
-    <Common.Stack>
-      {data.a101Corrections.map((row, index) => {
-        const correct = 'ok' in row && row.ok === true
-        const value = answers[String(index)]
-        const solved = value === correct
-        const answer = ('a' in row ? row.a : row.s) ?? row.s
-        return (
-          <Common.Surface key={row.s}>
-            <Common.Row>
-              <Common.Number>{index + 1}</Common.Number>
-              <strong>{row.s}</strong>
-            </Common.Row>
-            {solved ? (
-              <QuizFeedback tone="correct">
-                {answer} · {row.why}
-              </QuizFeedback>
-            ) : (
-              <Common.Row>
-                {['Right', 'Wrong'].map((label, i) => (
-                  <Common.Action
-                    key={label}
-                    type="button"
-                    variant="secondary"
-                    onClick={() => {
-                      const value = i === 0
-                      setAnswers((old) => ({ ...old, [index]: value }))
-                      if (value === correct) speech.play(answer)
-                    }}
-                  >
-                    {label}
-                  </Common.Action>
-                ))}
-              </Common.Row>
-            )}
-            {value !== undefined && !solved ? (
-              <QuizFeedback tone="wrong">Tente de novo.</QuizFeedback>
-            ) : null}
-          </Common.Surface>
-        )
-      })}
-      <Common.Surface>
-        <Common.Heading>One from today</Common.Heading>
-        <p>
-          A professora diz uma frase sua de hoje. Diga de novo, do jeito certo.
-        </p>
-        <Common.Action
-          type="button"
-          variant="secondary"
-          aria-pressed={own}
-          onClick={() => setOwn(!own)}
-        >
-          {own ? '✓ Corrigiu a frase' : 'Corrigiu?'}
-        </Common.Action>
-      </Common.Surface>
-    </Common.Stack>
+    <RightOrWrong
+      aria-label="Right or wrong?"
+      items={rows.map(({ model, ...row }) => ({
+        ...row,
+        audioLabel: `Listen: ${model}`,
+      }))}
+      choices={choices}
+      onChoose={(id, choice) => {
+        setChoices((old) => ({ ...old, [id]: choice }))
+        const row = rows.find((entry) => entry.id === id)
+        if (row && row.correctChoice === choice) speech.play(row.model)
+      }}
+      onPlay={(id) => {
+        const row = rows.find((entry) => entry.id === id)
+        if (row) speech.play(row.model)
+      }}
+      closing={{
+        title: 'One from today',
+        text: 'A professora diz uma frase sua de hoje. Diga de novo, do jeito certo.',
+      }}
+    />
   )
 }
 export function HomeworkDemo() {

@@ -15,6 +15,7 @@
     "noUnusedLocals": true,
     "noUncheckedIndexedAccess": true,
     "noUnusedParameters": true,
+    "paths": { "@langyspace/ui": ["./src/index.ts"] },
     "skipLibCheck": true,
     "strict": true,
     "target": "ES2022",

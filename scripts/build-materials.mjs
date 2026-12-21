@@ -62,6 +62,9 @@ await build({
   configFile: false,
   root: resolve(root, 'stories/materials/Standalone'),
   base: './',
+  resolve: {
+    alias: { '@langyspace/ui': resolve(root, 'src/index.ts') },
+  },
   publicDir: false,
   plugins: [
     ...(reuseDirectory

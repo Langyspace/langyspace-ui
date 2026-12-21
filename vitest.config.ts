@@ -3,10 +3,12 @@ import { fileURLToPath } from 'node:url'
 import { storybookTest } from '@storybook/addon-vitest/vitest-plugin'
 import { playwright } from '@vitest/browser-playwright'
 import { defineConfig } from 'vitest/config'
+import { publicPackageAlias } from './vite.config'
 
 const dirname = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig({
+  resolve: { alias: publicPackageAlias },
   test: {
     coverage: {
       include: ['src/**/*.{ts,tsx}'],

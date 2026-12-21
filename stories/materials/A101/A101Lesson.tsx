@@ -2,6 +2,7 @@ import { ReviewedLesson } from '../shared/ReviewedLesson'
 import type { ReviewedPage } from '../shared/ReviewedLesson.types'
 import { PictureStrip } from '../../../src/components/Exercise/PictureStrip'
 import { CountryFeelingRoleplay } from './CountryFeelingRoleplay'
+import { A101RightOrWrong } from './A101RightOrWrong'
 import { MaterialPersonalDialogue } from '../shared/MaterialPersonalDialogue'
 import type { MaterialPersonalDialogueTurn } from '../shared/MaterialPersonalDialogue.types'
 import personalConversations from './A101.personal-conversations.json'
@@ -95,6 +96,7 @@ export function A101Lesson({ initialPageId, learnerName }: A101LessonProps) {
             }
           />
         ),
+        s8: ({ speech }) => <A101RightOrWrong speech={speech} />,
         s10: <CountryFeelingRoleplay />,
         s_greeting_visits: (
           <PictureStrip

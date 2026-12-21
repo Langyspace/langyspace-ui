@@ -6,6 +6,7 @@ import { VocabularyGrid } from '../../../src/components/Exercise/VocabularyGrid'
 import { LearningDialogue } from '../../../src/components/Exercise/LearningDialogue'
 import { RevealCard } from '../../../src/components/Exercise/RevealCard'
 import { MatchPairs } from '../../../src/components/Exercise/MatchPairs'
+import { RightOrWrong } from '../../../src/components/Exercise/RightOrWrong'
 const items = [
   {
     id: 'happy',
@@ -152,6 +153,64 @@ describe('shared exercise contracts', () => {
     expect(screen.getByRole('button', { name: /I’m Ana/ })).toBeDisabled()
     expect(screen.getByRole('status')).toHaveTextContent('Correto!')
   })
+  it('delegates right-or-wrong judgements and reveals the model only when the product marks it solved', () => {
+    const onChoose = vi.fn()
+    const onPlay = vi.fn()
+    const items = [
+      {
+        id: 'from',
+        sentence: 'I from Brazil.',
+        correctChoice: 'wrong' as const,
+        correction: 'I’m from Brazil.',
+        reason: 'Faltou o verbo.',
+        audioLabel: 'Listen: I’m from Brazil.',
+      },
+    ]
+    const { rerender } = render(
+      <RightOrWrong
+        items={items}
+        choices={{}}
+        onChoose={onChoose}
+        onPlay={onPlay}
+      />,
+    )
+    const right = screen.getByRole('button', { name: /Right/ })
+    const wrong = screen.getByRole('button', { name: /Wrong/ })
+    expect(screen.queryByText('I’m from Brazil.')).not.toBeInTheDocument()
+    fireEvent.click(right)
+    expect(onChoose).toHaveBeenCalledWith('from', 'right')
+    expect(screen.queryByText('I’m from Brazil.')).not.toBeInTheDocument()
+    rerender(
+      <RightOrWrong
+        items={items}
+        choices={{ from: 'right' }}
+        onChoose={onChoose}
+        onPlay={onPlay}
+      />,
+    )
+    expect(screen.getByRole('status')).toHaveTextContent('Try again.')
+    expect(right).toHaveAttribute('aria-pressed', 'true')
+    expect(wrong).not.toBeDisabled()
+    rerender(
+      <RightOrWrong
+        items={items}
+        choices={{ from: 'wrong' }}
+        onChoose={onChoose}
+        onPlay={onPlay}
+        playingId="from"
+      />,
+    )
+    expect(screen.getByText('I’m from Brazil.')).toBeInTheDocument()
+    expect(screen.getByText('Faltou o verbo.')).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: /Right/ })).toBeDisabled()
+    expect(screen.getByRole('button', { name: /Wrong/ })).toBeDisabled()
+    const play = screen.getByRole('button', {
+      name: 'Listen: I’m from Brazil.',
+    })
+    expect(play).toHaveAttribute('aria-pressed', 'true')
+    fireEvent.click(play)
+    expect(onPlay).toHaveBeenCalledWith('from')
+  })
   it('renders all five contracts on the server without browser services', () => {
     const html = renderToString(
       <ExercisePanel title="Example">
@@ -169,6 +228,11 @@ describe('shared exercise contracts', () => {
           onQuestionSelect={() => {}}
           onAnswerSelect={() => {}}
         />
+        <RightOrWrong
+          items={[{ id: 'a', sentence: 'I’m cold.', correctChoice: 'right' }]}
+          choices={{}}
+          onChoose={() => {}}
+        />
       </ExercisePanel>,
     )
     for (const marker of [
@@ -177,6 +241,7 @@ describe('shared exercise contracts', () => {
       'learning-dialogue',
       'reveal-card',
       'match-pairs',
+      'right-or-wrong',
     ])
       expect(html).toContain(`lsui-sc-${marker}`)
   })
