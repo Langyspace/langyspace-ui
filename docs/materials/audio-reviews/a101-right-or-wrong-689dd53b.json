@@ -1,0 +1,25 @@
+{
+  "reviewer": "Marcos (conta GitHub MarcosLaboriosi)",
+  "date": "2026-12-21",
+  "revision": "689dd53b0f6c918496ace5183fd528d3ce941f75",
+  "pullRequest": "https://github.com/Langyspace/langyspace-ui/pull/144",
+  "confirmedListening": "Marcos ouviu as seis gravações reaproveitadas na página nova “Right or wrong?” da A1.01 (FE80.0, FE80.4, FE94.4, R.T3, FE80.1, FE80.2), enviadas na sessão de trabalho em 2026-12-21, e confirmou por escrito que ouviu antes do registro.",
+  "playbackEvidence": "Automação no Storybook abriu Materials/A1.01 na página s8, acertou cada uma das seis frases, acionou o botão Listen de cada modelo e verificou aria-pressed ativo (gravação encontrada e em reprodução) sem erros de console; os arquivos são os mesmos já publicados na A1.01, apenas com um contexto novo.",
+  "contexts": [
+    "A1.01, Teacher s8, Right or wrong?: modelo de cada frase após o julgamento correto",
+    "A1.01, Teacher s8, One from today: sem áudio"
+  ],
+  "checks": ["arquivo", "primeiro-clique", "repeticao", "contexto"],
+  "targets": [
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/A101/A101.review.json",
+      "sha256": "9d13bc656b30c7af80d9bb6be37e15caa38cd5a0444e0bc4ea47fb7bf690a5bd"
+    },
+    {
+      "kind": "vinculo",
+      "path": "stories/materials/A101/A101.right-or-wrong.json",
+      "sha256": "3d550f702258ce503e7ac99ce4914f9c79fa5f1a3c756baba2c2f5b41acfbfbd"
+    }
+  ]
+}

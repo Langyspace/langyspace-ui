@@ -1,0 +1,56 @@
+{
+  "items": [
+    {
+      "id": "from-brazil",
+      "sentence": "I from Brazil.",
+      "correctChoice": "wrong",
+      "correction": "I’m from Brazil.",
+      "reason": "Faltou o verbo: I am = I’m.",
+      "audioId": "FE80.0",
+      "audioText": "I’m from Brazil."
+    },
+    {
+      "id": "is-tired",
+      "sentence": "I is tired.",
+      "correctChoice": "wrong",
+      "correction": "I’m tired.",
+      "reason": "Com I, o verbo é am: I am = I’m.",
+      "audioId": "FE80.4",
+      "audioText": "I’m tired."
+    },
+    {
+      "id": "cold",
+      "sentence": "I’m cold.",
+      "correctChoice": "right",
+      "reason": "“Estou com frio” em inglês é só I’m cold.",
+      "audioId": "FE94.4",
+      "audioText": "I’m cold."
+    },
+    {
+      "id": "how-you-are",
+      "sentence": "Nice to meet you too. How you are?",
+      "correctChoice": "wrong",
+      "correction": "Nice to meet you too. How are you?",
+      "reason": "Na pergunta, are vem antes de you.",
+      "audioId": "R.T3",
+      "audioText": "Nice to meet you too. How are you?"
+    },
+    {
+      "id": "the-korea",
+      "sentence": "I’m from the South Korea.",
+      "correctChoice": "wrong",
+      "correction": "I’m from South Korea.",
+      "reason": "Países não levam the. Na aula, só the United States.",
+      "audioId": "FE80.1",
+      "audioText": "I’m from South Korea."
+    },
+    {
+      "id": "the-usa",
+      "sentence": "I’m from the United States.",
+      "correctChoice": "right",
+      "reason": "Este é o único país da aula com the.",
+      "audioId": "FE80.2",
+      "audioText": "I’m from the United States."
+    }
+  ]
+}

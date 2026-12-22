@@ -589,103 +589,12 @@
     },
     {
       "id": "s8",
-      "kind": "dialogue",
-      "title": "Complete the conversation",
-      "instruction": "You are Ana and Teacher is Kim. Say the missing words as you practise, then swap roles",
-      "minutes": 2,
-      "eyebrow": "Guided conversation · Fill in the blanks",
-      "lines": [
-        {
-          "id": "D110.1",
-          "speaker": "Ana",
-          "text": "Good morning! What's your name?",
-          "audioText": "Good morning! What's your name?",
-          "translation": "Bom dia! Qual é seu nome?",
-          "parts": [
-            "",
-            {
-              "id": "introduction110.gap.1",
-              "answer": "Good morning"
-            },
-            "! What's your name?"
-          ]
-        },
-        {
-          "id": "D110.2",
-          "speaker": "Kim",
-          "text": "Good morning! My name is Kim. And you?",
-          "audioText": "Good morning! My name is Kim. And you?",
-          "translation": "Bom dia! Meu nome é Kim. E você?",
-          "parts": [
-            "Good morning! My ",
-            {
-              "id": "introduction110.gap.2",
-              "answer": "name"
-            },
-            " is Kim. And you?"
-          ]
-        },
-        {
-          "id": "D110.3",
-          "speaker": "Ana",
-          "text": "I'm Ana. Nice to meet you!",
-          "audioText": "I'm Ana. Nice to meet you!",
-          "translation": "Eu sou a Ana. Prazer em te conhecer!",
-          "parts": [
-            "I'm Ana. Nice to ",
-            {
-              "id": "introduction110.gap.3",
-              "answer": "meet you"
-            },
-            "!"
-          ]
-        },
-        {
-          "id": "D110.4",
-          "speaker": "Kim",
-          "text": "Nice to meet you, too! Where are you from?",
-          "audioText": "Nice to meet you, too! Where are you from?",
-          "translation": "Prazer em te conhecer também! De onde você é?",
-          "parts": [
-            "Nice to meet you, too! Where are you ",
-            {
-              "id": "introduction110.gap.4",
-              "answer": "from"
-            },
-            "?"
-          ]
-        },
-        {
-          "id": "D110.5",
-          "speaker": "Ana",
-          "text": "I'm from Brazil. How are you?",
-          "audioText": "I'm from Brazil. How are you?",
-          "translation": "Eu sou do Brasil. Como você está?",
-          "parts": [
-            "I'm from Brazil. ",
-            {
-              "id": "introduction110.gap.5",
-              "answer": "How are you"
-            },
-            "?"
-          ]
-        },
-        {
-          "id": "D110.6",
-          "speaker": "Kim",
-          "text": "I'm good, thanks! I'm very happy today!",
-          "audioText": "I'm good, thanks! I'm very happy today!",
-          "translation": "Estou bem, obrigada! Estou muito feliz hoje!",
-          "parts": [
-            "I'm good, thanks! I'm very ",
-            {
-              "id": "introduction110.gap.6",
-              "answer": "happy"
-            },
-            " today!"
-          ]
-        }
-      ]
+      "kind": "activity",
+      "columns": 1,
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Say the right sentence, then listen and repeat",
+      "eyebrow": "Grammar · Right or wrong?",
+      "minutes": 3
     },
     {
       "id": "s_personal111",

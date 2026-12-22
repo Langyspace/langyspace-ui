@@ -19,6 +19,8 @@ import type { RevealGuidanceLevel } from '../../../src/components/Exercise/Revea
 import { FieldRoot } from '../../../src/components/Form/FieldRoot'
 import { TextInput } from '../../../src/components/Form/TextInput'
 import { MatchPairs } from '../../../src/components/Exercise/MatchPairs'
+import { RightOrWrong } from '../../../src/components/Exercise/RightOrWrong'
+import type { RightOrWrongChoice } from '../../../src/components/Exercise/RightOrWrong.types'
 import { feelings, image } from '../../materials/A101/A101.data'
 import * as Styled from './ExerciseComponents.stories.styles'
 import readingLesson from '../../materials/Course/lessons/b1-01.json'
@@ -78,6 +80,9 @@ function ComponentsPreview() {
   const [selected, setSelected] = useState<string>()
   const [matches, setMatches] = useState<Record<string, string>>({})
   const [incorrect, setIncorrect] = useState<string>()
+  const [judgements, setJudgements] = useState<
+    Record<string, RightOrWrongChoice | undefined>
+  >({})
   return (
     <Styled.Preview>
       <ExercisePanel title="Vocabulary" counter="1 / 2">
@@ -134,13 +139,41 @@ function ComponentsPreview() {
           matches.name ? 'Correto!' : incorrect ? 'Tente outra resposta.' : ''
         }
       />
+      <RightOrWrong
+        aria-label="Right or wrong?"
+        items={[
+          {
+            id: 'from',
+            sentence: 'I from Brazil.',
+            correctChoice: 'wrong',
+            correction: 'I’m from Brazil.',
+            reason: 'Faltou o verbo: I am = I’m.',
+          },
+          {
+            id: 'cold',
+            sentence: 'I’m cold.',
+            correctChoice: 'right',
+            reason: '“Estou com frio” em inglês é só I’m cold.',
+          },
+        ]}
+        choices={judgements}
+        onChoose={(id, choice) =>
+          setJudgements((old) => ({ ...old, [id]: choice }))
+        }
+      />
     </Styled.Preview>
   )
 }
 const meta = {
   title: 'Exercise/Components',
   component: ExercisePanel,
-  subcomponents: { VocabularyGrid, LearningDialogue, RevealCard, MatchPairs },
+  subcomponents: {
+    VocabularyGrid,
+    LearningDialogue,
+    RevealCard,
+    MatchPairs,
+    RightOrWrong,
+  },
   render: () => <ComponentsPreview />,
   tags: ['visual-review'],
 } satisfies Meta

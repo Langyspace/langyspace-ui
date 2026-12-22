@@ -672,6 +672,13 @@ export type { MatchPairsProps } from './components/Exercise/MatchPairs.types'
 export type { VocabularyItem } from './components/Exercise/VocabularyGrid.types'
 export type { LearningDialogueLine } from './components/Exercise/LearningDialogue.types'
 export type { MatchPairItem } from './components/Exercise/MatchPairs.types'
+export { RightOrWrong } from './components/Exercise/RightOrWrong'
+export type {
+  RightOrWrongChoice,
+  RightOrWrongItem,
+  RightOrWrongLabels,
+  RightOrWrongProps,
+} from './components/Exercise/RightOrWrong.types'
 
 export { CallSimulation } from './components/InteractiveMaterial/CallSimulation'
 export type { CallSimulationProps } from './components/InteractiveMaterial/CallSimulation.types'

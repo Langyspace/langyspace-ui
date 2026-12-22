@@ -800,6 +800,32 @@ export const publicComponentContracts = [
   },
   {
     browserSmoke: complete,
+    exportName: 'RightOrWrong',
+    interactive: true,
+    ownerPath: 'src/components/Exercise/RightOrWrong.tsx',
+    runtimeMarker: 'lsui-sc-right-or-wrong',
+    ssrSmoke: complete,
+    story: {
+      ...complete,
+      path: 'stories/components/Exercise/ExerciseComponents.stories.tsx',
+      title: 'Exercise/Components',
+    },
+    test: {
+      ...complete,
+      path: 'test/components/Exercise/ExerciseComponents.test.tsx',
+    },
+    reference: {
+      propsPath: 'src/components/Exercise/RightOrWrong.types.ts',
+      documentation: {
+        path: 'docs/components/exercises.md',
+        anchor: 'rightorwrong',
+      },
+      consumers: [],
+    },
+    visual: true,
+  },
+  {
+    browserSmoke: complete,
     exportName: 'VoiceMessageExercise',
     interactive: true,
     ownerPath: 'src/components/VoiceMessage/VoiceMessageExercise.tsx',

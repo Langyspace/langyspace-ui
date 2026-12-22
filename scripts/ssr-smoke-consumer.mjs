@@ -27,6 +27,14 @@ for (const [name, props] of [
   ['LearningDialogue', { lines: [] }],
   ['RevealCard', { children: 'Prompt', answer: 'Answer', revealed: false }],
   [
+    'RightOrWrong',
+    {
+      items: [{ id: 'a', sentence: 'I’m cold.', correctChoice: 'right' }],
+      choices: {},
+      onChoose() {},
+    },
+  ],
+  [
     'MatchPairs',
     {
       questions: [],

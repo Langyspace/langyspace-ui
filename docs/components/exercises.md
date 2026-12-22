@@ -81,6 +81,10 @@ Controlled native button with a numbered marker, prompt, hidden answer and expan
 
 Two named groups with stable question/answer ids. Products supply the selected question, completed matches, incorrect answer and handlers. Only the product evaluates correctness. Completed choices are disabled; status text and check/cross marks expose feedback beyond color. Long content wraps in both columns and remains usable at narrow widths.
 
+## RightOrWrong
+
+Numbered sentences, each judged with two inline `QuizOption` buttons (Right / Wrong). The product supplies `items` with the known `correctChoice`, keeps the latest `choices` and handles `onChoose`; the library evaluates nothing. A correct judgement locks the item and reveals the model sentence (`correction`, or the sentence itself when it was already right), an optional `reason` in the learner's language and, with `onPlay` and `audioLabel`, a play button for the product's recording. A wrong judgement shows a retry feedback and keeps both buttons active. Answer sounds come from `QuizOption.feedbackOutcome`. `closing` ends the list with a dashed card (title and text), such as a prompt about the learner's own sentence. Lesson code imports it from `@langyspace/ui`, which resolves to the library source inside this repository.
+
 ## QuizOption compact density
 
 `density="compact"` opts into the reference's 47px slide option with a 36px letter marker, using the existing default/correct/wrong/dim contract. The default `regular` density retains the existing practice appearance.
@@ -164,7 +168,6 @@ The page containing regular scene vocabulary can select `SlidePage width={{ voca
 
 Usar [`QuestionList`](question-list.md) para perguntas factuais. O enunciado revela a resposta abaixo e cada dica usa a lâmpada dentro de seu card. Uma única dica ou resposta fica aberta por lista. A interação pessoal usa os balões de `LearningDialogue` com apoios e pelo menos três pares de fala quando a prática for completa.
 
-
 ### Slide appearance control
 
 `SlideDeck themeToggle={{ mode, onToggle }}` adds a controlled sun/moon icon immediately before the answer-sound control. `mode` is `dark` or `light`; `onToggle` belongs to the consumer, which also supplies the matching ThemeProvider. Omit the prop to preserve the existing generic deck. The button is named “Tema claro”, exposes its state with aria-pressed and names its next action in the tooltip. It does not change navigation, audio or exercise state.
@@ -175,11 +178,9 @@ VocabularyControls accepts optional `onReset` and `labels.reset` for a third neu
 
 `ExercisePanel variant="reading"` apresenta um título e parágrafos diretos, com tipografia maior de leitura e espaçamento natural. Não cria From/Subject, controles extras, altura fixa ou scroll interno. O consumidor compõe Questions na segunda coluna de SlidePage e usa seu play no título para a narração.
 
-
 ### Quiz dentro de prévias de dispositivo
 
 MobileFrame screenMode="application-responsive" usa o espaço real da tela, sem reduzir fontes por transform. Compor QuizSession presentation="preview" para chrome compacto e revisão da resposta. Após feedback, somente a opção selecionada é repetida; em viewport abaixo de22rem de altura útil, a explicação e Próxima substituem a área da pergunta/opções. O header de progresso e a explicação permanecem. A apresentação session, padrão, mantém todas as alternativas e o comportamento existente. Application continua sendo o viewport360×640 legado para os demais exercícios.
-
 
 ## Shared vocabulary example
 
