@@ -8,9 +8,10 @@ export { Marker } from './Exercise.shared.styles'
 export const List = styled.ol.withConfig({
   componentId: 'lsui-sc-right-or-wrong',
 })`
-  display: flex;
-  flex-direction: column;
-  gap: ${theme.spacing[3]};
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: ${theme.spacing[2]} ${theme.spacing[3]};
+  align-items: start;
   width: 100%;
   min-width: 0;
   margin: 0;
@@ -18,10 +19,7 @@ export const List = styled.ol.withConfig({
   list-style: none;
   color: ${(p) => recipe(p).foreground};
   font-family: ${theme.typography.fontFamily.sans};
-  line-height: 1.5;
-  @container (max-height: ${theme.viewportHeights.lg}) {
-    gap: ${theme.spacing[2]};
-  }
+  line-height: 1.4;
 `
 
 export const Item = styled.li<{ $solved: boolean }>`
@@ -34,7 +32,7 @@ export const Item = styled.li<{ $solved: boolean }>`
   row-gap: ${theme.spacing[2]};
   align-items: start;
   min-width: 0;
-  padding: ${theme.spacing[3]} ${theme.spacing[4]};
+  padding: ${theme.spacing[2]} ${theme.spacing[3]};
   border: 1.5px solid
     ${(p) =>
       p.$solved
@@ -44,19 +42,13 @@ export const Item = styled.li<{ $solved: boolean }>`
   border-radius: ${theme.radius.xl};
   background: ${(p) => recipe(p).surface};
   transition: border-color 0.14s ease;
-  @container (max-width: ${theme.breakpoints.sm}) {
-    padding: ${theme.spacing[3]};
-  }
 `
 
 export const ItemMarker = styled.div`
   grid-area: marker;
   display: flex;
   align-items: center;
-  min-height: ${theme.spacing[12]};
-  @container (max-width: ${theme.breakpoints.sm}) {
-    min-height: ${theme.spacing[8]};
-  }
+  min-height: ${theme.spacing[10]};
 `
 
 export const SentenceRow = styled.div`
@@ -65,15 +57,16 @@ export const SentenceRow = styled.div`
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: ${theme.spacing[2]} ${theme.spacing[4]};
+  gap: ${theme.spacing[2]} ${theme.spacing[3]};
   min-width: 0;
+  min-height: ${theme.spacing[10]};
 `
 
 export const Sentence = styled.p`
-  flex: 1 1 14rem;
+  flex: 1 1 8rem;
   min-width: 0;
   margin: 0;
-  font-size: ${theme.typography.fontSize.lg};
+  font-size: ${theme.typography.fontSize.md};
   font-weight: ${theme.typography.fontWeight.semibold};
   overflow-wrap: anywhere;
 `
@@ -97,12 +90,12 @@ export const Solution = styled.div`
   flex: 1;
   flex-wrap: wrap;
   align-items: center;
-  gap: ${theme.spacing[1]} ${theme.spacing[3]};
+  gap: 0 ${theme.spacing[2]};
   min-width: 0;
 `
 
 export const Model = styled.strong`
-  font-size: ${theme.typography.fontSize.lg};
+  font-size: ${theme.typography.fontSize.md};
   overflow-wrap: anywhere;
 `
 
@@ -112,10 +105,11 @@ export const Reason = styled.span`
 `
 
 export const Footer = styled.li`
+  grid-column: 1 / -1;
   display: grid;
   gap: ${theme.spacing[1]};
   min-width: 0;
-  padding: ${theme.spacing[3]} ${theme.spacing[4]};
+  padding: ${theme.spacing[2]} ${theme.spacing[3]};
   border: 1.5px dashed ${(p) => recipe(p).border};
   border-radius: ${theme.radius.xl};
   color: ${(p) => recipe(p).foreground};
@@ -123,11 +117,11 @@ export const Footer = styled.li`
 `
 
 export const FooterTitle = styled.strong`
-  font-size: ${theme.typography.fontSize.lg};
+  font-size: ${theme.typography.fontSize.md};
 `
 
 export const FooterText = styled.p`
   margin: 0;
   color: ${(p) => recipe(p).muted};
-  font-size: ${theme.typography.fontSize.md};
+  font-size: ${theme.typography.fontSize.sm};
 `
