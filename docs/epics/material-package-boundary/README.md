@@ -154,3 +154,21 @@ Before relocating lessons, decide repository ownership, publish a version
 that includes the authoring entry and verify consumers against that version.
 Preserve the opening package, notices, media, catalog projection and cache
 order. Revert the candidate as a unit if consumer tests regress.
+
+## Local reader acceptance
+
+Run `pnpm run build:materials --out .local/materials-artifact` from a committed
+revision with the locked dependencies and the matching Playwright Chromium
+already installed. Use a dedicated output directory. Both this command and
+the direct generator check the source import boundary, then build separately
+and verify the generated inventory, the revision reported by the reader and
+the six dialogue translations offline. A rejection stops the command before
+replacement. The final JSON line is the build receipt. Save it separately
+from the artifact. Never recreate it by reading a received manifest.
+
+To check a later copy before local handoff, run
+`node scripts/check-reader-delivery.mjs <artifact> <saved-receipt.json>`.
+Run `node --test scripts/prepare-reader-delivery.node-test.mjs` to check refusal
+of a stale candidate. Preview builds stay unverified and carry
+`sourceClean=false`. Give previews their own directory. Keep both portal
+preflight checks. Local acceptance does not publish or adopt a package.
