@@ -29,7 +29,7 @@ export const Item = styled.li<{ $solved: boolean }>`
     'marker sentence'
     'marker support';
   column-gap: ${theme.spacing[3]};
-  row-gap: ${theme.spacing[2]};
+  row-gap: ${theme.spacing[1]};
   align-items: start;
   min-width: 0;
   padding: ${theme.spacing[2]} ${theme.spacing[3]};
@@ -100,16 +100,17 @@ export const Model = styled.strong`
 `
 
 export const Reason = styled.span`
-  flex-basis: 100%;
   font-size: ${theme.typography.fontSize.sm};
 `
 
 export const Footer = styled.li`
   grid-column: 1 / -1;
-  display: grid;
-  gap: ${theme.spacing[1]};
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 ${theme.spacing[2]};
   min-width: 0;
-  padding: ${theme.spacing[2]} ${theme.spacing[3]};
+  padding: ${theme.spacing[1]} ${theme.spacing[3]};
   border: 1.5px dashed ${(p) => recipe(p).border};
   border-radius: ${theme.radius.xl};
   color: ${(p) => recipe(p).foreground};
