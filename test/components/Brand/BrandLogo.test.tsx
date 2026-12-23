@@ -16,9 +16,15 @@ it('selects real brand identity while preserving the native image contract', () 
 
   expect(loaded).toHaveBeenCalledOnce()
 
+  rerender(<BrandLogo appearance="inverse" />)
+
+  const inverse = screen.getByRole('img', { name: 'Langy.space' })
+  const inverseSource = inverse.getAttribute('src')
+
+  expect(inverseSource).not.toBe(original)
+
   rerender(<BrandLogo appearance="inverse" orientation="stacked" />)
 
-  expect(
-    screen.getByRole('img', { name: 'Langy.space' }).getAttribute('src'),
-  ).not.toBe(original)
+  expect(inverse.getAttribute('src')).toBe(inverseSource)
+  expect(inverse.hasAttribute('orientation')).toBe(false)
 })

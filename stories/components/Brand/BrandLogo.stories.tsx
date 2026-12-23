@@ -13,3 +13,8 @@ export default meta
 type Story = StoryObj<typeof meta>
 
 export const Default: Story = {}
+
+export const Inverse: Story = {
+  args: { appearance: 'inverse' },
+  globals: { backgrounds: { value: 'dark' } },
+}
