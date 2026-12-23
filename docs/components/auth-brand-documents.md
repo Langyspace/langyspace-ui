@@ -180,9 +180,10 @@ Cuidados: O produto adapta Router e destino; não embutir lógica de navegação
 
 ## BrandLogo
 
-Imagem de marca com quatro assets reais por orientação horizontal/stacked e aparência default/inverse.
+Logo da Langy em um único desenho: letras pretas (`default`, fundos claros) ou brancas (`inverse`, fundos escuros).
+Para trocar a logo dos portais, substitua `src/assets/brand/logo.svg` e `logo-inverse.svg`.
 
-Contrato: orientation, appearance, alt e atributos/ref de img, exceto src/children.
+Contrato: appearance, alt e atributos/ref de img, exceto src/children. `orientation` está obsoleta e não muda a imagem.
 
 Cuidados: A seleção de asset é explícita e tipada. Definir alt vazio se texto adjacente já identifica a marca; preservar proporção.
 
