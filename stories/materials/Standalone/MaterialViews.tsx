@@ -29,6 +29,11 @@ const DevChangeReview = lazy(() =>
     default: m.DevChangeReviewLesson,
   })),
 )
+const BoardingPassViagem01 = lazy(() =>
+  import('../BoardingPassViagem01/BoardingPassViagem01Lesson').then((m) => ({
+    default: m.BoardingPassViagem01Lesson,
+  })),
+)
 const DevOneOnOne = lazy(() =>
   import('../DevOneOnOne/DevOneOnOneLesson').then((m) => ({
     default: m.DevOneOnOneLesson,
@@ -94,6 +99,7 @@ export function MaterialView({
   if (materialKey === 'extra-dev-support') return <DevSupport />
   if (materialKey === 'extra-dev-change-review') return <DevChangeReview />
   if (materialKey === 'extra-dev-one-on-one') return <DevOneOnOne />
+  if (materialKey === 'bp-viagem-01') return <BoardingPassViagem01 />
   if (materialKey === 'extra-dev-study') return <DevStudy />
   if (materialKey === 'extra-dev-interviews') return <DevInterviews />
   if (materialKey === 'extra-dev-first-day') return <DevFirstDay />

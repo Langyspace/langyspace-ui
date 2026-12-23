@@ -1,0 +1,313 @@
+{
+  "materialKey": "bp-viagem-01",
+  "pages": [
+    {
+      "title": "Check-in, please!",
+      "instruction": "Check in for a flight, ask for things politely and solve a small problem at the airport"
+    },
+    {
+      "title": "Welcome on board",
+      "instruction": "Answer in one or two sentences. Everyone answers a different question"
+    },
+    {
+      "title": "Name the pictures",
+      "instruction": "Say each word in English, then click a picture to check and listen"
+    },
+    {
+      "title": "Listen and answer",
+      "instruction": "Ana is flying to Dublin tomorrow. Listen to Kim’s message and find out how to get ready"
+    },
+    {
+      "title": "Practise the conversation",
+      "instruction": "Ana is at the check-in desk with Cian. Listen, practise in pairs, swap roles, then answer the questions"
+    },
+    {
+      "title": "Polite requests",
+      "instruction": "Use these patterns to ask for things at the airport. Make one request to the classmate on your right"
+    },
+    {
+      "title": "The busy check-in desk",
+      "instruction": "Flight LG 2027 to Dublin is full and every passenger has a small problem. One person is the agent; the others take a passenger card. Swap roles after three minutes"
+    },
+    {
+      "title": "Watch and answer",
+      "instruction": "Watch a real check-in. Listen for the questions the agent asks"
+    },
+    {
+      "title": "Have a free conversation",
+      "instruction": "Where would you like to go on your next trip, and what would you ask for at the airport?"
+    },
+    {
+      "title": "Class complete — your homework",
+      "instruction": "Review the airport words, practise the check-in phrases and send your teacher a voice note"
+    }
+  ],
+  "warmup": [
+    "Where would you love to fly in 2027? Why?",
+    "What’s the best trip you’ve ever taken?",
+    "Why do you want to travel in English?",
+    "Window or aisle? Tell us why.",
+    "What do you always pack in your hand luggage?",
+    "Who do you usually travel with?"
+  ],
+  "vocabulary": [
+    {
+      "id": "V.1",
+      "word": "passport",
+      "translation": "passaporte",
+      "example": "Can I see your passport, please?"
+    },
+    {
+      "id": "V.2",
+      "word": "checked bag",
+      "translation": "mala despachada",
+      "example": "One checked bag is included"
+    },
+    {
+      "id": "V.3",
+      "word": "boarding pass",
+      "translation": "cartão de embarque",
+      "example": "Here’s your boarding pass"
+    },
+    {
+      "id": "V.4",
+      "word": "window seat",
+      "translation": "assento na janela",
+      "example": "Could I have a window seat, please?"
+    },
+    {
+      "id": "V.5",
+      "word": "aisle seat",
+      "translation": "assento no corredor",
+      "example": "I’d like an aisle seat, please"
+    },
+    {
+      "id": "V.6",
+      "word": "gate",
+      "translation": "portão de embarque",
+      "example": "Boarding is at gate 12"
+    }
+  ],
+  "note": {
+    "id": "N.1",
+    "text": "Hi Ana! Quick tip for tomorrow. Get to the airport two hours early, because the check-in desk gets really busy. The limit for your bag is twenty-three kilos, so don’t pack too much! And ask for a window seat. The view of Dublin is amazing when you land. See you soon!"
+  },
+  "noteQuestions": [
+    {
+      "id": "note.q1",
+      "prompt": "When should Ana get to the airport?",
+      "hint": "Listen for how early",
+      "answer": "Two hours early, because the check-in desk gets busy"
+    },
+    {
+      "id": "note.q2",
+      "prompt": "What’s the limit for her bag?",
+      "hint": "Listen for a number of kilos",
+      "answer": "Twenty-three kilos"
+    },
+    {
+      "id": "note.q3",
+      "prompt": "Which seat does Kim suggest, and why?",
+      "hint": "Think about the view",
+      "answer": "A window seat, because the view of Dublin is amazing"
+    }
+  ],
+  "dialogue": [
+    {
+      "id": "D.1",
+      "speaker": "Cian",
+      "text": "Good evening! Can I see your passport, please?",
+      "translation": "Boa noite! Posso ver o seu passaporte, por favor?"
+    },
+    {
+      "id": "D.2",
+      "speaker": "Ana",
+      "text": "Sure, here you go. I’m flying to Dublin.",
+      "translation": "Claro, aqui está. Vou para Dublin."
+    },
+    {
+      "id": "D.3",
+      "speaker": "Cian",
+      "text": "Thank you. How many bags would you like to check?",
+      "translation": "Obrigado. Quantas malas você gostaria de despachar?"
+    },
+    {
+      "id": "D.4",
+      "speaker": "Ana",
+      "text": "Just one. And can I keep this backpack with me?",
+      "translation": "Só uma. E posso ficar com esta mochila?"
+    },
+    {
+      "id": "D.5",
+      "speaker": "Cian",
+      "text": "Of course, that’s your hand luggage. Hmm, your bag is twenty-five kilos. The limit is twenty-three.",
+      "translation": "Claro, essa é a sua bagagem de mão. Hum, sua mala tem vinte e cinco quilos. O limite é vinte e três."
+    },
+    {
+      "id": "D.6",
+      "speaker": "Ana",
+      "text": "Oh no! Could you wait a minute? I can put my shoes in my backpack.",
+      "translation": "Ah, não! Você pode esperar um minuto? Posso colocar meus sapatos na mochila."
+    },
+    {
+      "id": "D.7",
+      "speaker": "Cian",
+      "text": "No problem. Perfect, twenty-three kilos now. Would you like a window or an aisle seat?",
+      "translation": "Sem problema. Perfeito, vinte e três quilos agora. Você gostaria de janela ou corredor?"
+    },
+    {
+      "id": "D.8",
+      "speaker": "Ana",
+      "text": "I’d like a window seat, please. I can’t sleep on planes, so I want to see the view!",
+      "translation": "Eu gostaria de janela, por favor. Não consigo dormir no avião, então quero ver a vista!"
+    },
+    {
+      "id": "D.9",
+      "speaker": "Cian",
+      "text": "Here’s your boarding pass. Boarding starts at nine forty at gate twelve.",
+      "translation": "Aqui está o seu cartão de embarque. O embarque começa às nove e quarenta no portão doze."
+    },
+    {
+      "id": "D.10",
+      "speaker": "Ana",
+      "text": "Sorry, could you repeat the gate number?",
+      "translation": "Desculpe, você pode repetir o número do portão?"
+    },
+    {
+      "id": "D.11",
+      "speaker": "Cian",
+      "text": "Gate twelve. Have a nice flight!",
+      "translation": "Portão doze. Tenha um bom voo!"
+    }
+  ],
+  "dialogueQuestions": [
+    {
+      "id": "dialogue.q1",
+      "prompt": "What’s the problem with Ana’s bag?",
+      "hint": "Compare the two numbers",
+      "answer": "It’s twenty-five kilos and the limit is twenty-three"
+    },
+    {
+      "id": "dialogue.q2",
+      "prompt": "How does she solve the problem?",
+      "hint": "Listen to what she moves",
+      "answer": "She puts her shoes in her backpack"
+    },
+    {
+      "id": "dialogue.q3",
+      "prompt": "Why does she want a window seat?",
+      "hint": "Listen to her reason",
+      "answer": "She can’t sleep on planes, so she wants to see the view"
+    },
+    {
+      "id": "dialogue.q4",
+      "prompt": "When and where does boarding start?",
+      "hint": "Listen for a time and a number",
+      "answer": "At nine forty, at gate twelve"
+    }
+  ],
+  "grammar": {
+    "rows": [
+      {
+        "id": "G.1",
+        "subject": "Ask for permission or for something for you",
+        "verb": "Can I / Could I + verb",
+        "example": "Can I keep this backpack with me? · Could I have an aisle seat, please?"
+      },
+      {
+        "id": "G.2",
+        "subject": "Ask someone to do something",
+        "verb": "Could you + verb",
+        "example": "Could you weigh my bag? · Could you repeat the gate number?"
+      },
+      {
+        "id": "G.3",
+        "subject": "Say what you want politely",
+        "verb": "I’d like + noun / to + verb",
+        "example": "I’d like a window seat. · I’d like to check one bag."
+      },
+      {
+        "id": "G.4",
+        "subject": "Offer something",
+        "verb": "Would you like + noun / to + verb",
+        "example": "Would you like a window or an aisle seat?"
+      }
+    ],
+    "note": "I’d like a window seat means you want it. I like window seats means you enjoy them. After can, could and would, use the verb without to."
+  },
+  "mission": {
+    "roles": [
+      {
+        "name": "Check-in agent",
+        "task": "Check every passenger in before the desk closes. There’s only one window seat left and the limit is 23 kilos.",
+        "phrases": [
+          "Can I see your passport, please?",
+          "Would you like a window or an aisle seat?",
+          "I’m sorry, the limit is 23 kilos."
+        ]
+      },
+      {
+        "name": "The heavy bag",
+        "task": "Your bag is 26 kilos and you don’t want to pay the extra fee. Find a solution with the agent.",
+        "phrases": [
+          "Could I take something out?",
+          "Can I put it in my hand luggage?",
+          "How much is the extra fee?"
+        ]
+      },
+      {
+        "name": "Seat with a friend",
+        "task": "You’re travelling with your best friend, but your seats are in different rows. Ask to sit together.",
+        "phrases": [
+          "Could we sit together, please?",
+          "I’d like to change my seat.",
+          "Is there any other option?"
+        ]
+      },
+      {
+        "name": "The late passenger",
+        "task": "Boarding is in 20 minutes and you still need to go through security. Be quick and ask where the gate is.",
+        "phrases": [
+          "Could you be quick, please?",
+          "Where’s gate 12?",
+          "Is the flight on time?"
+        ]
+      }
+    ],
+    "twists": [
+      "Round 2: the computer system is down, so the agent does everything by hand",
+      "Round 3: the flight is overbooked, so the agent offers a free hotel night and a flight tomorrow"
+    ]
+  },
+  "video": {
+    "title": "Watch and answer",
+    "instruction": "Watch a real check-in. Listen for the questions the agent asks",
+    "video": {
+      "videoId": "2XdhgaBk058",
+      "startSeconds": 0,
+      "endSeconds": 90,
+      "title": "Real life English: Airport check-in",
+      "credit": "YouTube"
+    },
+    "items": [
+      {
+        "id": "video.q1",
+        "prompt": "Say one question the agent asks",
+        "hint": "Listen to the start of the conversation",
+        "answer": "Answers vary: for example, a question about the passport or the bags"
+      },
+      {
+        "id": "video.q2",
+        "prompt": "Is the agent polite? Which phrase shows it?",
+        "hint": "Listen for please, could or would",
+        "answer": "Answers vary: point to one polite request you heard"
+      },
+      {
+        "id": "video.q3",
+        "prompt": "Which polite phrase from the video do you want to use?",
+        "hint": "Think about requests with can, could or would",
+        "answer": "Answers vary"
+      }
+    ]
+  }
+}

@@ -6,6 +6,7 @@ export type MaterialKey =
   | 'extra-dev-support'
   | 'extra-dev-change-review'
   | 'extra-dev-one-on-one'
+  | 'bp-viagem-01'
   | 'extra-influencer-routine'
   | 'a1-01'
   | 'a1-02'

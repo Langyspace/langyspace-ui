@@ -1,0 +1,274 @@
+{
+  "cards": [
+    {
+      "id": "bp-viagem-01-1",
+      "word": "check-in desk",
+      "translation": "balcão de check-in",
+      "example": "The check-in desk opens at six.",
+      "exampleTranslation": "O balcão de check-in abre às seis.",
+      "visualLabel": "check-in desk",
+      "audioId": "HW.1.front",
+      "backAudioId": "HW.1.back",
+      "frontPrompt": "Go to the ___ to drop your bag."
+    },
+    {
+      "id": "bp-viagem-01-2",
+      "word": "boarding pass",
+      "translation": "cartão de embarque",
+      "example": "Here’s your boarding pass.",
+      "exampleTranslation": "Aqui está o seu cartão de embarque.",
+      "visualLabel": "boarding pass",
+      "audioId": "HW.2.front",
+      "backAudioId": "HW.2.back",
+      "frontPrompt": "Show your ___ at the gate."
+    },
+    {
+      "id": "bp-viagem-01-3",
+      "word": "passport",
+      "translation": "passaporte",
+      "example": "Can I see your passport, please?",
+      "exampleTranslation": "Posso ver o seu passaporte, por favor?",
+      "visualLabel": "passport",
+      "audioId": "HW.3.front",
+      "backAudioId": "HW.3.back",
+      "frontPrompt": "You need your ___ to fly abroad."
+    },
+    {
+      "id": "bp-viagem-01-4",
+      "word": "hand luggage",
+      "translation": "bagagem de mão",
+      "example": "I only have hand luggage.",
+      "exampleTranslation": "Só tenho bagagem de mão.",
+      "visualLabel": "hand luggage",
+      "audioId": "HW.4.front",
+      "backAudioId": "HW.4.back",
+      "frontPrompt": "My backpack is my ___."
+    },
+    {
+      "id": "bp-viagem-01-5",
+      "word": "checked bag",
+      "translation": "mala despachada",
+      "example": "One checked bag is included.",
+      "exampleTranslation": "Uma mala despachada está incluída.",
+      "visualLabel": "checked bag",
+      "audioId": "HW.5.front",
+      "backAudioId": "HW.5.back",
+      "frontPrompt": "The ___ goes on the scale."
+    },
+    {
+      "id": "bp-viagem-01-6",
+      "word": "check a bag",
+      "translation": "despachar uma mala",
+      "example": "I’d like to check one bag.",
+      "exampleTranslation": "Eu gostaria de despachar uma mala.",
+      "visualLabel": "check a bag",
+      "audioId": "HW.6.front",
+      "backAudioId": "HW.6.back",
+      "frontPrompt": "How many bags would you like to ___?"
+    },
+    {
+      "id": "bp-viagem-01-7",
+      "word": "overweight",
+      "translation": "acima do peso",
+      "example": "Your bag is overweight.",
+      "exampleTranslation": "Sua mala está acima do peso.",
+      "visualLabel": "overweight",
+      "audioId": "HW.7.front",
+      "backAudioId": "HW.7.back",
+      "frontPrompt": "It’s 26 kilos, so it’s ___."
+    },
+    {
+      "id": "bp-viagem-01-8",
+      "word": "extra fee",
+      "translation": "taxa extra",
+      "example": "There’s an extra fee of forty euros.",
+      "exampleTranslation": "Há uma taxa extra de quarenta euros.",
+      "visualLabel": "extra fee",
+      "audioId": "HW.8.front",
+      "backAudioId": "HW.8.back",
+      "frontPrompt": "An overweight bag has an ___."
+    },
+    {
+      "id": "bp-viagem-01-9",
+      "word": "window seat",
+      "translation": "assento na janela",
+      "example": "Could I have a window seat, please?",
+      "exampleTranslation": "Posso ficar com um assento na janela, por favor?",
+      "visualLabel": "window seat",
+      "audioId": "HW.9.front",
+      "backAudioId": "HW.9.back",
+      "frontPrompt": "I want to see the view, so I’d like a ___."
+    },
+    {
+      "id": "bp-viagem-01-10",
+      "word": "aisle seat",
+      "translation": "assento no corredor",
+      "example": "I’d like an aisle seat, please.",
+      "exampleTranslation": "Eu gostaria de um assento no corredor, por favor.",
+      "visualLabel": "aisle seat",
+      "audioId": "HW.10.front",
+      "backAudioId": "HW.10.back",
+      "frontPrompt": "I like to stand up a lot, so I prefer an ___."
+    },
+    {
+      "id": "bp-viagem-01-11",
+      "word": "sit together",
+      "translation": "sentar juntos",
+      "example": "Could we sit together, please?",
+      "exampleTranslation": "Podemos sentar juntos, por favor?",
+      "visualLabel": "sit together",
+      "audioId": "HW.11.front",
+      "backAudioId": "HW.11.back",
+      "frontPrompt": "We’re friends. Could we ___?"
+    },
+    {
+      "id": "bp-viagem-01-12",
+      "word": "gate",
+      "translation": "portão de embarque",
+      "example": "Boarding is at gate twelve.",
+      "exampleTranslation": "O embarque é no portão doze.",
+      "visualLabel": "gate",
+      "audioId": "HW.12.front",
+      "backAudioId": "HW.12.back",
+      "frontPrompt": "Which ___ is my flight leaving from?"
+    },
+    {
+      "id": "bp-viagem-01-13",
+      "word": "boarding time",
+      "translation": "horário de embarque",
+      "example": "Boarding time is nine forty.",
+      "exampleTranslation": "O horário de embarque é nove e quarenta.",
+      "visualLabel": "boarding time",
+      "audioId": "HW.13.front",
+      "backAudioId": "HW.13.back",
+      "frontPrompt": "Don’t be late! ___ is 9:40."
+    },
+    {
+      "id": "bp-viagem-01-14",
+      "word": "security",
+      "translation": "inspeção de segurança",
+      "example": "You can’t take water through security.",
+      "exampleTranslation": "Você não pode passar com água pela inspeção de segurança.",
+      "visualLabel": "security",
+      "audioId": "HW.14.front",
+      "backAudioId": "HW.14.back",
+      "frontPrompt": "Put your laptop in a tray at ___."
+    },
+    {
+      "id": "bp-viagem-01-15",
+      "word": "delayed",
+      "translation": "atrasado",
+      "example": "Our flight is delayed.",
+      "exampleTranslation": "Nosso voo está atrasado.",
+      "visualLabel": "delayed",
+      "audioId": "HW.15.front",
+      "backAudioId": "HW.15.back",
+      "frontPrompt": "The flight is ___ by forty-five minutes."
+    },
+    {
+      "id": "bp-viagem-01-16",
+      "word": "on time",
+      "translation": "no horário",
+      "example": "Is the flight on time?",
+      "exampleTranslation": "O voo está no horário?",
+      "visualLabel": "on time",
+      "audioId": "HW.16.front",
+      "backAudioId": "HW.16.back",
+      "frontPrompt": "Good news: the flight is ___."
+    },
+    {
+      "id": "bp-viagem-01-17",
+      "word": "departures board",
+      "translation": "painel de partidas",
+      "example": "Check the departures board for your gate.",
+      "exampleTranslation": "Confira o painel de partidas para ver o seu portão.",
+      "visualLabel": "departures board",
+      "audioId": "HW.17.front",
+      "backAudioId": "HW.17.back",
+      "frontPrompt": "Look at the ___ to find your gate."
+    },
+    {
+      "id": "bp-viagem-01-18",
+      "word": "upgrade",
+      "translation": "mudar para uma classe melhor",
+      "example": "Would you like to upgrade?",
+      "exampleTranslation": "Você gostaria de mudar para uma classe melhor?",
+      "visualLabel": "upgrade",
+      "audioId": "HW.18.front",
+      "backAudioId": "HW.18.back",
+      "frontPrompt": "Business class is free today. Would you like to ___?"
+    },
+    {
+      "id": "bp-viagem-01-19",
+      "word": "weigh",
+      "translation": "pesar",
+      "example": "Could you weigh my bag?",
+      "exampleTranslation": "Você pode pesar a minha mala?",
+      "visualLabel": "weigh",
+      "audioId": "HW.19.front",
+      "backAudioId": "HW.19.back",
+      "frontPrompt": "Put the bag on the scale. I need to ___ it."
+    },
+    {
+      "id": "bp-viagem-01-20",
+      "word": "have a nice flight",
+      "translation": "tenha um bom voo",
+      "example": "Here you are. Have a nice flight!",
+      "exampleTranslation": "Aqui está. Tenha um bom voo!",
+      "visualLabel": "have a nice flight",
+      "audioId": "HW.20.front",
+      "backAudioId": "HW.20.back",
+      "frontPrompt": "Gate twelve. ___!"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "SH.1",
+      "speakerId": "cian",
+      "displayText": "Can I see your passport, please?",
+      "translation": "Posso ver o seu passaporte, por favor?"
+    },
+    {
+      "id": "SH.2",
+      "speakerId": "ana",
+      "displayText": "I’d like to check one bag.",
+      "translation": "Eu gostaria de despachar uma mala."
+    },
+    {
+      "id": "SH.3",
+      "speakerId": "ana",
+      "displayText": "Can I keep this backpack with me?",
+      "translation": "Posso ficar com esta mochila?"
+    },
+    {
+      "id": "SH.4",
+      "speakerId": "cian",
+      "displayText": "Would you like a window or an aisle seat?",
+      "translation": "Você gostaria de janela ou corredor?"
+    },
+    {
+      "id": "SH.5",
+      "speakerId": "ana",
+      "displayText": "Could I have a window seat, please?",
+      "translation": "Posso ficar com um assento na janela, por favor?"
+    },
+    {
+      "id": "SH.6",
+      "speakerId": "ana",
+      "displayText": "Could you repeat the gate number?",
+      "translation": "Você pode repetir o número do portão?"
+    },
+    {
+      "id": "SH.7",
+      "speakerId": "cian",
+      "displayText": "Boarding starts at nine forty at gate twelve.",
+      "translation": "O embarque começa às nove e quarenta no portão doze."
+    },
+    {
+      "id": "SH.8",
+      "speakerId": "cian",
+      "displayText": "Here’s your boarding pass. Have a nice flight!",
+      "translation": "Aqui está o seu cartão de embarque. Tenha um bom voo!"
+    }
+  ]
+}
