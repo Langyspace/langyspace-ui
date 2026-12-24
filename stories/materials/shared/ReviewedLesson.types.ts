@@ -102,6 +102,8 @@ export type ReviewedPage = PageBase &
         kind: 'dialogue'
         lines: readonly ReviewedTurn[]
         questions?: readonly ReviewedPrompt[]
+        /** About you: 4–5 personal questions the learner answers with frames taken from the dialogue. */
+        personalQuestions?: readonly ReviewedPrompt[]
         /** Gap turns reveal their model audio and translation after an oral attempt. */
         supportAfterGaps?: boolean
       }

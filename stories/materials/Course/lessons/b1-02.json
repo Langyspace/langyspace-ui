@@ -231,6 +231,33 @@
           "answer": "Ana could walk home afterwards, and the tickets were cheap"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Is there a place in your town that is different now?",
+          "hint": "There used to be a …, but now it's a …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What did you use to do on Saturdays as a child?",
+          "hint": "I used to … on Saturdays"
+        },
+        {
+          "id": "p3",
+          "prompt": "Did you use to go to the cinema? How often?",
+          "hint": "Yes, I used to go … / No, I didn't use to go"
+        },
+        {
+          "id": "p4",
+          "prompt": "Which place from your childhood do you miss? Why?",
+          "hint": "I miss … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What places can you walk to from your home?",
+          "hint": "I can walk to …"
+        }
+      ],
       "dialogueGroup": "b1-02.model"
     },
     {

@@ -13,6 +13,8 @@ export function SlidePage({
   tools,
   questions,
   questionsTitle = 'Questions',
+  followUp,
+  followUpTitle = 'About you',
   compactReference,
   columnAlignment = 'start',
   lead,
@@ -120,6 +122,16 @@ export function SlidePage({
                   </Styled.QuestionsTitle>
                 ) : null}
                 {questions}
+                {followUp ? (
+                  <>
+                    {followUpTitle ? (
+                      <Styled.QuestionsTitle data-section-label>
+                        {followUpTitle}
+                      </Styled.QuestionsTitle>
+                    ) : null}
+                    {followUp}
+                  </>
+                ) : null}
               </Styled.Questions>
             </Styled.Conversation>
           ) : (

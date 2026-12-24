@@ -515,6 +515,33 @@
           "hint": "Kim is very … today",
           "answer": "Kim is very happy today"
         }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What's your name?",
+          "hint": "My name is …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Where are you from?",
+          "hint": "I'm from …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How are you today?",
+          "hint": "I'm … today"
+        },
+        {
+          "id": "p4",
+          "prompt": "Are you happy today?",
+          "hint": "Yes, I am / No, I'm not"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you have English class in the morning or at night?",
+          "hint": "I have English class in the … / at …"
+        }
       ]
     },
     {

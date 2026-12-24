@@ -702,6 +702,25 @@ export function ReviewedLesson({
                         <Questions
                           items={page.questions}
                           purpose="comprehension"
+                          density={
+                            page.kind === 'dialogue' &&
+                            page.personalQuestions?.length
+                              ? 'compact'
+                              : 'regular'
+                          }
+                        />
+                      ) : undefined
+                    }
+                    followUp={
+                      page.kind === 'dialogue' &&
+                      page.personalQuestions?.length ? (
+                        <PromptExercise
+                          density="compact"
+                          items={page.personalQuestions.map((item) => ({
+                            id: item.id,
+                            prompt: item.prompt,
+                            hint: item.hint,
+                          }))}
                         />
                       ) : undefined
                     }
