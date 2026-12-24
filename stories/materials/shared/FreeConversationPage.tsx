@@ -4,6 +4,7 @@ import type { FreeConversationPageProps } from './FreeConversationPage.types'
 import { SlidePage } from '../../../src/components/Slide/SlidePage'
 import teacherScene from './assets/free-conversation-teacher63.webp'
 import learnerScene from './assets/free-conversation-learner63.webp'
+import { useMaterialLearner } from './MaterialLearnerContext'
 
 export const freeConversationPageId = 'free-conversation'
 export const freeConversationTitle = exerciseHeadings.freeConversation
@@ -14,6 +15,7 @@ export function FreeConversationPage({
   instruction = freeConversationInstruction,
   children,
 }: FreeConversationPageProps) {
+  const learner = useMaterialLearner()
   return (
     <SlidePage
       width={children ? 'wide' : { mediaAspectRatio: 16 / 9 }}
@@ -33,12 +35,20 @@ export function FreeConversationPage({
             imageAlt:
               'An illustrated teacher smiling and speaking during a relaxed conversation',
           }}
-          inset={{
-            name: 'Student',
-            imageUrl: learnerScene,
-            imageAlt:
-              'An illustrated student smiling and responding during the conversation',
-          }}
+          inset={
+            learner
+              ? {
+                  name: learner.firstName,
+                  imageUrl: learner.avatarUrl,
+                  imageAlt: `${learner.firstName}’s photo`,
+                }
+              : {
+                  name: 'Student',
+                  imageUrl: learnerScene,
+                  imageAlt:
+                    'An illustrated student smiling and responding during the conversation',
+                }
+          }
         />
       )}
     </SlidePage>
