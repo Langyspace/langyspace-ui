@@ -231,6 +231,33 @@
           "answer": "Ana missed the last bus because she didn’t check the timetable"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you usually travel around your city?",
+          "hint": "I usually travel by …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What are you used to doing every day now?",
+          "hint": "I’m used to … now"
+        },
+        {
+          "id": "p3",
+          "prompt": "How did you use to travel when you were younger?",
+          "hint": "I used to … everywhere"
+        },
+        {
+          "id": "p4",
+          "prompt": "Does the weather in your city ever surprise you? How?",
+          "hint": "Yes, the … still surprises me / No, I’m used to …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Have you ever moved home or changed routine? What was hard at first?",
+          "hint": "At first, I … because I didn’t …"
+        }
+      ],
       "dialogueGroup": "b1-08.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "How is she making the place feel more familiar?",
           "hint": "She’s joined …",
           "answer": "Ana has joined a weekly group"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you joined a group or class recently?",
+          "hint": "Yes, I’ve joined a … / No, but I’d like to join …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What are you still getting used to?",
+          "hint": "I’m still getting used to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What helped you get used to a new job, school or place?",
+          "hint": "… helped me get used to it"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you plan your journeys before leaving? Why?",
+          "hint": "Yes, I plan … because … / No, I usually …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How do you usually make friends in a new place?",
+          "hint": "I usually … / Joining a … makes it easier"
         }
       ],
       "dialogueGroup": "b1-08.model"

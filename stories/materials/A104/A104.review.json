@@ -183,6 +183,33 @@
           "hint": "She studies on …",
           "answer": "Ana studies on Monday and Wednesday, after work"
         }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What time do you get up?",
+          "hint": "I get up at …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you work in the morning?",
+          "hint": "Yes, I do / No, I don’t. I work in the …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When do you study English?",
+          "hint": "I study on … / at …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you go to the gym?",
+          "hint": "Yes, I go on … / No, I don’t"
+        },
+        {
+          "id": "p5",
+          "prompt": "Are you free on Tuesday evening?",
+          "hint": "Yes, I am / No, I’m not. I’m free on …"
+        }
       ]
     },
     {

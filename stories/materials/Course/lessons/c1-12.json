@@ -225,6 +225,33 @@
           "answer": "People without reliable digital access and those affected by temporary failure may be overlooked"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you usually pay for things day to day: card, phone or cash?",
+          "hint": "I mostly pay by …, although …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever been unable to pay because a card machine or app failed?",
+          "hint": "Once, the … wasn’t working, so I …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Would you rather shop in places that only accept digital payments? Why?",
+          "hint": "I’d rather … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Whose needs might a cash-free society overlook, in your opinion?",
+          "hint": "It might overlook …, such as …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Which benefits of digital payment are aims rather than guaranteed outcomes?",
+          "hint": "… is an aim, not a guaranteed outcome, because …"
+        }
+      ],
       "dialogueGroup": "c1-12.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "The community account raises the access concerns"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you still carry cash? In what situations do you use it?",
+          "hint": "I carry cash for … / I rarely use cash except …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What concerns, if any, do you have about privacy with digital payments?",
+          "hint": "My main concern is … / I’m not too worried about …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you think keeping cash solves the problem of inclusion?",
+          "hint": "It would provide one fallback, but …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When you read about a debate, how do you decide which sources to trust?",
+          "hint": "I’d attribute … to …, and then check …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How do you show in a discussion that two sources aren’t equally strong?",
+          "hint": "According to …, whereas … / I’d attribute … to …"
+        }
+      ],
       "dialogueGroup": "c1-12.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "Why shouldn’t she defend the policy label regardless of results?",
           "hint": "The recommendation depends on …",
           "answer": "The recommendation depends on whether the arrangement works in practice"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What fallback do you have if your phone or card stops working?",
+          "hint": "If my … fails, I …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever taken part in a trial of a new system at work or in your community?",
+          "hint": "We tried …, and …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Would you support a digital-first approach in local shops? On what conditions?",
+          "hint": "I’d support it, provided …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What evidence would make you change your mind about cashless payment?",
+          "hint": "If …, I’d revise my view rather than …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do people sometimes defend a label instead of looking at results?",
+          "hint": "Perhaps because … / I suspect …"
         }
       ],
       "dialogueGroup": "c1-12.model"

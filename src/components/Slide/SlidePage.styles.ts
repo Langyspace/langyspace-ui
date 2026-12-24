@@ -323,3 +323,34 @@ export const QuestionsTitle = styled(Eyebrow).attrs({
     color: ${(p) => recipe(p).accent};
   }
 `
+
+export const QuestionsHeader = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: ${theme.spacing[2]};
+  min-width: 0;
+`
+export const QuestionsPager = styled.div`
+  display: flex;
+  align-items: center;
+  gap: ${theme.spacing[1]};
+  flex-shrink: 0;
+`
+export const QuestionsStep = styled.span`
+  min-width: 2.5ch;
+  color: ${(p) => recipe(p).muted};
+  font-size: ${theme.typography.fontSize.sm};
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+`
+export const QuestionsTrack = styled.div`
+  display: grid;
+  min-width: 0;
+  touch-action: pan-y;
+`
+export const QuestionsSide = styled.div<{ $active: boolean }>`
+  grid-area: 1 / 1;
+  min-width: 0;
+  visibility: ${(p) => (p.$active ? 'visible' : 'hidden')};
+`

@@ -231,6 +231,33 @@
           "answer": "No, the receipt might have been left earlier by someone else"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever come home and noticed something had been moved?",
+          "hint": "Once I noticed that … had been moved, so I thought someone must have …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Who has a spare key to your home, if anyone?",
+          "hint": "… has a spare key, in case … / Nobody has one because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever found something that made you guess who had been there?",
+          "hint": "I found … so I thought … must have been there"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you tend to jump to conclusions or check the facts first?",
+          "hint": "I tend to … before … / I usually check …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you think if your things at work had been moved overnight?",
+          "hint": "I’d think someone might have … / It must have been …"
+        }
+      ],
       "dialogueGroup": "b2-04.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "Its current state doesn’t prove it was closed all afternoon"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you always check the windows and doors before you go out?",
+          "hint": "I always / rarely check … because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever made a wrong guess about what had happened? What was it?",
+          "hint": "I thought someone had …, but actually …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What clues help you work out what has happened at work when you’ve been away?",
+          "hint": "I usually look at … / What helps most is …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think people are too quick to blame others? Why?",
+          "hint": "I think they are, because … / Not usually, but …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why can a current situation give us the wrong idea about the past?",
+          "hint": "Because something might have … / It doesn’t prove that …"
+        }
+      ],
       "dialogueGroup": "b2-04.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "Is the visitor’s identity confirmed yet?",
           "hint": "No, a permitted visit is …",
           "answer": "No, a permitted visit is the strongest explanation, but the identity is not confirmed yet"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Who looks after your plants or home when you go away?",
+          "hint": "When I’m away, … usually …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Would you rather ask a neighbour or check a camera if something seemed strange? Why?",
+          "hint": "I’d rather … first, because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever changed your mind after getting more information?",
+          "hint": "I thought … but when I found out …, I changed my mind"
+        },
+        {
+          "id": "p4",
+          "prompt": "How well do you know your neighbours?",
+          "hint": "I know them quite well / hardly at all, because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think home cameras are a good idea? Why or why not?",
+          "hint": "I think they’re … because … / They could be useful, but …"
         }
       ],
       "dialogueGroup": "b2-04.model"

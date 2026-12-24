@@ -197,6 +197,33 @@
           "answer": "Ana has made some good friends"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Are you still living in the same city as last year?",
+          "hint": "Yes, I am / No, I moved to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How long have you lived in your home?",
+          "hint": "I’ve lived there for … / since …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How long have you studied English?",
+          "hint": "I’ve studied English for … / since …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How long have you known your best friend?",
+          "hint": "I’ve known … for … / since …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What do you really like about your city? Why?",
+          "hint": "I really like … because …"
+        }
+      ],
       "dialogueGroup": "a2-09.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "How often does the group meet?",
           "hint": "They meet …",
           "answer": "The photography group meets on Sundays"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you taken up any new hobbies this year?",
+          "hint": "Yes, I started … / No, I haven’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "What do you do every week?",
+          "hint": "Every week I …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How long have you had your phone?",
+          "hint": "I’ve had it for … / since …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you still do a hobby from your childhood?",
+          "hint": "Yes, I still … / No, I stopped …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What’s changed in your life this year?",
+          "hint": "I’ve started … / I’ve moved …"
         }
       ],
       "dialogueGroup": "a2-09.model"

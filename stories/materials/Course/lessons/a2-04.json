@@ -197,6 +197,33 @@
           "answer": "Ana is free at ten on Sunday"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Are you doing anything this Saturday?",
+          "hint": "Yes, I’m … / No, I’m not doing anything"
+        },
+        {
+          "id": "p2",
+          "prompt": "What time are you starting work or class tomorrow?",
+          "hint": "I’m starting at …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When are you free this week?",
+          "hint": "I’m free on … at …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Are there food festivals in your city?",
+          "hint": "Yes, there are … / No, there aren’t"
+        },
+        {
+          "id": "p5",
+          "prompt": "Which is better for you, Saturday or Sunday? Why?",
+          "hint": "… is better for me because …"
+        }
+      ],
       "dialogueGroup": "a2-04.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "What will Kim check that evening?",
           "hint": "She’ll check …",
           "answer": "Kim will check the opening time and message Ana"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Are you going to try something new this month?",
+          "hint": "Yes, I’m going to … / No, I’m not"
+        },
+        {
+          "id": "p2",
+          "prompt": "What are you going to do tonight?",
+          "hint": "Tonight I’m going to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Where do you usually meet your friends?",
+          "hint": "We usually meet at …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What new food are you going to try?",
+          "hint": "I’m going to try …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What are you going to do next weekend? Why?",
+          "hint": "I’m going to … because …"
         }
       ],
       "dialogueGroup": "a2-04.model"

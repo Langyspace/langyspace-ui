@@ -705,6 +705,18 @@ export function ReviewedLesson({
                         />
                       ) : undefined
                     }
+                    followUp={
+                      page.kind === 'dialogue' &&
+                      page.personalQuestions?.length ? (
+                        <PromptExercise
+                          items={page.personalQuestions.map((item) => ({
+                            id: item.id,
+                            prompt: item.prompt,
+                            hint: item.hint,
+                          }))}
+                        />
+                      ) : undefined
+                    }
                     eyebrow={page.eyebrow}
                     instruction={page.instruction}
                     density={

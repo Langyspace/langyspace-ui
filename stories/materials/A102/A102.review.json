@@ -125,6 +125,33 @@
           "hint": "Her number is …",
           "answer": "Her phone number is 984 221 507"
         }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What’s your first name?",
+          "hint": "My first name is …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What’s your last name?",
+          "hint": "My last name is …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How do you spell your last name?",
+          "hint": "It’s …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is your last name long?",
+          "hint": "Yes, it is. It has … letters / No, it isn’t"
+        },
+        {
+          "id": "p5",
+          "prompt": "What’s your teacher’s name?",
+          "hint": "My teacher’s name is …"
+        }
       ]
     },
     {

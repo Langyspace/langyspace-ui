@@ -197,6 +197,33 @@
           "answer": "Residents must stop using the pool at eight"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Is there a pool where you live?",
+          "hint": "Yes, there’s a pool … / No, but there’s a …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you have to book anything where you live?",
+          "hint": "Yes, I have to book … / No, I don’t"
+        },
+        {
+          "id": "p3",
+          "prompt": "What do you have to do every morning?",
+          "hint": "I have to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What mustn’t you do in your building or street?",
+          "hint": "You mustn’t …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Which rule at your home or work is good? Why?",
+          "hint": "You have to … It’s good because …"
+        }
+      ],
       "dialogueGroup": "a2-07.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "Where should residents leave their bikes?",
           "hint": "They should leave them in …",
           "answer": "Residents should leave their bikes in the garage"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you have a bike?",
+          "hint": "Yes, I have a … bike / No, I don’t, but I …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What don’t you have to do at the weekend?",
+          "hint": "I don’t have to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Where do you leave your bike or car?",
+          "hint": "I leave it in the …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What can’t you do in your office or school?",
+          "hint": "You can’t …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What rule would you change? Why?",
+          "hint": "I’d change … because …"
         }
       ],
       "dialogueGroup": "a2-07.model"

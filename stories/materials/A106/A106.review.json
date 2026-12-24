@@ -221,6 +221,33 @@
           "hint": "He’s …",
           "answer": "Thor is three"
         }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you have a dog?",
+          "hint": "Yes, I do. His / Her name is … / No, I don’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you have a cat?",
+          "hint": "Yes, I have a cat. Her / His name is … / No, I don’t"
+        },
+        {
+          "id": "p3",
+          "prompt": "Does your family have a pet?",
+          "hint": "Yes, we have a … / No, we don’t"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you have a sofa at home?",
+          "hint": "Yes, I do. It’s … / No, I don’t"
+        },
+        {
+          "id": "p5",
+          "prompt": "Where is your phone now?",
+          "hint": "It’s on / under / next to the …"
+        }
       ]
     },
     {

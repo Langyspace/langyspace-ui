@@ -1,3 +1,6 @@
+import { useState } from 'react'
+import type { TouchEvent } from 'react'
+import { IconButton } from '../IconButton/IconButton'
 import { CompactQuestionView } from './CompactQuestionView'
 import { useQuestionView } from './useQuestionView'
 import { SlideTitle } from './SlideTitle'
@@ -13,6 +16,8 @@ export function SlidePage({
   tools,
   questions,
   questionsTitle = 'Questions',
+  followUp,
+  followUpTitle = 'About you',
   compactReference,
   columnAlignment = 'start',
   lead,
@@ -27,6 +32,17 @@ export function SlidePage({
   ...props
 }: SlidePageProps) {
   const localPanels = useQuestionView(compactReference?.active)
+  const [questionStep, setQuestionStep] = useState<0 | 1>(0)
+  const [swipeStart, setSwipeStart] = useState<number>()
+  const paged = Boolean(questions && followUp)
+  const onSwipeEnd = (event: TouchEvent) => {
+    const end = event.changedTouches[0]?.clientX
+    if (swipeStart === undefined || end === undefined) return
+    const distance = end - swipeStart
+    if (distance < -40) setQuestionStep(1)
+    if (distance > 40) setQuestionStep(0)
+    setSwipeStart(undefined)
+  }
   const panels = compactReference?.selection ?? localPanels
   const contentColumns = questions ? 2 : columns
   const coverImage = cover ? (
@@ -110,16 +126,100 @@ export function SlidePage({
                     : undefined
                 }
               >
-                {questionsTitle ? (
-                  <Styled.QuestionsTitle
-                    data-section-label={
-                      questionsTitle === 'Questions' ? true : undefined
-                    }
-                  >
-                    {questionsTitle}
-                  </Styled.QuestionsTitle>
-                ) : null}
-                {questions}
+                {paged ? (
+                  <>
+                    <Styled.QuestionsHeader>
+                      <Styled.QuestionsTitle data-section-label>
+                        {questionStep === 0 ? questionsTitle : followUpTitle}
+                      </Styled.QuestionsTitle>
+                      <Styled.QuestionsPager>
+                        <IconButton
+                          size="sm"
+                          variant="subtle"
+                          aria-label="Perguntas anteriores"
+                          disabled={questionStep === 0}
+                          onClick={() => {
+                            setQuestionStep(0)
+                          }}
+                        >
+                          <svg
+                            aria-hidden="true"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          >
+                            <path d="m15 18-6-6 6-6" />
+                          </svg>
+                        </IconButton>
+                        <Styled.QuestionsStep aria-live="polite">
+                          {questionStep + 1}/2
+                        </Styled.QuestionsStep>
+                        <IconButton
+                          size="sm"
+                          variant="subtle"
+                          aria-label="Próximas perguntas"
+                          disabled={questionStep === 1}
+                          onClick={() => {
+                            setQuestionStep(1)
+                          }}
+                        >
+                          <svg
+                            aria-hidden="true"
+                            width="16"
+                            height="16"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            strokeWidth="2"
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                          >
+                            <path d="m9 18 6-6-6-6" />
+                          </svg>
+                        </IconButton>
+                      </Styled.QuestionsPager>
+                    </Styled.QuestionsHeader>
+                    <Styled.QuestionsTrack
+                      onTouchStart={(event) => {
+                        setSwipeStart(event.touches[0]?.clientX)
+                      }}
+                      onTouchEnd={onSwipeEnd}
+                    >
+                      <Styled.QuestionsSide
+                        $active={questionStep === 0}
+                        aria-hidden={questionStep !== 0}
+                        inert={questionStep !== 0}
+                      >
+                        {questions}
+                      </Styled.QuestionsSide>
+                      <Styled.QuestionsSide
+                        $active={questionStep === 1}
+                        aria-hidden={questionStep !== 1}
+                        inert={questionStep !== 1}
+                      >
+                        {followUp}
+                      </Styled.QuestionsSide>
+                    </Styled.QuestionsTrack>
+                  </>
+                ) : (
+                  <>
+                    {questionsTitle ? (
+                      <Styled.QuestionsTitle
+                        data-section-label={
+                          questionsTitle === 'Questions' ? true : undefined
+                        }
+                      >
+                        {questionsTitle}
+                      </Styled.QuestionsTitle>
+                    ) : null}
+                    {questions}
+                  </>
+                )}
               </Styled.Questions>
             </Styled.Conversation>
           ) : (

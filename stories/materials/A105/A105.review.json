@@ -193,6 +193,33 @@
           "hint": "No, she …",
           "answer": "No, Kim doesn’t like watermelons"
         }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like mangoes?",
+          "hint": "Yes, I do. I love … / No, I don’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you like watermelons?",
+          "hint": "Yes, I love … / No, I don’t like …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What fruit do you love?",
+          "hint": "I love …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Does your mother like carrots?",
+          "hint": "Yes, she does / No, she doesn’t. She likes …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you go to a street market?",
+          "hint": "Yes, I go on … / No, I don’t"
+        }
       ]
     },
     {
@@ -482,6 +509,33 @@
           "prompt": "What does Ana’s mother like?",
           "hint": "She likes …",
           "answer": "Ana’s mother likes carrots"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like apples?",
+          "hint": "Yes, I do. I love … / No, I don’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you like onions?",
+          "hint": "Yes, I like … / No, I don’t like …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What fruit does your family like?",
+          "hint": "My family likes …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Does your friend like bananas?",
+          "hint": "Yes, he / she does / No, he / she doesn’t. He / She likes …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What food don’t you like?",
+          "hint": "I don’t like …"
         }
       ]
     },

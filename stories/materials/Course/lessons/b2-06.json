@@ -231,6 +231,33 @@
           "answer": "No, it is an estimate until the replacement part is checked"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did you last get something repaired? What was it?",
+          "hint": "The last time I had something fixed was … when I got my … repaired"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you usually fix things yourself or have them fixed?",
+          "hint": "I usually get / have … fixed because … / I try to … myself"
+        },
+        {
+          "id": "p3",
+          "prompt": "Is there anything you need to get done before your next trip or holiday?",
+          "hint": "I need to get my … before …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you trust estimates for repair times? Why?",
+          "hint": "I don’t really trust them because … / Usually, as long as …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you do if a repair wasn’t ready when you needed it?",
+          "hint": "I’d ask them to … / I’d probably …"
+        }
+      ],
       "dialogueGroup": "b2-06.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "The update should say what has been done and what is still pending"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you prefer service companies to contact you: by phone, message or email?",
+          "hint": "I’d rather they … because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever been told something was ready when it wasn’t?",
+          "hint": "Once I was told … was ready, but …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What do you have done regularly by a professional?",
+          "hint": "I have my … done every … / I get my … checked …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What makes a good update from a service provider, in your opinion?",
+          "hint": "A good update tells you what has been done and … / It should …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think people often assume a job is finished too early?",
+          "hint": "I think it’s because … / People often assume …"
+        }
+      ],
       "dialogueGroup": "b2-06.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "What should be confirmed separately?",
           "hint": "They should confirm … and …",
           "answer": "They should confirm the repair deadline and the temporary phone separately"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever borrowed or used a temporary replacement for something?",
+          "hint": "I once used a temporary … while my … was being repaired"
+        },
+        {
+          "id": "p2",
+          "prompt": "Could you manage a trip without your own phone? Why?",
+          "hint": "I could / couldn’t manage because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When you book a service, what do you always ask to be confirmed?",
+          "hint": "I always ask them to confirm …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer clear promises or honest estimates from companies? Why?",
+          "hint": "I’d rather have … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Which is worse for you: a late repair or a repair that costs more than expected? Why?",
+          "hint": "For me, … is worse because …"
         }
       ],
       "dialogueGroup": "b2-06.model"

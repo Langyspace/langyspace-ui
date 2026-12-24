@@ -197,6 +197,33 @@
           "answer": "Ana would like an appointment today"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you usually make appointments by phone?",
+          "hint": "Yes, I call … / No, I use an app"
+        },
+        {
+          "id": "p2",
+          "prompt": "When did you last make an appointment?",
+          "hint": "I made one …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What appointments do you have this month?",
+          "hint": "I have an appointment at … on …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How do you start a call with a shop or office?",
+          "hint": "Good afternoon. I’d like to …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you prefer morning or afternoon appointments? Why?",
+          "hint": "I prefer … because …"
+        }
+      ],
       "dialogueGroup": "a2-06.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "How will Ana receive the address?",
           "hint": "They’ll send …",
           "answer": "The clinic will send Ana the address in a message"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you ask people to repeat things in English?",
+          "hint": "Yes, I say “Could you repeat …” / Not often"
+        },
+        {
+          "id": "p2",
+          "prompt": "How do you usually get addresses: by message or email?",
+          "hint": "I usually get them by …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What time do you usually have appointments or meetings?",
+          "hint": "Usually at …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is there a clinic or office near your home?",
+          "hint": "Yes, there’s a … near my home / No, there isn’t"
+        },
+        {
+          "id": "p5",
+          "prompt": "What can you say when you don’t understand a time?",
+          "hint": "I can say “Could you repeat the …, please”"
         }
       ],
       "dialogueGroup": "a2-06.model"

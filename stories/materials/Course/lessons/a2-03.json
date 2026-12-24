@@ -185,6 +185,33 @@
           "answer": "Ana missed the bus after going into a shop to get out of the rain"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Were you late for anything last week?",
+          "hint": "Yes, I was late for … / No, I wasn’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "What were you doing when you got this class link?",
+          "hint": "I was … when …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you usually carry an umbrella?",
+          "hint": "Yes, I carry one … / No, I don’t, so I …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What were you doing at eight o’clock last night?",
+          "hint": "At eight o’clock I was …"
+        },
+        {
+          "id": "p5",
+          "prompt": "When did you last miss a bus or train? What happened?",
+          "hint": "I was … when … / I missed it because …"
+        }
+      ],
       "dialogueGroup": "a2-03.model"
     },
     {
@@ -242,6 +269,33 @@
           "prompt": "What will Ana do differently next time?",
           "hint": "She’ll …",
           "answer": "Ana will leave earlier next time"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you usually take the bus?",
+          "hint": "Yes, I do / No, I usually go by …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How did you travel to work or class yesterday?",
+          "hint": "I took the … / I walked"
+        },
+        {
+          "id": "p3",
+          "prompt": "What did you do after work yesterday?",
+          "hint": "After work I …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What is the bus or traffic like in your city?",
+          "hint": "It’s very … / It isn’t very …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What will you do differently next week? Why?",
+          "hint": "Next week I’ll … because …"
         }
       ],
       "dialogueGroup": "a2-03.model"

@@ -225,6 +225,33 @@
           "answer": "The date moves from Friday the fourth to Monday the seventh of December; time and room stay the same"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever had to reschedule an event or meeting? Who did you tell?",
+          "hint": "I had to move … from … to …, so I told …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How differently do you write to a client and to a friend?",
+          "hint": "With a client I tend to …, whereas with a friend …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Which facts must always stay clear when you change an arrangement?",
+          "hint": "The date, … and … must stay the same / be clear"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer people to confirm attendance or just turn up? Why?",
+          "hint": "I’d rather people confirm … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think formal messages are more likely to be read carefully?",
+          "hint": "Not necessarily. I think … / It depends on …"
+        }
+      ],
       "dialogueGroup": "c1-10.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "No, the purpose still needs to be easy to find"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever been confused by “tomorrow” or “next Friday” in a message?",
+          "hint": "I once read … and wasn’t sure whether …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How do you usually open a formal email, in English or Portuguese?",
+          "hint": "I usually start with: I’m writing to … / In Portuguese, I’d …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How would you set a clear response deadline in your next work email?",
+          "hint": "Could you please confirm by … at …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What makes a message’s purpose easy to find, in your opinion?",
+          "hint": "It helps if … / I’d put … first"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think more formality makes a message more professional?",
+          "hint": "Not automatically. … is useful if …"
+        }
+      ],
       "dialogueGroup": "c1-10.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "What should changing register never change?",
           "hint": "It shouldn’t change …",
           "answer": "Changing register shouldn’t change the commitment requested"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How would you write a quick update to a friend about a change of plan?",
+          "hint": "Quick update: … Can you confirm by …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Has a short, informal message ever caused a misunderstanding for you?",
+          "hint": "Someone once sent me …, and I thought …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you find it easy to switch register between work and personal messages?",
+          "hint": "I find it easy / hard to … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What do you think gets lost when messages become very short?",
+          "hint": "Sometimes … gets lost, but it still keeps …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Should informal messages ever ask for less commitment than formal ones?",
+          "hint": "Changing the register shouldn’t … / I think …"
         }
       ],
       "dialogueGroup": "c1-10.model"

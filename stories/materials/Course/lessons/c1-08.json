@@ -225,6 +225,33 @@
           "answer": "Ana needs seven days’ notice"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How many evenings a week can you realistically commit to activities outside work?",
+          "hint": "Realistically, I can commit to … / Even so, …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How much notice do you usually need to arrange a meeting or social plan?",
+          "hint": "I usually need … notice to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Is there a group activity you’d like to do more often but can’t?",
+          "hint": "Much as I’d like to …, I …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think more frequent contact always improves a team?",
+          "hint": "I can see the value of … Even so, …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How do you politely say no to a request when you can see its value?",
+          "hint": "Much as I’d like to …, I’m afraid …"
+        }
+      ],
       "dialogueGroup": "c1-08.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "They could use short updates between live sessions"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever accepted a short-notice request and regretted it?",
+          "hint": "Although I agreed to …, I …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Much as you might like to be flexible, what are your limits at work?",
+          "hint": "Much as I’d like to be flexible, I can’t …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When you say no to a request, what kind of alternative do you usually offer?",
+          "hint": "While I can’t …, I can … / I usually suggest …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Are you more comfortable with planned meetings or spontaneous ones? Why?",
+          "hint": "I’d rather …, although …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Is it unprofessional to refuse short-notice requests, in your view?",
+          "hint": "Not necessarily. Although …, …"
+        }
+      ],
       "dialogueGroup": "c1-08.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "Why doesn’t accepting a trial erase the limit?",
           "hint": "A concession doesn’t mean …",
           "answer": "A concession doesn’t mean every condition is negotiable"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever agreed to a trial period for a new arrangement? How did it go?",
+          "hint": "We tried … for …, and although …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What conditions would you set before agreeing to a change in your routine?",
+          "hint": "I’d agree, provided … / Only if …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Which of your conditions are negotiable, and which are not?",
+          "hint": "I can be flexible about …, whereas … isn’t negotiable"
+        },
+        {
+          "id": "p4",
+          "prompt": "How would you rephrase a flat “I can’t do that” using “much as” or “although”?",
+          "hint": "Much as I’d like to … / Although I understand …, …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Can making a concession ever weaken your position?",
+          "hint": "It might, although … / Not if …"
         }
       ],
       "dialogueGroup": "c1-08.model"

@@ -231,6 +231,33 @@
           "answer": "Ana has an early presentation"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever had trouble sleeping in a hotel? What was the problem?",
+          "hint": "What kept me awake was … / The problem was …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What do you need most when you stay in a hotel?",
+          "hint": "What I need most is …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you sleep with earplugs or need total silence? Why?",
+          "hint": "I can / can’t sleep with … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is it easy for you to complain at a hotel reception? Why?",
+          "hint": "I find it … because … / What I usually do is …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you do if you couldn’t sleep the night before an important meeting?",
+          "hint": "What I’d do is … / I’d ask for …"
+        }
+      ],
       "dialogueGroup": "b2-10.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "No, another room may not be available immediately"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What is the noisiest thing near your home?",
+          "hint": "It’s the … that … / What’s noisiest is …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever asked to change rooms or seats? What happened?",
+          "hint": "I asked to change … because … and …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What usually wakes you up at night?",
+          "hint": "It’s usually … that wakes me up"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer a room facing the street or the back? Why?",
+          "hint": "I’d prefer one facing … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why is it important to explain the exact problem when you complain?",
+          "hint": "Because what they need to know is … / It’s the … that …"
+        }
+      ],
       "dialogueGroup": "b2-10.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "Why isn’t any different room enough?",
           "hint": "It must …",
           "answer": "The new room must solve the noise problem"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When you have a problem, what do you want most from customer service?",
+          "hint": "What I want most is … / It’s a … that helps"
+        },
+        {
+          "id": "p2",
+          "prompt": "Has a company ever solved a problem for you really well? How?",
+          "hint": "What impressed me was that they …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you think a general apology is enough when there’s a problem? Why?",
+          "hint": "Not really. What matters is … / It depends on …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What details would you check before accepting a new room or seat?",
+          "hint": "I’d check whether … and when …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What’s the most annoying thing a company can do when you complain?",
+          "hint": "What annoys me most is when they …"
         }
       ],
       "dialogueGroup": "b2-10.model"

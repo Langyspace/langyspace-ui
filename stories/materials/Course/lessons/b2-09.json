@@ -231,6 +231,33 @@
           "answer": "Ana remembers turning off the stove"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you ever worry that you forgot to lock the door when you leave?",
+          "hint": "Sometimes I don’t remember …, so I …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What do you always remember to do before you leave home?",
+          "hint": "I always remember to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you remember doing anything important this morning?",
+          "hint": "I remember … / I don’t remember … but I must have"
+        },
+        {
+          "id": "p4",
+          "prompt": "What distracts you most when you’re leaving home?",
+          "hint": "What distracts me most is …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you do if you thought you’d left the stove on?",
+          "hint": "I’d … / I’d ask someone who has a key to …"
+        }
+      ],
       "dialogueGroup": "b2-09.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "Kim should close the window if it is open"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you have a trick to help you remember things?",
+          "hint": "I always … / I picture myself …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Who would you ask to check your home if you were away?",
+          "hint": "I’d ask … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you remember the first time you travelled alone?",
+          "hint": "I remember … / I’ll never forget …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is there anything you sometimes forget to do?",
+          "hint": "I sometimes forget to …, especially when …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Is it better to check things yourself or trust someone else to do it? Why?",
+          "hint": "I’d rather … because … / It depends on …"
+        }
+      ],
       "dialogueGroup": "b2-09.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "What kind of update does Ana want?",
           "hint": "She wants to know …",
           "answer": "Ana wants to know exactly what Kim checked, not just that everything looks fine"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you prefer people to give you updates: detailed or short?",
+          "hint": "I prefer … updates, because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you like to think before you give instructions, or decide quickly?",
+          "hint": "I tend to … before … / I usually decide …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever done a job twice because of unclear instructions?",
+          "hint": "Once I had to … twice because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When someone says “everything looks fine”, do you trust it? Why?",
+          "hint": "I don’t always, because … / Usually, if …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What makes an update useful for you at work or at home?",
+          "hint": "A useful update says what … and what still …"
         }
       ],
       "dialogueGroup": "b2-09.model"

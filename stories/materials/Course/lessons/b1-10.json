@@ -231,6 +231,33 @@
           "answer": "The special workshop costs extra"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever taken a guided tour? Where?",
+          "hint": "Yes, I took a tour of … / No, I haven’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you prefer guided tours or exploring alone? Why?",
+          "hint": "I prefer … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When you visit a museum, what do you ask at reception?",
+          "hint": "I ask if … / I ask where …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever paid extra for a special activity? What was it?",
+          "hint": "Yes, I paid extra for … / No, I usually …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What place in your city would you recommend to a visitor? Why?",
+          "hint": "I’d recommend … because …"
+        }
+      ],
       "dialogueGroup": "b1-10.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "What should the visitor check before going to the talk?",
           "hint": "They should check …",
           "answer": "The visitor should check the board before going to the talk"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Where do you usually leave your bag at work or class?",
+          "hint": "I usually leave it …"
+        },
+        {
+          "id": "p2",
+          "prompt": "When you’re lost, how do you ask for help politely?",
+          "hint": "Excuse me, could you tell me where … is"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you check timetables or boards before going somewhere?",
+          "hint": "Yes, I check … / No, I usually …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Could you tell me where the nearest café to your home is?",
+          "hint": "The nearest café is … beside …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What information do you need before visiting a new place? Why?",
+          "hint": "I need to know … because …"
         }
       ],
       "dialogueGroup": "b1-10.model"

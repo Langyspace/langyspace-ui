@@ -211,6 +211,33 @@
           "answer": "The green T-shirt is twelve dollars"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like blue T-shirts?",
+          "hint": "Yes, I do / No, I don’t. I like … T-shirts"
+        },
+        {
+          "id": "p2",
+          "prompt": "What size are your T-shirts?",
+          "hint": "My T-shirts are … (small / medium / large)"
+        },
+        {
+          "id": "p3",
+          "prompt": "What’s your favourite colour?",
+          "hint": "My favourite colour is …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What colour is your T-shirt today?",
+          "hint": "It’s …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Where do you buy clothes?",
+          "hint": "I buy clothes at …"
+        }
+      ],
       "dialogueGroup": "a1-11.model"
     },
     {

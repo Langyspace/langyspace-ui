@@ -211,6 +211,33 @@
           "answer": "Kim tells Ana to bring her ticket"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Is it sunny today?",
+          "hint": "Yes, it is / No, it isn’t. It’s …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you like parks?",
+          "hint": "Yes, I do. I like the … park / No, I don’t"
+        },
+        {
+          "id": "p3",
+          "prompt": "Is there a station near your home?",
+          "hint": "Yes, there is. It’s next to the … / No, there isn’t"
+        },
+        {
+          "id": "p4",
+          "prompt": "Where do you meet your friends?",
+          "hint": "I meet my friends at / near the …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Where can we go on a day trip?",
+          "hint": "We can go to …"
+        }
+      ],
       "dialogueGroup": "a1-12.model"
     },
     {

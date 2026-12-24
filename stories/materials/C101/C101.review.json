@@ -184,6 +184,33 @@
           "answer": "Kim thinks Ana’s criticism sounds a bit harsh"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did you last have to give someone difficult feedback?",
+          "hint": "The last time I had to … was when …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you prefer to start with a compliment or get straight to the point? Why?",
+          "hint": "I tend to … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How would you soften “You talked too fast” for Raj?",
+          "hint": "Perhaps you could … / It might help to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How do you usually react when someone criticises your work?",
+          "hint": "My first reaction is usually to …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What's the most useful feedback you've ever received?",
+          "hint": "The most useful feedback I've had was …"
+        }
+      ],
       "dialogueGroup": "c1-01.model"
     },
     {
@@ -248,6 +275,33 @@
           "prompt": "What specific change does Ana suggest for the slides?",
           "hint": "Raj might want to …",
           "answer": "Ana suggests that Raj cut some text from the slides"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did you last have to point out a problem in someone’s work?",
+          "hint": "The last time I had to … was when …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is there a phrase you tend to use to soften criticism?",
+          "hint": "I tend to say things like … / I might say …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How would you rephrase “Your slides have too much text” more cautiously?",
+          "hint": "Your slides seem to … / You might want to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think cautious language can make feedback too vague? Why?",
+          "hint": "It might come across as … / It tends to work when …"
+        },
+        {
+          "id": "p5",
+          "prompt": "In Brazil, does very direct feedback tend to come across as rude?",
+          "hint": "In Brazil, direct feedback tends to …"
         }
       ],
       "dialogueGroup": "c1-01.model"
@@ -421,6 +475,33 @@
           "prompt": "Why does Ana say they should be fair to Raj?",
           "hint": "It was his first …",
           "answer": "It was Raj’s first big client, so Ana recognises that there is a learning curve"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you usually start a feedback conversation with someone?",
+          "hint": "I usually start by asking … / I tend to open with …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever prepared for a difficult meeting together with a colleague? How did it go?",
+          "hint": "I remember preparing … with …, and it …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Why might “How do you think it went?” be a better opening than your own opinion?",
+          "hint": "It might be better because … / It tends to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When someone is new to a role, how much allowance should we make?",
+          "hint": "To be fair, … / There’s always a learning curve, so …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Would you rather receive feedback in person or in writing? Why?",
+          "hint": "I’d rather … because it tends to …"
         }
       ],
       "dialogueGroup": "c1-01.model"

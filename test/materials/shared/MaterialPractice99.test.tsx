@@ -65,21 +65,11 @@ it('restores six image checks with an image-only sequence and retry until the co
     expect(option).toBeDisabled()
 })
 
-it('restores a full gap exchange using the unchanged recorded text and keeps the 50-minute lesson', () => {
-  const original = source.pages.find((p) => p.id === 's6')! as ReviewedPage
-  const gaps = source.pages.find((p) => p.id === 's8')! as ReviewedPage
-  if (original.kind !== 'dialogue' || gaps.kind !== 'dialogue')
-    throw new Error('Missing restored dialogue')
-  expect(gaps.lines).toHaveLength(6)
-  for (const [index, turn] of gaps.lines!.entries()) {
-    expect(turn.audioText).toBe(original.lines![index]!.audioText)
-    expect(turn.id).toBe(original.lines![index]!.id)
-    expect(
-      turn
-        .parts!.map((part) => (typeof part === 'string' ? part : part.answer))
-        .join(''),
-    ).toBe(turn.text)
-  }
+it('replaces the gap exchange with Right or wrong? and keeps the 50-minute lesson', () => {
+  const page = source.pages.find((p) => p.id === 's8')! as ReviewedPage
+  expect(page.kind).toBe('activity')
+  expect(page.title).toBe('Right or wrong?')
+  expect(page.minutes).toBe(2)
   expect(
     source.pages.reduce((total, p) => total + p.minutes, 0) +
       source.openingMinutes +

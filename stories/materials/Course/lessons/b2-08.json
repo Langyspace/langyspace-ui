@@ -231,6 +231,33 @@
           "answer": "Apartment C has a balcony and is between A and B in distance"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What do you really like about your home?",
+          "hint": "I live in a …, which has … / What I like is …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you work or study from home? Where do you do it?",
+          "hint": "I work from …, which is … / I don’t, because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How important is being near public transport to you?",
+          "hint": "It’s very / not very important because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Would you prefer more space or a better location? Why?",
+          "hint": "I’d rather have …, although …"
+        },
+        {
+          "id": "p5",
+          "prompt": "If you could add one thing to your home, what would it be?",
+          "hint": "I’d add a …, which would …"
+        }
+      ],
       "dialogueGroup": "b2-08.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "Apartment C doesn’t confirm the maintenance fee"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What would be essential for you in a new home, and what would just be attractive?",
+          "hint": "A … would be essential, whereas a … would just be nice"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you think a balcony or garden is important? Why?",
+          "hint": "I think it’s … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What information do you always look for in a property advert?",
+          "hint": "I always look for … / The first thing I check is …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever been surprised by extra costs in a home or a service? What happened?",
+          "hint": "I was surprised by …, which wasn’t …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think some adverts leave important information out?",
+          "hint": "Probably because … / I think the people who write them …"
+        }
+      ],
       "dialogueGroup": "b2-08.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "Why might B still be suitable?",
           "hint": "It offers … if …",
           "answer": "B offers more space if the commute is manageable"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How long is your commute, and how do you feel about it?",
+          "hint": "My commute, which takes …, is …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What questions would you ask a landlord before signing a contract?",
+          "hint": "I’d ask whether … / I’d want to know …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever gone to a viewing of a flat or a house? How was it?",
+          "hint": "I went to see a flat that …, which …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Would you accept a longer commute for a bigger home? Why?",
+          "hint": "I would / wouldn’t, because … / It depends on whether …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would make you move to a different part of your city?",
+          "hint": "I’d move if … / What would make me move is …"
         }
       ],
       "dialogueGroup": "b2-08.model"

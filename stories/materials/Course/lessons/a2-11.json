@@ -197,6 +197,33 @@
           "answer": "If it rains, they’ll go to the museum instead"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like going on hikes?",
+          "hint": "Yes, I like hiking in … / No, I prefer …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you check the forecast before you go out?",
+          "hint": "Yes, I check it … / No, I don’t"
+        },
+        {
+          "id": "p3",
+          "prompt": "What will you do if it rains this weekend?",
+          "hint": "If it rains, I’ll …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What will you do if it’s sunny on Sunday?",
+          "hint": "If it’s sunny, I’ll …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Is there a good museum in your city? Which one?",
+          "hint": "Yes, there’s … / No, but there’s …"
+        }
+      ],
       "dialogueGroup": "a2-11.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "Where will they eat if they go to the museum?",
           "hint": "They’ll eat at …",
           "answer": "They’ll eat at the café inside the museum"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you usually bring a raincoat or umbrella?",
+          "hint": "Yes, I bring … / No, I don’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "What time do you usually leave home?",
+          "hint": "I usually leave at …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What will you do if you miss your bus?",
+          "hint": "If I miss it, I’ll …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What will you do if you have free time tomorrow?",
+          "hint": "If I have free time, I’ll …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Where will you eat if you go out this weekend?",
+          "hint": "If I go out, I’ll eat at …"
         }
       ],
       "dialogueGroup": "a2-11.model"

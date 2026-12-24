@@ -210,6 +210,33 @@
           "hint": "She usually …",
           "answer": "Anna usually reads before bed"
         }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Are you studying English at home now?",
+          "hint": "Yes, I am / No, I'm at …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What do you usually do in the evening?",
+          "hint": "I usually … in the evening"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you cook every day?",
+          "hint": "Yes, I cook every day / Not really. I usually …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What are your friends or family doing right now?",
+          "hint": "I think they're …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What do you usually do before bed? Why?",
+          "hint": "I usually … before bed because …"
+        }
       ]
     },
     {

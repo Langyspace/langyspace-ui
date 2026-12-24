@@ -225,6 +225,33 @@
           "answer": "Demand is likely to rise if the same conditions continue"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What’s something in your town or industry that has been increasing recently?",
+          "hint": "Over the last few months, … has risen …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you think it’s bound to keep increasing? Why or why not?",
+          "hint": "It’s likely to … if … / I wouldn’t say it’s bound to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What’s bound to happen in your work or studies next month?",
+          "hint": "… is bound to … / It’s very likely that …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do people around you tend to make predictions that are too confident?",
+          "hint": "Some people tend to say “bound to” when …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How much evidence do you need before you feel sure about a trend?",
+          "hint": "I’d need … before I’d say …"
+        }
+      ],
       "dialogueGroup": "c1-09.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "Total capacity doesn’t show whether the service runs when people need it"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Which change in your workplace or area is set to happen soon?",
+          "hint": "… is set to start … / It’s set to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is public transport in your city likely to improve in the next few years?",
+          "hint": "It’s likely to …, provided … / It’s unlikely to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever relied on a plan that turned out to be only an assumption?",
+          "hint": "I relied on …, but it was only an assumption that …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When is timing more important than the total amount, in your experience?",
+          "hint": "Timing matters as much as … when …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How do you check whether a forecast or plan is realistic?",
+          "hint": "I usually check whether … is confirmed or just assumed"
+        }
+      ],
       "dialogueGroup": "c1-09.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "What makes monitoring an active response?",
           "hint": "They also need … and …",
           "answer": "They also need to check the affected time slot and define a trigger for changing the plan"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever recommended doing nothing and later had to change your mind?",
+          "hint": "I thought … would be sufficient, but …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Where do you notice gaps in a service you use, like peak-time queues?",
+          "hint": "At peak times, … tends to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When you’re monitoring a situation, how do you decide when to act?",
+          "hint": "I’d act if … / I define in advance when …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think “wait and see” is usually a sensible strategy?",
+          "hint": "It’s likely to work if …, but …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How would you qualify a recommendation you’re not completely sure about?",
+          "hint": "I’d say it’s likely to …, although we should check …"
         }
       ],
       "dialogueGroup": "c1-09.model"
@@ -633,25 +714,19 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [
-              100
-            ]
+            "values": [100]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [
-              120
-            ]
+            "values": [120]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [
-              140
-            ]
+            "values": [140]
           }
         ]
       },
@@ -721,25 +796,19 @@
             "id": "jan",
             "label": "January",
             "description": "Observed trips per day · fictional",
-            "values": [
-              100
-            ]
+            "values": [100]
           },
           {
             "id": "feb",
             "label": "February",
             "description": "Observed trips per day · fictional",
-            "values": [
-              120
-            ]
+            "values": [120]
           },
           {
             "id": "mar",
             "label": "March",
             "description": "Observed trips per day · fictional",
-            "values": [
-              140
-            ]
+            "values": [140]
           }
         ]
       },

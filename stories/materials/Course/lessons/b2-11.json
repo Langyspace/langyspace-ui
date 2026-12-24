@@ -231,6 +231,33 @@
           "answer": "Live meeting time should be used for questions"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How often do you have meetings at work or in your studies?",
+          "hint": "I have meetings about … / We meet …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Which meetings do you find most useful? Why?",
+          "hint": "The most useful ones are … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What change would you propose for a meeting you usually attend?",
+          "hint": "I’d replace … with … / I’d propose …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer written updates or live discussions? Why?",
+          "hint": "I prefer … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What problem would shorter meetings solve, in your opinion?",
+          "hint": "They’d solve … / People wouldn’t …"
+        }
+      ],
       "dialogueGroup": "b2-11.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "They propose an update with three headings followed by a ten-minute discussion"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you always read updates and emails before a meeting?",
+          "hint": "I usually / don’t always … because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What’s the ideal length for a meeting, in your opinion?",
+          "hint": "I’d say about … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What makes people stop paying attention in a meeting?",
+          "hint": "I think it’s when … / People stop listening when …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think online meetings are better than face-to-face ones? Why?",
+          "hint": "I can see the benefit of …. Having said that, …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How would you persuade a colleague who doesn’t like change?",
+          "hint": "I’d say … / That’s a fair point. Having said that, …"
+        }
+      ],
       "dialogueGroup": "b2-11.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "What is the overall purpose of the change?",
           "hint": "Less …, but …",
           "answer": "The purpose is less reporting aloud but a clearer way to get help"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Where do you ask questions when you think of them after a meeting?",
+          "hint": "I usually … / We have a … for that"
+        },
+        {
+          "id": "p2",
+          "prompt": "Who do you ask for help when you’re stuck at work or with your studies?",
+          "hint": "I usually ask … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever taken part in a trial of a new way of working? How did it go?",
+          "hint": "We tried … and in short, …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Would you support a trial of a four-day week at your workplace? Why?",
+          "hint": "I’d support it, provided … / I’m not sure, because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "In short, what would make your working or study week more effective?",
+          "hint": "In short, I’d need … / What would help is …"
         }
       ],
       "dialogueGroup": "b2-11.model"

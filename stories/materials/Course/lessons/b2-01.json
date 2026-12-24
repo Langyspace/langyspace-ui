@@ -250,6 +250,33 @@
           "answer": "Ana had left her charger at the hotel"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you usually find your way around a city you don’t know?",
+          "hint": "I usually … / I tend to rely on …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Has your phone ever died at a bad moment? What had you been doing?",
+          "hint": "Once my phone died while I … / I’d been … all day"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever left something important at a hotel or at home? What happened?",
+          "hint": "I’d left my … at …, so …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think we depend too much on our phones when we travel? Why?",
+          "hint": "I think we do, because … / Not really, as long as …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you do if your phone died in a city you didn’t know?",
+          "hint": "I’d probably … / The first thing I’d do is …"
+        }
+      ],
       "dialogueGroup": "new-york-story"
     },
     {
@@ -309,6 +336,33 @@
           "answer": "There were no free outlets at the café"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever got lost on your way somewhere? Where were you going?",
+          "hint": "I was going to … when I got lost …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Who do you usually ask for help when you’re lost: locals, staff or nobody?",
+          "hint": "I usually ask … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you keep important addresses only on your phone, or somewhere else too?",
+          "hint": "I keep them … / I’d never …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is it easy to find a place to charge your phone where you live?",
+          "hint": "It’s quite easy, because … / Not really, there are no …"
+        },
+        {
+          "id": "p5",
+          "prompt": "If you were late for a team dinner, how would you let people know?",
+          "hint": "I’d … / I’d ask someone to …"
+        }
+      ],
       "dialogueGroup": "new-york-story"
     },
     {
@@ -366,6 +420,33 @@
           "prompt": "How did Ana finally reach dinner?",
           "hint": "She … and arrived …",
           "answer": "Ana took a taxi and arrived at eight, an hour after dinner time"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Has a stranger ever helped you when you were in trouble? What happened?",
+          "hint": "I’d been … for … when someone …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How long are you happy to wait for someone before you get annoyed?",
+          "hint": "I can wait for about … before … / It depends on …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you carry a power bank or a cable when you go out? Why?",
+          "hint": "I always / never carry … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever arrived very late to an event? What had happened?",
+          "hint": "By the time I got there, they’d been … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think people are generally helpful to strangers in your city? Why?",
+          "hint": "I’d say they are, because … / Not always, since …"
         }
       ],
       "dialogueGroup": "new-york-story"

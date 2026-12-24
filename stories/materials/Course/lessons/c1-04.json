@@ -225,6 +225,33 @@
           "answer": "The proposal is to use the smaller room and headphones after nine"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever shared an office, flat or room with someone? What was difficult?",
+          "hint": "When I shared …, I found it difficult to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Where do you find it easiest to concentrate, and what distracts you?",
+          "hint": "I find it easiest to concentrate …, but … distracts me"
+        },
+        {
+          "id": "p3",
+          "prompt": "How would you bring up a small problem before it becomes a recurring argument?",
+          "hint": "I’d say something like: Would you mind … / I’d rather …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Would you rather raise an issue immediately or wait for the right moment?",
+          "hint": "I’d rather … than …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think people avoid these conversations too often? Why?",
+          "hint": "I think people tend to … because …"
+        }
+      ],
       "dialogueGroup": "c1-04.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "The underlying need is predictable concentration time, not control over family contact"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When do you most need predictable quiet time at home or at work?",
+          "hint": "I need quiet time when …, so …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever been asked to promise something you couldn’t guarantee? What did you say?",
+          "hint": "I said I could …, but I wouldn’t want to promise …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Would you rather people warned you about changes or just dealt with them?",
+          "hint": "I’d rather people let me know … than leave me guessing"
+        },
+        {
+          "id": "p4",
+          "prompt": "How do you separate your real need from the way you first express a complaint?",
+          "hint": "The main issue for me is usually …, not …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think agreeing a regular quiet period would work in your workplace?",
+          "hint": "It might work, provided … / I’d rather we …"
+        }
+      ],
       "dialogueGroup": "c1-04.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "Why do they want explicit confirmation?",
           "hint": "A polite response may not mean …",
           "answer": "A polite response may not mean full agreement"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever had to coordinate times with people in different time zones?",
+          "hint": "I once had to …, and the hardest part was …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Before you commit to a time, what do you usually check?",
+          "hint": "I usually check … before committing to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever assumed someone agreed with you, only to discover they didn’t?",
+          "hint": "I assumed …, but it turned out …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How do you confirm an arrangement without sounding distrustful?",
+          "hint": "I’d say: Let’s confirm … / I’d rather … than assume …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think a polite response often hides disagreement? Why?",
+          "hint": "In my experience, a polite response often … because …"
         }
       ],
       "dialogueGroup": "c1-04.model"

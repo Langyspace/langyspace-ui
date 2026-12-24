@@ -231,6 +231,33 @@
           "answer": "He asked them to leave a spare key at reception"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Who called or messaged you yesterday? What did they say?",
+          "hint": "… called me. She said she’d … / He said he’d …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Has anything in your home needed a repair recently?",
+          "hint": "Yes, the … needed a repair / No, nothing has …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What did your teacher or boss ask you to do this week?",
+          "hint": "He asked me to … / She asked me to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever misunderstood a day or time? What happened?",
+          "hint": "Yes, someone said …, but I thought …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Who do you tell when something breaks at home or work? Why?",
+          "hint": "I tell … because …"
+        }
+      ],
       "dialogueGroup": "b1-05.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "What should the manager confirm?",
           "hint": "The manager should confirm that …",
           "answer": "The manager should confirm that someone can let the repair person in"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What did a friend tell you recently?",
+          "hint": "My friend said that she’d … / he’d …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you repeat important information back to people? Why?",
+          "hint": "Yes, I repeat … because … / No, I usually …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How long does your journey to work or class take?",
+          "hint": "It takes about …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What did someone ask you to confirm recently?",
+          "hint": "… asked me to confirm that …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What did the last repair person or delivery driver tell you?",
+          "hint": "He said he’d … / She said it would take …"
         }
       ],
       "dialogueGroup": "b1-05.model"

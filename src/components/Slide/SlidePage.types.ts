@@ -16,6 +16,9 @@ export interface SlidePageProps extends Omit<
   /** Comprehension beside the dialogue; stacks below it in narrow containers. */
   questions?: ReactNode
   questionsTitle?: ReactNode
+  /** Personal follow-up after the comprehension questions, in the same column and style. */
+  followUp?: ReactNode
+  followUpTitle?: ReactNode
   /** Compact paged decks can show the reference or its questions at full width. */
   compactReference?: {
     label: string

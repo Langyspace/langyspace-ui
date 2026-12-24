@@ -1,5 +1,5 @@
 import { createRef } from 'react'
-import { render, screen } from '@testing-library/react'
+import { fireEvent, render, screen } from '@testing-library/react'
 import { renderToString } from 'react-dom/server'
 import { ServerStyleSheet, ThemeProvider } from 'styled-components'
 import { expect, it } from 'vitest'
@@ -291,4 +291,36 @@ it('resolves a column through the supplied theme instead of a page-specific size
   } finally {
     sheet.seal()
   }
+})
+
+it('pages the comprehension and About you questions in the same column', () => {
+  render(
+    <SlidePage
+      title="Practise the conversation"
+      questions={<button>Where is Ana from?</button>}
+      followUp={<button>Where are you from?</button>}
+    >
+      <p>Dialogue</p>
+    </SlidePage>,
+  )
+  const previous = screen.getByRole('button', { name: 'Perguntas anteriores' })
+  const next = screen.getByRole('button', { name: 'Próximas perguntas' })
+  expect(screen.getByRole('heading', { name: 'Questions' })).toBeVisible()
+  expect(screen.getByText('1/2')).toBeInTheDocument()
+  expect(previous).toBeDisabled()
+  expect(
+    screen.queryByRole('button', { name: 'Where are you from?' }),
+  ).not.toBeInTheDocument()
+  fireEvent.click(next)
+  expect(screen.getByRole('heading', { name: 'About you' })).toBeVisible()
+  expect(screen.getByText('2/2')).toBeInTheDocument()
+  expect(next).toBeDisabled()
+  expect(
+    screen.getByRole('button', { name: 'Where are you from?' }),
+  ).toBeInTheDocument()
+  expect(
+    screen.queryByRole('button', { name: 'Where is Ana from?' }),
+  ).not.toBeInTheDocument()
+  fireEvent.click(previous)
+  expect(screen.getByText('1/2')).toBeInTheDocument()
 })

@@ -225,6 +225,33 @@
           "answer": "Ana had put on her coat and hurried from the café"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did you last lose something important? Where did you think it had gone?",
+          "hint": "I was convinced it had … / Little did I know …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Did you find it in the end? Where was it?",
+          "hint": "Little did I know it was … / It turned up …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you tend to notice something is missing quickly, or only much later?",
+          "hint": "I tend to notice … only when …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What do you do first when you realise you’ve lost something?",
+          "hint": "The first thing I do is …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think we’re so often convinced we know where we left things?",
+          "hint": "Perhaps because we tend to … / Rarely do we …"
+        }
+      ],
       "dialogueGroup": "c1-05.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "The staff are checking the chair and a photograph taken before departure"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you ever use photos on your phone to check what you did or where you were?",
+          "hint": "I sometimes check … to see whether …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Can you remember a time when a memory turned out to be an assumption?",
+          "hint": "I was sure I’d …, but it turned out …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Has anyone ever suggested an explanation that hadn’t occurred to you?",
+          "hint": "It hadn’t occurred to me that … / Never had I considered …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How reliable do you think your memory is for small daily details?",
+          "hint": "Fairly reliable, although … / Rarely do I remember …"
+        },
+        {
+          "id": "p5",
+          "prompt": "When you’re less sure of something, how do you show that when you speak?",
+          "hint": "I usually say things like: I thought I remembered …, but …"
+        }
+      ],
       "dialogueGroup": "c1-05.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "What initial confusion does Ana identify?",
           "hint": "She confused … with …",
           "answer": "Ana confused where she noticed the loss with where she left the scarf"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What’s something that turned out very differently from what you expected?",
+          "hint": "Little did I know that … / Only later did I realise …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever blamed someone or something before knowing the facts?",
+          "hint": "I assumed …, but in fact …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How would you retell your own story using “Only later did I realise…”?",
+          "hint": "Only later did I realise that …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When you tell a story, do you prefer a dramatic version or an accurate one?",
+          "hint": "I’d rather …, because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do people often confuse where they noticed a problem with where it started?",
+          "hint": "Perhaps because … / Not until … do we …"
         }
       ],
       "dialogueGroup": "c1-05.model"
