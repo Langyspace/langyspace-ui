@@ -507,32 +507,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Catch up on your week",
-      "instruction": "Compare your week with your teacher’s. Ask about something they have been doing",
+      "kind": "activity",
+      "title": "What have you been doing lately, and what have you achieved?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What have you been busy with this week?",
-          "cue": "Tell me about work, study or something you do at home, then ask me",
-          "hint": "I’ve been cooking more this week. What have you been doing?"
-        },
-        {
-          "id": "1",
-          "prompt": "Have you finished anything, or are you still working on it?",
-          "cue": "Give me one result or tell me what you still need to do",
-          "hint": "I haven’t finished my book yet. I’ve still got two chapters to read"
-        },
-        {
-          "id": "recent.questions.3",
-          "prompt": "Have you had the kind of week you wanted?",
-          "cue": "Say what you would keep or change. Ask about one thing I mentioned",
-          "hint": "I’d like more time to read. How did you find time for your hobby?"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_cycle",
@@ -721,10 +700,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Help Leo with the decision. Use the message to update your response and agree on the next step",
+      "title": "Match the catch-up questions",
+      "instruction": "Match each question to the answer that fits it best",
       "minutes": 2,
-      "eyebrow": "Your turn"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_count",
@@ -913,44 +892,54 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The result and the ongoing task",
-      "facts": [
+      "type": "match",
+      "title": "Match the catch-up questions",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Question",
+        "answer": "Answer"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Finished",
-          "value": "Invitations"
+          "id": "how-long",
+          "prompt": "How long have you been working on the garden?",
+          "answer": "Since March, and I’m still not finished"
         },
         {
-          "id": "1",
-          "label": "Ongoing",
-          "value": "Venue visits · three weeks · eleven seen"
+          "id": "how-many",
+          "prompt": "How many books have you read this month?",
+          "answer": "Four, and I’ve just started a fifth one"
         },
         {
-          "id": "2",
-          "label": "Different preferences",
-          "value": "Carla: dancing space · Leo: park barbecue"
+          "id": "tired",
+          "prompt": "Why do you look so tired?",
+          "answer": "I’ve been working overtime all week"
+        },
+        {
+          "id": "finished",
+          "prompt": "Have you finished decorating the bedroom?",
+          "answer": "Yes, I’ve painted it and put up the shelves"
+        },
+        {
+          "id": "free-time",
+          "prompt": "What have you been doing in your free time?",
+          "answer": "I’ve been working out and taking more breaks"
         }
-      ],
-      "questions": [
-        {
-          "id": "leo",
-          "prompt": "How would you acknowledge their completed work?",
-          "hint": "You’ve already …, so …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What would you ask before recommending another visit?",
-          "hint": "Have you agreed …? / What matters most …?"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How could you help compare their preferences?",
-          "hint": "Carla needs …, while Leo prefers …; perhaps …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "The result and the ongoing task"
+      ]
+    },
+    "s_personal": {
+      "type": "fluency",
+      "title": "What have you been doing lately, and what have you achieved?",
+      "questions": [],
+      "fluency": {
+        "prompt": "What have you been doing lately, and what have you achieved?",
+        "rounds": [60, 45, 30],
+        "support": [
+          "Lately I’ve been … a lot",
+          "So far I’ve … and I’ve also …",
+          "I haven’t had time for … because I’ve been …"
+        ]
+      }
     }
   },
   "notesStorageKey": "langy-notes:b1-01"

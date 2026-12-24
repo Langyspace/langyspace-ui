@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Arrange a repair",
-      "instruction": "You need your phone repaired before a trip. Teacher works at the repair shop. Agree on the repair and timing",
+      "title": "Arrange the service",
+      "instruction": "Match each situation to the best thing to say at the repair shop",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_shoes",
@@ -830,47 +830,40 @@
       }
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
+      "type": "match",
+      "title": "Arrange the service",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Situation",
+        "answer": "What you say"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Result needed",
-          "value": "Phone screen fitted and tested · needed before a trip"
+          "id": "screen",
+          "prompt": "Your phone screen is cracked and you travel on Friday",
+          "answer": "I need to get my screen fixed before Friday"
         },
         {
-          "id": "1",
-          "label": "Quote",
-          "value": "$80"
+          "id": "status",
+          "prompt": "You want to know what is happening to your phone now",
+          "answer": "Is it being tested at the moment?"
         },
         {
-          "id": "2",
-          "label": "Original collection",
-          "value": "Friday · 5 pm · estimate"
+          "id": "step",
+          "prompt": "The new part is in place, but the phone isn’t ready",
+          "answer": "The screen has been fitted, but testing isn’t finished"
+        },
+        {
+          "id": "jacket",
+          "prompt": "Your new jacket is too long in the sleeves",
+          "answer": "I’d like to have the sleeves shortened"
+        },
+        {
+          "id": "date",
+          "prompt": "You need to know if the collection time is certain",
+          "answer": "Is that a confirmed collection date or an estimate?"
         }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "What do you need to have done before your trip?",
-          "cue": "Name the service and the finished result",
-          "hint": "I need to get the phone screen repaired and tested"
-        },
-        {
-          "id": "1",
-          "prompt": "The estimate is Friday at five. What would you like me to confirm?",
-          "cue": "Ask whether testing will be complete by collection",
-          "hint": "Could you confirm it will be fitted and tested by Friday at five?"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What if testing isn’t finished by then?",
-          "cue": "Discuss a backup without assuming it is available",
-          "hint": "Could I have a temporary phone while you finish testing?"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your phone-repair request"
+      ]
     }
   }
 }

@@ -242,35 +242,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Place your order",
-      "instruction": "You’re at a café. Choose a drink and some food, then check the order I read back",
+      "kind": "activity",
+      "title": "What do you like at a café? Why?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What would you like?",
-          "cue": "Choose a drink and some food",
-          "hint": "I’d like tea and a sandwich, please",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "A coffee and a sandwich. Is that right?",
-          "cue": "Confirm my order or correct one item",
-          "hint": "Yes, that’s right / A sandwich, yes, but tea, please",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Would you like anything else?",
-          "cue": "Add one item or finish your order politely",
-          "hint": "Yes, …, please. / No, thank you",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_grammar",
@@ -470,10 +446,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Order for your friend. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_video102",
@@ -664,44 +640,59 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Your friend’s order",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Drink",
-          "value": "Tea · no milk"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Food",
-          "value": "A piece of cake"
+          "sentence": "I’d like a sandwich and an apple",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Budget",
-          "value": "Six dollars"
-        }
-      ],
-      "questions": [
-        {
-          "id": "friend",
-          "prompt": "What would your friend like to drink?",
-          "hint": "She’d like … with no …"
+          "sentence": "I’d like a orange juice, please",
+          "correctChoice": "wrong",
+          "correction": "I’d like an orange juice, please",
+          "reason": "Use an antes de som de vogal: an orange."
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What food would she like?",
-          "hint": "She’d like a …, please"
+          "id": "3",
+          "sentence": "We don’t have some bananas",
+          "correctChoice": "wrong",
+          "correction": "We don’t have any bananas",
+          "reason": "Em frases negativas, use any."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "Can you ask the price and check her budget?",
-          "hint": "How much is it? She has … dollars"
+          "id": "4",
+          "sentence": "Do you have any juice?",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "I’d like a bread, please",
+          "correctChoice": "wrong",
+          "correction": "I’d like some bread, please",
+          "reason": "Bread é incontável: use some, não a."
+        },
+        {
+          "id": "6",
+          "sentence": "Would you like a milk in your tea?",
+          "correctChoice": "wrong",
+          "correction": "Would you like some milk in your tea?",
+          "reason": "Milk é incontável: use some, não a."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Your friend’s order"
+      ]
+    },
+    "s_personal": {
+      "type": "fluency",
+      "title": "What do you like at a café? Why?",
+      "questions": [],
+      "fluency": {
+        "prompt": "What do you like at a café? Why?",
+        "rounds": [40, 30, 20],
+        "support": ["I’d like …", "I usually have …", "I don’t like …"]
+      }
     }
   }
 }

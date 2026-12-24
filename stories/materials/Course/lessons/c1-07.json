@@ -502,10 +502,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Brief the next person",
-      "instruction": "Choose a recipient. Brief Teacher as that person: explain the decision, uncertainty and next action",
+      "title": "When you brief someone who missed a meeting, how do you decide what to include and what to leave out?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_internal",
@@ -601,10 +601,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_audience",
@@ -736,103 +736,63 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Supplier confirmation is not final approval",
-      "questions": [
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
-          "id": "update",
-          "prompt": "Which date and price has the supplier confirmed?",
-          "answer": "The supplier has confirmed 13 December and $4,800.",
-          "hint": "Find the two confirmed details in the first sentence."
+          "id": "1",
+          "sentence": "Having checked the quote, we asked the supplier for a cheaper option",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "Who still needs to authorise the quote or raise a query?",
-          "answer": "The funding decision-maker still needs to do so.",
-          "hint": "Find the approval action in paragraph one."
+          "id": "2",
+          "sentence": "Having been informed about the delay, the event was postponed by the team",
+          "correctChoice": "wrong",
+          "correction": "Having been informed about the delay, the team postponed the event",
+          "reason": "As duas orações precisam ter o mesmo sujeito: quem foi informado foi a equipe."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "Which scheduling detail remains unconfirmed?",
-          "answer": "The team’s availability remains unconfirmed.",
-          "hint": "Distinguish the supplier’s availability from the team’s."
+          "id": "3",
+          "sentence": "Having talk to the team, I sent a short summary to the manager",
+          "correctChoice": "wrong",
+          "correction": "Having talked to the team, I sent a short summary to the manager",
+          "reason": "Depois de “Having”, use o particípio passado."
+        },
+        {
+          "id": "4",
+          "sentence": "Not having received the new date, we marked the event as pending",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "Having not confirmed the venue, we couldn’t send the invitations",
+          "correctChoice": "wrong",
+          "correction": "Not having confirmed the venue, we couldn’t send the invitations",
+          "reason": "Na forma negativa, o “not” vem antes de “having”."
+        },
+        {
+          "id": "6",
+          "sentence": "Having being warned about the budget, she reduced the guest list",
+          "correctChoice": "wrong",
+          "correction": "Having been warned about the budget, she reduced the guest list",
+          "reason": "Na voz passiva, a forma correta é “Having been + particípio”."
         }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "Supplier confirmation is not final approval",
-      "referenceParagraphs": [
-        "The alternative supplier has now confirmed 13 December and a price of $4,800, within the $5,000 budget. The funding decision-maker must still review the quote and authorise it or raise a query.",
-        "The rota organiser can now ask who is available on 13 December. Team availability has not yet been checked, so the supplier’s confirmation does not make the event final."
       ]
     },
     "s_personal": {
-      "type": "choices",
-      "title": "Situation reference",
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Why isn’t the original event going ahead?",
-          "cue": "Lead with the decision and its budget reason",
-          "hint": "The key point is that the original quote exceeds our budget"
-        },
-        {
-          "id": "1",
-          "prompt": "Is the cheaper supplier already booked?",
-          "cue": "Distinguish an estimate from a confirmed booking",
-          "hint": "No. The estimate is lower, but the supplier’s date isn’t confirmed"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What do you need me to do once the date is confirmed?",
-          "cue": "Use the requested action on the selected recipient’s card",
-          "hint": "Once the supplier confirms the date, could you …?"
-        }
-      ],
-      "options": [
-        {
-          "id": "funding",
-          "title": "Funding decision-maker",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Why postponed",
-              "value": "Original $5,400 quote exceeds the $5,000 limit"
-            },
-            {
-              "id": "1",
-              "label": "Alternative",
-              "value": "$4,800 estimate · supplier date unconfirmed"
-            },
-            {
-              "id": "2",
-              "label": "Your requested action",
-              "value": "Review the spend after the date is confirmed"
-            }
-          ]
-        },
-        {
-          "id": "rota",
-          "title": "Rota organiser",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Why postponed",
-              "value": "Original $5,400 quote exceeds the $5,000 limit"
-            },
-            {
-              "id": "1",
-              "label": "Alternative",
-              "value": "$4,800 estimate · supplier date unconfirmed"
-            },
-            {
-              "id": "2",
-              "label": "Your requested action",
-              "value": "Ask for availability only after the date is confirmed"
-            }
-          ]
-        }
-      ],
-      "questionPurpose": "conversation"
+      "type": "fluency",
+      "title": "When you brief someone who missed a meeting, how do you decide what to include and what to leave out?",
+      "questions": [],
+      "fluency": {
+        "prompt": "When you brief someone who missed a meeting, how do you decide what to include and what to leave out?",
+        "rounds": [90, 60, 45],
+        "support": [
+          "Having talked to the team, the key takeaway is …",
+          "What they really need to do is …",
+          "I’d leave out … because it doesn’t change …"
+        ]
+      }
     }
   }
 }

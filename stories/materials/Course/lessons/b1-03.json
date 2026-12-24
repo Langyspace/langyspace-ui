@@ -422,10 +422,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Explain what happened first",
-      "instruction": "Use the concert timeline to explain the order of events to Teacher, then share a similar experience",
+      "title": "Spin and explain",
+      "instruction": "Spin the wheel and explain what had happened before",
       "minutes": 3,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_tickets",
@@ -521,10 +521,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Correct the misunderstanding. Use the message to update your response and agree on the next step",
+      "title": "Tell me about a time you arrived somewhere late. What had already happened?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Your turn"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_wallet",
@@ -665,89 +665,73 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Confirmed at the help desk",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Not the cause",
-          "value": "Entrance had not closed"
-        },
-        {
-          "id": "1",
-          "label": "Actual problem",
-          "value": "Forgotten wristband"
-        },
-        {
-          "id": "2",
-          "label": "Solution",
-          "value": "Replacement with the digital ticket"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Was the entrance closed when they arrived?",
-          "hint": "No, it was still …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What actually prevented immediate entry?",
-          "hint": "The problem was …, not …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How would you explain the solution and outcome?",
-          "hint": "They could … After that …, but … had already …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Confirmed at the help desk"
+      "type": "fluency",
+      "title": "Tell me about a time you arrived somewhere late. What had already happened?",
+      "questions": [],
+      "fluency": {
+        "prompt": "Tell me about a time you arrived somewhere late. What had already happened?",
+        "rounds": [60, 45, 30],
+        "support": [
+          "When I got there, … had already …",
+          "I was late because I hadn’t …",
+          "Next time I’d … before leaving"
+        ]
+      }
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
+      "type": "roulette",
+      "title": "Spin and explain",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "label": "7:15 pm",
-          "value": "Left home · wristband stayed there · digital ticket on phone"
+          "id": "events",
+          "label": "Events",
+          "questions": [
+            {
+              "id": "events-1",
+              "prompt": "Have you ever missed the start of a show, a match or a film? What had happened?",
+              "hint": "When I arrived, the … had already …"
+            },
+            {
+              "id": "events-2",
+              "prompt": "Think of a concert or event you went to. What had you done to prepare?",
+              "hint": "Before the event, I had …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "8:00 pm",
-          "value": "Show started"
+          "id": "travel",
+          "label": "Travel",
+          "questions": [
+            {
+              "id": "travel-1",
+              "prompt": "Have you ever arrived at a station or airport and found a problem?",
+              "hint": "By the time I got there, the …"
+            },
+            {
+              "id": "travel-2",
+              "prompt": "Tell me about a trip that started badly. What had gone wrong?",
+              "hint": "I realised that I hadn’t …"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "8:20 pm",
-          "value": "Arrived · sent to help desk"
+          "id": "work",
+          "label": "Work",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "Describe a meeting that didn’t go as planned. What had happened earlier?",
+              "hint": "Someone had already …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "Have you ever arrived at work and found something unexpected?",
+              "hint": "When I came in, somebody had …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "What had happened before they arrived?",
-          "cue": "Use the timeline to explain the earlier event",
-          "hint": "By the time they arrived, … had already …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Has anything similar happened to you?",
-          "cue": "Tell a real or imagined story with a clear sequence",
-          "hint": "When I got there, … had already …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "How would you explain the wristband problem at the help desk?",
-          "cue": "Say what was left at home and what proof remained",
-          "hint": "I’d left my wristband at home, but I still had my ticket on my phone"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Concert timeline"
+      ]
     }
   }
 }

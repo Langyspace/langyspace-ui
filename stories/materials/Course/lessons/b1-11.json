@@ -422,10 +422,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Describe someone to meet",
-      "instruction": "At a party, help your teacher find someone to meet and start a conversation",
+      "title": "Think of someone at a party or event you’d like to introduce to a friend. Who are they?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_bag",
@@ -513,10 +513,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Introduce Kim to the right person. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 2,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_gift",
@@ -732,116 +732,63 @@
       }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Alex’s introduction card",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Name and role",
-          "value": "Alex · host"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Visible clue",
-          "value": "Green shirt · drinks table"
+          "sentence": "The woman who’s dancing with Leo is Nina",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Known action",
-          "value": "Welcoming guests"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "How would you introduce Kim to Alex?",
-          "hint": "Alex, this is … Kim, Alex is …"
+          "sentence": "That’s the table where the drinks are",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What known action could you mention?",
-          "hint": "Alex is the person who …"
+          "id": "3",
+          "sentence": "The man which is wearing green is Alex",
+          "correctChoice": "wrong",
+          "correction": "The man who is wearing green is Alex",
+          "reason": "Para pessoas, use who ou that, não which."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What could you ask to start their conversation?",
-          "hint": "How did you …? What do you enjoy about …?"
+          "id": "4",
+          "sentence": "The woman who she organised the music is over there",
+          "correctChoice": "wrong",
+          "correction": "The woman who organised the music is over there",
+          "reason": "Não repita o sujeito depois de who."
+        },
+        {
+          "id": "5",
+          "sentence": "That’s the room which people are dancing",
+          "correctChoice": "wrong",
+          "correction": "That’s the room where people are dancing",
+          "reason": "Para lugares, use where."
+        },
+        {
+          "id": "6",
+          "sentence": "The guests who is standing by the door are my colleagues",
+          "correctChoice": "wrong",
+          "correction": "The guests who are standing by the door are my colleagues",
+          "reason": "O verbo concorda com guests, no plural: are."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Alex’s introduction card"
+      ]
     },
     "s_personal": {
-      "type": "choices",
-      "title": "Situation reference",
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Which person would you like to meet?",
-          "cue": "Choose a card. Help me find the person using a detail I can see",
-          "hint": "Let’s meet Alex. He’s the one in the green shirt by the drinks table",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What could you tell me about them?",
-          "cue": "Use the role or action on the card you chose",
-          "hint": "This is Alex, the host who’s welcoming people by the drinks table",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "How could we start a conversation with them?",
-          "cue": "Ask a question about the party. Listen to my idea and choose an opening",
-          "hint": "Alex, how do you know everyone here? What would you ask him?",
-          "answer": "One possible response"
-        }
-      ],
-      "options": [
-        {
-          "id": "alex",
-          "title": "Alex",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Role",
-              "value": "Host"
-            },
-            {
-              "id": "1",
-              "label": "Find",
-              "value": "Green shirt · by drinks table"
-            },
-            {
-              "id": "2",
-              "label": "Known action",
-              "value": "Welcoming guests"
-            }
-          ]
-        },
-        {
-          "id": "nina",
-          "title": "Nina",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Role",
-              "value": "Guest"
-            },
-            {
-              "id": "1",
-              "label": "Find",
-              "value": "Near the dance floor"
-            },
-            {
-              "id": "2",
-              "label": "Known action",
-              "value": "Organised the music"
-            }
-          ]
-        }
-      ],
-      "questionPurpose": "conversation"
+      "type": "fluency",
+      "title": "Think of someone at a party or event you’d like to introduce to a friend. Who are they?",
+      "questions": [],
+      "fluency": {
+        "prompt": "Think of someone at a party or event you’d like to introduce to a friend. Who are they?",
+        "rounds": [60, 45, 30],
+        "support": [
+          "She’s the person who …",
+          "He works at the company that …",
+          "We met at the place where …"
+        ]
+      }
     }
   }
 }

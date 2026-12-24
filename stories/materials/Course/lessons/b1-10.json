@@ -421,35 +421,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Ask at the museum desk",
-      "instruction": "You’re visiting a museum. Your teacher works at the desk and answers your questions about an imagined visit",
+      "kind": "activity",
+      "title": "Spin and ask politely",
+      "instruction": "Spin the wheel and ask a polite indirect question",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Welcome! What would you like to know?",
-          "cue": "Ask about a tour, a ticket or a place in the museum",
-          "hint": "Could you tell me where the tour starts?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What else would help you plan your visit?",
-          "cue": "Use my answer to ask about the time, the price or how to get there",
-          "hint": "Do you know if I need to buy a separate ticket for that tour?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Before you go, shall we check the details?",
-          "cue": "Repeat something I told you and check you have it right",
-          "hint": "So the tour starts here, is that right?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_cost",
@@ -538,10 +514,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Ask about the missing access detail. Use the message to update your response and agree on the next step",
+      "title": "Think of a place you’d like to visit. What would you ask before you go?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Your turn"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_inside",
@@ -682,44 +658,73 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Changed room, unchanged time",
-      "facts": [
+      "type": "fluency",
+      "title": "Think of a place you’d like to visit. What would you ask before you go?",
+      "questions": [],
+      "fluency": {
+        "prompt": "Think of a place you’d like to visit. What would you ask before you go?",
+        "rounds": [60, 45, 30],
+        "support": [
+          "Could you tell me where … is?",
+          "Do you know if … is included?",
+          "I’d like to know what time …"
+        ]
+      }
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and ask politely",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "label": "Talk",
-          "value": "11:30 am · now room 4"
+          "id": "museum",
+          "label": "Museum",
+          "questions": [
+            {
+              "id": "museum-1",
+              "prompt": "You’ve just arrived at a museum. What do you need to know first?",
+              "hint": "Could you tell me where …"
+            },
+            {
+              "id": "museum-2",
+              "prompt": "You want to join the guided tour. What would you ask at reception?",
+              "hint": "Do you know if the tour …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Need",
-          "value": "One visitor requires step-free access"
+          "id": "station",
+          "label": "Station",
+          "questions": [
+            {
+              "id": "station-1",
+              "prompt": "You’re at a busy station and can’t find your platform. What do you ask?",
+              "hint": "Could you tell me which platform …"
+            },
+            {
+              "id": "station-2",
+              "prompt": "Your train is late. What would you ask the staff?",
+              "hint": "Do you know when the next train …"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "Unknown",
-          "value": "Access to room 4"
+          "id": "hotel",
+          "label": "Hotel",
+          "questions": [
+            {
+              "id": "hotel-1",
+              "prompt": "You’ve just checked in at a hotel. What would you ask about the area?",
+              "hint": "Do you know if there’s …"
+            },
+            {
+              "id": "hotel-2",
+              "prompt": "You need to leave your luggage after checkout. What do you ask?",
+              "hint": "Could you tell me where I can …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "How would you confirm the new room and unchanged time?",
-          "hint": "Could you confirm that …?"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "How would you ask about step-free access?",
-          "hint": "Do you know whether …?"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What will you check before leaving the ground floor?",
-          "hint": "We need to find out … before …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Changed room, unchanged time"
+      ]
     }
   }
 }

@@ -421,35 +421,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Compare your neighbourhoods",
-      "instruction": "Describe a neighbourhood you know. Ask your teacher what has changed where they live",
+      "kind": "activity",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What did your neighbourhood use to be like?",
-          "cue": "Think of a shop, a park or a street. Say what has changed or stayed the same",
-          "hint": "There used to be a small shop near my house. Now it’s a café",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Has that changed anything you do?",
-          "cue": "Describe an old habit or one you still have",
-          "hint": "I used to buy bread there. Now I stop there for coffee",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Was it better before, or do you prefer it now?",
-          "cue": "Explain one preference and ask about a change where I live",
-          "hint": "I like having a café, but I miss the shop. What’s changed near you?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_garden",
@@ -746,6 +722,51 @@
               "label": ""
             }
           ]
+        }
+      ]
+    },
+    "s_personal": {
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
+        {
+          "id": "1",
+          "sentence": "There used to be a small cinema on the corner",
+          "correctChoice": "right"
+        },
+        {
+          "id": "2",
+          "sentence": "Did you use to play in the square after school?",
+          "correctChoice": "right"
+        },
+        {
+          "id": "3",
+          "sentence": "I use to walk to the corner shop every Saturday",
+          "correctChoice": "wrong",
+          "correction": "I used to walk to the corner shop every Saturday",
+          "reason": "Para hábitos do passado, use used to, com -d."
+        },
+        {
+          "id": "4",
+          "sentence": "Did you used to live near the factory?",
+          "correctChoice": "wrong",
+          "correction": "Did you use to live near the factory?",
+          "reason": "Depois de did, use use to, sem -d."
+        },
+        {
+          "id": "5",
+          "sentence": "Before, had a playground behind the apartment block",
+          "correctChoice": "wrong",
+          "correction": "There used to be a playground behind the apartment block",
+          "reason": "Para dizer que algo existia, use there used to be, não had."
+        },
+        {
+          "id": "6",
+          "sentence": "I’m used to go to the market with my grandmother when I was a child",
+          "correctChoice": "wrong",
+          "correction": "I used to go to the market with my grandmother when I was a child",
+          "reason": "Be used to é estar acostumado; para hábito passado use used to + verbo."
         }
       ]
     }

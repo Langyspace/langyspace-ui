@@ -502,10 +502,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Negotiate what you can accept",
-      "instruction": "You can attend two evenings with seven days’ notice. Teacher is the organiser. Negotiate their proposal",
+      "title": "Negotiate your limits",
+      "instruction": "Spin, acknowledge the request and make a counterproposal you can accept",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_exception",
@@ -593,10 +593,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Match the concession to its limit",
+      "instruction": "Match each concession with the limit that completes it most logically",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_deadline",
@@ -728,77 +728,95 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The four-week trial",
-      "questions": [
+      "type": "match",
+      "title": "Match the concession to its limit",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Concession",
+        "answer": "Limit"
+      },
+      "pairs": [
         {
-          "id": "task",
-          "prompt": "Which two forms of contact have they agreed to use?",
-          "answer": "They have agreed to use live sessions and short written updates.",
-          "hint": "Find both parts of the agreement in the first sentence."
+          "id": "sessions",
+          "prompt": "Much as I’d like to attend every session",
+          "answer": "I can only commit to two evenings a month"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "How much notice is still required for session dates?",
-          "answer": "At least seven days’ notice is still required.",
-          "hint": "Look for the requirement that remains unchanged."
+          "id": "useful",
+          "prompt": "However useful the extra meetings are",
+          "answer": "I still need a week’s notice to plan around them"
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "When will they review the arrangement, and what will they assess?",
-          "answer": "After four weeks, they will assess whether it provides useful, regular contact.",
-          "hint": "Find both the trial length and the review criterion."
+          "id": "value",
+          "prompt": "Although I can see the value of more contact",
+          "answer": "four evenings would be difficult with my current schedule"
+        },
+        {
+          "id": "deadline",
+          "prompt": "Much as I appreciate the tight deadline",
+          "answer": "I can’t review the report properly in one afternoon"
+        },
+        {
+          "id": "trial",
+          "prompt": "Although a trial sounds reasonable",
+          "answer": "the dates need to be agreed before it starts"
         }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "The four-week trial",
-      "referenceParagraphs": [
-        "The organiser and participant have agreed on two live sessions per month, with short written updates between them. Session dates must still be supplied at least seven days in advance.",
-        "They will try the arrangement for four weeks, then review whether it provides useful, regular contact. The trial changes the frequency of live meetings, not the participant’s notice requirement."
       ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Teacher’s proposal and your limits",
-      "facts": [
+      "type": "roulette",
+      "title": "Negotiate your limits",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "label": "Teacher · organiser",
-          "value": "Four evenings a month · at least 48 hours’ notice"
+          "id": "work",
+          "label": "Work",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "Your manager asks you to cover two extra shifts this month. What counterproposal would you make?",
+              "hint": "Much as I’d like to help, … / What I can offer is …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "A colleague wants to move the weekly meeting to early Monday morning. How do you respond?",
+              "hint": "Although I see why …, … / Would you consider …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "You · participant",
-          "value": "Can offer two evenings a month · need seven days’ notice"
+          "id": "group",
+          "label": "Group",
+          "questions": [
+            {
+              "id": "group-1",
+              "prompt": "Your study group wants to meet twice a week instead of once. What would you accept?",
+              "hint": "However useful the extra session is, … / A feasible option would be …"
+            },
+            {
+              "id": "group-2",
+              "prompt": "The group wants to change plans with only a day’s notice. How do you set your limit?",
+              "hint": "Much as I value …, I need … / That’s a non-negotiable for me because …"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "Shared aim",
-          "value": "Useful, regular contact · written updates are open for discussion"
+          "id": "home",
+          "label": "Home",
+          "questions": [
+            {
+              "id": "home-1",
+              "prompt": "A housemate suggests sharing the cleaning by rotating it every day. What would you propose instead?",
+              "hint": "Although I agree that …, … / A concession I could make is …"
+            },
+            {
+              "id": "home-2",
+              "prompt": "A friend asks to stay at your place for two weeks while you’re working from home. What do you say?",
+              "hint": "Much as I’d like to …, … / The sticking point for me is …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Can you join four evenings a month with 48 hours’ notice?",
-          "cue": "Acknowledge the purpose and state both limits",
-          "hint": "I can see the value, but I can offer two evenings with seven days’ notice"
-        },
-        {
-          "id": "1",
-          "prompt": "How would we keep useful contact between those two sessions?",
-          "cue": "Propose an alternative between live sessions",
-          "hint": "We could use written updates between the two live sessions"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "So are you agreeing to the original notice period?",
-          "cue": "Clarify the condition before any agreement",
-          "hint": "Not quite. I’d still need seven days’ notice for the live sessions"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Teacher’s proposal and your limits"
+      ]
     }
   }
 }

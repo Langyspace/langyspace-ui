@@ -387,35 +387,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Offer help",
-      "instruction": "Answer in your own way and ask your teacher a follow-up question",
+      "kind": "activity",
+      "title": "Spin and offer help",
+      "instruction": "Spin the wheel and offer to help",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "These boxes are heavy. Can you help?",
-          "cue": "Offer one concrete action",
-          "hint": "I’ll …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What are you going to do after the move?",
-          "cue": "Explain a plan you already have",
-          "hint": "I’m going to …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What else can you do to help?",
-          "cue": "Offer one practical action and check whether it helps",
-          "hint": "I can … Do you need that?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_door",
@@ -503,10 +479,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Tell Owen which bags you can carry and what time you can come",
+      "title": "Match the problems and the offers",
+      "instruction": "Match each situation with what you say",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_umbrella",
@@ -671,44 +647,95 @@
       }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "This afternoon’s needs",
-      "facts": [
+      "type": "match",
+      "title": "Match the problems and the offers",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Situation",
+        "answer": "You say"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Access",
-          "value": "Stairs · lift not working"
+          "id": "box",
+          "prompt": "This box is really heavy",
+          "answer": "I’ll carry it for you"
         },
         {
-          "id": "1",
-          "label": "Carry now",
-          "value": "Small bags · leave heavy box downstairs"
+          "id": "door",
+          "prompt": "I can’t open the door. My hands are full",
+          "answer": "Don’t worry. I’ll open it"
         },
         {
-          "id": "2",
-          "label": "Time",
-          "value": "3 pm · painting is tomorrow"
+          "id": "space",
+          "prompt": "There’s no space for the boxes",
+          "answer": "I’ll move this chair"
+        },
+        {
+          "id": "lift",
+          "prompt": "The lift isn’t working",
+          "answer": "OK, we’ll take the stairs"
+        },
+        {
+          "id": "plan",
+          "prompt": "Are you going to paint today?",
+          "answer": "No, I’m going to paint tomorrow"
         }
-      ],
-      "questions": [
+      ]
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and offer help",
+      "questions": [],
+      "topics": [
         {
-          "id": "offer",
-          "prompt": "What can you help carry?",
-          "hint": "I’ll carry …"
+          "id": "home",
+          "label": "At home",
+          "questions": [
+            {
+              "id": "home-1",
+              "prompt": "A friend is moving house this weekend. What do you say?",
+              "hint": "I’ll help you …"
+            },
+            {
+              "id": "home-2",
+              "prompt": "Your neighbour has some heavy bags. What do you say?",
+              "hint": "Don’t worry. I’ll …"
+            }
+          ]
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What can stay downstairs for now?",
-          "hint": "We can leave … downstairs"
+          "id": "work",
+          "label": "At work",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "A colleague is very busy today. What do you offer?",
+              "hint": "I’ll …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "Your colleague can’t open a file. What do you say?",
+              "hint": "Wait, I’ll …"
+            }
+          ]
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "When can you come?",
-          "hint": "I can come at … Shall I bring anything?"
+          "id": "plans",
+          "label": "Your plans",
+          "questions": [
+            {
+              "id": "plans-1",
+              "prompt": "What are you going to do at home this weekend?",
+              "hint": "I’m going to …"
+            },
+            {
+              "id": "plans-2",
+              "prompt": "Are you going to change anything in your home this year?",
+              "hint": "Yes, I’m going to …"
+            }
+          ]
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "This afternoon’s needs"
+      ]
     }
   }
 }

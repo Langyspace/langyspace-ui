@@ -502,10 +502,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Check what the source confirms",
-      "instruction": "A neighbour says the café is closing for good. Use the notice to decide with your teacher what to tell others",
+      "title": "Pass it on carefully",
+      "instruction": "Spin, read the situation and pass on the claim without saying more than the source confirms",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_revision",
@@ -602,10 +602,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_conditional",
@@ -737,80 +737,104 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The corrected update",
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Which claim did the update correct?",
-          "answer": "It corrected the claim that the café had closed permanently.",
-          "hint": "Find the claim replaced in the first paragraph."
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What can customers still order?",
-          "answer": "Customers can still order delivery.",
-          "hint": "Find the service retained in the corrected update."
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "Where should customers check for a reopening announcement?",
-          "answer": "They should check the café’s own updates.",
-          "hint": "Find the source given to customers planning a visit."
-        }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "The corrected update",
-      "referenceParagraphs": [
-        "The corrected update cites the café’s own notice. It replaces the claim of permanent closure with the confirmed reason: the dining area is closed for renovation. It also states that delivery continues.",
-        "The café has not announced a reopening date. Customers who want to visit the dining area are directed to the café’s own updates before making the journey."
-      ]
-    },
-    "s_personal": {
-      "type": "facts",
-      "title": "Café notice and neighbourhood claim",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Café’s own notice",
-          "value": "Dining area closed for renovation · delivery continues"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Neighbourhood post",
-          "value": "Claims permanent closure · no named business source"
+          "sentence": "The supplier is reported to have changed its delivery schedule last week",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Not stated in the notice",
-          "value": "Reopening date · staffing changes"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "So the café has closed for good?",
-          "cue": "Correct the rumour using what the business actually announced",
-          "hint": "The café says the dining area is closed for renovation. It’s still delivering",
-          "answer": "One possible response"
+          "sentence": "It is said that the library to reopen in March",
+          "correctChoice": "wrong",
+          "correction": "It is said that the library will reopen in March / The library is said to be reopening in March",
+          "reason": "Depois de “It is said that” vem uma oração completa, com sujeito e verbo conjugado."
         },
         {
-          "id": "1",
-          "prompt": "But the neighbourhood post sounded certain. Should we share it?",
-          "cue": "Explain whose claim it is and whether you would pass it on",
-          "hint": "The post doesn’t name a source. I’d share the café’s notice and leave the reopening date open",
-          "answer": "One possible response"
+          "id": "3",
+          "sentence": "The café is said to close its dining area yesterday",
+          "correctChoice": "wrong",
+          "correction": "The café is said to have closed its dining area yesterday",
+          "reason": "Para um evento anterior ao relato, use “to have + particípio”."
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "Someone is asking when they can eat there again. What can we tell them?",
-          "cue": "Give an honest reply and propose a way to check",
-          "hint": "We haven’t seen a reopening date. Shall we contact the café before giving anyone a date?",
-          "answer": "One possible response"
+          "id": "4",
+          "sentence": "According to the official statement, the office will move in January",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "The new manager is reported be very organised",
+          "correctChoice": "wrong",
+          "correction": "The new manager is reported to be very organised",
+          "reason": "Na estrutura passiva de relato, o “to” antes do verbo é obrigatório."
+        },
+        {
+          "id": "6",
+          "sentence": "It is reported to the event has been postponed",
+          "correctChoice": "wrong",
+          "correction": "It is reported that the event has been postponed",
+          "reason": "Com o sujeito “It”, use “that + oração”, não “to”."
         }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Café notice and neighbourhood claim"
+      ]
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Pass it on carefully",
+      "questions": [],
+      "topics": [
+        {
+          "id": "work",
+          "label": "Work news",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "A colleague says the team is moving to another floor next month. How would you tell the rest of the team?",
+              "hint": "The move is said to … / According to …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "A rumour says a client has cancelled a big project. What would you check before mentioning it?",
+              "hint": "The client is reported to have … / We haven’t verified …"
+            }
+          ]
+        },
+        {
+          "id": "local",
+          "label": "Local news",
+          "questions": [
+            {
+              "id": "local-1",
+              "prompt": "A neighbour’s post says the local market is closing for good. Would you share it?",
+              "hint": "The market is said to be … / An official statement would …"
+            },
+            {
+              "id": "local-2",
+              "prompt": "A news site says a bus route was cut last week, but the timetable still shows it. What would you say?",
+              "hint": "The route is reported to have … / The timetable still …"
+            }
+          ]
+        },
+        {
+          "id": "online",
+          "label": "Online posts",
+          "questions": [
+            {
+              "id": "online-1",
+              "prompt": "A friend forwards a post claiming a popular app will stop working next year. How do you respond?",
+              "hint": "It is said that … / Is there a reliable source for …"
+            },
+            {
+              "id": "online-2",
+              "prompt": "A review claims a hotel has closed its pool. How would you describe that to your travel partner?",
+              "hint": "The pool is reportedly … / It is an unconfirmed report, so …"
+            }
+          ]
+        }
+      ]
     },
     "free-conversation": {
       "type": "roulette",

@@ -593,10 +593,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_reply_speaking",
@@ -758,33 +758,48 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Extra service covers mornings only",
-      "questions": [
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
-          "id": "task",
-          "prompt": "Which period will the extra service cover?",
-          "answer": "It will cover the morning peak only.",
-          "hint": "Find the limit on the new service."
+          "id": "1",
+          "sentence": "Demand is likely to rise if the same conditions continue",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "When will the extra service start?",
-          "answer": "It will start next month.",
-          "hint": "Find the start date in the first sentence."
+          "id": "2",
+          "sentence": "Prices are bound to increasing next year",
+          "correctChoice": "wrong",
+          "correction": "Prices are bound to increase next year",
+          "reason": "Depois de “bound to”, use o verbo na forma base."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "Which comparison is still needed to assess the afternoon service?",
-          "answer": "Afternoon demand needs to be compared with existing afternoon capacity.",
-          "hint": "Find the two quantities not yet compared."
+          "id": "3",
+          "sentence": "The new service is set to start next month",
+          "correctChoice": "right"
+        },
+        {
+          "id": "4",
+          "sentence": "The project likely to finish late because of the supplier",
+          "correctChoice": "wrong",
+          "correction": "The project is likely to finish late because of the supplier",
+          "reason": "Com “likely to”, o verbo “be” é necessário antes do adjetivo."
+        },
+        {
+          "id": "5",
+          "sentence": "After only two weeks of data, sales are bound to double this year",
+          "correctChoice": "wrong",
+          "correction": "After only two weeks of data, sales are likely to grow, but it’s too early to be sure",
+          "reason": "“Bound to” é forte demais para tão poucos dados."
+        },
+        {
+          "id": "6",
+          "sentence": "The bus is unlikely arrive on time with this traffic",
+          "correctChoice": "wrong",
+          "correction": "The bus is unlikely to arrive on time with this traffic",
+          "reason": "Depois de “unlikely”, use “to + verbo na forma base”."
         }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "Extra service covers mornings only",
-      "referenceParagraphs": [
-        "The operator has now confirmed that the extra service starts next month and covers the morning peak only. The announcement gives no additional afternoon capacity.",
-        "Afternoon demand and existing afternoon capacity have not yet been compared. The morning announcement alone therefore cannot establish whether afternoon demand will be met."
       ]
     },
     "s_personal": {

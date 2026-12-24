@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Connect a past choice to today",
-      "instruction": "Take the Toronto profile as your role. Tell Teacher how the course affected you and what might be different",
+      "title": "Connect the choice to today",
+      "instruction": "Match each past choice to the result it has today",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_job",
@@ -607,10 +607,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Describe the other path cautiously. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_branch",
@@ -752,90 +752,85 @@
       "referenceLabel": "Fact and possible alternative"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "An unexpected, ongoing result",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Not claimed",
-          "value": "A job offer"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Confirmed",
-          "value": "Met a collaborator · still work on community projects"
+          "sentence": "If I hadn’t taken that course, I wouldn’t be leading this project now",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Uncertain",
-          "value": "What another route would have produced"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "How would you describe the ongoing result accurately?",
-          "hint": "They met … and still …"
+          "sentence": "If I’d studied elsewhere, I might work in a different team now",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What might be different without the meeting?",
-          "hint": "If they hadn’t met, … might …"
+          "id": "3",
+          "sentence": "If I didn’t take the course, I wouldn’t feel so confident now",
+          "correctChoice": "wrong",
+          "correction": "If I hadn’t taken the course, I wouldn’t feel so confident now",
+          "reason": "Para uma condição irreal no passado, use had + particípio, não o passado simples."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "How will you avoid turning a possibility into a certainty?",
-          "hint": "We can say …, but not assume …"
+          "id": "4",
+          "sentence": "If I would have accepted the offer, I would live in Toronto now",
+          "correctChoice": "wrong",
+          "correction": "If I’d accepted the offer, I would live in Toronto now",
+          "reason": "Não se usa would na oração com if."
+        },
+        {
+          "id": "5",
+          "sentence": "If I were more confident, I would speak at the meeting yesterday",
+          "correctChoice": "wrong",
+          "correction": "If I were more confident, I would have spoken at the meeting yesterday",
+          "reason": "Um resultado no passado pede would have + particípio."
+        },
+        {
+          "id": "6",
+          "sentence": "If I hadn’t missed that opportunity, I would have a different job now, it’s a fact",
+          "correctChoice": "wrong",
+          "correction": "If I hadn’t missed that opportunity, I might have a different job now",
+          "reason": "Uma hipótese não é um fato: might mostra que o resultado é incerto."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "An unexpected, ongoing result"
+      ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
+      "type": "match",
+      "title": "Connect the choice to today",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Past choice",
+        "answer": "Result now"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Past fact",
-          "value": "Took the practical course in Toronto"
+          "id": "course",
+          "prompt": "If I hadn’t taken a chance on the course …",
+          "answer": "… I wouldn’t feel confident leading small projects now"
         },
         {
-          "id": "1",
-          "label": "Present fact",
-          "value": "Uses the skills · leads small projects"
+          "id": "move",
+          "prompt": "If I hadn’t moved to another city …",
+          "answer": "… I wouldn’t know so many people from different countries"
         },
         {
-          "id": "2",
-          "label": "Alternative",
-          "value": "Could have learned elsewhere · outcome unknown"
+          "id": "offer",
+          "prompt": "If I’d accepted the other job offer …",
+          "answer": "… I might be working in a completely different area now"
+        },
+        {
+          "id": "setback",
+          "prompt": "If that setback hadn’t happened …",
+          "answer": "… I wouldn’t be so careful about planning now"
+        },
+        {
+          "id": "start",
+          "prompt": "If I hadn’t decided on a fresh start …",
+          "answer": "… I’d probably still be doing the same routine today"
         }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "How has that decision affected your life now?",
-          "cue": "Link the Toronto course to a skill or responsibility in your profile",
-          "hint": "If I hadn’t taken the course, I might not be leading small projects now",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What might be different in the other scenario?",
-          "cue": "Imagine learning the same skills closer to home. Leave the outcome open",
-          "hint": "I could have studied locally, but I don’t know whether I’d be doing the same work today",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "I might have stayed closer to home. What would you want to know about my choice?",
-          "cue": "Ask about my reason, then explain one thing that mattered to you",
-          "hint": "Would cost have mattered most to you? For me, the chance to practise was worth the trip",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your role · the Toronto profile"
+      ]
     }
   }
 }

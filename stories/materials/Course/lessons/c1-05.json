@@ -502,10 +502,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Tell the story of the missing scarf",
-      "instruction": "You are the traveller. Use the café and train timeline to tell Teacher how you found your missing scarf",
+      "title": "Match the story moment",
+      "instruction": "Match each storytelling expression with the moment of the story where it fits best",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_only",
@@ -597,10 +597,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_time",
@@ -732,78 +732,85 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The scarf is found",
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What does the photograph rule out about the train journey?",
-          "answer": "It rules out the scarf disappearing during that train journey.",
-          "hint": "Compare the time of the photograph with the journey."
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Where did the staff keep the scarf?",
-          "answer": "They kept it behind the counter.",
-          "hint": "Find the place where the staff stored it."
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How did the story end?",
-          "answer": "The traveller collected the scarf from the café.",
-          "hint": "Look for what the traveller did after the staff found it."
-        }
-      ],
-      "questionPurpose": "comprehension",
-      "image": "c1-05-scarf-photo123",
-      "referenceLabel": "The scarf is found",
-      "referenceParagraphs": [
-        "The photograph shows the scarf on the café chair before the traveller left. It had therefore been left behind before the train journey, rather than disappearing during the journey.",
-        "Café staff found it and kept it behind the counter. The traveller later collected it from the café. No theft was reported or witnessed."
-      ]
-    },
-    "s_personal": {
-      "type": "facts",
-      "title": "Your scarf’s timeline",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Before the train",
-          "value": "Café · coat on a chair · left in a hurry"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "On the train",
-          "value": "Noticed the scarf missing · first suspected it was lost on the journey"
+          "sentence": "Little did I know the scarf was still on the café chair",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Later discovery",
-          "value": "Staff found it on the café chair · earlier photograph shows it there"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Where were you before you noticed the scarf was missing?",
-          "cue": "Set up the café before describing the train journey",
-          "hint": "I’d been at a café. Only on the train did I notice the scarf was missing"
+          "sentence": "Never I had felt so relieved to get a message from a stranger",
+          "correctChoice": "wrong",
+          "correction": "Never had I felt so relieved to get a message from a stranger",
+          "reason": "Depois de “Never” no início, o auxiliar vem antes do sujeito."
         },
         {
-          "id": "1",
-          "prompt": "What made you realise it hadn’t gone missing on the train?",
-          "cue": "Reveal the photograph and correct the timeline",
-          "hint": "As it turned out, a photograph showed it on the café chair before I left"
+          "id": "3",
+          "sentence": "Little did I knew that the train would be cancelled",
+          "correctChoice": "wrong",
+          "correction": "Little did I know that the train would be cancelled",
+          "reason": "Com “did”, o verbo principal fica na forma base."
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "How would you end the story now that you know where it was?",
-          "cue": "Resolve the mistake without inventing a theft",
-          "hint": "Little did I know it was safe at the café, waiting to be collected"
+          "id": "4",
+          "sentence": "Not until I checked the photo did I realise what had happened",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "Little did I know was the keys in my other bag",
+          "correctChoice": "wrong",
+          "correction": "Little did I know the keys were in my other bag",
+          "reason": "Inverta só a oração principal; a ideia seguinte mantém a ordem normal."
+        },
+        {
+          "id": "6",
+          "sentence": "Never had I saw such a crowded station before",
+          "correctChoice": "wrong",
+          "correction": "Never had I seen such a crowded station before",
+          "reason": "Com “had”, use o particípio passado, não o passado simples."
         }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your scarf’s timeline"
+      ]
+    },
+    "s_personal": {
+      "type": "match",
+      "title": "Match the story moment",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Expression",
+        "answer": "Story moment"
+      },
+      "pairs": [
+        {
+          "id": "at-first",
+          "prompt": "At first, I thought it had gone on the train",
+          "answer": "Your first, mistaken explanation"
+        },
+        {
+          "id": "turning",
+          "prompt": "That photo was the turning point",
+          "answer": "The detail that changed the direction of the story"
+        },
+        {
+          "id": "surprise",
+          "prompt": "To my surprise, the staff had already found it",
+          "answer": "An outcome you didn’t expect"
+        },
+        {
+          "id": "looking-back",
+          "prompt": "Looking back, I should have checked the chair",
+          "answer": "Reflecting on the event later"
+        },
+        {
+          "id": "little-did",
+          "prompt": "Little did I know it was still at the café",
+          "answer": "Showing that the listener knows more than you did then"
+        }
+      ]
     }
   }
 }

@@ -533,10 +533,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Reconstruct the evening",
-      "instruction": "Use Ana’s timeline to explain to Teacher why she arrived late for dinner and how she got there",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_ask",
@@ -893,47 +893,49 @@
       "referenceLabel": "Different points in the same evening"
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Ana’s evening",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Before 4 pm",
-          "value": "Using her phone as a map · battery died at 4 · charger at hotel"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Dinner planned for 7 pm",
-          "value": "Got lost · café had no free outlets · waited twenty minutes"
+          "sentence": "I’d been walking around Brooklyn for hours when my phone died",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Help and arrival",
-          "value": "A woman lent a power bank · Ana took a taxi · arrived at 8 pm"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "What had been happening before the phone died?",
-          "cue": "Use the map and battery details to explain what Ana had been doing",
-          "hint": "She’d been using her phone as a map when the battery died at four"
+          "sentence": "When I got to the restaurant, the others had already ordered",
+          "correctChoice": "right"
         },
         {
-          "id": "1",
-          "prompt": "What helped her solve the problem?",
-          "cue": "Explain how the woman at the café helped Ana continue her journey",
-          "hint": "A woman lent her a power bank. After that, Ana took a taxi"
+          "id": "3",
+          "sentence": "I was using my phone as a map all day, so the battery was low",
+          "correctChoice": "wrong",
+          "correction": "I’d been using my phone as a map all day, so the battery was low",
+          "reason": "Para uma atividade longa antes de outro momento do passado, use had been + -ing."
         },
         {
-          "id": "story.questions.3",
-          "prompt": "If that happened to us on the way to dinner, what would you do?",
-          "cue": "Use one difficulty from Ana’s evening. Ask what I would try",
-          "hint": "I’d ask for directions while we waited. Would you try to get a taxi instead?"
+          "id": "4",
+          "sentence": "When I arrived at the hotel, I realised I forgot my charger",
+          "correctChoice": "wrong",
+          "correction": "When I arrived at the hotel, I realised I’d forgotten my charger",
+          "reason": "Uma ação anterior a outra no passado pede had + particípio."
+        },
+        {
+          "id": "5",
+          "sentence": "While I walked to the metro, my phone switched off",
+          "correctChoice": "wrong",
+          "correction": "While I was walking to the metro, my phone switched off",
+          "reason": "A ação em andamento no fundo da história pede was/were + -ing."
+        },
+        {
+          "id": "6",
+          "sentence": "By then, the dinner has already started",
+          "correctChoice": "wrong",
+          "correction": "By then, the dinner had already started",
+          "reason": "Em uma história no passado, use had, não has, para algo já concluído antes."
         }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Ana’s evening"
+      ]
     }
   },
   "notesStorageKey": "langy-notes:b2-01"

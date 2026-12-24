@@ -348,35 +348,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Describe your symptoms",
-      "instruction": "Imagine you have a headache or a sore throat. Tell me about it",
+      "kind": "activity",
+      "title": "Spin and book it",
+      "instruction": "Spin the wheel and practise booking an appointment",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What’s the matter?",
-          "cue": "Choose a symptom",
-          "hint": "I have a headache / My throat hurts",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "When did it start?",
-          "cue": "Choose a time",
-          "hint": "It started this morning",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What are you going to do about it?",
-          "cue": "Say what you plan to do and ask a question",
-          "hint": "I’m going to call the clinic. Do you have the number?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_movement",
@@ -464,10 +440,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Call Green Clinic back. Confirm the new time or ask for another appointment",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_time",
@@ -635,44 +611,104 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Appointment confirmation",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Clinic",
-          "value": "Green Clinic · same address"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "New time",
-          "value": "4 pm today"
+          "sentence": "I’d like to make an appointment",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Reception",
-          "value": "Arrive at 3:50 pm"
-        }
-      ],
-      "questions": [
-        {
-          "id": "check",
-          "prompt": "What time is your appointment now?",
-          "hint": "My appointment is at …, right?"
+          "sentence": "I’d like to mark an appointment",
+          "correctChoice": "wrong",
+          "correction": "I’d like to make an appointment",
+          "reason": "Marcar uma consulta é make an appointment, não mark."
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What time do you need to be at reception?",
-          "hint": "I need to arrive at …"
+          "id": "3",
+          "sentence": "It started in yesterday afternoon",
+          "correctChoice": "wrong",
+          "correction": "It started yesterday afternoon",
+          "reason": "Antes de yesterday, não use in."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "You can’t come at four. What do you say?",
-          "hint": "Could I have another time, please?"
+          "id": "4",
+          "sentence": "Could you repeat the time, please?",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "Have an appointment today?",
+          "correctChoice": "wrong",
+          "correction": "Is there an appointment today?",
+          "reason": "Para perguntar se algo existe, use Is there, não have."
+        },
+        {
+          "id": "6",
+          "sentence": "When it started?",
+          "correctChoice": "wrong",
+          "correction": "When did it start?",
+          "reason": "No passado, a pergunta precisa de did."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Appointment confirmation"
+      ]
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and book it",
+      "questions": [],
+      "topics": [
+        {
+          "id": "phone",
+          "label": "On the phone",
+          "questions": [
+            {
+              "id": "phone-1",
+              "prompt": "You want to book an appointment. What do you say first?",
+              "hint": "Hello, I’d like to …"
+            },
+            {
+              "id": "phone-2",
+              "prompt": "The receptionist speaks very fast. What do you say?",
+              "hint": "Could you repeat …"
+            }
+          ]
+        },
+        {
+          "id": "times",
+          "label": "Times",
+          "questions": [
+            {
+              "id": "times-1",
+              "prompt": "When is a good time for you to have an appointment?",
+              "hint": "The best time for me is …"
+            },
+            {
+              "id": "times-2",
+              "prompt": "They offer three o’clock, but you’re busy. What do you say?",
+              "hint": "Sorry, I can’t at three. Is there …"
+            }
+          ]
+        },
+        {
+          "id": "details",
+          "label": "Details",
+          "questions": [
+            {
+              "id": "details-1",
+              "prompt": "How do you want to get the address?",
+              "hint": "Could you send …"
+            },
+            {
+              "id": "details-2",
+              "prompt": "When did you last book something by phone?",
+              "hint": "I booked …"
+            }
+          ]
+        }
+      ]
     }
   }
 }

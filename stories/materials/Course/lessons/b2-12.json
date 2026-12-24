@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Define the policy’s purpose",
-      "instruction": "Use the three school-phone situations to discuss a rule with Teacher, including a practical exception",
+      "title": "Phone rules",
+      "instruction": "Spin the wheel and give a balanced opinion about phone rules",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_emergency",
@@ -599,10 +599,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Revise one condition, not the whole purpose. Test the exception process and revise one condition without changing the policy’s purpose",
+      "title": "Match the point to the sentence",
+      "instruction": "Match each point you want to make to the sentence that expresses it best",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_fair",
@@ -791,87 +791,93 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Exception process",
-      "facts": [
+      "type": "match",
+      "title": "Match the point to the sentence",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Your point",
+        "answer": "What you say"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Tool",
-          "value": "Reading aloud and communication"
+          "id": "defend",
+          "prompt": "Phones can distract, but you still defend some uses",
+          "answer": "Although phones can distract, some uses help pupils participate"
         },
         {
-          "id": "1",
-          "label": "Problem with draft",
-          "value": "Public permission every lesson"
+          "id": "contrast",
+          "prompt": "You compare social notifications with a reading tool",
+          "answer": "Social notifications interrupt, whereas a reading tool can help"
         },
         {
-          "id": "2",
-          "label": "Requirement",
-          "value": "Private agreement · reliable participation"
+          "id": "ban",
+          "prompt": "A total ban is easier, but you think it’s not enough",
+          "answer": "Even though a total ban is simpler, it doesn’t solve every case"
+        },
+        {
+          "id": "interruptions",
+          "prompt": "Lessons get interrupted, but some phone use is still needed",
+          "answer": "Despite the interruptions, some phone use is necessary"
+        },
+        {
+          "id": "exceptions",
+          "prompt": "There’s a clear rule, but people still need another option",
+          "answer": "In spite of having a clear rule, the school still needs an exception process"
         }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "How would you revise the exception process?",
-          "hint": "Instead of …, we could agree … privately"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What permitted use would you make explicit?",
-          "hint": "The agreement would allow … but not …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How would you review problems without excluding the learner?",
-          "hint": "If … happens, we would … while preserving …"
-        }
-      ],
-      "questionPurpose": "response"
+      ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Three uses of a phone at school",
-      "questions": [
+      "type": "roulette",
+      "title": "Phone rules",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "prompt": "What problem should the policy solve?",
-          "cue": "Start with a classroom problem the rule could change",
-          "hint": "We want fewer interruptions. Turning off social notifications would be a start",
-          "answer": "One possible response"
+          "id": "school",
+          "label": "School",
+          "questions": [
+            {
+              "id": "school-1",
+              "prompt": "Should pupils hand in their phones at the start of the day?",
+              "hint": "Although a ban is simple, …"
+            },
+            {
+              "id": "school-2",
+              "prompt": "What exceptions should a school phone policy allow?",
+              "hint": "Despite the risk of distraction, …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "prompt": "Who might need an exception?",
-          "cue": "Choose a phone use the rule should protect and explain why",
-          "hint": "A student might use a phone to read. How could they get permission privately?",
-          "answer": "One possible response"
+          "id": "work",
+          "label": "Work",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "Should phones be allowed in work meetings?",
+              "hint": "Even though phones can be useful, …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "How should a team agree on when to reply to messages after work?",
+              "hint": "Whereas some people …, others …"
+            }
+          ]
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "What should a family do if they need to reach a student urgently?",
-          "cue": "Agree on an emergency route and sum up the classroom rule",
-          "hint": "Families could call the office. Could we agree on that and keep approved reading tools available?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Three uses of a phone at school",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Social notifications",
-          "value": "Interrupt lessons in this fictional case"
-        },
-        {
-          "id": "1",
-          "label": "Accessibility tool",
-          "value": "Reading or communication support · private approval"
-        },
-        {
-          "id": "2",
-          "label": "Family emergency",
-          "value": "Needs a fast contact route"
+          "id": "home",
+          "label": "Home",
+          "questions": [
+            {
+              "id": "home-1",
+              "prompt": "Should families have phone-free times at home?",
+              "hint": "In spite of …, I think …"
+            },
+            {
+              "id": "home-2",
+              "prompt": "Is screen time at weekends a problem, in your view?",
+              "hint": "Although …, it also …"
+            }
+          ]
         }
       ]
     }

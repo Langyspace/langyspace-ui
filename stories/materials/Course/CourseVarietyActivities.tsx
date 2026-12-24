@@ -92,7 +92,7 @@ export function CourseFluency({
 
 const letters = 'ABCDEFGH'
 
-/** Match pairs: answers keep a fixed, shifted order so the first is never next to its prompt. */
+/** Match pairs: answers in a fixed alphabetical order, so their position never gives the match away. */
 export function CourseMatch({
   pairs,
   labels,
@@ -103,7 +103,7 @@ export function CourseMatch({
   const [matches, setMatches] = useState<Record<string, string>>({})
   const [selected, setSelected] = useState<string>()
   const [incorrect, setIncorrect] = useState<string>()
-  const shifted = [...pairs.slice(1), ...pairs.slice(0, 1)]
+  const shifted = [...pairs].sort((a, b) => a.answer.localeCompare(b.answer))
   const done = Object.keys(matches).length === pairs.length
   return (
     <MatchPairs

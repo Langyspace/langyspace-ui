@@ -387,35 +387,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Talk about yourself",
-      "instruction": "Catch up after a long time. Answer in your own way and ask your teacher a follow-up question",
+      "kind": "activity",
+      "title": "Spin and talk about changes",
+      "instruction": "Spin the wheel and talk about your life",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "How long have you lived in your city?",
-          "cue": "Say a duration or a starting year",
-          "hint": "I’ve lived here for … / since …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Has anything changed for you recently?",
-          "cue": "Share a small change or say things are the same",
-          "hint": "I’ve started a course / Things are much the same",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What would you like to do next?",
-          "cue": "Share a plan and ask about my plans",
-          "hint": "I’d like to … What about you?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_classes",
@@ -503,10 +479,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Kim asks about her new routine. Ask about her course and her Sundays, then share a change in your own life",
+      "title": "What has changed in your life in the last few years?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_change",
@@ -648,44 +624,69 @@
       "referenceLabel": "Fictional profile · starting points"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Changed and unchanged",
-      "facts": [
+      "type": "fluency",
+      "title": "What has changed in your life in the last few years?",
+      "questions": [],
+      "fluency": {
+        "prompt": "What has changed in your life in the last few years?",
+        "rounds": [50, 40, 30],
+        "support": ["I’ve lived in … for …", "I’ve … since …", "In 20…, I …"]
+      }
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and talk about changes",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
+          "id": "home",
           "label": "Home",
-          "value": "Porto · since 2023"
+          "questions": [
+            {
+              "id": "home-1",
+              "prompt": "How long have you lived in your home?",
+              "hint": "I’ve lived there for …"
+            },
+            {
+              "id": "home-2",
+              "prompt": "Where did you live before?",
+              "hint": "Before that, I lived in …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "New achievement",
-          "value": "Finished an online course"
+          "id": "work",
+          "label": "Work and study",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "How long have you worked or studied in the same place?",
+              "hint": "I’ve worked there since …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "When did you start learning English?",
+              "hint": "I started in …"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "Still the same",
-          "value": "Job · Sunday photography group"
+          "id": "free",
+          "label": "Free time",
+          "questions": [
+            {
+              "id": "free-1",
+              "prompt": "Have you taken up a new hobby recently?",
+              "hint": "Yes, I’ve started …"
+            },
+            {
+              "id": "free-2",
+              "prompt": "How long have you known your best friend?",
+              "hint": "I’ve known them for …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "follow",
-          "prompt": "What do you want to ask Kim about her course?",
-          "hint": "What did you study?"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What can you ask about her Sundays?",
-          "hint": "What do you do at the photography group?"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What’s new in your life?",
-          "hint": "I’ve started … / I’ve lived in … since …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Changed and unchanged"
+      ]
     }
   }
 }

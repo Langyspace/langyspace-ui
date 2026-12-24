@@ -352,35 +352,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Make plans together",
-      "instruction": "Answer in your own way and ask your teacher a follow-up question",
+      "kind": "activity",
+      "title": "Spin and make plans",
+      "instruction": "Spin the wheel and make a plan together",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "The park or the museum?",
-          "cue": "Choose a place. Ask me",
-          "hint": "Let’s go to … Is that OK?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What time can we meet?",
-          "cue": "Choose a time and meeting place",
-          "hint": "Let’s meet at … near …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What can we do there?",
-          "cue": "Suggest an activity, then ask me",
-          "hint": "We can … What about you?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_mission",
@@ -430,10 +406,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Tell me the new plan. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_video102",
@@ -555,44 +531,104 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The rainy-day plan",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Place",
-          "value": "Museum · indoors"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Meet",
-          "value": "10 am · museum entrance"
+          "sentence": "It’s sunny today",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Travel",
-          "value": "Bus · bring your ticket"
-        }
-      ],
-      "questions": [
-        {
-          "id": "update",
-          "prompt": "Why are we changing the plan?",
-          "hint": "It’s …, so let’s …"
+          "sentence": "Have a café in the park?",
+          "correctChoice": "wrong",
+          "correction": "Is there a café in the park?",
+          "reason": "Para perguntar se algo existe, use Is there, não have."
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "Where and when are we meeting now?",
-          "hint": "Let’s meet at … at …"
+          "id": "3",
+          "sentence": "Is rainy today",
+          "correctChoice": "wrong",
+          "correction": "It’s rainy today",
+          "reason": "Para falar do tempo, a frase precisa de it: It’s rainy."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "Can we take the train or the bus now?",
-          "hint": "We can take the … Bring your …"
+          "id": "4",
+          "sentence": "What time can we meet?",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "We can meet in ten, near the station",
+          "correctChoice": "wrong",
+          "correction": "We can meet at ten, near the station",
+          "reason": "Para horas, use at: at ten."
+        },
+        {
+          "id": "6",
+          "sentence": "Let’s to go to the park",
+          "correctChoice": "wrong",
+          "correction": "Let’s go to the park",
+          "reason": "Depois de let’s, use o verbo sem to."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "The rainy-day plan"
+      ]
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and make plans",
+      "questions": [],
+      "topics": [
+        {
+          "id": "weather",
+          "label": "Weather",
+          "questions": [
+            {
+              "id": "weather-1",
+              "prompt": "It’s sunny today. What can we do?",
+              "hint": "We can go to …"
+            },
+            {
+              "id": "weather-2",
+              "prompt": "It’s rainy today. What can we do?",
+              "hint": "Let’s …"
+            }
+          ]
+        },
+        {
+          "id": "meet",
+          "label": "Meeting",
+          "questions": [
+            {
+              "id": "meet-1",
+              "prompt": "What time can we meet?",
+              "hint": "We can meet at …"
+            },
+            {
+              "id": "meet-2",
+              "prompt": "Where can we meet?",
+              "hint": "Let’s meet near …"
+            }
+          ]
+        },
+        {
+          "id": "city",
+          "label": "Your city",
+          "questions": [
+            {
+              "id": "city-1",
+              "prompt": "Is there a nice park in your city?",
+              "hint": "Yes, there is …"
+            },
+            {
+              "id": "city-2",
+              "prompt": "Where do you like to go on a sunny day?",
+              "hint": "On a sunny day, I …"
+            }
+          ]
+        }
+      ]
     }
   }
 }

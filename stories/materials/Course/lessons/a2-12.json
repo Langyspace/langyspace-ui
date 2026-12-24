@@ -387,35 +387,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Suggest something to do",
-      "instruction": "Choose something you and your teacher would enjoy after class. Suggest another activity if your teacher says no",
+      "kind": "activity",
+      "title": "Spin and suggest",
+      "instruction": "Spin the wheel and make a suggestion",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What can we do after class?",
-          "cue": "Suggest an activity you enjoy",
-          "hint": "Let’s go for a walk. / How about getting a coffee?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "I can’t do that today. Any other ideas?",
-          "cue": "Make a different suggestion",
-          "hint": "Why don’t we …?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Which idea do we both like?",
-          "cue": "Check the activity with your teacher",
-          "hint": "So, let’s … Is that OK?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_offer",
@@ -503,10 +479,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Send the group the new dinner plan. Include the day, time and restaurant, then ask everyone to confirm",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_decline",
@@ -674,44 +650,104 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Ready to confirm",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Day and time",
-          "value": "Saturday · 8 pm"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Place",
-          "value": "Garden Table · step-free"
+          "sentence": "Why don’t we try the new café?",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Budget",
-          "value": "About $20 each"
-        }
-      ],
-      "questions": [
-        {
-          "id": "confirm",
-          "prompt": "What new day and time will you tell the group?",
-          "hint": "Let’s meet on … at …"
+          "sentence": "Let’s to book a table",
+          "correctChoice": "wrong",
+          "correction": "Let’s book a table",
+          "reason": "Depois de let’s, use o verbo sem to."
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "How will you explain the choice of venue?",
-          "hint": "We chose … because …"
+          "id": "3",
+          "sentence": "How about meet at six?",
+          "correctChoice": "wrong",
+          "correction": "How about meeting at six?",
+          "reason": "Depois de how about, use um substantivo ou verbo com -ing."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What will you ask the group to confirm?",
-          "hint": "Could you confirm … before I book?"
+          "id": "4",
+          "sentence": "How about Friday?",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "Why we don’t try the River Café?",
+          "correctChoice": "wrong",
+          "correction": "Why don’t we try the River Café?",
+          "reason": "Na sugestão, a ordem é why don’t we, com don’t antes de we."
+        },
+        {
+          "id": "6",
+          "sentence": "Let’s don’t meet too late",
+          "correctChoice": "wrong",
+          "correction": "Let’s not meet too late",
+          "reason": "A negativa de let’s é let’s not."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Ready to confirm"
+      ]
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and suggest",
+      "questions": [],
+      "topics": [
+        {
+          "id": "friday",
+          "label": "Friday night",
+          "questions": [
+            {
+              "id": "friday-1",
+              "prompt": "A friend is free on Friday. What do you suggest?",
+              "hint": "How about …"
+            },
+            {
+              "id": "friday-2",
+              "prompt": "Your friend doesn’t like noisy places. What do you suggest?",
+              "hint": "Why don’t we …"
+            }
+          ]
+        },
+        {
+          "id": "food",
+          "label": "Food",
+          "questions": [
+            {
+              "id": "food-1",
+              "prompt": "Suggest a good place to eat in your city",
+              "hint": "Let’s try …"
+            },
+            {
+              "id": "food-2",
+              "prompt": "You’re in a big group at dinner. How do you suggest paying?",
+              "hint": "Let’s …"
+            }
+          ]
+        },
+        {
+          "id": "changes",
+          "label": "Changes",
+          "questions": [
+            {
+              "id": "changes-1",
+              "prompt": "One friend can’t come on Friday. What do you suggest?",
+              "hint": "How about changing …"
+            },
+            {
+              "id": "changes-2",
+              "prompt": "The café is full. What do you suggest?",
+              "hint": "Why don’t we …"
+            }
+          ]
+        }
+      ]
     }
   }
 }

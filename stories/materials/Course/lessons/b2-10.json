@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Ask for a quieter room",
-      "instruction": "You are the guest kept awake by lift noise. Teacher is at reception. Explain the problem and discuss a remedy",
+      "title": "Describe a time a hotel, shop or service didn’t give you what you really needed",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_step",
@@ -864,47 +864,18 @@
       }
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Problem",
-          "value": "Lift noise · repeated waking"
-        },
-        {
-          "id": "1",
-          "label": "Impact",
-          "value": "Needs sleep before early presentation"
-        },
-        {
-          "id": "2",
-          "label": "Request",
-          "value": "Quiet room away from lift"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "What has been keeping you awake?",
-          "cue": "Describe the noise and its effect before your presentation",
-          "hint": "What concerns me is the lift noise. I need to sleep before an early presentation"
-        },
-        {
-          "id": "1",
-          "prompt": "Would another room away from the lift help?",
-          "cue": "Respond to this specific offer and check what is available",
-          "hint": "Yes, a quiet room away from the lift is what I need. Is one available?"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What if no quiet room is available tonight?",
-          "cue": "Suggest an alternative and ask reception to consider it",
-          "hint": "What would help is another quiet place to stay. Could you check the options?"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your room problem"
+      "type": "fluency",
+      "title": "Describe a time a hotel, shop or service didn’t give you what you really needed",
+      "questions": [],
+      "fluency": {
+        "prompt": "Describe a time a hotel, shop or service didn’t give you what you really needed",
+        "rounds": [75, 55, 40],
+        "support": [
+          "What I really needed was …",
+          "It was the … that …",
+          "I did ask for …, but …"
+        ]
+      }
     }
   }
 }

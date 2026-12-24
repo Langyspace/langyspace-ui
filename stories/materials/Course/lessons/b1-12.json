@@ -421,35 +421,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Compare places to work or study",
-      "instruction": "Compare where you and your teacher work or study best. Find one thing that would help both of you",
+      "kind": "activity",
+      "title": "Spin and defend your choice",
+      "instruction": "Spin the wheel and give a reason, a result or a contrast",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Where do you work or study best?",
-          "cue": "Think about noise, interruptions or being around other people",
-          "hint": "I study better at home because it’s quiet. Where do you work best?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Is there anything you miss when you work there?",
-          "cue": "Say what you miss or what already works well",
-          "hint": "I miss talking things through with someone. What about you?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What could make a work or study day better for both of us?",
-          "cue": "Use something I said and suggest one change we could try",
-          "hint": "How about some quiet time, then a break together? Would that work for you?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_travel",
@@ -793,6 +769,61 @@
         }
       ],
       "questionPurpose": "response"
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and defend your choice",
+      "questions": [],
+      "topics": [
+        {
+          "id": "place",
+          "label": "Place",
+          "questions": [
+            {
+              "id": "place-1",
+              "prompt": "Do you prefer to work or study at home or somewhere else? Why?",
+              "hint": "I prefer … because …"
+            },
+            {
+              "id": "place-2",
+              "prompt": "What’s the biggest distraction where you work or study?",
+              "hint": "Although I like my workspace …"
+            }
+          ]
+        },
+        {
+          "id": "routine",
+          "label": "Routine",
+          "questions": [
+            {
+              "id": "routine-1",
+              "prompt": "How does your commute affect your day?",
+              "hint": "The trip is slow because of … so …"
+            },
+            {
+              "id": "routine-2",
+              "prompt": "Would a hybrid routine work for you?",
+              "hint": "It could work. However …"
+            }
+          ]
+        },
+        {
+          "id": "team",
+          "label": "Team",
+          "questions": [
+            {
+              "id": "team-1",
+              "prompt": "Do you miss anything when you work or study alone?",
+              "hint": "I can concentrate at home. However …"
+            },
+            {
+              "id": "team-2",
+              "prompt": "How would you agree on shared office days with a team?",
+              "hint": "We could choose … so …"
+            }
+          ]
+        }
+      ]
     }
   }
 }

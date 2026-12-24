@@ -387,35 +387,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Describe what happened",
-      "instruction": "Tell me about your weekend, even if you stayed home. Then ask about mine",
+      "kind": "activity",
+      "title": "Match the news and the reactions",
+      "instruction": "Match each piece of weekend news with a good reaction",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What did you do last weekend?",
-          "cue": "Describe two activities in order",
-          "hint": "First I … Then I …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "How was it?",
-          "cue": "Give your opinion and add one detail",
-          "hint": "It was … because …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Were you on your own or with someone?",
-          "cue": "Say who was there, then ask about my weekend",
-          "hint": "I was on my own / I was with a friend. How was your weekend?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_miss",
@@ -755,6 +731,42 @@
       ],
       "questionPurpose": "response",
       "referenceLabel": "Plan and reality"
+    },
+    "s_personal": {
+      "type": "match",
+      "title": "Match the news and the reactions",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "News",
+        "answer": "Reaction"
+      },
+      "pairs": [
+        {
+          "id": "market",
+          "prompt": "I went to a market on Saturday",
+          "answer": "Nice! Did you buy anything?"
+        },
+        {
+          "id": "tired",
+          "prompt": "I was tired, so I stayed at home",
+          "answer": "Good idea. Did you watch anything?"
+        },
+        {
+          "id": "photos",
+          "prompt": "We took photos by the river",
+          "answer": "Lovely! Can I see them?"
+        },
+        {
+          "id": "museum",
+          "prompt": "I visited an art museum on Sunday",
+          "answer": "Really? Did you like the paintings?"
+        },
+        {
+          "id": "rain",
+          "prompt": "I walked home in the rain",
+          "answer": "Oh no! Did you get wet?"
+        }
+      ]
     }
   }
 }

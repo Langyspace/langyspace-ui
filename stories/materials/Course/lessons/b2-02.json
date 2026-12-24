@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Check what will be ready",
-      "instruction": "You prepare the event pack. Teacher coordinates the volunteers. Discuss what can be ready by Friday",
+      "title": "How do you make sure you don’t promise a deadline you can’t meet?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_depends",
@@ -599,10 +599,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Negotiate a staged handover. Use the message to update your response and agree on the next step",
+      "title": "Match the deadline promise",
+      "instruction": "Match each blunt promise to a more realistic version from the lesson",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_slip",
@@ -744,87 +744,54 @@
       "referenceLabel": "Original delivery plan"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "A revised plan",
-      "facts": [
+      "type": "match",
+      "title": "Match the deadline promise",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Too strong",
+        "answer": "More realistic"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Changed dependency",
-          "value": "Review · Thursday afternoon"
+          "id": "pack",
+          "prompt": "The pack will definitely be ready on Friday",
+          "answer": "By Friday, I’ll have finished the main version, provided the brief doesn’t change"
         },
         {
-          "id": "1",
-          "label": "Immediate need",
-          "value": "Welcome sheet · Friday 10 am"
+          "id": "draft",
+          "prompt": "You’ll get everything on Tuesday",
+          "answer": "The draft will be ready on Tuesday, but the final version depends on the review"
         },
         {
-          "id": "2",
-          "label": "Full pack",
-          "value": "Allow one working day after comments"
+          "id": "changes",
+          "prompt": "I’ll do the changes immediately",
+          "answer": "I’ll have made the changes about one working day after the comments arrive"
+        },
+        {
+          "id": "busy",
+          "prompt": "I can call you at ten",
+          "answer": "At ten, I’ll be welcoming the volunteers, so can we talk at eleven?"
+        },
+        {
+          "id": "handover",
+          "prompt": "The handover is no problem",
+          "answer": "I won’t have finished the handover notes by Thursday, but they’ll be ready on Friday morning"
         }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Would the welcome sheet meet the immediate need?",
-          "hint": "It would cover …, but we should check …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "When could you promise the complete pack?",
-          "hint": "We’ll need … after … before …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What change would require a new estimate?",
-          "hint": "If …, we’ll need to estimate … again"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "A revised plan"
+      ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Event-pack schedule",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Draft and review",
-          "value": "Draft Tuesday · comments expected Wednesday"
-        },
-        {
-          "id": "1",
-          "label": "Final preparation",
-          "value": "One working day after review comments"
-        },
-        {
-          "id": "2",
-          "label": "Volunteer arrival",
-          "value": "Friday · 10 am · welcome sheet can be prepared separately"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Will the final pack be ready by Friday?",
-          "cue": "Make a promise that depends on the review",
-          "hint": "We’ll have finished it by Friday if the comments arrive on Wednesday"
-        },
-        {
-          "id": "1",
-          "prompt": "What can I give the volunteers at ten if the pack isn’t ready?",
-          "cue": "Use the separate welcome sheet to offer a realistic backup",
-          "hint": "I’ll have prepared the welcome sheet, so you can give them that first"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "When should we decide whether to use the backup?",
-          "cue": "Agree on a check that leaves a full working day for the final pack",
-          "hint": "Let’s check on Wednesday whether the comments are in. Could you update the volunteers if they’re late?"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Event-pack schedule"
+      "type": "fluency",
+      "title": "How do you make sure you don’t promise a deadline you can’t meet?",
+      "questions": [],
+      "fluency": {
+        "prompt": "How do you make sure you don’t promise a deadline you can’t meet?",
+        "rounds": [75, 55, 40],
+        "support": [
+          "By the end of the week, I’ll have …",
+          "This time tomorrow, I’ll be …",
+          "I won’t have … until …"
+        ]
+      }
     }
   }
 }

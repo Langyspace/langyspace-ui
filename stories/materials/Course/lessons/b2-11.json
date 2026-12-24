@@ -473,10 +473,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Propose a workable change",
-      "instruction": "You propose changing the study-group meeting. Teacher is another member. Discuss the change and their concerns",
+      "title": "What’s one change you would propose to a routine at your work or school, and what objection might people have?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_purpose",
@@ -564,10 +564,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Revise the proposal and its review. Keep the purpose, adjust the mechanism and agree how to review the change",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_scope",
@@ -708,86 +708,63 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Revised proposal",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Purpose",
-          "value": "Less repeated reporting · useful help"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Objection",
-          "value": "Late questions can get lost"
+          "sentence": "That’s a fair point. Having said that, a longer meeting doesn’t guarantee attention either",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Suggestion",
-          "value": "Question channel · named daily responder"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What would you keep from the original proposal?",
-          "hint": "I’d keep … because …"
+          "sentence": "I’d suggest replacing the status round with a short written update",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "How would you protect questions asked later?",
-          "hint": "We could … with … responsible for …"
+          "id": "3",
+          "sentence": "I suggest to replace the status round with a written update",
+          "correctChoice": "wrong",
+          "correction": "I suggest replacing the status round with a written update",
+          "reason": "Suggest é seguido de -ing (ou that + sujeito), nunca de to + verbo."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What would you agree before declaring success?",
-          "hint": "We should agree how to review … and …"
+          "id": "4",
+          "sentence": "I can see the benefit. Having said that, it has a drawback that people won’t read it",
+          "correctChoice": "wrong",
+          "correction": "I can see the benefit. Having said that, there’s a drawback: some people won’t read it",
+          "reason": "Em inglês, para dizer que algo existe, use there is, não it has."
+        },
+        {
+          "id": "5",
+          "sentence": "My concern is that some people won’t reading the update",
+          "correctChoice": "wrong",
+          "correction": "My concern is that some people won’t read the update",
+          "reason": "Depois de won’t, use o verbo na forma base."
+        },
+        {
+          "id": "6",
+          "sentence": "Despite of the drawbacks, it’s a good compromise",
+          "correctChoice": "wrong",
+          "correction": "Despite the drawbacks, it’s a good compromise",
+          "reason": "Despite não leva of; o certo é despite ou in spite of."
         }
-      ],
-      "questionPurpose": "response"
+      ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Current",
-          "value": "60-minute spoken status round"
-        },
-        {
-          "id": "1",
-          "label": "Proposed",
-          "value": "Written update · 10-minute live questions"
-        },
-        {
-          "id": "2",
-          "label": "Need to protect",
-          "value": "Late questions still need an answer · agree who replies"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Why replace our hour of spoken updates?",
-          "cue": "Connect your written update and short Q&A to the current meeting",
-          "hint": "I’d suggest written updates so our live time can focus on questions"
-        },
-        {
-          "id": "1",
-          "prompt": "What if someone has a question after the ten-minute slot?",
-          "cue": "Acknowledge this concern before proposing a route",
-          "hint": "That’s a fair point. Having said that, we could keep a written question channel"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "Who would actually answer a question that comes in late?",
-          "cue": "Propose an owner and check that the responsibility is realistic",
-          "hint": "Could we take turns checking the channel? I’ll cover the first week if someone can cover the next"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your study-group proposal"
+      "type": "fluency",
+      "title": "What’s one change you would propose to a routine at your work or school, and what objection might people have?",
+      "questions": [],
+      "fluency": {
+        "prompt": "What’s one change you would propose to a routine at your work or school, and what objection might people have?",
+        "rounds": [75, 55, 40],
+        "support": [
+          "I’d propose replacing … with …",
+          "I can see why someone might worry that …",
+          "Having said that, …"
+        ]
+      }
     }
   }
 }

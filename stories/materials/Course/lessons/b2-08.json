@@ -599,10 +599,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Agree on the next viewing",
-      "instruction": "C now totals $1,100. Recommend A or B, ask which trade-off I can accept and agree on one condition for moving forward",
+      "title": "Add the right detail",
+      "instruction": "Match each sentence beginning to the relative clause that completes it",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_light",
@@ -818,90 +818,40 @@
       }
     },
     "s_reply": {
-      "type": "comparison",
-      "title": "The two apartments within the budget after the fee update",
-      "options": [
+      "type": "match",
+      "title": "Add the right detail",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Beginning",
+        "answer": "Ending"
+      },
+      "pairs": [
         {
-          "id": "A",
-          "title": "Apartment A",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Monthly total",
-              "value": "$900"
-            },
-            {
-              "id": "1",
-              "label": "Metro",
-              "value": "Nearby"
-            },
-            {
-              "id": "2",
-              "label": "Workspace",
-              "value": "Compact work corner"
-            }
-          ],
-          "pictures": [
-            {
-              "id": "view0",
-              "index": 0,
-              "label": ""
-            }
-          ]
+          "id": "person",
+          "prompt": "The person who works from home …",
+          "answer": "… needs a usable work area"
         },
         {
-          "id": "B",
-          "title": "Apartment B",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Monthly total",
-              "value": "$850"
-            },
-            {
-              "id": "1",
-              "label": "Metro",
-              "value": "20 min on foot"
-            },
-            {
-              "id": "2",
-              "label": "Workspace",
-              "value": "Separate room"
-            }
-          ],
-          "pictures": [
-            {
-              "id": "view1",
-              "index": 1,
-              "label": ""
-            }
-          ]
+          "id": "apartmentc",
+          "prompt": "Apartment C, which has a balcony, …",
+          "answer": "… is between the other two in terms of distance"
+        },
+        {
+          "id": "separate",
+          "prompt": "B has a separate room, …",
+          "answer": "… which may make working easier"
+        },
+        {
+          "id": "landlord",
+          "prompt": "The landlord, who replied very quickly, …",
+          "answer": "… offered a second viewing on Saturday"
+        },
+        {
+          "id": "fee",
+          "prompt": "The listing that includes the maintenance fee …",
+          "answer": "… is the one we should compare first"
         }
-      ],
-      "questions": [
-        {
-          "id": "revised",
-          "prompt": "Why does C drop off the shortlist?",
-          "hint": "C, which …, now exceeds …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Which trade-off would you ask me to make?",
-          "hint": "Would you accept … in exchange for …?"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What condition would you agree before moving forward?",
-          "hint": "I’d proceed with … provided that …"
-        }
-      ],
-      "questionPurpose": "response",
-      "image": "b2-08-apartments123",
-      "pictureGrid": {
-        "columns": 3,
-        "rows": 1,
-        "sourceAspectRatio": 3
-      }
+      ]
     },
     "s_personal": {
       "type": "comparison",
