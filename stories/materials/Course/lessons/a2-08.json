@@ -197,6 +197,33 @@
           "answer": "Ana preferred the castle because the view was beautiful"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever been to Portugal?",
+          "hint": "Yes, I went to … / No, I haven’t, but I’d like to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Which city did you visit last year?",
+          "hint": "I went to … last year"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever taken a tram?",
+          "hint": "Yes, I have. I took one in … / No, I haven’t"
+        },
+        {
+          "id": "p4",
+          "prompt": "What did you do on your last trip?",
+          "hint": "I visited … and …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Which place have you enjoyed most? Why?",
+          "hint": "I enjoyed … The … was beautiful"
+        }
+      ],
       "dialogueGroup": "a2-08.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "What food does Ana recommend?",
           "hint": "She recommends …",
           "answer": "Ana recommends trying a pastel de nata"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever visited an aquarium?",
+          "hint": "Yes, I have. I went to … / No, I haven’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "Where would you like to go next time you travel?",
+          "hint": "I’d like to go to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What food should a visitor try in your city?",
+          "hint": "You should try …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever tried food from Portugal?",
+          "hint": "Yes, I’ve tried … / No, I haven’t"
+        },
+        {
+          "id": "p5",
+          "prompt": "Where could we go together in your city? Why?",
+          "hint": "We could go to … because …"
         }
       ],
       "dialogueGroup": "a2-08.model"

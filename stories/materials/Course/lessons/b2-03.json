@@ -231,6 +231,33 @@
           "answer": "The outcome of another learning route is unknown"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever taken a short course that changed something for you?",
+          "hint": "I took a course in … and now I feel …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What’s a decision you took a chance on that worked out well?",
+          "hint": "I took a chance on … and now …"
+        },
+        {
+          "id": "p3",
+          "prompt": "If you hadn’t started learning English, what would you be doing differently now?",
+          "hint": "If I hadn’t started learning English, I wouldn’t be … / I might be …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think practical courses are more useful than theory? Why?",
+          "hint": "I think practical courses are … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What course would you take if you had a free month?",
+          "hint": "If I had a free month, I’d take … because …"
+        }
+      ],
       "dialogueGroup": "b2-03.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "No, the meeting was an unexpected consequence"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever used a new skill on a project outside work or school?",
+          "hint": "I used my … skills on …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you met anyone important to you by chance? How?",
+          "hint": "I met … by chance when …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What was an unexpected consequence of a decision you made?",
+          "hint": "An unexpected consequence was that … / I never expected …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer to plan everything or leave room for surprises? Why?",
+          "hint": "I prefer to … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think the best opportunities are usually planned or unexpected?",
+          "hint": "In my experience, they’re usually … because …"
+        }
+      ],
       "dialogueGroup": "b2-03.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "What distinction does Ana want to preserve?",
           "hint": "She separates … from …",
           "answer": "Ana separates facts from imagined alternatives"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Who has had a big influence on your career or studies?",
+          "hint": "… has had a big influence on me because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What would be different now if you had chosen another job or course?",
+          "hint": "If I had chosen …, I would probably be … now"
+        },
+        {
+          "id": "p3",
+          "prompt": "Is there a past decision you’re happy you made? Why?",
+          "hint": "I’m glad I … because otherwise I wouldn’t be …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you believe there is only one right path in life? Why or why not?",
+          "hint": "I don’t think there’s only one … because … / I believe …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think it’s useful to imagine how life could have been different? Why?",
+          "hint": "I think it’s useful because … / Not really, since …"
         }
       ],
       "dialogueGroup": "b2-03.model"

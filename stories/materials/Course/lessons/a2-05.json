@@ -197,6 +197,33 @@
           "answer": "Ana is going to put everything in the living room"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you often help your friends or family?",
+          "hint": "Yes, I often … / Not very often"
+        },
+        {
+          "id": "p2",
+          "prompt": "Your friend has heavy bags. What do you say?",
+          "hint": "I’ll … for you"
+        },
+        {
+          "id": "p3",
+          "prompt": "What are you going to do after this class?",
+          "hint": "I’m going to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Which room do you use most at home?",
+          "hint": "I use the … most"
+        },
+        {
+          "id": "p5",
+          "prompt": "What will you do if a friend needs a hand?",
+          "hint": "If a friend needs a hand, I’ll …"
+        }
+      ],
       "dialogueGroup": "a2-05.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "How does Kim offer to make more space?",
           "hint": "She’ll move …",
           "answer": "Kim offers to move the chair"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Are you going to clean your home this week?",
+          "hint": "Yes, I’m going to … / No, I’m not"
+        },
+        {
+          "id": "p2",
+          "prompt": "What’s your plan for tomorrow?",
+          "hint": "Tomorrow I’m going to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What do you want to change in your home?",
+          "hint": "I want to … / I’d like a new …"
+        },
+        {
+          "id": "p4",
+          "prompt": "It’s cold in the room. What do you say?",
+          "hint": "I’ll close … / I’ll turn on …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What do you like to do when you finish work? Why?",
+          "hint": "I like to … because …"
         }
       ],
       "dialogueGroup": "a2-05.model"

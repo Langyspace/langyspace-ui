@@ -231,6 +231,33 @@
           "answer": "Ana could work from home twice a week"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How long is your commute to work or class?",
+          "hint": "My commute is about …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Could you work or study from home? How often?",
+          "hint": "Yes, I could work from home … / No, I couldn’t …"
+        },
+        {
+          "id": "p3",
+          "prompt": "If you had more flexibility, what would you do?",
+          "hint": "If I had more flexibility, I’d …"
+        },
+        {
+          "id": "p4",
+          "prompt": "If you took a new job, what would change most?",
+          "hint": "If I took a new job, … would change most"
+        },
+        {
+          "id": "p5",
+          "prompt": "Would a longer commute be a problem for you? Why?",
+          "hint": "Yes, it would, because … / No, it wouldn’t, because …"
+        }
+      ],
       "dialogueGroup": "b1-06.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "How would the offer change without free afternoons?",
           "hint": "It would be …",
           "answer": "The offer would be much less useful without free afternoons"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What would you do if you had free afternoons?",
+          "hint": "If I had free afternoons, I’d …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What course would you like to take?",
+          "hint": "I’d like to take a course in …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What matters more to you: a short journey or flexible hours?",
+          "hint": "… would matter more to me"
+        },
+        {
+          "id": "p4",
+          "prompt": "If you got a job offer, what would you ask about?",
+          "hint": "I’d ask whether …"
+        },
+        {
+          "id": "p5",
+          "prompt": "If you could choose your hours, when would you work? Why?",
+          "hint": "I’d work from … to … because …"
         }
       ],
       "dialogueGroup": "b1-06.model"

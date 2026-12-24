@@ -197,6 +197,33 @@
           "answer": "Ana bought some fruit"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Did you go anywhere last weekend?",
+          "hint": "Yes, I went to … / No, I didn’t go anywhere"
+        },
+        {
+          "id": "p2",
+          "prompt": "Who did you meet last weekend?",
+          "hint": "I met … / I had coffee with …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Did you buy anything last week?",
+          "hint": "Yes, I bought … / No, I didn’t buy anything"
+        },
+        {
+          "id": "p4",
+          "prompt": "Where did you have coffee or lunch last time you went out?",
+          "hint": "I had … at …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Did you take any photos last weekend? Of what?",
+          "hint": "Yes, I took photos of … / No, I didn’t"
+        }
+      ],
       "dialogueGroup": "a2-02.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "What did she think of the film?",
           "hint": "She thought it was …",
           "answer": "Ana thought the film was really funny"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Did you stay at home last Sunday?",
+          "hint": "Yes, I stayed at home / No, I went to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What did you do last Sunday?",
+          "hint": "On Sunday I …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When did you last watch a film?",
+          "hint": "I watched a film …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Was it good? What was it like?",
+          "hint": "It was really … / It wasn’t very …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Were you tired last weekend? What did you do?",
+          "hint": "I was tired, so I … / No, I wasn’t, so I …"
         }
       ],
       "dialogueGroup": "a2-02.model"

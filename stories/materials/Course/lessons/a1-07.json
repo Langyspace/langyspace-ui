@@ -211,6 +211,33 @@
           "answer": "Gate six is on the left, next to the café"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like airports?",
+          "hint": "Yes, I do / No, I don’t. I like …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is there an airport in your city?",
+          "hint": "Yes, there is / No, there isn’t. It’s in …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Where do you stay on holiday?",
+          "hint": "I stay at a hotel / with …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How long is your holiday?",
+          "hint": "It’s for … days / weeks"
+        },
+        {
+          "id": "p5",
+          "prompt": "Where do you want to go?",
+          "hint": "I want to go to …"
+        }
+      ],
       "dialogueGroup": "a1-07.model"
     },
     {

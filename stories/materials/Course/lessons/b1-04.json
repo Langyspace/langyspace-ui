@@ -231,6 +231,33 @@
           "answer": "No, the pass could be old and they don’t know its date"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What do you usually carry in your bag?",
+          "hint": "I usually carry a … and a …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever found something that someone had left behind?",
+          "hint": "Yes, I found a … in … / No, never"
+        },
+        {
+          "id": "p3",
+          "prompt": "Your friend isn’t answering the phone. Why might that be?",
+          "hint": "She might be … / He must be …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever lost a bag or phone? What happened?",
+          "hint": "Yes, I left my … in …, and …"
+        },
+        {
+          "id": "p5",
+          "prompt": "If you found a lost bag, where would you take it? Why?",
+          "hint": "I’d take it to … because …"
+        }
+      ],
       "dialogueGroup": "b1-04.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "How should reception check those details?",
           "hint": "The caller should describe … before …",
           "answer": "The caller should describe the details before reception suggests them"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Does your bag or keyring have a special detail?",
+          "hint": "Yes, it has a … / My key ring is a …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How could someone identify your phone or bag?",
+          "hint": "It’s …, with a … on the …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What common things do most people carry every day?",
+          "hint": "Most people carry … and …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Your colleague looks very happy today. What could the reason be?",
+          "hint": "She must be … / He might have …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why shouldn’t we hand things over without checking?",
+          "hint": "We shouldn’t …, because it might …"
         }
       ],
       "dialogueGroup": "b1-04.model"

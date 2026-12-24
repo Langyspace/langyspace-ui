@@ -231,6 +231,33 @@
           "answer": "There is also a fifty-dollar deposit"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you usually check receipts carefully after a hotel stay or a meal?",
+          "hint": "I always / rarely check … because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever paid for something you needn’t have paid for? What was it?",
+          "hint": "I once paid for … but I needn’t have, because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you prefer hotels with breakfast included? Why?",
+          "hint": "I prefer … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Has anyone ever asked you for a deposit? What was it for?",
+          "hint": "I had to leave a deposit for … / I’ve never …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you do if you found an extra charge on your bill?",
+          "hint": "I’d … / The first thing I’d do is …"
+        }
+      ],
       "dialogueGroup": "b2-05.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "One is a duplicate charge, while the other is a conditional deposit"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you usually ask for a mistake on a bill to be corrected?",
+          "hint": "I usually … and show …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you keep confirmations and receipts? Where?",
+          "hint": "I keep them … / I don’t usually, but …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever got money back after a complaint? How did you do it?",
+          "hint": "I asked for a refund by … / I got it back after …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you read the terms and conditions before you book something? Why?",
+          "hint": "I always / never read them because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you find it easy or difficult to complain in English? Why?",
+          "hint": "I find it … because …"
+        }
+      ],
       "dialogueGroup": "b2-05.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "What is the actual payment dispute?",
           "hint": "The dispute concerns …",
           "answer": "The dispute concerns one duplicate breakfast charge"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you prefer to pay in advance or on arrival when you book a hotel?",
+          "hint": "I prefer to pay … because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is there anything you paid for in advance but didn’t need to?",
+          "hint": "I paid for … in advance, but I didn’t need to because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What’s something you didn’t need to do last week, so you didn’t do it?",
+          "hint": "I didn’t need to … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What’s something you did recently that you needn’t have done?",
+          "hint": "I needn’t have … because in the end …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think some companies ask customers to pay everything in advance?",
+          "hint": "I think it’s because … / Probably so that …"
         }
       ],
       "dialogueGroup": "b2-05.model"

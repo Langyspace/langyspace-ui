@@ -225,6 +225,33 @@
           "answer": "The person can usually attend on Wednesday evenings"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How did you choose this English course, or a previous course you’ve taken?",
+          "hint": "I chose it mainly because … / The more I looked into it, the more …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Which evenings or times can you usually commit to for study?",
+          "hint": "I can usually commit to …, but …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Is flexibility a preference or a fixed requirement in your timetable?",
+          "hint": "For me, flexibility is … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think the cheapest or quickest option is usually the best fit?",
+          "hint": "Not necessarily. The more …, the more …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Can you complete this: “The more I study English, the more…”?",
+          "hint": "The more I study English, the more …"
+        }
+      ],
       "dialogueGroup": "c1-06.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "A timetable change or unsuitable project feedback could make Ana reconsider A"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever paid more for something because it was more flexible? Was it worth it?",
+          "hint": "I once paid more for …, and it …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What kind of feedback do you find most useful when you’re learning?",
+          "hint": "I find … feedback most useful because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you prefer independent study or regular check-ins with a teacher? Why?",
+          "hint": "I’d rather …, because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What would make you reconsider a decision you’d already made about your studies?",
+          "hint": "I’d reconsider if … / It would take … to change my mind"
+        },
+        {
+          "id": "p5",
+          "prompt": "Is a higher price ever a reliable sign of quality, in your opinion?",
+          "hint": "Not always. A higher price needs a reason beyond …"
+        }
+      ],
       "dialogueGroup": "c1-06.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "Why should the recommendation state what could reverse it?",
           "hint": "So it doesn’t sound …",
           "answer": "It should state possible reversals so it doesn’t sound unconditional"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Can you think of a recent decision where price wasn’t the whole story?",
+          "hint": "The price mattered, but it wasn’t the whole decision because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How directly does your English study apply to your work or projects?",
+          "hint": "The more directly it applies to …, the more …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When you recommend something to a friend, do you add any conditions?",
+          "hint": "I usually recommend it provisionally, provided …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Why might an unconditional recommendation be risky?",
+          "hint": "It might … / It could sound …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Can you complete this about your job: “The more experience I get, the more…”?",
+          "hint": "The more experience I get, the more …"
         }
       ],
       "dialogueGroup": "c1-06.model"

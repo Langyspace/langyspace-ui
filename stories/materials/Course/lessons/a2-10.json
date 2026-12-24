@@ -197,6 +197,33 @@
           "answer": "Apartment A is closer to the centre"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Is your home close to the centre?",
+          "hint": "Yes, it’s close to … / No, it’s far from …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is your home bigger or smaller than your last home?",
+          "hint": "It’s bigger / smaller than …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Which is cheaper in your city, the bus or a taxi?",
+          "hint": "The … is cheaper than the …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is one bedroom enough for you?",
+          "hint": "Yes, one is enough because … / No, I need …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Which is better for a trip, a hotel or an apartment? Why?",
+          "hint": "A … is better because it’s more …"
+        }
+      ],
       "dialogueGroup": "a2-10.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "What do they still want to check about A?",
           "hint": "They want to check whether …",
           "answer": "They want to check whether apartment A is quiet at night"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like walking?",
+          "hint": "Yes, I walk to … / Not really. I prefer …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is a twenty-minute walk too far for you?",
+          "hint": "Yes, it’s too far for … / No, it’s close enough for …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What matters most to you on a trip?",
+          "hint": "The … matters most to me"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is your street quiet enough at night?",
+          "hint": "Yes, it’s quiet enough / No, it’s too noisy because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Would you pay more for a better hotel? Why?",
+          "hint": "Yes, I’d pay more if … / No, because …"
         }
       ],
       "dialogueGroup": "a2-10.model"

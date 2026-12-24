@@ -231,6 +231,33 @@
           "answer": "The changes need about one working day after comments arrive, provided the brief doesn’t change"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What are you working on at the moment that has a deadline?",
+          "hint": "At the moment I’m working on …, which needs to be ready by …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How long does it usually take you to make changes after feedback?",
+          "hint": "It usually takes me about … provided …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever promised a deadline and then regretted it? What happened?",
+          "hint": "I once promised … but …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer to give an exact deadline or a range of dates? Why?",
+          "hint": "I prefer to … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you say if your boss asked for something by tomorrow morning?",
+          "hint": "I’d say it will be ready … provided … / I’d explain that …"
+        }
+      ],
       "dialogueGroup": "b2-02.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "Kim offers to welcome the guests while Ana hands over the packs"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What will you be doing at ten o’clock tomorrow morning?",
+          "hint": "At ten tomorrow I’ll be …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What will you have finished by the end of this week?",
+          "hint": "By Friday I’ll have finished …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Where do you think you’ll be living in five years’ time?",
+          "hint": "In five years I’ll probably be living … / I’ll have moved to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer welcoming people at events or working behind the scenes? Why?",
+          "hint": "I’d rather be … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What do you hope you’ll have achieved by the end of next year?",
+          "hint": "By the end of next year I hope I’ll have …"
+        }
+      ],
       "dialogueGroup": "b2-02.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "Why do they need progress updates?",
           "hint": "So nobody assumes …",
           "answer": "They need updates so nobody assumes the draft is the final version"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What usually puts your plans at risk at work or in your studies?",
+          "hint": "What usually puts my plans at risk is … / A late …"
+        },
+        {
+          "id": "p2",
+          "prompt": "When something goes wrong in a project, do you flag it immediately or try to fix it first?",
+          "hint": "I tend to flag it … / I usually try to … first"
+        },
+        {
+          "id": "p3",
+          "prompt": "How do you keep other people updated on your progress?",
+          "hint": "I usually send … / We keep a short …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever had a draft mistaken for the final version? What happened?",
+          "hint": "Once someone assumed … was the final version, so …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think deadlines are so often missed?",
+          "hint": "I think it’s because … / Often people assume …"
         }
       ],
       "dialogueGroup": "b2-02.model"

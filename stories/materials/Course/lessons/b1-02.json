@@ -317,6 +317,33 @@
           "answer": "Ana misses the small shops"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Is there a park or playground near your home?",
+          "hint": "Yes, there’s a … near … / No, there isn’t …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What have they added to your neighbourhood recently?",
+          "hint": "They’ve added … / They’ve built …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What hasn’t changed in your neighbourhood?",
+          "hint": "They haven’t removed … / … is still there"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think your neighbourhood is better now? Why?",
+          "hint": "In some ways. There are more …, but …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What do you miss about your neighbourhood in the past?",
+          "hint": "I miss the … / I miss …"
+        }
+      ],
       "dialogueGroup": "b1-02.model"
     },
     {

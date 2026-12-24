@@ -231,6 +231,33 @@
           "answer": "No, the group had not agreed on every detail"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Who usually organises dinners or get-togethers with your friends?",
+          "hint": "It’s usually … who suggests … / I tend to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "When did you last suggest doing something with friends or colleagues?",
+          "hint": "Last … I suggested going to …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever promised to book something and forgotten?",
+          "hint": "I once promised to … but …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you prefer weekend dinners or weekday ones? Why?",
+          "hint": "I prefer … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why is it often difficult to get a group to agree on a plan?",
+          "hint": "Because some people … / I think it’s because …"
+        }
+      ],
       "dialogueGroup": "b2-07.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "No, the suggested date was open to discussion"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Has anyone ever reported something you said inaccurately?",
+          "hint": "Someone said I had agreed to …, but actually I …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever refused to do something before getting more details?",
+          "hint": "I once refused to … before …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Would you agree to pay a deposit for a group dinner? Why?",
+          "hint": "I’d agree to … provided … / I’d refuse to … unless …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When a friend insists on paying, do you accept or argue? Why?",
+          "hint": "I usually … because … / I tend to insist on …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Is it rude to cancel a group plan at the last minute? Why?",
+          "hint": "I think it is, because … / It depends on …"
+        }
+      ],
       "dialogueGroup": "b2-07.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "Which three intentions must the summary distinguish?",
           "hint": "It must distinguish …, … and …",
           "answer": "It must distinguish a suggestion, a conditional promise and a refusal"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did someone last offer to help you? What did they offer to do?",
+          "hint": "Recently … offered to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is it easy for you to admit that you were wrong? Why?",
+          "hint": "I find it … to admit … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever been blamed for something you hadn’t done?",
+          "hint": "Someone accused me of … but I hadn’t …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you write summaries after meetings or plans? Why?",
+          "hint": "I usually / rarely … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think messages in group chats are so often misunderstood?",
+          "hint": "I think it’s because people … / Often someone suggests … and others think …"
         }
       ],
       "dialogueGroup": "b2-07.model"

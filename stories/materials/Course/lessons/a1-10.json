@@ -211,6 +211,33 @@
           "answer": "Ana’s order is six dollars"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like tea or coffee?",
+          "hint": "I like …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you have milk in your coffee?",
+          "hint": "Yes, I do / No milk, thank you. I like …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What would you like now?",
+          "hint": "I’d like some … / a …, please"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is there a good café near your home?",
+          "hint": "Yes, there is. It’s … / No, there isn’t"
+        },
+        {
+          "id": "p5",
+          "prompt": "What do you have for breakfast?",
+          "hint": "I have some … and a …"
+        }
+      ],
       "dialogueGroup": "a1-10.model"
     },
     {

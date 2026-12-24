@@ -225,6 +225,33 @@
           "answer": "The rota organiser needs the event date"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did you last have to update someone who missed a meeting or event?",
+          "hint": "Having missed …, they needed to know … / I told them …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How do you adapt the same news for different people, for example your manager and a colleague?",
+          "hint": "My manager needs …, whereas my colleague needs …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How do you decide what the key point of a message is?",
+          "hint": "Having thought about …, I usually start with …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Would you rather receive all the details or just the key point? Why?",
+          "hint": "I’d rather get … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think some people include every number when they summarise?",
+          "hint": "Perhaps because they … / I suspect …"
+        }
+      ],
       "dialogueGroup": "c1-07.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "The colour discussion and sequence of suggestions can be omitted"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever rearranged your plans for something that wasn’t confirmed?",
+          "hint": "I once rearranged …, only to find …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How do you mark information that is still pending in a message?",
+          "hint": "I usually mark it as … until …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What details do you usually leave out when you summarise a long meeting?",
+          "hint": "I leave out … because neither changes …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Having summarised something, how do you check you haven’t changed the meaning?",
+          "hint": "Having written it, I usually check …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think shorter messages are always clearer?",
+          "hint": "Not always. Given that …, I’d …"
+        }
+      ],
       "dialogueGroup": "c1-07.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "Why do the briefings begin differently?",
           "hint": "The recipients face …",
           "answer": "The recipients face different decisions even though the facts are the same"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever had to wait for confirmation before acting? How did you feel?",
+          "hint": "Having waited for …, I felt …"
+        },
+        {
+          "id": "p2",
+          "prompt": "In your work, who usually needs to take action after a decision is made?",
+          "hint": "Usually … needs to … once …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How do you make it clear what someone needs to do next in a message?",
+          "hint": "I put the action first: … / Once … is confirmed, please …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Why might the same facts need a different first question for different people?",
+          "hint": "Because each person … / Same facts, but …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Having worked with different people, what makes a good briefing in your opinion?",
+          "hint": "Having worked with …, I’d say a good briefing …"
         }
       ],
       "dialogueGroup": "c1-07.model"

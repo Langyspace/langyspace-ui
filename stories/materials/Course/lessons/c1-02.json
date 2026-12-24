@@ -225,6 +225,33 @@
           "answer": "Ana proposes checking the message record"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Can you think of a project that went wrong because information didn’t reach the right person?",
+          "hint": "Had we known …, we could have …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Looking back, what would you have done differently in that situation?",
+          "hint": "Had I realised …, I would have …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When something goes wrong at work, do you tend to look for a cause or a culprit first?",
+          "hint": "My first instinct is usually to … / I’d avoid … until …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How would you reword “It was an ignored warning” if you weren’t sure who knew?",
+          "hint": "I’d avoid calling it … until we check …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think people often jump to conclusions after a mistake?",
+          "hint": "Possibly because … / I suspect it’s because …"
+        }
+      ],
       "dialogueGroup": "c1-02.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "They need to establish whether testing time was sufficient and a responsible person received a warning"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What delay have you experienced recently, and what were the outcomes?",
+          "hint": "It started … late, and as a result …"
+        },
+        {
+          "id": "p2",
+          "prompt": "In your experience, are problems at work more often about planning or communication?",
+          "hint": "In my experience, it’s more often a … problem, because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How do you make sure an important warning reaches the right person?",
+          "hint": "I make sure it reaches … by …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think it’s easy to confuse outcomes with causes? Can you give an example?",
+          "hint": "Those are outcomes, not necessarily … / For example, …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Had you been in charge of that delayed event, what would you have checked first?",
+          "hint": "Had I been in charge, I would have checked whether …"
+        }
+      ],
       "dialogueGroup": "c1-02.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "How certain is their causal conclusion?",
           "hint": "It remains … until …",
           "answer": "Their causal conclusion remains provisional until the evidence is checked"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Who owns the final decision in your team when plans need to change?",
+          "hint": "In my team, … owns the decision to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever introduced a checkpoint or deadline to prevent a problem? Did it work?",
+          "hint": "We once introduced …, and it …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When you’re busy, do you tend to choose the most convenient explanation?",
+          "hint": "I’ll admit I tend to … / I try to check both …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Why is it useful to keep a conclusion provisional?",
+          "hint": "It’s useful because …, while keeping …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What specific change could you test to prevent a recurring problem at work or home?",
+          "hint": "One specific prevention we could test is …"
         }
       ],
       "dialogueGroup": "c1-02.model"

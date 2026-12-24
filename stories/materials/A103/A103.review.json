@@ -323,6 +323,33 @@
           "hint": "They’re from …",
           "answer": "Ana’s parents are from Recife"
         }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you have a brother or a sister?",
+          "hint": "Yes, I have a … / No, I don’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "What’s your brother’s or sister’s name?",
+          "hint": "My brother’s / sister’s name is …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Where are your parents from?",
+          "hint": "My parents are from …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is your mother a teacher?",
+          "hint": "Yes, she is / No, she isn’t. She’s a …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Who is your best friend?",
+          "hint": "My best friend is …"
+        }
       ]
     },
     {
@@ -488,6 +515,33 @@
           "prompt": "Which question does Kim ask about Bia’s city?",
           "hint": "Listen for the question word for a place.",
           "answer": "Kim asks, “Where is she from?”"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Are you a teacher?",
+          "hint": "Yes, I am / No, I’m not. I’m a …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Where is your best friend from?",
+          "hint": "He’s / She’s from …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What’s your friend’s job?",
+          "hint": "He’s / She’s a …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is your father a cook?",
+          "hint": "Yes, he is / No, he isn’t. He’s a …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Who is a good cook in your family?",
+          "hint": "My … is a good cook"
         }
       ],
       "teacherNotes": "Read or play Kim’s questions. Pause for Ana’s reply. Recall Bia’s family link and job from the family picture. Reveal each gap after the learner tries. The Portuguese hint keeps the gap. Ana’s audio and full translation are optional checks. After the dialogue, use the questions to check who Ana introduced, what Kim got wrong and how Kim asked about a city."

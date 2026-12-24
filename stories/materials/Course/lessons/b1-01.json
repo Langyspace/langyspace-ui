@@ -238,6 +238,33 @@
           "answer": "Ana will paint the bedroom next"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What have you been doing at home this week?",
+          "hint": "I’ve been … all week"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you painted or changed a room in your home?",
+          "hint": "Yes, I’ve painted … / No, I haven’t …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What have you finished this week?",
+          "hint": "I’ve finished … / I haven’t finished … yet"
+        },
+        {
+          "id": "p4",
+          "prompt": "What are you going to do next at home or at work?",
+          "hint": "… is next / Next, I’m going to …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Which room in your home do you like most? Why?",
+          "hint": "I like … most because …"
+        }
+      ],
       "dialogueGroup": "welcome-back"
     },
     {
@@ -297,6 +324,33 @@
           "answer": "Ana has baked three cakes this week"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What have you been doing every morning lately?",
+          "hint": "I’ve been … every morning"
+        },
+        {
+          "id": "p2",
+          "prompt": "How long have you been studying English?",
+          "hint": "I’ve been studying English for … / since …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you baked or cooked anything this week?",
+          "hint": "Yes, I’ve made … / No, I haven’t cooked …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How many times have you exercised this week?",
+          "hint": "I’ve exercised … times this week"
+        },
+        {
+          "id": "p5",
+          "prompt": "What new habit have you started recently? Why?",
+          "hint": "I’ve been … because …"
+        }
+      ],
       "dialogueGroup": "welcome-back"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "What does Ana offer Kim?",
           "hint": "Ana offers …",
           "answer": "Ana offers Kim some cake"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you visited your family recently?",
+          "hint": "Yes, I visited … last … / No, I haven’t visited …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever had jet lag? Where did you travel?",
+          "hint": "Yes, I had jet lag after … / No, I’ve never …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What have you been doing a lot this week?",
+          "hint": "I’ve been … a lot this week"
+        },
+        {
+          "id": "p4",
+          "prompt": "What do you always say yes to?",
+          "hint": "I always say yes to …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What do you do when you feel tired? Why?",
+          "hint": "When I’m tired, I … because …"
         }
       ],
       "dialogueGroup": "welcome-back"

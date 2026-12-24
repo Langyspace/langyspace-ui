@@ -205,6 +205,33 @@
           "answer": "Kim should go straight and take the second right; the park is at the end"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Is there a café near your home?",
+          "hint": "Yes, there is. It’s next to the … / No, there isn’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is there a park in your city?",
+          "hint": "Yes, there is. It’s … / No, there isn’t"
+        },
+        {
+          "id": "p3",
+          "prompt": "Is there a pharmacy on your street?",
+          "hint": "Yes, there is. It’s next to … / No, there isn’t"
+        },
+        {
+          "id": "p4",
+          "prompt": "What is next to your home?",
+          "hint": "There’s a … next to my home"
+        },
+        {
+          "id": "p5",
+          "prompt": "How do you get to your favourite café?",
+          "hint": "Go straight and turn … / Take the … right"
+        }
+      ],
       "dialogueGroup": "a1-09.model"
     },
     {

@@ -231,6 +231,33 @@
           "answer": "Some learners use phones as accessibility tools"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Were phones allowed in your school when you were a student?",
+          "hint": "When I was at school, phones were … / We weren’t allowed to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How often do you check your messages when you’re trying to concentrate?",
+          "hint": "I check them about …, although I know …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you turn off notifications when you study or work? Why?",
+          "hint": "I do / don’t, because … / Although I …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think a total phone ban in schools is a good idea?",
+          "hint": "I think it’s …, although … / Despite …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you do if your phone kept interrupting your English class?",
+          "hint": "I’d … / I’d probably put it …"
+        }
+      ],
       "dialogueGroup": "b2-12.model"
     },
     {
@@ -290,6 +317,33 @@
           "answer": "They shouldn’t assume the current office contact system is always fast enough"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Which apps on your phone help you learn or work?",
+          "hint": "I use … to … / … is really useful for …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Which notifications distract you most?",
+          "hint": "The ones that distract me most are …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Should workplaces have rules about phone use in meetings? Why?",
+          "hint": "I think they should, because … / Not really, although …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is it fair for a rule to have exceptions for some people? Why?",
+          "hint": "I think it is, because … / Although rules should …, …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think you could spend a whole day without your phone?",
+          "hint": "I could / couldn’t, despite … / Although it would be hard, …"
+        }
+      ],
       "dialogueGroup": "b2-12.model"
     },
     {
@@ -347,6 +401,33 @@
           "prompt": "How should they assess the draft?",
           "hint": "They should test it against …",
           "answer": "They should test the draft against concrete cases"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What rule at your workplace or school do you think works well?",
+          "hint": "I think the rule about … works well because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Is there a rule where you work or study that you would change? Why?",
+          "hint": "I’d change the rule about … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you think everyone should always be treated in exactly the same way? Why?",
+          "hint": "Despite the need for …, I think … / Whereas some people …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Has technology made learning easier or harder for you? Why?",
+          "hint": "Although it’s made … easier, … / Despite …"
+        },
+        {
+          "id": "p5",
+          "prompt": "If you made the phone rules at a school, what would they be?",
+          "hint": "I’d allow … but restrict … / Whereas …, …"
         }
       ],
       "dialogueGroup": "b2-12.model"

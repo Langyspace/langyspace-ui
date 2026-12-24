@@ -231,6 +231,33 @@
           "answer": "No, although Ana prefers home, she doesn’t want to work alone all week"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you work or study better at home or in an office?",
+          "hint": "I work better at … because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What interrupts you when you’re working or studying?",
+          "hint": "… interrupts me / I can’t concentrate when …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What do you miss when you work or study alone?",
+          "hint": "I miss …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What’s good and bad about working from home?",
+          "hint": "Although I like …, I don’t like …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Would you like to work alone all week? Why?",
+          "hint": "I would / wouldn’t, because …"
+        }
+      ],
       "dialogueGroup": "b1-12.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "What should they check as well as team contact?",
           "hint": "They should check whether …",
           "answer": "They should check whether the routine gives them enough quiet time"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever had a hybrid routine?",
+          "hint": "Yes, I worked … days in the office / No, I’ve always …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Which days do you prefer to be at home? Why?",
+          "hint": "I prefer … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Where do you find quiet time to study or work?",
+          "hint": "I find quiet time … / I usually go to …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How many office days would be ideal for you?",
+          "hint": "… days would be ideal, so …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What change at your work or school would be worth trying? Why?",
+          "hint": "… would be worth trying because …"
         }
       ],
       "dialogueGroup": "b1-12.model"

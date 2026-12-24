@@ -211,6 +211,33 @@
           "answer": "Ana asks for two towels"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you like hotels?",
+          "hint": "Yes, I do. I like … / No, I don’t"
+        },
+        {
+          "id": "p2",
+          "prompt": "Can you say your phone number in English?",
+          "hint": "Yes, I can. It’s … / No, I can’t"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you have a shower or a bath at home?",
+          "hint": "I have a …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What can you say in a hotel in English?",
+          "hint": "I can say “Can I have …, please?”"
+        },
+        {
+          "id": "p5",
+          "prompt": "What time do you get home in the evening?",
+          "hint": "I get home at …"
+        }
+      ],
       "dialogueGroup": "a1-08.model"
     },
     {

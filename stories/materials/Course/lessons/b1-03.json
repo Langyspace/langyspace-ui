@@ -231,6 +231,33 @@
           "answer": "Ana had left her wristband at home"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did you last go to a show or concert?",
+          "hint": "I went to … last …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever arrived late for something important?",
+          "hint": "Yes, when I arrived, … had already started"
+        },
+        {
+          "id": "p3",
+          "prompt": "What time do you usually leave home in the morning?",
+          "hint": "I usually leave at …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Have you ever forgotten something important at home? What?",
+          "hint": "Yes, I’d forgotten my …, so …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What was the best event you’ve been to? Why?",
+          "hint": "The best was … because …"
+        }
+      ],
       "dialogueGroup": "b1-03.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "What would she check before leaving next time?",
           "hint": "She’d check …",
           "answer": "Ana would check her ticket and wristband before leaving"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What do you check before you leave home?",
+          "hint": "I check my … before leaving"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever missed the start of a film or show?",
+          "hint": "Yes, I missed … because I’d … / No, never"
+        },
+        {
+          "id": "p3",
+          "prompt": "Do you usually arrive early or late? Why?",
+          "hint": "I usually arrive … because …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Has a class or meeting ever started before you arrived?",
+          "hint": "Yes, when I arrived, it had already … / No, I’d always …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you do differently next time you go to an event?",
+          "hint": "Next time, I’d check … and allow …"
         }
       ],
       "dialogueGroup": "b1-03.model"

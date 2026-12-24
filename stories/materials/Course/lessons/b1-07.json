@@ -231,6 +231,33 @@
           "answer": "Ana thinks she should have allowed more time between flights"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever missed a flight, bus or train?",
+          "hint": "Yes, I missed … because … / No, I’ve never …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you prefer direct flights or cheaper flights with connections?",
+          "hint": "I prefer … because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How much time do you usually allow before a flight?",
+          "hint": "I usually allow …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What is something you should have done last week?",
+          "hint": "I should have …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Tell me about a trip that didn’t go to plan. What should you have done?",
+          "hint": "The … was late, so … I should have …"
+        }
+      ],
       "dialogueGroup": "b1-07.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "What will Ana compare next time besides price?",
           "hint": "She’ll compare …",
           "answer": "Ana will compare the arrival time as well as the price"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What do you usually compare when you book a trip?",
+          "hint": "I compare the … as well as the …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Do you usually buy travel insurance? Why?",
+          "hint": "Yes, I do, because … / No, I don’t, because …"
+        },
+        {
+          "id": "p3",
+          "prompt": "What could you have done better this week?",
+          "hint": "I could have …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When was a delay not your fault? What happened?",
+          "hint": "I couldn’t have known about …, because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "If your flight was cancelled, what would you do first?",
+          "hint": "I’d ask the desk to … / I’d check …"
         }
       ],
       "dialogueGroup": "b1-07.model"

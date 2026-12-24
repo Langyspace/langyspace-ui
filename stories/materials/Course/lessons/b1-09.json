@@ -231,6 +231,33 @@
           "answer": "They asked for a description and the serial number"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How do you usually get to the station or bus stop?",
+          "hint": "I usually … to the station"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever had something stolen or lost?",
+          "hint": "Yes, my … was taken from … / No, never"
+        },
+        {
+          "id": "p3",
+          "prompt": "Where do people leave bikes or cars in your neighbourhood?",
+          "hint": "They’re usually left … / They’re parked …"
+        },
+        {
+          "id": "p4",
+          "prompt": "If something was stolen, where would you report it?",
+          "hint": "I’d report it to …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What information would you give to describe your phone or bag?",
+          "hint": "I’d give a description and …"
+        }
+      ],
       "dialogueGroup": "b1-09.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "What identifying detail has not been checked?",
           "hint": "Nobody has checked …",
           "answer": "Nobody has checked the serial number"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "What does your bag, bike or car look like?",
+          "hint": "It’s …, with a … on the …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Has anything been fixed or changed at your home recently?",
+          "hint": "Yes, the … has been … / No, nothing has been …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever found something that was lost? What happened?",
+          "hint": "Yes, my … was found in … / No, it was never found"
+        },
+        {
+          "id": "p4",
+          "prompt": "Where was your favourite thing bought or made?",
+          "hint": "It was bought in … / It was made by …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How do you protect your things when you go out? Why?",
+          "hint": "I always … because …"
         }
       ],
       "dialogueGroup": "b1-09.model"

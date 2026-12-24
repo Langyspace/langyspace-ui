@@ -225,6 +225,33 @@
           "answer": "It still circulates the claim without identifying who made it"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Is there a local business that is said to be changing or closing near you?",
+          "hint": "There’s a … that is said to be … / It’s rumoured that …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Where do you usually get your local news, and how much do you trust it?",
+          "hint": "I mostly get it from …, and I tend to trust it …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever shared something online that turned out to be untrue?",
+          "hint": "I once shared a post saying …, but it turned out …"
+        },
+        {
+          "id": "p4",
+          "prompt": "What do you check before you share a post or a piece of news?",
+          "hint": "Before sharing anything, I check whether …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you agree that “is said to be” still passes on an unchecked claim?",
+          "hint": "I agree / I’m not so sure, because it still …"
+        }
+      ],
       "dialogueGroup": "c1-03.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "The excerpt doesn’t give a reopening date"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever been affected by a business closing temporarily, for example for renovation?",
+          "hint": "A … near me closed for …, so I had to …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever planned around a date that turned out to be just an expectation?",
+          "hint": "I once assumed … would …, but it turned out …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When a service changes, how do you prefer to be informed?",
+          "hint": "I’d prefer to be told … / I find it most useful when …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How do you react when official information leaves out key details like dates?",
+          "hint": "I usually check … rather than …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why do you think temporary changes often become “permanent” when news is retold?",
+          "hint": "I suspect it’s because … / It’s thought that people …"
+        }
+      ],
       "dialogueGroup": "c1-03.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "What should Kim do if the original claim was already shared?",
           "hint": "Kim should …",
           "answer": "Kim should correct the unsupported permanent-closure claim"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever had to correct something you’d said or shared? How did you do it?",
+          "hint": "I had to correct …, so I …"
+        },
+        {
+          "id": "p2",
+          "prompt": "When you pass on news, which details do you make sure to keep?",
+          "hint": "I always keep … because it changes what people need to do"
+        },
+        {
+          "id": "p3",
+          "prompt": "How would you responsibly report a rumour you’ve heard at work?",
+          "hint": "According to …, it’s said that …, but I haven’t confirmed …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you think people have a responsibility to correct what they share online?",
+          "hint": "I’d say we do, because … / Cautious wording doesn’t …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Is it harder to admit a mistake in public or in private? Why?",
+          "hint": "I find it harder to … because …"
         }
       ],
       "dialogueGroup": "c1-03.model"

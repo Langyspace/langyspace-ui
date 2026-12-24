@@ -231,6 +231,33 @@
           "answer": "Alex is the host in the green shirt by the table"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Who is the person who organises parties in your family?",
+          "hint": "The person who organises parties is …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Have you ever helped organise a party or event?",
+          "hint": "Yes, I helped organise … / No, I usually …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Who is the person who makes you laugh most?",
+          "hint": "The person who makes me laugh most is …"
+        },
+        {
+          "id": "p4",
+          "prompt": "At a party, do you prefer dancing or talking? Why?",
+          "hint": "I prefer … because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What was the best party you’ve been to? Who was the host?",
+          "hint": "It was the party that … / The host was …"
+        }
+      ],
       "dialogueGroup": "b1-11.model"
     },
     {
@@ -288,6 +315,33 @@
           "prompt": "What will they do after the speech?",
           "hint": "Ana will …",
           "answer": "Ana will take Kim over and introduce her to Alex"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Who would you like to thank this week? Why?",
+          "hint": "I’d like to thank … because …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Where do you like meeting friends?",
+          "hint": "There’s a … where we …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Who introduced you to your best friend?",
+          "hint": "… introduced us at … / We met at …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you find it easy to talk to new people at events?",
+          "hint": "Yes, it’s easy because … / No, I usually wait until …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What’s a restaurant or café where you’ve had a great time?",
+          "hint": "It’s the café where …"
         }
       ],
       "dialogueGroup": "b1-11.model"

@@ -225,6 +225,33 @@
           "answer": "An immediate answer might present unchecked figures as certain"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "When did you last misunderstand what someone meant at work or at home?",
+          "hint": "I’d taken … to mean …, but they meant …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How quickly do you usually acknowledge important messages?",
+          "hint": "I usually acknowledge them within …, even if …"
+        },
+        {
+          "id": "p3",
+          "prompt": "When someone asks you for a “quick reply”, what do you think they expect?",
+          "hint": "I tend to take it to mean … / Not necessarily …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Would you rather give a fast answer or a checked one? Why?",
+          "hint": "I’d rather …, because …"
+        },
+        {
+          "id": "p5",
+          "prompt": "How do you check what someone means without sounding confused?",
+          "hint": "I’d ask: When you say …, do you mean …"
+        }
+      ],
       "dialogueGroup": "c1-11.model"
     },
     {
@@ -284,6 +311,33 @@
           "answer": "The example promises to check the figures and reply by four tomorrow"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "How would you acknowledge a request you can’t fully answer today?",
+          "hint": "Received. I’ll … and reply by …"
+        },
+        {
+          "id": "p2",
+          "prompt": "Can you describe your job in one sentence, then “put it another way”?",
+          "hint": "I … To put it another way, …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Have you ever promised a reply time and then had to update it?",
+          "hint": "I said I’d reply by …, but …"
+        },
+        {
+          "id": "p4",
+          "prompt": "How do you check you’ve understood instructions correctly?",
+          "hint": "I usually say: So, if I understand you correctly, …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Do you think people pretend to be certain too often at work?",
+          "hint": "I think people sometimes … / To put it another way, …"
+        }
+      ],
       "dialogueGroup": "c1-11.model"
     },
     {
@@ -341,6 +395,33 @@
           "prompt": "Why should they check that interpretation?",
           "hint": "They shouldn’t assume …",
           "answer": "They shouldn’t assume the other person accepts their summary"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Have you ever read an official message that hid who was responsible for what?",
+          "hint": "I once received …, and it wasn’t clear who …"
+        },
+        {
+          "id": "p2",
+          "prompt": "How do you make the next step clear when you send an update?",
+          "hint": "I say who is doing what and when, for example …"
+        },
+        {
+          "id": "p3",
+          "prompt": "How would you turn “verification of availability is ongoing” into clearer language?",
+          "hint": "I’d say: We’re checking … and will …"
+        },
+        {
+          "id": "p4",
+          "prompt": "When people disagree, how do you look for common ground?",
+          "hint": "I usually try to find … / Our common ground is …"
+        },
+        {
+          "id": "p5",
+          "prompt": "Why is it risky to announce that a disagreement is solved without checking?",
+          "hint": "Because the other person might … / It could …"
         }
       ],
       "dialogueGroup": "c1-11.model"

@@ -197,6 +197,33 @@
           "answer": "The Garden Table would be easier because one guest needs step-free access"
         }
       ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you often have dinner with friends?",
+          "hint": "Yes, I often … / Not very often"
+        },
+        {
+          "id": "p2",
+          "prompt": "What are you doing on Friday?",
+          "hint": "On Friday I’m …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Which restaurant in your city would you suggest?",
+          "hint": "I’d suggest … / We could try …"
+        },
+        {
+          "id": "p4",
+          "prompt": "Is your favourite restaurant easy to get to?",
+          "hint": "Yes, it’s near … / No, it’s far from …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What could we do this weekend? Why?",
+          "hint": "We could … because …"
+        }
+      ],
       "dialogueGroup": "a2-12.model"
     },
     {
@@ -254,6 +281,33 @@
           "prompt": "How do they plan to pay?",
           "hint": "They’ll …",
           "answer": "They plan to split the bill"
+        }
+      ],
+      "personalQuestions": [
+        {
+          "id": "p1",
+          "prompt": "Do you usually book a table before you go out?",
+          "hint": "Yes, I usually book … / No, I just …"
+        },
+        {
+          "id": "p2",
+          "prompt": "What time do you usually have dinner?",
+          "hint": "I usually have dinner at …"
+        },
+        {
+          "id": "p3",
+          "prompt": "Who usually books things in your family or group?",
+          "hint": "… usually books / I usually book"
+        },
+        {
+          "id": "p4",
+          "prompt": "Do you like to split the bill with friends?",
+          "hint": "Yes, I do. It’s simple / No, I prefer …"
+        },
+        {
+          "id": "p5",
+          "prompt": "What would you like to do next weekend?",
+          "hint": "Let’s … / We could …"
         }
       ],
       "dialogueGroup": "a2-12.model"
