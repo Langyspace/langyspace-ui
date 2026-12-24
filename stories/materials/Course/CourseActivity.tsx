@@ -17,6 +17,11 @@ import * as Common from '../../../src/components/InteractiveMaterial/Material.sh
 import { PromptExercise } from '../shared/LessonExercises'
 import { MaterialQuestions } from '../shared/MaterialQuestions'
 import type { CourseActivity as ActivitySpec } from './Course.types'
+import {
+  CourseFluency,
+  CourseMatch,
+  CourseRightOrWrong,
+} from './CourseVarietyActivities'
 
 export function CourseActivity({
   activity,
@@ -80,6 +85,12 @@ export function CourseActivity({
         })}
       />
     )
+  if (activity.type === 'right-or-wrong' && activity.judgements)
+    return <CourseRightOrWrong items={activity.judgements} />
+  if (activity.type === 'fluency' && activity.fluency)
+    return <CourseFluency fluency={activity.fluency} active={active} />
+  if (activity.type === 'match' && activity.pairs)
+    return <CourseMatch pairs={activity.pairs} labels={activity.pairLabels} />
   if (activity.type === 'roulette' && activity.topics)
     return <QuestionRoulette topics={activity.topics} disabled={!active} />
   const scenario = activity.scenario

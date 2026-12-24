@@ -29,7 +29,27 @@ export interface CourseActivity {
     | 'scene-choice'
     | 'roulette'
     | 'guided-scenario'
+    | 'right-or-wrong'
+    | 'fluency'
+    | 'match'
   title: string
+  /** Right or wrong?: sentences with typical mistakes from this lesson's grammar. */
+  judgements?: readonly {
+    id: string
+    sentence: string
+    correctChoice: 'right' | 'wrong'
+    correction?: string
+    reason?: string
+  }[]
+  /** Desafio 4-3-2: the same topic in shorter rounds, with sentence starters. */
+  fluency?: {
+    prompt: string
+    rounds: readonly number[]
+    support: readonly string[]
+  }
+  /** Match pairs: link each prompt to its answer. */
+  pairs?: readonly { id: string; prompt: string; answer: string }[]
+  pairLabels?: { prompt: string; answer: string }
   topics?: readonly QuestionRouletteTopic[]
   scenario?: {
     imageAlt: string

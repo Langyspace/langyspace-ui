@@ -421,35 +421,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Decide whether to take the job",
-      "instruction": "The job offers two days at home and a longer commute on office days. Compare what matters to each of you",
+      "kind": "activity",
+      "title": "Would you take the new job?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What would change if you took this job?",
-          "cue": "Think about travel, free time or your mornings",
-          "hint": "If I took it, I’d save time on two days, but I’d get home later on office days",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "Which part of that change matters most to you?",
-          "cue": "Name your priority and find out whether mine is different",
-          "hint": "I’d care most about getting home early. What would matter most to you?",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "For me, it’s the travel time. Would you take the job?",
-          "cue": "Give your decision or name the detail you still need",
-          "hint": "I’d take it if I could choose my days at home. Could I check that first?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_remote",
@@ -537,10 +513,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Ask before recommending. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 2,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_growth",
@@ -708,44 +684,61 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "A condition to verify",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Priority",
-          "value": "Time for an afternoon course"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Acceptable trade-off",
-          "value": "Long commute on some days"
+          "sentence": "If I would take the job, I’d move to the city",
+          "correctChoice": "wrong",
+          "correction": "If I took the job, I’d move to the city",
+          "reason": "Would fica no resultado, não na parte com if."
         },
         {
           "id": "2",
-          "label": "Unknown",
-          "value": "Can afternoons really be kept free?"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What would you ask the employer about afternoons?",
-          "hint": "Could you confirm whether …?"
+          "sentence": "If I worked from home, I wouldn’t need the train",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "Would two remote days alone solve the course problem?",
-          "hint": "They would/wouldn’t be enough if …"
+          "id": "3",
+          "sentence": "If I were you, I will ask about training",
+          "correctChoice": "wrong",
+          "correction": "If I were you, I’d ask about training",
+          "reason": "Num conselho imaginado, o resultado usa would (’d), não will."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What condition would you need before accepting?",
-          "hint": "I’d accept if … Otherwise …"
+          "id": "4",
+          "sentence": "What would you do if they offered you less money?",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "If the commute is shorter, I would accept the offer",
+          "correctChoice": "wrong",
+          "correction": "If the commute were shorter, I would accept the offer",
+          "reason": "Situação imaginada: o verbo com if vai para o passado (were / was)."
+        },
+        {
+          "id": "6",
+          "sentence": "I’d accept less pay if I had better hours",
+          "correctChoice": "right"
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "A condition to verify"
+      ]
+    },
+    "s_personal": {
+      "type": "fluency",
+      "title": "Would you take the new job?",
+      "questions": [],
+      "fluency": {
+        "prompt": "Would you take the new job? Why or why not?",
+        "rounds": [60, 45, 30],
+        "support": [
+          "If I took the job, I’d …",
+          "I wouldn’t … because …",
+          "If I were you, I’d …"
+        ]
+      }
     }
   }
 }
