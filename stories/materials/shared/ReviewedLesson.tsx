@@ -702,12 +702,6 @@ export function ReviewedLesson({
                         <Questions
                           items={page.questions}
                           purpose="comprehension"
-                          density={
-                            page.kind === 'dialogue' &&
-                            page.personalQuestions?.length
-                              ? 'compact'
-                              : 'regular'
-                          }
                         />
                       ) : undefined
                     }
@@ -715,7 +709,6 @@ export function ReviewedLesson({
                       page.kind === 'dialogue' &&
                       page.personalQuestions?.length ? (
                         <PromptExercise
-                          density="compact"
                           items={page.personalQuestions.map((item) => ({
                             id: item.id,
                             prompt: item.prompt,
