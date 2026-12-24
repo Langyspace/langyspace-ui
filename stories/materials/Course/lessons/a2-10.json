@@ -420,32 +420,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Tell me where you like to stay",
-      "instruction": "Think of a weekend trip with a friend. Share your preferences, then ask Teacher about theirs",
+      "kind": "activity",
+      "title": "Where do you like to stay on a trip? Why?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "questionPurpose": "conversation",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Would you rather stay near the centre or in a quiet street?",
-          "cue": "Choose a place and give a reason",
-          "hint": "I’d rather stay near the centre because I like walking everywhere."
-        },
-        {
-          "id": "1",
-          "prompt": "How far are you happy to walk to the centre?",
-          "cue": "Give a time that works for you",
-          "hint": "Ten minutes is fine for me, but half an hour is too far."
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What would you like to know about my ideal place?",
-          "cue": "Ask about the price, location or space",
-          "hint": "Would you pay more for a room near the centre?"
-        }
-      ]
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_room",
@@ -802,6 +781,20 @@
       ],
       "image": "a2-10-vocabulary161",
       "questionPurpose": "response"
+    },
+    "s_personal": {
+      "type": "fluency",
+      "title": "Where do you like to stay on a trip? Why?",
+      "questions": [],
+      "fluency": {
+        "prompt": "Where do you like to stay on a trip? Why?",
+        "rounds": [50, 40, 30],
+        "support": [
+          "For me, a hotel is … than an apartment",
+          "I don’t like places that are too …",
+          "It needs to be … enough"
+        ]
+      }
     }
   }
 }

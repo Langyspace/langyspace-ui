@@ -314,32 +314,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Talk about yourself",
-      "instruction": "Compare a usual morning with today. Ask me about my day too",
+      "kind": "activity",
+      "title": "What do you usually do in the evening? Is this week different?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What do you usually do in the morning?",
-          "cue": "Describe a habit and ask about your teacher’s routine",
-          "hint": "I usually … What do you usually do?"
-        },
-        {
-          "id": "1",
-          "prompt": "Is today a normal day for you?",
-          "cue": "Say what’s the same or different",
-          "hint": "Yes, I’m working as usual / I usually work, but today I’m studying"
-        },
-        {
-          "id": "routine.questions.3",
-          "prompt": "What are you doing right now?",
-          "cue": "Say what you’re doing and ask about me",
-          "hint": "I’m practising English. What are you doing after class?"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_cook",
@@ -528,10 +507,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Answer Anna’s question about today. Then ask her about someone at home",
+      "title": "Match the questions and answers",
+      "instruction": "Match each question with the best answer",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_meet",
@@ -719,44 +698,50 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Anna’s update",
-      "facts": [
+      "type": "match",
+      "title": "Match the questions and answers",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Question",
+        "answer": "Answer"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Anna now",
-          "value": "Making coffee · listening to music"
+          "id": "now",
+          "prompt": "What are you doing right now?",
+          "answer": "I’m cooking dinner"
         },
         {
-          "id": "1",
-          "label": "Her sister",
-          "value": "Watching TV"
+          "id": "night",
+          "prompt": "What do you usually do at night?",
+          "answer": "I usually read before bed"
         },
         {
-          "id": "2",
-          "label": "Her parents",
-          "value": "Cooking lunch"
+          "id": "cook",
+          "prompt": "Do you cook every day?",
+          "answer": "Not really. I usually order food"
+        },
+        {
+          "id": "movie",
+          "prompt": "Are you watching a film now?",
+          "answer": "Yes, I am. It’s really good"
+        },
+        {
+          "id": "music",
+          "prompt": "Do you listen to music at work?",
+          "answer": "Yes, I do. It helps me relax"
         }
-      ],
-      "questions": [
-        {
-          "id": "reply",
-          "prompt": "Anna asks, “What are you doing today?”",
-          "hint": "Right now I’m …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Is this a usual day for you?",
-          "hint": "Yes, I usually … / No, I usually …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What do you want to ask Anna about her family?",
-          "hint": "What are your parents cooking? / What’s your sister watching?"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Anna’s update"
+      ]
+    },
+    "s_personal": {
+      "type": "fluency",
+      "title": "What do you usually do in the evening? Is this week different?",
+      "questions": [],
+      "fluency": {
+        "prompt": "What do you usually do in the evening? Is this week different?",
+        "rounds": [50, 40, 30],
+        "support": ["I usually …", "This week I’m …", "But today I’m not …"]
+      }
     }
   },
   "notesStorageKey": "langy-notes:a2-01"

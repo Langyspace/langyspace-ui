@@ -502,10 +502,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Judge what was foreseeable",
-      "instruction": "Review the event log and guest report with Teacher. Separate what is known from what still needs checking",
+      "title": "Make the claim fair",
+      "instruction": "Match each blunt claim to a fairer version that only uses what was known at the time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_first",
@@ -593,10 +593,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Spin and judge the situation",
+      "instruction": "Spin, read the situation and say what could have been done. Separate what was known from what only became clear later",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_should",
@@ -728,77 +728,95 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "What the message record shows",
-      "questions": [
+      "type": "roulette",
+      "title": "Spin and judge the situation",
+      "questions": [],
+      "topics": [
         {
-          "id": "task",
-          "prompt": "When was the warning sent?",
-          "answer": "The warning was sent before the doors opened.",
-          "hint": "Compare the warning with the opening time."
+          "id": "work",
+          "label": "Work",
+          "questions": [
+            {
+              "id": "deadline",
+              "prompt": "A project missed its deadline after a supplier was late. Was the delay foreseeable?",
+              "hint": "Had we known … / At the time, we only knew …"
+            },
+            {
+              "id": "email",
+              "prompt": "An important email went to the wrong team. How would you describe what happened without blaming anyone?",
+              "hint": "It seems … / That still needs checking"
+            }
+          ]
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "Which two follow-up details are missing from the record?",
-          "answer": "No responder was named, and there is no recorded acknowledgement.",
-          "hint": "Look for who was responsible and whether receipt was confirmed."
+          "id": "events",
+          "label": "Events",
+          "questions": [
+            {
+              "id": "rain",
+              "prompt": "An outdoor event was cancelled because of rain that wasn’t in the forecast. Could it have been avoided?",
+              "hint": "With hindsight, … / Had the forecast …"
+            },
+            {
+              "id": "queue",
+              "prompt": "Guests waited 30 minutes to get in. What would you check before deciding who was responsible?",
+              "hint": "I’d want to know whether … before …"
+            }
+          ]
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "Why does the record not establish that someone ignored the warning?",
-          "answer": "It does not identify who read the message.",
-          "hint": "Find the missing evidence about receipt."
+          "id": "daily",
+          "label": "Daily life",
+          "questions": [
+            {
+              "id": "flight",
+              "prompt": "You missed a flight because the train was delayed. What could you have done differently?",
+              "hint": "Had I left earlier, I could have …"
+            },
+            {
+              "id": "friend",
+              "prompt": "A friend says you should have warned them about a problem. How would you respond fairly?",
+              "hint": "I didn’t know … at the time / I can see why …"
+            }
+          ]
         }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "What the message record shows",
-      "referenceParagraphs": [
-        "The message record shows that a warning was sent before the doors opened. However, no responder was named, and there is no recorded acknowledgement of the warning.",
-        "The record does not identify who read the message or whether enough time remained to complete the test. It therefore establishes that a warning was sent, but not that a particular person received and ignored it."
       ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Event log and guest report",
-      "facts": [
+      "type": "match",
+      "title": "Make the claim fair",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Blunt claim",
+        "answer": "Fairer version"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "Event log",
-          "value": "No sound test before admission · started twelve minutes late"
+          "id": "ignored",
+          "prompt": "They ignored the warning",
+          "answer": "We don’t yet know whether anyone saw the warning"
         },
         {
-          "id": "1",
-          "label": "Not established",
-          "value": "Who knew the test was incomplete, or when they knew"
+          "id": "obvious",
+          "prompt": "It was obviously going to fail",
+          "answer": "With hindsight, the risk seems clearer than it was at the time"
         },
         {
-          "id": "2",
-          "label": "Guest report",
-          "value": "Volunteers gave conflicting updates about the delay"
+          "id": "tested",
+          "prompt": "You should have tested it",
+          "answer": "Had we tested it earlier, we might have found the problem"
+        },
+        {
+          "id": "caused",
+          "prompt": "The sound team caused the delay",
+          "answer": "The delay seems linked to the sound test, but that needs checking"
+        },
+        {
+          "id": "told",
+          "prompt": "Nobody told us anything",
+          "answer": "I’m not sure the information reached us before the guests arrived"
         }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Can we say the team ignored a warning?",
-          "cue": "Separate the known delay from missing evidence",
-          "hint": "We know the test was incomplete, but not who knew or when"
-        },
-        {
-          "id": "1",
-          "prompt": "What would you check before changing the opening procedure?",
-          "cue": "Link prevention to evidence rather than assume a cause",
-          "hint": "I’d check the warning record and who could decide to delay admission"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "How would you explain a new checkpoint without blaming someone?",
-          "cue": "Recommend a process while preserving the uncertainty",
-          "hint": "A named decision-maker could help, though we haven’t established the cause"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Event log and guest report"
+      ]
     }
   }
 }

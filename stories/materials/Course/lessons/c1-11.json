@@ -467,10 +467,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Plan a welcome session together",
-      "instruction": "You plan an event for new colleagues. Teacher is your co-organiser. Agree on a plan that meets the client’s brief",
+      "title": "Match the vague phrase to a clear example",
+      "instruction": "Match each vague phrase with the concrete example that clarifies what the speaker means",
       "minutes": 4,
-      "eyebrow": "Roleplay"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_interpret",
@@ -558,10 +558,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_common",
@@ -693,77 +693,85 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "An acknowledgement and a realistic deadline",
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What does Kim suggest sending now?",
-          "answer": "She suggests sending an acknowledgement and a realistic time for the complete answer.",
-          "hint": "Find the two parts of Kim’s suggestion in paragraph one."
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "When is it acceptable to promise an answer by 4 pm tomorrow?",
-          "answer": "It is acceptable only if that deadline is achievable.",
-          "hint": "Look for the condition attached to the time."
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What should happen if the checks take longer than expected?",
-          "answer": "The person checking should send an update with a revised time.",
-          "hint": "Find the action that replaces silence."
-        }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "An acknowledgement and a realistic deadline",
-      "referenceParagraphs": [
-        "Kim suggests acknowledging the request now and giving a realistic time for the complete answer. The person checking the figures can say “by 4 pm tomorrow” only if that deadline is achievable.",
-        "If the checks take longer than expected, they should send an update with a revised time rather than remain silent. Acknowledgement confirms receipt; it does not mean that the figures have already been verified."
-      ]
-    },
-    "s_personal": {
-      "type": "facts",
-      "title": "Client brief · welcome session",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Help people connect",
-          "value": "New colleagues should get to know the team"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Explain the project",
-          "value": "Include a short overview · people have different levels of background knowledge"
+          "sentence": "What I mean is that we need a quick acknowledgement, not a full answer",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Avoid pressure",
-          "value": "Some people don’t want to speak in front of the whole room"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Let’s start by having everyone introduce themselves to the whole room",
-          "cue": "Explain the client’s aim and suggest a gentler start",
-          "hint": "The aim is to connect, not feel tested. Could we start in pairs?"
+          "sentence": "To put it in other way, the message can be fast without being complete",
+          "correctChoice": "wrong",
+          "correction": "To put it another way, the message can be fast without being complete",
+          "reason": "A expressão fixa é “To put it another way” (ou “In other words”)."
         },
         {
-          "id": "1",
-          "prompt": "How do we explain the project without turning it into a lecture?",
-          "cue": "Describe a concrete activity that serves both goals",
-          "hint": "Imagine a short project overview, then small-group questions"
+          "id": "3",
+          "sentence": "If I understand you correctly, you need the figures by four tomorrow?",
+          "correctChoice": "right"
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "What plan should I take back to the client?",
-          "cue": "Summarise your proposal and check it meets the brief",
-          "hint": "We could combine a short overview with small groups. Does that work?"
+          "id": "4",
+          "sentence": "What I want to say is that the deadline is flexible",
+          "correctChoice": "wrong",
+          "correction": "What I mean is that the deadline is flexible",
+          "reason": "“What I want to say” soa como tradução literal; o natural é “What I mean is”."
+        },
+        {
+          "id": "5",
+          "sentence": "When you say quick, do you want to say a reply today?",
+          "correctChoice": "wrong",
+          "correction": "When you say quick, do you mean a reply today?",
+          "reason": "Para checar o sentido de uma palavra, use “mean”, não “want to say” (calque de “querer dizer”)."
+        },
+        {
+          "id": "6",
+          "sentence": "In other words, are you meaning that we should wait until Monday?",
+          "correctChoice": "wrong",
+          "correction": "In other words, do you mean that we should wait until Monday?",
+          "reason": "“Mean” não costuma ser usado na forma contínua."
         }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Client brief · welcome session"
+      ]
+    },
+    "s_personal": {
+      "type": "match",
+      "title": "Match the vague phrase to a clear example",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Vague phrase",
+        "answer": "Concrete example"
+      },
+      "pairs": [
+        {
+          "id": "quick",
+          "prompt": "We need a quick reply",
+          "answer": "“Received. I’ll check the figures and reply by four tomorrow”"
+        },
+        {
+          "id": "ongoing",
+          "prompt": "Verification of availability is ongoing",
+          "answer": "“I’m checking with the venue and will confirm by Thursday”"
+        },
+        {
+          "id": "soon",
+          "prompt": "We’ll start soon",
+          "answer": "“The welcome session starts at ten on Monday in Room 2”"
+        },
+        {
+          "id": "informal",
+          "prompt": "Keep the session informal",
+          "answer": "“No slides: just a coffee and a short tour of the office”"
+        },
+        {
+          "id": "ready",
+          "prompt": "Make sure everyone is ready",
+          "answer": "“Please read the welcome pack before Monday”"
+        }
+      ]
     }
   }
 }

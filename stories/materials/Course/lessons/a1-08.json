@@ -242,35 +242,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Explain the room problem",
-      "instruction": "You’re a hotel guest. Imagine the light or the shower doesn’t work. I’m at reception",
+      "kind": "activity",
+      "title": "Spin and ask for help",
+      "instruction": "Spin the wheel and ask the hotel for help",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What’s the problem with your room?",
-          "cue": "Tell me what doesn’t work",
-          "hint": "The shower doesn’t work",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What’s your room number?",
-          "cue": "Choose a room number",
-          "hint": "I’m in room two oh four",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "When can I send someone to help?",
-          "cue": "Choose a time and check it with me",
-          "hint": "At six, please. Is that OK?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_grammar",
@@ -469,10 +445,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Confirm the new time. Use the message to update your response and agree on the next step",
+      "title": "What do you need in a hotel room? Why?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_video102",
@@ -599,44 +575,69 @@
       }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Reception’s offer",
-      "facts": [
+      "type": "fluency",
+      "title": "What do you need in a hotel room? Why?",
+      "questions": [],
+      "fluency": {
+        "prompt": "What do you need in a hotel room? Why?",
+        "rounds": [40, 30, 20],
+        "support": ["I need …", "Can I have …", "I can’t …"]
+      }
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and ask for help",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "label": "Visit",
-          "value": "7 pm"
+          "id": "room",
+          "label": "Your room",
+          "questions": [
+            {
+              "id": "room-1",
+              "prompt": "Your shower doesn’t work. What do you say?",
+              "hint": "Excuse me, the shower …"
+            },
+            {
+              "id": "room-2",
+              "prompt": "You need a towel. What do you say?",
+              "hint": "Can I have …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Towels",
-          "value": "Two · ready at reception"
+          "id": "reception",
+          "label": "Reception",
+          "questions": [
+            {
+              "id": "reception-1",
+              "prompt": "You can’t open your door. What do you say?",
+              "hint": "I can’t open …"
+            },
+            {
+              "id": "reception-2",
+              "prompt": "The light doesn’t work. What do you ask?",
+              "hint": "Can you check …"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "Choice",
-          "value": "Collect now or delivery at 7"
+          "id": "you",
+          "label": "Your hotel",
+          "questions": [
+            {
+              "id": "you-1",
+              "prompt": "What do you like in a hotel room?",
+              "hint": "I like …"
+            },
+            {
+              "id": "you-2",
+              "prompt": "What do you do in a hotel at night?",
+              "hint": "At night, I …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "confirm",
-          "prompt": "Is seven OK for you?",
-          "hint": "Seven is fine. / Can someone come at …?"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Can you get the towels now, or do you need them at seven?",
-          "hint": "I can get them now. / Can you bring them at seven, please?"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "Can you confirm your room number?",
-          "hint": "I’m in room … Thank you"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Reception’s offer"
+      ]
     }
   }
 }

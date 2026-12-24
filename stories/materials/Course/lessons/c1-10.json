@@ -467,10 +467,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Adapt the message to its reader",
-      "instruction": "Your teacher plays two recipients. Give each the same event update, then check what reply you need",
+      "title": "How do you change the way you write the same update for a client and for a friend?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_tone",
@@ -558,10 +558,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Match the tone to the reader",
+      "instruction": "Match each informal message with the version you could send to a client",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_formality",
@@ -693,104 +693,54 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Receipt or attendance?",
-      "questions": [
+      "type": "match",
+      "title": "Match the tone to the reader",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "To a friend",
+        "answer": "To a client"
+      },
+      "pairs": [
         {
-          "id": "task",
-          "prompt": "Which event details has the recipient already understood?",
-          "answer": "They have understood Monday 7 December, 10 am and room 2.",
-          "hint": "Find the information that does not need explaining again."
+          "id": "moved",
+          "prompt": "Quick update: it’s Monday now",
+          "answer": "I’m writing to let you know that the event has moved to Monday the seventh"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What distinction is the recipient unsure about?",
-          "answer": "They are unsure whether to acknowledge reading the message or confirm attendance.",
-          "hint": "Look for the two possible interpretations."
+          "id": "confirm",
+          "prompt": "Can you confirm by Friday at five?",
+          "answer": "Could you please confirm your attendance by Friday the fourth at five?"
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "Why would “I’ve read this” be insufficient?",
-          "answer": "It would not confirm whether the recipient will attend.",
-          "hint": "Compare a read receipt with the sender’s actual request."
+          "id": "same",
+          "prompt": "Same time and room",
+          "answer": "The time and room will remain the same"
+        },
+        {
+          "id": "thanks",
+          "prompt": "Thanks for getting back to me so fast",
+          "answer": "Thank you for your prompt reply"
+        },
+        {
+          "id": "questions",
+          "prompt": "Shout if anything’s unclear",
+          "answer": "Please let me know if you have any questions"
         }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "Receipt or attendance?",
-      "referenceParagraphs": [
-        "The recipient has understood the new date, Monday 7 December, and the unchanged time and place: 10 am in room 2. However, they are unsure whether the sender wants a read receipt or confirmation that they will attend.",
-        "The sender needs confirmation of attendance by 5 pm on Friday 4 December. A message saying only “I’ve read this” would not answer that request."
       ]
     },
     "s_personal": {
-      "type": "choices",
-      "title": "Situation reference",
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "I’m your client. Has the meeting moved?",
-          "cue": "Give the change, keep the meeting details clear and request a reply",
-          "hint": "Yes, it’s now Monday 7 December, still at ten in room 2. Could you confirm by Friday at five whether you can attend?"
-        },
-        {
-          "id": "1",
-          "prompt": "Now I’m your friend. What’s happening with the meeting?",
-          "cue": "Give the same change and deadline in a more familiar voice",
-          "hint": "Quick update: Monday the 7th now, same time and room. Can you tell me by five on Friday if you can come?"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "I’ll let you know I’ve seen the message. Is that enough?",
-          "cue": "Clarify the reply you need in the voice you just used",
-          "hint": "Thanks! I need to know if you can make it. Can you tell me by Friday at five?"
-        }
-      ],
-      "options": [
-        {
-          "id": "client",
-          "title": "Client",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Change",
-              "value": "Friday 4 → Monday 7 December"
-            },
-            {
-              "id": "1",
-              "label": "Unchanged",
-              "value": "10 am · room 2"
-            },
-            {
-              "id": "2",
-              "label": "Action",
-              "value": "Confirm attendance by Friday 4 · 5 pm"
-            }
-          ]
-        },
-        {
-          "id": "friend",
-          "title": "Friend",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Change",
-              "value": "Friday 4 → Monday 7 December"
-            },
-            {
-              "id": "1",
-              "label": "Unchanged",
-              "value": "10 am · room 2"
-            },
-            {
-              "id": "2",
-              "label": "Action",
-              "value": "Confirm attendance by Friday 4 · 5 pm"
-            }
-          ]
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "The same event update · two recipients"
+      "type": "fluency",
+      "title": "How do you change the way you write the same update for a client and for a friend?",
+      "questions": [],
+      "fluency": {
+        "prompt": "How do you change the way you write the same update for a client and for a friend?",
+        "rounds": [90, 60, 45],
+        "support": [
+          "For a client, I’d open with … whereas for a friend …",
+          "The facts that must stay the same are …",
+          "To make the call to action clear, I’d …"
+        ]
+      }
     }
   }
 }

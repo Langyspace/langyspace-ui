@@ -502,10 +502,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Explain your trade-off",
-      "instruction": "You and your teacher are considering two courses. Compare the trade-offs and decide what to check before enrolling",
+      "title": "Weigh the trade-off",
+      "instruction": "Spin, choose a side and explain what could change your mind",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_remote",
@@ -593,10 +593,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "When you make a decision, how do you weigh a short-term cost against a long-term benefit?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_childcare",
@@ -728,78 +728,71 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Course A’s timetable changes",
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "Why can the learner no longer attend Course A’s classes?",
-          "answer": "The classes have moved to Tuesday, when the learner has a fixed commitment.",
-          "hint": "Compare the new class day with the learner’s commitment."
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Would watching Course A’s recording include the feedback?",
-          "answer": "No. Its feedback is live-only and is not supplied with the recording.",
-          "hint": "Find the explicit limit on the recording."
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What still needs checking about Course B?",
-          "answer": "The learner still needs to check whether its project feedback will meet their needs.",
-          "hint": "Distinguish a suitable time from suitable feedback."
-        }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "Course A’s timetable changes",
-      "referenceParagraphs": [
-        "Course A has moved its classes to Tuesday from 7 to 9 pm, when the learner has a fixed commitment. Its feedback is live-only and is not supplied with the recording.",
-        "Course B’s Friday check-in still fits the learner’s schedule. The learner has not yet confirmed whether its project feedback will meet their needs, so attendance is settled but the relevance of the feedback is not."
-      ]
+      "type": "fluency",
+      "title": "When you make a decision, how do you weigh a short-term cost against a long-term benefit?",
+      "questions": [],
+      "fluency": {
+        "prompt": "When you make a decision, how do you weigh a short-term cost against a long-term benefit?",
+        "rounds": [90, 60, 45],
+        "support": [
+          "The more I think about it, the more …",
+          "The deal-breaker for me would be …",
+          "What would make me reconsider is …"
+        ]
+      }
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Both course offers",
-      "questions": [
+      "type": "roulette",
+      "title": "Weigh the trade-off",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "prompt": "Which trade-off matters most to you?",
-          "cue": "Pick a course. Explain which cost, timetable or task makes the difference for you",
-          "hint": "I’d choose A. It costs $140 less, and I’d rather practise in class. Which feature matters most to you?",
-          "answer": "One possible response"
+          "id": "work",
+          "label": "Work",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "Would you accept a longer commute for a role with more interesting projects?",
+              "hint": "The longer the commute, the less … / The more interesting the work …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "Your team can launch a tool now with basic features or wait two months for a better version. What would you recommend?",
+              "hint": "The sooner we launch, the … / What would make me reconsider is …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "prompt": "What would make you reconsider?",
-          "cue": "Ask about a detail that could change your choice",
-          "hint": "If I miss a Wednesday, can I make up the practical work? That could change my choice",
-          "answer": "One possible response"
+          "id": "study",
+          "label": "Study",
+          "questions": [
+            {
+              "id": "study-1",
+              "prompt": "Would you choose a cheaper course with a fixed timetable or a more flexible one that costs more?",
+              "hint": "The more flexible the timetable, the … / The deal-breaker would be …"
+            },
+            {
+              "id": "study-2",
+              "prompt": "Is it better to study a little every day or for longer at the weekend?",
+              "hint": "The more regularly I practise, the … / The trade-off is …"
+            }
+          ]
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "Do we need the same course, or do our priorities point to different ones?",
-          "cue": "Use one priority your teacher mentioned; explain where you agree or differ",
-          "hint": "If independent study suits you, B might be worth the extra cost. I’d still choose A for the class time",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Both course offers",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Cost and duration",
-          "value": "A: $180 · eight weeks / B: $320 · twelve weeks"
-        },
-        {
-          "id": "1",
-          "label": "Schedule",
-          "value": "A: Wednesday 7–9 pm / B: independent work · Friday 6 pm check-in"
-        },
-        {
-          "id": "2",
-          "label": "Practice and feedback",
-          "value": "A: practical tasks in class / B: project at weekly check-in"
+          "id": "home",
+          "label": "Home",
+          "questions": [
+            {
+              "id": "home-1",
+              "prompt": "Would you rather live in a smaller flat close to the centre or a bigger one further away?",
+              "hint": "The closer I live to the centre, the … / My priority is …"
+            },
+            {
+              "id": "home-2",
+              "prompt": "Should you repair an old appliance or replace it with a more efficient one?",
+              "hint": "The older it gets, the … / In the long term …"
+            }
+          ]
         }
       ]
     }

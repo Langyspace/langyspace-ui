@@ -388,10 +388,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Check the house rules",
-      "instruction": "You live in this building. Teacher is a new neighbour. Explain the grill, pool and bike rules",
+      "title": "Match the questions and the rules",
+      "instruction": "Match each question with the right house rule",
       "minutes": 3,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_quiet",
@@ -710,45 +710,38 @@
       }
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Rules for your building",
-      "questions": [
+      "type": "match",
+      "title": "Match the questions and the rules",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Question",
+        "answer": "Rule"
+      },
+      "pairs": [
         {
-          "id": "0",
+          "id": "grill",
           "prompt": "Do I have to book the grill?",
-          "cue": "Explain where to book it",
-          "hint": "Yes, you have to book it at reception. It’s free"
+          "answer": "Yes, you have to book it at reception"
         },
         {
-          "id": "1",
-          "prompt": "Can I use the pool after eight?",
-          "cue": "Explain the closing rule",
-          "hint": "No, you mustn’t use it after eight"
+          "id": "chairs",
+          "prompt": "Do I have to bring my own chairs?",
+          "answer": "No, you don’t have to. There are six by the grill"
         },
         {
-          "id": "personal.follow-up94",
+          "id": "pool",
+          "prompt": "Can we use the pool after eight?",
+          "answer": "No, you mustn’t use it after eight"
+        },
+        {
+          "id": "bike",
           "prompt": "Can I take my bike in the lift?",
-          "cue": "Explain where to leave the bike",
-          "hint": "No, you can’t. You have to leave it in the garage"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Rules for your building",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Grill",
-          "value": "Book at reception · free · six chairs provided"
+          "answer": "Sorry, you can’t. Leave it in the garage"
         },
         {
-          "id": "1",
-          "label": "Pool",
-          "value": "10 am–8 pm · no entry after 8 pm"
-        },
-        {
-          "id": "2",
-          "label": "Bikes",
-          "value": "Keep them in the garage · no bikes in the lift"
+          "id": "trash",
+          "prompt": "Where do I have to put the trash?",
+          "answer": "You have to put it in the bins by the building door"
         }
       ]
     }

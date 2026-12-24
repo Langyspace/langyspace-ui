@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Explain an unnecessary cost",
-      "instruction": "You are the hotel guest. Teacher is at reception. Explain the extra breakfast charge and ask what happens next",
+      "title": "Tell me about a time you paid or did something that turned out to be unnecessary",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_duplicate",
@@ -599,10 +599,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Request the correction accurately. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_inclusive",
@@ -744,87 +744,63 @@
       "referenceLabel": "Booking versus receipt"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "What can be requested now?",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Breakfast charge",
-          "value": "$20 · give receipt reference"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Processing",
-          "value": "May take three business days"
+          "sentence": "We needn’t have paid for breakfast again: it was already included",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Deposit",
-          "value": "$50 · inspection still pending"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What would you request now?",
-          "hint": "Could you return … using …?"
+          "sentence": "Did you need to pay a deposit when you checked in?",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What processing detail would you confirm?",
-          "hint": "Could you confirm how long …?"
+          "id": "3",
+          "sentence": "We didn’t need to paid in advance, so we waited",
+          "correctChoice": "wrong",
+          "correction": "We didn’t need to pay in advance, so we waited",
+          "reason": "Depois de didn’t need to, use o verbo na forma base."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "How would you distinguish the pending deposit?",
-          "hint": "The … can be requested now; the … still depends on …"
+          "id": "4",
+          "sentence": "We needn’t have pay the cancellation fee",
+          "correctChoice": "wrong",
+          "correction": "We needn’t have paid the cancellation fee",
+          "reason": "Needn’t have pede o particípio passado."
+        },
+        {
+          "id": "5",
+          "sentence": "We didn’t need to book the tickets, but we did it anyway, so we wasted time",
+          "correctChoice": "wrong",
+          "correction": "We needn’t have booked the tickets, so we wasted time",
+          "reason": "Se a ação aconteceu sem necessidade, use needn’t have + particípio."
+        },
+        {
+          "id": "6",
+          "sentence": "You don’t needed to pay extra for the included service",
+          "correctChoice": "wrong",
+          "correction": "You didn’t need to pay extra for the included service",
+          "reason": "O auxiliar no passado é didn’t; o need fica na forma base."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "What can be requested now?"
+      ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Included in $100 room",
-          "value": "Breakfast"
-        },
-        {
-          "id": "1",
-          "label": "Charged again",
-          "value": "Breakfast · $20"
-        },
-        {
-          "id": "2",
-          "label": "Separate condition",
-          "value": "Deposit · $50 · room check at departure"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "The receipt shows $20 for breakfast. What seems wrong?",
-          "cue": "Compare the charge with your booking",
-          "hint": "We needn’t have paid for breakfast. It was included in the room"
-        },
-        {
-          "id": "1",
-          "prompt": "What would you like me to do about that charge?",
-          "cue": "Ask for the extra breakfast payment to be checked",
-          "hint": "Could you check the extra charge and arrange a refund?"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "The $50 deposit is assessed after the room check. Is that the same issue?",
-          "cue": "Distinguish the deposit from the extra breakfast charge",
-          "hint": "No. The deposit has a separate condition: the room check at checkout"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your booking and receipt"
+      "type": "fluency",
+      "title": "Tell me about a time you paid or did something that turned out to be unnecessary",
+      "questions": [],
+      "fluency": {
+        "prompt": "Tell me about a time you paid or did something that turned out to be unnecessary",
+        "rounds": [75, 55, 40],
+        "support": [
+          "We needn’t have … because …",
+          "Luckily, we didn’t need to …",
+          "Next time, I’ll check whether I need to …"
+        ]
+      }
     }
   }
 }

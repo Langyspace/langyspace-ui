@@ -422,10 +422,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Pass on a message",
-      "instruction": "Pass the repair worker’s message to Teacher, your housemate. Check the appointment and spare-key request",
+      "title": "Spin and pass it on",
+      "instruction": "Spin the wheel and pass on the message clearly",
       "minutes": 3,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_early",
@@ -513,10 +513,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Relay the updated message. Pass on the updated message and replace the earlier booking",
+      "title": "Report the message",
+      "instruction": "Match each message to the way you would report it",
       "minutes": 2,
-      "eyebrow": "Your turn"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_price",
@@ -658,86 +658,95 @@
       "referenceLabel": "Original message"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Updated booking",
-      "facts": [
+      "type": "match",
+      "title": "Report the message",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Direct message",
+        "answer": "Reported message"
+      },
+      "pairs": [
         {
-          "id": "0",
-          "label": "New visit",
-          "value": "Friday · 11 am"
+          "id": "come-thurs",
+          "prompt": "“I’ll come on Thursday at ten”",
+          "answer": "He said he’d come on Thursday at ten"
         },
         {
-          "id": "1",
-          "label": "Still needed",
-          "value": "Spare key at reception"
+          "id": "leave-key",
+          "prompt": "“Please leave a spare key at reception”",
+          "answer": "He asked us to leave a spare key at reception"
         },
         {
-          "id": "2",
-          "label": "Duration",
-          "value": "May be longer if tap needs replacing"
+          "id": "tap",
+          "prompt": "“I need to see the tap first”",
+          "answer": "He told me he needed to see the tap first"
+        },
+        {
+          "id": "dont-move",
+          "prompt": "“Don’t move anything in the kitchen”",
+          "answer": "He asked us not to move anything in the kitchen"
+        },
+        {
+          "id": "busy",
+          "prompt": "“I’m busy on Friday”",
+          "answer": "She said she was busy on Friday"
         }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What new date and time will you pass on?",
-          "hint": "He said he couldn’t … and would … instead"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Which instruction should the manager keep?",
-          "hint": "He still asked us to …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "How will you check that the new booking is understood?",
-          "hint": "Could you repeat …? We should remove …"
-        }
-      ],
-      "questionPurpose": "response"
+      ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
+      "type": "roulette",
+      "title": "Spin and pass it on",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "label": "Appointment",
-          "value": "Thursday · 10 am"
+          "id": "home",
+          "label": "Home",
+          "questions": [
+            {
+              "id": "home-1",
+              "prompt": "A neighbour told you about a repair in the building. What did they say?",
+              "hint": "My neighbour told me that …"
+            },
+            {
+              "id": "home-2",
+              "prompt": "The building manager asked you to do something. What was it?",
+              "hint": "The manager asked us to …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Request",
-          "value": "Spare key at reception"
+          "id": "work",
+          "label": "Work",
+          "questions": [
+            {
+              "id": "work-1",
+              "prompt": "Your manager gave you a message for a colleague. How would you pass it on?",
+              "hint": "She said that the meeting would …"
+            },
+            {
+              "id": "work-2",
+              "prompt": "A client called while your colleague was out. What did the client want?",
+              "hint": "He asked if you could …"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "Estimate",
-          "value": "About an hour · depends on the tap"
+          "id": "friends",
+          "label": "Friends",
+          "questions": [
+            {
+              "id": "friends-1",
+              "prompt": "A friend changed your weekend plans. What did they tell you?",
+              "hint": "She told me she couldn’t …"
+            },
+            {
+              "id": "friends-2",
+              "prompt": "Think of a time someone misunderstood your message. What did you really say?",
+              "hint": "Actually, I said that I …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "What did the repair worker ask us to do?",
-          "cue": "Pass on the spare-key request",
-          "hint": "He asked us to leave a spare key at reception"
-        },
-        {
-          "id": "1",
-          "prompt": "Did he say Thursday or Friday?",
-          "cue": "Confirm the day and time",
-          "hint": "He said Thursday at ten, not Friday"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "So the repair will definitely take an hour?",
-          "cue": "Correct the estimate without promising a result",
-          "hint": "He said about an hour, but he needs to see the tap first"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "The repair worker’s message"
+      ]
     }
   }
 }

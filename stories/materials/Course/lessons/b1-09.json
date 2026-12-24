@@ -422,10 +422,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Report the missing bike",
-      "instruction": "Your bike is missing. Teacher works at the help desk. Use the photo and report details to describe it",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_serial",
@@ -714,43 +714,49 @@
       "questionPurpose": "response"
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Owner’s reference photo",
-      "facts": [
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Last seen",
-          "value": "Station rack · 6 pm"
+          "sentence": "My bike was stolen from the rack near the station",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Identification",
-          "value": "Compare serial number before confirming"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Where and when did you last see your bike?",
-          "cue": "Use the last-seen detail on the report",
-          "hint": "It was last seen at the station rack at six"
+          "sentence": "Has a similar bike been found yet?",
+          "correctChoice": "right"
         },
         {
-          "id": "1",
-          "prompt": "What does it look like?",
-          "cue": "Use the photo to describe identifying features",
-          "hint": "It has a blue frame, a black basket and a yellow sticker"
+          "id": "3",
+          "sentence": "My bike was stole last night",
+          "correctChoice": "wrong",
+          "correction": "My bike was stolen last night",
+          "reason": "Na voz passiva, use o particípio: stolen."
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "If we find a similar bike, how can we be sure it’s yours?",
-          "cue": "Explain the final identification check",
-          "hint": "The serial number needs to be checked before it’s confirmed"
+          "id": "4",
+          "sentence": "The serial number didn’t been checked",
+          "correctChoice": "wrong",
+          "correction": "The serial number hasn’t been checked",
+          "reason": "Na passiva do present perfect, use hasn’t been + particípio."
+        },
+        {
+          "id": "5",
+          "sentence": "A blue bike found near the park",
+          "correctChoice": "wrong",
+          "correction": "A blue bike was found near the park",
+          "reason": "Na voz passiva, não esqueça o verbo be: was found."
+        },
+        {
+          "id": "6",
+          "sentence": "My bike has been stolen yesterday",
+          "correctChoice": "wrong",
+          "correction": "My bike was stolen yesterday",
+          "reason": "Com yesterday, use o passado simples: was stolen."
         }
-      ],
-      "questionPurpose": "conversation",
-      "image": "b1-09-bicycle123",
-      "referenceLabel": "Owner’s reference photo"
+      ]
     }
   }
 }

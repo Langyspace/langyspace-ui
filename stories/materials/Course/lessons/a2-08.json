@@ -381,32 +381,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Talk about yourself",
-      "instruction": "Choose an activity you’ve tried or would like to try, on a trip or near home",
+      "kind": "activity",
+      "title": "Match the questions and answers",
+      "instruction": "Match each question with the answer that fits",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Have you ever visited a castle?",
-          "cue": "Say yes or no. Then ask me",
-          "hint": "Yes, I have. / No, I haven’t. Have you?"
-        },
-        {
-          "id": "1",
-          "prompt": "When did you go, or would you like to go one day?",
-          "cue": "Give a past detail or say what you’d like to do",
-          "hint": "I went last year. / I’d like to go one day."
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What place or activity would you like to ask me about?",
-          "cue": "Ask if I’ve tried an activity you chose",
-          "hint": "Have you ever taken a tram?"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_choice_never",
@@ -494,10 +473,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Answer Kim’s question about the aquarium. Tell her about a visit or suggest one thing to check before she books",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_details",
@@ -687,44 +666,85 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "What Kim wants to know",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Already tried",
-          "value": "Pastel de nata · enjoyed it"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Not done yet",
-          "value": "Aquarium · considering tomorrow"
+          "sentence": "Have you ever been to Lisbon?",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Kim’s question",
-          "value": "Have you ever been?"
-        }
-      ],
-      "questions": [
-        {
-          "id": "recommend",
-          "prompt": "Have you ever been to the aquarium?",
-          "hint": "I’ve been … / I haven’t been"
+          "sentence": "Have you ever visit a castle?",
+          "correctChoice": "wrong",
+          "correction": "Have you ever visited a castle?",
+          "reason": "Depois de have, use o particípio: visited."
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "What was it like, or what would you like to know?",
-          "hint": "I thought … / I’m not sure, but …"
+          "id": "3",
+          "sentence": "Yes, I went there in last year",
+          "correctChoice": "wrong",
+          "correction": "Yes, I went there last year",
+          "reason": "Antes de last year, não use in."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What could Kim check before booking?",
-          "hint": "She could check … / Have you checked …?"
+          "id": "4",
+          "sentence": "I have been to Lisbon last year",
+          "correctChoice": "wrong",
+          "correction": "I went to Lisbon last year",
+          "reason": "Com um tempo terminado, como last year, use o passado simples."
+        },
+        {
+          "id": "5",
+          "sentence": "No, I haven’t. I’d like to go next time",
+          "correctChoice": "right"
+        },
+        {
+          "id": "6",
+          "sentence": "Have you ever went to the aquarium?",
+          "correctChoice": "wrong",
+          "correction": "Have you ever been to the aquarium?",
+          "reason": "Depois de have, use been, não went."
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "What Kim wants to know"
+      ]
+    },
+    "s_personal": {
+      "type": "match",
+      "title": "Match the questions and answers",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Question",
+        "answer": "Answer"
+      },
+      "pairs": [
+        {
+          "id": "lisbon",
+          "prompt": "Have you ever been to Lisbon?",
+          "answer": "Yes, I have. I went last year"
+        },
+        {
+          "id": "when",
+          "prompt": "When did you go to the castle?",
+          "answer": "Last summer, with a friend"
+        },
+        {
+          "id": "enjoy",
+          "prompt": "Which did you enjoy more, the castle or the tram?",
+          "answer": "The castle. The view was beautiful"
+        },
+        {
+          "id": "aquarium",
+          "prompt": "Have you ever visited the aquarium?",
+          "answer": "No, I haven’t, but I love watching fish"
+        },
+        {
+          "id": "food",
+          "prompt": "Have you ever tried a pastel de nata?",
+          "answer": "Yes! It was sweet and delicious"
+        }
+      ]
     }
   }
 }

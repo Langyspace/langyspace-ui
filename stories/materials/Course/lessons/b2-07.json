@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Clarify what was agreed",
-      "instruction": "Use the group messages to tell Teacher what is only suggested and what still needs confirmation",
+      "title": "Who said what?",
+      "instruction": "Spin the wheel and report what people said without making it stronger than it was",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_admit",
@@ -599,10 +599,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Send a faithful summary. Use the update to correct the group’s understanding without adding new facts",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_suggest",
@@ -743,86 +743,104 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Updated group information",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Flexible suggestion",
-          "value": "Saturday · another evening possible"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Conditional commitment",
-          "value": "Book after availability check"
+          "sentence": "She insisted on reading the cancellation conditions first",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Still unresolved",
-          "value": "Cancellation conditions and deposit"
-        }
-      ],
-      "questions": [
-        {
-          "id": "task",
-          "prompt": "What inaccurate claim would you correct first?",
-          "hint": "It isn’t accurate to say …"
+          "sentence": "The host promised to book the table after checking availability",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "How would you preserve the speaker’s flexibility?",
-          "hint": "They suggested … rather than insisting …"
+          "id": "3",
+          "sentence": "He suggested to have dinner on Saturday",
+          "correctChoice": "wrong",
+          "correction": "He suggested having dinner on Saturday",
+          "reason": "Suggest é seguido de -ing, não de to + verbo."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What still needs agreement before booking and payment?",
-          "hint": "We still need to confirm … and …"
+          "id": "4",
+          "sentence": "One guest refused paying before seeing the conditions",
+          "correctChoice": "wrong",
+          "correction": "One guest refused to pay before seeing the conditions",
+          "reason": "Refuse pede to + verbo na forma base."
+        },
+        {
+          "id": "5",
+          "sentence": "She insisted to pay for everyone",
+          "correctChoice": "wrong",
+          "correction": "She insisted on paying for everyone",
+          "reason": "Insist usa a preposição on + -ing."
+        },
+        {
+          "id": "6",
+          "sentence": "He denied to change the date",
+          "correctChoice": "wrong",
+          "correction": "He denied changing the date",
+          "reason": "Deny é seguido de -ing."
         }
-      ],
-      "questionPurpose": "response"
+      ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
+      "type": "roulette",
+      "title": "Who said what?",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "label": "Guest",
-          "value": "“How about Saturday? Another evening could work too”"
+          "id": "dinner",
+          "label": "Group dinner",
+          "questions": [
+            {
+              "id": "dinner-1",
+              "prompt": "A friend mentioned a restaurant but didn’t book it. How would you report this to the group?",
+              "hint": "She suggested …, but she didn’t promise …"
+            },
+            {
+              "id": "dinner-2",
+              "prompt": "Someone said they would pay for everyone, but others disagreed. What happened?",
+              "hint": "He insisted on …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Host",
-          "value": "“I’ll book after everyone confirms”"
+          "id": "meeting",
+          "label": "Meeting",
+          "questions": [
+            {
+              "id": "meeting-1",
+              "prompt": "A colleague said they’d look into the problem. How would you report it to your manager?",
+              "hint": "She promised to …"
+            },
+            {
+              "id": "meeting-2",
+              "prompt": "Someone refused to approve a plan until they saw the numbers. How would you describe it?",
+              "hint": "He refused to … until …"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "Another guest",
-          "value": "“I won’t pay until I’ve read the conditions”"
+          "id": "mistake",
+          "label": "Mistake",
+          "questions": [
+            {
+              "id": "mistake-1",
+              "prompt": "A teammate accepted that the first summary had an error. How would you report it?",
+              "hint": "She admitted that …"
+            },
+            {
+              "id": "mistake-2",
+              "prompt": "Someone said they hadn’t sent the wrong email. How would you report it?",
+              "hint": "He denied …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Is Saturday booked, or only suggested?",
-          "cue": "Separate the suggestion from a confirmed booking",
-          "hint": "Saturday was suggested, but the host will book only after everyone confirms"
-        },
-        {
-          "id": "1",
-          "prompt": "Has the other guest agreed to pay before reading the conditions?",
-          "cue": "Preserve the guest’s condition",
-          "hint": "No. They said they wouldn’t pay until they’d read the conditions"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What should we confirm with the group before booking?",
-          "cue": "Ask for a clear day and payment agreement",
-          "hint": "Can everyone confirm the day and accept the conditions before we book?"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Messages about the group booking"
+      ]
     }
   }
 }

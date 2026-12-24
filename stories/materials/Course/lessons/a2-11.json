@@ -387,35 +387,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Say what you’ll do if plans change",
-      "instruction": "Imagine you’re meeting a friend after class. Take turns giving each other a problem and a backup plan",
+      "kind": "activity",
+      "title": "Spin and make a backup plan",
+      "instruction": "Spin the wheel and say what you’ll do",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "What will you do if you finish class late?",
-          "cue": "Tell your friend how you’ll let them know",
-          "hint": "If I finish late, I’ll send you a message.",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What if your phone stops working?",
-          "cue": "Agree on a place where you can find each other",
-          "hint": "If my phone stops working, I’ll wait at …",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What do you want to ask your friend?",
-          "cue": "Ask about a different problem",
-          "hint": "What will you do if the café is closed?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_closed",
@@ -767,6 +743,61 @@
         }
       ],
       "questionPurpose": "response"
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and make a backup plan",
+      "questions": [],
+      "topics": [
+        {
+          "id": "weather",
+          "label": "Weather",
+          "questions": [
+            {
+              "id": "weather-1",
+              "prompt": "What will you do if it rains this weekend?",
+              "hint": "If it rains, I’ll …"
+            },
+            {
+              "id": "weather-2",
+              "prompt": "What will you do if it’s very hot tomorrow?",
+              "hint": "If it’s very hot, I’ll …"
+            }
+          ]
+        },
+        {
+          "id": "travel",
+          "label": "Travel",
+          "questions": [
+            {
+              "id": "travel-1",
+              "prompt": "What will you do if you miss your bus?",
+              "hint": "If I miss the bus, I’ll …"
+            },
+            {
+              "id": "travel-2",
+              "prompt": "What will you do if the museum is closed?",
+              "hint": "If it’s closed, we’ll …"
+            }
+          ]
+        },
+        {
+          "id": "day-out",
+          "label": "Day out",
+          "questions": [
+            {
+              "id": "day-out-1",
+              "prompt": "Your friend can’t come on Sunday. What will you do?",
+              "hint": "If my friend can’t come, I’ll …"
+            },
+            {
+              "id": "day-out-2",
+              "prompt": "What will you bring if you go on a hike?",
+              "hint": "If I go on a hike, I’ll bring …"
+            }
+          ]
+        }
+      ]
     }
   }
 }

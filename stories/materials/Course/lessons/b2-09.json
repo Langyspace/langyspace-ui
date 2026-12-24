@@ -508,10 +508,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Reconstruct your last steps",
-      "instruction": "You have left home. Teacher can check the flat. Explain what you remember and what you need them to check",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_send",
@@ -898,50 +898,49 @@
       }
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Remembered",
-          "value": "Stove off · iron put away"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "Uncertain",
-          "value": "Door lock · window"
+          "sentence": "I remember turning off the stove before I left",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Authorised request",
-          "value": "Check; close window if open"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "What do you remember doing before leaving?",
-          "cue": "Separate a memory from something you are unsure about",
-          "hint": "I remember …, but I don’t remember …",
-          "answer": "One possible response"
+          "sentence": "Did you remember to unplug the iron?",
+          "correctChoice": "right"
         },
         {
-          "id": "1",
-          "prompt": "What do you need the other person to check?",
-          "cue": "Give a clear request and explain what to do if needed",
-          "hint": "Could you check whether …? If …, please …",
-          "answer": "One possible response"
+          "id": "3",
+          "sentence": "I don’t remember to lock the door this morning",
+          "correctChoice": "wrong",
+          "correction": "I don’t remember locking the door this morning",
+          "reason": "Para a memória de uma ação passada, use remember + -ing."
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "What do you need to remember before you leave next time?",
-          "cue": "Set one future check and ask me to help you remember",
-          "hint": "I need to remember to … Can you remind me to …?",
-          "answer": "One possible response"
+          "id": "4",
+          "sentence": "Remember locking the door when you leave",
+          "correctChoice": "wrong",
+          "correction": "Remember to lock the door when you leave",
+          "reason": "Para uma tarefa que ainda precisa ser feita, use remember to + verbo."
+        },
+        {
+          "id": "5",
+          "sentence": "I forgot closing the window, so it was open all day",
+          "correctChoice": "wrong",
+          "correction": "I forgot to close the window, so it was open all day",
+          "reason": "Para uma tarefa que não foi feita, use forget to + verbo."
+        },
+        {
+          "id": "6",
+          "sentence": "I remember to water the plants yesterday, I can picture it",
+          "correctChoice": "wrong",
+          "correction": "I remember watering the plants yesterday, I can picture it",
+          "reason": "Quando você lembra da cena, use remember + -ing."
         }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your last steps before leaving"
+      ]
     }
   }
 }

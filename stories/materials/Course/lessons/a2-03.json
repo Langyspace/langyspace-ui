@@ -375,35 +375,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Talk about yesterday morning",
-      "instruction": "Imagine a friend came to see you yesterday. Take turns telling the story",
+      "kind": "activity",
+      "title": "Spin and tell the story",
+      "instruction": "Spin the wheel and say what was happening",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Where were you yesterday morning?",
-          "cue": "Choose a place where a friend can visit you",
-          "hint": "I was at home. / I was at a café.",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "What were you doing when your friend arrived?",
-          "cue": "Put the activity and your friend’s arrival together",
-          "hint": "I was having breakfast when my friend arrived.",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What did you do together?",
-          "cue": "Finish your story. Then ask your teacher about theirs",
-          "hint": "We had coffee. What did you do?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_spill",
@@ -491,10 +467,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Kim asks, “Shall we get a table?” Answer her and decide what to tell Leo",
+      "title": "Tell me about a time you were late. What happened?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_fix",
@@ -646,44 +622,69 @@
       }
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Leo’s message",
-      "facts": [
+      "type": "fluency",
+      "title": "Tell me about a time you were late. What happened?",
+      "questions": [],
+      "fluency": {
+        "prompt": "Tell me about a time you were late. What happened?",
+        "rounds": [50, 40, 30],
+        "support": ["I was … when …", "While I was …, …", "In the end, I …"]
+      }
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and tell the story",
+      "questions": [],
+      "topics": [
         {
-          "id": "0",
-          "label": "Problem",
-          "value": "Traffic near the station"
+          "id": "morning",
+          "label": "Morning",
+          "questions": [
+            {
+              "id": "morning-1",
+              "prompt": "What were you doing at eight o’clock yesterday morning?",
+              "hint": "At eight, I was …"
+            },
+            {
+              "id": "morning-2",
+              "prompt": "What happened while you were having breakfast?",
+              "hint": "While I was having breakfast, …"
+            }
+          ]
         },
         {
-          "id": "1",
-          "label": "Arrival",
-          "value": "About 1:30 pm"
+          "id": "way",
+          "label": "On the way",
+          "questions": [
+            {
+              "id": "way-1",
+              "prompt": "Did you get stuck in traffic last week? What happened?",
+              "hint": "I was driving to … when …"
+            },
+            {
+              "id": "way-2",
+              "prompt": "What were you doing when your phone last rang?",
+              "hint": "I was … when it rang"
+            }
+          ]
         },
         {
-          "id": "2",
-          "label": "Suggestion",
-          "value": "Order your food now"
+          "id": "bad-luck",
+          "label": "Bad luck",
+          "questions": [
+            {
+              "id": "bad-luck-1",
+              "prompt": "Tell me about a time it started raining while you were outside",
+              "hint": "I was walking … when it started raining"
+            },
+            {
+              "id": "bad-luck-2",
+              "prompt": "The last time you missed a bus, what happened?",
+              "hint": "I was … when the bus …"
+            }
+          ]
         }
-      ],
-      "questions": [
-        {
-          "id": "leo",
-          "prompt": "Shall we get a table?",
-          "hint": "Yes, let’s … / Let’s wait …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "Shall we order food now?",
-          "hint": "Yes, let’s order … / Let’s wait for …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What can we text Leo?",
-          "hint": "Don’t worry. See you at …"
-        }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Leo’s message"
+      ]
     }
   }
 }

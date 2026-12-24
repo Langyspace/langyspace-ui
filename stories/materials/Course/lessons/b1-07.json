@@ -422,10 +422,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Look back at the journey",
-      "instruction": "You and your teacher are booking another trip. Use the missed connection to choose a better plan",
+      "title": "Spin and look back",
+      "instruction": "Spin the wheel and talk about a past decision",
       "minutes": 3,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · Roulette"
     },
     {
       "id": "s_choice_check",
@@ -513,10 +513,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Recommend a next step, with a condition. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 2,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_choice_next",
@@ -658,116 +658,104 @@
       "referenceLabel": "What went wrong"
     },
     "s_reply": {
-      "type": "choices",
-      "title": "Must arrive by 9 am tomorrow",
-      "options": [
-        {
-          "id": "evening",
-          "title": "This evening",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Arrival",
-              "value": "8:30 pm today"
-            },
-            {
-              "id": "1",
-              "label": "Seat",
-              "value": "Not confirmed"
-            },
-            {
-              "id": "2",
-              "label": "Next action",
-              "value": "Ask the desk to confirm"
-            }
-          ]
-        },
-        {
-          "id": "morning",
-          "title": "Tomorrow morning",
-          "facts": [
-            {
-              "id": "0",
-              "label": "Arrival",
-              "value": "10 am tomorrow"
-            },
-            {
-              "id": "1",
-              "label": "Cost",
-              "value": "More expensive"
-            },
-            {
-              "id": "2",
-              "label": "Problem",
-              "value": "After the 9 am deadline"
-            }
-          ]
-        }
-      ],
-      "questions": [
-        {
-          "id": "next",
-          "prompt": "Which flight could meet the arrival deadline?",
-          "hint": "The … option could work because …"
-        },
-        {
-          "id": "@s_reply.q98.2",
-          "prompt": "What must you ask the desk to confirm?",
-          "hint": "Could you confirm …?"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "What should you avoid promising about refunds or insurance?",
-          "hint": "We don’t know whether … yet"
-        }
-      ],
-      "questionPurpose": "response"
-    },
-    "s_personal": {
-      "type": "facts",
-      "title": "Situation reference",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Connection allowed",
-          "value": "35 minutes"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "First-flight delay",
-          "value": "50 minutes"
+          "sentence": "I should have checked the departure board earlier",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Original alternative",
-          "value": "More expensive direct flight"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "How did they miss the connection?",
-          "cue": "Compare the time they had with the length of the delay",
-          "hint": "They had only 35 minutes, but their first flight was 50 minutes late",
-          "answer": "One possible response"
+          "sentence": "We could have taken the train, but we chose to fly",
+          "correctChoice": "right"
         },
         {
-          "id": "1",
-          "prompt": "Could they have booked a better route?",
-          "cue": "Weigh the direct flight against the extra cost",
-          "hint": "They could have flown direct, but the ticket was more expensive",
-          "answer": "One possible response"
+          "id": "3",
+          "sentence": "I should have took the direct flight",
+          "correctChoice": "wrong",
+          "correction": "I should have taken the direct flight",
+          "reason": "Depois de should have, use o particípio: taken."
         },
         {
-          "id": "personal.follow-up94",
-          "prompt": "Which route should we book next time?",
-          "cue": "Find out whether I care more about price or the connection, then suggest a route",
-          "hint": "Would you pay more to fly direct? If not, let’s look for a longer connection",
-          "answer": "One possible response"
+          "id": "4",
+          "sentence": "I should booked a longer connection",
+          "correctChoice": "wrong",
+          "correction": "I should have booked a longer connection",
+          "reason": "Para falar do passado, use should have + particípio."
+        },
+        {
+          "id": "5",
+          "sentence": "I should have to allow more time between flights",
+          "correctChoice": "wrong",
+          "correction": "I should have allowed more time between flights",
+          "reason": "Para avaliar o passado, use should have + particípio, não should have to."
+        },
+        {
+          "id": "6",
+          "sentence": "I shouldn’t have choose such an early flight",
+          "correctChoice": "wrong",
+          "correction": "I shouldn’t have chosen such an early flight",
+          "reason": "Depois de have, use o particípio: chosen."
         }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Flight booking and delay"
+      ]
+    },
+    "s_personal": {
+      "type": "roulette",
+      "title": "Spin and look back",
+      "questions": [],
+      "topics": [
+        {
+          "id": "trips",
+          "label": "Trips",
+          "questions": [
+            {
+              "id": "trips-1",
+              "prompt": "Think of a trip that didn’t go as planned. What should you have done differently?",
+              "hint": "I should have …"
+            },
+            {
+              "id": "trips-2",
+              "prompt": "Was there a better way to travel on your last holiday?",
+              "hint": "We could have …"
+            }
+          ]
+        },
+        {
+          "id": "plans",
+          "label": "Plans",
+          "questions": [
+            {
+              "id": "plans-1",
+              "prompt": "Have you ever packed the wrong things for a trip?",
+              "hint": "I shouldn’t have …"
+            },
+            {
+              "id": "plans-2",
+              "prompt": "Think of a time you were late for a connection or a meeting. What could you have done?",
+              "hint": "I could have …"
+            }
+          ]
+        },
+        {
+          "id": "next",
+          "label": "Next time",
+          "questions": [
+            {
+              "id": "next-1",
+              "prompt": "What will you check before your next journey?",
+              "hint": "Next time I’d …"
+            },
+            {
+              "id": "next-2",
+              "prompt": "What advice would you give a friend after a missed flight?",
+              "hint": "You should have … but now you could …"
+            }
+          ]
+        }
+      ]
     }
   }
 }

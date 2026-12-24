@@ -90,7 +90,7 @@ it('keeps the same six landmarks and two ordered right turns across all A1.09 ma
   const maps = Object.values(town.activities).filter(
     (activity) => activity.type === 'map',
   )
-  expect(maps).toHaveLength(4)
+  expect(maps).toHaveLength(3)
   for (const activity of maps) {
     expect('map' in activity && activity.map.places).toEqual(reference.places)
     expect('map' in activity && activity.map.streets).toEqual(reference.streets)

@@ -329,10 +329,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Give the updated route. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 4,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_video102",
@@ -533,141 +533,49 @@
       "questionPurpose": "response"
     },
     "s_reply": {
-      "type": "map",
-      "title": "The new meeting place",
-      "map": {
-        "label": "A small town · start at the hotel facing the bank",
-        "startId": "hotel",
-        "places": [
-          {
-            "id": "hotel",
-            "label": "hotel",
-            "symbol": "🏨",
-            "xPercent": 16,
-            "yPercent": 85,
-            "area": {
-              "widthPercent": 28,
-              "heightPercent": 27
-            }
-          },
-          {
-            "id": "bank",
-            "label": "bank",
-            "symbol": "🏦",
-            "xPercent": 16,
-            "yPercent": 13,
-            "area": {
-              "widthPercent": 25,
-              "heightPercent": 25
-            }
-          },
-          {
-            "id": "cafe",
-            "label": "café",
-            "symbol": "☕",
-            "xPercent": 48,
-            "yPercent": 85,
-            "area": {
-              "widthPercent": 29,
-              "heightPercent": 27
-            }
-          },
-          {
-            "id": "pharmacy",
-            "label": "pharmacy",
-            "symbol": "💊",
-            "xPercent": 82,
-            "yPercent": 85,
-            "area": {
-              "widthPercent": 28,
-              "heightPercent": 27
-            }
-          },
-          {
-            "id": "market",
-            "label": "market",
-            "symbol": "🛍",
-            "xPercent": 48,
-            "yPercent": 14,
-            "area": {
-              "widthPercent": 29,
-              "heightPercent": 26
-            }
-          },
-          {
-            "id": "park",
-            "label": "park",
-            "symbol": "🌳",
-            "xPercent": 83,
-            "yPercent": 14,
-            "area": {
-              "widthPercent": 29,
-              "heightPercent": 27
-            }
-          }
-        ],
-        "streets": [
-          {
-            "id": "main",
-            "label": "Main Street",
-            "from": {
-              "x": 17,
-              "y": 36
-            },
-            "to": {
-              "x": 17,
-              "y": 68
-            }
-          },
-          {
-            "id": "first",
-            "label": "First Avenue",
-            "from": {
-              "x": 20,
-              "y": 70
-            },
-            "to": {
-              "x": 96,
-              "y": 70
-            }
-          },
-          {
-            "id": "second",
-            "label": "Second Avenue",
-            "from": {
-              "x": 20,
-              "y": 33
-            },
-            "to": {
-              "x": 96,
-              "y": 33
-            }
-          }
-        ],
-        "image": {
-          "src": "a1-09-town-map152",
-          "alt": "Illustrated town seen from above: a hotel south of the bank; café and pharmacy on First Avenue; market and park on Second Avenue",
-          "aspectRatio": 1.5
-        }
-      },
-      "questions": [
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
-          "id": "park",
-          "prompt": "Where are we meeting now?",
-          "hint": "We’re meeting at …"
+          "id": "1",
+          "sentence": "There is a café near the hotel",
+          "correctChoice": "right"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "How do I get there from the hotel?",
-          "hint": "Go straight, then turn … at the … street"
+          "id": "2",
+          "sentence": "There are a pharmacy on this street",
+          "correctChoice": "wrong",
+          "correction": "There is a pharmacy on this street",
+          "reason": "Uma farmácia só, então use there is."
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "Where is the park on this route?",
-          "hint": "It’s at the end, after …"
+          "id": "3",
+          "sentence": "Have a bank next to the market",
+          "correctChoice": "wrong",
+          "correction": "There is a bank next to the market",
+          "reason": "Para dizer que algo existe, use there is, não have (o “tem” do português)."
+        },
+        {
+          "id": "4",
+          "sentence": "Is there any shops near here?",
+          "correctChoice": "wrong",
+          "correction": "Are there any shops near here?",
+          "reason": "Shops é plural, então a pergunta começa com are there."
+        },
+        {
+          "id": "5",
+          "sentence": "Yes, there is. Go straight and turn right",
+          "correctChoice": "right"
+        },
+        {
+          "id": "6",
+          "sentence": "No, there isn’t any cafés here",
+          "correctChoice": "wrong",
+          "correction": "No, there aren’t any cafés here",
+          "reason": "Cafés é plural, então use there aren’t."
         }
-      ],
-      "questionPurpose": "response"
+      ]
     },
     "s2": {
       "type": "map",

@@ -502,10 +502,10 @@
     {
       "id": "s_personal",
       "kind": "activity",
-      "title": "Raise a difficult issue",
-      "instruction": "You need quiet to work. Teacher needs late family calls. Discuss an arrangement that respects both needs",
+      "title": "How do you raise a recurring issue in a shared space without turning it into an argument?",
+      "instruction": "Answer the same question three times. Each round is shorter, so try to say more in less time",
       "minutes": 2,
-      "eyebrow": "Discuss the situation"
+      "eyebrow": "Speaking · 4-3-2 challenge"
     },
     {
       "id": "s_choice_work",
@@ -601,10 +601,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Read and explain the evidence",
-      "instruction": "Answer the questions using the text. Point to the detail that supports each answer",
+      "title": "Match the preference to its fair request",
+      "instruction": "Match each blunt complaint with the request that states the same need more fairly",
       "minutes": 4,
-      "eyebrow": "Reading comprehension"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_reply_speaking",
@@ -744,77 +744,54 @@
       ]
     },
     "s_reply": {
-      "type": "facts",
-      "title": "The proposed arrangement",
-      "questions": [
+      "type": "match",
+      "title": "Match the preference to its fair request",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Blunt complaint",
+        "answer": "Fair request"
+      },
+      "pairs": [
         {
-          "id": "task",
-          "prompt": "Where will regular calls take place, and what equipment will the caller use?",
-          "answer": "Regular calls will take place in the smaller room, using headphones.",
-          "hint": "Find the room and equipment in the first sentence."
+          "id": "calls",
+          "prompt": "Stop making calls in here at night",
+          "answer": "I’d rather you took late calls in the smaller room"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "When does the shared room’s quiet period begin?",
-          "answer": "The shared room’s quiet period begins at 9 pm.",
-          "hint": "Distinguish the quiet period from the 10:30 pm call deadline."
+          "id": "music",
+          "prompt": "Your music is far too loud",
+          "answer": "I’d rather you used headphones while I’m working"
         },
         {
-          "id": "@s_reply.q98.3",
-          "prompt": "What must the caller do when an urgent exception is needed?",
-          "answer": "The caller must send a message.",
-          "hint": "Look for the condition attached to urgent calls."
+          "id": "dishes",
+          "prompt": "You always leave the dishes for me",
+          "answer": "I’d rather we agreed who washes up after dinner"
+        },
+        {
+          "id": "surprise",
+          "prompt": "You never tell me about guests",
+          "answer": "I’d rather you let me know a day before anyone comes over"
+        },
+        {
+          "id": "meeting",
+          "prompt": "Don’t book meetings over my lunch",
+          "answer": "I’d rather you didn’t schedule anything between twelve and one"
         }
-      ],
-      "questionPurpose": "comprehension",
-      "referenceLabel": "The proposed arrangement",
-      "referenceParagraphs": [
-        "For regular calls, the caller will use the smaller room and headphones and finish before 10:30 pm. The shared room will remain quiet after 9 pm so the other flatmate can work.",
-        "Urgent calls may be exceptions to the regular arrangement, but the caller must send a message when an exception is needed. The proposal does not remove the need to communicate."
       ]
     },
     "s_personal": {
-      "type": "facts",
-      "title": "Your needs and Teacher’s needs",
-      "facts": [
-        {
-          "id": "0",
-          "label": "You · working at home",
-          "value": "Need predictable quiet for focused evening work"
-        },
-        {
-          "id": "1",
-          "label": "Teacher · family calls",
-          "value": "Calls across time zones · earlier calls not always possible"
-        },
-        {
-          "id": "2",
-          "label": "Options to discuss",
-          "value": "Smaller room · headphones · urgent-call exceptions"
-        }
-      ],
-      "questions": [
-        {
-          "id": "0",
-          "prompt": "Are my late calls making it difficult for you to work?",
-          "cue": "Explain the impact and request a quiet period",
-          "hint": "I’ve been finding it hard to concentrate. Could we agree on a quiet period?"
-        },
-        {
-          "id": "1",
-          "prompt": "Those calls are how I stay in touch with my family",
-          "cue": "Acknowledge the need and suggest another place",
-          "hint": "I understand why they matter. Perhaps the smaller room could work"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What if there’s an urgent family call?",
-          "cue": "Suggest an exception without abandoning the quiet period",
-          "hint": "We could make an exception if we let each other know first"
-        }
-      ],
-      "questionPurpose": "conversation",
-      "referenceLabel": "Your needs and Teacher’s needs"
+      "type": "fluency",
+      "title": "How do you raise a recurring issue in a shared space without turning it into an argument?",
+      "questions": [],
+      "fluency": {
+        "prompt": "How do you raise a recurring issue in a shared space without turning it into an argument?",
+        "rounds": [90, 60, 45],
+        "support": [
+          "I’d rather bring it up early than …",
+          "The main issue for me is … not …",
+          "A compromise that could work for both of us is …"
+        ]
+      }
     },
     "s_mission_speaking": {
       "type": "scene-choice",

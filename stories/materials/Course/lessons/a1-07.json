@@ -356,35 +356,11 @@
     },
     {
       "id": "s_personal",
-      "kind": "questions",
-      "title": "Share your travel details",
-      "instruction": "Imagine you’ve just landed. Choose a hotel and how many days you’ll stay",
+      "kind": "activity",
+      "title": "Match the questions and answers",
+      "instruction": "Match each airport question with the best answer",
       "minutes": 3,
-      "eyebrow": "Your turn",
-      "items": [
-        {
-          "id": "0",
-          "prompt": "Where are you staying?",
-          "cue": "Name any hotel",
-          "hint": "I’m staying at the Park Hotel",
-          "answer": "One possible response"
-        },
-        {
-          "id": "1",
-          "prompt": "How long are you staying?",
-          "cue": "Say how many days",
-          "hint": "For three days",
-          "answer": "One possible response"
-        },
-        {
-          "id": "personal.follow-up94",
-          "prompt": "What do you need at the airport?",
-          "cue": "Say what you need and ask a question",
-          "hint": "I need a taxi. Where can I get one?",
-          "answer": "One possible response"
-        }
-      ],
-      "questionPurpose": "conversation"
+      "eyebrow": "Language · Match"
     },
     {
       "id": "s_grammar",
@@ -473,10 +449,10 @@
     {
       "id": "s_reply",
       "kind": "activity",
-      "title": "Respond to the message",
-      "instruction": "Find the new gate. Use the message to update your response and agree on the next step",
+      "title": "Right or wrong?",
+      "instruction": "Read each sentence. Is it right or wrong? Then say the right sentence",
       "minutes": 3,
-      "eyebrow": "Your turn"
+      "eyebrow": "Grammar · Right or wrong?"
     },
     {
       "id": "s_video102",
@@ -581,44 +557,85 @@
       "referenceLabel": "Your travel card"
     },
     "s_reply": {
-      "type": "facts",
-      "title": "Updated departure",
-      "facts": [
-        {
-          "id": "0",
-          "label": "Old gate",
-          "value": "6"
-        },
+      "type": "right-or-wrong",
+      "title": "Right or wrong?",
+      "questions": [],
+      "judgements": [
         {
           "id": "1",
-          "label": "New gate",
-          "value": "8 · next to the café"
+          "sentence": "Where is gate six?",
+          "correctChoice": "right"
         },
         {
           "id": "2",
-          "label": "Bring",
-          "value": "Your passport"
+          "sentence": "Where you are from?",
+          "correctChoice": "wrong",
+          "correction": "Where are you from?",
+          "reason": "Em perguntas, are vem antes do sujeito."
+        },
+        {
+          "id": "3",
+          "sentence": "What your gate number is?",
+          "correctChoice": "wrong",
+          "correction": "What’s your gate number?",
+          "reason": "Is vem logo depois da palavra interrogativa."
+        },
+        {
+          "id": "4",
+          "sentence": "How long is the flight?",
+          "correctChoice": "right"
+        },
+        {
+          "id": "5",
+          "sentence": "Where is the suitcases?",
+          "correctChoice": "wrong",
+          "correction": "Where are the suitcases?",
+          "reason": "Suitcases é plural, então use are."
+        },
+        {
+          "id": "6",
+          "sentence": "Is on the left, next to the café",
+          "correctChoice": "wrong",
+          "correction": "It’s on the left, next to the café",
+          "reason": "Em inglês, a frase precisa de sujeito: it’s."
         }
-      ],
-      "questions": [
+      ]
+    },
+    "s_personal": {
+      "type": "match",
+      "title": "Match the questions and answers",
+      "questions": [],
+      "pairLabels": {
+        "prompt": "Question",
+        "answer": "Answer"
+      },
+      "pairs": [
+        {
+          "id": "from",
+          "prompt": "Where are you from?",
+          "answer": "I’m from Brazil"
+        },
+        {
+          "id": "staying",
+          "prompt": "Where are you staying?",
+          "answer": "At the Park Hotel"
+        },
+        {
+          "id": "how-long",
+          "prompt": "How long are you staying?",
+          "answer": "For three days"
+        },
         {
           "id": "gate",
-          "prompt": "What’s the new gate?",
-          "hint": "It’s gate …, right?"
+          "prompt": "Where is gate six?",
+          "answer": "It’s on the left, next to the café"
         },
         {
-          "id": "@s_reply.q98.2",
-          "prompt": "Where is it?",
-          "hint": "It’s next to …"
-        },
-        {
-          "id": "@s_reply.q98.3",
-          "prompt": "Can you ask me to repeat the gate number?",
-          "hint": "Can you say that again, please?"
+          "id": "flight",
+          "prompt": "How long is the flight?",
+          "answer": "It’s three hours"
         }
-      ],
-      "questionPurpose": "response",
-      "referenceLabel": "Updated departure"
+      ]
     }
   }
 }
