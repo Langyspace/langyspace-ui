@@ -9,6 +9,7 @@ const themeFile = resolve(
 )
 const themeImport = /(?:^|\/)theme\/theme$|^\.\/theme$/
 
+// The theme is split by subject, so the sandbox also follows its sibling files.
 function loadTokens(file) {
   const { outputText } = ts.transpileModule(readFileSync(file, 'utf8'), {
     compilerOptions: {
@@ -17,8 +18,9 @@ function loadTokens(file) {
     },
   })
   const module = { exports: {} }
+  const require = (path) => loadTokens(resolve(file, '..', `${path}.ts`))
 
-  vm.runInNewContext(outputText, { exports: module.exports, module })
+  vm.runInNewContext(outputText, { exports: module.exports, module, require })
 
   return module.exports
 }
