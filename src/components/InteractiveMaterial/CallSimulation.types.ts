@@ -52,3 +52,47 @@ export interface CallSimulationProps extends Omit<
     signalGood: string
   }>
 }
+
+/** The texts of a call, with the default of each one that the lesson did not change. */
+export type CallSimulationText = Required<
+  NonNullable<CallSimulationProps['labels']>
+>
+
+export interface CallAvatarProps extends Pick<
+  CallSimulationProps,
+  'avatarUrl' | 'initials'
+> {
+  compact: boolean
+  video: boolean
+  poor: boolean
+}
+
+export interface CallKeypadProps extends Pick<
+  CallSimulationProps,
+  'disabled' | 'onKeyPress' | 'pressedKey'
+> {
+  label: string
+}
+
+export interface CallTranscriptProps extends Pick<
+  CallSimulationProps,
+  | 'caption'
+  | 'captionLabel'
+  | 'contactName'
+  | 'messages'
+  | 'playback'
+  | 'pressedKey'
+  | 'state'
+> {
+  menuCaption: string
+}
+
+export type CallSupportProps = Pick<CallSimulationProps, 'children' | 'status'>
+
+export type SignalToggleProps = Pick<
+  CallSimulationProps,
+  'disabled' | 'onSignalToggle'
+> & {
+  poor: boolean
+  text: CallSimulationText
+}

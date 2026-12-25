@@ -8,3 +8,10 @@ export interface RouletteFeedbackSequence {
   duration: number
   requestedAt: number
 }
+
+export interface FeedbackNote {
+  /** Seconds after the sound begins. */
+  start: number
+  duration: number
+  frequency: number
+}

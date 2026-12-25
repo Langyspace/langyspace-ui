@@ -9,9 +9,15 @@ import {
   VoiceMessageRecording,
   AdditionalVoiceMessage,
 } from './VoiceMessageRecording'
+import { VoiceMessageReply } from './VoiceMessageReply'
 import * as Styled from './VoiceMessageExercise.styles'
 import type { VoiceMessageExerciseProps } from './VoiceMessageExercise.types'
-import { playFeedbackSound } from '../../internal/feedbackSounds'
+import { AudioQuestion, ReceivedMessages } from './VoiceMessageParts'
+import {
+  getPlaybackStatus,
+  getTrackLabels,
+  getVoiceMessageLabels,
+} from './VoiceMessage.logic'
 import { QuestionsTitle } from '../Slide/questionPanels'
 
 const noAdditionalAudios: NonNullable<
@@ -46,47 +52,14 @@ function VoiceMessageContent({
   const id = useId()
   const conversationRef = useRef<HTMLDivElement>(null)
   const media = useVoiceMessageAudio(active)
-  const labels = {
-    play: 'Ouvir áudio',
-    pause: 'Pausar áudio',
-    loading: 'Carregando áudio',
-    replay: 'Ouvir novamente',
-    speed: 'Velocidade',
-    transcript: 'Transcrição',
-    showTranscript: 'Mostrar transcrição',
-    hideTranscript: 'Esconder transcrição',
-    transcriptHidden:
-      transcriptReveal === 'third-listen'
-        ? 'Transcrição na terceira escuta'
-        : 'Transcrição na segunda escuta',
-    audioUnavailable: 'Áudio ainda não disponível.',
-    audioError: 'Não foi possível reproduzir o áudio.',
-    retry: 'Tentar novamente',
-    correct: 'Correta',
-    incorrect: 'Incorreta',
-    questions: 'Perguntas sobre o áudio',
-    conversation: 'Conversa',
-    ...overrides,
-  }
-  const status =
-    !active && (media.status === 'playing' || media.status === 'loading')
-      ? 'paused'
-      : media.status
-  const manualTranscript = transcriptReveal === 'manual-after-replay'
-  const trackLabels = (index: number) =>
-    additionalAudios.length
-      ? {
-          ...labels,
-          play: `${labels.play} (${index + 1}/${additionalAudios.length + 1})`,
-          pause: `${labels.pause} (${index + 1}/${additionalAudios.length + 1})`,
-          replay: `${labels.replay} (${index + 1}/${additionalAudios.length + 1})`,
-          transcriptRegion: `${labels.transcript} (${index + 1}/${additionalAudios.length + 1})`,
-          showTranscript: `${labels.showTranscript} (${index + 1}/${additionalAudios.length + 1})`,
-          hideTranscript: `${labels.hideTranscript} (${index + 1}/${additionalAudios.length + 1})`,
-          speed: `${labels.speed} (${index + 1}/${additionalAudios.length + 1})`,
-        }
-      : labels
-  const pauseSiblings = (current: HTMLAudioElement) => {
+  const labels = getVoiceMessageLabels(transcriptReveal, overrides)
+  const awaitsReplay = {
+    'third-listen': false,
+    'second-listen': media.playCount < 2,
+    'manual-after-replay': !followUpStarted,
+  }[transcriptReveal]
+  const trackCount = additionalAudios.length + 1
+  const pauseSiblings = (current?: HTMLAudioElement) => {
     conversationRef.current?.querySelectorAll('audio').forEach((element) => {
       if (element !== current) element.pause()
     })
@@ -95,7 +68,7 @@ function VoiceMessageContent({
   return (
     <Styled.Root
       {...props}
-      data-playback={status}
+      data-playback={getPlaybackStatus(media.status, active)}
       data-listens={media.playCount}
     >
       <Styled.Layout
@@ -128,83 +101,23 @@ function VoiceMessageContent({
           }}
           composerAction={
             replyAction ? (
-              <Styled.Reply
-                aria-label={replyAction.label}
-                disabled={replyAction.disabled || !active}
-                onClick={replyAction.onClick}
-              >
-                <svg
-                  aria-hidden="true"
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                >
-                  <path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V22h2v-3.1A7 7 0 0 0 19 12z" />
-                </svg>
-              </Styled.Reply>
+              <VoiceMessageReply {...replyAction} active={active} />
             ) : undefined
           }
         >
-          {greeting ? (
-            <Styled.Bubble>
-              {greeting.text}
-              <Styled.Time>{greeting.timestamp}</Styled.Time>
-            </Styled.Bubble>
-          ) : null}
-          {attachment ? (
-            <Styled.PhotoBubble>
-              <img src={attachment.src} alt={attachment.alt} />
-              {attachment.timestamp ? (
-                <Styled.Time>{attachment.timestamp}</Styled.Time>
-              ) : null}
-            </Styled.PhotoBubble>
-          ) : null}
-          {videoAttachment ? (
-            <Styled.VideoPreview
-              aria-label={videoAttachment.title}
-              disabled={!active}
-              onClick={() => {
-                conversationRef.current
-                  ?.querySelectorAll('audio')
-                  .forEach((element) => {
-                    element.pause()
-                  })
-                videoAttachment.onOpen()
-              }}
-            >
-              <Styled.VideoThumbnail>
-                {videoAttachment.imageUrl ? (
-                  <img src={videoAttachment.imageUrl} alt="" loading="lazy" />
-                ) : null}
-                <Styled.VideoPreviewIcon aria-hidden="true">
-                  <svg
-                    width="18"
-                    height="18"
-                    viewBox="0 0 24 24"
-                    fill="currentColor"
-                  >
-                    <path d="M8 5v14l11-7z" />
-                  </svg>
-                </Styled.VideoPreviewIcon>
-              </Styled.VideoThumbnail>
-              <Styled.VideoCaption>
-                <strong>{videoAttachment.title}</strong>
-                {videoAttachment.sourceLabel ? (
-                  <span>{videoAttachment.sourceLabel}</span>
-                ) : null}
-                {videoAttachment.timestamp ? (
-                  <Styled.Time>{videoAttachment.timestamp}</Styled.Time>
-                ) : null}
-              </Styled.VideoCaption>
-            </Styled.VideoPreview>
-          ) : null}
+          <ReceivedMessages
+            active={active}
+            attachment={attachment}
+            greeting={greeting}
+            videoAttachment={videoAttachment}
+            onVideoOpen={pauseSiblings}
+          />
           <VoiceMessageRecording
             audio={audio}
             contact={contact}
             active={active}
             media={media}
-            labels={trackLabels(0)}
+            labels={getTrackLabels(labels, 1, trackCount)}
             transcriptReveal={transcriptReveal}
             transcriptToggle={transcriptToggle}
             followUpStarted={followUpStarted}
@@ -217,7 +130,7 @@ function VoiceMessageContent({
               audio={recording}
               contact={contact}
               active={active}
-              labels={trackLabels(index + 1)}
+              labels={getTrackLabels(labels, index + 2, trackCount)}
               transcriptReveal={transcriptReveal}
               transcriptToggle={transcriptToggle}
               onPlaybackStart={pauseSiblings}
@@ -234,50 +147,16 @@ function VoiceMessageContent({
             <QuestionsTitle>{labels.questions}</QuestionsTitle>
           )}
           {questions.map((question, index) => (
-            <Styled.Question
+            <AudioQuestion
               key={question.id}
-              aria-labelledby={`${id}-question-${index}`}
-              disabled={question.disabled}
-            >
-              <Styled.QuestionText id={`${id}-question-${index}`}>
-                {index + 1}. {question.prompt}
-              </Styled.QuestionText>
-              <Styled.Choices>
-                {question.choices.map((choice) => (
-                  <Styled.Choice
-                    key={choice.id}
-                    disabled={question.disabled}
-                    $feedback={choice.feedback}
-                    aria-pressed={question.value === choice.id}
-                    aria-label={
-                      choice.feedback
-                        ? `${choice.label} — ${choice.feedback === 'correct' ? labels.correct : labels.incorrect}`
-                        : undefined
-                    }
-                    onClick={() => {
-                      onAnswer(question.id, choice.id)
-                      playFeedbackSound(choice.feedbackOutcome ?? 'question')
-                    }}
-                  >
-                    {choice.label}
-                    {choice.feedback === 'correct'
-                      ? ' ✓'
-                      : choice.feedback === 'incorrect'
-                        ? ' ×'
-                        : ''}
-                  </Styled.Choice>
-                ))}
-              </Styled.Choices>
-              {question.feedback ? (
-                <p data-answer-feedback="true" role="status">
-                  {question.feedback}
-                </p>
-              ) : null}
-            </Styled.Question>
+              labels={labels}
+              onAnswer={onAnswer}
+              promptId={`${id}-question-${index}`}
+              position={index + 1}
+              question={question}
+            />
           ))}
-          {replayActionLabel &&
-          transcriptReveal !== 'third-listen' &&
-          (manualTranscript ? !followUpStarted : media.playCount < 2) ? (
+          {replayActionLabel && awaitsReplay ? (
             <Button
               variant="secondary"
               disabled={!active || media.status !== 'ended'}

@@ -1,4 +1,4 @@
-import type { ComponentPropsWithRef, ReactNode } from 'react'
+import type { ComponentPropsWithRef, ReactNode, Ref } from 'react'
 export interface SceneHotspot {
   id: string
   /** Coordinates in the original image, before object-fit cropping or letterboxing. */
@@ -75,4 +75,100 @@ export interface SceneCalloutLayout {
 
 export interface ScenePanelLayout extends SceneCalloutLayout {
   bottom?: number
+}
+
+/** Where a callout must fit, in pixels of the visible image. */
+export interface SceneCalloutRequest {
+  frame: { width: number; height: number }
+  point: { x: number; y: number }
+  target: SceneTargetRect
+  callout: { width: number; height: number }
+  obstacles?: readonly SceneTargetRect[]
+}
+
+/** One reading of the scene on screen; every distance starts at its frame. */
+export interface SceneMeasurement {
+  geometry: SceneImageGeometry
+  visible: SceneTargetRect
+  frameWidth: number
+  /** Space of the window around the image, used only by compact scenes. */
+  windowSpace: { above: number; below: number }
+}
+
+export interface SceneCalloutMeasure {
+  measurement: SceneMeasurement
+  panel: { width: number; height: number }
+  selected: SceneHotspot
+  hotspots: readonly SceneHotspot[]
+  labels: ReadonlyMap<string | undefined, SceneTargetRect>
+  /** The balloon may leave the image when the scene is compact. */
+  anchoredVocabulary: boolean
+}
+
+/** What the presentation of a scene means for its markers and its callout. */
+export interface SceneMode {
+  /** Word buttons shown from the start. */
+  vocabularyLabels: boolean
+  anchoredVocabulary: boolean
+  /** Words that appear once their dot was visited. */
+  revealOnVisit: boolean
+  compactLabels: boolean
+  labelButtons: boolean
+  showCallout: boolean
+}
+
+export type SceneLayoutOptions = Pick<
+  SceneExplorerProps,
+  'answerVisible' | 'hotspots' | 'imageUrl' | 'selectedId'
+> &
+  Required<
+    Pick<
+      SceneExplorerProps,
+      'hotspotInteraction' | 'labelVisibility' | 'presentation'
+    >
+  > &
+  Pick<SceneExplorerProps, 'vocabularyTrigger'> & {
+    controlledSelection: boolean
+  }
+
+export type SceneText = Required<
+  Omit<NonNullable<SceneExplorerProps['labels']>, 'progress'>
+>
+
+export interface SceneMarkerProps {
+  hotspot: SceneHotspot
+  geometry?: SceneImageGeometry
+  mode: SceneMode
+  presentation: NonNullable<SceneExplorerProps['presentation']>
+  hotspotInteraction: NonNullable<SceneExplorerProps['hotspotInteraction']>
+  visited: boolean
+  open: boolean
+  calloutId: string
+  /** Prefix of a marker that plays its own recording. */
+  playText?: string
+  onActivate: () => void
+}
+
+export type SceneConnectionsProps = Required<
+  Pick<SceneExplorerProps, 'connections' | 'hotspots'>
+> & {
+  geometry: SceneImageGeometry
+}
+
+export interface SceneCalloutProps extends Pick<
+  SceneExplorerProps,
+  'onAnswerToggle' | 'onPlayHotspot' | 'playingId'
+> {
+  id: string
+  calloutRef: Ref<HTMLDivElement>
+  selected: SceneHotspot
+  layout?: ScenePanelLayout
+  imageBounds?: SceneTargetRect
+  anchoredVocabulary: boolean
+  area: boolean
+  answerVisible: boolean
+  /** The exploration offers an answer to compare with. */
+  explore: boolean
+  text: SceneText
+  onClose?: () => void
 }

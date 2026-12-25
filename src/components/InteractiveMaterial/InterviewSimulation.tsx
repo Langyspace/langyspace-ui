@@ -1,6 +1,6 @@
 import { MeetingFrame } from '../Device/MeetingFrame'
 import { AudioSequenceControls } from './AudioSequenceControls'
-import { SimulationIcon } from './SimulationIcon'
+import { SimulationDeviceBar } from './SimulationDeviceBar'
 import * as Styled from './InterviewSimulation.styles'
 import type { InterviewSimulationProps } from './InterviewSimulation.types'
 export function InterviewSimulation({
@@ -57,6 +57,22 @@ export function InterviewSimulation({
     progress: 'Áudios da entrevista',
     ...labels,
   }
+  const audioControls = (
+    <AudioSequenceControls
+      index={turnIndex}
+      count={turnCount}
+      onNext={onNext}
+      onPrevious={onPrevious}
+      onReplay={onReplay}
+      disabled={ended}
+      loading={loading}
+      status={status}
+      supportAction={supportAction}
+      density={presentation === 'guided-call' ? 'compact' : 'regular'}
+      playback={playback}
+      labels={text}
+    />
+  )
   if (presentation === 'guided-call')
     return (
       <Styled.Root as="section" {...props}>
@@ -80,28 +96,7 @@ export function InterviewSimulation({
           learnerCaption={learnerCaption}
         />
         {children}
-        <AudioSequenceControls
-          index={turnIndex}
-          count={turnCount}
-          onNext={onNext}
-          onPrevious={onPrevious}
-          onReplay={onReplay}
-          disabled={ended}
-          loading={loading}
-          status={status}
-          supportAction={supportAction}
-          density="compact"
-          playback={playback}
-          labels={{
-            previous: text.previous,
-            next: text.next,
-            replay: text.replay,
-            progress: text.progress,
-            play: text.play,
-            pause: text.pause,
-            resume: text.resume,
-          }}
-        />
+        {audioControls}
       </Styled.Root>
     )
   return (
@@ -136,89 +131,21 @@ export function InterviewSimulation({
             <span>{learnerName}</span>
           </Styled.Self>
         </Styled.Main>
-        {presentation === 'interview' ? (
-          <Styled.Bar>
-            <Styled.Control
-              type="button"
-              data-device="microphone"
-              aria-label={text.microphone}
-              aria-pressed={microphoneEnabled}
-              disabled={ended}
-              onClick={() => {
-                onMicrophoneChange?.(!microphoneEnabled)
-              }}
-            >
-              <SimulationIcon name="mic" />
-            </Styled.Control>
-            <Styled.Control
-              type="button"
-              data-device="camera"
-              aria-label={text.camera}
-              aria-pressed={cameraEnabled}
-              disabled={ended}
-              onClick={() => {
-                onCameraChange?.(!cameraEnabled)
-              }}
-            >
-              <SimulationIcon name="camera" />
-            </Styled.Control>
-            <Styled.Control
-              type="button"
-              $active={captionsEnabled}
-              aria-label={text.captions}
-              aria-pressed={captionsEnabled}
-              onClick={() => {
-                onCaptionsChange?.(!captionsEnabled)
-              }}
-            >
-              <SimulationIcon name="captions" />
-            </Styled.Control>
-            <Styled.Control
-              type="button"
-              $active={handRaised}
-              aria-label={text.hand}
-              aria-pressed={handRaised}
-              disabled={ended}
-              onClick={() => {
-                onHandChange?.(!handRaised)
-              }}
-            >
-              <SimulationIcon name="hand" />
-            </Styled.Control>
-            <Styled.Control
-              type="button"
-              $end
-              aria-label={text.end}
-              onClick={onEnd}
-              disabled={ended}
-            >
-              <SimulationIcon name="hangup" />
-            </Styled.Control>
-          </Styled.Bar>
-        ) : null}
+        <SimulationDeviceBar
+          cameraEnabled={cameraEnabled}
+          captionsEnabled={captionsEnabled}
+          ended={ended}
+          handRaised={handRaised}
+          labels={text}
+          microphoneEnabled={microphoneEnabled}
+          onCameraChange={onCameraChange}
+          onCaptionsChange={onCaptionsChange}
+          onEnd={onEnd}
+          onHandChange={onHandChange}
+          onMicrophoneChange={onMicrophoneChange}
+        />
       </Styled.Meet>
-      <AudioSequenceControls
-        index={turnIndex}
-        count={turnCount}
-        onNext={onNext}
-        onPrevious={onPrevious}
-        onReplay={onReplay}
-        disabled={ended}
-        loading={loading}
-        status={status}
-        supportAction={supportAction}
-        density="regular"
-        playback={playback}
-        labels={{
-          previous: text.previous,
-          next: text.next,
-          replay: text.replay,
-          progress: text.progress,
-          play: text.play,
-          pause: text.pause,
-          resume: text.resume,
-        }}
-      />
+      {audioControls}
       {children}
     </Styled.Root>
   )

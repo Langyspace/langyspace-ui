@@ -1,4 +1,5 @@
-import { useId, useMemo, useRef, useState } from 'react'
+import { useId, useRef, useState } from 'react'
+import { PhoneCountryList } from './PhoneCountryList'
 import * as Styled from './PhoneField.styles'
 import type { PhoneFieldProps } from './PhoneField.types'
 
@@ -20,16 +21,6 @@ export function PhoneField({
   const buttonRef = useRef<HTMLButtonElement>(null)
   const [search, setSearch] = useState('')
   const [open, setOpen] = useState(false)
-  const filteredCountries = useMemo(
-    () =>
-      countries.filter((option) =>
-        `${option.name} ${option.dialCode} ${option.code}`
-          .toLowerCase()
-          .includes(search.toLowerCase()),
-      ),
-    [countries, search],
-  )
-
   return (
     <Styled.Container
       onKeyDown={(event) => {
@@ -87,70 +78,20 @@ export function PhoneField({
           />
         </Styled.InputWrap>
         {open && !inputProps.disabled && (
-          <Styled.CountryPopover>
-            <Styled.CountrySearch
-              aria-label={countrySearchLabel}
-              placeholder={countrySearchLabel}
-              value={search}
-              onChange={(event) => {
-                setSearch(event.target.value)
-              }}
-              onKeyDown={(event) => {
-                if (event.key === 'Enter') event.preventDefault()
-              }}
-              data-ui-field="true"
-            />
-            <Styled.CountryList
-              role="listbox"
-              aria-label={countryListLabel}
-              onKeyDown={(event) => {
-                if (
-                  !['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)
-                )
-                  return
-                event.preventDefault()
-                const options = [
-                  ...event.currentTarget.querySelectorAll<HTMLButtonElement>(
-                    'button',
-                  ),
-                ]
-                const current = options.indexOf(
-                  event.target as HTMLButtonElement,
-                )
-                const next =
-                  event.key === 'Home'
-                    ? 0
-                    : event.key === 'End'
-                      ? options.length - 1
-                      : (current +
-                          (event.key === 'ArrowDown' ? 1 : -1) +
-                          options.length) %
-                        options.length
-                options[next]?.focus()
-              }}
-            >
-              {filteredCountries.map((option) => (
-                <Styled.CountryRow
-                  key={option.code}
-                  $active={option.code === country.code}
-                  role="option"
-                  aria-label={`${option.name} ${option.dialCode}`}
-                  aria-selected={option.code === country.code}
-                  type="button"
-                  onClick={() => {
-                    onCountryChange(option)
-                    setSearch('')
-                    setOpen(false)
-                    buttonRef.current?.focus()
-                  }}
-                >
-                  <span>{option.flag}</span>
-                  <Styled.CountryName>{option.name}</Styled.CountryName>
-                  <Styled.CountryDial>{option.dialCode}</Styled.CountryDial>
-                </Styled.CountryRow>
-              ))}
-            </Styled.CountryList>
-          </Styled.CountryPopover>
+          <PhoneCountryList
+            countries={countries}
+            country={country}
+            listLabel={countryListLabel}
+            search={search}
+            searchLabel={countrySearchLabel}
+            onSearchChange={setSearch}
+            onSelect={(option) => {
+              onCountryChange(option)
+              setSearch('')
+              setOpen(false)
+              buttonRef.current?.focus()
+            }}
+          />
         )}
       </Styled.Group>
       {errorMessage && (

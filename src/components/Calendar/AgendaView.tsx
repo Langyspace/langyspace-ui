@@ -1,7 +1,7 @@
-import { useState } from 'react'
 import * as Styled from './AgendaView.styles'
 import type { ScheduleCalendarProps } from './ScheduleCalendar.types'
 import { resolveScheduleCalendarLabels } from './scheduleCalendarLabels'
+import { useExpandedDays } from './useExpandedDays'
 
 export function AgendaView({
   days,
@@ -13,7 +13,7 @@ export function AgendaView({
   onSlotClick,
 }: Omit<ScheduleCalendarProps, 'navigation'>) {
   const text = resolveScheduleCalendarLabels(labels)
-  const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+  const { expanded, toggleDay } = useExpandedDays()
 
   return (
     <Styled.Root aria-label="Agenda compacta" data-calendar-scroller="true">
@@ -92,10 +92,7 @@ export function AgendaView({
                   <Styled.More
                     aria-expanded={Boolean(expanded[day.id])}
                     onClick={() => {
-                      setExpanded((current) => ({
-                        ...current,
-                        [day.id]: !current[day.id],
-                      }))
+                      toggleDay(day.id)
                     }}
                   >
                     {expanded[day.id]

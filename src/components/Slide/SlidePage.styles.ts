@@ -103,12 +103,52 @@ export const Root = styled.div.withConfig({
   }
 `
 
-export const Content = styled.div<{
+interface ContentStyleProps {
   $width: NonNullable<SlidePageProps['width']>
   $layout: NonNullable<SlidePageProps['layout']>
   $cover: boolean
   $columns?: SlidePageProps['columns']
-}>`
+}
+
+type SlideWidth = Extract<ContentStyleProps['$width'], string>
+
+/** A single media or a vocabulary grid limits the page to what fits the height. */
+const getFittedWidth = (
+  width: Exclude<ContentStyleProps['$width'], string>,
+  { introductionWidth, wideWidth }: ReturnType<typeof recipe>,
+) => {
+  if ('vocabularyColumns' in width)
+    return regularVocabularyMaxWidth(width.vocabularyColumns)
+  const ratio = width.mediaAspectRatio
+  return Number.isFinite(ratio) && ratio > 0
+    ? `min(${introductionWidth}, calc(${presentationMedia.viewportHeight} * ${ratio}), calc(${presentationMedia.maximumHeight} * ${ratio}))`
+    : wideWidth
+}
+
+const getContentWidth = ({
+  $columns,
+  $layout,
+  $width,
+  theme: current,
+}: ContentStyleProps & Parameters<typeof recipe>[0]) => {
+  const sizes = recipe({ theme: current })
+  if ($columns) return slideColumnWidth(sizes, $columns)
+  if ($layout === 'split') return sizes.introductionWidth
+  if (typeof $width === 'object') return getFittedWidth($width, sizes)
+
+  const widths: Record<SlideWidth, string> = {
+    expanded: sizes.introductionWidth,
+    focused: sizes.focusedWidth,
+    standard: sizes.standardWidth,
+    reading: sizes.readingWidth,
+    exercise: sizes.exerciseWidth,
+    conversation: sizes.conversationWidth,
+    wide: sizes.wideWidth,
+  }
+  return widths[$width]
+}
+
+export const Content = styled.div<ContentStyleProps>`
   display: ${(p) => (p.$layout === 'split' ? 'grid' : 'flex')};
   flex-direction: column;
   grid-template-columns: minmax(0, 1fr) minmax(
@@ -119,32 +159,7 @@ export const Content = styled.div<{
   gap: ${(p) => (p.$layout === 'split' ? `clamp(${theme.spacing[6]}, 4cqw, ${theme.spacing[12]})` : '0')};
   width: 100%;
   min-width: 0;
-  max-width: ${(p) => {
-    const sizes = recipe(p)
-    if (p.$columns) return slideColumnWidth(sizes, p.$columns)
-    if (p.$layout === 'split') return sizes.introductionWidth
-    if (typeof p.$width === 'object') {
-      if ('vocabularyColumns' in p.$width)
-        return regularVocabularyMaxWidth(p.$width.vocabularyColumns)
-      const ratio = p.$width.mediaAspectRatio
-      return Number.isFinite(ratio) && ratio > 0
-        ? `min(${sizes.introductionWidth}, calc(${presentationMedia.viewportHeight} * ${ratio}), calc(${presentationMedia.maximumHeight} * ${ratio}))`
-        : sizes.wideWidth
-    }
-    return p.$width === 'expanded'
-      ? sizes.introductionWidth
-      : p.$width === 'focused'
-        ? sizes.focusedWidth
-        : p.$width === 'standard'
-          ? sizes.standardWidth
-          : p.$width === 'reading'
-            ? sizes.readingWidth
-            : p.$width === 'exercise'
-              ? sizes.exerciseWidth
-              : p.$width === 'conversation'
-                ? sizes.conversationWidth
-                : sizes.wideWidth
-  }};
+  max-width: ${getContentWidth};
   margin-inline: auto;
   > [data-slide-introduction] {
     min-width: 0;

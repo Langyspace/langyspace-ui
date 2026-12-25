@@ -42,3 +42,29 @@ export type ExerciseMonitorProps = Pick<
   | 'screenTextAlign'
   | 'media'
 > & { form: boolean }
+
+export interface ExerciseNavigationProps {
+  navigation: NonNullable<ExercisePanelProps['navigation']>
+  current: number
+  /** Shown between the buttons when the panel has no heading of its own. */
+  counter?: ReactNode
+}
+
+/** The parts of a panel, ready to be placed by its layout. */
+export interface ExercisePanelBodyProps extends Pick<
+  ExercisePanelProps,
+  'children' | 'media' | 'mediaBadge'
+> {
+  heading: ReactNode
+  progress: ReactNode
+  presentation: boolean
+  readAloud: boolean
+  reading: boolean
+  split: boolean
+}
+
+export type ExercisePanelHeadingProps = Pick<ExercisePanelProps, 'title'> & {
+  progress: ReactNode
+  controlled: boolean
+  warmup: boolean
+}

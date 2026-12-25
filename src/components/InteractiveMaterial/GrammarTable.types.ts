@@ -27,3 +27,13 @@ export interface GrammarTableProps extends Omit<
   explanation?: ReactNode
   emptyMessage?: ReactNode
 }
+
+export interface GrammarTableRowProps extends Required<
+  Pick<GrammarTableProps, 'hiddenAnswers' | 'layout' | 'revealLabel'>
+> {
+  row: GrammarTableRow
+  open: boolean
+  onPlay: GrammarTableProps['onPlay']
+  onReveal: GrammarTableProps['onReveal']
+  showVerb: boolean
+}

@@ -1,148 +1,206 @@
 import { useId } from 'react'
+import type { MouseEvent } from 'react'
 import { playFeedbackSound } from '../../internal/feedbackSounds'
 import * as Styled from './RevealCard.styles'
-import type { RevealCardProps } from './RevealCard.types'
-export function RevealCard({
-  marker,
-  answer,
-  revealed,
+import type {
+  GuidanceAnswersProps,
+  InlineGuidanceProps,
+  RevealAnswerProps,
+  RevealCardProps,
+  RevealGuidance,
+  RevealPromptProps,
+} from './RevealCard.types'
+
+/** The consumer's own handler comes first and may cancel what the card would do. */
+const createClickHandler =
+  (onClick: RevealCardProps['onClick'], reveal: () => void) =>
+  (event: MouseEvent<HTMLButtonElement>) => {
+    onClick?.(event)
+    if (!event.defaultPrevented) reveal()
+  }
+
+function getNextGuidance({ labels, level }: RevealGuidance) {
+  if (level === 'cue')
+    return { next: 'hint', label: labels?.hint ?? 'Hint' } as const
+  return level === 'hint'
+    ? ({ next: 'full', label: labels?.answer ?? 'Answer' } as const)
+    : ({ next: 'cue', label: labels?.hide ?? 'Hide' } as const)
+}
+
+/** A hidden answer keeps its place, so the page does not move when it opens. */
+function RevealAnswer({
+  answerMinLines,
   children,
+  id,
+  visible,
+}: RevealAnswerProps) {
+  return (
+    <Styled.PromptAnswer
+      id={id}
+      $revealed={visible}
+      $minLines={answerMinLines}
+      aria-hidden={!visible}
+      inert={!visible}
+    >
+      {children}
+    </Styled.PromptAnswer>
+  )
+}
+
+function GuidanceAnswers({
+  answer,
+  answerMinLines,
+  guidance,
+  hintId,
+}: GuidanceAnswersProps) {
+  return (
+    <>
+      <RevealAnswer
+        id={hintId}
+        answerMinLines={answerMinLines}
+        visible={guidance.level === 'hint'}
+      >
+        {guidance.hint}
+      </RevealAnswer>
+      <RevealAnswer
+        answerMinLines={answerMinLines}
+        visible={guidance.level === 'full'}
+      >
+        {answer}
+      </RevealAnswer>
+    </>
+  )
+}
+
+/** One button below the question walks through hint, answer and hide. */
+function InlineGuidance({
+  answer,
+  answerId,
+  answerMinLines,
+  children,
+  guidance,
+  onClick,
+  type,
+  ...props
+}: InlineGuidanceProps) {
+  const { label, next } = getNextGuidance(guidance)
+  return (
+    <Styled.PromptPanel>
+      <Styled.GuidedQuestion id={`${answerId}-question`}>
+        {children}
+      </Styled.GuidedQuestion>
+      <Styled.GuidanceButton
+        {...props}
+        type={type}
+        aria-label={label}
+        aria-describedby={`${answerId}-question`}
+        aria-controls={answerId}
+        aria-expanded={guidance.level !== 'cue'}
+        onClick={createClickHandler(onClick, () => {
+          guidance.onChange(next)
+          playFeedbackSound(next === 'hint' ? 'hint' : 'question')
+        })}
+      >
+        {label}
+      </Styled.GuidanceButton>
+      <Styled.GuidanceContent id={answerId} aria-live="polite">
+        <GuidanceAnswers
+          answer={answer}
+          answerMinLines={answerMinLines}
+          guidance={guidance}
+        />
+      </Styled.GuidanceContent>
+    </Styled.PromptPanel>
+  )
+}
+
+/** The question itself is the button, with its answer below. */
+function RevealPrompt({
+  answer,
+  answerId,
+  answerMinLines,
+  children,
+  guidance,
+  marker,
+  onClick,
+  revealed,
+  type,
+  ...props
+}: RevealPromptProps) {
+  const supportId = props['aria-controls'] ?? answerId
+  const opened = guidance ? guidance.level !== 'cue' : revealed
+  const plainMarker = typeof marker === 'string' || typeof marker === 'number'
+  return (
+    <Styled.PromptPanel>
+      <Styled.PromptTrigger
+        {...props}
+        onClick={createClickHandler(onClick, () => {
+          guidance?.onChange(guidance.level === 'full' ? 'cue' : 'full')
+          playFeedbackSound('question')
+        })}
+        type={type}
+        aria-expanded={props['aria-expanded'] ?? opened}
+        aria-controls={supportId}
+      >
+        {plainMarker ? <Styled.Marker>{marker}</Styled.Marker> : marker}
+        <span>{children}</span>
+      </Styled.PromptTrigger>
+      {guidance ? (
+        <Styled.GuidanceContent
+          id={supportId}
+          aria-live="polite"
+          data-question-support=""
+        >
+          <GuidanceAnswers
+            answer={answer}
+            answerMinLines={answerMinLines}
+            guidance={guidance}
+            hintId={`${supportId}-hint`}
+          />
+        </Styled.GuidanceContent>
+      ) : (
+        <RevealAnswer
+          id={supportId}
+          answerMinLines={answerMinLines}
+          visible={revealed}
+        >
+          {answer}
+        </RevealAnswer>
+      )}
+    </Styled.PromptPanel>
+  )
+}
+
+export function RevealCard({
   type = 'button',
   presentation = 'card',
   answerMinLines = 1,
   guidance,
   guidanceControl = 'inline',
-  onClick,
+  marker,
+  revealed,
   ...props
 }: RevealCardProps) {
   const answerId = useId()
-  const promptSupportId = props['aria-controls'] ?? answerId
-  if (guidance && guidanceControl === 'inline') {
-    const next =
-      guidance.level === 'cue'
-        ? 'hint'
-        : guidance.level === 'hint'
-          ? 'full'
-          : 'cue'
-    const label =
-      guidance.level === 'cue'
-        ? (guidance.labels?.hint ?? 'Hint')
-        : guidance.level === 'hint'
-          ? (guidance.labels?.answer ?? 'Answer')
-          : (guidance.labels?.hide ?? 'Hide')
-    return (
-      <Styled.PromptPanel>
-        <Styled.GuidedQuestion id={`${answerId}-question`}>
-          {children}
-        </Styled.GuidedQuestion>
-        <Styled.GuidanceButton
-          {...props}
-          type={type}
-          aria-label={label}
-          aria-describedby={`${answerId}-question`}
-          aria-controls={answerId}
-          aria-expanded={guidance.level !== 'cue'}
-          onClick={(event) => {
-            onClick?.(event)
-            if (!event.defaultPrevented) {
-              guidance.onChange(next)
-              playFeedbackSound(next === 'hint' ? 'hint' : 'question')
-            }
-          }}
-        >
-          {label}
-        </Styled.GuidanceButton>
-        <Styled.GuidanceContent id={answerId} aria-live="polite">
-          <Styled.PromptAnswer
-            $revealed={guidance.level === 'hint'}
-            $minLines={answerMinLines}
-            aria-hidden={guidance.level !== 'hint'}
-            inert={guidance.level !== 'hint'}
-          >
-            {guidance.hint}
-          </Styled.PromptAnswer>
-          <Styled.PromptAnswer
-            $revealed={guidance.level === 'full'}
-            $minLines={answerMinLines}
-            aria-hidden={guidance.level !== 'full'}
-            inert={guidance.level !== 'full'}
-          >
-            {answer}
-          </Styled.PromptAnswer>
-        </Styled.GuidanceContent>
-      </Styled.PromptPanel>
-    )
-  }
+  const shared = { ...props, answerId, answerMinLines, type }
+  if (guidance && guidanceControl === 'inline')
+    return <InlineGuidance {...shared} guidance={guidance} />
   if (presentation === 'prompt')
     return (
-      <Styled.PromptPanel>
-        <Styled.PromptTrigger
-          {...props}
-          onClick={(event) => {
-            onClick?.(event)
-            if (!event.defaultPrevented) {
-              guidance?.onChange(guidance.level === 'full' ? 'cue' : 'full')
-              playFeedbackSound('question')
-            }
-          }}
-          type={type}
-          aria-expanded={
-            props['aria-expanded'] ??
-            (guidance ? guidance.level !== 'cue' : revealed)
-          }
-          aria-controls={promptSupportId}
-        >
-          {typeof marker === 'string' || typeof marker === 'number' ? (
-            <Styled.Marker>{marker}</Styled.Marker>
-          ) : (
-            marker
-          )}
-          <span>{children}</span>
-        </Styled.PromptTrigger>
-        {guidance ? (
-          <Styled.GuidanceContent
-            id={promptSupportId}
-            aria-live="polite"
-            data-question-support=""
-          >
-            <Styled.PromptAnswer
-              id={`${promptSupportId}-hint`}
-              $revealed={guidance.level === 'hint'}
-              $minLines={answerMinLines}
-              aria-hidden={guidance.level !== 'hint'}
-              inert={guidance.level !== 'hint'}
-            >
-              {guidance.hint}
-            </Styled.PromptAnswer>
-            <Styled.PromptAnswer
-              $revealed={guidance.level === 'full'}
-              $minLines={answerMinLines}
-              aria-hidden={guidance.level !== 'full'}
-              inert={guidance.level !== 'full'}
-            >
-              {answer}
-            </Styled.PromptAnswer>
-          </Styled.GuidanceContent>
-        ) : (
-          <Styled.PromptAnswer
-            id={promptSupportId}
-            $revealed={revealed}
-            $minLines={answerMinLines}
-            aria-hidden={!revealed}
-            inert={!revealed}
-          >
-            {answer}
-          </Styled.PromptAnswer>
-        )}
-      </Styled.PromptPanel>
+      <RevealPrompt
+        {...shared}
+        guidance={guidance}
+        marker={marker}
+        revealed={revealed}
+      />
     )
+  const { answer, children, onClick, ...button } = props
   return (
     <Styled.Reveal
-      {...props}
-      onClick={(event) => {
-        onClick?.(event)
-        if (!event.defaultPrevented) playFeedbackSound('question')
-      }}
+      {...button}
+      onClick={createClickHandler(onClick, () => {
+        playFeedbackSound('question')
+      })}
       type={type}
       aria-expanded={revealed}
     >

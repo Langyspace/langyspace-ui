@@ -1,5 +1,8 @@
 import { css, styled } from 'styled-components'
-import { fieldControlStyles } from '../../foundations/fields'
+import {
+  fieldControlStyles,
+  getFocusedBorderColor,
+} from '../../foundations/fields'
 import type { FieldControlStyleProps } from '../../foundations/fields'
 import { theme } from '../../foundations/theme/theme'
 import { resolveTheme } from '../../foundations/theme/resolveTheme'
@@ -75,12 +78,7 @@ export const Dropzone = styled.div.withConfig({
   }
   &:has(input:focus-visible) {
     box-shadow: ${(p) => resolveTheme(p).shadows?.focusHalo ?? theme.shadows.focusHalo};
-    border-color: ${(p) =>
-      p.$invalid
-        ? (resolveTheme(p).colors?.feedback.danger ??
-          theme.colors.feedback.danger)
-        : (resolveTheme(p).semantic?.border.strong ??
-          theme.semantic.border.strong)};
+    border-color: ${getFocusedBorderColor};
   }
   ${({ $disabled }) =>
     $disabled &&

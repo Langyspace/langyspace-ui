@@ -1,4 +1,3 @@
-import { useState } from 'react'
 import {
   CalendarDay,
   CalendarDayNumber,
@@ -7,6 +6,7 @@ import {
 import * as Styled from './ScheduleCalendar.styles'
 import type { ScheduleCalendarBodyProps } from './ScheduleCalendar.types'
 import { resolveScheduleCalendarLabels } from './scheduleCalendarLabels'
+import { useExpandedDays } from './useExpandedDays'
 
 export function MonthView({
   days,
@@ -17,7 +17,7 @@ export function MonthView({
   onSlotClick,
 }: ScheduleCalendarBodyProps) {
   const text = resolveScheduleCalendarLabels(labels)
-  const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+  const { expanded, toggleDay } = useExpandedDays()
 
   return (
     <div>
@@ -90,10 +90,7 @@ export function MonthView({
                   <Styled.More
                     aria-expanded={Boolean(expanded[day.id])}
                     onClick={() => {
-                      setExpanded((current) => ({
-                        ...current,
-                        [day.id]: !current[day.id],
-                      }))
+                      toggleDay(day.id)
                     }}
                   >
                     {expanded[day.id]

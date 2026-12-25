@@ -1,13 +1,12 @@
 import { useCallback, useEffect, useRef, useReducer } from 'react'
 import { playRouletteSpinSound } from '../../internal/feedbackSounds'
-import { VocabularyControls } from './VocabularyControls'
+import { RoulettePanel, RouletteRim, RouletteRotor } from './RouletteParts'
 import {
   initialRouletteRound,
   rouletteRoundReducer,
   nextRouletteEntry,
   rouletteAngle,
   rouletteBank,
-  rouletteSector,
   rouletteSegments,
   rouletteSpinDuration,
   rouletteTickTimes,
@@ -48,6 +47,7 @@ function RouletteRound({
     ...labels,
   }
   const exhausted = bank.length > 0 && used.size === bank.length
+  const spinLabel = exhausted ? text.newRound : text.spin
   const segments = rouletteSegments(bank)
   const clearPending = useCallback(() => {
     clearTimeout(timerRef.current)
@@ -108,44 +108,8 @@ function RouletteRound({
     <S.Root {...props} aria-busy={!!pending} data-question-roulette="true">
       <S.Layout>
         <S.Wheel>
-          <S.Rotor
-            aria-hidden="true"
-            viewBox="0 0 320 320"
-            $rotation={rotation}
-          >
-            {segments.map((segment) => {
-              const angle = segment.center
-              const radians = ((angle - 90) * Math.PI) / 180
-              const x = 160 + 108 * Math.cos(radians)
-              const y = 160 + 108 * Math.sin(radians)
-              return (
-                <g key={segment.topic.id}>
-                  <S.Sector
-                    d={rouletteSector(segment.start, segment.end)}
-                    $alternate={segment.topicIndex % 2 === 0}
-                  />
-                  <S.Topic x={x} y={y} transform={`rotate(${angle} ${x} ${y})`}>
-                    {segment.topic.label}
-                  </S.Topic>
-                </g>
-              )
-            })}
-          </S.Rotor>
-          <S.Rim aria-hidden="true" viewBox="0 0 320 320">
-            <circle cx="160" cy="160" r="158" />
-            {Array.from({ length: 24 }, (_, index) => {
-              const angle = (index * Math.PI) / 12
-              return (
-                <circle
-                  key={angle}
-                  cx={160 + 156 * Math.cos(angle)}
-                  cy={160 + 156 * Math.sin(angle)}
-                  r={index % 6 === 0 ? 3.2 : 1.4}
-                  data-major={index % 6 === 0 || undefined}
-                />
-              )
-            })}
-          </S.Rim>
+          <RouletteRotor rotation={rotation} segments={segments} />
+          <RouletteRim />
           <S.Pointer aria-hidden="true" viewBox="0 0 24 24">
             <path d="M3 3h18L12 19z" />
           </S.Pointer>
@@ -155,48 +119,23 @@ function RouletteRound({
             disabled={disabled || !bank.length}
             aria-disabled={!!pending || undefined}
             onClick={draw}
-            aria-label={
-              pending ? text.spinning : exhausted ? text.newRound : text.spin
-            }
+            aria-label={pending ? text.spinning : spinLabel}
           >
-            {exhausted && !pending ? text.newRound : text.spin}
+            {pending ? text.spin : spinLabel}
           </S.Spin>
         </S.Wheel>
-        <S.Panel>
-          <S.Meta>
-            <span>
-              {pending ? text.spinning : (selected?.topic.label ?? text.ready)}
-            </span>
-            <span aria-label={text.progress}>
-              {used.size} / {bank.length}
-            </span>
-          </S.Meta>
-          <S.Content role="status" aria-live="polite" aria-atomic="true">
-            {selected && !pending ? (
-              <S.Prompt>{selected.question.prompt}</S.Prompt>
-            ) : (
-              <S.Placeholder>
-                {bank.length ? '?' : text.unavailable}
-              </S.Placeholder>
-            )}
-          </S.Content>
-          {!pending && selected?.question.hint && hint ? (
-            <S.Hint>{selected.question.hint}</S.Hint>
-          ) : null}
-          {!pending && selected?.question.hint ? (
-            <S.Footer>
-              <VocabularyControls
-                density="compact"
-                showInitial={hint}
-                hintDisabled={disabled || !!pending}
-                labels={{ hint: hint ? text.hideHint : text.hint }}
-                onToggleInitial={() => {
-                  dispatch({ type: 'toggleHint' })
-                }}
-              />
-            </S.Footer>
-          ) : null}
-        </S.Panel>
+        <RoulettePanel
+          count={bank.length}
+          disabled={disabled}
+          hint={hint}
+          pending={!!pending}
+          selected={selected}
+          text={text}
+          used={used.size}
+          onToggleHint={() => {
+            dispatch({ type: 'toggleHint' })
+          }}
+        />
       </S.Layout>
     </S.Root>
   )

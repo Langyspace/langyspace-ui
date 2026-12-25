@@ -1,12 +1,15 @@
-import { useId, useRef, useState } from 'react'
+import { useId, useRef } from 'react'
 import { Avatar } from '../Avatar/Avatar'
 import { Button } from '../Button/Button'
 import { playFeedbackSound } from '../../internal/feedbackSounds'
+import { useTranscript } from './useTranscript'
 import { useVoiceMessageAudio } from './useVoiceMessageAudio'
+import { formatTime, getPlaybackStatus } from './VoiceMessage.logic'
 import * as Styled from './VoiceMessageExercise.styles'
 import type {
+  RecordingPlayerProps,
   RecordingProps,
-  TranscriptOverride,
+  RecordingTranscriptProps,
 } from './VoiceMessageRecording.types'
 
 const wave = [
@@ -36,9 +39,143 @@ const wave = [
   { id: 'x', height: 22 },
 ]
 
-function formatTime(seconds: number) {
-  const value = Number.isFinite(seconds) ? Math.max(0, Math.floor(seconds)) : 0
-  return `${Math.floor(value / 60)}:${String(value % 60).padStart(2, '0')}`
+function PlayButton({
+  active,
+  audio,
+  id,
+  labels,
+  media,
+  playRef,
+  transcriptVisible,
+}: Omit<RecordingPlayerProps, 'contact' | 'duration'>) {
+  const status = getPlaybackStatus(media.status, active)
+  const loading = status === 'loading'
+  const playing = loading || status === 'playing'
+  const startLabel = status === 'ended' ? labels.replay : labels.play
+  const playLabel = playing ? labels.pause : startLabel
+  return (
+    <Styled.Play
+      ref={playRef}
+      aria-label={playLabel}
+      aria-busy={loading || undefined}
+      title={loading ? labels.loading : playLabel}
+      aria-controls={`${id}-transcript`}
+      aria-describedby={transcriptVisible ? undefined : `${id}-transcript-hint`}
+      disabled={!audio.src || !active}
+      onClick={() => {
+        media.toggle()
+      }}
+    >
+      <svg
+        aria-hidden="true"
+        width="14"
+        height="14"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+      >
+        <path d={playing ? 'M6 4h4v16H6zm8 0h4v16h-4z' : 'M7 4v16l13-8z'} />
+      </svg>
+    </Styled.Play>
+  )
+}
+
+function RecordingPlayer({
+  contact,
+  duration,
+  ...playback
+}: RecordingPlayerProps) {
+  const { active, audio, labels, media } = playback
+  const progress = duration > 0 ? Math.min(1, media.elapsed / duration) : 0
+  return (
+    <Styled.Player>
+      <PlayButton {...playback} />
+      <Styled.Wave aria-hidden="true">
+        {wave.map(({ id, height }, index) => (
+          <Styled.Bar
+            key={id}
+            $height={height}
+            $played={progress > index / wave.length}
+          />
+        ))}
+      </Styled.Wave>
+      <Styled.Speed
+        aria-label={`${labels.speed}: ${media.speed}x`}
+        disabled={!audio.src || !active}
+        onClick={media.changeSpeed}
+      >
+        {media.speed}x
+      </Styled.Speed>
+      <Avatar
+        imageUrl={contact.avatarUrl}
+        initials={contact.name.slice(0, 2)}
+        size="xs"
+      />
+    </Styled.Player>
+  )
+}
+
+function InteractiveTranscript({
+  active,
+  audio,
+  id,
+  labels,
+  transcript: { toggle, visible },
+}: RecordingTranscriptProps) {
+  return (
+    <>
+      <Styled.TranscriptToggle
+        aria-label={visible ? labels.hideTranscript : labels.showTranscript}
+        aria-expanded={visible}
+        aria-pressed={visible}
+        aria-controls={`${id}-transcript`}
+        aria-describedby={visible ? `${id}-transcript-text` : undefined}
+        disabled={!active}
+        onClick={() => {
+          toggle()
+          playFeedbackSound('hint')
+        }}
+      >
+        {visible ? (
+          <span id={`${id}-transcript-text`}>{audio.transcript}</span>
+        ) : (
+          labels.transcript
+        )}
+      </Styled.TranscriptToggle>
+      {!visible ? (
+        <span hidden id={`${id}-transcript-hint`}>
+          {labels.transcriptHidden}
+        </span>
+      ) : null}
+    </>
+  )
+}
+
+function RecordingTranscript(props: RecordingTranscriptProps) {
+  const {
+    audio,
+    id,
+    labels,
+    transcript: { canToggle, visible },
+  } = props
+  const text = visible ? (
+    <p>{audio.transcript}</p>
+  ) : (
+    <Styled.Hint id={`${id}-transcript-hint`}>
+      {labels.transcriptHidden}
+    </Styled.Hint>
+  )
+  return (
+    <Styled.Transcript
+      $visible={canToggle || visible}
+      data-transcript-interactive={canToggle || undefined}
+      id={`${id}-transcript`}
+      aria-live="polite"
+      role="region"
+      aria-label={labels.transcriptRegion ?? labels.transcript}
+    >
+      {canToggle ? <InteractiveTranscript {...props} /> : text}
+    </Styled.Transcript>
+  )
 }
 
 /** One native recording bubble reused by single- and multi-message conversations. */
@@ -55,44 +192,19 @@ export function VoiceMessageRecording({
   onPlaybackStart,
 }: RecordingProps) {
   const playRef = useRef<HTMLButtonElement>(null)
-  const [transcriptOverride, setTranscriptOverride] =
-    useState<TranscriptOverride>()
+  const transcript = useTranscript({
+    followUpStarted,
+    playCount: media.playCount,
+    transcriptReveal,
+    transcriptToggle,
+  })
   const duration = media.duration || audio.duration || 0
-  const progress = duration > 0 ? Math.min(1, media.elapsed / duration) : 0
-  const playing =
-    active && (media.status === 'playing' || media.status === 'loading')
-  const loading = active && media.status === 'loading'
-  const status =
-    !active && (media.status === 'playing' || media.status === 'loading')
-      ? 'paused'
-      : media.status
-  const manualTranscript = transcriptReveal === 'manual-after-replay'
-  const transcriptPass = transcriptReveal === 'third-listen' ? 3 : 2
-  const transcriptUnlocked =
-    media.playCount >= transcriptPass && (!manualTranscript || followUpStarted)
-  const automaticReveal = transcriptUnlocked && !manualTranscript
-  // A manual hide before the threshold never cancels the scheduled automatic reveal.
-  // Once it has opened automatically, a teacher's Hide remains in effect on later plays.
-  const transcriptVisible =
-    transcriptOverride &&
-    !(automaticReveal && transcriptOverride.beforeAutomaticReveal)
-      ? transcriptOverride.visible
-      : automaticReveal
-  const canToggleTranscript =
-    transcriptToggle || (manualTranscript && transcriptUnlocked)
-  const transcriptAction = transcriptVisible
-    ? labels.hideTranscript
-    : labels.showTranscript
-  const playLabel = playing
-    ? labels.pause
-    : media.status === 'ended'
-      ? labels.replay
-      : labels.play
+  const shared = { active, audio, id, labels }
 
   return (
     <Styled.VoiceBubble
       data-audio-id={audio.id}
-      data-playback={status}
+      data-playback={getPlaybackStatus(media.status, active)}
       data-listens={media.playCount}
     >
       {/* eslint-disable-next-line jsx-a11y/media-has-caption -- The named transcript region below unlocks after the configured listening pass for this exercise. */}
@@ -103,110 +215,21 @@ export function VoiceMessageRecording({
         {...media.events}
         onPlay={(event) => onPlaybackStart?.(event.currentTarget)}
       />
-      <Styled.Player>
-        <Styled.Play
-          ref={playRef}
-          aria-label={playLabel}
-          aria-busy={loading || undefined}
-          title={loading ? labels.loading : playLabel}
-          aria-controls={`${id}-transcript`}
-          aria-describedby={
-            transcriptVisible ? undefined : `${id}-transcript-hint`
-          }
-          disabled={!audio.src || !active}
-          onClick={() => {
-            media.toggle()
-          }}
-        >
-          <svg
-            aria-hidden="true"
-            width="14"
-            height="14"
-            viewBox="0 0 24 24"
-            fill="currentColor"
-          >
-            {playing ? (
-              <path d="M6 4h4v16H6zm8 0h4v16h-4z" />
-            ) : (
-              <path d="M7 4v16l13-8z" />
-            )}
-          </svg>
-        </Styled.Play>
-        <Styled.Wave aria-hidden="true">
-          {wave.map(({ id: barId, height }, index) => (
-            <Styled.Bar
-              key={barId}
-              $height={height}
-              $played={progress > index / wave.length}
-            />
-          ))}
-        </Styled.Wave>
-        <Styled.Speed
-          aria-label={`${labels.speed}: ${media.speed}x`}
-          disabled={!audio.src || !active}
-          onClick={media.changeSpeed}
-        >
-          {media.speed}x
-        </Styled.Speed>
-        <Avatar
-          imageUrl={contact.avatarUrl}
-          initials={contact.name.slice(0, 2)}
-          size="xs"
-        />
-      </Styled.Player>
+      <RecordingPlayer
+        {...shared}
+        contact={contact}
+        duration={duration}
+        media={media}
+        playRef={playRef}
+        transcriptVisible={transcript.visible}
+      />
       <Styled.Meta>
         <span>
           {formatTime(media.elapsed)} / {formatTime(duration)}
         </span>
         <time>{audio.timestamp}</time>
       </Styled.Meta>
-      <Styled.Transcript
-        $visible={canToggleTranscript || transcriptVisible}
-        data-transcript-interactive={canToggleTranscript || undefined}
-        id={`${id}-transcript`}
-        aria-live="polite"
-        role="region"
-        aria-label={labels.transcriptRegion ?? labels.transcript}
-      >
-        {canToggleTranscript ? (
-          <>
-            <Styled.TranscriptToggle
-              aria-label={transcriptAction}
-              aria-expanded={transcriptVisible}
-              aria-pressed={transcriptVisible}
-              aria-controls={`${id}-transcript`}
-              aria-describedby={
-                transcriptVisible ? `${id}-transcript-text` : undefined
-              }
-              disabled={!active}
-              onClick={() => {
-                setTranscriptOverride({
-                  visible: !transcriptVisible,
-                  beforeAutomaticReveal: !automaticReveal,
-                })
-                playFeedbackSound('hint')
-              }}
-            >
-              {transcriptVisible ? (
-                <span id={`${id}-transcript-text`}>{audio.transcript}</span>
-              ) : (
-                labels.transcript
-              )}
-            </Styled.TranscriptToggle>
-            {!transcriptVisible ? (
-              <span hidden id={`${id}-transcript-hint`}>
-                {labels.transcriptHidden}
-              </span>
-            ) : null}
-          </>
-        ) : transcriptVisible ? (
-          <p>{audio.transcript}</p>
-        ) : (
-          <Styled.Hint id={`${id}-transcript-hint`}>
-            {labels.transcriptHidden}
-          </Styled.Hint>
-        )}
-      </Styled.Transcript>
+      <RecordingTranscript {...shared} transcript={transcript} />
       {!audio.src ? <Styled.Hint>{labels.audioUnavailable}</Styled.Hint> : null}
       {media.status === 'error' ? (
         <Styled.Error role="alert">

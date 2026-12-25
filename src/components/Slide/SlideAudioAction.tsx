@@ -1,6 +1,40 @@
 import { IconButton } from '../IconButton/IconButton'
-import type { SlideAudioActionProps } from './SlideAudioAction.types'
+import type {
+  SlideAudioActionProps,
+  SlideAudioStatus,
+} from './SlideAudioAction.types'
 import * as Styled from './SlideAudioAction.styles'
+
+function getActionLabel(
+  status: SlideAudioStatus,
+  contentKind: NonNullable<SlideAudioActionProps['contentKind']>,
+) {
+  const labels: Record<SlideAudioStatus, string> = {
+    idle: `Play ${contentKind}`,
+    loading: 'Cancel audio',
+    playing: `Pause ${contentKind}`,
+    paused: `Continue ${contentKind}`,
+    ended: 'Play again',
+    error: 'Retry audio',
+  }
+  return labels[status]
+}
+
+function getStatusIcon(status: SlideAudioStatus) {
+  if (status === 'playing') return <path d="M6 4h4v16H6zm8 0h4v16h-4z" />
+  if (status === 'error')
+    return <path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z" />
+  if (status !== 'loading') return <path d="M7 4v16l13-8z" />
+  return (
+    <path
+      d="m18 6-12 12M6 6l12 12"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.2"
+      strokeLinecap="round"
+    />
+  )
+}
 
 export function SlideAudioAction({
   context,
@@ -11,18 +45,7 @@ export function SlideAudioAction({
   onClick,
   onRestart,
 }: SlideAudioActionProps) {
-  const action =
-    status === 'playing'
-      ? `Pause ${contentKind}`
-      : status === 'paused'
-        ? `Continue ${contentKind}`
-        : status === 'loading'
-          ? 'Cancel audio'
-          : status === 'ended'
-            ? 'Play again'
-            : status === 'error'
-              ? 'Retry audio'
-              : `Play ${contentKind}`
+  const action = getActionLabel(status, contentKind)
   const label = `${action}: ${context}`
   const playback = (
     <IconButton
@@ -46,21 +69,7 @@ export function SlideAudioAction({
         viewBox="0 0 24 24"
         fill="currentColor"
       >
-        {status === 'playing' ? (
-          <path d="M6 4h4v16H6zm8 0h4v16h-4z" />
-        ) : status === 'loading' ? (
-          <path
-            d="m18 6-12 12M6 6l12 12"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2.2"
-            strokeLinecap="round"
-          />
-        ) : status === 'error' ? (
-          <path d="M12 5V2L7 6l5 4V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z" />
-        ) : (
-          <path d="M7 4v16l13-8z" />
-        )}
+        {getStatusIcon(status)}
       </svg>
     </IconButton>
   )

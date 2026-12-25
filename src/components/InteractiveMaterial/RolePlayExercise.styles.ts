@@ -5,7 +5,12 @@ import { resolveTheme } from '../../foundations/theme/resolveTheme'
 import { resolveSlideTheme } from '../../foundations/theme/resolveSlideTheme'
 import { Pressable } from '../Pressable'
 import * as Common from './Material.shared.styles'
-import type { RolePlayExerciseProps } from './RolePlayExercise.types'
+import type {
+  RolePlayExerciseProps,
+  RolePlayStepStyleProps,
+} from './RolePlayExercise.types'
+
+type ThemeProps = Parameters<typeof resolveTheme>[0]
 const splitTracks = css`
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
 `
@@ -58,22 +63,29 @@ export const Scene = styled(Common.Surface)<{
     margin: 0;
   }
 `
-export const Step = styled(Pressable)<{
-  $done: boolean
-  $compact: boolean
-  $tracker?: boolean
-  $current?: boolean
-}>`
+const successTone = (p: ThemeProps) =>
+  resolveTheme(p).semantic?.status.success ?? theme.semantic.status.success
+
+/** The next step stands out, then the finished ones; the others stay quiet. */
+const stepColor = (
+  p: ThemeProps & Pick<RolePlayStepStyleProps, '$current' | '$done'>,
+  quiet: 'border' | 'muted',
+) => {
+  if (p.$current) return resolveSlideTheme(p).indicator
+  return p.$done ? successTone(p).foreground : resolveSlideTheme(p)[quiet]
+}
+
+export const Step = styled(Pressable)<RolePlayStepStyleProps>`
   display: flex;
   align-items: center;
   gap: ${theme.spacing[3]};
   border: 1.5px solid
-    ${(p) => (p.$done ? (resolveTheme(p).semantic?.status.success.foreground ?? theme.semantic.status.success.foreground) : Common.recipe(p).border)};
+    ${(p) => (p.$done ? successTone(p).foreground : Common.recipe(p).border)};
   border-radius: ${theme.radius.xl};
   padding: ${(p) => (p.$compact ? theme.spacing[2] : theme.spacing[3])}
     ${theme.spacing[4]};
-  background: ${(p) => (p.$done ? (resolveTheme(p).semantic?.status.success.background ?? theme.semantic.status.success.background) : Common.recipe(p).surface)};
-  color: ${(p) => (p.$done ? (resolveTheme(p).semantic?.status.success.foreground ?? theme.semantic.status.success.foreground) : Common.recipe(p).foreground)};
+  background: ${(p) => (p.$done ? successTone(p).background : Common.recipe(p).surface)};
+  color: ${(p) => (p.$done ? successTone(p).foreground : Common.recipe(p).foreground)};
   font: inherit;
   font-size: ${(p) => (p.$compact ? theme.typography.fontSize.sm : 'inherit')};
   font-weight: 500;
@@ -91,15 +103,14 @@ export const Step = styled(Pressable)<{
           padding: ${theme.spacing[2]} ${theme.spacing[3]};
           border-radius: ${(p) => resolveSlideTheme(p).panelRadius};
           font-weight: ${theme.typography.fontWeight.semibold};
-          border-color: ${p.$current ? resolveSlideTheme(p).indicator : p.$done ? (resolveTheme(p).semantic?.status.success.foreground ?? theme.semantic.status.success.foreground) : resolveSlideTheme(p).border};
+          border-color: ${stepColor(p, 'border')};
           > span:first-child {
             width: ${theme.spacing[6]};
             height: ${theme.spacing[6]};
-            border: 2px solid
-              ${p.$current ? resolveSlideTheme(p).indicator : p.$done ? (resolveTheme(p).semantic?.status.success.foreground ?? theme.semantic.status.success.foreground) : resolveSlideTheme(p).border};
+            border: 2px solid ${stepColor(p, 'border')};
             border-radius: ${theme.radius.sm};
             background: transparent;
-            color: ${p.$current ? resolveSlideTheme(p).indicator : p.$done ? (resolveTheme(p).semantic?.status.success.foreground ?? theme.semantic.status.success.foreground) : resolveSlideTheme(p).muted};
+            color: ${stepColor(p, 'muted')};
           }
         `
       : undefined}

@@ -56,3 +56,33 @@ export interface FlashcardSessionProps extends Omit<
   obscured?: boolean
   feedback?: ReactNode
 }
+
+/** What the front of a card shows, after the picture had a chance to load. */
+export interface FlashcardFrontContent {
+  image?: FlashcardSessionCard['image']
+  symbol?: string
+  /** The picture alone is the question. */
+  visualOnly: boolean
+  /** The sentence alone is the question. */
+  promptOnly: boolean
+}
+
+export type FlashcardSessionFrontProps = Required<
+  Pick<FlashcardSessionProps, 'card' | 'disabled' | 'labels'>
+> &
+  Pick<FlashcardSessionProps, 'audio' | 'flipButtonRef' | 'onFlip'> & {
+    front: FlashcardFrontContent
+    onImageError: () => void
+  }
+
+export type FlashcardSessionBackProps = Required<
+  Pick<FlashcardSessionProps, 'card' | 'disabled'>
+> &
+  Pick<FlashcardSessionProps, 'audio'>
+
+export type FlashcardSessionRatingsProps = Required<
+  Pick<FlashcardSessionProps, 'disabled' | 'ratings'>
+> &
+  Pick<FlashcardSessionProps, 'firstRatingRef' | 'onRate' | 'selectedGrade'> & {
+    question: string
+  }

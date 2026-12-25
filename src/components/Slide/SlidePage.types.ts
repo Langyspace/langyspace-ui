@@ -55,3 +55,18 @@ export interface SlidePageProps extends Omit<
   density?: 'regular' | 'compact' | 'dense'
   tone?: 'default' | 'inverse'
 }
+
+export type SlidePageHeadingProps = Pick<
+  SlidePageProps,
+  'eyebrow' | 'instruction' | 'title' | 'titleAudio'
+> &
+  Required<Pick<SlidePageProps, 'tone'>>
+
+export type SlidePageConversationProps = Pick<
+  SlidePageProps,
+  'children' | 'questions' | 'questionsTitle'
+> &
+  Required<Pick<SlidePageProps, 'columnAlignment'>> & {
+    panels: Pick<CompactQuestionViewProps, 'view' | 'setView'>
+    reference: string
+  }

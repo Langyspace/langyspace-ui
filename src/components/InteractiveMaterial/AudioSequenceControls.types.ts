@@ -1,3 +1,4 @@
+import type { SimulationIconProps } from './SimulationIcon.types'
 import type { ComponentPropsWithRef, ReactNode } from 'react'
 export interface AudioSequenceControlsProps extends ComponentPropsWithRef<'div'> {
   index: number
@@ -34,4 +35,31 @@ export interface AudioSequenceControlsProps extends ComponentPropsWithRef<'div'>
     replay: string
     progress: string
   }>
+}
+
+export interface TransportButtonProps extends Pick<
+  ComponentPropsWithRef<'button'>,
+  'disabled' | 'onClick' | 'title'
+> {
+  $compact?: boolean
+  $primary?: boolean
+  icon: SimulationIconProps['name']
+  label: string
+}
+
+export type AudioTransportProps = Pick<
+  AudioSequenceControlsProps,
+  'index' | 'onNext' | 'onPrevious' | 'onReplay' | 'playback' | 'supportAction'
+> & {
+  disabled: boolean
+  loading: boolean
+  total: number
+  text: Required<NonNullable<AudioSequenceControlsProps['labels']>>
+}
+
+export type AudioSupportButtonProps = Pick<
+  AudioTransportProps,
+  'disabled' | 'supportAction'
+> & {
+  compact: boolean
 }

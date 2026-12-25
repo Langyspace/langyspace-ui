@@ -5,3 +5,14 @@ export interface PreparedAudioPlaybackOptions {
   onFailure: () => void
   onStarted?: () => void
 }
+
+export interface PreparedAudioFailure {
+  name: unknown
+  /** The person paused it; nothing went wrong. */
+  pausedOnPurpose: boolean
+  position: number
+  /** Worth loading once more. */
+  recoverable: boolean
+  /** Goes on from the position where the speech stopped. */
+  resumes: boolean
+}

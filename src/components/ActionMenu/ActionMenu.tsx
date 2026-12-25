@@ -32,7 +32,7 @@ export function ActionMenu({
 }: ActionMenuProps) {
   const {
     activeItemId,
-    focusTrigger,
+    closeMenu,
     handleMenuKeyDown,
     handleTriggerKeyDown,
     isMenuOpen,
@@ -42,7 +42,6 @@ export function ActionMenu({
     normalizedItems,
     openWithIntent,
     position,
-    requestOpen,
     rootRef,
     setActiveItemId,
     triggerRef,
@@ -77,7 +76,7 @@ export function ActionMenu({
         size={size}
         variant="subtle"
         onClick={() => {
-          if (isOpen) requestOpen(false)
+          if (isOpen) closeMenu(false)
           else openWithIntent('first')
         }}
         onKeyDown={handleTriggerKeyDown}
@@ -127,8 +126,7 @@ export function ActionMenu({
                         role="menuitem"
                         tabIndex={item.id === activeItemId ? 0 : -1}
                         onClick={() => {
-                          requestOpen(false)
-                          focusTrigger()
+                          closeMenu(true)
                           item.onSelect()
                         }}
                         onFocus={() => {

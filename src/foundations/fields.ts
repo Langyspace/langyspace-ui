@@ -15,6 +15,15 @@ const heights = {
   sm: theme.sizes.field.sm,
 } satisfies Record<FieldControlSize, string>
 
+/** An invalid field keeps saying so while it has the focus. */
+export const getFocusedBorderColor = (
+  p: Pick<FieldControlStyleProps, '$invalid'> &
+    Parameters<typeof resolveTheme>[0],
+) =>
+  p.$invalid
+    ? (resolveTheme(p).colors?.feedback.danger ?? theme.colors.feedback.danger)
+    : (resolveTheme(p).semantic?.border.strong ?? theme.semantic.border.strong)
+
 export const fieldControlStyles = css<FieldControlStyleProps>`
   width: 100%;
   min-width: 0;
@@ -50,12 +59,7 @@ export const fieldControlStyles = css<FieldControlStyleProps>`
   }
 
   &:focus-visible {
-    border-color: ${(p) =>
-      p.$invalid
-        ? (resolveTheme(p).colors?.feedback.danger ??
-          theme.colors.feedback.danger)
-        : (resolveTheme(p).semantic?.border.strong ??
-          theme.semantic.border.strong)};
+    border-color: ${getFocusedBorderColor};
     box-shadow: ${(p) => resolveTheme(p).shadows?.focusHalo ?? theme.shadows.focusHalo};
   }
 

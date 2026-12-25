@@ -1,3 +1,5 @@
+import type { MaskedEditOptions } from './CardDetailsFields.types'
+
 export const digits = (value: string, limit: number) =>
   value.replace(/\D/g, '').slice(0, limit)
 
@@ -43,10 +45,7 @@ export const formatPhone = (value: string) => {
 
 export function maskedEdit(
   input: HTMLInputElement,
-  previous: string,
-  limit: number,
-  format: (value: string) => string,
-  inputType?: string,
+  { format, inputType, limit, previous }: MaskedEditOptions,
 ) {
   const caret = input.selectionStart ?? input.value.length
   let value = digits(input.value, limit)

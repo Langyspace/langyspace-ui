@@ -1,16 +1,9 @@
-import {
-  useCallback,
-  useEffect,
-  useLayoutEffect,
-  useMemo,
-  useRef,
-  useState,
-} from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { KeyboardEvent as ReactKeyboardEvent } from 'react'
-import { getActionMenuPosition } from './position'
-import type { ActionMenuPosition } from './position'
+import { focusBesideTrigger, getNextIndex } from './navigation'
 import type { ActionMenuItem, ActionMenuProps } from './ActionMenu.types'
-import { getTabbableElements } from '../../internal/focus'
+import { useMenuPosition } from './useMenuPosition'
+import { useOutsideDismissal } from './useOutsideDismissal'
 import { useControllableState } from '../../internal/useControllableState'
 import { useIsClient } from '../../internal/useIsClient'
 
@@ -39,7 +32,6 @@ export function useActionMenu({
 }: InteractionProps) {
   const canUseDOM = useIsClient()
   const [activeItemId, setActiveItemId] = useState<string | null>(null)
-  const [position, setPosition] = useState<ActionMenuPosition | null>(null)
   const [isOpen, requestOpen] = useControllableState({
     defaultValue: defaultOpen,
     onChange: onOpenChange,
@@ -62,6 +54,14 @@ export function useActionMenu({
     }
   }, [])
 
+  const closeMenu = useCallback(
+    (restoreFocus: boolean) => {
+      requestOpen(false)
+      if (restoreFocus) focusTrigger()
+    },
+    [focusTrigger, requestOpen],
+  )
+
   const focusItem = useCallback((item: ActionMenuItem | undefined) => {
     if (!item) return false
 
@@ -74,65 +74,14 @@ export function useActionMenu({
     return true
   }, [])
 
-  const focusRelativeToTrigger = useCallback((backward: boolean) => {
-    const trigger = triggerRef.current
-    if (!trigger) return
-
-    const menu = menuRef.current
-    const tabbables = getTabbableElements(document).filter(
-      (element) => !menu?.contains(element),
-    )
-    const triggerIndex = tabbables.indexOf(trigger)
-    const target = tabbables[triggerIndex + (backward ? -1 : 1)]
-
-    if (target) target.focus({ preventScroll: true })
-    else trigger.blur()
-  }, [])
-
-  useLayoutEffect(() => {
-    const menu = menuRef.current
-    const trigger = triggerRef.current
-
-    if (!isMenuOpen || !menu || !trigger) {
-      setPosition(null)
-
-      return
-    }
-
-    const updatePosition = () => {
-      const next = getActionMenuPosition({
-        align,
-        menu: menu.getBoundingClientRect(),
-        trigger: trigger.getBoundingClientRect(),
-        viewportHeight: window.innerHeight,
-        viewportWidth: window.innerWidth,
-      })
-
-      setPosition((current) =>
-        current &&
-        current.left === next.left &&
-        current.top === next.top &&
-        current.maxHeight === next.maxHeight &&
-        current.placement === next.placement
-          ? current
-          : next,
-      )
-    }
-
-    updatePosition()
-
-    // Late size changes, such as a web font finishing to load, move the edges.
-    const observer =
-      typeof ResizeObserver === 'undefined'
-        ? null
-        : new ResizeObserver(updatePosition)
-
-    observer?.observe(menu)
-
-    return () => {
-      observer?.disconnect()
-    }
-  }, [align, isMenuOpen, normalizedItems, size])
+  const position = useMenuPosition({
+    align,
+    menuOpen: isMenuOpen,
+    items: normalizedItems,
+    menuRef,
+    size,
+    triggerRef,
+  })
 
   useEffect(() => {
     if (!isMenuOpen || !position || !menuRef.current) return
@@ -154,48 +103,7 @@ export function useActionMenu({
     }
   }, [activeItemId, enabledItems, focusItem, isMenuOpen, position])
 
-  useEffect(() => {
-    if (!isMenuOpen) return
-
-    const handlePointerDown = (event: PointerEvent) => {
-      if (!(event.target instanceof Node)) return
-      if (
-        rootRef.current?.contains(event.target) ||
-        menuRef.current?.contains(event.target)
-      ) {
-        return
-      }
-
-      requestOpen(false)
-    }
-
-    const handleViewportChange = (event: Event) => {
-      if (
-        event.type === 'scroll' &&
-        event.target instanceof Node &&
-        menuRef.current?.contains(event.target)
-      ) {
-        return
-      }
-
-      const shouldRestore = Boolean(
-        document.activeElement &&
-        menuRef.current?.contains(document.activeElement),
-      )
-      requestOpen(false)
-      if (shouldRestore) focusTrigger()
-    }
-
-    document.addEventListener('pointerdown', handlePointerDown, true)
-    document.addEventListener('scroll', handleViewportChange, true)
-    window.addEventListener('resize', handleViewportChange)
-
-    return () => {
-      document.removeEventListener('pointerdown', handlePointerDown, true)
-      document.removeEventListener('scroll', handleViewportChange, true)
-      window.removeEventListener('resize', handleViewportChange)
-    }
-  }, [focusTrigger, isMenuOpen, requestOpen])
+  useOutsideDismissal(isMenuOpen, rootRef, menuRef, closeMenu)
 
   const openWithIntent = (intent: FocusIntent) => {
     focusIntentRef.current = intent
@@ -222,8 +130,7 @@ export function useActionMenu({
     if (event.key === 'Escape') {
       event.preventDefault()
       event.stopPropagation()
-      requestOpen(false)
-      focusTrigger()
+      closeMenu(true)
 
       return
     }
@@ -231,7 +138,7 @@ export function useActionMenu({
     if (event.key === 'Tab') {
       event.preventDefault()
       requestOpen(false)
-      focusRelativeToTrigger(event.shiftKey)
+      focusBesideTrigger(triggerRef.current, menuRef.current, event.shiftKey)
 
       return
     }
@@ -243,21 +150,14 @@ export function useActionMenu({
     const activeIndex = enabledItems.findIndex(
       (item) => item.id === activeItemId,
     )
-    const nextIndex =
-      event.key === 'Home'
-        ? 0
-        : event.key === 'End'
-          ? enabledItems.length - 1
-          : event.key === 'ArrowDown'
-            ? (activeIndex + 1 + enabledItems.length) % enabledItems.length
-            : (activeIndex - 1 + enabledItems.length) % enabledItems.length
-
-    focusItem(enabledItems[nextIndex])
+    focusItem(
+      enabledItems[getNextIndex(event.key, activeIndex, enabledItems.length)],
+    )
   }
 
   return {
     activeItemId,
-    focusTrigger,
+    closeMenu,
     handleMenuKeyDown,
     handleTriggerKeyDown,
     isMenuOpen,
@@ -267,7 +167,6 @@ export function useActionMenu({
     normalizedItems,
     openWithIntent,
     position,
-    requestOpen,
     rootRef,
     setActiveItemId,
     triggerRef,

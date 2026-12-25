@@ -1,4 +1,7 @@
 import type { ComponentPropsWithRef, ReactNode } from 'react'
+/** What the learner sees of a line: only its cue, a short tip or the whole model. */
+export type DialogueSupportLevel = 'cue' | 'hint' | 'full'
+
 export interface DialogueGapStyleProps {
   $revealed: boolean
 }
@@ -50,8 +53,8 @@ export interface LearningDialogueProps extends Omit<
   guidance?: {
     placement?: 'below' | 'line'
     activeLineId?: string
-    level: 'cue' | 'hint' | 'full'
-    onChange: (level: 'cue' | 'hint' | 'full', lineId?: string) => void
+    level: DialogueSupportLevel
+    onChange: (level: DialogueSupportLevel, lineId?: string) => void
   }
   /** Optional ordered support; standard guidance remains unchanged. */
   sequentialGuidance?: {

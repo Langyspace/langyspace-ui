@@ -89,3 +89,34 @@ export interface VoiceMessageExerciseProps extends Omit<
   /** Allow Show/Hide before playback; defaults to true for third-listen. Automatic reveal still applies. */
   transcriptToggle?: boolean
 }
+
+export type ReceivedMessagesProps = Pick<
+  VoiceMessageExerciseProps,
+  'attachment' | 'greeting' | 'videoAttachment'
+> & {
+  active: boolean
+  onVideoOpen: () => void
+}
+
+export type VideoMessageProps = Pick<
+  ReceivedMessagesProps,
+  'active' | 'onVideoOpen'
+> & {
+  video: NonNullable<VoiceMessageExerciseProps['videoAttachment']>
+}
+
+export interface AudioChoiceProps {
+  choice: VoiceMessageChoice
+  disabled?: boolean
+  labels: VoiceMessageLabels
+  onChoose: () => void
+  pressed: boolean
+}
+
+export interface AudioQuestionProps {
+  labels: VoiceMessageLabels
+  onAnswer: VoiceMessageExerciseProps['onAnswer']
+  position: number
+  promptId: string
+  question: VoiceMessageQuestion
+}

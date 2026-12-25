@@ -19,3 +19,34 @@ export interface RevealCardProps extends ComponentPropsWithRef<'button'> {
   /** External guidance uses the question for answer checks and a parent control for hints. */
   guidanceControl?: 'inline' | 'external'
 }
+
+type ResolvedRevealProps = Omit<
+  RevealCardProps,
+  'answerMinLines' | 'guidanceControl' | 'presentation'
+> &
+  Required<Pick<RevealCardProps, 'answerMinLines'>> & {
+    answerId: string
+  }
+
+export type InlineGuidanceProps = Omit<
+  ResolvedRevealProps,
+  'guidance' | 'marker' | 'revealed'
+> & {
+  guidance: RevealGuidance
+}
+
+export type RevealPromptProps = ResolvedRevealProps
+
+export type RevealAnswerProps = Required<
+  Pick<RevealCardProps, 'answerMinLines'>
+> &
+  Pick<ComponentPropsWithRef<'div'>, 'children' | 'id'> & {
+    visible: boolean
+  }
+
+export interface GuidanceAnswersProps extends Required<
+  Pick<RevealCardProps, 'answer' | 'answerMinLines'>
+> {
+  guidance: RevealGuidance
+  hintId?: string
+}

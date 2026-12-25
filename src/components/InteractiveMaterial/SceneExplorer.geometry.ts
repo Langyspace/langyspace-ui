@@ -1,5 +1,6 @@
 import type {
   SceneCalloutLayout,
+  SceneCalloutRequest,
   SceneImageGeometry,
   SceneTargetRect,
 } from './SceneExplorer.types'
@@ -58,13 +59,13 @@ export function scenePoint(geometry: SceneImageGeometry, x: number, y: number) {
 }
 
 /** Prefer above the target, then below; keep every fallback inside the image. */
-export function sceneCalloutLayout(
-  frame: { width: number; height: number },
-  point: { x: number; y: number },
-  target: SceneTargetRect,
-  callout: { width: number; height: number },
-  obstacles: readonly SceneTargetRect[] = [],
-): SceneCalloutLayout {
+export function sceneCalloutLayout({
+  callout,
+  frame,
+  obstacles = [],
+  point,
+  target,
+}: SceneCalloutRequest): SceneCalloutLayout {
   const edge = 8,
     gap = 12
   const clamp = (value: number, max: number) =>

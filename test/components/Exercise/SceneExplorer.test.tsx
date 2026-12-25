@@ -47,12 +47,12 @@ describe('SceneExplorer projection', () => {
 })
 describe('SceneExplorer callout placement', () => {
   it('keeps the target clear and a right-edge label within the image', () => {
-    const layout = sceneCalloutLayout(
-      { width: 600, height: 450 },
-      { x: 570, y: 300 },
-      { left: 500, top: 250, width: 90, height: 140 },
-      { width: 220, height: 90 },
-    )
+    const layout = sceneCalloutLayout({
+      frame: { width: 600, height: 450 },
+      point: { x: 570, y: 300 },
+      target: { left: 500, top: 250, width: 90, height: 140 },
+      callout: { width: 220, height: 90 },
+    })
     expect(layout).toMatchObject({
       left: 372,
       top: 148,
@@ -62,12 +62,12 @@ describe('SceneExplorer callout placement', () => {
     expect(layout.arrow).toBe(198)
   })
   it('flips below a target near the top border', () => {
-    const layout = sceneCalloutLayout(
-      { width: 600, height: 450 },
-      { x: 80, y: 30 },
-      { left: 50, top: 10, width: 90, height: 80 },
-      { width: 220, height: 90 },
-    )
+    const layout = sceneCalloutLayout({
+      frame: { width: 600, height: 450 },
+      point: { x: 80, y: 30 },
+      target: { left: 50, top: 10, width: 90, height: 80 },
+      callout: { width: 220, height: 90 },
+    })
     expect(layout).toMatchObject({
       left: 8,
       top: 102,
@@ -80,13 +80,13 @@ describe('SceneExplorer callout placement', () => {
       callout = { width: 220, height: 90 },
       target = { left: 350, top: 150, width: 90, height: 90 },
       obstacle = { left: 250, top: 20, width: 220, height: 110 }
-    const layout = sceneCalloutLayout(
+    const layout = sceneCalloutLayout({
       frame,
-      { x: 400, y: 190 },
+      point: { x: 400, y: 190 },
       target,
       callout,
-      [obstacle],
-    )
+      obstacles: [obstacle],
+    })
     expect(layout.placement).toBe('below')
     expect(layout.top).toBeGreaterThanOrEqual(obstacle.top + obstacle.height)
     expect(layout.top).toBeGreaterThanOrEqual(target.top + target.height)
@@ -98,13 +98,13 @@ describe('SceneExplorer callout placement', () => {
     const frame = { width: 600, height: 450 },
       callout = { width: 220, height: 90 },
       target = { left: 350, top: 350, width: 90, height: 90 }
-    const layout = sceneCalloutLayout(
+    const layout = sceneCalloutLayout({
       frame,
-      { x: 400, y: 390 },
+      point: { x: 400, y: 390 },
       target,
       callout,
-      [{ left: 250, top: 200, width: 220, height: 140 }],
-    )
+      obstacles: [{ left: 250, top: 200, width: 220, height: 140 }],
+    })
     expect(layout.placement).toBe('above')
     expect(layout.gutter).toBe(0)
     expect(layout.left).toBeGreaterThanOrEqual(8)
@@ -116,12 +116,12 @@ describe('SceneExplorer callout placement', () => {
   it('keeps the callout inside a narrow image without reserving space outside it', () => {
     const frame = { width: 280, height: 210 },
       callout = { width: 264, height: 110 }
-    const layout = sceneCalloutLayout(
+    const layout = sceneCalloutLayout({
       frame,
-      { x: 140, y: 100 },
-      { left: 0, top: 0, width: 280, height: 210 },
+      point: { x: 140, y: 100 },
+      target: { left: 0, top: 0, width: 280, height: 210 },
       callout,
-    )
+    })
     expect(layout).toMatchObject({
       left: 8,
       top: 8,

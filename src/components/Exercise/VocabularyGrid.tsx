@@ -1,9 +1,7 @@
-import type { MouseEvent } from 'react'
 import { VocabularyControls } from './VocabularyControls'
-import { Fragment, useId, useLayoutEffect, useRef, useState } from 'react'
-import { PictureImage } from '../../internal/PictureImage'
+import { useId, useLayoutEffect, useRef, useState } from 'react'
+import { VocabularyCard } from './VocabularyCard'
 import * as Styled from './VocabularyGrid.styles'
-import { formatVocabularyHint } from './VocabularyGrid.utils'
 import type { VocabularyGridProps } from './VocabularyGrid.types'
 function useVocabularySelection(
   revealedIds: VocabularyGridProps['revealedIds'],
@@ -48,8 +46,10 @@ function useVocabularySelection(
     hovered,
     setHovered,
     selectedExampleId,
-    setSelectedExampleId,
-    clickedCardRef,
+    selectCard: (id: string, cardToKeepInView?: HTMLButtonElement) => {
+      if (cardToKeepInView) clickedCardRef.current = cardToKeepInView
+      setSelectedExampleId(id)
+    },
     vocabularyControls,
   }
 }
@@ -103,8 +103,7 @@ export function VocabularyGrid({
     hovered,
     setHovered,
     selectedExampleId,
-    setSelectedExampleId,
-    clickedCardRef,
+    selectCard,
     vocabularyControls,
   } = useVocabularySelection(revealedIds, showAll, controls)
   const captionId = useId()
@@ -119,6 +118,27 @@ export function VocabularyGrid({
           (showAll || revealedIds.includes(item.id)),
       )
     : undefined
+  const options = {
+    activeId,
+    density,
+    imageAspectRatio,
+    imageFit,
+    imageVariant,
+    interaction,
+    layout,
+    markRevealed,
+    onPlay,
+    onReveal,
+    playLabel,
+    revealedIds,
+    revealLabel,
+    revealOnHover,
+    revealVariant,
+    sharedExample,
+    showAll,
+    showInitial,
+    surface,
+  }
   return (
     <Styled.VocabularySection>
       <Styled.Vocabulary
@@ -133,231 +153,18 @@ export function VocabularyGrid({
         $reference={layout === 'reference'}
         $regularScene={imageVariant === 'scene' && density === 'regular'}
       >
-        {items.map((item, index) => {
-          const separateCaption =
-            layout === 'cards' &&
-            Boolean(item.imageUrl) &&
-            item.visual === undefined &&
-            item.symbol === undefined
-          const balloonCaption = separateCaption && interaction === 'reveal'
-          const Artwork = separateCaption ? Styled.Artwork : Fragment
-          const artworkProps = separateCaption
-            ? {
-                $scene: imageVariant === 'scene',
-                $regular: density === 'regular',
-                $imageAspectRatio: imageAspectRatio,
-              }
-            : {}
-          const revealed =
-            interaction === 'static' ||
-            showAll ||
-            (interaction !== 'listen' &&
-              (revealedIds.includes(item.id) ||
-                (revealOnHover && hovered === item.id)))
-          const showLabel =
-            interaction === 'static'
-              ? true
-              : revealVariant === 'overlay'
-                ? revealed
-                : activeId !== undefined
-                  ? activeId === item.id && revealed
-                  : hovered === item.id && (revealOnHover || revealed)
-          const hint = item.initialHint ?? formatVocabularyHint(item.word)
-          const showChip =
-            showLabel ||
-            (revealVariant === 'tooltip' &&
-              (showAll ||
-                (activeId === undefined && revealedIds.includes(item.id)) ||
-                (showInitial && !revealed)))
-          const hideCaption = balloonCaption && !(showChip && revealed)
-          const hideHint = !showChip || revealed
-          const fullCaption = balloonCaption || revealed
-          const preview = () => {
-            if (
-              interaction === 'reveal' &&
-              revealOnHover &&
-              !showAll &&
-              !revealedIds.includes(item.id)
-            )
-              setHovered(item.id)
-          }
-          return (
-            <Styled.Word
-              as={interaction === 'static' ? 'figure' : 'button'}
-              $native={item.visual !== undefined}
-              $static={interaction === 'static'}
-              $symbol={item.symbol !== undefined}
-              $reference={layout === 'reference'}
-              $separateCaption={separateCaption}
-              $plain={surface === 'plain'}
-              $completed={markRevealed && revealedIds.includes(item.id)}
-              $scene={imageVariant === 'scene'}
-              $regular={density === 'regular'}
-              $imageAspectRatio={imageAspectRatio}
-              key={item.id}
-              data-vocabulary-balloon={balloonCaption || undefined}
-              data-selected-example={
-                selectedExample?.id === item.id || undefined
-              }
-              aria-describedby={
-                selectedExample?.id === item.id ? captionId : undefined
-              }
-              type={interaction === 'static' ? undefined : 'button'}
-              aria-label={
-                interaction === 'listen'
-                  ? `${playLabel} ${item.imageAlt}${showAll ? `: ${item.word}` : ''}`
-                  : revealed
-                    ? item.translation
-                      ? `${item.word}: ${item.translation}`
-                      : item.word
-                    : `${revealLabel} ${index + 1}: ${item.imageAlt}`
-              }
-              title={
-                interaction === 'reveal' &&
-                revealVariant === 'overlay' &&
-                revealed &&
-                onPlay
-                  ? `${playLabel} ${item.word}`
-                  : undefined
-              }
-              aria-expanded={
-                interaction !== 'reveal'
-                  ? undefined
-                  : activeId !== undefined && revealVariant === 'tooltip'
-                    ? showAll || (activeId === item.id && revealed)
-                    : revealed
-              }
-              onPointerEnter={interaction === 'static' ? undefined : preview}
-              onPointerLeave={() => {
-                setHovered(undefined)
-              }}
-              onFocus={interaction === 'static' ? undefined : preview}
-              onBlur={() => {
-                setHovered(undefined)
-              }}
-              onClick={
-                interaction === 'static'
-                  ? undefined
-                  : (event: MouseEvent<HTMLButtonElement>) => {
-                      if (interaction === 'reveal') {
-                        if (!balloonCaption)
-                          clickedCardRef.current = event.currentTarget
-                        setSelectedExampleId(item.id)
-                      }
-                      if (interaction === 'reveal') onReveal?.(item.id)
-                      onPlay?.(item.id)
-                    }
-              }
-            >
-              <Artwork {...artworkProps}>
-                {item.visual ? (
-                  <Styled.WordVisual>{item.visual}</Styled.WordVisual>
-                ) : item.symbol !== undefined ? (
-                  <Styled.WordSymbol aria-hidden="true">
-                    {item.symbol}
-                  </Styled.WordSymbol>
-                ) : item.imageRegion && item.imageUrl ? (
-                  <Styled.WordImageRegion
-                    $scene={imageVariant === 'scene'}
-                    $regular={density === 'regular'}
-                    $aspect={
-                      (item.imageRegion.sourceAspectRatio *
-                        item.imageRegion.rows *
-                        (item.imageRegion.columnSpan ?? 1)) /
-                      (item.imageRegion.columns *
-                        (item.imageRegion.rowSpan ?? 1))
-                    }
-                    aria-hidden="true"
-                  >
-                    <PictureImage
-                      src={item.imageUrl}
-                      alt=""
-                      region={item.imageRegion}
-                    />
-                  </Styled.WordImageRegion>
-                ) : (
-                  <Styled.WordImage
-                    $fit={imageFit}
-                    $scene={imageVariant === 'scene'}
-                    $regular={density === 'regular'}
-                    src={item.imageUrl}
-                    alt=""
-                  />
-                )}
-                {item.badge ? (
-                  <Styled.WordBadge $position={item.badgePosition}>
-                    {item.badge}
-                  </Styled.WordBadge>
-                ) : null}
-                {(interaction === 'reveal' && revealVariant === 'overlay') ||
-                (markRevealed && revealedIds.includes(item.id)) ? (
-                  <Styled.QuestionMark
-                    $completed={markRevealed && revealedIds.includes(item.id)}
-                    aria-hidden="true"
-                  >
-                    {markRevealed && revealedIds.includes(item.id) ? (
-                      '✓'
-                    ) : revealed ? (
-                      onPlay ? (
-                        <svg
-                          data-vocabulary-replay="true"
-                          aria-hidden="true"
-                          width="16"
-                          height="16"
-                          viewBox="0 0 24 24"
-                          stroke="currentColor"
-                          strokeWidth="2"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          fill="none"
-                        >
-                          <path d="M11 5 6 9H3v6h3l5 4zM15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" />
-                        </svg>
-                      ) : (
-                        '✓'
-                      )
-                    ) : showInitial ? (
-                      (item.initialHint ?? item.word[0])
-                    ) : (
-                      '?'
-                    )}
-                  </Styled.QuestionMark>
-                ) : null}
-              </Artwork>
-              {balloonCaption || showChip ? (
-                <Styled.WordLabel
-                  $separateCaption={separateCaption}
-                  $native={item.visual !== undefined}
-                  $revealed={fullCaption}
-                  $reference={layout === 'reference'}
-                  $hasExample={
-                    !sharedExample && fullCaption && Boolean(item.example)
-                  }
-                  aria-hidden={hideCaption || undefined}
-                  inert={hideCaption || undefined}
-                >
-                  <b>{fullCaption ? item.word : hint}</b>
-                  {!sharedExample && fullCaption && item.example ? (
-                    <Styled.WordExample>{item.example}</Styled.WordExample>
-                  ) : null}
-                  {fullCaption && item.translation ? (
-                    <small>{item.translation}</small>
-                  ) : null}
-                </Styled.WordLabel>
-              ) : null}
-              {balloonCaption ? (
-                <Styled.WordLabel
-                  $separateCaption
-                  $revealed={false}
-                  aria-hidden={hideHint || undefined}
-                  inert={hideHint || undefined}
-                >
-                  <b>{hint}</b>
-                </Styled.WordLabel>
-              ) : null}
-            </Styled.Word>
-          )
-        })}
+        {items.map((item, index) => (
+          <VocabularyCard
+            key={item.id}
+            item={item}
+            position={index + 1}
+            options={options}
+            hovered={hovered === item.id}
+            captionId={selectedExample?.id === item.id ? captionId : undefined}
+            onHoverChange={setHovered}
+            onSelect={selectCard}
+          />
+        ))}
       </Styled.Vocabulary>
       {sharedExample ? (
         <Styled.ExampleFooter
@@ -367,9 +174,9 @@ export function VocabularyGrid({
           {renderExampleCaption(captionId, selectedExample)}
           {vocabularyControls}
         </Styled.ExampleFooter>
-      ) : controls ? (
+      ) : (
         vocabularyControls
-      ) : null}
+      )}
     </Styled.VocabularySection>
   )
 }

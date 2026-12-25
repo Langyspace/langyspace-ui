@@ -1,17 +1,10 @@
-import { useMemo, useRef, useState } from 'react'
-import type { KeyboardEvent } from 'react'
 import { CalendarWeekGrid } from './CalendarElements'
-import {
-  formatScheduleMinute,
-  getScheduleSelection,
-  isSelectableScheduleSlot,
-} from './selection'
+import { formatScheduleMinute, isSelectableScheduleSlot } from './selection'
 import * as Styled from './ScheduleCalendar.styles'
-import type {
-  ScheduleCalendarBodyProps,
-  ScheduleCalendarSlot,
-} from './ScheduleCalendar.types'
+import type { ScheduleCalendarBodyProps } from './ScheduleCalendar.types'
 import { resolveScheduleCalendarLabels } from './scheduleCalendarLabels'
+import { useWeekSelection } from './useWeekSelection'
+import { WeekEvent } from './WeekEvent'
 
 const defaultTimeRange = { startMinute: 480, endMinute: 1320 } as const
 
@@ -26,69 +19,12 @@ export function WeekView({
   onSlotSelection,
 }: ScheduleCalendarBodyProps) {
   const text = resolveScheduleCalendarLabels(labels)
-  const [anchor, setAnchor] = useState<ScheduleCalendarSlot>()
-  const [target, setTarget] = useState<ScheduleCalendarSlot>()
-  const suppressClickRef = useRef(false)
-  const buttonsRef = useRef(new Map<string, HTMLButtonElement>())
   const times = Array.from(
     { length: Math.ceil((timeRange.endMinute - timeRange.startMinute) / 30) },
     (_, index) => timeRange.startMinute + index * 30,
   )
-  const selected = useMemo(
-    () => getScheduleSelection(days, slots, anchor, target),
-    [anchor, days, slots, target],
-  )
-  const selectedIds = new Set(selected.map((slot) => slot.id))
-  const reset = () => {
-    setAnchor(undefined)
-    setTarget(undefined)
-  }
-  const finish = (slot?: ScheduleCalendarSlot, pointer = false) => {
-    if (!anchor) return
-    const selection = getScheduleSelection(days, slots, anchor, slot ?? target)
-    if (selection.length > 1) {
-      suppressClickRef.current = pointer
-      onSlotSelection?.(selection.map((item) => item.id))
-    }
-    reset()
-  }
-  const keyDown = (
-    event: KeyboardEvent<HTMLButtonElement>,
-    slot?: ScheduleCalendarSlot,
-  ) => {
-    suppressClickRef.current = false
-    if (!slot) return
-    if (event.key === 'Escape') {
-      reset()
-
-      return
-    }
-    if (anchor && event.key === 'Enter') {
-      event.preventDefault()
-      finish(slot)
-
-      return
-    }
-    if (!event.shiftKey || !onSlotSelection || !event.key.startsWith('Arrow'))
-      return
-    const dayIndex = days.findIndex((day) => day.dateKey === slot.dateKey)
-    const nextDay =
-      dayIndex +
-      (event.key === 'ArrowRight' ? 1 : event.key === 'ArrowLeft' ? -1 : 0)
-    const nextMinute =
-      slot.startMinute +
-      (event.key === 'ArrowDown' ? 30 : event.key === 'ArrowUp' ? -30 : 0)
-    const next = slots.find(
-      (item) =>
-        item.dateKey === days[nextDay]?.dateKey &&
-        item.startMinute === nextMinute,
-    )
-    if (!next) return
-    event.preventDefault()
-    if (!anchor && isSelectableScheduleSlot(slot)) setAnchor(slot)
-    setTarget(next)
-    buttonsRef.current.get(next.id)?.focus()
-  }
+  const { getSlotHandlers, registerButton, reset, selectedIds } =
+    useWeekSelection({ days, onSlotClick, onSlotSelection, slots })
 
   return (
     <CalendarWeekGrid onPointerLeave={reset} onPointerCancel={reset}>
@@ -114,16 +50,13 @@ export function WeekView({
               (item) =>
                 item.dateKey === day.dateKey && item.startMinute === minute,
             )
-            const interactive = Boolean(
-              slot?.interactive && slot.state !== 'occupied',
-            )
+            const interactive = isSelectableScheduleSlot(slot)
 
             return (
               <Styled.Slot
                 key={minute}
                 ref={(element) => {
-                  if (slot && element) buttonsRef.current.set(slot.id, element)
-                  else if (slot) buttonsRef.current.delete(slot.id)
+                  registerButton(slot, element)
                 }}
                 tone={
                   slot?.state === 'available' || slot?.state === 'occupied'
@@ -143,65 +76,20 @@ export function WeekView({
                 title={slot?.label}
                 data-calendar-slot-id={slot?.id}
                 data-calendar-start-minute={minute}
-                onKeyDown={(event) => {
-                  keyDown(event, slot)
-                }}
-                onPointerDown={(event) => {
-                  suppressClickRef.current = false
-                  if (
-                    event.button === 0 &&
-                    event.pointerType !== 'touch' &&
-                    onSlotSelection &&
-                    isSelectableScheduleSlot(slot)
-                  ) {
-                    setAnchor(slot)
-                    setTarget(slot)
-                  }
-                }}
-                onPointerEnter={() => {
-                  if (anchor && slot) setTarget(slot)
-                }}
-                onPointerUp={() => {
-                  finish(slot, true)
-                }}
-                onClick={() => {
-                  if (suppressClickRef.current) {
-                    suppressClickRef.current = false
-
-                    return
-                  }
-                  if (interactive && slot) onSlotClick?.(slot.id)
-                }}
+                {...getSlotHandlers(slot)}
               />
             )
           })}
           {events
             .filter((event) => event.dateKey === day.dateKey)
-            .map((event) => {
-              const height = (event.durationMinutes / 60) * 56 - 2
-
-              return (
-                <Styled.Event
-                  key={event.id}
-                  tone={event.tone ?? 'neutral'}
-                  $top={((event.startMinute - timeRange.startMinute) / 60) * 56}
-                  $height={height}
-                  aria-label={event.label}
-                  title={event.label}
-                  data-compact={event.durationMinutes <= 30}
-                  data-calendar-class-id={event.id}
-                  onClick={() => {
-                    onOpenEvent(event.id)
-                  }}
-                >
-                  <Styled.EventTime>{event.timeLabel}</Styled.EventTime>
-                  <Styled.EventName>{event.title}</Styled.EventName>
-                  {height > 50 && event.detail && (
-                    <Styled.EventDetail>{event.detail}</Styled.EventDetail>
-                  )}
-                </Styled.Event>
-              )
-            })}
+            .map((event) => (
+              <WeekEvent
+                key={event.id}
+                event={event}
+                rangeStart={timeRange.startMinute}
+                onOpen={onOpenEvent}
+              />
+            ))}
         </Styled.Column>
       ))}
     </CalendarWeekGrid>

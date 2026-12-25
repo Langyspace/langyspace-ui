@@ -82,3 +82,19 @@ export interface RouletteSegment {
   end: number
   center: number
 }
+
+export interface RouletteRotorProps {
+  rotation: number
+  segments: readonly RouletteSegment[]
+}
+
+export interface RoulettePanelProps {
+  count: number
+  disabled: boolean
+  hint: boolean
+  onToggleHint: () => void
+  pending: boolean
+  selected?: RouletteEntry
+  text: QuestionRouletteLabels
+  used: number
+}

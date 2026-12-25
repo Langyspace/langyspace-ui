@@ -60,3 +60,49 @@ export interface SlideDeckProps extends Omit<
   /** Nonmodal material overlays, such as controlled notes, within the deck's viewport. */
   overlay?: ReactNode
 }
+
+export interface SlideDeckPageProps {
+  page: SlideDeckPage
+  current: boolean
+  /** One page at a time, instead of a continuous document. */
+  paged: boolean
+}
+
+export interface SlideDeckBackProps {
+  atFirst: boolean
+  children: ReactNode
+  onBack?: () => void
+  onStepBack: () => void
+}
+
+export type SlideThemeToggleProps = NonNullable<SlideDeckProps['themeToggle']>
+
+export interface SlideSoundToggleProps {
+  label: string
+}
+
+export interface SlidePageControlsProps {
+  count: number
+  firstPageLabel: string
+  index: number
+  onGoToIndex: (index: number) => void
+  onStep: (direction: 1 | -1) => void
+  paged: boolean
+}
+
+export interface SlideJumpOptions {
+  behavior?: ScrollBehavior
+  /** Stop at the very end of the last page, not at its beginning. */
+  alignEnd?: boolean
+}
+
+export type SlideObserverOptions = Pick<
+  SlideGestureOptions,
+  'idsKey' | 'navigationMode' | 'viewportRef'
+> & {
+  activeRef: RefObject<string | undefined>
+  movementTargetRef: RefObject<SlideMovementTarget | undefined>
+  requestedRef: RefObject<string | undefined>
+  onProgress: (progress: number) => void
+  onPageReached: (pageId: string | undefined) => void
+}

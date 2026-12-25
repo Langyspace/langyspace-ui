@@ -3,6 +3,7 @@ import {
   hintNote,
 } from '../foundations/audio/feedbackSoundDesign'
 import type {
+  FeedbackNote,
   FeedbackSoundKind,
   RouletteFeedbackSequence,
 } from './feedbackSounds.types'
@@ -105,32 +106,28 @@ async function play(
   schedule: ScheduleFeedback,
   acknowledgeMuteControl = false,
 ) {
-  if (
-    (!enabled && !acknowledgeMuteControl) ||
-    typeof window === 'undefined' ||
-    typeof window.AudioContext !== 'function'
-  )
-    return
   // A deliberate question click still acknowledges while listening; it never controls the recording.
-  const deferToMedia = outcome === 'hint' || outcome === 'roulette'
-  if (deferToMedia && mediaIsPlaying?.()) return
+  const defersToMedia = outcome === 'hint' || outcome === 'roulette'
+  const isAllowed = () =>
+    (enabled || acknowledgeMuteControl) &&
+    !(defersToMedia && mediaIsPlaying?.())
+  if (typeof AudioContext !== 'function' || !isAllowed()) return
   stopFeedbackSounds()
   const request = revision
   try {
     if (!context || context.state === 'closed') {
-      context = new window.AudioContext({ latencyHint: 'interactive' })
+      context = new AudioContext({ latencyHint: 'interactive' })
       document.addEventListener('visibilitychange', stopWhenHidden)
     }
     const audio = context
     if (audio.state !== 'running') await audio.resume()
     if (
-      (!enabled && !acknowledgeMuteControl) ||
+      !isAllowed() ||
       request !== revision ||
       audio.state !== 'running' ||
       document.hidden
     )
       return
-    if (deferToMedia && mediaIsPlaying?.()) return
     const bus = audio.createGain()
     bus.gain.value = design.volume * gain
     bus.connect(audio.destination)
@@ -180,81 +177,55 @@ function scheduleSamples(
   }
 }
 
-type Note = (
-  typeof design.correct | typeof design.wrong | typeof design.hint
-)[number]
+/** One note and its harmonic; it finishes once both have ended. */
+function scheduleNote(note: FeedbackNote): ScheduleFeedback {
+  return (audio, bus, sources, finish) => {
+    const at = audio.currentTime + note.start
+    let remaining = 2
+    for (const harmonic of [1, 2]) {
+      const oscillator = audio.createOscillator()
+      const envelope = audio.createGain()
+      const { gain } = envelope
 
-function scheduleNote(
-  audio: AudioContext,
-  bus: GainNode,
-  sources: AudioScheduledSourceNode[],
-  at: number,
-  duration: number,
-  frequency: number,
-  onEnd: () => void,
-) {
-  for (const harmonic of [1, 2]) {
-    const oscillator = audio.createOscillator()
-    const envelope = audio.createGain()
-    const { gain } = envelope
-
-    const end = at + duration
-    const peak = design.peak * (harmonic === 1 ? 1 : design.harmonicGain)
-    oscillator.type = 'sine'
-    oscillator.frequency.value = frequency * harmonic
-    gain.setValueAtTime(0, at)
-    gain.linearRampToValueAtTime(peak, at + design.attackSeconds)
-    gain.exponentialRampToValueAtTime(peak * 0.35, end - design.releaseSeconds)
-    gain.linearRampToValueAtTime(0, end)
-    oscillator.connect(envelope)
-    envelope.connect(bus)
-    sources.push(oscillator)
-    oscillator.onended = () => {
-      oscillator.disconnect()
-      envelope.disconnect()
-      onEnd()
+      const end = at + note.duration
+      const peak = design.peak * (harmonic === 1 ? 1 : design.harmonicGain)
+      oscillator.type = 'sine'
+      oscillator.frequency.value = note.frequency * harmonic
+      gain.setValueAtTime(0, at)
+      gain.linearRampToValueAtTime(peak, at + design.attackSeconds)
+      gain.exponentialRampToValueAtTime(
+        peak * 0.35,
+        end - design.releaseSeconds,
+      )
+      gain.linearRampToValueAtTime(0, end)
+      oscillator.connect(envelope)
+      envelope.connect(bus)
+      sources.push(oscillator)
+      oscillator.onended = () => {
+        oscillator.disconnect()
+        envelope.disconnect()
+        if (!--remaining) finish()
+      }
+      oscillator.start(at)
+      oscillator.stop(end)
     }
-    oscillator.start(at)
-    oscillator.stop(end)
   }
 }
-function scheduleNotes(notes: readonly Note[]): ScheduleFeedback {
+
+function scheduleNotes(notes: readonly FeedbackNote[]): ScheduleFeedback {
   return (audio, bus, sources, finish) => {
-    const start = audio.currentTime
-    let remaining = notes.length * 2
-    const onEnd = () => {
-      if (--remaining === 0) finish()
-    }
+    let remaining = notes.length
     for (const note of notes)
-      scheduleNote(
-        audio,
-        bus,
-        sources,
-        start + note.start,
-        note.duration,
-        note.frequency,
-        onEnd,
-      )
+      scheduleNote(note)(audio, bus, sources, () => {
+        if (!--remaining) finish()
+      })
   }
 }
 
 // The standalone control uses a single note. Keep the sequence loop and
 // the other earcons out of consumers that only import this action.
 export function playHint() {
-  void play('hint', design.hintGain, (audio, bus, sources, finish) => {
-    let remaining = 2
-    scheduleNote(
-      audio,
-      bus,
-      sources,
-      audio.currentTime + hintNote.start,
-      hintNote.duration,
-      hintNote.frequency,
-      () => {
-        if (--remaining === 0) finish()
-      },
-    )
-  })
+  void play('hint', design.hintGain, scheduleNote(hintNote))
 }
 
 export function playTone(outcome: 'hint' | 'correct' | 'wrong') {

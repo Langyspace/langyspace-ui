@@ -31,3 +31,30 @@ export interface RolePlayExerciseProps extends ComponentPropsWithRef<'section'> 
     joiner: string
   }>
 }
+
+/** Every presentation receives its lists and defaults already resolved. */
+export type RolePlayViewProps = RolePlayExerciseProps &
+  Required<
+    Pick<
+      RolePlayExerciseProps,
+      'density' | 'imageFit' | 'roles' | 'support' | 'supportVisible'
+    >
+  >
+
+export interface RolePlayStepProps {
+  compact: boolean
+  /** The first step still to do, highlighted by the tracker. */
+  current: boolean
+  done: boolean
+  guided: boolean
+  onToggle: () => void
+  position: number
+  label: ReactNode
+}
+
+export interface RolePlayStepStyleProps {
+  $done: boolean
+  $compact: boolean
+  $tracker?: boolean
+  $current?: boolean
+}

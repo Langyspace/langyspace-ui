@@ -38,6 +38,8 @@ export interface CardDetailsFieldsLabels {
 
 export interface CardDetailsFieldDefinition {
   name: keyof CardDetailsValue
+  /** Plain text unless a phone or email keyboard helps. */
+  type?: 'email' | 'tel'
   label: string
   accessibleLabel?: string
   autoComplete: HTMLInputAutoCompleteAttribute
@@ -49,4 +51,35 @@ export interface CardDetailsFieldDefinition {
   pattern?: string
   placeholder?: string
   format?: (value: string) => string
+}
+
+export interface MaskedEditOptions {
+  format: (value: string) => string
+  /** The browser's name for the edit, such as a backward deletion. */
+  inputType?: string
+  limit: number
+  /** Value before the edit, without its mask. */
+  previous: string
+}
+
+export interface CardDetailsFieldProps extends Pick<
+  CardDetailsFieldsProps,
+  'disabled'
+> {
+  busy?: boolean
+  describedBy?: string
+  error?: string
+  field: CardDetailsFieldDefinition
+  label: string
+  onChange: (value: string) => void
+  value: string
+}
+
+export interface PostalCodeStatusProps extends Pick<
+  CardDetailsFieldsProps,
+  'disabled' | 'onRetryPostalCode'
+> {
+  id: string
+  lookup: CardPostalCodeLookup
+  text: CardDetailsFieldsLabels
 }
