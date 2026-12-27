@@ -54,6 +54,10 @@ Revise cada imagem na resolução original e no tamanho em que aparece na aula. 
 
 Compare a pista visual com a conclusão que a atividade permite. Em B2.04, as pegadas molhadas sustentam “Someone must have walked through here recently”. A resposta continua válida nos dois sentidos do percurso. Se a atividade exigir deduzir que alguém entrou, confira a direção dos pés e onde o rastro começa. Em fotos, mapas ou álbuns, identifique quem está olhando e quem está mostrando o objeto antes de decidir se a orientação está correta.
 
+### Quem faz a ação na cena
+
+Identifique as pessoas sem dar a resposta e preserve a história dos personagens. Só uma pessoa deve executar a ação da pergunta. No celular, o gesto precisa ser claro sem ampliar. Cubra os gestos. Se for possível responder pela roupa, pela posição ou pela ordem das opções, refaça a questão. Passe a ação para outra pessoa sem mudar mais nada. O gabarito deve mudar junto. Não deduza sentimentos ou intenções pela aparência.
+
 ### A mesma imagem em várias aulas
 
 Antes de trocar uma ilustração, siga o caminho da cena original até cada atividade que a utiliza. Algumas atividades usam apenas um recorte e dão outro nome ao arquivo. Procure também pela referência do recorte no registro de origem da mídia.

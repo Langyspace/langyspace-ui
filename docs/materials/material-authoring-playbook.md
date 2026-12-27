@@ -84,6 +84,8 @@ Escolher o título pela dinâmica e pelo objetivo em [exercise-title-patterns.md
 
 Antes de aprovar cada cena, [confira mãos, apoios e orientação dos objetos](content-planning-guidelines.md#o-que-cada-personagem-consegue-ver-e-fazer) no arquivo original e no slide. Quem olha um mapa ou aponta uma rota precisa conseguir ver o que está indicando.
 
+Para [identificar quem faz a ação na cena](content-planning-guidelines.md#quem-faz-a-ação-na-cena), confira no celular se só uma pessoa faz o gesto. Mantenha nomes, roupas, posições e opções. Troque a ação entre duas pessoas e verifique se a resposta muda.
+
 No vocabulário de objetos e lugares, ilustrar primeiro a palavra, não a frase de exemplo. O alvo deve ser reconhecível sem ler a legenda. Não adicionar uma personagem pensando, olhando a hora ou segurando outro objeto quando isso transformar “grill”, “pool” ou “bike” numa ação ambígua. Pessoas entram quando a relação ou a ação for o alvo real. Preservar o prompt canônico literal; mudar apenas o brief de assunto/composição.
 
 Priorizar uma cena contextual a ícones abstratos quando as palavras pertencerem a um mesmo ambiente. Um POV de mesa pode reunir tarefa, acesso, bloqueio, prazo, atualização e feedback; o exemplo explica o conceito de trabalho, sem transformar “laptop” em sinônimo de “blocker”. Cada ponto deve ter uma evidência reconhecível, não uma posição arbitrária.
