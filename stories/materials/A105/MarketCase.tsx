@@ -2,6 +2,21 @@ import { VocabularyGrid, RolePlayExercise } from '@langyspace/ui'
 import { MaterialQuestions } from '../shared/MaterialQuestions'
 import { produce, scene } from './A105.data'
 
+// These static pictures have no buttons. Only a scrolling grid needs a tab stop.
+function enableKeyboardScroll(grid: HTMLDivElement | null) {
+  if (!grid) return
+  const sync = () => {
+    if (grid.scrollHeight > grid.clientHeight) grid.tabIndex = 0
+    else grid.removeAttribute('tabindex')
+  }
+  sync()
+  if (typeof ResizeObserver === 'undefined') return
+  const observer = new ResizeObserver(sync)
+  observer.observe(grid)
+  for (const card of Array.from(grid.children)) observer.observe(card)
+  return () => observer.disconnect()
+}
+
 export function MarketCase({ request = false }: { request?: boolean }) {
   const items = produce.filter((item) =>
     ['banana', 'apple', 'mango', 'orange'].includes(item.id),
@@ -48,6 +63,7 @@ export function MarketCase({ request = false }: { request?: boolean }) {
       }
     >
       <VocabularyGrid
+        ref={enableKeyboardScroll}
         columns={2}
         density="regular"
         imageVariant="isolated"
