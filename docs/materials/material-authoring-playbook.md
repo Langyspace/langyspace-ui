@@ -98,6 +98,10 @@ Planning sem apresentação de trabalho é uma reunião de pessoas; não mostrar
 
 Usar o [prompt canônico de imagem](prompts/langy-illustration-v1.8.txt) integralmente, sem reescrever ou “melhorar” cabelo/rosto. Acrescentar apenas identidade factual e composição necessária. Guardar prompt exato, origem, hash, original e asset utilizado. A ilustração fornece a cena; textos e controles funcionais pertencem à UI. Objetos isolados de vocabulário usam transparência; cenas contextuais têm ambiente ou fundo apropriado. Preservar proporções, rostos, anatomia e alvos importantes, evitando cortes e pontos em regiões íntimas.
 
+**Geração interrompida.** Consulte primeiro o histórico da ferramenta e os arquivos salvos. Enquanto o resultado for incerto, não repita o pedido. Use o aviso exato para distinguir saldo insuficiente, limite de requisições, excesso de gerações simultâneas e indisponibilidade do serviço. Nas cenas de aula, compare o original com o plano. Nos flashcards, confira também a assinatura da imagem na mesma execução.
+
+**Teste de retomada.** Simule cinco cenas sem gerar imagens. Preserve as três primeiras, já conferidas. Houve uma interrupção no quarto pedido e a quinta cena ainda não foi solicitada. Se recuperar a quarta imagem, confira o personagem e o prompt exato. Se ambos corresponderem ao plano, falta apenas a quinta. Se houver divergência, separe a imagem para revisão. Se a ferramenta confirmar que a quarta não foi gerada, faltam a quarta e a quinta.
+
 ## 6. Preparar os deveres junto com a aula
 
 Uma missão de imersão pode ser compartilhada entre o material principal e as trilhas específicas quando cada aluna faz apenas uma das aulas. Escolha a missão pela qualidade da prática de inglês e pelo que a aluna pode trazer à próxima aula. A missão pode ser independente do tema da aula.
