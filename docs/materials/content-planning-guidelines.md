@@ -873,6 +873,11 @@ Usar _Verb To Be: Am, Is, Are_ como referência de utilidade: escolher uma forma
 
 A autoria dos quizzes livres fica em `langyspace-student/content/quizzes/thematic-reviewed.json`. A dos quizzes de aula fica em `stories/materials/Practice/lessons` ou `stories/materials/Practice/grammar` na revisão correspondente. Compare as questões com o catálogo de publicação do Student e siga `docs/quiz-feedback.md` nesse repositório. Registre separadamente a revisão local, a homologação e a confirmação em produção.
 
+### Escuta e escolha de vocabulário no Portal
+
+- **Nomear de ouvido.** Quando o formato permitir uma tentativa oral antes da escolha, deixe a aluna ouvir a pista inteira e dizer a palavra de memória antes de mostrar as opções ou o modelo. Confira se ela pode ouvir de novo ou ler a pista sem ver a solução. Distinga a escuta da leitura com apoio. No quiz comum, mantenha a frase e as opções visíveis desde o início, mesmo sem som. Um clique não avalia a fala.
+- **Escolher um adjetivo.** Use dois adjetivos que caibam na mesma frase e um fato observável que decida entre eles. Retire o fato e confira se a escolha fica em aberto. Troque só esse fato e confirme que a outra opção passa a ser a correta. No feedback, explique o contraste sem atribuir um traço de personalidade a partir de um episódio.
+
 ### Feedback de gramática com duas opções
 
 Antes da escolha, mostre a frase com a pista e as duas opções. Guarde a explicação para depois da resposta. No A1, traduza só o trecho que decide a resposta. No acerto, ligue a pista à forma escolhida. No erro, explique por que a alternativa marcada não se encaixa e mostre onde ela funcionaria. Mude apenas o necessário no exemplo de contraste. Se o aluno ainda precisar adivinhar o sentido da pista, reescreva a mensagem.
