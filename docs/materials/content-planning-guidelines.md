@@ -524,9 +524,24 @@ A cada revisão, incorporar automaticamente as novas regras gerais aprendidas co
 - **Títulos identificam a ação:** preferir Introduce someone, Your week ou Introduce a pet a um Your reply sem contexto. Perguntas devem buscar informação desconhecida e relevante; evitar tautologias como perguntar a profissão da professora da aula para obter “She’s a teacher”.
 - **Prática produtiva com propósito:** no início do A1, não expor frases incorretas como treino automático sem necessidade. Uma tarefa de escolher uma pessoa e apresentá-la a partir de fatos visíveis trabalha seleção e produção oral; a informação necessária precisa estar na tela. Correção de erros em níveis/contextos adequados permanece uma escolha pedagógica explícita, não um molde obrigatório.
 - **Facilitar a condução:** em role-plays, perguntas recorrentes da professora ficam prontas; pistas e modelos graduais ficam para a produção da aluna. Remover etapas numeradas que apenas repetem o diálogo. Quando a tarefa pede mostrar uma foto, a ilustração deve mostrar essa ação de forma concreta (por exemplo, alguém mostrando a foto no celular).
-- **História dos personagens:** ler `docs/characters/characters.md` antes de acrescentar dados. Atualizar fatos estabelecidos e fontes na mesma entrega; idades/profissões/hobbies ausentes ficam a definir. Separar fato, atividade pontual, exemplo, hipótese e homônimo. Um retrato reaproveitado num cenário não prova que duas pessoas com nomes diferentes são a mesma identidade.
+- **História dos personagens:** aplique a [checagem de continuidade](#checagem-de-continuidade) antes de acrescentar fatos. Não reúna personagens ou homônimos na mesma ficha só porque usam o mesmo retrato ou a mesma voz.
 
 Regra atual de compreensão substitui expressamente os trechos anteriores de páginas consecutivas; registrada em20/11/2026. Não implica publicar outros ambientes nem executar QA automático.
+
+## Checagem de continuidade
+
+Nas aulas regulares, experimentais e extras, consulte a [ficha de personagens](../characters/characters.md#continuidade-entre-aulas) e abra a aula indicada pela [rota atual](../../stories/materials/Standalone/MaterialViews.tsx). Registre uma linha por personagem no plano de autoria.
+
+| Personagem e fonte | Fato anterior e limite | Episódio atual | O que fica para a próxima aula | Evidência da revisão |
+| --- | --- | --- | --- | --- |
+| Anna · A2.01, fala 05 | Costuma ler antes de dormir | Conversa com Ben | O hábito é de Anna, com dois enes | Texto conferido na fala 05 e na resposta sobre a rotina de Anna. Escuta pendente |
+
+1. **Roteiro.** Separe quem fala, de quem se fala e quem a aluna representa. Confira relações nos dois sentidos, profissão, gostos e acontecimentos. Diferencie hábito, episódio, hipótese, simulação e resposta pessoal. Mantenha dados sem fonte como “a definir”. Só incorpore uma mudança de história com uma decisão editorial datada, uma cena que explique a mudança e a atualização da ficha com a fonte.
+2. **Imagem.** Compare retrato, ação, objetos e fundo com a ficha. Quem diz que não gosta de ler não deve aparecer lendo nem como figura de fundo. Para Ana, evite também um livro aberto junto dela que sugira leitura, inclusive em cenas de estudo, capas e recortes. Se a palavra for _book_, mostre o objeto isolado ou com outra pessoa coerente com a cena.
+3. **Voz.** Compare personagem, gravação de referência, identificador de voz, modelo e idioma. Planeje a diversidade de vozes sem deduzir sotaque pela aparência, nome ou país. Se duas identidades compartilham uma voz, registre a coincidência e confirme a escolha antes de gravar. Ouça o resultado. O identificador sozinho não comprova a variante ouvida.
+4. **Teste de autoria.** Troque apenas a identidade em uma frase e verifique se a evidência continua válida. A leitura antes de dormir tem apoio para Anna. Atribuí-la a Ana pede revisão. Na A1.03, trocar “amiga” por “irmã” na relação entre Ana e Kim contradiz a fonte. Já interpretar a recepcionista na A1.08 não muda a profissão de Kim.
+
+Antes de liberar, confira o conjunto na versão final. Compare fala, tradução, transcrição, pergunta, gabarito, imagem inteira, recortes, áudio e prática vinculada. Registre aula, página ou ID, fonte e resultado. Se houver conflito, separe o trecho para correção e teste os usos dependentes. Preserve as partes coerentes e o histórico anterior.
 
 ## Áudio, identidade e dispositivos — feedback38
 

@@ -6,6 +6,8 @@ Roteiro consolidado em 25/11/2026, a partir da revisão de Your first day on the
 
 Escolher nível, duração, tema e o que a aluna precisa conseguir comunicar no final. A história precisa de fatos concretos: quem participa, o que está acontecendo, qual informação a aluna tem e o que precisa perguntar ou explicar. Conhecimento técnico fornece contexto; a avaliação é da comunicação em inglês.
 
+Antes de fechar o roteiro, faça a [checagem de continuidade](content-planning-guidelines.md#checagem-de-continuidade) com a [ficha de personagens](../characters/characters.md#continuidade-entre-aulas). Teste a troca de identidade e confirme que um papel fictício não virou profissão. Retome a mesma linha do plano antes de gerar mídia e ao comparar a cena, a gravação, o gabarito e a prática final.
+
 Na trilha dev, nomear o produto e o trabalho de cada pessoa antes de pedir uma apresentação. Exemplo: portal do cliente; cadastro, Login, recuperação de senha e APIs. Um nome como “Save draft” sozinho não explica a tarefa. Personagens diferentes precisam de retratos reconhecivelmente diferentes; atribuições de uma simulação não viram biografia permanente.
 
 A aluna acompanha a tela compartilhada da professora. Durante a aula, ela fala, escuta, explica, pede ações e negocia. A professora opera os exemplos visuais; não planejar uma tarefa que dependa de a aluna digitar no computador compartilhado.

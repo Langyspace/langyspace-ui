@@ -2,11 +2,21 @@
 
 **A1.01, revisão107:** Ana e Kim representam cumprimentos, encontro e despedida antes de dormir; são cenas pedagógicas, sem novos horários ou hábitos biográficos. Ana veste uma camisa brasileira na prática de países. A bandeira identifica o país; a roupa não determina nacionalidade. Jiwoo, Hiro, Lukas, Chloé e Jake mantêm as identidades de exercício já registradas.
 
-Documento inicial de continuidade · fonte-base `c771184` · 14 aulas ativas. Campos sem confirmação: **a definir**. Exemplos de aula e reuso de arte não estabelecem identidade nem cronologia.
+O [inventário inicial](character-inventory.json) cobre as 14 aulas da base `c771184`. Confira o nível no [catálogo atual](../../stories/materials/Standalone/catalog.json) e siga a rota até a fonte. Por exemplo, a pasta `TrialB2` corresponde à Experimental C1/C2, _Work and life_. Campos sem confirmação ficam **a definir**. Exemplos de aula e reuso de arte não estabelecem identidade nem cronologia.
+
+## Continuidade entre aulas
+
+Use a [checagem de continuidade](../materials/content-planning-guidelines.md#checagem-de-continuidade) antes de retomar uma história. Mantenha os [retratos](../../stories/materials/shared/characterPortraits.ts) e as [vozes de referência](character-media.json) ligados à identidade correta.
+
+- **Ana e Anna.** Na [Experimental A1/A2](../../stories/materials/TrialA1/TrialA1.content.json) e na [mensagem de Ana](../../stories/materials/TrialA1/TrialA1Listening.data.ts), Ana gosta de futebol e música e diz que não gosta de livros. Kim gosta de música e livros. Na [A2.01](../../stories/materials/Course/lessons/a2-01.json), quem lê antes de dormir é Anna, na conversa com Ben. Ana e Anna têm retratos distintos e compartilham um identificador de voz no registro de mídia. Mantenha as duas fichas separadas e preserve também a distinção entre Ben e Leo.
+- **Relações e papéis.** Na [A1.03](../../stories/materials/A103/A103.review.json), Ana e Kim são amigas. Bia e Leo são irmãos de Ana. Jin é irmã de Kim. Leo é estudante nessa aula. Não há confirmação de que o Leo estudante seja o líder técnico da [aula de Frontend](../../stories/materials/Frontend/FrontendLesson.tsx). Na [A1.08](../../stories/materials/Course/lessons/a1-08.json), Kim interpreta a recepcionista do hotel.
+- **Episódio.** Na [Experimental B1/B2](../../stories/materials/TrialB1/TrialB1.content.json), a chuva mudou o plano de Ana e Leo em Ilhabela. A ida ao café naquele passeio não estabelece um hábito.
+
+## Fichas de referência
 
 | Pessoa           | Profissão / papel explícito                                    | Origem    | Relações e preferências                                                                            |
 | ---------------- | -------------------------------------------------------------- | --------- | -------------------------------------------------------------------------------------------------- |
-| Ana Souza        | a definir; exemplos de trabalho não fixam profissão            | Brasil    | Irmã de Leo/Bia; Thor e Mia são seus pets. Futebol/parque; não gosta de livros na Experimental A1. |
+| Ana Souza        | A definir. Exemplos de trabalho não fixam profissão.          | Brasil    | Irmã de Leo e Bia, amiga de Kim. Pets Thor e Mia. Gosta de futebol e música. Não gosta de livros. |
 | Kim              | Frontend developer                                             | Coreia    | Irmã de Jin; música/livros/academia; não tem pet.                                                  |
 | Leo              | Estudante A103; tech lead no Frontend — continuidade a definir | a definir | Irmão de Ana; vai se casar com Carla; gosta de churrasco no parque.                                |
 | Bia              | Cook                                                           | Recife    | Irmã de Ana; hobbies a definir.                                                                    |
@@ -26,7 +36,7 @@ Documento inicial de continuidade · fonte-base `c771184` · 14 aulas ativas. Ca
 | A101: Julia, Josh, Mia pessoa                 | Estados cold/sad/happy; demais campos a definir.                                                                                                                   |
 | A101: Ji-woo, Hiro, Lucía, Lukas, Chloé, Jake | Coreia, Japão, Espanha, Alemanha, França, EUA, respectivamente. Lukas é amigo de Ana no diálogo. Idade/profissão/hobbies: a definir.                               |
 | A101: Tom, Emma, Yuki, Ken, Jun               | Cartões: Alemanha, Alemanha, Japão, Japão, Coreia. Não promover o cartão a biografia de um homônimo.                                                               |
-| A201: Anna, Ben, Emma, Lucas, Sophie, Daniel  | Anna lê antes de dormir; Emma lê e passeia com seu cachorro; Lucas cozinha diariamente. As ações do parque não fixam hobbies/profissões. Demais campos: a definir. |
+| A2.01 e A201 antiga · Anna, Ben, Emma, Lucas, Sophie e Daniel | Na A2.01, Anna lê antes de dormir. No registro antigo, Emma lê e passeia com seu cachorro e Lucas cozinha diariamente. As ações do parque não fixam hábitos ou profissões. Demais campos a definir. |
 | A102: Emma                                    | Contato de roleplay; sobrenome/idade/profissão/origem/hobbies: a definir. “Gray” não está na fonte ativa.                                                          |
 
 **Pets:** Thor, cachorro de Ana, tem 3. Mia é sua gata, idade a definir. Max/Luna são gatos de uma irmã **não nomeada** de Kim. O gato de Jin tem 10, nome a definir; não assumir que seja Max/Luna. Mia pessoa ≠ Mia gata; Ana/Anna e Lukas/Lucas ficam separados. As três Emma também.
