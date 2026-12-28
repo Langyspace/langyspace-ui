@@ -26,7 +26,12 @@ export default defineConfig({
         'react/jsx-runtime',
         'styled-components',
       ],
-      output: { chunkFileNames: 'chunks/[name].js' },
+      output: {
+        // Keep the public entries. Let the consumer tree-shake each component independently.
+        preserveModules: true,
+        preserveModulesRoot: 'src',
+        entryFileNames: '[name].js',
+      },
     },
   },
 })
