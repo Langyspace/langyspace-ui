@@ -16,6 +16,8 @@ Campos de resposta usam `materialInputAttributes` para desativar o preenchimento
 
 Antes de aprovar o roteiro, [ensaie a conversa com duas respostas diferentes](content-planning-guidelines.md#revisar-a-conversa-com-a-tela-compartilhada), incluindo uma negativa. Confira se a professora consegue continuar a partir do que vê naquela página.
 
+Na [entrevista em duplas](content-planning-guidelines.md#entrevista-em-duplas), confira a missão e as notas antes de criar outra atividade. Ensaie a troca após uma instrução curta. Cada aluno consegue entrevistar, fazer uma pergunta de seguimento ligada ao que ouviu e também responder como candidato, sem a professora conduzir cada turno? Se usar STAR, aponte na resposta o que aconteceu (situação), o que cabia à pessoa fazer (tarefa), o que fez (ação) e o que mudou (resultado).
+
 Com a ajuda fechada, peça a primeira fala e confirme de quem é a voz na atividade. Ao revisar duas práticas seguidas, descreva o que muda na tarefa da aluna. Use os [exemplos de papel e progressão do A1.03](content-planning-guidelines.md#quem-fala-e-de-quem-se-fala) para conferir as instruções antes de gravar.
 
 ## 2. Escrever um plano que dê para imaginar

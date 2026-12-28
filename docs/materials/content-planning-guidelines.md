@@ -152,6 +152,16 @@ Antes de dar uma prática oral por pronta, imagine duas respostas diferentes à 
 
 Os exemplos orientam a autoria. Na tela da aluna entram apenas a situação e a fala úteis naquele momento.
 
+### Entrevista em duplas
+
+Antes de propor uma prática, confira a missão da aula e as notas da professora. Se a turma já faz a mesma tarefa, ajuste só a orientação que faltar. Para preservar o tempo de fala da dupla, basta uma instrução curta como “Interview your partner. Ask a follow-up about their answer, then switch roles.”
+
+Em entrevistas comportamentais, STAR pode ajudar a contar um episódio. Resuma o método em uma frase como “Describe the situation, your task, the action you took and the result.”
+
+**Teste de autoria.** Para “Tell me about a time you solved a problem at work”, identifique as quatro partes em “Two teams had booked the same room. I had to keep both meetings on schedule. I found another room. Both meetings started on time.” Quem entrevista pode perguntar “How did you find a free room?” e ouvir a resposta antes da troca.
+
+Substitua a última frase por “I sent everyone the new room number.” Ainda há quatro frases, mas a última descreve outra ação. Falta o resultado. Experimente perguntar “What happened after you sent the room number?”
+
 ## Missões de exposição ao inglês — 28/11/2026
 
 - Nas aulas escolhidas da trilha principal, a missão substitui o último slide de dever na apresentação. A conversa livre vem imediatamente antes. Exercícios já cadastrados continuam disponíveis no portal do aluno, e as demais aulas usam o encerramento habitual.
