@@ -163,6 +163,8 @@ O jogo é opcional e pode ser adaptado a diferentes idades e níveis de inglês.
 - **Janela.** “There are drops of water by the open window.”
 - **Mochila.** “The water bottle is open and the books are wet.”
 
+Se a pista escolhida estiver escrita e a leitura ajudar a aluna, convide-a a ler em voz alta. Na pista da mochila, por exemplo, a professora pode dizer “the books are wet” para apoiar a pronúncia. A jogada segue sem exigir leitura, repetição ou acerto de pronúncia.
+
 Pergunte “What do you think happened, and why?” Quem escolheu a mochila pode dizer “I think the bottle leaked because the books are wet”.
 
 ### Primeiro uso oral de uma palavra nova

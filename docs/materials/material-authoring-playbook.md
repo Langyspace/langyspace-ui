@@ -12,7 +12,7 @@ Na trilha dev, nomear o produto e o trabalho de cada pessoa antes de pedir uma a
 
 Na apresentação habitual, a aluna acompanha a tela compartilhada da professora. Durante a aula, ela fala, escuta, explica, pede ações e negocia. A professora opera os exemplos visuais; não planejar uma tarefa que dependa de a aluna digitar no computador compartilhado.
 
-**Teste do jogo por chamada.** Na investigação B1 do guia, confira se a professora vê apenas o jogo. Ensaie a mesma escolha só por voz. A aluna recebe a mesma pista? Se ela trocar a mochila pela janela, consegue justificar outra hipótese em inglês? Se a professora abre a mochila por conta própria e pergunta “Did the bottle leak?”, basta concordar. Devolva à aluna a escolha e a explicação.
+**Teste do jogo por chamada.** Na investigação B1 do guia, confira se a professora vê apenas o jogo. Com a pista da mochila por escrito, ensaie a leitura com apoio de pronúncia e a opção de seguir sem ler. Depois, simule a rodada só por voz, em que a aluna apenas ouve a mesma pista. Em todos os casos, ela escolhe a jogada e justifica sua hipótese em inglês? Se escolher a janela, que outra hipótese pode defender? Se a professora abre a mochila por conta própria e pergunta “Did the bottle leak?”, basta concordar. Devolva à aluna a escolha e a explicação.
 
 Campos de resposta usam `materialInputAttributes` para desativar o preenchimento automático e a correção do teclado. O `SlideDeck` mostra a posição da página com base na sequência final da aula, já com a revisão e a conversa livre. Flashcards que pedem a leitura de um número usam o próprio algarismo como pista visual, sobre o degradê do card.
 
