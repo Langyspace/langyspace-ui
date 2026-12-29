@@ -10,7 +10,9 @@ Antes de fechar o roteiro, faça a [checagem de continuidade](content-planning-g
 
 Na trilha dev, nomear o produto e o trabalho de cada pessoa antes de pedir uma apresentação. Exemplo: portal do cliente; cadastro, Login, recuperação de senha e APIs. Um nome como “Save draft” sozinho não explica a tarefa. Personagens diferentes precisam de retratos reconhecivelmente diferentes; atribuições de uma simulação não viram biografia permanente.
 
-A aluna acompanha a tela compartilhada da professora. Durante a aula, ela fala, escuta, explica, pede ações e negocia. A professora opera os exemplos visuais; não planejar uma tarefa que dependa de a aluna digitar no computador compartilhado.
+Na apresentação habitual, a aluna acompanha a tela compartilhada da professora. Durante a aula, ela fala, escuta, explica, pede ações e negocia. A professora opera os exemplos visuais; não planejar uma tarefa que dependa de a aluna digitar no computador compartilhado.
+
+**Teste do jogo por chamada.** Na investigação B1 do guia, confira se a professora vê apenas o jogo. Ensaie a mesma escolha só por voz. A aluna recebe a mesma pista? Se ela trocar a mochila pela janela, consegue justificar outra hipótese em inglês? Se a professora abre a mochila por conta própria e pergunta “Did the bottle leak?”, basta concordar. Devolva à aluna a escolha e a explicação.
 
 Campos de resposta usam `materialInputAttributes` para desativar o preenchimento automático e a correção do teclado. O `SlideDeck` mostra a posição da página com base na sequência final da aula, já com a revisão e a conversa livre. Flashcards que pedem a leitura de um número usam o próprio algarismo como pista visual, sobre o degradê do card.
 

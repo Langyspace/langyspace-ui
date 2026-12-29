@@ -152,6 +152,19 @@ Antes de dar uma prática oral por pronta, imagine duas respostas diferentes à 
 
 Os exemplos orientam a autoria. Na tela da aluna entram apenas a situação e a fala úteis naquele momento.
 
+### Jogo por chamada
+
+O jogo é opcional e pode ser adaptado a diferentes idades e níveis de inglês. A aluna joga no próprio dispositivo, decide cada jogada e compartilha só a aba do jogo. A professora conduz a conversa em inglês e oferece uma dica se necessário, sem antecipar a solução.
+
+**Plano B.** Se a aluna não puder compartilhar ou houver risco de mostrar outras abas ou dados pessoais, sigam só por voz, sem compartilhar a tela. A aluna diz em inglês o que quer fazer, a professora descreve apenas o que a jogada revela e a aluna decide como prosseguir.
+
+**Investigação B1.** “There’s a puddle on the floor. Do you want to check the window or the backpack first?” Revele apenas a pista escolhida.
+
+- **Janela.** “There are drops of water by the open window.”
+- **Mochila.** “The water bottle is open and the books are wet.”
+
+Pergunte “What do you think happened, and why?” Quem escolheu a mochila pode dizer “I think the bottle leaked because the books are wet”.
+
 ### Primeiro uso oral de uma palavra nova
 
 Com iniciantes, mantenha a palavra nova na frase e varie primeiro um detalhe familiar. Depois, mude o motivo para falar e retire o modelo. Aproveite situações já previstas na aula.
@@ -760,7 +773,7 @@ Em grades de vocabulário, manter o mesmo tamanho de card e centralizar a últim
 
 ### Tela compartilhada e narrativa técnica concreta
 
-- Nas aulas apresentadas por compartilhamento de tela, a participação da aluna é oral. Não depender de ela clicar, digitar ou operar o computador da professora. Controles de protótipos servem à demonstração pela professora; a aluna explica, pede ações, negocia e apresenta. Atividades independentes de homework mantêm sua interação própria.
+- Quando a professora compartilha a apresentação, a participação da aluna é oral. Não depender de ela clicar, digitar ou operar o computador da professora. Controles de protótipos servem à demonstração pela professora; a aluna explica, pede ações, negocia e apresenta. Atividades independentes de homework mantêm sua interação própria.
 - Antes de pedir que a aluna explique uma funcionalidade, identificar o produto, a tela dela, os campos/ações visíveis e a colaboração dos colegas. Evitar um nome técnico abstrato como único contexto. Na trilha dev, cadastro, login, recuperação de senha e respostas do backend oferecem evidência concreta para apresentar e discutir.
 - Monitores de apoio usam proporções reconhecíveis e contraste próprio em relação à página. Sobre o fundo escuro da aula, preferir a aplicação clara com texto escuro; não deixar o conteúdo do monitor se confundir com o fundo. A proporção é uma variação do frame canônico, sem fixar altura que corte conteúdo ou criar CSS por página.
 - Simplificar o conteúdo do computador sem remover a moldura que dá contexto. Em uma tarefa oral de suporte, preservar os fatos necessários, uma pergunta inicial quando útil e ajuda opcional com dica/modelo. Retirar duplicação e metadados não significa deixar a aluna sem saber como começar.
