@@ -20,6 +20,8 @@ Na [entrevista em duplas](content-planning-guidelines.md#entrevista-em-duplas), 
 
 Com a ajuda fechada, peça a primeira fala e confirme de quem é a voz na atividade. Ao revisar duas práticas seguidas, descreva o que muda na tarefa da aluna. Use os [exemplos de papel e progressão do A1.03](content-planning-guidelines.md#quem-fala-e-de-quem-se-fala) para conferir as instruções antes de gravar.
 
+**Teste do [primeiro uso oral de uma palavra nova](content-planning-guidelines.md#primeiro-uso-oral-de-uma-palavra-nova).** Com o modelo oculto e sem ouvir a resposta, dá para entender o que comunicar? Na prática independente, confira também a dica e a tradução. A foto com “I’d like a ___, please” ainda pede para completar uma frase. Se a aluna pedir ajuda, retome a situação em que ela pediu café sem ditar a frase.
+
 ## 2. Escrever um plano que dê para imaginar
 
 Planejar página por página, com o texto exato e a interação, antes de gerar mídia. Usar este formato curto:

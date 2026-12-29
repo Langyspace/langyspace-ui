@@ -152,6 +152,16 @@ Antes de dar uma prática oral por pronta, imagine duas respostas diferentes à 
 
 Os exemplos orientam a autoria. Na tela da aluna entram apenas a situação e a fala úteis naquele momento.
 
+### Primeiro uso oral de uma palavra nova
+
+Com iniciantes, mantenha a palavra nova na frase e varie primeiro um detalhe familiar. Depois, mude o motivo para falar e retire o modelo. Aproveite situações já previstas na aula.
+
+Use o [cartão de *sandwich*](../../stories/materials/Course/lessons/a1-10.json#L104-L120) como ponto de partida para este ensaio com papéis fictícios.
+
+1. **Modelo em contexto.** Num piquenique, a aluna distribui os lanches. Aponte para o sanduíche e pergunte “Who’s this for?” Deixe que ela tente antes de ver ou ouvir o exemplo do cartão, “This sandwich is for my friend”.
+2. **Uma troca.** Se a aluna já usa “my sister”, mude só quem recebe o lanche. A aluna pode dizer “This sandwich is for my sister”.
+3. **Outro uso.** Agora a aluna é cliente de um café. Mostre a foto sem legenda e diga “Order this for lunch”. Se ela já sabe pedir um café, pode aproveitar essa estrutura. Um pedido possível, só para a revisão, é “I’d like a sandwich, please”.
+
 ### Entrevista em duplas
 
 Antes de propor uma prática, confira a missão da aula e as notas da professora. Se a turma já faz a mesma tarefa, ajuste só a orientação que faltar. Para preservar o tempo de fala da dupla, basta uma instrução curta como “Interview your partner. Ask a follow-up about their answer, then switch roles.”
