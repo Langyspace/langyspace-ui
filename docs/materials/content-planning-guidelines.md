@@ -156,6 +156,8 @@ Os exemplos orientam a autoria. Na tela da aluna entram apenas a situação e a 
 
 O jogo é opcional e pode ser adaptado a diferentes idades e níveis de inglês. A aluna joga no próprio dispositivo, decide cada jogada e compartilha só a aba do jogo. A professora conduz a conversa em inglês e oferece uma dica se necessário, sem antecipar a solução.
 
+Antes de criar outro jogo, aproveite o exemplo que a professora já tiver e o relato de como ela conduziu a rodada. Dispense novos formulários e omita dados pessoais. O que a professora perguntou, o que a aluna decidiu e como respondeu em inglês? Se a rodada já atende ao objetivo do material da aula, reutilize-a. Uma variação para Extras pode preservar esse objetivo e mudar a situação ou as opções da aluna.
+
 **Plano B.** Se a aluna não puder compartilhar ou houver risco de mostrar outras abas ou dados pessoais, sigam só por voz, sem compartilhar a tela. A aluna diz em inglês o que quer fazer, a professora descreve apenas o que a jogada revela e a aluna decide como prosseguir.
 
 **Investigação B1.** “There’s a puddle on the floor. Do you want to check the window or the backpack first?” Revele apenas a pista escolhida.

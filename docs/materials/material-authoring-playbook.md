@@ -14,6 +14,8 @@ Na apresentação habitual, a aluna acompanha a tela compartilhada da professora
 
 **Teste do jogo por chamada.** Na investigação B1 do guia, confira se a professora vê apenas o jogo. Com a pista da mochila por escrito, ensaie a leitura com apoio de pronúncia e a opção de seguir sem ler. Depois, simule a rodada só por voz, em que a aluna apenas ouve a mesma pista. Em todos os casos, ela escolhe a jogada e justifica sua hipótese em inglês? Se escolher a janela, que outra hipótese pode defender? Se a professora abre a mochila por conta própria e pergunta “Did the bottle leak?”, basta concordar. Devolva à aluna a escolha e a explicação.
 
+**Teste de reaproveitamento.** Na investigação B1, mudar a cor da mochila permite repetir a mesma explicação para a poça. Reutilize a rodada. Para variar, imagine que a luz da sala se apagou. A aluna escolhe entre testar o abajur e olhar o corredor. Que pista muda a justificativa em inglês? Se encontrar o corredor escuro, ela pode dizer “I think the power is out because the hall is dark too”.
+
 Campos de resposta usam `materialInputAttributes` para desativar o preenchimento automático e a correção do teclado. O `SlideDeck` mostra a posição da página com base na sequência final da aula, já com a revisão e a conversa livre. Flashcards que pedem a leitura de um número usam o próprio algarismo como pista visual, sobre o degradê do card.
 
 Antes de aprovar o roteiro, [ensaie a conversa com duas respostas diferentes](content-planning-guidelines.md#revisar-a-conversa-com-a-tela-compartilhada), incluindo uma negativa. Confira se a professora consegue continuar a partir do que vê naquela página.
